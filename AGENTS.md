@@ -28,7 +28,7 @@ Kerangkanya sama dengan repo `ansyaku/peraturan`, tetapi isinya terpisah. Jangan
 
 ## B. Konversi Naskah
 
-Web statis ini punya dua tab: **Naskah Probis** (katalog, layar baca, daftar isi, dan bookmark) dan **Laman Visual per Topik** (bagan lintas naskah). Layar kunci hanya tampilan, bukan enkripsi; kerahasiaan bergantung pada repo privat.
+Web statis ini punya dua tab: **Naskah Probis** (katalog, layar baca, daftar isi, dan bookmark) dan **Laman Visual per Topik** (bagan lintas naskah). Warnanya **tosca**: utama `#0a6b66`, terang `#0c827b`, aksen `#17a398`, latar `#f2f9f8`; laman topik baru memakai warna yang sama. Layar kunci hanya tampilan, bukan enkripsi; kerahasiaan bergantung pada repo privat.
 
 ### Format sumber: Markdown (`.md`)
 
