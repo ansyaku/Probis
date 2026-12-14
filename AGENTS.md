@@ -37,6 +37,7 @@ Web statis ini punya dua tab: **Naskah Probis** (katalog, layar baca, daftar isi
 - Baris katalog ditambahkan di `catalogRows` pada `index.html`. `level` diisi kunci kategori; label dan urutannya otomatis.
 - Heading yang konsisten (`##` lalu `###`) membentuk daftar isi di panel kanan.
 - Bagan disimpan sebagai `assets/images/<id>-bagan-<hal>.png` dan dipanggil dengan `![keterangan](assets/images/...)` pada baris tersendiri.
+- Kotak format/formulir ditulis dengan `> ` di tiap baris (baris kosongnya `>`), kotak di dalam kotak `>> `; web menampilkannya sebagai satu kotak. Blok kode memakai tiga backtick.
 - Tanda bintang catatan kaki ditulis `\*)`, `\*\*)`, dst. Naskah yang sudah dicabut diberi `status: "Dicabut"`, `catatan` penggantinya, dan `revoked: true` di katalog.
 
 ---

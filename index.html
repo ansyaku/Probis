@@ -564,6 +564,10 @@
     .reader-body ul, .reader-body ol { padding-left: 24px; margin: 8px 0 14px; }
     .reader-body li { margin-bottom: 6px; }
     .reader-body hr { border: none; border-top: 2px dashed var(--border); margin: 28px 0; }
+    .reader-body blockquote > :first-child { margin-top: 0; }
+    .reader-body blockquote > :last-child { margin-bottom: 0; }
+    .reader-body blockquote blockquote { background: var(--surface); margin: 10px 0; }
+    .doc-kode { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; line-height: 1.6; background: var(--surface-muted); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; margin: 14px 0; }
     .reader-body blockquote {
       font-family: var(--font-sans);
       font-size: 13px;
@@ -971,6 +975,8 @@
     ];
     // Contoh: { id: 'sop-contoh-2026', level: 'sop', num: 'SOP-1/IJ/2026', year: 2026, title: '...', sub: '12 hal • ...', ready: true }
     const catalogRows = [
+      { id: 'kmk-158-2020', level: 'peta-proses', num: 'KMK 158/KMK.01/2020', year: 2020, title: 'Peta Proses Bisnis Kementerian Keuangan', sub: '11 hal • Kode proses Level 0–2: manajemen (M), utama (I), dan pendukung (P)', ready: true },
+      { id: 'kmk-1-km9-2025', level: 'pmk-kmk', num: 'KMK 1/KM.9/2025', year: 2025, title: 'Petunjuk Pelaksanaan Sistem Pengendalian Intern Terintegrasi di Lingkungan Kementerian Keuangan', sub: '89 hal • Penerapan SPI, RCM, pengawasan tiga lini, pelaporan, dan pembinaan UKI', ready: true },
     ];
     catalogRows.forEach(r => {
       r.rank = kategori.findIndex(k => k.key === r.level);
@@ -1111,10 +1117,24 @@
           continue;
         }
 
-        // Blockquote
-        if (trimmed.startsWith('> ')) {
-          html.push(`<blockquote>${inlineFormat(trimmed.slice(2))}</blockquote>`);
+        // Kotak (>): baris berurutan menjadi satu kotak; >> menjadi kotak di dalamnya
+        if (trimmed.startsWith('>')) {
+          const isi = [];
+          while (i < lines.length && lines[i].trim().startsWith('>')) {
+            isi.push(lines[i].trim().replace(/^>\s?/, ''));
+            i++;
+          }
+          html.push(`<blockquote>${parseMarkdownToHtml(isi.join('\n'), docId).html}</blockquote>`);
+          continue;
+        }
+
+        // Blok kode selain mermaid
+        if (trimmed.startsWith('```')) {
+          const kode = [];
           i++;
+          while (i < lines.length && !lines[i].trim().startsWith('```')) { kode.push(lines[i]); i++; }
+          i++;
+          html.push(`<pre class="doc-kode">${escapeHtml(kode.join('\n'))}</pre>`);
           continue;
         }
 
@@ -1210,7 +1230,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261214-1`;
+        s.src = `data/${folder}/${id}.js?v=20261215-3`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
