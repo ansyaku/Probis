@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+
+# Naskah asli & dokumen pribadi: hanya di laptop/iCloud, JANGAN masuk GitHub
+/PDF/
+*.[pP][dD][fF]
+*.[dD][oO][cC]
+*.[dD][oO][cC][xX]

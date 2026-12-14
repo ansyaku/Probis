@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pustaka Proses Bisnis (Probis)</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="180x180" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js" defer></script>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --surface: #ffffff;
+      --surface-muted: #f0f4f8;
+      --border: #dfe6ee;
+      --text: #162436;
+      --text-muted: #5a6b80;
+      --navy: #0f2c59;
+      --navy-light: #1e4278;
+      --gold: #c6972c;
+      --gold-soft: #fdf6e3;
+      --green-bg: #e7f6ec;
+      --green-text: #146c3a;
+      --red-bg: #fdeceb;
+      --red-text: #a61b1b;
+      --blue-soft: #e8f1fc;
+      --blue-text: #174ea6;
+      --shadow-sm: 0 1px 3px rgba(15, 44, 89, 0.06);
+      --shadow-md: 0 8px 24px rgba(15, 44, 89, 0.08);
+      --radius: 12px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      --font-serif: "Georgia", "Cambria", "Times New Roman", serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* ==================== LOCK SCREEN ==================== */
+    #lock-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: linear-gradient(145deg, #0b1f3f 0%, #153668 55%, #0f2c59 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    #lock-screen.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+    .lock-card {
+      background: rgba(255, 255, 255, 0.98);
+      width: 100%;
+      max-width: 430px;
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      text-align: center;
+    }
+    .lock-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--gold-soft);
+      color: #8a6410;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      border: 1px solid #f0dca6;
+    }
+    .lock-icon {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 16px;
+      border-radius: 14px;
+      background: var(--navy);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+    }
+    .lock-card h1 { font-size: 20px; color: var(--navy); margin-bottom: 6px; }
+    .lock-card p { font-size: 13.5px; color: var(--text-muted); margin-bottom: 22px; }
+    .lock-input-group { text-align: left; margin-bottom: 14px; }
+    .lock-input-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .lock-input-group input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-size: 15px;
+      outline: none;
+    }
+    .lock-input-group input:focus { border-color: var(--navy); }
+    .btn-primary {
+      width: 100%;
+      padding: 12px 16px;
+      background: var(--navy);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-primary:hover { background: var(--navy-light); }
+    .lock-hint {
+      margin-top: 14px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      background: var(--surface-muted);
+      padding: 10px 12px;
+      border-radius: 8px;
+    }
+    .lock-hint code {
+      font-family: var(--font-mono);
+      background: #fff;
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      color: var(--navy);
+      font-weight: 600;
+    }
+    .lock-error { color: var(--red-text); font-size: 12.5px; margin-bottom: 10px; display: none; }
+
+    /* ==================== TOP NAVBAR ==================== */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--navy);
+      color: #fff;
+      box-shadow: 0 2px 12px rgba(15, 44, 89, 0.18);
+    }
+    .nav-inner {
+      max-width: 1720px;
+      width: 96%;
+      margin: 0 auto;
+      padding: 0 12px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+    .brand-logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, var(--gold), #e4bc56);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .brand-title { font-size: 15.5px; font-weight: 700; line-height: 1.2; }
+    .brand-sub { font-size: 11.5px; color: rgba(255, 255, 255, 0.72); }
+
+    .mode-tabs {
+      display: flex;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 4px;
+      border-radius: 10px;
+      gap: 4px;
+    }
+    .mode-tab {
+      border: none;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.82);
+      padding: 8px 18px;
+      border-radius: 7px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s;
+    }
+    .mode-tab:hover { color: #fff; }
+    .mode-tab.active { background: #fff; color: var(--navy); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); }
+
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+    .btn-lock {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #fff;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-lock:hover { background: rgba(255, 255, 255, 0.24); }
+
+    /* ==================== MAIN CONTAINER ==================== */
+    .container { max-width: 1720px; width: 96%; margin: 0 auto; padding: 24px 12px; }
+    .view-section { display: none; }
+    .view-section.active { display: block; }
+
+    /* ==================== CATALOG TABLE ==================== */
+    .catalog-hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .catalog-hero h1 { font-size: 22px; color: var(--navy); margin-bottom: 4px; }
+    .catalog-hero p { font-size: 14px; color: var(--text-muted); }
+
+    .catalog-controls { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+    .catalog-search {
+      flex: 1;
+      min-width: 240px;
+      padding: 11px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-size: 14px;
+      background: #fff;
+      outline: none;
+    }
+    .catalog-search:focus { border-color: var(--navy); }
+    .catalog-sort {
+      padding: 10px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-size: 13px;
+      background: #fff;
+      color: var(--text);
+      outline: none;
+    }
+    .filter-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .filter-chip {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+    .filter-chip.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+
+    .catalog-table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      overflow-x: auto;
+    }
+    .catalog-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    .catalog-table thead th {
+      background: var(--navy);
+      color: #fff;
+      font-weight: 600;
+      text-align: left;
+      padding: 12px 14px;
+      white-space: nowrap;
+      font-size: 12.5px;
+    }
+    .catalog-table tbody td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--surface-muted);
+      vertical-align: middle;
+    }
+    .catalog-table tbody tr.clickable { cursor: pointer; transition: background 0.14s; }
+    .catalog-table tbody tr.clickable:hover { background: #f3f7fc; }
+    .catalog-table tbody tr.pending-row { opacity: 0.62; }
+    .catalog-table tbody tr:last-child td { border-bottom: none; }
+    .col-num { font-weight: 700; color: var(--navy); white-space: nowrap; }
+    .col-title { color: var(--text); font-weight: 500; }
+    .col-sub { display: block; font-size: 12px; color: var(--text-muted); font-weight: 400; margin-top: 2px; }
+    .tag-level {
+      font-size: 10.5px;
+      font-weight: 700;
+      background: var(--surface-muted);
+      color: var(--text-muted);
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .tag-ready {
+      font-size: 10.5px;
+      font-weight: 700;
+      background: var(--green-bg);
+      color: var(--green-text);
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .tag-sdsn {
+      font-size: 10.5px;
+      font-weight: 700;
+      background: var(--gold-soft);
+      color: #8a6410;
+      border: 1px solid #efd99f;
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .btn-goto {
+      background: var(--blue-soft);
+      color: var(--navy);
+      border: 1px solid #bfd6f6;
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-goto:hover { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .btn-goto:disabled {
+      background: var(--surface-muted);
+      color: var(--text-muted);
+      border-color: var(--border);
+      cursor: not-allowed;
+    }
+
+    /* ==================== READER + RIGHT BOOKMARK PANEL ==================== */
+    #sdsn-reader-screen { display: none; }
+    .reader-top-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .btn-back {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      color: var(--navy);
+      padding: 8px 14px;
+      border-radius: 9px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn-back:hover { background: var(--surface-muted); border-color: var(--navy); }
+
+    .reader-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 310px;
+      gap: 24px;
+      align-items: start;
+    }
+    .reader-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    .reader-header {
+      padding: 24px 28px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(to right, #ffffff, #f8fafd);
+    }
+    .breadcrumb { font-size: 12px; color: var(--text-muted); margin-bottom: 8px; }
+    .reader-title { font-size: 21px; color: var(--navy); margin-bottom: 10px; line-height: 1.35; }
+    .reader-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12.5px; }
+    .meta-chip { background: var(--surface-muted); padding: 4px 10px; border-radius: 6px; font-weight: 600; color: var(--text); }
+    .meta-chip.amended { background: var(--green-bg); color: var(--green-text); }
+
+    .reader-toolbar {
+      padding: 12px 28px;
+      background: var(--surface-muted);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .doc-search-input {
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 13px;
+      width: 280px;
+      max-width: 100%;
+      background: #fff;
+      outline: none;
+    }
+    .doc-search-input:focus { border-color: var(--navy); }
+
+    .font-switcher {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 3px 4px;
+    }
+    .font-switcher-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding: 0 6px;
+    }
+    .font-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 12.5px;
+    }
+    .font-btn:hover { background: var(--surface-muted); color: var(--navy); }
+    .font-btn.active { background: var(--navy); color: #fff; }
+
+    /* Rendered Markdown Legal Document Styling */
+    .reader-body {
+      padding: 28px 36px;
+      font-family: var(--font-serif);
+      font-size: var(--reader-font-size, 17.5px);
+      line-height: 1.78;
+      color: #1c2938;
+    }
+    .reader-body.fs-1 { --reader-font-size: 15.5px; }
+    .reader-body.fs-2 { --reader-font-size: 17.5px; }
+    .reader-body.fs-3 { --reader-font-size: 19.5px; }
+    .reader-body.fs-4 { --reader-font-size: 22px; }
+    .reader-body.fs-2 table { font-size: 14.5px; }
+    .reader-body.fs-3 table { font-size: 16px; }
+    .reader-body.fs-4 table { font-size: 17.5px; }
+    .reader-body h2 {
+      font-family: var(--font-sans);
+      font-size: 17.5px;
+      color: var(--navy);
+      text-align: center;
+      margin: 34px 0 18px;
+      padding: 12px 16px;
+      background: var(--surface-muted);
+      border-radius: 9px;
+      border-bottom: 2px solid var(--gold);
+      scroll-margin-top: 86px;
+    }
+    .reader-body h3 {
+      font-family: var(--font-sans);
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 26px 0 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--surface-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      scroll-margin-top: 86px;
+    }
+    .reader-body h4 {
+      font-family: var(--font-sans);
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--navy-light);
+      margin: 18px 0 8px;
+      scroll-margin-top: 86px;
+    }
+    .reader-body p { margin-bottom: 11px; text-align: justify; }
+    .reader-body p.legal-ayat {
+      position: relative;
+      padding-left: 36px;
+      margin-bottom: 10px;
+    }
+    .reader-body p.legal-ayat .lnum {
+      position: absolute;
+      left: 0;
+      font-family: var(--font-sans);
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 14px;
+    }
+    .reader-body p.legal-angka {
+      position: relative;
+      padding-left: 34px;
+      margin-left: 12px;
+      margin-bottom: 8px;
+    }
+    .reader-body p.legal-angka .lnum {
+      position: absolute;
+      left: 0;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .reader-body p.legal-huruf {
+      position: relative;
+      padding-left: 26px;
+      margin-left: 34px;
+      margin-bottom: 7px;
+    }
+    .reader-body p.legal-huruf .lnum {
+      position: absolute;
+      left: 0;
+      font-weight: 700;
+      color: var(--navy-light);
+    }
+    .reader-body p.legal-sub {
+      position: relative;
+      padding-left: 26px;
+      margin-left: 58px;
+      margin-bottom: 6px;
+    }
+    .reader-body p.legal-sub .lnum {
+      position: absolute;
+      left: 0;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .reader-body p.doc-caps-head {
+      text-align: center;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      letter-spacing: 0.02em;
+      color: var(--navy);
+      margin: 8px auto;
+      max-width: 680px;
+    }
+    .reader-body p.doc-sub-center {
+      text-align: center;
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin: 4px auto 14px;
+      max-width: 720px;
+    }
+    .reader-body ul, .reader-body ol { padding-left: 24px; margin: 8px 0 14px; }
+    .reader-body li { margin-bottom: 6px; }
+    .reader-body hr { border: none; border-top: 2px dashed var(--border); margin: 28px 0; }
+    .reader-body blockquote {
+      font-family: var(--font-sans);
+      font-size: 13px;
+      background: var(--gold-soft);
+      border-left: 4px solid var(--gold);
+      padding: 10px 14px;
+      border-radius: 6px;
+      margin: 14px 0;
+      color: #6b4d0e;
+    }
+    .reader-body .table-scroll {
+      overflow-x: auto;
+      margin: 16px 0 20px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .reader-body table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .reader-body th, .reader-body td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .reader-body th { background: var(--navy); color: #fff; font-weight: 600; }
+    .reader-body tr:nth-child(even) td { background: #f9fbfd; }
+    .tag-revoked { display: inline-block; padding: 3px 9px; border-radius: 20px; font-size: 11.5px; font-weight: 700; background: #fdecea; color: #a61b1b; }
+    .meta-chip.revoked { background: #fdecea; color: #a61b1b; }
+    .doc-figure { margin: 18px 0; text-align: center; }
+    .doc-figure img { max-width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
+    .doc-figure figcaption { font-size: 12.5px; color: var(--text-muted); margin-top: 6px; }
+    .reader-body .mermaid {
+      background: #fafbfd;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin: 16px 0;
+      overflow-x: auto;
+      text-align: center;
+    }
+    .btn-star {
+      font-family: var(--font-sans);
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 13px;
+      cursor: pointer;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+    .btn-star.starred { background: var(--gold-soft); border-color: var(--gold); color: #b47d0d; }
+    mark.hl { background: #fef08a; padding: 0 2px; border-radius: 3px; }
+
+    /* Right Bookmark / Outline Panel */
+    .bookmark-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      position: sticky;
+      top: 84px;
+      max-height: calc(100vh - 164px);
+      overflow-y: auto;
+    }
+    .bookmark-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px;
+      background: var(--surface-muted);
+      padding: 3px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    .bookmark-tab {
+      border: none;
+      background: transparent;
+      padding: 6px 8px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+    .bookmark-tab.active { background: #fff; color: var(--navy); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08); }
+    .outline-search {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 12.5px;
+      margin-bottom: 12px;
+      outline: none;
+    }
+    .outline-search:focus { border-color: var(--navy); }
+    .outline-list { list-style: none; }
+    .outline-list a {
+      display: block;
+      text-decoration: none;
+      padding: 5px 8px;
+      border-radius: 6px;
+      margin-bottom: 2px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+    .outline-list a.lv-h2 {
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--surface-muted);
+      margin-top: 8px;
+      margin-bottom: 4px;
+    }
+    .outline-list a.lv-h3 { padding-left: 16px; }
+    .outline-list a:hover { background: var(--blue-soft); color: var(--navy); }
+    .saved-empty { font-size: 12.5px; color: var(--text-muted); text-align: center; padding: 18px 8px; }
+
+    /* ==================== VIEW 2: VISUAL TOPICS ==================== */
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 14px;
+    }
+    .reg-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      text-decoration: none;
+      color: inherit;
+    }
+    .reg-card:hover { border-color: var(--navy); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .topic-card-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--blue-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+    .reg-card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .reg-card-num { font-size: 14.5px; font-weight: 800; color: var(--navy); }
+    .reg-card-title { font-size: 13.5px; color: var(--text-muted); line-height: 1.45; margin-top: 6px; }
+    .reg-card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 10px;
+      border-top: 1px solid var(--surface-muted);
+    }
+    .open-cta { color: var(--navy); font-weight: 700; }
+    .reg-card.dashed-add {
+      border-style: dashed;
+      background: #fafbfd;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      cursor: default;
+    }
+    .reg-card.dashed-add:hover { transform: none; box-shadow: none; border-color: var(--border); }
+
+    .loading-state {
+      text-align: center;
+      padding: 48px 20px;
+      color: var(--text-muted);
+      font-family: var(--font-sans);
+    }
+
+    @media (max-width: 960px) {
+      .reader-layout { grid-template-columns: 1fr; }
+      .bookmark-panel { position: static; max-height: none; order: -1; }
+      .reader-body { padding: 20px; }
+    }
+    @media (max-width: 1080px) {
+      .nav-inner { height: auto; flex-wrap: wrap; padding-top: 9px; padding-bottom: 9px; }
+      .mode-tabs { order: 3; width: 100%; overflow-x: auto; }
+      .mode-tab { flex: 1 0 auto; white-space: nowrap; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== LOCK SCREEN ==================== -->
+  <div id="lock-screen">
+    <div class="lock-card">
+      <div class="lock-icon">🔒</div>
+      <div class="lock-badge">Portal Pribadi • Offline</div>
+      <h1>Pustaka Proses Bisnis</h1>
+      <p>Masukkan kunci akses untuk membuka katalog probis dan panduan visual.</p>
+
+      <div class="lock-input-group">
+        <label for="passphrase">Kunci Pribadi (Passphrase)</label>
+        <input type="password" id="passphrase" placeholder="Masukkan kunci..." value="audit2026" />
+      </div>
+      <div id="lock-error" class="lock-error">Kunci salah. Kunci saat ini: audit2026</div>
+      <button class="btn-primary" onclick="unlockPortal()">Buka Portal</button>
+
+      <div class="lock-hint">
+        Kunci: <code>audit2026</code>. Layar ini hanya tampilan, bukan enkripsi.
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOP NAVIGATION ==================== -->
+  <header>
+    <div class="nav-inner">
+      <div class="brand" onclick="backToCatalog()">
+        <div class="brand-logo">PB</div>
+        <div>
+          <div class="brand-title">Pustaka Proses Bisnis</div>
+          <div class="brand-sub">Naskah Probis &amp; Panduan Visual</div>
+        </div>
+      </div>
+
+      <div class="mode-tabs" role="tablist">
+        <button class="mode-tab active" id="tab-sdsn" onclick="switchMode('sdsn')">📜 Naskah Probis</button>
+        <button class="mode-tab" id="tab-visual" onclick="switchMode('visual')">🗺️ Laman Visual per Topik</button>
+      </div>
+
+      <div class="nav-actions">
+        <button class="btn-lock" onclick="lockPortal()">🔒 Kunci</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ==================== TAB 1: KATALOG & READER PROBIS ==================== -->
+    <section id="view-sdsn" class="view-section active">
+
+      <!-- LANGKAH 1: TABEL KATALOG PROBIS -->
+      <div id="sdsn-catalog-screen">
+        <div class="catalog-hero">
+          <div>
+            <h1>Daftar Proses Bisnis</h1>
+            <p>Klik baris dokumen yang berstatus <strong>Tersedia</strong> untuk membaca naskah lengkap beserta tabel, bagan, dan daftar isi di sisi kanan.</p>
+          </div>
+          <span class="tag-ready" id="ready-summary">0 Naskah</span>
+        </div>
+
+        <div class="catalog-controls">
+          <input type="text" class="catalog-search" id="catalog-search-input" placeholder="🔍 Cari nomor, tahun, judul, atau kata kunci..." oninput="renderCatalogTable()" />
+          <select class="catalog-sort" id="catalog-sort-select" onchange="renderCatalogTable()">
+            <option value="hierarchy">Urutkan: Hierarki &amp; Terbaru</option>
+            <option value="year-desc">Urutkan: Tahun Terbaru</option>
+            <option value="year-asc">Urutkan: Tahun Terlama</option>
+          </select>
+        </div>
+
+        <div class="filter-chips" id="catalog-chips"></div>
+
+        <div class="catalog-table-wrap">
+          <table class="catalog-table">
+            <thead>
+              <tr>
+                <th style="width: 44px;">No</th>
+                <th style="width: 145px;">Kategori</th>
+                <th style="width: 215px;">Nomor &amp; Tahun</th>
+                <th>Tentang (Judul)</th>
+                <th style="width: 140px;">Status Naskah</th>
+                <th style="width: 105px; text-align: right;">Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="catalog-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- LANGKAH 2: READER NASKAH ASLI + PANEL KANAN BAB/PASAL/BOOKMARK -->
+      <div id="sdsn-reader-screen">
+        <div class="reader-top-nav">
+          <button class="btn-back" id="btn-back" onclick="backToCatalog()">← Kembali ke Daftar Probis</button>
+        </div>
+
+        <div class="reader-layout">
+          <article class="reader-card">
+            <div class="reader-header">
+              <div class="breadcrumb"><span>Daftar Probis</span> › <span id="doc-category">-</span></div>
+              <h1 class="reader-title" id="doc-title">Memuat naskah...</h1>
+              <div class="reader-meta" id="doc-meta"></div>
+            </div>
+
+            <div class="reader-toolbar">
+              <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                <input type="text" class="doc-search-input" id="in-doc-search" placeholder="🔍 Cari kata di dalam naskah ini..." oninput="highlightInDoc(this.value)" />
+                <span id="in-doc-stats" style="font-size: 12.5px; color: var(--text-muted);"></span>
+              </div>
+              <div class="font-switcher" aria-label="Ukuran Font">
+                <span class="font-switcher-label">Ukuran Teks:</span>
+                <button class="font-btn" id="fs-btn-1" onclick="setFontSize(1)" title="Kecil (15.5px)">A-</button>
+                <button class="font-btn active" id="fs-btn-2" onclick="setFontSize(2)" title="Sedang (17.5px)">A</button>
+                <button class="font-btn" id="fs-btn-3" onclick="setFontSize(3)" title="Besar (19.5px)">A+</button>
+                <button class="font-btn" id="fs-btn-4" onclick="setFontSize(4)" title="Ekstra Besar (22px)">A++</button>
+              </div>
+            </div>
+
+            <div class="reader-body fs-2" id="reader-body">
+              <div class="loading-state">Memuat naskah...</div>
+            </div>
+          </article>
+
+          <aside class="bookmark-panel">
+            <div class="bookmark-tabs">
+              <button class="bookmark-tab active" id="btab-outline" onclick="switchBookmarkTab('outline')">📑 Daftar Isi</button>
+              <button class="bookmark-tab" id="btab-saved" onclick="switchBookmarkTab('saved')">★ Bookmark (<span id="saved-count">0</span>)</button>
+            </div>
+
+            <div id="pane-outline">
+              <input type="text" class="outline-search" id="outline-search-input" placeholder="Filter daftar isi..." oninput="filterOutline(this.value)" />
+              <ul class="outline-list" id="outline-list"></ul>
+            </div>
+
+            <div id="pane-saved" style="display: none;">
+              <ul class="outline-list" id="saved-list"></ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ==================== TAB 2: LAMAN VISUAL PER TOPIK ==================== -->
+    <section id="view-visual" class="view-section">
+      <div class="catalog-hero">
+        <div>
+          <h1>Pilih Topik Panduan Visual</h1>
+          <p>Halaman visual lintas proses bisnis (bagan alur, matriks, dan rujukan naskah) yang ditambah secara manual per topik.</p>
+        </div>
+        <span class="meta-chip">Lintas Probis • Modular</span>
+      </div>
+
+      <div class="catalog-grid">
+        <div class="reg-card dashed-add">
+          <div style="font-size: 24px; margin-bottom: 6px;">＋</div>
+          <div style="font-weight: 700; color: var(--navy); font-size: 14px;">Belum ada topik</div>
+          <div style="font-size: 12.5px; color: var(--text-muted); margin-top: 4px;">Laman topik pertama akan muncul di sini.</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // ==================== AUTH ====================
+    if (sessionStorage.getItem('probis_unlocked') === '1') {
+      document.getElementById('lock-screen').classList.add('hidden');
+    }
+    function unlockPortal() {
+      const input = document.getElementById('passphrase').value.trim();
+      const err = document.getElementById('lock-error');
+      if (input === 'audit2026') {
+        err.style.display = 'none';
+        sessionStorage.setItem('probis_unlocked', '1');
+        document.getElementById('lock-screen').classList.add('hidden');
+      } else {
+        err.style.display = 'block';
+      }
+    }
+    function lockPortal() {
+      sessionStorage.removeItem('probis_unlocked');
+      document.getElementById('lock-screen').classList.remove('hidden');
+    }
+    document.getElementById('passphrase').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') unlockPortal();
+    });
+
+    // ==================== MODE SWITCH ====================
+    function switchMode(mode) {
+      ['sdsn', 'visual'].forEach(m => {
+        document.getElementById('view-' + m).classList.toggle('active', m === mode);
+        document.getElementById('tab-' + m).classList.toggle('active', m === mode);
+      });
+      const tab = document.getElementById('tab-' + mode);
+      tab.parentElement.scrollLeft += tab.getBoundingClientRect().left - tab.parentElement.getBoundingClientRect().left - 4; // di HP, geser ke tab aktif
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // ==================== CATALOG DATA ====================
+    // Kategori. Menambah atau mengganti kategori cukup di sini; urutannya dipakai untuk pengurutan.
+    const kategori = [
+      { key: 'peta-proses', label: 'Peta Proses Bisnis' },
+      { key: 'sop', label: 'SOP' },
+      { key: 'pmk-kmk', label: 'PMK / KMK' },
+      { key: 'perirjen', label: 'Perirjen' },
+      { key: 'se-nd', label: 'SE / Nota Dinas' },
+      { key: 'lainnya', label: 'Lainnya' }
+    ];
+    // Contoh: { id: 'sop-contoh-2026', level: 'sop', num: 'SOP-1/IJ/2026', year: 2026, title: '...', sub: '12 hal • ...', ready: true }
+    const catalogRows = [
+    ];
+    catalogRows.forEach(r => {
+      r.rank = kategori.findIndex(k => k.key === r.level);
+      r.catLabel = kategori[r.rank]?.label || r.level;
+    });
+
+    let activeCatalogLevel = 'all';
+    let currentDocId = null;
+    let currentRawHtml = '';
+
+    function updateCategoryCounts() {
+      const jumlah = k => catalogRows.filter(r => k === 'all' || r.level === k).length;
+      document.getElementById('catalog-chips').innerHTML = [{ key: 'all', label: 'Semua' }, ...kategori].map(k =>
+        `<button class="filter-chip ${k.key === activeCatalogLevel ? 'active' : ''}" onclick="filterLevel(this, '${k.key}')">${k.label} (${jumlah(k.key)})</button>`).join('');
+      document.getElementById('ready-summary').textContent = `${catalogRows.filter(r => r.ready).length} / ${catalogRows.length} Naskah Siap Baca`;
+    }
+
+    function filterLevel(btn, level) {
+      document.querySelectorAll('#view-sdsn .filter-chip').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+      activeCatalogLevel = level;
+      renderCatalogTable();
+    }
+
+    function renderCatalogTable() {
+      const q = (document.getElementById('catalog-search-input')?.value || '').toLowerCase().trim();
+      const sortBy = document.getElementById('catalog-sort-select')?.value || 'hierarchy';
+      let rows = catalogRows.filter(r => {
+        const matchLevel = activeCatalogLevel === 'all' || r.level === activeCatalogLevel;
+        const matchText = !q || `${r.catLabel} ${r.num} ${r.title} ${r.sub}`.toLowerCase().includes(q);
+        return matchLevel && matchText;
+      });
+
+      rows.sort((a, b) => {
+        if (sortBy === 'year-desc') return b.year - a.year || a.rank - b.rank;
+        if (sortBy === 'year-asc') return a.year - b.year || a.rank - b.rank;
+        return a.rank - b.rank || (b.ready - a.ready) || b.year - a.year;
+      });
+
+      const tbody = document.getElementById('catalog-tbody');
+      if (!rows.length) {
+        tbody.innerHTML = `<tr><td colspan="6" style="text-align:center; padding:28px; color:var(--text-muted);">${catalogRows.length ? 'Tidak ada naskah yang cocok.' : 'Belum ada naskah. Taruh PDF probis di folder Probis, lalu minta diproses.'}</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = rows.map(catalogRowHtml).join('');
+    }
+
+    function catalogRowHtml(r, i) {
+      return `
+        <tr class="${r.ready ? 'clickable' : 'pending-row'}" ${r.ready ? `onclick="openRegulation('${r.id}')"` : ''}>
+          <td style="color: var(--text-muted); font-weight: 600;">${i + 1}</td>
+          <td><span class="tag-level">${r.catLabel}</span></td>
+          <td class="col-num">${r.num}</td>
+          <td class="col-title">
+            ${r.title}
+            <span class="col-sub">${r.sub}</span>
+          </td>
+          <td>${r.ready ? (r.revoked ? '<span class="tag-revoked">✕ Dicabut</span>' : r.isSdsn ? '<span class="tag-sdsn">✓ Tersedia (Perubahan)</span>' : '<span class="tag-ready">✓ Tersedia</span>') : '<span class="tag-level">Belum Dikonversi</span>'}</td>
+          <td style="text-align: right;">
+            ${r.ready
+              ? `<button class="btn-goto" onclick="event.stopPropagation(); openRegulation('${r.id}')">Buka →</button>`
+              : `<button class="btn-goto" disabled>Antre</button>`}
+          </td>
+        </tr>
+      `;
+    }
+
+    // ==================== LIGHTWEIGHT MARKDOWN -> HTML PARSER ====================
+    function escapeHtml(s) {
+      return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function inlineFormat(s) {
+      s = s.replace(/\\\*/g, '\u2217\u200b');
+      s = escapeHtml(s);
+      s = s.replace(/&lt;br\s*\/?&gt;/gi, '<br />');
+      s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+      s = s.replace(/\*(.+?)\*/g, '<em>$1</em>');
+      s = s.replace(/\u2217\u200b/g, '*');
+      return s;
+    }
+
+    function parseFrontmatter(md) {
+      const m = md.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+      if (!m) return { meta: {}, body: md };
+      const meta = {};
+      m[1].split('\n').forEach(line => {
+        const idx = line.indexOf(':');
+        if (idx > 0) {
+          const k = line.slice(0, idx).trim();
+          const v = line.slice(idx + 1).trim().replace(/^"(.*)"$/, '$1');
+          meta[k] = v;
+        }
+      });
+      return { meta, body: m[2] };
+    }
+
+    function parseMarkdownToHtml(md, docId) {
+      const lines = md.split('\n');
+      let html = [];
+      let outline = [];
+      let i = 0;
+      let headingCounter = 0;
+      const savedMap = getBookmarks(docId);
+
+      while (i < lines.length) {
+        const line = lines[i];
+        const trimmed = line.trim();
+
+        if (!trimmed) { i++; continue; }
+
+        // Mermaid fenced block
+        if (trimmed.startsWith('```mermaid')) {
+          let code = [];
+          i++;
+          while (i < lines.length && !lines[i].trim().startsWith('```')) {
+            code.push(lines[i]);
+            i++;
+          }
+          i++; // skip closing ```
+          html.push(`<div class="mermaid">${escapeHtml(code.join('\n'))}</div>`);
+          continue;
+        }
+
+        // Horizontal rule
+        if (trimmed === '---') {
+          html.push('<hr />');
+          i++;
+          continue;
+        }
+
+        // Gambar lokal: ![keterangan](assets/images/...)
+        const im = trimmed.match(/^!\[([^\]]*)\]\((assets\/images\/[\w\-\/.]+)\)$/);
+        if (im) {
+          html.push(`<figure class="doc-figure"><a href="${im[2]}" target="_blank" rel="noopener"><img src="${im[2]}" alt="${escapeHtml(im[1]).replace(/"/g, '&quot;')}" loading="lazy" /></a><figcaption>${escapeHtml(im[1])} • klik untuk memperbesar</figcaption></figure>`);
+          i++;
+          continue;
+        }
+
+        // Blockquote
+        if (trimmed.startsWith('> ')) {
+          html.push(`<blockquote>${inlineFormat(trimmed.slice(2))}</blockquote>`);
+          i++;
+          continue;
+        }
+
+        // Headings (##, ###, ####)
+        const hm = trimmed.match(/^(#{2,4})\s+(.+)$/);
+        if (hm) {
+          const level = hm[1].length;
+          const text = hm[2].trim();
+          headingCounter++;
+          const hid = `sec-${headingCounter}`;
+          if (level === 2 || level === 3) {
+            outline.push({ id: hid, level, text });
+          }
+          if (level === 3) {
+            const isStarred = !!savedMap[hid];
+            const safeLabel = text.replace(/'/g, "\\'").replace(/"/g, '&quot;');
+            html.push(`<h3 id="${hid}"><span>${inlineFormat(text)}</span><button class="btn-star ${isStarred ? 'starred' : ''}" onclick="toggleBookmark(this, '${hid}', '${safeLabel}')" title="Bookmark">${isStarred ? '★' : '☆'}</button></h3>`);
+          } else {
+            html.push(`<h${level} id="${hid}">${inlineFormat(text)}</h${level}>`);
+          }
+          i++;
+          continue;
+        }
+
+        // Markdown Table
+        if (trimmed.startsWith('|') && i + 1 < lines.length && lines[i + 1].trim().startsWith('|') && lines[i + 1].includes('---')) {
+          const headerCells = trimmed.slice(1, -1).split('|').map(c => c.trim());
+          i += 2; // skip header & separator
+          let bodyRows = [];
+          while (i < lines.length && lines[i].trim().startsWith('|')) {
+            const cells = lines[i].trim().slice(1, -1).split('|').map(c => c.trim());
+            bodyRows.push(cells);
+            i++;
+          }
+          let thtml = '<div class="table-scroll"><table><thead><tr>' +
+            headerCells.map(c => `<th>${inlineFormat(c)}</th>`).join('') +
+            '</tr></thead><tbody>' +
+            bodyRows.map(row => '<tr>' + row.map(c => `<td>${inlineFormat(c)}</td>`).join('') + '</tr>').join('') +
+            '</tbody></table></div>';
+          html.push(thtml);
+          continue;
+        }
+
+        // Bullet list (- item)
+        if (trimmed.startsWith('- ')) {
+          let items = [];
+          while (i < lines.length && lines[i].trim().startsWith('- ')) {
+            items.push(lines[i].trim().slice(2));
+            i++;
+          }
+          html.push('<ul>' + items.map(it => `<li>${inlineFormat(it)}</li>`).join('') + '</ul>');
+          continue;
+        }
+
+        // Legal hanging-indent patterns: (1), 1., a., 1), a)
+        let lm;
+        if ((lm = trimmed.match(/^(\(\d+\))\s+([\s\S]+)$/))) {
+          html.push(`<p class="legal-ayat"><span class="lnum">${escapeHtml(lm[1])}</span>${inlineFormat(lm[2])}</p>`);
+          i++; continue;
+        }
+        if ((lm = trimmed.match(/^(\d+\.)\s+([\s\S]+)$/))) {
+          html.push(`<p class="legal-angka"><span class="lnum">${escapeHtml(lm[1])}</span>${inlineFormat(lm[2])}</p>`);
+          i++; continue;
+        }
+        if ((lm = trimmed.match(/^([a-z]\.)\s+([\s\S]+)$/))) {
+          html.push(`<p class="legal-huruf"><span class="lnum">${escapeHtml(lm[1])}</span>${inlineFormat(lm[2])}</p>`);
+          i++; continue;
+        }
+        if ((lm = trimmed.match(/^(\d{1,2}\)|[a-z]\))\s+([\s\S]+)$/))) {
+          html.push(`<p class="legal-sub"><span class="lnum">${escapeHtml(lm[1])}</span>${inlineFormat(lm[2])}</p>`);
+          i++; continue;
+        }
+        if (trimmed.startsWith('^')) {
+          html.push(`<p class="doc-sub-center">${inlineFormat(trimmed.slice(1).trim())}</p>`);
+          i++; continue;
+        }
+        if (trimmed.startsWith('**') && trimmed.endsWith('**') && trimmed.length < 240 && trimmed === trimmed.toUpperCase()) {
+          html.push(`<p class="doc-caps-head">${inlineFormat(trimmed)}</p>`);
+          i++; continue;
+        }
+
+        // Normal paragraph
+        html.push(`<p>${inlineFormat(trimmed)}</p>`);
+        i++;
+      }
+
+      return { html: html.join('\n'), outline };
+    }
+
+    // ==================== OPEN REGULATION (LAZY LOAD VIA .JS — WORKS ON GITHUB PAGES & FILE://) ====================
+    function loadRegScript(id, folder = 'probis') {
+      return new Promise((resolve, reject) => {
+        window.__REG_CACHE__ = window.__REG_CACHE__ || {};
+        if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
+        const s = document.createElement('script');
+        s.src = `data/${folder}/${id}.js?v=20261214-1`;
+        s.onload = () => {
+          if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
+          else reject(new Error('Data kosong'));
+        };
+        s.onerror = () => reject(new Error(`Tidak dapat memuat ${s.src}`));
+        document.head.appendChild(s);
+      });
+    }
+
+    async function openRegulation(id) {
+      const row = catalogRows.find(r => r.id === id);
+      if (!row || !row.ready) return;
+      currentDocId = id;
+
+      document.getElementById('sdsn-catalog-screen').style.display = 'none';
+      document.getElementById('sdsn-reader-screen').style.display = 'block';
+      document.getElementById('doc-category').textContent = row.catLabel;
+      document.getElementById('doc-title').textContent = `${row.num} — ${row.title}`;
+      document.getElementById('doc-meta').innerHTML = `<span class="meta-chip">${row.catLabel}</span><span class="meta-chip">Tahun ${row.year}</span>`;
+      document.getElementById('reader-body').innerHTML = '<div class="loading-state">⏳ Memuat naskah lengkap...</div>';
+      document.getElementById('outline-list').innerHTML = '';
+      document.getElementById('in-doc-search').value = '';
+      document.getElementById('in-doc-stats').textContent = '';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      try {
+        const mdText = await loadRegScript(id);
+        const { meta, body } = parseFrontmatter(mdText);
+
+        let chips = [];
+        if (meta.status) chips.push(/^dicabut/i.test(meta.status) ? `<span class="meta-chip revoked">✕ ${escapeHtml(meta.status)}</span>` : `<span class="meta-chip amended">✓ ${escapeHtml(meta.status)}</span>`);
+        if (meta.halaman) chips.push(`<span class="meta-chip">${escapeHtml(meta.halaman)} halaman</span>`);
+        if (meta.catatan) chips.push(`<span class="meta-chip">${escapeHtml(meta.catatan)}</span>`);
+        document.getElementById('doc-meta').innerHTML = chips.join('');
+
+        const parsed = parseMarkdownToHtml(body, id);
+        currentRawHtml = parsed.html;
+        document.getElementById('reader-body').innerHTML = parsed.html;
+
+        const outlineEl = document.getElementById('outline-list');
+        if (parsed.outline.length) {
+          outlineEl.innerHTML = parsed.outline.map(o =>
+            `<li><a href="#${o.id}" class="lv-h${o.level}">${escapeHtml(o.text)}</a></li>`
+          ).join('');
+        } else {
+          outlineEl.innerHTML = '<li class="saved-empty">Dokumen ringkas (tanpa judul bagian).</li>';
+        }
+        renderBookmarks();
+
+        if (window.mermaid && document.querySelectorAll('.mermaid').length > 0) {
+          mermaid.initialize({ startOnLoad: false, deterministicIds: true, theme: 'default' });
+          await mermaid.run({ querySelector: '#reader-body .mermaid' });
+        }
+      } catch (err) {
+        document.getElementById('reader-body').innerHTML = `
+          <div class="loading-state" style="color: var(--red-text);">
+            <strong>Gagal memuat naskah (${escapeHtml(err.message)}).</strong><br/>
+            <span style="font-size:13px; color:var(--text-muted);">Cek apakah file data/probis/ untuk naskah ini ada.</span>
+          </div>`;
+      }
+    }
+
+    function backToCatalog(mode = 'sdsn') {
+      switchMode(mode);
+      document.getElementById('sdsn-reader-screen').style.display = 'none';
+      document.getElementById('sdsn-catalog-screen').style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // ==================== IN-DOC SEARCH ====================
+    function highlightInDoc(q) {
+      const term = q.trim();
+      const body = document.getElementById('reader-body');
+      const stats = document.getElementById('in-doc-stats');
+      if (!currentRawHtml) return;
+      if (term.length < 3) {
+        body.innerHTML = currentRawHtml;
+        stats.textContent = '';
+        return;
+      }
+      const esc = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const rx = new RegExp(`(>[^<]*?)(${esc})`, 'gi');
+      let count = 0;
+      const highlighted = currentRawHtml.replace(rx, (m, pre, hit) => {
+        count++;
+        return `${pre}<mark class="hl">${hit}</mark>`;
+      });
+      body.innerHTML = highlighted;
+      stats.textContent = count > 0 ? `${count} kecocokan ditemukan` : 'Tidak ditemukan';
+      const firstHit = body.querySelector('mark.hl');
+      if (firstHit) firstHit.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    // ==================== OUTLINE & BOOKMARKS (PERSISTENT PER NASKAH) ====================
+    function getBookmarks(docId) {
+      try {
+        return JSON.parse(localStorage.getItem('probis_bm_' + docId) || '{}');
+      } catch { return {}; }
+    }
+    function saveBookmarks(docId, map) {
+      localStorage.setItem('probis_bm_' + docId, JSON.stringify(map));
+    }
+    function renderBookmarks() {
+      if (!currentDocId) return;
+      const map = getBookmarks(currentDocId);
+      const entries = Object.entries(map);
+      document.getElementById('saved-count').textContent = entries.length;
+      const list = document.getElementById('saved-list');
+      if (!entries.length) {
+        list.innerHTML = '<li class="saved-empty">Belum ada bookmark. Klik ☆ di kanan judul bagian.</li>';
+        return;
+      }
+      list.innerHTML = entries.map(([hid, label]) => `<li><a href="#${hid}">★ ${escapeHtml(label)}</a></li>`).join('');
+    }
+    function toggleBookmark(btn, hid, label) {
+      if (!currentDocId) return;
+      const map = getBookmarks(currentDocId);
+      if (map[hid]) {
+        delete map[hid];
+        btn.classList.remove('starred');
+        btn.textContent = '☆';
+      } else {
+        map[hid] = label;
+        btn.classList.add('starred');
+        btn.textContent = '★';
+      }
+      saveBookmarks(currentDocId, map);
+      renderBookmarks();
+    }
+    function switchBookmarkTab(tab) {
+      document.getElementById('btab-outline').classList.toggle('active', tab === 'outline');
+      document.getElementById('btab-saved').classList.toggle('active', tab === 'saved');
+      document.getElementById('pane-outline').style.display = tab === 'outline' ? 'block' : 'none';
+      document.getElementById('pane-saved').style.display = tab === 'saved' ? 'block' : 'none';
+    }
+    function filterOutline(q) {
+      const term = q.toLowerCase();
+      document.querySelectorAll('#outline-list li').forEach(li => {
+        li.style.display = li.innerText.toLowerCase().includes(term) ? 'block' : 'none';
+      });
+    }
+
+    // ==================== FONT SIZE SWITCHER (4 PILIHAN) ====================
+    function setFontSize(level) {
+      const body = document.getElementById('reader-body');
+      body.classList.remove('fs-1', 'fs-2', 'fs-3', 'fs-4');
+      body.classList.add('fs-' + level);
+      for (let k = 1; k <= 4; k++) {
+        const b = document.getElementById('fs-btn-' + k);
+        if (b) b.classList.toggle('active', k === level);
+      }
+      try { localStorage.setItem('reader_font_level', String(level)); } catch {}
+    }
+    const savedFont = parseInt(localStorage.getItem('reader_font_level') || '2', 10);
+    setFontSize(savedFont >= 1 && savedFont <= 4 ? savedFont : 2);
+
+    updateCategoryCounts();
+    renderCatalogTable();
+  </script>
+  <script src="assets/tombol-home.js"></script>
+</body>
+</html>

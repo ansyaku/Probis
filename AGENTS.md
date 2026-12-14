@@ -1,0 +1,93 @@
+# Aturan Pengelolaan Repo `Probis`
+
+Ini **satu-satunya** file aturan untuk repo ini: pengelolaan file, GitHub, dan konversi dokumen proses bisnis. Berlaku untuk pemilik maupun asisten AI (Claude, Gemini, Codex). Kalau ada aturan baru, tulis di sini, jangan buat file aturan lain. Cara kerja dan perintah siap pakai ada di iCloud `Probis/AGENTS.md`.
+
+Kerangkanya sama dengan repo `ansyaku/peraturan`, tetapi isinya terpisah. Jangan mencampur naskah kedua repo.
+
+---
+
+## A. Aturan File & GitHub
+
+1. **Repo ini privat** (`ansyaku/Probis`, folder `/Users/ansyaku/Documents/GITHUB/Probis`). Jangan diubah jadi publik, dan jangan mengaktifkan GitHub Pages.
+2. **Jangan** menyalin atau push isinya, maupun data pribadi, ke repo publik mana pun.
+3. **PDF dan Word tidak pernah di-commit.** PDF asli disimpan di folder `PDF/` repo ini, hanya di laptop. Cadangannya di iCloud `Probis/PDF`. PDF baru ditaruh di kedua tempat.
+4. **Pengaman otomatis:** `.gitignore` mengabaikan PDF/Word, dan `.githooks/pre-commit` mengingatkan di setiap commit serta membatalkannya kalau ada PDF/Word. Jangan dilewati dengan `git add -f` atau `--no-verify`.
+5. **Setelah clone baru**, aktifkan pengingatnya sekali: `git config core.hooksPath .githooks`.
+6. **Nama PDF:** `<Jenis> Nomor <nomor> Tahun <tahun> - <Judul>.pdf`. Garis miring pada nomor diganti tanda hubung. Dokumen tanpa nomor: `<Jenis> - <Judul> (<tanggal/edisi>).pdf`. Cek dulu apakah isinya sudah ada dengan nama lain.
+
+| Lokasi | Isi | Masuk GitHub? |
+|---|---|---|
+| `index.html` dan laman topik `*.html` | Web, dibuka langsung di laptop | Ya |
+| `content/probis/` | Naskah `.md`, sumber utama | Ya |
+| `data/probis/` | Data web `.js` dari naskah `.md` | Ya |
+| `content/topik/` | Sumber `.md` laman topik | Ya |
+| `assets/images/` | Gambar bagan | Ya |
+| `PDF/` | Naskah asli | **Tidak** |
+
+---
+
+## B. Konversi Naskah
+
+Web statis ini punya dua tab: **Naskah Probis** (katalog, layar baca, daftar isi, dan bookmark) dan **Laman Visual per Topik** (bagan lintas naskah). Layar kunci hanya tampilan, bukan enkripsi; kerahasiaan bergantung pada repo privat.
+
+### Format sumber: Markdown (`.md`)
+
+- 1 file `.md` per naskah dengan **YAML frontmatter**: `id`, `kategori`, `nomor`, `tahun`, `judul`, `status`, `catatan`, `sumber_pdf`, `halaman`. Beberapa PDF dalam satu naskah dipisah `; ` di `sumber_pdf`. Dokumen tanpa nomor: `nomor` diisi sebutan singkatnya.
+- `kategori` sementara: `peta-proses`, `sop`, `pmk-kmk`, `perirjen`, `se-nd`, `lainnya`. Daftarnya ada di `kategori` pada `index.html` dan boleh diganti setelah dokumennya masuk.
+- Baris katalog ditambahkan di `catalogRows` pada `index.html`. `level` diisi kunci kategori; label dan urutannya otomatis.
+- Heading yang konsisten (`##` lalu `###`) membentuk daftar isi di panel kanan.
+- Bagan disimpan sebagai `assets/images/<id>-bagan-<hal>.png` dan dipanggil dengan `![keterangan](assets/images/...)` pada baris tersendiri.
+- Tanda bintang catatan kaki ditulis `\*)`, `\*\*)`, dst. Naskah yang sudah dicabut diberi `status: "Dicabut"`, `catatan` penggantinya, dan `revoked: true` di katalog.
+
+---
+
+### 1. Penanganan Tabel
+- **Aturan:** Apabila terdapat tabel di dalam dokumen sumber (baik di batang tubuh maupun di lampiran), tabel tersebut **harus diubah menjadi tabel asli** (bukan gambar/screenshot dan bukan teks polos tanpa struktur).
+- **Praktik yang diterapkan:**
+  - Pada sumber Markdown (`.md`): gunakan **Markdown table** (atau tabel HTML bersih bila ada penggabungan sel `rowspan`/`colspan` yang kompleks).
+  - Jika diekspor ke LaTeX: gunakan paket tabel standar yang rapi seperti `booktabs`, `longtable`, `tabularx` / `array`, serta `multirow` / `multicol`.
+  - Pertahankan struktur kolom, baris, serta isi teks secara akurat sesuai dokumen asli.
+  - Lampiran hasil scan juga dikonversi. Hindari tabel palsu dari tata letak Word tanpa garis.
+
+---
+
+### 2. Penanganan Bagan / Diagram / Infografis
+- **Aturan:** Untuk setiap bagan, diagram alur, matriks visual, atau infografis, **lakukan pertimbangan terlebih dahulu** apakah lebih tepat:
+  1. **Dibuat ulang sebagai diagram berbasis kode** (**Mermaid** pada Markdown/Web, atau **TikZ** jika untuk LaTeX), atau
+  2. **Di-capture / diekstrak sebagai gambar** (PNG/SVG/PDF crop resolusi tinggi).
+- **Kriteria Pertimbangan:**
+  - **Gunakan Mermaid / TikZ** apabila:
+    - Bagan bersifat struktural dan relatif sederhana hingga menengah (misalnya diagram alur/flowchart, bagan organisasi, matriks 9-box, alur tahapan proses, atau relasi kotak-panah).
+    - Teks di dalam bagan perlu dapat dicari (*searchable*), mudah diedit ulang, dan tajam di segala skala (*vector*).
+  - **Gunakan Capture / Ekstrak Gambar** apabila:
+    - Bagan berupa infografis padat, ilustrasi kompleks, ikonografi khusus, atau tata letak grafis yang berisiko kehilangan akurasi/proporsi jika digambar ulang.
+    - Dokumen sumber berupa halaman scan/gambar berkualitas memadai yang jauh lebih efektif dan presisi jika di-crop rapi dan disimpan di folder gambar (misalnya `assets/images/`).
+  - Untuk setiap bagan yang ditemui saat konversi, catat keputusan yang dipilih (Mermaid/TikZ vs Capture) beserta alasannya secara singkat bila perlu.
+
+---
+
+### 3. Standar Tipografi & Pemformatan Naskah (Pelajaran dari QA)
+Aturan wajib untuk setiap konversi PDF ke Markdown (`.md`) dan publikasi web:
+
+1. **Awal Naskah Peraturan:** Langsung mulai dari judul resmi peraturan (`UNDANG-UNDANG...`, `PERATURAN PEMERINTAH...`, `PERATURAN MENTERI...`, `PERATURAN BADAN...`, `PERATURAN INSPEKTUR JENDERAL...`, `KEPUTUSAN MENTERI...`). Buang elemen sebelum judul seperti `SALINAN`, logo, kop lembaga di atas judul, atau header `BERITA NEGARA`. *(Khusus Nota Dinas tetap memakai kop ringkas.)* Baris judul rata tengah, masing-masing di baris sendiri: jenis peraturan → `NOMOR …` → `TENTANG` → judul → `DENGAN RAHMAT TUHAN YANG MAHA ESA` → pejabat penetap.
+2. **Reflow Paragraf Utuh:** Jangan memutus baris per blok PDF; sambungkan kalimat dan butir lanjutan lintas baris/halaman menjadi paragraf utuh.
+3. **Konsiderans & Diktum (`Menimbang:`, `Mengingat:`, `Menetapkan:`):**
+   - Selalu tampilkan **`**Menimbang:**`**, **`**Mengingat:**`**, dan **`**Menetapkan:**`** di baris sendiri, lalu mulai daftar huruf (`a.`, `b.`) atau angka (`1.`, `2.`) / judul penetapan di baris baru berikutnya.
+4. **Daftar Hukum (*Hanging-Indent* tanpa Bullet Ganda):**
+   - Tulis butir hukum secara polos di Markdown (`(1)`, `1.`, `a.`, `1)`, `a)`) — **jangan** pakai `- a.` (agar tidak muncul bullet ganda `• a.`).
+   - Regex sub-butir di parser web hanya mencocokkan angka **1–2 digit** (`1)`–`99)`) agar nomor Berita Negara/Lembaran Negara 3–4 digit (seperti `1063)`) tidak salah terformat sebagai sub-butir.
+5. **Header, Alamat & Tanda Tangan:**
+   - Hanya judul tebal **ALL-CAPS** yang dirata-tengah; teks tanda tangan normal-case (`**Ditandatangani secara elektronik**`, nama pejabat) tetap **rata kiri**.
+   - Untuk **Nota Dinas**: kop alamat dirata-tengah (awalan `^`), judul langsung nomor ND (mis. `## ND-179/PP.7/2026`), dan metadata (`Yth.`, `Dari`, `Sifat`, `Hal`, `Tanggal`) disajikan dalam tabel rapi.
+6. **Pembersihan Watermark & Footer:**
+   - Hapus otomatis nomor halaman (`- 2 -`), URL JDIH (`www.peraturan.go.id`, `jdih.menpan.go.id`, `jdih.kemenkeu.go.id`), nomor Berita Negara running header (`2022, No.1144`), dan seluruh baris footer tanda tangan elektronik **BSrE / QR Code**.
+7. **Menyimpan Hasil Konversi:**
+   - Simpan sumber asli di `content/probis/<id>.md` dan generate modul data *lazy-load* `data/probis/<id>.js` berisi `window.__REG_CACHE__["<id>"] = "<isi .md>"` (agar bisa dibuka offline lewat `file://`).
+   - Naikkan versi *cache-buster* (`?v=...`) di `index.html` setiap kali memperbarui konten `.js`.
+   - Pakai `alat/pasang.py` di iCloud `Probis`; skrip itu mengerjakan ketiganya sekaligus. Cadangan konversi tanpa agy: `scripts/pdf_to_md.py`.
+
+---
+
+## Catatan Tertunda
+
+Belum ada.

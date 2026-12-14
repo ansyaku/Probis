@@ -1,0 +1,16 @@
+#!/bin/sh
+# Mengingatkan di setiap commit, dan menolak commit yang memuat PDF/Word.
+echo "PENGINGAT: PDF dan Word tidak perlu masuk GitHub. Simpan di folder PDF/ saja."
+list=$(git -c core.quotePath=false diff --cached --name-only --diff-filter=ACMRT | while IFS= read -r f; do
+  case $(printf '%s' "$f" | tr 'A-Z' 'a-z') in
+    (pdf/*|*.pdf|*.doc|*.docx) printf '  - %s\n' "$f"; continue ;;
+  esac
+  # PDF yang ekstensinya diganti tetap ketahuan dari isinya
+  if [ "$(git cat-file blob ":$f" 2>/dev/null | head -c 5 | LC_ALL=C tr -d '\000')" = "%PDF-" ]; then printf '  - %s\n' "$f"; fi
+done)
+if [ -n "$list" ]; then
+  echo "COMMIT DIBATALKAN. File ini tidak boleh masuk GitHub:"
+  printf '%s\n' "$list"
+  echo "Keluarkan dengan: git restore --staged \"<nama file>\""
+  exit 1
+fi
