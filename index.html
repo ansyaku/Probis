@@ -1132,6 +1132,12 @@
       { id: 'kep-30-ij-2020', level: 'perirjen', num: 'KEP-30/IJ/2020', year: 2020, title: 'Panduan Pengawasan Intern atas Pengadaan Barang dan Jasa Pemerintah dalam Rangka Percepatan Penanganan COVID-19', sub: '19 hal', ready: true },
       { id: 'kep-34-ij-2020', level: 'perirjen', num: 'KEP-34/IJ/2020', year: 2020, title: 'Pedoman Penanganan Benturan Kepentingan di Lingkungan Inspektorat Jenderal Kementerian Keuangan', sub: '15 hal', ready: true },
       { id: 'kep-53-ij-2018', level: 'perirjen', num: 'KEP-53/IJ/2018', year: 2018, title: 'Pembagian Tugas Pengawasan terhadap Pelaksanaan Anggaran Bagian Anggaran Bendahara Umum Negara', sub: '3 hal', ready: true },
+      { id: 'kep-175-ij-2018', level: 'perirjen', num: 'KEP-175/IJ/2018', year: 2018, title: 'Kode Temuan dan Rekomendasi Hasil Pengawasan Inspektorat Jenderal', sub: '18 hal', ready: true },
+      { id: 'kep-176-ij-2018', level: 'perirjen', num: 'KEP-176/IJ/2018', year: 2018, title: 'Pedoman Analisis Hasil Pengawasan di Lingkungan Inspektorat Jenderal', sub: '14 hal • 3 BAB', ready: true },
+      { id: 'kep-275-ij-2017', level: 'perirjen', num: 'KEP-275/IJ/2017', year: 2017, title: 'Petunjuk Teknis Perencanaan Tahunan Pengawasan Intern di Lingkungan Kementerian Keuangan', sub: '31 hal', ready: true },
+      { id: 'kep-201-ij-2021', level: 'perirjen', num: 'KEP-201/IJ/2021', year: 2021, title: 'Panduan Penerapan Data Analytics dalam Kegiatan Pengawasan Inspektorat Jenderal', sub: '35 hal', ready: true },
+      { id: 'se-1-mk9-2019', level: 'se-nd', num: 'SE-1/MK.9/2019', year: 2019, title: 'Pedoman Review atas Pelaksanaan Gerakan Efisiensi di Lingkungan Kementerian Keuangan', sub: '20 hal', ready: true },
+      { id: 'per-5-ij-2021', level: 'perirjen', num: 'PER-5/IJ/2021', year: 2021, title: 'Panduan Penerapan Pengawasan Intern di Luar Lokasi Klien Pengawasan atau Pengawasan Intern Jarak Jauh di Lingkungan Kementerian Keuangan', sub: '20 hal • 8 BAB • 18 Pasal', ready: true },
     ];
     catalogRows.forEach(r => {
       r.rank = kategori.findIndex(k => k.key === r.level);
@@ -1386,7 +1392,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261215-20`;
+        s.src = `data/${folder}/${id}.js?v=20261215-27`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
