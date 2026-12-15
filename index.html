@@ -1140,13 +1140,18 @@
       { id: 'se-1-mk9-2019', level: 'se-nd', num: 'SE-1/MK.9/2019', year: 2019, title: 'Pedoman Review atas Pelaksanaan Gerakan Efisiensi di Lingkungan Kementerian Keuangan', sub: '20 hal', ready: true },
       { id: 'per-5-ij-2021', level: 'perirjen', num: 'PER-5/IJ/2021', year: 2021, title: 'Panduan Penerapan Pengawasan Intern di Luar Lokasi Klien Pengawasan atau Pengawasan Intern Jarak Jauh di Lingkungan Kementerian Keuangan', sub: '20 hal • 8 BAB • 18 Pasal', ready: true },
       { id: 'per-3-ij-2013', level: 'perirjen', num: 'PER-03/IJ/2013', year: 2013, title: 'Pedoman Konsultasi Revisi Anggaran', sub: '37 hal • 4 BAB • 2 Pasal', ready: true },
-      { id: 'per-5-ij-2015', level: 'perirjen', num: 'PER-05/IJ/2015', year: 2015, title: 'Pedoman Pelaksanaan Survei Persepsi Klien Inspektorat Jenderal', sub: '9 hal • 4 Pasal', ready: true },
+      { id: 'per-5-ij-2015', level: 'perirjen', num: 'PER-05/IJ/2015', year: 2015, title: 'Pedoman Pelaksanaan Survei Persepsi Klien Inspektorat Jenderal', sub: '9 hal • 4 Pasal', ready: true, revoked: true },
       { id: 'per-6-ij-2015', level: 'perirjen', num: 'PER-06/IJ/2015', year: 2015, title: 'Pedoman Asistensi Pemantauan Efektivitas Implementasi dan Kecukupan Rancangan', sub: '33 hal • 3 Pasal', ready: true },
       { id: 'per-10-ij-2015', level: 'perirjen', num: 'PER-10/IJ/2015', year: 2015, title: 'Pedoman Penugasan Konsultansi Inspektorat Jenderal', sub: '14 hal • 4 Pasal', ready: true },
       { id: 'per-1-ij-2016', level: 'perirjen', num: 'PER-01/IJ/2016', year: 2016, title: 'Pedoman Pemeriksaan Usulan Penetapan Sanksi Pencantuman dalam Daftar Hitam Inspektorat Jenderal', sub: '21 hal • 3 BAB • 4 Pasal', ready: true },
       { id: 'kep-93-ij-2026', level: 'perirjen', num: 'KEP-93/IJ/2026', year: 2026, title: 'Pedoman Pemeriksaan dan Pengelolaan Forensik Digital di Lingkungan Inspektorat Jenderal Kementerian Keuangan', sub: '43 hal', ready: true },
       { id: 'pp-60-2008', level: 'uu-pp', num: 'PP 60/2008', year: 2008, title: 'Sistem Pengendalian Intern Pemerintah', sub: '128 hal • 4 BAB • 61 Pasal', ready: true },
       { id: 'uu-30-2014', level: 'uu-pp', num: 'UU 30/2014', year: 2014, title: 'Administrasi Pemerintahan', sub: '99 hal • 14 BAB • 89 Pasal', ready: true },
+      { id: 'per-10-ij-2016', level: 'perirjen', num: 'PER-10/IJ/2016', year: 2016, title: 'Pedoman Pelaksanaan Survei Persepsi Pemangku Kepentingan Inspektorat Jenderal', sub: '9 hal • 6 Pasal', ready: true },
+      { id: 'per-6-ij-2016', level: 'perirjen', num: 'PER-6/IJ/2016', year: 2016, title: 'Pedoman Pemantauan Penerapan Disiplin dan Kode Etik pada Inspektorat Jenderal', sub: '12 hal • 5 BAB • 23 Pasal', ready: true },
+      { id: 'per-8-ij-2015', level: 'perirjen', num: 'PER-08/IJ/2015', year: 2015, title: 'Pedoman Audit Kinerja Inspektorat Jenderal', sub: '62 hal • 6 BAB • 5 Pasal', ready: true },
+      { id: 'kep-146-ij-2013', level: 'perirjen', num: 'KEP-146/IJ/2013', year: 2013, title: 'Tata Cara Pelaksanaan Reviu Keputusan Keberatan dan Format Bentuk Penyampaian Hasil Reviu', sub: '43 hal', ready: true },
+      { id: 'per-2-ij-2017', level: 'perirjen', num: 'PER-2/IJ/2017', year: 2017, title: 'Pedoman Evaluasi Unit Kepatuhan Internal terkait Pengendalian Intern di Lingkungan Kementerian Keuangan', sub: '59 hal • 12 Pasal', ready: true },
     ];
     catalogRows.forEach(r => {
       r.rank = kategori.findIndex(k => k.key === r.level);
@@ -1401,7 +1406,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261215-35`;
+        s.src = `data/${folder}/${id}.js?v=20261215-41`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
