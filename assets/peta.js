@@ -188,9 +188,11 @@
   // ---------- pilih & sorot ----------
   const naskahId = n => {
     if (typeof catalogRows === 'undefined' || !n.nomor) return null;
-    const m = n.nomor.match(/^(PMK|KMK)\D*?(\d+)(?:\/[A-Z.0-9]+)?\/(\d{4})/i);
-    if (!m) return null;
-    const id = `${m[1].toLowerCase()}-${m[2]}-${m[3]}`;
+    let id = null, m;
+    if ((m = n.nomor.match(/^(PMK|KMK)\D*?(\d+)(?:\/[A-Z.0-9]+)?\/(\d{4})/i))) id = `${m[1].toLowerCase()}-${m[2]}-${m[3]}`;
+    else if ((m = n.nomor.match(/^(PER|KEP)-0*([\d.]+)\/IJ(?:\.\d+)?\/(\d{4})/i))) id = `${m[1].toLowerCase()}-${m[2].replace('.', '-')}-ij-${m[3]}`;
+    else if ((m = n.nomor.match(/^SE-0*(\d+)\/MK\.(\d+)\/(\d{4})/i))) id = `se-${m[1]}-mk${m[2]}-${m[3]}`;
+    if (!id) return null;
     return catalogRows.some(r => r.id === id && r.ready) ? id : null;
   };
   function leluhur(n, set = new Set()) { n.induk.forEach(e => { if (!set.has(e.s)) { set.add(e.s); leluhur(byId.get(e.s), set); } }); return set; }

@@ -1107,7 +1107,7 @@
       { key: 'peta-proses', label: 'Peta Proses Bisnis' },
       { key: 'sop', label: 'SOP' },
       { key: 'pmk-kmk', label: 'PMK / KMK' },
-      { key: 'perirjen', label: 'Perirjen' },
+      { key: 'perirjen', label: 'Perirjen / Kepirjen' },
       { key: 'se-nd', label: 'SE / Nota Dinas' },
       { key: 'lainnya', label: 'Lainnya' }
     ];
@@ -1118,6 +1118,11 @@
       { id: 'pmk-222-2021', level: 'pmk-kmk', num: 'PMK 222/PMK.01/2021', year: 2021, title: 'Manajemen Risiko Pengelolaan Keuangan Negara', sub: '21 hal • 4 BAB • 18 Pasal', ready: true },
       { id: 'kmk-105-2022', level: 'pmk-kmk', num: 'KMK 105/KMK.01/2022', year: 2022, title: 'Petunjuk Pelaksanaan Manajemen Risiko Pengelolaan Keuangan Negara', sub: '128 hal • Kriteria kemungkinan dan dampak, matriks risiko, IRU, format piagam dan laporan', ready: true },
       { id: 'kmk-269-2021', level: 'pmk-kmk', num: 'KMK 269/KMK.01/2021', year: 2021, title: 'Tata Kelola Data di Lingkungan Kementerian Keuangan', sub: '21 hal • Walidata, Produsen Data, forum Data, dan pemanfaatan Data', ready: true },
+      { id: 'pmk-109-2021', level: 'pmk-kmk', num: 'PMK 109/PMK.09/2021', year: 2021, title: 'Tata Kelola Pengawasan Intern di Lingkungan Kementerian Keuangan', sub: '34 hal • 14 BAB • 53 Pasal', ready: true },
+      { id: 'per-6-ij-2020', level: 'perirjen', num: 'PER-6/IJ/2020', year: 2020, title: 'Pedoman Pemantauan Tindak Lanjut Rekomendasi Hasil Pengawasan Inspektorat Jenderal', sub: '17 hal • 6 BAB • 29 Pasal', ready: true },
+      { id: 'per-6-ij-2021', level: 'perirjen', num: 'PER-6/IJ/2021', year: 2021, title: 'Pedoman Komunikasi Hasil Pengawasan Intern Inspektorat Jenderal Kementerian Keuangan', sub: '32 hal • 5 BAB • 26 Pasal', ready: true },
+      { id: 'per-1-ij-2021', level: 'perirjen', num: 'PER-1/IJ/2021', year: 2021, title: 'Pedoman Audit Manajemen Risiko di Lingkungan Kementerian Keuangan', sub: '23 hal • 8 BAB • 38 Pasal', ready: true },
+      { id: 'per-1-ij-2022', level: 'perirjen', num: 'PER-1/IJ/2022', year: 2022, title: 'Pedoman Pemeriksaan Mendadak dalam Kerangka Pengawasan Intern', sub: '13 hal • 9 BAB • 20 Pasal', ready: true },
     ];
     catalogRows.forEach(r => {
       r.rank = kategori.findIndex(k => k.key === r.level);
@@ -1372,7 +1377,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261215-6`;
+        s.src = `data/${folder}/${id}.js?v=20261215-11`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -1532,8 +1537,8 @@
     updateCategoryCounts();
     renderCatalogTable();
   </script>
-  <script src="data/peta-peraturan.js?v=20261215-9"></script>
-  <script src="assets/peta.js?v=20261215-9"></script>
+  <script src="data/peta-peraturan.js?p=20261215-10"></script>
+  <script src="assets/peta.js?p=20261215-10"></script>
   <script src="assets/tombol-home.js"></script>
 </body>
 </html>
