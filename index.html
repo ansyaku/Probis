@@ -1123,6 +1123,15 @@
       { id: 'per-6-ij-2021', level: 'perirjen', num: 'PER-6/IJ/2021', year: 2021, title: 'Pedoman Komunikasi Hasil Pengawasan Intern Inspektorat Jenderal Kementerian Keuangan', sub: '32 hal • 5 BAB • 26 Pasal', ready: true },
       { id: 'per-1-ij-2021', level: 'perirjen', num: 'PER-1/IJ/2021', year: 2021, title: 'Pedoman Audit Manajemen Risiko di Lingkungan Kementerian Keuangan', sub: '23 hal • 8 BAB • 38 Pasal', ready: true },
       { id: 'per-1-ij-2022', level: 'perirjen', num: 'PER-1/IJ/2022', year: 2022, title: 'Pedoman Pemeriksaan Mendadak dalam Kerangka Pengawasan Intern', sub: '13 hal • 9 BAB • 20 Pasal', ready: true },
+      { id: 'per-8-ij-2022', level: 'perirjen', num: 'PER-8/IJ/2022', year: 2022, title: 'Pedoman Pengawasan Pengarusutamaan Gender di Lingkungan Kementerian Keuangan', sub: '22 hal • 4 BAB • 10 Pasal', ready: true },
+      { id: 'per-1-ij-2018', level: 'perirjen', num: 'PER-1/IJ/2018', year: 2018, title: 'Pedoman Penilaian Tingkat Kepatuhan Penerapan Kode Etik dan Disiplin Inspektorat Jenderal Kementerian Keuangan', sub: '20 hal • 5 BAB • 9 Pasal', ready: true },
+      { id: 'per-5-ij-2019', level: 'perirjen', num: 'PER-5/IJ/2019', year: 2019, title: 'Pedoman Pembinaan Unit Kepatuhan Internal di Lingkungan Kementerian Keuangan', sub: '17 hal • 4 BAB • 25 Pasal', ready: true },
+      { id: 'per-5-ij-2017', level: 'perirjen', num: 'PER-5/IJ/2017', year: 2017, title: 'Tata Laksana Audit Teknologi Informasi dan Komunikasi Terintegrasi Kementerian Keuangan', sub: '11 hal • 5 BAB • 15 Pasal', ready: true },
+      { id: 'kep-152-ij-2021', level: 'perirjen', num: 'KEP-152/IJ/2021', year: 2021, title: 'Pedoman Penilaian Integritas di Lingkungan Kementerian Keuangan', sub: '7 hal', ready: true },
+      { id: 'kep-29-ij-2020', level: 'perirjen', num: 'KEP-29/IJ/2020', year: 2020, title: 'Pedoman Pengawasan Inspektorat Jenderal atas Revisi Anggaran dan Penggunaan Anggaran pada BA BUN Pengelolaan Belanja Lainnya (BA 999.08)', sub: '18 hal', ready: true },
+      { id: 'kep-30-ij-2020', level: 'perirjen', num: 'KEP-30/IJ/2020', year: 2020, title: 'Panduan Pengawasan Intern atas Pengadaan Barang dan Jasa Pemerintah dalam Rangka Percepatan Penanganan COVID-19', sub: '19 hal', ready: true },
+      { id: 'kep-34-ij-2020', level: 'perirjen', num: 'KEP-34/IJ/2020', year: 2020, title: 'Pedoman Penanganan Benturan Kepentingan di Lingkungan Inspektorat Jenderal Kementerian Keuangan', sub: '15 hal', ready: true },
+      { id: 'kep-53-ij-2018', level: 'perirjen', num: 'KEP-53/IJ/2018', year: 2018, title: 'Pembagian Tugas Pengawasan terhadap Pelaksanaan Anggaran Bagian Anggaran Bendahara Umum Negara', sub: '3 hal', ready: true },
     ];
     catalogRows.forEach(r => {
       r.rank = kategori.findIndex(k => k.key === r.level);
@@ -1377,7 +1386,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261215-11`;
+        s.src = `data/${folder}/${id}.js?v=20261215-20`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
