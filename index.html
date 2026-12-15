@@ -1104,6 +1104,7 @@
     // ==================== CATALOG DATA ====================
     // Kategori. Menambah atau mengganti kategori cukup di sini; urutannya dipakai untuk pengurutan.
     const kategori = [
+      { key: 'uu-pp', label: 'UU / PP' },
       { key: 'peta-proses', label: 'Peta Proses Bisnis' },
       { key: 'sop', label: 'SOP' },
       { key: 'pmk-kmk', label: 'PMK / KMK' },
@@ -1138,6 +1139,11 @@
       { id: 'kep-201-ij-2021', level: 'perirjen', num: 'KEP-201/IJ/2021', year: 2021, title: 'Panduan Penerapan Data Analytics dalam Kegiatan Pengawasan Inspektorat Jenderal', sub: '35 hal', ready: true },
       { id: 'se-1-mk9-2019', level: 'se-nd', num: 'SE-1/MK.9/2019', year: 2019, title: 'Pedoman Review atas Pelaksanaan Gerakan Efisiensi di Lingkungan Kementerian Keuangan', sub: '20 hal', ready: true },
       { id: 'per-5-ij-2021', level: 'perirjen', num: 'PER-5/IJ/2021', year: 2021, title: 'Panduan Penerapan Pengawasan Intern di Luar Lokasi Klien Pengawasan atau Pengawasan Intern Jarak Jauh di Lingkungan Kementerian Keuangan', sub: '20 hal • 8 BAB • 18 Pasal', ready: true },
+      { id: 'per-3-ij-2013', level: 'perirjen', num: 'PER-03/IJ/2013', year: 2013, title: 'Pedoman Konsultasi Revisi Anggaran', sub: '37 hal • 4 BAB • 2 Pasal', ready: true },
+      { id: 'per-5-ij-2015', level: 'perirjen', num: 'PER-05/IJ/2015', year: 2015, title: 'Pedoman Pelaksanaan Survei Persepsi Klien Inspektorat Jenderal', sub: '9 hal • 4 Pasal', ready: true },
+      { id: 'per-6-ij-2015', level: 'perirjen', num: 'PER-06/IJ/2015', year: 2015, title: 'Pedoman Asistensi Pemantauan Efektivitas Implementasi dan Kecukupan Rancangan', sub: '33 hal • 3 Pasal', ready: true },
+      { id: 'per-10-ij-2015', level: 'perirjen', num: 'PER-10/IJ/2015', year: 2015, title: 'Pedoman Penugasan Konsultansi Inspektorat Jenderal', sub: '14 hal • 4 Pasal', ready: true },
+      { id: 'per-1-ij-2016', level: 'perirjen', num: 'PER-01/IJ/2016', year: 2016, title: 'Pedoman Pemeriksaan Usulan Penetapan Sanksi Pencantuman dalam Daftar Hitam Inspektorat Jenderal', sub: '21 hal • 3 BAB • 4 Pasal', ready: true },
     ];
     catalogRows.forEach(r => {
       r.rank = kategori.findIndex(k => k.key === r.level);
@@ -1392,7 +1398,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261215-27`;
+        s.src = `data/${folder}/${id}.js?v=20261215-32`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -1553,7 +1559,7 @@
     renderCatalogTable();
   </script>
   <script src="data/peta-peraturan.js?p=20261215-10"></script>
-  <script src="assets/peta.js?p=20261215-10"></script>
+  <script src="assets/peta.js?p=20261215-11"></script>
   <script src="assets/tombol-home.js"></script>
 </body>
 </html>
