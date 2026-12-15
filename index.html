@@ -1144,6 +1144,9 @@
       { id: 'per-6-ij-2015', level: 'perirjen', num: 'PER-06/IJ/2015', year: 2015, title: 'Pedoman Asistensi Pemantauan Efektivitas Implementasi dan Kecukupan Rancangan', sub: '33 hal • 3 Pasal', ready: true },
       { id: 'per-10-ij-2015', level: 'perirjen', num: 'PER-10/IJ/2015', year: 2015, title: 'Pedoman Penugasan Konsultansi Inspektorat Jenderal', sub: '14 hal • 4 Pasal', ready: true },
       { id: 'per-1-ij-2016', level: 'perirjen', num: 'PER-01/IJ/2016', year: 2016, title: 'Pedoman Pemeriksaan Usulan Penetapan Sanksi Pencantuman dalam Daftar Hitam Inspektorat Jenderal', sub: '21 hal • 3 BAB • 4 Pasal', ready: true },
+      { id: 'kep-93-ij-2026', level: 'perirjen', num: 'KEP-93/IJ/2026', year: 2026, title: 'Pedoman Pemeriksaan dan Pengelolaan Forensik Digital di Lingkungan Inspektorat Jenderal Kementerian Keuangan', sub: '43 hal', ready: true },
+      { id: 'pp-60-2008', level: 'uu-pp', num: 'PP 60/2008', year: 2008, title: 'Sistem Pengendalian Intern Pemerintah', sub: '128 hal • 4 BAB • 61 Pasal', ready: true },
+      { id: 'uu-30-2014', level: 'uu-pp', num: 'UU 30/2014', year: 2014, title: 'Administrasi Pemerintahan', sub: '99 hal • 14 BAB • 89 Pasal', ready: true },
     ];
     catalogRows.forEach(r => {
       r.rank = kategori.findIndex(k => k.key === r.level);
@@ -1398,7 +1401,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261215-32`;
+        s.src = `data/${folder}/${id}.js?v=20261215-35`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
