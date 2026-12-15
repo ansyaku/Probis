@@ -1155,6 +1155,9 @@
       { id: 'kep-148-1-ij-2017', level: 'perirjen', num: 'KEP-148.1/IJ/2017', year: 2017, title: 'Petunjuk Pelaksanaan Program Pengembangan dan Penjaminan Kualitas di Lingkungan Inspektorat Jenderal', sub: '63 hal', ready: true },
       { id: 'per-10-ij-2014', level: 'perirjen', num: 'PER-10/IJ/2014', year: 2014, title: 'Pedoman Teknik Audit Berbantuan Komputer', sub: '78 hal • 8 BAB • 3 Pasal', ready: true },
       { id: 'per-14-ij-2022', level: 'perirjen', num: 'PER-14/IJ/2022', year: 2022, title: 'Pedoman Penilaian Tingkat Kematangan Penerapan Manajemen Risiko di Lingkungan Kementerian Keuangan', sub: '86 hal • 4 BAB • 20 Pasal', ready: true },
+      { id: 'per-11-ij-2022', level: 'perirjen', num: 'PER-11/IJ/2022', year: 2022, title: 'Pedoman Pemanfaatan Aplikasi Sistem Manajemen Pengawasan Intern Berbasis TeamMate Plus di Lingkungan Inspektorat Jenderal', sub: '209 hal • 9 BAB • 52 Pasal • belum lengkap (hal 199–209)', ready: true },
+      { id: 'kep-131-ij-2021', level: 'perirjen', num: 'KEP-131/IJ/2021', year: 2021, title: 'Panduan Reviu Tata Kelola Data Kementerian Keuangan', sub: '191 hal • belum dikonversi', ready: false },
+      { id: 'per-9-ij-2014', level: 'perirjen', num: 'PER-09/IJ/2014', year: 2014, title: 'Pedoman Reviu Tata Kelola Teknologi Informasi dan Komunikasi di Lingkungan Kementerian Keuangan dengan Pendekatan Control Objectives', sub: '540 hal • belum dikonversi', ready: false },
     ];
     catalogRows.forEach(r => {
       r.rank = kategori.findIndex(k => k.key === r.level);
@@ -1409,7 +1412,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261215-44`;
+        s.src = `data/${folder}/${id}.js?v=20261215-45`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
