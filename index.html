@@ -1152,6 +1152,8 @@
       { id: 'per-8-ij-2015', level: 'perirjen', num: 'PER-08/IJ/2015', year: 2015, title: 'Pedoman Audit Kinerja Inspektorat Jenderal', sub: '62 hal • 6 BAB • 5 Pasal', ready: true },
       { id: 'kep-146-ij-2013', level: 'perirjen', num: 'KEP-146/IJ/2013', year: 2013, title: 'Tata Cara Pelaksanaan Reviu Keputusan Keberatan dan Format Bentuk Penyampaian Hasil Reviu', sub: '43 hal', ready: true },
       { id: 'per-2-ij-2017', level: 'perirjen', num: 'PER-2/IJ/2017', year: 2017, title: 'Pedoman Evaluasi Unit Kepatuhan Internal terkait Pengendalian Intern di Lingkungan Kementerian Keuangan', sub: '59 hal • 12 Pasal', ready: true },
+      { id: 'kep-148-1-ij-2017', level: 'perirjen', num: 'KEP-148.1/IJ/2017', year: 2017, title: 'Petunjuk Pelaksanaan Program Pengembangan dan Penjaminan Kualitas di Lingkungan Inspektorat Jenderal', sub: '63 hal', ready: true },
+      { id: 'per-10-ij-2014', level: 'perirjen', num: 'PER-10/IJ/2014', year: 2014, title: 'Pedoman Teknik Audit Berbantuan Komputer', sub: '78 hal • 8 BAB • 3 Pasal', ready: true },
     ];
     catalogRows.forEach(r => {
       r.rank = kategori.findIndex(k => k.key === r.level);
@@ -1406,7 +1408,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261215-41`;
+        s.src = `data/${folder}/${id}.js?v=20261215-43`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
