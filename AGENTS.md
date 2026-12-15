@@ -91,5 +91,5 @@ Aturan wajib untuk setiap konversi PDF ke Markdown (`.md`) dan publikasi web:
 
 ## Catatan Tertunda
 
-- **PER-11/IJ/2022 (15 Des 2026):** teks lengkap. Tangkapan layar sudah dipasang untuk hal 25–36 (24 gambar, koordinat di `per11crop.py` folder kerja). Hal 37–209 juga penuh tangkapan layar tetapi tidak diberi penanda oleh agy/Codex, jadi belum dipasang. Naskah dan katalog sudah memberi tahu pembaca.
+- **PER-11/IJ/2022 (15 Des 2026):** teks lengkap. Tangkapan layar sudah dipasang untuk hal 25–36 (24 gambar, koordinat di `per11crop.py` folder kerja). Hal 37–209 juga penuh tangkapan layar tetapi tidak diberi penanda oleh agy/Codex, jadi belum dipasang. Naskah dan katalog sudah memberi tahu pembaca. Pemilik minta ditunda (\"lampirannya nanti aja\"); kerjakan hanya kalau diminta.
 - **PER-09/IJ/2014 (15 Des 2026):** sengaja hanya halaman 1–10 (keputusan pemilik). Tabel langkah kerja halaman 11–540 belum disalin; naskah dan katalog bertanda "belum lengkap".
