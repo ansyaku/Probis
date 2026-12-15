@@ -764,6 +764,110 @@
       .mode-tabs { order: 3; width: 100%; overflow-x: auto; }
       .mode-tab { flex: 1 0 auto; white-space: nowrap; }
     }
+
+    /* ==================== PETA PERATURAN ==================== */
+    .peta-hero { margin-bottom: 12px; padding-top: 18px; padding-bottom: 18px; }
+    .peta-hero h1 { font-size: 22px; }
+    .peta-hero p { margin-top: 4px; }
+    .peta-link.silang { opacity: .8; }
+    .silang-ket { font-size: 11px; color: var(--text-muted); font-style: italic; }
+    .peta-alat { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; }
+    .peta-cari-wrap { position: relative; flex: 1 1 320px; }
+    .peta-cari-wrap .catalog-search { width: 100%; }
+    #peta-hasil { position: absolute; z-index: 30; top: calc(100% + 4px); left: 0; right: 0; background: #fff; border: 1px solid var(--border); border-radius: 10px; box-shadow: var(--shadow-md); max-height: 360px; overflow: auto; padding: 4px; }
+    #peta-hasil button { display: flex; gap: 8px; align-items: baseline; width: 100%; text-align: left; border: 0; background: none; padding: 8px 10px; border-radius: 7px; font-size: 13px; color: var(--text); cursor: pointer; }
+    #peta-hasil button:hover { background: var(--surface-muted); }
+    #peta-hasil i { width: 9px; height: 9px; border-radius: 50%; background: var(--c); flex: none; align-self: center; }
+    #peta-hasil b { white-space: nowrap; }
+    #peta-hasil span { color: var(--text-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    #peta-hasil .kosong { padding: 10px; color: var(--text-muted); font-size: 13px; }
+    .peta-segmen, .peta-zoom { display: flex; background: #fff; border: 1px solid var(--border); border-radius: 9px; overflow: hidden; }
+    .peta-segmen button, .peta-zoom button { border: 0; background: none; padding: 8px 12px; font: 600 13px var(--font-sans); color: var(--text-muted); cursor: pointer; }
+    .peta-segmen button.aktif { background: var(--tosca); color: #fff; }
+    .peta-zoom button:hover, .peta-segmen button:not(.aktif):hover { background: var(--surface-muted); color: var(--tosca); }
+    .peta-zoom span { padding: 8px 4px; font: 600 12px var(--font-mono); color: var(--text-muted); min-width: 44px; text-align: center; align-self: center; }
+    .peta-zoom #peta-pas { border-left: 1px solid var(--border); }
+    .peta-toggle { font-size: 13px; color: var(--text-muted); display: flex; gap: 6px; align-items: center; cursor: pointer; }
+    .peta-legenda { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .peta-chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid color-mix(in srgb, var(--c) 35%, #fff); background: color-mix(in srgb, var(--c) 8%, #fff); color: color-mix(in srgb, var(--c) 80%, #000); border-radius: 999px; padding: 4px 10px; font: 600 12px var(--font-sans); cursor: pointer; }
+    .peta-chip i { width: 9px; height: 9px; border-radius: 50%; background: var(--c); }
+    .peta-chip:hover { background: color-mix(in srgb, var(--c) 18%, #fff); }
+    .peta-panggung { position: relative; }
+    #peta-viewport { position: relative; height: calc(100vh - 330px); min-height: 440px; overflow: hidden; background: #fbfdfd; border: 1px solid var(--border); border-radius: var(--radius); touch-action: none; cursor: grab; user-select: none;
+      background-image: radial-gradient(circle, #dbe9e7 1px, transparent 1px); background-size: 22px 22px; }
+    #peta-viewport.menggeser { cursor: grabbing; }
+    #peta-kanvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+    #peta-garis { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+    .peta-petunjuk { position: absolute; left: 12px; bottom: 10px; font-size: 11.5px; color: var(--text-muted); background: rgba(255,255,255,.85); padding: 4px 9px; border-radius: 6px; pointer-events: none; }
+    .peta-lajur { position: absolute; top: 0; border-radius: 16px; background: color-mix(in srgb, var(--c) 4.5%, transparent); border: 1px dashed color-mix(in srgb, var(--c) 22%, transparent); }
+    .peta-lajur-judul { position: absolute; top: 10px; left: 12px; right: 12px; font: 800 calc(12px * var(--inv, 1)) var(--font-sans); letter-spacing: .04em; text-transform: uppercase; color: var(--c); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .peta-frame { position: absolute; border: 1.5px dashed color-mix(in srgb, var(--c) 45%, #fff); border-radius: 14px; background: color-mix(in srgb, var(--c) 5%, #fff); }
+    .peta-frame span { position: absolute; top: -10px; left: 14px; background: #fff; padding: 0 8px; font: 700 11px var(--font-sans); color: var(--c); border-radius: 6px; }
+    .peta-node { position: absolute; width: 188px; height: 84px; text-align: left; display: flex; flex-direction: column; gap: 2px; padding: 7px 9px 7px 11px; border-radius: 10px; cursor: pointer;
+      background: color-mix(in srgb, var(--c) 9%, #fff); border: 1px solid color-mix(in srgb, var(--c) 30%, #fff); border-left: 4px solid var(--c); color: var(--text); font-family: var(--font-sans);
+      box-shadow: 0 1px 2px rgba(6,78,74,.06); transition: opacity .15s, box-shadow .15s, transform .15s; }
+    .peta-node:hover { box-shadow: 0 6px 18px rgba(6,78,74,.16); transform: translateY(-1px); z-index: 2; }
+    .peta-node.akar { background: var(--c); border-color: var(--c); color: #fff; }
+    .peta-node.akar .peta-jenis { background: rgba(255,255,255,.22); color: #fff; }
+    .peta-node.akar .peta-judul { color: rgba(255,255,255,.92); }
+    .peta-node.mandat { background: #fff; border-style: dashed; border-left-style: solid; }
+    .peta-node.mandat .peta-judul { -webkit-line-clamp: 4; font-style: italic; color: var(--text); }
+    .peta-node-atas { display: flex; gap: 4px; align-items: center; min-width: 0; }
+    .peta-jenis { font: 700 10px var(--font-sans); letter-spacing: .02em; padding: 1px 6px; border-radius: 5px; background: color-mix(in srgb, var(--c) 16%, #fff); color: color-mix(in srgb, var(--c) 85%, #000); white-space: nowrap; }
+    .peta-pasal { font: 600 10px var(--font-sans); color: var(--text-muted); background: #fff; border: 1px solid var(--border); padding: 0 5px; border-radius: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+    .peta-pasal.kecil { margin-left: 4px; }
+    .peta-plus { font: 700 10px var(--font-sans); color: #fff; background: #64748b; border-radius: 5px; padding: 0 5px; }
+    .peta-awas { font: 800 10px var(--font-sans); color: #fff; background: #d97706; border-radius: 50%; width: 15px; height: 15px; display: inline-grid; place-items: center; flex: none; }
+    .peta-nomor { font-size: 12.5px; font-weight: 700; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .peta-judul { font-size: 11.5px; line-height: 1.3; color: var(--text-muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .peta-node.akar .peta-judul { -webkit-line-clamp: 3; }
+    .peta-e { fill: none; stroke: color-mix(in srgb, var(--c) 55%, #b9cbc9); stroke-width: 1.6; transition: opacity .15s; }
+    .peta-e.tambahan { stroke-dasharray: 5 5; stroke-width: 1.3; opacity: 0; }
+    .semua-garis .peta-e.tambahan { opacity: .55; }
+    .ada-pilihan .peta-node:not(.terang) { opacity: .18; }
+    .ada-pilihan .peta-e { opacity: .08; }
+    .ada-pilihan .peta-e.tambahan:not(.terang) { opacity: 0; }
+    .ada-pilihan .peta-e.terang { opacity: 1; stroke: var(--c); stroke-width: 2.6; }
+    .peta-node.dipilih { box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--c), 0 10px 24px rgba(0,0,0,.18); z-index: 3; }
+    .mencari .peta-node:not(.cocok) { opacity: .25; }
+    .peta-node.cocok { box-shadow: 0 0 0 3px #facc15; }
+    #peta-info { position: absolute; top: 12px; right: 12px; width: 340px; max-height: calc(100% - 24px); overflow: auto; background: #fff; border: 1px solid var(--border); border-radius: 14px; box-shadow: var(--shadow-md); padding: 16px 16px 12px; display: none; z-index: 20; }
+    #peta-info.tampil { display: block; }
+    .peta-info-tutup { position: absolute; top: 8px; right: 8px; border: 0; background: var(--surface-muted); width: 28px; height: 28px; border-radius: 50%; cursor: pointer; color: var(--text-muted); }
+    .peta-info-jenis { font: 700 11px var(--font-sans); color: var(--c); text-transform: uppercase; letter-spacing: .05em; padding-right: 30px; }
+    #peta-info h3 { font-size: 17px; margin: 4px 30px 4px 0; color: var(--text); }
+    .peta-info-judul { font-size: 13.5px; line-height: 1.45; color: var(--text); margin-bottom: 8px; }
+    .peta-info-catatan { font-size: 12.5px; color: var(--text-muted); margin-bottom: 8px; }
+    .peta-info-awas { font-size: 12.5px; background: #fff7e6; color: #8a5300; border-radius: 8px; padding: 8px 10px; margin-bottom: 8px; }
+    .peta-buka { border: 0; background: var(--tosca); color: #fff; font: 600 13px var(--font-sans); padding: 8px 12px; border-radius: 8px; cursor: pointer; margin: 2px 0 8px; }
+    .peta-info-sub { font: 700 11.5px var(--font-sans); color: var(--text-muted); text-transform: uppercase; letter-spacing: .05em; margin: 10px 0 4px; }
+    #peta-info ul { list-style: none; display: flex; flex-direction: column; gap: 3px; }
+    #peta-info li { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; }
+    .peta-link { border: 0; background: none; text-align: left; font: 13px/1.4 var(--font-sans); color: var(--text); cursor: pointer; padding: 4px 6px 4px 9px; border-radius: 6px; border-left: 3px solid var(--c, var(--aksen)); }
+    .peta-link:hover { background: var(--surface-muted); }
+    #peta-daftar { display: none; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 8px 18px 18px; }
+    .mode-daftar #peta-daftar { display: block; }
+    .mode-daftar #peta-viewport, .mode-daftar .peta-zoom, .mode-daftar .peta-toggle { display: none; }
+    .mode-daftar #peta-info { position: fixed; top: auto; bottom: 16px; right: 16px; max-height: 60vh; }
+    .peta-daftar-uu { border-left: 4px solid var(--c); padding: 4px 0 4px 14px; margin-top: 16px; scroll-margin-top: 140px; }
+    .peta-daftar-uu h3 { font-size: 15px; color: var(--c); }
+    .peta-daftar-uu h3 span { color: var(--text); font-weight: 600; }
+    .peta-daftar-uu ul { list-style: none; margin-left: 4px; }
+    .peta-daftar-uu ul ul { margin-left: 18px; border-left: 1px dashed var(--border); padding-left: 8px; }
+    .peta-daftar-uu summary { display: flex; align-items: center; gap: 6px; cursor: pointer; list-style-position: outside; }
+    .peta-daftar-uu summary .jml { font: 700 11px var(--font-sans); color: var(--text-muted); background: var(--surface-muted); border-radius: 999px; padding: 1px 7px; }
+    .peta-daftar-uu .peta-link { border-left: 0; padding: 4px 4px; }
+    .peta-sumber { font-size: 12px; color: var(--text-muted); margin-top: 10px; }
+    @media (max-width: 700px) {
+      .peta-hero p { display: none; }
+      .peta-hero h1 { font-size: 19px; }
+      .peta-legenda { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+      .peta-chip { flex: none; }
+      #peta-viewport { height: 72vh; min-height: 380px; }
+      #peta-info { left: 8px; right: 8px; width: auto; top: auto; bottom: 8px; max-height: 58%; }
+      .peta-petunjuk { display: none; }
+      .peta-alat { gap: 8px; }
+    }
   </style>
 </head>
 <body>
@@ -801,6 +905,7 @@
       </div>
 
       <div class="mode-tabs" role="tablist">
+        <button class="mode-tab" id="tab-peta" onclick="switchMode('peta')">🧭 Peta Peraturan</button>
         <button class="mode-tab active" id="tab-sdsn" onclick="switchMode('sdsn')">📜 Naskah Probis</button>
         <button class="mode-tab" id="tab-visual" onclick="switchMode('visual')">🗺️ Laman Visual per Topik</button>
       </div>
@@ -812,6 +917,38 @@
   </header>
 
   <main class="container">
+
+    <!-- ==================== TAB PETA PERATURAN (assets/peta.js, data/peta-peraturan.js) ==================== -->
+    <section id="view-peta" class="view-section">
+      <div id="peta-root">
+        <div class="catalog-hero peta-hero">
+          <div>
+            <h1>Peta Peraturan Pengawasan Intern</h1>
+            <p>Dari undang-undang sampai pedoman Itjen. Satu warna untuk satu UU dan semua turunannya. Klik kotak untuk menyorot dasar hukum dan turunannya.</p>
+          </div>
+          <span class="tag-ready" id="peta-ringkas"></span>
+        </div>
+        <div class="peta-alat">
+          <div class="peta-cari-wrap">
+            <input type="search" id="peta-cari" class="catalog-search" placeholder="🔍 Cari nomor atau judul, misalnya PMK 109 atau audit..." autocomplete="off" />
+            <div id="peta-hasil" hidden></div>
+          </div>
+          <div class="peta-segmen"><button id="peta-btn-peta" class="aktif">🗺️ Peta</button><button id="peta-btn-daftar">☰ Daftar</button></div>
+          <div class="peta-zoom"><button id="peta-zoom-out" aria-label="Perkecil">−</button><span id="peta-zoom-nilai">100%</span><button id="peta-zoom-in" aria-label="Perbesar">+</button><button id="peta-pas">Lihat semua</button></div>
+          <label class="peta-toggle"><input type="checkbox" id="peta-semua" /> Garis lintas UU</label>
+        </div>
+        <div id="peta-legenda" class="peta-legenda"></div>
+        <div class="peta-panggung">
+          <div id="peta-viewport">
+            <div id="peta-kanvas"><svg id="peta-garis"></svg></div>
+            <div class="peta-petunjuk">Geser: seret atau gulir • Zoom: cubit, Ctrl + gulir, atau tombol</div>
+          </div>
+          <div id="peta-daftar"></div>
+          <aside id="peta-info"></aside>
+        </div>
+        <p class="peta-sumber">Disusun ulang dari <code>mapping.pdf</code> milik sendiri. Label pasal menunjukkan pasal pemberi mandat. Kotak bertanda <b>+1</b> punya dasar lain yang bisa dilihat dengan mengekliknya. Bukan sumber hukum, jadi cek naskahnya sebelum dipakai.</p>
+      </div>
+    </section>
 
     <!-- ==================== TAB 1: KATALOG & READER PROBIS ==================== -->
     <section id="view-sdsn" class="view-section active">
@@ -954,13 +1091,14 @@
 
     // ==================== MODE SWITCH ====================
     function switchMode(mode) {
-      ['sdsn', 'visual'].forEach(m => {
+      ['peta', 'sdsn', 'visual'].forEach(m => {
         document.getElementById('view-' + m).classList.toggle('active', m === mode);
         document.getElementById('tab-' + m).classList.toggle('active', m === mode);
       });
       const tab = document.getElementById('tab-' + mode);
       tab.parentElement.scrollLeft += tab.getBoundingClientRect().left - tab.parentElement.getBoundingClientRect().left - 4; // di HP, geser ke tab aktif
       window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (mode === 'peta' && window.petaDibuka) requestAnimationFrame(window.petaDibuka);
     }
 
     // ==================== CATALOG DATA ====================
@@ -1394,6 +1532,8 @@
     updateCategoryCounts();
     renderCatalogTable();
   </script>
+  <script src="data/peta-peraturan.js?v=20261215-9"></script>
+  <script src="assets/peta.js?v=20261215-9"></script>
   <script src="assets/tombol-home.js"></script>
 </body>
 </html>

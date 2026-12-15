@@ -28,7 +28,7 @@ Kerangkanya sama dengan repo `ansyaku/peraturan`, tetapi isinya terpisah. Jangan
 
 ## B. Konversi Naskah
 
-Web statis ini punya dua tab: **Naskah Probis** (katalog, layar baca, daftar isi, dan bookmark) dan **Laman Visual per Topik** (bagan lintas naskah). Warnanya **tosca**: utama `#0a6b66`, terang `#0c827b`, aksen `#17a398`, latar `#f2f9f8`; laman topik baru memakai warna yang sama. Layar kunci hanya tampilan, bukan enkripsi; kerahasiaan bergantung pada repo privat.
+Web statis ini punya tiga tab: **Peta Peraturan** (peta hubungan UU sampai pedoman Itjen; data di `data/peta-peraturan.js`, tampilan di `assets/peta.js`), **Naskah Probis** (katalog, layar baca, daftar isi, dan bookmark), dan **Laman Visual per Topik** (bagan lintas naskah). Di peta, satu UU memakai satu warna dan semua turunannya ikut warna itu. Menambah aturan cukup dengan menambah `nodes` dan `edges` (`s` = pemberi mandat, `t` = turunan, `utama: true` untuk satu garis induk utama), lalu menaikkan `?v=` skripnya di `index.html`. Warnanya **tosca**: utama `#0a6b66`, terang `#0c827b`, aksen `#17a398`, latar `#f2f9f8`; laman topik baru memakai warna yang sama. Layar kunci hanya tampilan, bukan enkripsi; kerahasiaan bergantung pada repo privat.
 
 ### Format sumber: Markdown (`.md`)
 
