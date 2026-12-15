@@ -92,3 +92,5 @@ Aturan wajib untuk setiap konversi PDF ke Markdown (`.md`) dan publikasi web:
 ## Catatan Tertunda
 
 Belum ada.
+- **PER-11/IJ/2022 (15 Des 2026):** belum lengkap. Halaman 199–209 belum disalin, dan 23 tangkapan layar masih berupa penanda `[GAMBAR halaman N: ...]`. Setelah dilengkapi, hapus kalimat "Belum lengkap" di akhir naskah, kembalikan `status` dan `catatan` di frontmatter, dan buang "belum lengkap" di `sub` katalog.
+- **KEP-131/IJ/2021 (191 hal) dan PER-09/IJ/2014 (cukup hal 1–10, keputusan pemilik):** belum dikonversi. Di katalog `ready: false`.
