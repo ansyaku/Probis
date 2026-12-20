@@ -747,7 +747,9 @@ Apabila Surat Pemberitahuan tidak disampaikan atau disampaikan tidak sesuai deng
 
 (1) Wajib Pajak {{2|dengan kemauan sendiri}} dapat membetulkan Surat Pemberitahuan {{2|yang telah disampaikan}} dengan menyampaikan pernyataan tertulis {{1|dengan syarat}} Direktur Jenderal Pajak belum melakukan tindakan pemeriksaan.
 
-(1a) {{3|Dalam hal pembetulan Surat Pemberitahuan sebagaimana dimaksud pada ayat (1) menyatakan rugi atau lebih bayar, pembetulan Surat Pemberitahuan harus disampaikan paling lama 2 (dua) tahun sebelum daluwarsa penetapan.}} {{6|(2)}} Dalam hal Wajib Pajak membetulkan sendiri Surat Pemberitahuan {{3|Tahunan}} yang mengakibatkan {{1|utang}} pajak menjadi lebih besar, kepadanya {{3|dikenai}} sanksi {{1|administrasi}} berupa bunga sebesar {{6|tarif bunga}} {{3|per bulan}} {{6|yang ditetapkan oleh Menteri Keuangan}} atas jumlah pajak yang kurang dibayar, dihitung {{1|sejak}} saat penyampaian Surat Pemberitahuan berakhir sampai dengan tanggal pembayaran, {{3|dan}} {{6|dikenakan paling lama 24 (dua puluh empat) bulan, serta}} {{3|bagian dari bulan dihitung penuh 1 (satu) bulan.}}
+(1a) {{3|Dalam hal pembetulan Surat Pemberitahuan sebagaimana dimaksud pada ayat (1) menyatakan rugi atau lebih bayar, pembetulan Surat Pemberitahuan harus disampaikan paling lama 2 (dua) tahun sebelum daluwarsa penetapan.}}
+
+(2) Dalam hal Wajib Pajak membetulkan sendiri Surat Pemberitahuan {{3|Tahunan}} yang mengakibatkan {{1|utang}} pajak menjadi lebih besar, kepadanya {{3|dikenai}} sanksi {{1|administrasi}} berupa bunga sebesar {{6|tarif bunga}} {{3|per bulan}} {{6|yang ditetapkan oleh Menteri Keuangan}} atas jumlah pajak yang kurang dibayar, dihitung {{1|sejak}} saat penyampaian Surat Pemberitahuan berakhir sampai dengan tanggal pembayaran, {{3|dan}} {{6|dikenakan paling lama 24 (dua puluh empat) bulan, serta}} {{3|bagian dari bulan dihitung penuh 1 (satu) bulan.}}
 
 (2a) {{3|Dalam hal Wajib Pajak membetulkan sendiri}} Surat Pemberitahuan {{3|Masa yang mengakibatkan utang pajak menjadi lebih besar, kepadanya dikenai sanksi administrasi berupa bunga sebesar}} {{6|tarif bunga}} {{3|per bulan}} {{6|yang ditetapkan oleh Menteri Keuangan}} {{3|atas jumlah pajak yang kurang dibayar, dihitung sejak jatuh tempo pembayaran sampai dengan tanggal pembayaran, dan}} {{6|dikenakan paling lama 24 (dua puluh empat) bulan, serta}} {{3|bagian dari bulan dihitung penuh 1 (satu) bulan.}}
 
@@ -755,7 +757,9 @@ Apabila Surat Pemberitahuan tidak disampaikan atau disampaikan tidak sesuai deng
 
 (3) {{3|Walaupun}} telah dilakukan tindakan pemeriksaan {{6|bukti permulaan,}} Wajib Pajak {{6|dengan kemauan sendiri dapat mengungkapkan dengan pernyataan tertulis mengenai ketidakbenaran perbuatannya, yaitu sebagai berikut:}}
 
-a. {{6|tidak menyampaikan Surat Pemberitahuan; atau b. menyampaikan Surat Pemberitahuan yang isinya tidak benar atau tidak lengkap, atau melampirkan keterangan yang isinya tidak benar}} sebagaimana dimaksud dalam Pasal 38 {{6|atau Pasal 39 ayat (1) huruf c dan huruf d sepanjang mulainya penyidikan belum diberitahukan kepada Penuntut Umum melalui penyidik pejabat Polisi Negara Republik Indonesia.}}
+a. {{6|tidak menyampaikan Surat Pemberitahuan; atau}}
+
+b. {{6|menyampaikan Surat Pemberitahuan yang isinya tidak benar atau tidak lengkap, atau melampirkan keterangan yang isinya tidak benar}} sebagaimana dimaksud dalam Pasal 38 {{6|atau Pasal 39 ayat (1) huruf c dan huruf d sepanjang mulainya penyidikan belum diberitahukan kepada Penuntut Umum melalui penyidik pejabat Polisi Negara Republik Indonesia.}}
 
 (3a) {{6|Pengungkapan}} ketidakbenaran perbuatan {{6|sebagaimana dimaksud pada ayat (3)}} disertai pelunasan kekurangan pembayaran jumlah pajak yang sebenarnya {{1|terutang}} beserta {{1|sanksi administrasi berupa}} denda sebesar {{6|100%}} {{3|(seratus persen) dari}} jumlah pajak yang kurang dibayar.
 
@@ -769,7 +773,7 @@ b. {{6|jatuh tempo pembayaran berakhir sampai dengan tanggal pembayaran, untuk p
 
 (5a) {{6|Tarif bunga per bulan yang ditetapkan oleh Menteri Keuangan sebagaimana}} {{1|dimaksud}} {{6|pada ayat (5) dihitung berdasarkan suku bunga acuan ditambah 10% (sepuluh persen) dan dibagi 12 (dua belas) yang berlaku pada tanggal dimulainya penghitungan sanksi.}}
 
-(6) {{3|Wajib Pajak dapat membetulkan Surat Pemberitahuan Tahunan yang telah disampaikan, dalam hal Wajib Pajak menerima surat ketetapan pajak, Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Putusan Banding, atau Putusan Peninjauan Kembali Tahun Pajak sebelumnya atau beberapa Tahun Pajak sebelumnya, yang menyatakan rugi fiskal yang berbeda dengan rugi fiskal yang telah dikompensasikan dalam Surat Pemberitahuan Tahunan yang akan dibetulkan tersebut, dalam}} {{2|jangka waktu}} {{3|3 (tiga) bulan setelah menerima surat ketetapan pajak, Surat Keputusan Keberatan, Surat Keputusan}} {{2|Pembetulan,}} {{3|Putusan Banding, atau Putusan Peninjauan Kembali}} {{2|dengan syarat Direktur Jenderal Pajak belum melakukan tindakan pemeriksaan.}} {{6|3. Ketentuan ayat (1) dan ayat (3) Pasal 13 diubah, di antara ayat (3a) dan ayat (4) Pasal 13 disisipkan 2 (dua) ayat, yakni ayat (3b) dan ayat (3c) sehingga Pasal 13 berbunyi sebagai berikut:}}
+(6) {{3|Wajib Pajak dapat membetulkan Surat Pemberitahuan Tahunan yang telah disampaikan, dalam hal Wajib Pajak menerima surat ketetapan pajak, Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Putusan Banding, atau Putusan Peninjauan Kembali Tahun Pajak sebelumnya atau beberapa Tahun Pajak sebelumnya, yang menyatakan rugi fiskal yang berbeda dengan rugi fiskal yang telah dikompensasikan dalam Surat Pemberitahuan Tahunan yang akan dibetulkan tersebut, dalam}} {{2|jangka waktu}} {{3|3 (tiga) bulan setelah menerima surat ketetapan pajak, Surat Keputusan Keberatan, Surat Keputusan}} {{2|Pembetulan,}} {{3|Putusan Banding, atau Putusan Peninjauan Kembali}} {{2|dengan syarat Direktur Jenderal Pajak belum melakukan tindakan pemeriksaan.}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
@@ -1027,7 +1031,7 @@ Setiap Wajib Pajak wajib membayar pajak yang terhutang berdasarkan ketentuan per
 
 :::
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 10); Diubah oleh UU 28/2007 (Pasal I angka 13); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 10); Diubah oleh UU 28/2007 (Pasal I angka 13); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 3)
 
 ### Pasal 13
 
@@ -1051,7 +1055,9 @@ f. {{6|Pengusaha Kena Pajak tidak melakukan penyerahan Barang Kena Pajak dan/ata
 
 (2b) {{6|Tarif bunga per bulan yang ditetapkan oleh Menteri Keuangan sebagaimana dimaksud pada ayat (2) dan ayat (2a) dihitung berdasarkan suku bunga acuan ditambah 15% (lima belas persen) dan dibagi 12 (dua belas) yang berlaku pada tanggal dimulainya penghitungan sanksi.}}
 
-(3) Jumlah pajak dalam Surat Ketetapan Pajak {{1|Kurang Bayar}} sebagaimana dimaksud {{1|pada}} ayat (1) huruf b, huruf c, dan huruf d ditambah dengan sanksi {{6|administratif}} {{3|berupa:}}
+(3) Jumlah pajak dalam Surat Ketetapan Pajak {{1|Kurang Bayar}} sebagaimana dimaksud {{1|pada}} ayat
+
+(1) huruf b, huruf c, dan huruf d ditambah dengan sanksi {{6|administratif}} {{3|berupa:}}
 
 a. {{6|bunga}} dari Pajak Penghasilan yang {{1|tidak atau}} kurang dibayar dalam {{6|1 (satu)}} Tahun Pajak;
 
@@ -1072,8 +1078,6 @@ d. {{6|kenaikan sebesar 75% (tujuh puluh lima persen) dari Pajak Penghasilan yan
 (5) {{6|Dihapus.}}
 
 (6) {{3|Tata cara penerbitan Surat Ketetapan Pajak Kurang Bayar sebagaimana dimaksud pada ayat}} {{6|(1)}} {{3|diatur dengan atau berdasarkan Peraturan Menteri Keuangan.}}
-
-4. {{6|Ketentuan ayat (1) Pasal 14 diubah sehingga berbunyi sebagai berikut:}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
@@ -1177,7 +1181,7 @@ c. 100%(seratus persen) dari Pajak Pertambahan Nilai Barang dan Jasa dan Pajak P
 
 :::
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 11); Diubah oleh UU 16/2000 (Pasal I angka 13); Diubah oleh UU 28/2007 (Pasal I angka 15); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 11); Diubah oleh UU 16/2000 (Pasal I angka 13); Diubah oleh UU 28/2007 (Pasal I angka 15); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 4)
 
 ### Pasal 14
 
@@ -1228,8 +1232,6 @@ b. {{6|Surat Tagihan Pajak atas sanksi administratif sebagaimana dimaksud dalam 
 c. {{3|Surat Tagihan Pajak}} {{6|atas sanksi administratif sebagaimana dimaksud dalam Pasal 27 ayat (5d) dapat diterbitkan paling lama dalam jangka waktu 5 (lima) tahun sejak tanggal Putusan Banding diucapkan oleh hakim Pengadilan Pajak dalam sidang terbuka untuk umum.}}
 
 (6) {{3|Tata cara penerbitan Surat Tagihan Pajak diatur dengan atau berdasarkan Peraturan Menteri Keuangan.}}
-
-5. {{6|Di antara Pasal 20 dan Pasal 21 disisipkan 1 (satu) pasal, yakni Pasal 20A sehingga berbunyi sebagai berikut:}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
@@ -1519,7 +1521,7 @@ d. {{3|tidak pernah dipidana karena melakukan tindak pidana di bidang perpajakan
 
 (5) {{2|Apabila berdasarkan hasil pemeriksaan sebagaimana dimaksud}} {{3|pada}} {{2|ayat (4), Direktur Jenderal Pajak menerbitkan Surat Ketetapan Pajak Kurang Bayar, jumlah kekurangan pajak ditambah dengan sanksi administrasi berupa kenaikan sebesar 100% (seratus persen) dari jumlah kekurangan pembayaran pajak.}}
 
-(6) {{3|Wajib Pajak sebagaimana dimaksud pada}} {{2|ayat}} {{3|(1) tidak dapat diberikan pengembalian pendahuluan kelebihan pembayaran pajak apabila:}}
+(6) {{3|Wajib Pajak sebagaimana dimaksud pada ayat (1) tidak dapat diberikan pengembalian pendahuluan kelebihan pembayaran pajak apabila:}}
 
 a. {{3|terhadap Wajib Pajak tersebut dilakukan tindakan penyidikan tindak pidana di bidang perpajakan;}}
 
@@ -1542,8 +1544,6 @@ d. {{3|terlambat menyampaikan Surat Pemberitahuan Tahunan.}}
 (4) Direktur Jenderal Pajak dapat melakukan pemeriksaan terhadap Wajib Pajak sebagaimana dimaksud dalam ayat (1), dan menerbitkan surat ketetapan pajak, setelah melakukan pengembalian pendahuluan kelebihan pajak.
 
 (5) Apabila berdasarkan hasil pemeriksaan sebagaimana dimaksud dalam ayat (4), Direktur Jenderal Pajak menerbitkan Surat Ketetapan Pajak Kurang Bayar, jumlah kekurangan pajak ditambah dengan sanksi administrasi berupa kenaikan sebesar 100% (seratus persen) dari jumlah kekurangan pembayaran pajak.
-
-18. Ayat (2) Pasal 18 dihapus, sehingga keseluruhan Pasal 18 berbunyi sebagai berikut:
 
 :::
 
@@ -1583,7 +1583,7 @@ d. {{3|Pengusaha Kena Pajak yang menyampaikan Surat Pemberitahuan Masa Pajak Per
 
 ## BAB IV — PENAGIHAN PAJAK
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 16); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 23)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 16); Diubah oleh UU 16/2000 (Pasal I angka 18); Diubah oleh UU 28/2007 (Pasal I angka 23)
 
 ### Pasal 18
 
@@ -1596,8 +1596,6 @@ d. {{3|Pengusaha Kena Pajak yang menyampaikan Surat Pemberitahuan Masa Pajak Per
 (1) Surat Tagihan Pajak, Surat Ketetapan Pajak Kurang Bayar, Surat Ketetapan Pajak Kurang Bayar Tambahan, dan Surat Keputusan Pembetulan, Surat Keputusan Keberatan, Putusan Banding, yang menyebabkan jumlah pajak yang harus dibayar bertambah, merupakan dasar penagihan pajak.
 
 (2) dihapus.
-
-19. Ketentuan Pasal 19 diubah, sehingga keseluruhan Pasal 19 berbunyi sebagai berikut :
 
 :::
 
@@ -1617,7 +1615,7 @@ Surat Tagihan Pajak, Surat Ketetapan Pajak, dan Surat Ketetapan Pajak Tambahan m
 
 :::
 
-:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 24)
+:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 19); Diubah oleh UU 28/2007 (Pasal I angka 24)
 
 ### Pasal 19
 
@@ -1635,8 +1633,6 @@ Surat Tagihan Pajak, Surat Ketetapan Pajak, dan Surat Ketetapan Pajak Tambahan m
 
 (3) Dalam hal Wajib Pajak diperbolehkan menunda penyampaian Surat Pemberitahuan dan ternyata penghitungan sementara pajak yang terutang sebagaimana dimaksud dalam Pasal 3 ayat (5) kurang dari jumlah pajak yang sebenarnya terutang, maka atas kekurangan pembayaran pajak tersebut, dikenakan bunga sebesar 2% (dua persen) sebulan yang dihitung dari saat berakhirnya kewajiban menyampaikan Surat Pemberitahuan sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf b sampai dengan tanggal dibayarnya kekurangan pembayaran tersebut, dan bagian dari bulan dihitung penuh 1 (satu) bulan.
 
-20. Ketentuan Pasal 20 diubah dan dijadikan ayat (2), dan ditambah 2 (dua) ayat yaitu ayat (1) dan ayat (3), sehingga keseluruhan Pasal 20 berbunyi sebagai berikut:
-
 :::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 16/2000
@@ -1651,7 +1647,7 @@ Surat Tagihan Pajak, Surat Ketetapan Pajak, dan Surat Ketetapan Pajak Tambahan m
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 17); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 25)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 17); Diubah oleh UU 16/2000 (Pasal I angka 20); Diubah oleh UU 28/2007 (Pasal I angka 25)
 
 ### Pasal 20
 
@@ -1689,8 +1685,6 @@ e. terjadi penyitaan atas barang Penanggung Pajak oleh pihak ketiga atau terdapa
 
 (3) Penagihan pajak dengan Surat Paksa dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
 
-21. Ketentuan Pasal 21 ayat (2), ayat (3), ayat (4), dan ayat (5) diubah, sehingga keseluruhan Pasal 21 berbunyi sebagai berikut:
-
 :::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 16/2000
@@ -1719,7 +1713,7 @@ c. Pembubaran Badan atau niat untuk membubarkannya, pernyataan pailit, begitu pu
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 5)
 
 ### {{6|Pasal 20A}}
 
@@ -1749,11 +1743,11 @@ b. {{6|identitas penanggung pajak atas klaim pajak.}}
 
 (8) {{6|Klaim pajak sebagaimana dimaksud pada ayat (7) merupakan dasar penagihan pajak yang dilaksanakan penagihan pajak dengan Surat Paksa sesuai dengan ketentuan peraturan perundang-undangan di bidang perpajakan yang berlaku mutatis mutandis dengan ketentuan penagihan pajak yang berlaku di negara mitra atau yurisdiksi mitra.}}
 
-(9) {{6|Hasil penagihan pajak atas klaim pajak dari negara mitra atau yurisdiksi mitra ditampung dalam rekening pemerintah lainnya sebelum dikirimkan ke negara mitra atau yurisdiksi mitra. 6. Ketentuan ayat (9) dan ayat (10) Pasal 25 diubah, dan penjelasan ayat (7) Pasal 25 diubah sebagaimana tercantum dalam penjelasan pasal demi pasal sehingga Pasal 25 berbunyi sebagai berikut:}}
+(9) {{6|Hasil penagihan pajak atas klaim pajak dari negara mitra atau yurisdiksi mitra ditampung dalam rekening pemerintah lainnya sebelum dikirimkan ke negara mitra atau yurisdiksi mitra.}}
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 18); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 26)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 18); Diubah oleh UU 16/2000 (Pasal I angka 21); Diubah oleh UU 28/2007 (Pasal I angka 26)
 
 ### Pasal 21
 
@@ -1797,8 +1791,6 @@ c. biaya perkara, yang semata-mata disebabkan pelelangan dan penyelesaian suatu 
 
 (5) Dalam hal Surat Paksa untuk membayar diberitahukan secara resmi, jangka waktu 2 (dua) tahun sebagaimana dimaksud pada ayat (4), dihitung sejak tanggal pemberitahuan Surat Paksa, atau dalam hal diberikan penundaan pembayaran jangka waktu 2 (dua) tahun tersebut ditambah dengan jangka waktu penundaan pembayaran.
 
-22. Ketentuan Pasal 22 diubah, sehingga keseluruhan Pasal 22 berbunyi sebagai berikut:
-
 :::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 16/2000
@@ -1837,7 +1829,7 @@ c. biaya perkara, yang semata-mata disebabkan pelelangan dan penyelesaian suatu 
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 19); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 27)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 19); Diubah oleh UU 16/2000 (Pasal I angka 22); Diubah oleh UU 28/2007 (Pasal I angka 27)
 
 ### Pasal 22
 
@@ -1865,8 +1857,6 @@ b. ada pengakuan utang pajak dari Wajib Pajak baik langsung maupun tidak langsun
 
 c. diterbitkan Surat Ketetapan Pajak Kurang Bayar sebagaimana dimaksud dalam Pasal 13 ayat (5) atau Surat Ketetapan Pajak Kurang Bayar Tambahan sebagaimana dimaksud dalam Pasal 15 ayat (4).
 
-23. Ketentuan Pasal 23 ayat (2) diubah, dan ayat (1) dan ayat (3) dihapus, sehingga keseluruhan Pasal 23 berbunyi sebagai berikut:
-
 :::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 16/2000
@@ -1891,7 +1881,7 @@ Hak untuk melakukan penagihan pajak termasuk bunga denda administrasi, kenaikan 
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 20); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 28)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 20); Diubah oleh UU 16/2000 (Pasal I angka 23); Diubah oleh UU 28/2007 (Pasal I angka 28)
 
 ### Pasal 23
 
@@ -1929,8 +1919,6 @@ hanya dapat diajukan kepada badan peradilan pajak.
 
 (3) dihapus.
 
-24. Ketentuan Pasal 24 diubah, sehingga keseluruhan Pasal 24 berbunyi sebagai berikut:
-
 :::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 16/2000
@@ -1951,7 +1939,7 @@ Jumlah pajak yang terhutang berdasarkan Surat Tagihan Pajak, Surat Ketetapan Paj
 
 :::
 
-:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 29)
+:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 24); Diubah oleh UU 28/2007 (Pasal I angka 29)
 
 ### Pasal 24
 
@@ -1960,8 +1948,6 @@ Tata cara penghapusan piutang pajak dan penetapan besarnya penghapusan diatur {{
 :::lama Lihat bunyi sebelum diubah oleh UU 28/2007
 
 Tata cara penghapusan piutang pajak dan penetapan besarnya penghapusan diatur dengan Keputusan Menteri Keuangan.
-
-25. Ketentuan Pasal 25 ayat (3), ayat (4), dan ayat (5) diubah, sehingga keseluruhan Pasal 25 berbunyi sebagai berikut:
 
 :::
 
@@ -1975,7 +1961,7 @@ Tata cara penghapusan piutang pajak dan penetapan besarnya penghapusan diatur ol
 
 ## BAB V — KEBERATAN DAN BANDING
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 21); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 30); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 21); Diubah oleh UU 16/2000 (Pasal I angka 25); Diubah oleh UU 28/2007 (Pasal I angka 30); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 6)
 
 ### Pasal 25
 
@@ -1995,7 +1981,9 @@ e. pemotongan atau pemungutan {{3|pajak}} oleh pihak ketiga berdasarkan ketentua
 
 (3) Keberatan harus diajukan dalam jangka waktu {{2|3 (tiga)}} bulan sejak tanggal {{3|dikirim}} surat {{3|ketetapan pajak atau sejak}} tanggal pemotongan atau pemungutan {{3|pajak}} sebagaimana dimaksud {{3|pada}} ayat (1) kecuali apabila Wajib Pajak dapat menunjukkan bahwa jangka waktu {{3|tersebut}} tidak dapat dipenuhi karena keadaan di luar kekuasaannya.
 
-(3a) {{3|Dalam hal Wajib Pajak mengajukan keberatan atas surat ketetapan pajak, Wajib Pajak wajib melunasi pajak yang masih harus dibayar paling sedikit sejumlah yang telah disetujui Wajib Pajak dalam pembahasan akhir hasil pemeriksaan, sebelum surat keberatan disampaikan.}} {{6|(4)}} {{1|Keberatan yang tidak memenuhi persyaratan sebagaimana dimaksud}} {{3|pada}} {{2|ayat (1),}} {{1|ayat (2), ayat (3),}} {{3|atau ayat (3a) bukan merupakan}} {{1|surat keberatan sehingga tidak dipertimbangkan.}}
+(3a) {{3|Dalam hal Wajib Pajak mengajukan keberatan atas surat ketetapan pajak, Wajib Pajak wajib melunasi pajak yang masih harus dibayar paling sedikit sejumlah yang telah disetujui Wajib Pajak dalam pembahasan akhir hasil pemeriksaan, sebelum surat keberatan disampaikan.}}
+
+(4) {{1|Keberatan yang tidak memenuhi persyaratan sebagaimana dimaksud}} {{3|pada}} {{2|ayat (1),}} {{1|ayat (2), ayat (3),}} {{3|atau ayat (3a) bukan merupakan}} {{1|surat keberatan sehingga tidak dipertimbangkan.}}
 
 (5) Tanda penerimaan surat keberatan yang diberikan oleh {{3|pegawai}} Direktorat Jenderal Pajak yang ditunjuk untuk {{3|menerima surat keberatan}} atau tanda pengiriman surat keberatan melalui pos {{3|dengan bukti pengiriman surat, atau melalui cara lain yang diatur dengan atau berdasarkan Peraturan Menteri Keuangan}} menjadi tanda bukti penerimaan surat keberatan.
 
@@ -2003,11 +1991,11 @@ e. pemotongan atau pemungutan {{3|pajak}} oleh pihak ketiga berdasarkan ketentua
 
 (7) {{3|Dalam hal Wajib Pajak mengajukan keberatan, jangka waktu pelunasan pajak sebagaimana dimaksud dalam Pasal 9 ayat (3) atau ayat (3a) atas jumlah pajak yang belum dibayar pada saat}} pengajuan keberatan, {{3|tertangguh sampai dengan 1 (satu) bulan sejak tanggal penerbitan Surat Keputusan Keberatan.}}
 
-(8) {{3|Jumlah pajak yang belum dibayar pada saat pengajuan permohonan keberatan sebagaimana dimaksud pada ayat (7)}} tidak {{3|termasuk sebagai utang}} pajak {{3|sebagaimana dimaksud dalam}} {{2|Pasal}} {{3|11}} {{2|ayat}} {{3|(1)}} {{2|dan ayat}} {{3|(1a).}}
+(8) {{3|Jumlah pajak yang belum dibayar pada saat pengajuan permohonan keberatan sebagaimana dimaksud pada ayat (7)}} tidak {{3|termasuk sebagai utang}} pajak {{3|sebagaimana dimaksud dalam Pasal 11 ayat (1)}} {{1|dan}} {{3|ayat (1a).}}
 
-(9) {{3|Dalam hal keberatan Wajib Pajak ditolak atau dikabulkan sebagian, Wajib Pajak dikenai sanksi}} {{6|administratif}} {{3|berupa denda sebesar}} {{6|30% (tiga}} {{3|puluh persen) dari jumlah pajak berdasarkan keputusan keberatan dikurangi dengan pajak yang telah dibayar sebelum mengajukan keberatan.}} {{6|(10)}} {{3|Dalam hal Wajib Pajak mengajukan permohonan banding, sanksi}} {{6|administratif}} {{3|berupa denda sebesar}} {{6|30% (tiga}} {{3|puluh persen) sebagaimana dimaksud pada}} {{2|ayat}} {{3|(9) tidak dikenakan.}}
+(9) {{3|Dalam hal keberatan Wajib}} {{1|Pajak}} {{3|ditolak atau dikabulkan sebagian, Wajib Pajak dikenai sanksi}} {{6|administratif}} {{3|berupa denda sebesar}} {{6|30% (tiga}} {{3|puluh persen) dari jumlah pajak berdasarkan keputusan keberatan dikurangi dengan pajak yang telah dibayar sebelum mengajukan keberatan.}}
 
-7. {{6|Ketentuan ayat (4a), ayat (5c), dan ayat (5d) Pasal 27 diubah, di antara ayat (5d) dan ayat (6) Pasal 27 disisipkan 3 (tiga) ayat yakni ayat (5e), ayat (5f), dan ayat (5g), serta penjelasan ayat (5a) Pasal 27 diubah sebagaimana tercantum dalam penjelasan pasal demi pasal sehingga Pasal 27 berbunyi sebagai berikut:}}
+(10) {{3|Dalam hal Wajib Pajak mengajukan permohonan banding, sanksi}} {{6|administratif}} {{3|berupa denda sebesar}} {{6|30% (tiga}} {{3|puluh persen) sebagaimana dimaksud pada ayat (9) tidak dikenakan.}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
@@ -2070,8 +2058,6 @@ e. Pemotongan atau pemungutan oleh pihak ketiga berdasarkan ketentuan peraturan 
 (6) Apabila diminta oleh Wajib Pajak untuk keperluan pengajuan keberatan, Direktur Jenderal Pajak wajib memberikan keterangan secara tertulis hal-hal yang menjadi dasar pengenaan pajak, penghitungan rugi, pemotongan atau pemungutan pajak.
 
 (7) Pengajuan keberatan tidak menunda kewajiban membayar pajak dan pelaksanaan penagihan pajak.
-
-26. Ketentuan Pasal 27 ayat (2), ayat (3), dan ayat (6) diubah, dan ayat (4) dihapus, sehingga keseluruhan Pasal 27 berbunyi sebagai berikut:
 
 :::
 
@@ -2175,7 +2161,7 @@ e. Pemotongan atau pemungutan oleh pihak ketiga berdasarkan ketentuan peraturan 
 
 :::
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 22); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 33); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 22); Diubah oleh UU 16/2000 (Pasal I angka 26); Diubah oleh UU 28/2007 (Pasal I angka 33); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 7)
 
 ### Pasal 27
 
@@ -2189,7 +2175,9 @@ e. Pemotongan atau pemungutan oleh pihak ketiga berdasarkan ketentuan peraturan 
 
 (4a) {{3|Apabila diminta oleh Wajib Pajak untuk keperluan}} pengajuan permohonan banding, {{3|Direktur Jenderal Pajak}} {{6|harus}} {{3|memberikan keterangan secara tertulis}} {{6|hal}} {{3|yang menjadi dasar Surat Keputusan Keberatan yang diterbitkan}} {{6|paling lama 1 (satu) bulan terhitung sejak permintaan tertulis diterima oleh Direktur Jenderal Pajak.}}
 
-(5) {{3|Dihapus.}} {{6|(5a)}} {{3|Dalam hal Wajib Pajak mengajukan banding, jangka waktu pelunasan pajak sebagaimana dimaksud dalam Pasal 9 ayat (3), ayat (3a), atau Pasal 25 ayat (7), atas jumlah pajak yang belum dibayar pada saat pengajuan keberatan, tertangguh sampai dengan 1 (satu) bulan sejak tanggal penerbitan Putusan Banding.}}
+(5) {{3|Dihapus.}}
+
+(5a) {{3|Dalam hal Wajib Pajak mengajukan banding, jangka waktu pelunasan pajak sebagaimana dimaksud dalam Pasal 9 ayat (3), ayat (3a), atau Pasal 25 ayat (7), atas jumlah pajak yang belum dibayar pada saat pengajuan keberatan, tertangguh sampai dengan 1 (satu) bulan sejak tanggal penerbitan Putusan Banding.}}
 
 (5b) {{3|Jumlah pajak yang belum dibayar pada saat pengajuan permohonan keberatan sebagaimana dimaksud pada ayat (5a)}} tidak {{3|termasuk sebagai utang}} pajak {{3|sebagaimana dimaksud dalam Pasal 11 ayat (1)}} {{1|dan}} {{3|ayat (1a).}}
 
@@ -2199,11 +2187,11 @@ e. Pemotongan atau pemungutan oleh pihak ketiga berdasarkan ketentuan peraturan 
 
 (5e) {{6|Dalam hal Wajib Pajak atau Direktur Jenderal Pajak mengajukan permohonan peninjauan kembali, pelaksanaan putusan Pengadilan Pajak tidak ditangguhkan atau dihentikan.}}
 
-(5f) {{6|Dalam hal Putusan Peninjauan Kembali yang menyebabkan jumlah pajak yang masih harus dibayar bertambah, dikenai sanksi administratif berupa denda sebesar 60% (enam puluh persen) dari jumlah pajak berdasarkan Putusan Peninjauan Kembali dikurangi dengan pembayaran pajak yang telah dibayar sebelum mengajukan keberatan. (5g) Surat Tagihan Pajak atas sanksi administratif sebagaimana dimaksud pada ayat (5f) diterbitkan paling lama 2 (dua) tahun sejak tanggal diterima Putusan Peninjauan Kembali oleh Direktur Jenderal Pajak.}}
+(5f) {{6|Dalam hal Putusan Peninjauan Kembali yang menyebabkan jumlah pajak yang masih harus dibayar bertambah, dikenai sanksi administratif berupa denda sebesar 60% (enam puluh persen) dari jumlah pajak berdasarkan Putusan Peninjauan Kembali dikurangi dengan pembayaran pajak yang telah dibayar sebelum mengajukan keberatan.}}
+
+(5g) {{6|Surat Tagihan Pajak atas sanksi administratif sebagaimana dimaksud pada ayat (5f) diterbitkan paling lama 2 (dua) tahun sejak tanggal diterima Putusan Peninjauan Kembali oleh Direktur Jenderal Pajak.}}
 
 (6) {{1|Badan peradilan pajak sebagaimana dimaksud}} {{3|pada}} {{1|ayat (1)}} {{2|dan}} {{3|dalam}} {{2|Pasal 23 ayat (2)}} {{1|diatur dengan undang-undang.}}
-
-8. {{6|Di antara Pasal 27B dan Pasal 28 disisipkan 1 (satu) pasal, yakni Pasal 27C sehingga berbunyi sebagai berikut:}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
@@ -2245,8 +2233,6 @@ e. Pemotongan atau pemungutan oleh pihak ketiga berdasarkan ketentuan peraturan 
 
 (6) Badan peradilan pajak sebagaimana dimaksud dalam ayat (1) dan Pasal 23 ayat (2) diatur dengan undang-undang.
 
-27. Ketentuan Pasal 27A diubah dan dijadikan ayat (1), dan ditambah 2 (dua) ayat yaitu ayat (2) dan ayat (3), sehingga keseluruhan Pasal 27A berbunyi sebagai berikut:
-
 :::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 16/2000
@@ -2277,7 +2263,7 @@ e. Pemotongan atau pemungutan oleh pihak ketiga berdasarkan ketentuan peraturan 
 
 :::
 
-:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 23); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 34)
+:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 23); Diubah oleh UU 16/2000 (Pasal I angka 27); Diubah oleh UU 28/2007 (Pasal I angka 34)
 
 ### {{1|Pasal 27A}}
 
@@ -2307,8 +2293,6 @@ c. {{3|untuk Surat Tagihan Pajak dihitung sejak tanggal pembayaran yang menyebab
 
 (3) Tata cara penghitungan pengembalian kelebihan bayar dan pemberian imbalan bunga diatur dengan Keputusan Menteri Keuangan.
 
-28. Ketentuan Pasal 28 diubah, sehingga keseluruhan Pasal 28 berbunyi sebagai berikut:
-
 :::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 16/2000
@@ -2319,7 +2303,7 @@ Apabila pengajuan keberatan atau permohonan banding diterima sebagian atau selur
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 8)
 
 ### {{6|Pasal 27C}}
 
@@ -2353,13 +2337,11 @@ b. {{6|menggunakan Putusan Banding atau Putusan Peninjauan Kembali sebagai posis
 
 (6) {{6|Surat keputusan tentang persetujuan bersama sebagaimana dimaksud pada ayat (5) termasuk dasar pengembalian pajak sebagaimana dimaksud dalam Pasal 11 ayat (1a) atau dasar penagihan pajak sebagaimana dimaksud dalam Pasal 18.}}
 
-9. {{6|Ketentuan ayat (3a) Pasal 32 diubah sehingga berbunyi sebagai berikut:}}
-
 :::
 
 ## BAB VI — PEMBUKUAN DAN PEMERIKSAAN
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 24); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 35)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 24); Diubah oleh UU 16/2000 (Pasal I angka 28); Diubah oleh UU 28/2007 (Pasal I angka 35)
 
 ### Pasal 28
 
@@ -2413,8 +2395,6 @@ b. {{6|menggunakan Putusan Banding atau Putusan Peninjauan Kembali sebagai posis
 
 (12) Bentuk dan tata cara pencatatan sebagaimana dimaksud dalam ayat (2) diatur dengan Keputusan Direktur Jenderal Pajak.
 
-29. Ketentuan Pasal 29 ayat (2) dan ayat (4) diubah, sehingga keseluruhan Pasal 29 berrbunyi sebagai berikut:
-
 :::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 16/2000
@@ -2467,7 +2447,7 @@ b. Wajib Pajak badan, di tempat kedudukan.
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 25); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 36)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 25); Diubah oleh UU 16/2000 (Pasal I angka 29); Diubah oleh UU 28/2007 (Pasal I angka 36)
 
 ### Pasal 29
 
@@ -2504,8 +2484,6 @@ b. memberikan kesempatan untuk memasuki tempat atau ruang yang dipandang perlu d
 c. memberikan keterangan yang diperlukan.
 
 (4) Apabila dalam mengungkapkan pembukuan, pencatatan, atau dokumen serta keterangan yang diminta, Wajib Pajak terikat oleh suatu kewajiban untuk merahasiakan, maka kewajiban untuk merahasiakan itu ditiadakan oleh permintaan untuk keperluan pemeriksaan sebagaimana dimaksud dalam ayat (1).
-
-30. Ketentuan Pasal 31 diubah, sehingga keseluruhan Pasal 31 berbunyi sebagai berikut:
 
 :::
 
@@ -2577,7 +2555,7 @@ Direktur Jenderal Pajak berwenang melakukan penyegelan tempat atau ruangan terte
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 26); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 39)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 26); Diubah oleh UU 16/2000 (Pasal I angka 30); Diubah oleh UU 28/2007 (Pasal I angka 39)
 
 ### Pasal 31
 
@@ -2585,13 +2563,11 @@ Direktur Jenderal Pajak berwenang melakukan penyegelan tempat atau ruangan terte
 
 (2) {{3|Tata cara pemeriksaan sebagaimana dimaksud pada ayat (1) di antaranya mengatur tentang pemeriksaan ulang, jangka waktu pemeriksaan, kewajiban menyampaikan surat pemberitahuan hasil pemeriksaan kepada Wajib Pajak, dan hak Wajib Pajak untuk hadir dalam pembahasan akhir hasil pemeriksaan dalam batas waktu yang ditentukan.}}
 
-(3) {{3|Apabila dalam pelaksanaan pemeriksaan Wajib Pajak tidak memenuhi kewajiban sebagaimana dimaksud dalam}} {{2|Pasal}} {{3|29}} {{2|ayat (3)}} {{3|sehingga penghitungan penghasilan kena pajak dilakukan secara jabatan, Direktur Jenderal Pajak wajib menyampaikan surat pemberitahuan hasil pemeriksaan kepada Wajib Pajak}} {{2|dan}} {{3|memberikan hak kepada Wajib Pajak untuk hadir dalam pembahasan akhir hasil pemeriksaan dalam batas waktu yang ditentukan.}}
+(3) {{3|Apabila dalam pelaksanaan pemeriksaan Wajib Pajak tidak memenuhi kewajiban sebagaimana dimaksud dalam Pasal 29 ayat (3) sehingga penghitungan penghasilan kena pajak dilakukan secara jabatan, Direktur Jenderal Pajak wajib menyampaikan surat pemberitahuan hasil pemeriksaan kepada Wajib Pajak dan memberikan hak kepada Wajib Pajak untuk hadir dalam pembahasan akhir hasil pemeriksaan dalam batas waktu yang ditentukan.}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 28/2007
 
 Tata cara pemeriksaan diatur dengan Keputusan Menteri Keuangan.
-
-31. Ketentuan Pasal 32 ayat (2) dan ayat (4) diubah, dan di antara ayat (3) dan ayat (4) disisipkan 1 (satu) ayat yaitu ayat (3a), sehingga keseluruhan Pasal 32 berbunyi sebagai berikut:
 
 :::
 
@@ -2611,7 +2587,7 @@ Tata cara pemeriksaan diatur lebih lanjut dengan Peraturan Pemerintah.
 
 ## BAB VII — KETENTUAN KHUSUS
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 27); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 40); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 27); Diubah oleh UU 16/2000 (Pasal I angka 31); Diubah oleh UU 28/2007 (Pasal I angka 40); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 9)
 
 ### Pasal 32
 
@@ -2631,11 +2607,11 @@ f. anak yang belum dewasa atau orang yang berada dalam {{1|pengampuan}} oleh wal
 
 (2) Wakil sebagaimana dimaksud {{1|pada}} ayat (1) {{3|bertanggungjawab}} secara pribadi {{3|dan/atau}} secara renteng atas pembayaran pajak yang {{1|terutang,}} kecuali apabila dapat membuktikan dan meyakinkan Direktur Jenderal Pajak bahwa mereka dalam kedudukannya benar-benar tidak mungkin untuk dibebani tanggung jawab atas pajak yang {{1|terutang}} tersebut.
 
-(3) Orang {{1|pribadi}} atau badan dapat menunjuk seorang kuasa dengan surat kuasa khusus untuk menjalankan hak dan memenuhi kewajiban {{3|sesuai dengan}} ketentuan peraturan perundang-undangan perpajakan. {{6|(3a) Seorang}} {{2|kuasa}} {{6|yang ditunjuk}} {{2|sebagaimana dimaksud}} {{3|pada}} {{2|ayat (3)}} {{6|harus mempunyai kompetensi tertentu dalam aspek perpajakan, kecuali kuasa yang ditunjuk merupakan suami, istri, atau keluarga sedarah atau semenda sampai}} {{2|dengan}} {{6|derajat kedua.}}
+(3) Orang {{1|pribadi}} atau badan dapat menunjuk seorang kuasa dengan surat kuasa khusus untuk menjalankan hak dan memenuhi kewajiban {{3|sesuai dengan}} ketentuan peraturan perundang-undangan perpajakan.
+
+(3a) {{6|Seorang}} {{2|kuasa}} {{6|yang ditunjuk}} {{2|sebagaimana dimaksud}} {{3|pada}} {{2|ayat (3)}} {{6|harus mempunyai kompetensi tertentu dalam aspek perpajakan, kecuali kuasa yang ditunjuk merupakan suami, istri, atau keluarga sedarah atau semenda sampai}} {{2|dengan}} {{6|derajat kedua.}}
 
 (4) {{1|Termasuk dalam pengertian pengurus sebagaimana dimaksud}} {{3|pada}} {{1|ayat (1) huruf a adalah orang yang nyata-nyata mempunyai wewenang ikut menentukan kebijaksanaan}} {{3|dan/atau}} {{1|mengambil keputusan dalam menjalankan perusahaan.}}
-
-10. {{6|Di antara Pasal 32 dan Pasal 33 disisipkan 1 (satu) pasal, yakni Pasal 32A sehingga berbunyi sebagai berikut:}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
@@ -2683,8 +2659,6 @@ d. anak yang belum dewasa atau orang yang berada dalam pengampuan oleh wali atau
 
 (4) Termasuk dalam pengertian pengurus sebagaimana dimaksud dalam ayat (1) huruf a adalah orang yang nyata-nyata mempunyai wewenang ikut menentukan kebijaksanaan dan atau mengambil keputusan dalam menjalankan perusahaan.
 
-32. Ketentuan Pasal 33 diubah, sehingga keseluruhan Pasal 33 berbunyi sebagai berikut:
-
 :::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 16/2000
@@ -2727,7 +2701,7 @@ d. anak yang belum dewasa atau orang yang berada dalam pengampunan oleh wali ata
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 10)
 
 ### {{6|Pasal 32A}}
 
@@ -2745,11 +2719,9 @@ d. anak yang belum dewasa atau orang yang berada dalam pengampunan oleh wali ata
 
 (7) {{6|Menteri yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika berwenang melakukan pemutusan akses sebagaimana dimaksud pada ayat (4) dan melakukan normalisasi akses sebagaimana dimaksud pada ayat (6) berdasarkan permintaan Menteri Keuangan.}}
 
-11. {{6|Ketentuan ayat (3) Pasal 34 diubah sehingga berbunyi sebagai berikut:}}
-
 :::
 
-:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 41)
+:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 32); Diubah oleh UU 28/2007 (Pasal I angka 41)
 
 ### Pasal 33
 
@@ -2758,8 +2730,6 @@ d. anak yang belum dewasa atau orang yang berada dalam pengampunan oleh wali ata
 :::lama Lihat bunyi sebelum diubah oleh UU 28/2007
 
 Pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak sebagaimana dimaksud dalam Undang-undang Pajak Pertambahan Nilai 1984 dan perubahannya bertanggungjawab secara renteng atas pembayaran pajak, sepanjang tidak dapat menunjukkan bukti bahwa pajak telah dibayar.
-
-33. Ketentuan Pasal 34 diubah, dan di antara ayat (2) dan ayat (3) disisipkan 1 (satu) ayat yaitu ayat (2a), sehingga keseluruhan Pasal 34 berbunyi sebagai berikut:
 
 :::
 
@@ -2771,7 +2741,7 @@ Pembeli atau penerima jasa sebagaimana dimaksud dalam Undang- Undang Pajak Perta
 
 :::
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 28); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 42); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 28); Diubah oleh UU 16/2000 (Pasal I angka 33); Diubah oleh UU 28/2007 (Pasal I angka 42); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 11)
 
 ### Pasal 34
 
@@ -2790,8 +2760,6 @@ b. {{2|pejabat}} {{3|dan/atau}} {{2|tenaga ahli yang}} {{3|ditetapkan Menteri Ke
 (4) Untuk kepentingan pemeriksaan di pengadilan dalam perkara pidana {{1|atau perdata,}} atas permintaan Hakim {{1|sesuai dengan}} Hukum Acara Pidana {{1|dan Hukum Acara Perdata,}} Menteri Keuangan dapat memberi izin tertulis kepada pejabat sebagaimana dimaksud {{3|pada}} ayat (1), dan {{1|tenaga}} ahli sebagaimana dimaksud {{3|pada}} ayat (2), {{3|untuk memberikan dan memperlihatkan}} bukti tertulis dan keterangan Wajib Pajak yang ada padanya.
 
 (5) {{3|Permintaan}} hakim sebagaimana dimaksud {{1|pada}} ayat (4) harus menyebutkan nama tersangka {{1|atau nama tergugat,}} {{3|keterangan}} yang diminta, serta kaitan antara perkara pidana {{1|atau perdata}} yang bersangkutan dengan keterangan yang diminta.
-
-12. {{6|Ketentuan Pasal 40 diubah sehingga berbunyi sebagai berikut:}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
@@ -2830,8 +2798,6 @@ b. Pejabat dan tenaga ahli yang memberikan keterangan kepada pihak lain yang dit
 (4) Untuk kepentingan pemeriksaan di Pengadilan dalam perkara pidana atau perdata atas permintaan Hakim sesuai dengan Hukum Acara Pidana dan Hukum Acara Perdata, Menteri Keuangan dapat memberi izin tertulis untuk meminta kepada pejabat sebagaimana dimaksud dalam ayat (1) dan tenaga ahli sebagaimana dimaksud dalam ayat (2), bukti tertulis dan keterangan Wajib Pajak yang ada padanya.
 
 (5) Pemintaan Hakim sebagaimana dimaksud pada ayat (4), harus menyebutkan nama tersangka atau nama tergugat, keterangan-keterangan yang diminta serta kaitan antara perkara pidana atau perdata yang bersangkutan dengan keterangan yang diminta tersebut.
-
-34. Ketentuan Pasal 36 ayat (2) diubah, sehingga keseluruhan Pasal 36 berbunyi sebagai berikut:
 
 :::
 
@@ -2903,7 +2869,7 @@ b. Pejabat dan tenaga ahli yang memberikan keterangan kepada pihak lain yang dit
 
 :::
 
-:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 45)
+:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 34); Diubah oleh UU 28/2007 (Pasal I angka 45)
 
 ### Pasal 36
 
@@ -2943,8 +2909,6 @@ b. mengurangkan atau membatalkan ketetapan pajak yang tidak benar.
 
 (2) Tata cara pengurangan, penghapusan, atau pembatalan utang pajak sebagaimana dimaksud dalam ayat (1), diatur dengan Keputusan Menteri Keuangan.
 
-35. Di antara Pasal 36 dan Pasal 37 disisipkan 1 (satu) Pasal yaitu Pasal 36A, yang berbunyi sebagai berikut:
-
 :::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 16/2000
@@ -2961,7 +2925,7 @@ b. mengurangkan atau membatalkan ketetapan pajak yang tidak benar.
 
 :::
 
-:::ubah 3 Disisipkan oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 46)
+:::ubah 3 Disisipkan oleh UU 16/2000 (Pasal I angka 35); Diubah oleh UU 28/2007 (Pasal I angka 46)
 
 ### {{2|Pasal 36A}}
 
@@ -2973,13 +2937,11 @@ b. mengurangkan atau membatalkan ketetapan pajak yang tidak benar.
 
 (4) {{3|Pegawai pajak yang dengan maksud menguntungkan diri sendiri secara melawan hukum dengan menyalahgunakan kekuasaannya memaksa seseorang untuk memberikan sesuatu, untuk membayar atau menerima pembayaran, atau untuk mengerjakan sesuatu bagi dirinya sendiri, diancam dengan pidana sebagaimana dimaksud dalam Pasal 12 Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi dan perubahannya.}}
 
-(5) {{3|Pegawai pajak tidak dapat dituntut, baik secara perdata maupun pidana, apabila dalam melaksanakan tugasnya didasarkan pada iktikad baik dan sesuai dengan}} {{2|ketentuan}} {{3|peraturan perundang-undangan perpajakan.}}
+(5) {{3|Pegawai pajak tidak dapat dituntut, baik secara perdata maupun pidana, apabila dalam melaksanakan tugasnya didasarkan pada iktikad baik dan sesuai dengan ketentuan peraturan perundang-undangan perpajakan.}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 28/2007
 
 Apabila petugas pajak dalam menghitung atau menetapkan pajak tidak sesuai dengan Undang-undang perpajakan yang berlaku sehingga merugikan negara, maka petugas pajak yang bersangkutan dapat dikenakan sanksi sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
-
-36. Ketentuan Pasal 37 diubah, sehingga keseluruhan Pasal 37 berbunyi sebagai berikut:
 
 :::
 
@@ -3017,13 +2979,11 @@ Apabila petugas pajak dalam menghitung atau menetapkan pajak tidak sesuai dengan
 
 :::
 
-:::ubah 2 Diubah oleh UU 16/2000 (Pasal I angka 17)
+:::ubah 2 Diubah oleh UU 16/2000 (Pasal I angka 36)
 
 ### Pasal 37
 
 Perubahan besarnya {{2|imbalan bunga dan}} sanksi administrasi berupa bunga, denda, dan kenaikan, diatur dengan Peraturan Pemerintah.
-
-37. {{2|Ketentuan Pasal 38 diubah, sehingga keseluruhan Pasal 38 berbunyi sebagai berikut:}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 16/2000
 
@@ -3051,7 +3011,7 @@ Perubahan besarnya sanksi administrasi berupa bunga, denda administrasi, dan ken
 
 ## BAB VIII — KETENTUAN PIDANA
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 30); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 49)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 30); Diubah oleh UU 16/2000 (Pasal I angka 37); Diubah oleh UU 28/2007 (Pasal I angka 49)
 
 ### Pasal 38
 
@@ -3072,8 +3032,6 @@ a. tidak menyampaikan Surat Pemberitahuan; atau
 b. menyampaikan Surat Pemberitahuan, tetapi isinya tidak benar atau tidak lengkap, atau melampirkan keterangan yang isinya tidak benar,
 
 sehingga dapat menimbulkan kerugian pada pendapatan negara, dipidana dengan pidana kurungan paling lama 1 (satu) tahun dan atau denda paling tinggi 2 (dua) kali jumlah pajak terutang yang tidak atau kurang dibayar.
-
-38. Ketentuan Pasal 39 diubah, sehingga keseluruhan Pasal 39 berbunyi sebagai berikut:
 
 :::
 
@@ -3103,7 +3061,7 @@ sehingga dapat menimbulkan kerugian pada Negara, dipidana dengan pidana kurungan
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 31); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 50)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 31); Diubah oleh UU 16/2000 (Pasal I angka 38); Diubah oleh UU 28/2007 (Pasal I angka 50)
 
 ### Pasal 39
 
@@ -3154,8 +3112,6 @@ g. tidak menyetorkan pajak yang telah dipotong atau dipungut, sehingga dapat men
 (2) Pidana sebagaimana dimaksud dalam ayat (1) dilipatkan 2 (dua) apabila seseorang melakukan lagi tindak pidana di bidang perpajakan sebelum lewat 1 (satu) tahun, terhitung sejak selesainya menjalani pidana penjara yang dijatuhkan.
 
 (3) Setiap orang yang melakukan percobaan untuk melakukan tindak pidana menyalahgunakan atau menggunakan tanpa hak Nomor Pokok Wajib Pajak atau Pengukuhan Pengusaha Kena Pajak sebagaimana dimaksud dalam ayat (1) huruf a, atau menyampaikan Surat Pemberitahuan dan atau keterangan yang isinya tidak benar atau tidak lengkap sebagaimana dimaksud pada ayat (1) huruf c dalam rangka mengajukan permohonan restitusi atau melakukan kompensasi pajak, dipidana dengan pidana penjara paling lama 2 (dua) tahun dan denda paling tinggi 4 (empat) kali jumlah restitusi yang dimohon dan atau kompensasi yang dilakukan oleh Wajib Pajak.
-
-39. Ketentuan Pasal 41 diubah, sehingga keseluruhan Pasal 41 berbunyi sebagai berikut:
 
 :::
 
@@ -3219,13 +3175,11 @@ b. {{3|menerbitkan faktur pajak tetapi belum dikukuhkan sebagai Pengusaha Kena P
 
 :::
 
-:::ubah 6 Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 12)
 
 ### Pasal 40
 
 Tindak pidana di bidang perpajakan tidak dapat {{6|dilakukan penuntutan}} setelah lampau waktu {{6|10 (sepuluh)}} tahun sejak saat {{6|terutangnya}} pajak, berakhirnya Masa Pajak, berakhirnya Bagian Tahun Pajak, atau berakhirnya Tahun Pajak yang bersangkutan.
-
-13. {{6|Ketentuan ayat (2) Pasal 43A diubah, di antara ayat (1) dan ayat (2) disisipkan 1 (satu) ayat, yakni ayat (1a), serta penjelasan ayat (1) Pasal 43A diubah sebagaimana tercantum dalam penjelasan pasal demi pasal sehingga Pasal 43A berbunyi sebagai berikut:}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
@@ -3235,7 +3189,7 @@ Tindak pidana di bidang perpajakan tidak dapat dituntut setelah lampau waktu sep
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 32); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 52)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 32); Diubah oleh UU 16/2000 (Pasal I angka 39); Diubah oleh UU 28/2007 (Pasal I angka 52)
 
 ### Pasal 41
 
@@ -3252,8 +3206,6 @@ Tindak pidana di bidang perpajakan tidak dapat dituntut setelah lampau waktu sep
 (2) Pejabat yang dengan sengaja tidak memenuhi kewajibannya atau seseorang yang menyebabkan tidak dipenuhinya kewajiban pejabat sebagaimana dimaksud dalam Pasal 34, dipidana dengan pidana penjara paling lama 2 (dua) tahun dan denda paling banyak Rp 10.000.000,00 (sepuluh juta rupiah).
 
 (3) Penuntutan terhadap tindak pidana sebagaimana dimaksud dalam ayat (1) dan ayat (2) hanya dilakukan atas pengaduan orang yang kerahasiaannya dilanggar.
-
-40. Ketentuan Pasal 41A diubah, sehingga keseluruhan Pasal 41A berbunyi sebagai berikut:
 
 :::
 
@@ -3279,7 +3231,7 @@ Tindak pidana di bidang perpajakan tidak dapat dituntut setelah lampau waktu sep
 
 :::
 
-:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 33); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 53)
+:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 33); Diubah oleh UU 16/2000 (Pasal I angka 40); Diubah oleh UU 28/2007 (Pasal I angka 53)
 
 ### {{1|Pasal 41A}}
 
@@ -3288,8 +3240,6 @@ Tindak pidana di bidang perpajakan tidak dapat dituntut setelah lampau waktu sep
 :::lama Lihat bunyi sebelum diubah oleh UU 28/2007
 
 Setiap orang yang menurut Pasal 35 Undang-undang ini wajib memberi keterangan atau bukti yang diminta tetapi dengan sengaja tidak memberi keterangan atau bukti, atau memberi keterangan atau bukti yang tidak benar, dipidana dengan pidana penjara paling lama 1 (satu) tahun dan denda paling banyak Rp 10.000.000,00 (sepuluh juta rupiah).
-
-41. Ketentuan Pasal 41B diubah, sehingga keseluruhan Pasal 41B berbunyi sebagai berikut:
 
 :::
 
@@ -3301,7 +3251,7 @@ Barang siapa yang menurut Pasal 35 Undang-undang ini wajib memberi keterangan at
 
 :::
 
-:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 33); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 54)
+:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 33); Diubah oleh UU 16/2000 (Pasal I angka 41); Diubah oleh UU 28/2007 (Pasal I angka 54)
 
 ### {{1|Pasal 41B}}
 
@@ -3310,8 +3260,6 @@ Barang siapa yang menurut Pasal 35 Undang-undang ini wajib memberi keterangan at
 :::lama Lihat bunyi sebelum diubah oleh UU 28/2007
 
 Setiap orang yang dengan sengaja menghalangi atau mempersulit penyidikan tindak pidana di bidang perpajakan, dipidana dengan pidana penjara paling lama 3 (tiga) tahun dan denda paling banyak Rp 10.000.000,00 (sepuluh juta rupiah).
-
-42. Ketentuan Pasal 44 diubah, sehingga keseluruhan Pasal 44 berbunyi sebagai berikut:
 
 :::
 
@@ -3361,8 +3309,6 @@ Barang siapa dengan sengaja menghalangi atau mempersulit penyidikan tindak pidan
 
 (2) {{1|Ketentuan sebagaimana dimaksud dalam Pasal 41A dan Pasal 41B berlaku juga bagi yang menyuruh melakukan, yang menganjurkan, atau yang membantu melakukan tindak pidana di bidang perpajakan.}}
 
-57. {{3|Sebelum Pasal 44 dalam BAB IX disisipkan 1 (satu) pasal, yakni Pasal 43A yang berbunyi sebagai berikut:}}
-
 :::lama Lihat bunyi sebelum diubah oleh UU 28/2007
 
 (1) Ketentuan sebagaimana dimaksud dalam Pasal 38 dan Pasal 39, berlaku juga bagi wakil, kuasa, atau pegawai dari Wajìb Pajak, yang menyuruh melakukan, yang turut serta melakukan, yang menganjurkan, atau yang membantu melakukan tindak pidana di bidang perpajakan.
@@ -3379,7 +3325,7 @@ Ketentuan sebagaimana dimaksud dalam Pasal 38 dan Pasal 39, berlaku juga bagi wa
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 28/2007 (Pasal I angka 56); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 28/2007 (Pasal I angka 57); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 13)
 
 ### {{3|Pasal 43A}}
 
@@ -3393,8 +3339,6 @@ Ketentuan sebagaimana dimaksud dalam Pasal 38 dan Pasal 39, berlaku juga bagi wa
 
 (4) {{3|Tata cara pemeriksaan bukti permulaan tindak pidana di bidang perpajakan sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan atau berdasarkan Peraturan Menteri Keuangan.}}
 
-14. {{3|Ketentuan}} {{6|ayat (2) dan ayat (3)}} {{3|Pasal 44 diubah sehingga berbunyi sebagai berikut:}}
-
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
 (1) Direktur Jenderal Pajak berdasarkan informasi, data, laporan, dan pengaduan berwenang melakukan pemeriksaan bukti permulaan sebelum dilakukan penyidikan tindak pidana di bidang perpajakan.
@@ -3405,15 +3349,13 @@ Ketentuan sebagaimana dimaksud dalam Pasal 38 dan Pasal 39, berlaku juga bagi wa
 
 (4) Tata cara pemeriksaan bukti permulaan tindak pidana di bidang perpajakan sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan atau berdasarkan Peraturan Menteri Keuangan.
 
-58. Ketentuan Pasal 44 diubah sehingga berbunyi sebagai berikut:
-
 :::
 
 :::
 
 ## BAB IX — PENYIDIKAN
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 36); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 56); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 36); Diubah oleh UU 16/2000 (Pasal I angka 42); Diubah oleh UU 28/2007 (Pasal I angka 58); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 14)
 
 ### Pasal 44
 
@@ -3443,11 +3385,11 @@ j. {{6|melakukan pemblokiran harta kekayaan milik tersangka sesuai dengan ketent
 
 k. {{1|menghentikan penyidikan;}} {{3|dan/atau}}
 
-l. {{1|melakukan tindakan lain yang perlu untuk kelancaran penyidikan tindak pidana di bidang perpajakan menurut}} {{3|ketentuan peraturan perundang-undangan.}} {{6|(3)}} Penyidik sebagaimana dimaksud {{3|pada}} ayat (1) memberitahukan dimulainya penyidikan dan menyampaikan hasil penyidikannya kepada penuntut umum {{2|melalui penyidik pejabat}} {{6|Kepolisian}} {{2|Negara Republik Indonesia}} sesuai dengan ketentuan yang diatur {{2|dalam}} Undang-Undang Hukum Acara Pidana.
+l. {{1|melakukan tindakan lain yang perlu untuk kelancaran penyidikan tindak pidana di bidang perpajakan menurut}} {{3|ketentuan peraturan perundang-undangan.}}
+
+(3) Penyidik sebagaimana dimaksud {{3|pada}} ayat (1) memberitahukan dimulainya penyidikan dan menyampaikan hasil penyidikannya kepada penuntut umum {{2|melalui penyidik pejabat}} {{6|Kepolisian}} {{2|Negara Republik Indonesia}} sesuai dengan ketentuan yang diatur {{2|dalam}} Undang-Undang Hukum Acara Pidana.
 
 (4) {{3|Dalam rangka pelaksanaan kewenangan penyidikan sebagaimana dimaksud pada ayat (1), penyidik dapat meminta bantuan aparat penegak hukum lain.}}
-
-15. {{3|Ketentuan}} {{2|Pasal}} {{6|44A}} {{3|diubah sehingga}} {{2|berbunyi sebagai berikut:}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
@@ -3481,8 +3423,6 @@ k. melakukan tindakan lain yang perlu untuk kelancaran penyidikan tindak pidana 
 
 (4) Dalam rangka pelaksanaan kewenangan penyidikan sebagaimana dimaksud pada ayat (1), penyidik dapat meminta bantuan aparat penegak hukum lain.
 
-59. Ketentuan Pasal 44B diubah sehingga berbunyi sebagai berikut:
-
 :::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 28/2007
@@ -3514,8 +3454,6 @@ j. menghentikan penyidikan ;
 k. melakukan tindakan lain yang perlu untuk kelancaran penyidikan tindak pidana di bidang perpajakan menurut hukum yang bertanggunjawab.
 
 (3) Penyidik sebagaimana dimaksud dalam ayat (1) memberitahukan dimulainya penyidikan dan menyampaikan hasil penyidikannya kepada Penuntut Umum melalui Penyidik pejabat Pokisi Negara Republik Indonesia, sesuai dengan ketentuan yang diatur dalam Undang-undang Hukum Acara Pidana yang berlaku.
-
-43. Di antara Pasal 47 dan BAB XI disisipkan 1 (satu) Pasal yaitu Pasal 47A, yang berbunyi sebagai berikut:
 
 :::
 
@@ -3575,7 +3513,7 @@ f. meminta bantuan ahli dalam rangka pelaksanaan tugas penyidikan tindak pidana 
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 9/1994 (Pasal I angka 37); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 9/1994 (Pasal I angka 37); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 15)
 
 ### {{1|Pasal 44A}}
 
@@ -3589,8 +3527,6 @@ c. {{1|peristiwa tersebut bukan merupakan tindak pidana di bidang perpajakan; at
 
 d. {{6|demi hukum.}}
 
-16. {{6|Ketentuan ayat (2) Pasal 44B diubah, di antara ayat (2) dan ayat (3) Pasal 44B disisipkan 3 (tiga) ayat, yakni ayat (2a), ayat (2b), dan ayat (2c), dan Pasal 44B ayat (3) dihapus sehingga Pasal 44B berbunyi sebagai berikut:}}
-
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
 Penyidik sebagaimana dimaksud dalam Pasal 44 ayat (1) menghentikan penyidikan sebagaimana dimaksud dalam Pasal 44 ayat (2) huruf j dalam hal tidak terdapat cukup bukti, atau peristiwa tersebut bukan merupakan tindak pidana di bidang perpajakan, atau penyidikan dihentikan karena peristiwanya telah daluwarsa, atau tersangka meninggal dunia.
@@ -3599,7 +3535,7 @@ Penyidik sebagaimana dimaksud dalam Pasal 44 ayat (1) menghentikan penyidikan se
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 9/1994 (Pasal I angka 37); Diubah oleh UU 28/2007 (Pasal I angka 56); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 9/1994 (Pasal I angka 37); Diubah oleh UU 28/2007 (Pasal I angka 59); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 16)
 
 ### {{1|Pasal 44B}}
 
@@ -3617,13 +3553,13 @@ c. {{6|jumlah pajak dalam faktur pajak, bukti pemungutan pajak, bukti pemotongan
 
 a. {{6|kerugian pada pendapatan negara ditambah dengan sanksi administratif sebagaimana dimaksud pada ayat (2) huruf a atau huruf b; atau}}
 
-b. {{6|jumlah pajak dalam faktur pajak, bukti pemungutan pajak, bukti pemotongan pajak, dan/atau bukti setoran pajak ditambah dengan sanksi administratif sebagaimana dimaksud pada ayat (2) huruf c. (2b) Pelunasan sebagaimana dimaksud pada ayat (2a), menjadi pertimbangan untuk dituntut tanpa disertai penjatuhan pidana penjara.}}
+b. {{6|jumlah pajak dalam faktur pajak, bukti pemungutan pajak, bukti pemotongan pajak, dan/atau bukti setoran pajak ditambah dengan sanksi administratif sebagaimana dimaksud pada ayat (2) huruf c.}}
+
+(2b) {{6|Pelunasan sebagaimana dimaksud pada ayat (2a), menjadi pertimbangan untuk dituntut tanpa disertai penjatuhan pidana penjara.}}
 
 (2c) {{6|Dalam hal pembayaran}} {{1|yang}} {{6|dilakukan oleh Wajib Pajak, tersangka,}} {{1|atau}} {{6|terdakwa pada tahap penyidikan sampai dengan persidangan belum memenuhi jumlah sebagaimana dimaksud pada ayat (2), atas pembayaran tersebut dapat diperhitungkan sebagai pembayaran pidana denda}} {{1|yang}} {{6|dibebankan kepada terdakwa.}}
 
 (3) {{6|Dihapus.}}
-
-17. {{6|Di antara Pasal 44B dan Pasal 45 disisipkan 2 (dua) pasal, yakni Pasal 44C dan Pasal 44D sehingga berbunyi sebagai berikut:}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
@@ -3643,7 +3579,7 @@ b. {{6|jumlah pajak dalam faktur pajak, bukti pemungutan pajak, bukti pemotongan
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 17)
 
 ### {{6|Pasal 44C}}
 
@@ -3651,21 +3587,25 @@ b. {{6|jumlah pajak dalam faktur pajak, bukti pemungutan pajak, bukti pemotongan
 
 (2) {{6|Dalam hal terpidana tidak membayar pidana denda sebagaimana dimaksud pada ayat (1) paling lama 1 (satu) bulan sesudah putusan pengadilan yang telah memperoleh kekuatan hukum tetap, jaksa melakukan penyitaan dan pelelangan terhadap harta kekayaan terpidana untuk membayar pidana denda sesuai dengan ketentuan peraturan perundang-undangan.}}
 
-(3) {{6|Dalam hal setelah dilakukan penelusuran dan penyitaan harta kekayaan, terpidana orang tidak memiliki harta kekayaan yang mencukupi untuk membayar pidana denda, dapat dipidana dengan pidana penjara yang lamanya tidak melebihi pidana penjara yang diputus. **Pasal 44D**}}
+(3) {{6|Dalam hal setelah dilakukan penelusuran dan penyitaan harta kekayaan, terpidana orang tidak memiliki harta kekayaan yang mencukupi untuk membayar pidana denda, dapat dipidana dengan pidana penjara yang lamanya tidak melebihi pidana penjara yang diputus.}}
+
+:::
+
+:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 17)
+
+### {{6|Pasal 44D}}
 
 (1) {{6|Dalam hal terdakwa telah dipanggil secara sah dan tidak hadir di sidang pengadilan tanpa alasan yang sah, perkara tindak pidana di bidang perpajakan tetap dapat diperiksa dan diputus tanpa kehadiran terdakwa.}}
 
 (2) {{6|Dalam hal terdakwa sebagaimana dimaksud pada ayat (1) hadir pada sidang sebelum putusan dijatuhkan, terdakwa wajib diperiksa, dan segala keterangan saksi dan surat yang dibacakan dalam sidang sebelumnya dianggap sebagai diucapkan dalam sidang.}}
 
-18. {{6|Di antara BAB IX dan BAB X disisipkan 1 (satu) bab, yakni BAB IXA sehingga berbunyi sebagai berikut:}}
-
-{{6|BAB IXA PENDELEGASIAN KEWENANGAN}}
-
-19. {{6|Di antara Pasal 44D dan Pasal 45 disisipkan 1 (satu) pasal yakni Pasal 44E sehingga berbunyi sebagai berikut:}}
-
 :::
 
-:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+## {{6|BAB IXA — PENDELEGASIAN KEWENANGAN}}
+
+*(BAB disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 18))*
+
+:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 19)
 
 ### {{6|Pasal 44E}}
 
@@ -3717,7 +3657,7 @@ Terhadap penghasilan kena pajak yang diterima atau diperoleh dalam bidang penamb
 
 :::
 
-:::ubah 2 Disisipkan oleh UU 16/2000 (Pasal I angka 17)
+:::ubah 2 Disisipkan oleh UU 16/2000 (Pasal I angka 43)
 
 ### {{2|Pasal 47A}}
 
@@ -5155,7 +5095,7 @@ Ayat (2)
 
 Untuk menjamin adanya kepastian hukum bagi Wajib Pajak dan menjamin ketertiban administrasi, batas waktu pengembalian oleh Direktur Jenderal Pajak ditetapkan dalam waktu selama-lamanya satu bulan :
 
-a. untuk Surat Ketetapan Pajak Lebih Bayar sebagaimana dimaksud dalam Pasal 17 B, dihitung sejak tanggal penerbitan;
+a. untuk Surat Ketetapan Pajak Lebih Bayar sebagaimana dimaksud dalam Pasal 17B, dihitung sejak tanggal penerbitan;
 
 b. untuk Surat Ketetapan Pajak Lebih Bayar sebagaimana dimaksud dalam Pasal 17, dihitung sejak tanggal diterimanya permohonan tertulis tentang pengembalian kelebihan pembayaran pajak.
 
@@ -5265,7 +5205,7 @@ Berdasarkan undang-undang ini Direktorat Jenderal Pajak tidak lagi berkewajiban 
 
 :::
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 10); Diubah oleh UU 28/2007 (Pasal I angka 13); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 10); Diubah oleh UU 28/2007 (Pasal I angka 13); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 3)
 
 ### Pasal 13
 
@@ -5621,7 +5561,7 @@ Dalam hal Wajib Pajak, dipidana karena melakukan tindak pidana di bidang perpaja
 
 :::
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 11); Diubah oleh UU 16/2000 (Pasal I angka 13); Diubah oleh UU 28/2007 (Pasal I angka 15); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 11); Diubah oleh UU 16/2000 (Pasal I angka 13); Diubah oleh UU 28/2007 (Pasal I angka 15); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 4)
 
 ### Pasal 14
 
@@ -6197,49 +6137,63 @@ Cukup jelas.
 
 :::
 
-:::ubah 3 Disisipkan oleh UU 28/2007 (Pasal I angka 19)
+:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 15); Diubah oleh UU 28/2007 (Pasal I angka 19)
 
-### {{3|Pasal 17A}}
+### {{1|Pasal 17A}}
 
 {{3|Ayat (1)}}
 
-{{3|Menurut ketentuan ayat ini, Surat Ketetapan Pajak Nihil diterbitkan untuk:}}
+{{1|Menurut ketentuan}} {{3|ayat}} {{1|ini, Surat Ketetapan Pajak Nihil diterbitkan}} {{3|untuk:}}
 
-a. {{3|Pajak Penghasilan apabila jumlah kredit pajak sama dengan pajak yang terutang atau pajak yang tidak terutang dan tidak ada kredit pajak;}}
+a. {{1|Pajak Penghasilan}} {{3|apabila jumlah kredit pajak sama dengan pajak yang terutang atau pajak yang tidak terutang dan tidak ada kredit pajak;}}
 
-b. {{3|Pajak Pertambahan Nilai apabila jumlah kredit pajak sama dengan jumlah pajak yang terutang, atau pajak tidak terutang dan tidak ada kredit pajak. Jika terdapat pajak yang dipungut oleh Pemungut Pajak Pertambahan Nilai, jumlah pajak yang terutang dihitung dengan cara jumlah Pajak Keluaran dikurangi dengan pajak yang dipungut oleh Pemungut Pajak Pertambahan Nilai tersebut; atau}}
+b. {{3|Pajak Pertambahan Nilai apabila}} {{1|jumlah kredit pajak sama dengan jumlah pajak yang terutang, atau pajak tidak terutang dan tidak ada kredit pajak.}} {{3|Jika}} {{1|terdapat pajak yang dipungut oleh Pemungut Pajak Pertambahan Nilai, jumlah pajak yang terutang}} {{3|dihitung dengan cara}} {{1|jumlah Pajak Keluaran dikurangi dengan pajak yang dipungut oleh Pemungut Pajak Pertambahan Nilai tersebut;}} {{3|atau}}
 
-c. {{3|Pajak Penjualan Atas Barang Mewah apabila jumlah pajak yang dibayar sama dengan jumlah pajak yang terutang atau pajak tidak terutang dan tidak ada pembayaran pajak.}}
+c. {{1|Pajak Penjualan Atas Barang Mewah}} {{3|apabila}} {{1|jumlah pajak yang dibayar sama dengan jumlah pajak yang terutang atau pajak tidak terutang dan tidak ada pembayaran pajak.}}
 
 {{3|Ayat (2)}}
 
 {{3|Cukup jelas.}}
 
+:::lama Lihat bunyi sebelum diubah oleh UU 28/2007
+
+Menurut ketentuan pasal ini Surat Ketetapan Pajak Nihil diterbitkan apabila :
+
+a. untuk Pajak Penghasilan, jumlah kredit pajak sama dengan jumlah pajak yang terutang atau pajak tidak terutang dan tidak ada kredit pajak ;
+
+b. untuk Pajak Pertambahan Nilai, jumlah kredit pajak sama dengan jumlah pajak yang terutang, atau pajak tidak terutang dan tidak ada kredit pajak.
+
+Apabila terdapat pajak terutang yang dipungut oleh Pemungut Pajak Pertambahan Nilai, maka yang dimaksud dengan jumlah pajak yang terutang adalah jumlah Pajak Keluaran setelah dikurangi dengan pajak yang dipungut oleh Pemungut Pajak Pertambahan Nilai tersebut ;
+
+c. untuk Pajak Penjualan Atas Barang Mewah, jumlah pajak yang dibayar sama dengan jumlah pajak yang terutang atau pajak tidak terutang dan tidak ada pembayaran pajak.
+
 :::
 
-:::ubah 3 Disisipkan oleh UU 16/2000 (Pasal I angka 16); Diubah oleh UU 28/2007 (Pasal I angka 20)
+:::
 
-### {{2|Pasal 17B}}
+:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 15); Diubah oleh UU 16/2000 (Pasal I angka 16); Diubah oleh UU 28/2007 (Pasal I angka 20)
 
-{{2|Ayat (1)}}
+### {{1|Pasal 17B}}
 
-{{3|Yang dimaksud dengan “surat}} {{2|permohonan}} {{3|telah}} {{2|diterima secara}} {{3|lengkap” adalah}} {{2|Surat Pemberitahuan}} {{3|yang}} {{2|telah diisi lengkap sebagaimana dimaksud dalam Pasal 3.}}
+{{1|Ayat (1)}}
 
-{{2|Surat ketetapan pajak}} {{3|yang diterbitkan berdasarkan hasil pemeriksaan atas permohonan pengembalian kelebihan pembayaran pajak}} {{2|dapat berupa Surat Ketetapan Pajak Kurang Bayar atau Surat Ketetapan Pajak}} {{3|Nihil}} {{2|atau Surat Ketetapan Pajak}} {{3|Lebih Bayar.}}
+{{3|Yang dimaksud dengan “surat}} {{1|permohonan}} {{3|telah}} {{1|diterima secara}} {{3|lengkap” adalah}} {{1|Surat Pemberitahuan}} {{3|yang}} {{1|telah diisi lengkap sebagaimana dimaksud dalam Pasal 3.}}
+
+{{1|Surat ketetapan pajak}} {{3|yang diterbitkan berdasarkan hasil pemeriksaan atas permohonan pengembalian kelebihan pembayaran pajak}} {{1|dapat berupa Surat Ketetapan Pajak Kurang Bayar}} {{2|atau}} {{1|Surat Ketetapan Pajak}} {{3|Nihil}} {{1|atau Surat Ketetapan Pajak}} {{3|Lebih Bayar.}}
 
 {{3|Ayat (1a)}}
 
 {{3|Yang dimaksud dengan “sedang dilakukan pemeriksaan bukti permulaan” adalah dimulai sejak surat pemberitahuan pemeriksaan bukti permulaan disampaikan kepada Wajib Pajak, wakil, kuasa, pegawai, atau anggota keluarga yang telah dewasa dari Wajib Pajak.}}
 
-{{2|Ayat (2)}}
+{{1|Ayat (2)}}
 
-{{2|Batas waktu}} {{3|sebagaimana dimaksud pada}} {{2|ayat (1) dimaksudkan untuk memberikan kepastian hukum terhadap permohonan Wajib Pajak atau Pengusaha Kena Pajak sehingga bila batas waktu tersebut}} {{3|dilampaui}} {{2|dan Direktur Jenderal Pajak tidak memberikan suatu keputusan, permohonan tersebut dianggap dikabulkan.}}
+{{1|Batas waktu}} {{3|sebagaimana dimaksud pada}} {{1|ayat (1) dimaksudkan untuk memberikan kepastian hukum terhadap permohonan Wajib Pajak atau Pengusaha Kena Pajak sehingga bila batas waktu tersebut}} {{3|dilampaui}} {{1|dan Direktur Jenderal Pajak tidak memberikan suatu keputusan, permohonan tersebut dianggap dikabulkan.}}
 
-{{2|Selain itu, batas waktu tersebut dimaksudkan pula untuk kepentingan tertib administrasi perpajakan.}}
+{{1|Selain itu, batas waktu tersebut dimaksudkan pula untuk kepentingan tertib administrasi perpajakan.}}
 
-{{2|Ayat}} {{3|(3)}}
+{{1|Ayat}} {{3|(3)}}
 
-{{3|Jika}} {{2|Direktur Jenderal Pajak terlambat menerbitkan Surat Ketetapan Pajak Lebih Bayar, kepada Wajib Pajak diberikan imbalan bunga sebesar 2% (dua persen) per bulan, dihitung sejak berakhirnya jangka waktu sebagaimana dimaksud}} {{3|pada}} {{2|ayat (2) sampai dengan saat Surat Ketetapan Pajak Lebih Bayar diterbitkan,}} {{3|dan}} {{2|bagian dari bulan dihitung}} {{3|1 (satu)}} {{2|bulan.}}
+{{3|Jika}} {{1|Direktur Jenderal Pajak terlambat menerbitkan Surat Ketetapan Pajak Lebih Bayar,}} {{2|kepada Wajib Pajak}} {{1|diberikan imbalan bunga sebesar 2% (dua persen) per bulan, dihitung sejak berakhirnya jangka waktu sebagaimana dimaksud}} {{3|pada}} {{1|ayat (2) sampai dengan saat Surat Ketetapan Pajak Lebih Bayar diterbitkan,}} {{3|dan}} {{1|bagian dari bulan dihitung}} {{3|1 (satu)}} {{1|bulan.}}
 
 {{3|Ayat (4)}}
 
@@ -6262,6 +6216,28 @@ Dengan batas waktu tersebut dalam ayat (1) dimaksudkan untuk memberikan kepastia
 Ayat (3 )
 
 Dalam hal Direktur Jenderal Pajak terlambat menerbitkan Surat Ketetapan Pajak Lebih Bayar, maka kepada Wajib Pajak diberikan imbalan bunga sebesar 2% (dua persen) per bulan, dihitung sejak berakhirnya jangka waktu sebagaimana dimaksud dalam ayat (2) sampai dengan saat Surat Ketetapan Pajak Lebih Bayar diterbitkan, bagian dari bulan dihitung satu bulan.
+
+:::
+
+:::lama Lihat bunyi sebelum diubah oleh UU 16/2000
+
+Ayat (1)
+
+Terhadap permohonan pengembalian kelebihan pembayaran pajak harus diterbitkan surat ketetapan pajak selambat-lambatnya dua belas bulan sejak surat permohonan diterima secara lengkap, dalam arti bahwa Surat Pemberitahuan telah diisi lengkap sebagaimana dimaksud dalam Pasal 3.
+
+Untuk kegiatan ekspor dan penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak kepada Pemungut Pajak Pertambahan Nilai, jangka waktu tersebut dapat dipersingkat dengan keputusan Direktur Jenderal Pajak.
+
+Permohonan dapat disampaikan dengan cara mengisi kolom dalam Surat Pemberitahuan atau dengan surat tersendiri.
+
+Surat ketetapan pajak tersebut dapat berupa Surat Ketetapan Pajak Kurang Bayar sebagaimana dimaksud dalam Pasal 13, Surat Ketetapan Pajak Lebih Bayar sebagaimana dimaksud dalam Pasal 17 atau Surat Ketetapan Pajak Nihil sebagaimana dimaksud dalam Pasal 17A.
+
+Ayat (2)
+
+Dengan batas waktu tersebut pada ayat (1) dimaksudkan untuk memberikan kepastian hukum terhadap permohonan Wajib Pajak atau Pengusaha Kena Pajak, sehingga bila batas waktu tersebut dilewati dan Direktur Jenderal Pajak tidak memberikan suatu keputusan, maka permohonan tersebut dianggap dikabulkan. Selain itu, batas waktu tersebut dimaksudkan pula untuk kepentingan tertib administrasi perpajakan.
+
+Ayat (3)
+
+Dalam hal Direktur Jenderal Pajak terlambat menerbitkan Surat Ketetapan Pajak Lebih Bayar maka oleh Pemerintah diberikan imbalan bunga sebesar 2% (dua persen) per bulan kepada Wajib Pajak, dihitung sejak berakhirnya jangka waktu sebagaimana dimaksud pada ayat (2) sampai dengan saat Surat Ketetapan Pajak Lebih Bayar diterbitkan, bagian dari bulan dihitung satu bulan.
 
 :::
 
@@ -6545,7 +6521,7 @@ Jumlah yang masih harus dibayar Rp20.000.000,00
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 16); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 23)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 16); Diubah oleh UU 16/2000 (Pasal I angka 18); Diubah oleh UU 28/2007 (Pasal I angka 23)
 
 ### Pasal 18
 
@@ -6597,7 +6573,7 @@ Untuk tertibnya dan keseragaman tindakan dalam melaksanakan penagihan pajak, Men
 
 :::
 
-:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 24)
+:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 19); Diubah oleh UU 28/2007 (Pasal I angka 24)
 
 ### Pasal 19
 
@@ -6769,7 +6745,7 @@ Cukup jelas.
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 17); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 25)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 17); Diubah oleh UU 16/2000 (Pasal I angka 20); Diubah oleh UU 28/2007 (Pasal I angka 25)
 
 ### Pasal 20
 
@@ -6815,7 +6791,7 @@ Dalam hal terjadi suatu peristiwa atau keadaan sebagaimana dimaksud dalam Pasal 
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 5)
 
 ### {{6|Pasal 20A}}
 
@@ -6885,7 +6861,7 @@ Dalam hal terjadi suatu peristiwa atau keadaan sebagaimana dimaksud dalam Pasal 
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 18); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 26)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 18); Diubah oleh UU 16/2000 (Pasal I angka 21); Diubah oleh UU 28/2007 (Pasal I angka 26)
 
 ### Pasal 21
 
@@ -7003,7 +6979,7 @@ Cukup jelas.
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 19); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 27)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 19); Diubah oleh UU 16/2000 (Pasal I angka 22); Diubah oleh UU 28/2007 (Pasal I angka 27)
 
 ### Pasal 22
 
@@ -7103,7 +7079,7 @@ Dalam hal demikian kedaluwarsaan penagihan piutang pajak dihitung dari saat terj
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 20); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 28)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 20); Diubah oleh UU 16/2000 (Pasal I angka 23); Diubah oleh UU 28/2007 (Pasal I angka 28)
 
 ### Pasal 23
 
@@ -7159,7 +7135,7 @@ Cukup jelas.
 
 :::
 
-:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 29)
+:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 24); Diubah oleh UU 28/2007 (Pasal I angka 29)
 
 ### Pasal 24
 
@@ -7179,7 +7155,7 @@ Menteri Keuangan akan mengatur tata cara penghapusan dan menentukan besarnya jum
 
 :::
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 21); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 30); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 21); Diubah oleh UU 16/2000 (Pasal I angka 25); Diubah oleh UU 28/2007 (Pasal I angka 30); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 6)
 
 ### Pasal 25
 
@@ -7519,7 +7495,7 @@ Cukup jelas.
 
 :::
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 22); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 33); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 22); Diubah oleh UU 16/2000 (Pasal I angka 26); Diubah oleh UU 28/2007 (Pasal I angka 33); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 7)
 
 ### Pasal 27
 
@@ -7747,7 +7723,7 @@ Lihat penjelasan Pasal 25 ayat (6).
 
 :::
 
-:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 23); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 34)
+:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 23); Diubah oleh UU 16/2000 (Pasal I angka 27); Diubah oleh UU 28/2007 (Pasal I angka 34)
 
 ### {{1|Pasal 27A}}
 
@@ -7795,7 +7771,7 @@ Cukup jelas
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 8)
 
 ### {{6|Pasal 27C}}
 
@@ -7831,7 +7807,7 @@ Cukup jelas
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 24); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 35)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 24); Diubah oleh UU 16/2000 (Pasal I angka 28); Diubah oleh UU 28/2007 (Pasal I angka 35)
 
 ### Pasal 28
 
@@ -8201,7 +8177,7 @@ Pembukuan dan dokumen-dokumen yang berhubungan dengan kegiatan usaha atau perusa
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 25); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 36)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 25); Diubah oleh UU 16/2000 (Pasal I angka 29); Diubah oleh UU 28/2007 (Pasal I angka 36)
 
 ### Pasal 29
 
@@ -8479,7 +8455,7 @@ Dalam hal demikian Direktur Jenderal Pajak diberi wewenang untuk melakukan tinda
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 26); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 39)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 26); Diubah oleh UU 16/2000 (Pasal I angka 30); Diubah oleh UU 28/2007 (Pasal I angka 39)
 
 ### Pasal 31
 
@@ -8515,7 +8491,7 @@ Untuk terlaksananya keseragaman, ketertiban, dan kesatuan tindakan pelaksanaan p
 
 :::
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 27); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 40); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 27); Diubah oleh UU 16/2000 (Pasal I angka 31); Diubah oleh UU 28/2007 (Pasal I angka 40); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 9)
 
 ### Pasal 32
 
@@ -8649,7 +8625,7 @@ Ayat ini memberikan kelonggaran dari kesempatan bagi Wajib Pajak untuk minta ban
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 10)
 
 ### {{6|Pasal 32A}}
 
@@ -8699,7 +8675,7 @@ Ayat ini memberikan kelonggaran dari kesempatan bagi Wajib Pajak untuk minta ban
 
 :::
 
-:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 41)
+:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 32); Diubah oleh UU 28/2007 (Pasal I angka 41)
 
 ### Pasal 33
 
@@ -8721,7 +8697,7 @@ Sesuai dengan prinsip beban pembayaran pajak untuk Pajak Pertambahan Nilai Baran
 
 :::
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 28); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 42); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 28); Diubah oleh UU 16/2000 (Pasal I angka 33); Diubah oleh UU 28/2007 (Pasal I angka 42); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 11)
 
 ### Pasal 34
 
@@ -9021,7 +8997,7 @@ Cukup jelas.
 
 :::
 
-:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 45)
+:::ubah 3 Diubah oleh UU 16/2000 (Pasal I angka 34); Diubah oleh UU 28/2007 (Pasal I angka 45)
 
 ### Pasal 36
 
@@ -9089,7 +9065,7 @@ Cukup jelas.
 
 :::
 
-:::ubah 3 Disisipkan oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 46)
+:::ubah 3 Disisipkan oleh UU 16/2000 (Pasal I angka 35); Diubah oleh UU 28/2007 (Pasal I angka 46)
 
 ### {{2|Pasal 36A}}
 
@@ -9169,7 +9145,7 @@ Dalam rangka meningkatkan pelayanan kepada Wajib Pajak dan meningkatkan kemampua
 
 :::
 
-:::ubah 2 Diubah oleh UU 16/2000 (Pasal I angka 17)
+:::ubah 2 Diubah oleh UU 16/2000 (Pasal I angka 36)
 
 ### Pasal 37
 
@@ -9199,7 +9175,7 @@ Sesuai dengan keadaan ekonomi keuangan, nilai uang akan dapat berubah-ubah. Kare
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 30); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 49)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 30); Diubah oleh UU 16/2000 (Pasal I angka 37); Diubah oleh UU 28/2007 (Pasal I angka 49)
 
 ### Pasal 38
 
@@ -9245,7 +9221,7 @@ Kealpaan sebagaimana dimaksud dalam Pasal ini berarti tidak sengaja, lalai, tida
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 31); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 50)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 31); Diubah oleh UU 16/2000 (Pasal I angka 38); Diubah oleh UU 28/2007 (Pasal I angka 50)
 
 ### Pasal 39
 
@@ -9317,7 +9293,7 @@ Untuk mencegah terjadinya pengulangan tindak pidana di bidang perpajakan, maka b
 
 :::
 
-:::ubah 6 Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 12)
 
 ### Pasal 40
 
@@ -9333,7 +9309,7 @@ Tindak pidana di bidang perpajakan daluwarsa sepuluh tahun, dari sejak saat terh
 
 :::
 
-:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 32); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 52)
+:::ubah 3 Diubah oleh UU 9/1994 (Pasal I angka 32); Diubah oleh UU 16/2000 (Pasal I angka 39); Diubah oleh UU 28/2007 (Pasal I angka 52)
 
 ### Pasal 41
 
@@ -9411,7 +9387,7 @@ Tuntutan pidana terhadap pelanggaran kerahasiaan sebagaimana dimaksud dalam ayat
 
 :::
 
-:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 33); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 53)
+:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 33); Diubah oleh UU 16/2000 (Pasal I angka 40); Diubah oleh UU 28/2007 (Pasal I angka 53)
 
 ### {{1|Pasal 41A}}
 
@@ -9431,7 +9407,7 @@ Agar pihak ketiga memenuhi permintaan Direktur Jenderal Pajak sebagaimana diatur
 
 :::
 
-:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 33); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 54)
+:::ubah 3 Disisipkan oleh UU 9/1994 (Pasal I angka 33); Diubah oleh UU 16/2000 (Pasal I angka 41); Diubah oleh UU 28/2007 (Pasal I angka 54)
 
 ### {{1|Pasal 41B}}
 
@@ -9515,7 +9491,7 @@ Ketentuan pidana di bidang perpajakan tidak saja ditujukan kepada diri Wajib Paj
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 28/2007 (Pasal I angka 56); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 28/2007 (Pasal I angka 57); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 13)
 
 ### {{3|Pasal 43A}}
 
@@ -9565,7 +9541,7 @@ Cukup jelas.
 
 :::
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 36); Diubah oleh UU 16/2000 (Pasal I angka 17); Diubah oleh UU 28/2007 (Pasal I angka 56); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 36); Diubah oleh UU 16/2000 (Pasal I angka 42); Diubah oleh UU 28/2007 (Pasal I angka 58); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 14)
 
 ### Pasal 44
 
@@ -9715,7 +9691,7 @@ Cukup jelas.
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 9/1994 (Pasal I angka 37); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 9/1994 (Pasal I angka 37); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 15)
 
 ### {{1|Pasal 44A}}
 
@@ -9745,7 +9721,7 @@ Dalam hal penyidikan tindak pidana di bidang perpajakan dihentikan kecuali karen
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 9/1994 (Pasal I angka 37); Diubah oleh UU 28/2007 (Pasal I angka 56); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 9/1994 (Pasal I angka 37); Diubah oleh UU 28/2007 (Pasal I angka 59); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 16)
 
 ### {{1|Pasal 44B}}
 
@@ -9817,7 +9793,7 @@ Cukup jelas
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 17)
 
 ### {{6|Pasal 44C}}
 
@@ -9837,7 +9813,15 @@ Cukup jelas
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 2)
+:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 17)
+
+### {{6|Pasal 44D}}
+
+{{6|Cukup jelas.}}
+
+:::
+
+:::ubah 6 Disisipkan oleh UU 7/2021 (HPP) (Pasal 2 angka 19)
 
 ### {{6|Pasal 44E}}
 
@@ -9859,7 +9843,7 @@ Ordonansi Pajak Perseroan 1925 dan Undang-undang Pajak atas Bunga, Dividen, dan 
 
 Ketentuan Undang-undang ini baru berlaku terhadap penghasilan kena pajak yang diterima atau diperoleh dalam bidang penambangan minyak dan gas bumi yang dilakukan dalam bentuk perjanjian Kontrak Karya dan Kontrak Bagi Hasil, apabila perjanjian Kontrak Karya dan Kontrak Bagi Hasil tersebut dibuat setelah berlakunya Undang-undang ini.
 
-:::ubah 2 Disisipkan oleh UU 16/2000 (Pasal I angka 17)
+:::ubah 2 Disisipkan oleh UU 16/2000 (Pasal I angka 43)
 
 ### {{2|Pasal 47A}}
 
