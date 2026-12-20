@@ -5,23 +5,23 @@ nomor: "UU 4/2009 jo. UU 2/2025"
 tahun: 2025
 judul: "Pertambangan Mineral dan Batubara (Satu Naskah)"
 status: "Konsolidasi tidak resmi"
-catatan: "UU 4/2009 sebagaimana diubah UU 3/2020, UU 11/2020 (Cipta Kerja, Pasal 39) dan UU 2/2025. Perubahan oleh UU 6/2023 belum dimasukkan"
-sumber_pdf: "UU Nomor 4 Tahun 2009 - Pertambangan Mineral dan Batubara.pdf; UU Nomor 3 Tahun 2020 - Perubahan atas UU Nomor 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf; UU Nomor 2 Tahun 2025 - Perubahan Keempat atas UU Nomor 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara.pdf"
+catatan: "Draf OCR. Termasuk Pasal 39 UU 11/2020 dan Pasal 39 Perpu 2/2022 beserta penjelasan. Periksa PDF sebelum mengutip."
+sumber_pdf: "UU Nomor 4 Tahun 2009 - Pertambangan Mineral dan Batubara.pdf; UU Nomor 3 Tahun 2020 - Perubahan atas UU Nomor 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf; UU Nomor 2 Tahun 2025 - Perubahan Keempat atas UU Nomor 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara.pdf; Perpu Nomor 2 Tahun 2022 - Cipta Kerja.pdf"
 halaman: 221
 ---
+> **Draf untuk pemeriksaan.** Teks Cipta Kerja dan penjelasannya berasal dari konversi otomatis. Hasil OCR dapat keliru, termasuk angka dan rujukan pasal. Cocokkan dengan PDF asli sebelum mengutip. Riwayat menampilkan UU 11/2020 dan Perpu 2/2022 secara berurutan.
+>
 > **Naskah Satu Naskah (konsolidasi tidak resmi).** Teks ini menggabungkan UU 4/2009 tentang Pertambangan Mineral dan Batubara dengan perubahannya supaya mudah dibaca. Yang berlaku tetap naskah resmi masing-masing undang-undang.
 >
 > **Keterangan warna:**
 >
 > {{1|Perubahan 1}}: UU 3/2020
 >
-> {{2|Perubahan 2}}: UU 11/2020 tentang Cipta Kerja, Pasal 39 (penjelasannya belum dimasukkan)
+> {{2|Perubahan 2}}: UU 11/2020 tentang Cipta Kerja, Pasal 39
 >
-> {{3|Perubahan 3}}: UU 6/2023 (penetapan Perpu 2/2022 tentang Cipta Kerja): **belum dimasukkan**
+> {{3|Perubahan 3}}: Perpu 2/2022 tentang Cipta Kerja, Pasal 39 (ditetapkan dengan UU 6/2023)
 >
 > {{4|Perubahan 4}}: UU 2/2025
->
-> **Perhatian:** perubahan 3 (UU 6/2023) belum dimasukkan; pasal yang diubah UU 6/2023 dan tidak diubah lagi oleh UU 2/2025 masih memakai bunyi sebelumnya.
 >
 > Pasal yang berubah diberi kotak; warna kotak mengikuti perubahan terakhirnya, dan labelnya menyebut semua perubahan atas pasal itu. Di dalam kotak, tiap kata distabilo menurut perubahan yang memasukkannya. Bunyi sebelum setiap perubahan dapat dibuka lewat "Lihat bunyi sebelum diubah". Pasal tanpa kotak tidak pernah diubah sejak 2009.
 
@@ -3868,15 +3868,27 @@ c. pendapatan lain yang sah berdasarkan ketentuan peraturan perundang-undangan.
 
 :::
 
-:::ubah 2 Disisipkan oleh UU 11/2020 (Cipta Kerja) (Pasal 39 angka 1)
+:::ubah 3 Disisipkan oleh UU 11/2020 (Cipta Kerja) (Pasal 39 angka 1); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 39 angka 1)
 
 ### {{2|Pasal 128A}}
 
-(1) {{2|Pelaku usaha yang melakukan peningkatan nilai tambah batu bara sebagaimana dimaksud dalam Pasal 102 ayat (2), dapat diberikan perlakuan tertentu terhadap kewajiban penerimaan negara sebagaimana dimaksud dalam Pasal 128.}}
+(1) {{3|Pemegang IUP atau IUPK pada tahap kegiatan Operasi Produksi}} {{2|yang melakukan}} {{3|Pengembangan dan/atau Pemanfaatan Batubara}} {{2|sebagaimana dimaksud dalam Pasal 102 ayat (2) dapat diberikan perlakuan tertentu terhadap kewajiban penerimaan negara sebagaimana dimaksud dalam}}
 
-(2) {{2|Pemberian perlakuan tertentu terhadap kewajiban penerimaan negara sebagaimana dimaksud pada ayat (1) untuk kegiatan peningkatan nilai tambah batu bara dapat berupa pengenaan royalti sebesar 0% (nol persen).}}
+{{2|Pasal 128}}
+
+(2) {{2|Pemberian perlakuan tertentu terhadap kewajiban penerimaan negara sebagaimana dimaksud pada ayat (1) untuk kegiatan}} {{3|Pengembangan dan/atau Pemanfaatan Batubara}} {{2|dapat berupa pengenaan}} {{3|iuran produksi/royalti}} {{2|sebesar 0% (nol persen).}}
 
 (3) {{2|Ketentuan lebih lanjut mengenai perlakuan tertentu sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Pemerintah.}}
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
+
+(1) Pelaku usaha yang melakukan peningkatan nilai tambah batu bara sebagaimana dimaksud dalam Pasal 102 ayat (2), dapat diberikan perlakuan tertentu terhadap kewajiban penerimaan negara sebagaimana dimaksud dalam Pasal 128.
+
+(2) Pemberian perlakuan tertentu terhadap kewajiban penerimaan negara sebagaimana dimaksud pada ayat (1) untuk kegiatan peningkatan nilai tambah batu bara dapat berupa pengenaan royalti sebesar 0% (nol persen).
+
+(3) Ketentuan lebih lanjut mengenai perlakuan tertentu sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Pemerintah.
+
+:::
 
 :::
 
@@ -4436,11 +4448,17 @@ b. {{1|penempatan dana jaminan Reklamasi dan/atau dana jaminan Pascatambang,}}
 
 :::
 
-:::ubah 2 Diubah oleh UU 3/2020 (Pasal I angka 115); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 39 angka 2)
+:::ubah 3 Diubah oleh UU 3/2020 (Pasal I angka 115); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 39 angka 2); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 39 angka 2)
 
 ### Pasal 162
 
-Setiap orang yang merintangi atau mengganggu kegiatan usaha pertambangan dari pemegang IUP, {{1|IUPK, IPR}} atau {{1|SIPB}} yang telah memenuhi syarat-syarat sebagaimana dimaksud dalam Pasal {{2|86F huruf b dan Pasal}} 136 ayat (2) dipidana dengan pidana kurungan paling lama 1 (satu) tahun atau denda paling banyak Rp100.000.000,00 (seratus juta rupiah).
+Setiap Orang yang merintangi atau mengganggu kegiatan Usaha Pertambangan dari pemegang IUP, {{1|IUPK, IPR,}} atau {{1|SIPB}} yang telah memenuhi syarat-syarat sebagaimana dimaksud dalam {{3|Pasal 70,}} Pasal {{2|86F huruf b, dan Pasal}} 136 ayat (2) dipidana dengan pidana kurungan paling lama 1 (satu) tahun atau denda paling banyak Rp100.000.000,00 (seratus juta rupiah).
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
+
+Setiap orang yang merintangi atau mengganggu kegiatan usaha pertambangan dari pemegang IUP, IUPK, IPR atau SIPB yang telah memenuhi syarat-syarat sebagaimana dimaksud dalam Pasal 86F huruf b dan Pasal 136 ayat (2) dipidana dengan pidana kurungan paling lama 1 (satu) tahun atau denda paling banyak Rp100.000.000,00 (seratus juta rupiah).
+
+:::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
@@ -7790,6 +7808,20 @@ Cukup jelas.
 
 :::
 
+:::ubah 3 Disisipkan oleh UU 11/2020 (Cipta Kerja) (Pasal 39 angka 1); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 39 angka 1)
+
+### {{2|Pasal 128A}}
+
+{{2|Cukup jelas.}}
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
+
+Cukup jelas.
+
+:::
+
+:::
+
 :::ubah 1 Diubah oleh UU 3/2020 (Pasal I angka 96)
 
 ### Pasal 129
@@ -8112,11 +8144,23 @@ Cukup jelas.
 
 :::
 
-:::ubah 1 Diubah oleh UU 3/2020 (Pasal I angka 115)
+:::ubah 3 Diubah oleh UU 3/2020 (Pasal I angka 115); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 39 angka 2); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 39 angka 2)
 
 ### Pasal 162
 
 Cukup jelas.
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
+
+Cukup jelas.
+
+:::
+
+:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
+
+Cukup jelas.
+
+:::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 3/2020
 

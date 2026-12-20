@@ -1,14 +1,16 @@
 ---
 id: satu-uu-8-1983
 kategori: satu-naskah
-nomor: "UU 8/1983 jo. UU 7/2021"
-tahun: 2021
+nomor: "UU 8/1983 jo. UU 6/2023"
+tahun: 2023
 judul: "Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah (Satu Naskah)"
 status: "Konsolidasi tidak resmi"
-catatan: "UU 8/1983 sebagaimana diubah UU 11/1994, 18/2000, 42/2009, dan UU 7/2021 (HPP) Pasal 4. Perubahan oleh Cipta Kerja (UU 11/2020 dan Perpu 2/2022) belum dimasukkan"
-sumber_pdf: "UU Nomor 8 Tahun 1983 - Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah.pdf; UU Nomor 11 Tahun 1994 - Perubahan atas UU Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah.pdf; UU Nomor 18 Tahun 2000 - Perubahan Kedua atas UU Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah.pdf; UU Nomor 42 Tahun 2009 - Perubahan Ketiga atas UU Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah.pdf; UU Nomor 7 Tahun 2021 - Harmonisasi Peraturan Perpajakan (Penjelasan).pdf; UU Nomor 7 Tahun 2021 - Harmonisasi Peraturan Perpajakan.pdf"
+catatan: "Draf OCR. Termasuk Pasal 112 UU 11/2020 dan Pasal 112 Perpu 2/2022 beserta penjelasan. Periksa PDF sebelum mengutip."
+sumber_pdf: "UU Nomor 8 Tahun 1983 - Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah.pdf; UU Nomor 11 Tahun 1994 - Perubahan atas UU Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah.pdf; UU Nomor 18 Tahun 2000 - Perubahan Kedua atas UU Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah.pdf; UU Nomor 42 Tahun 2009 - Perubahan Ketiga atas UU Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah.pdf; UU Nomor 7 Tahun 2021 - Harmonisasi Peraturan Perpajakan (Penjelasan).pdf; UU Nomor 7 Tahun 2021 - Harmonisasi Peraturan Perpajakan.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf; Perpu Nomor 2 Tahun 2022 - Cipta Kerja.pdf"
 halaman: 449
 ---
+> **Draf untuk pemeriksaan.** Teks Cipta Kerja dan penjelasannya berasal dari konversi otomatis. Hasil OCR dapat keliru, termasuk angka dan rujukan pasal. Cocokkan dengan PDF asli sebelum mengutip. Riwayat menampilkan UU 11/2020 dan Perpu 2/2022 secara berurutan.
+>
 > **Naskah Satu Naskah (konsolidasi tidak resmi).** Teks ini menggabungkan UU 8/1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah (PPN) dengan perubahannya supaya mudah dibaca. Yang berlaku tetap naskah resmi masing-masing undang-undang.
 >
 > **Keterangan warna:**
@@ -19,13 +21,11 @@ halaman: 449
 >
 > {{3|Perubahan 3}}: UU 42/2009
 >
-> {{4|Perubahan 4}}: UU 11/2020 tentang Cipta Kerja: **belum dimasukkan** (naskahnya belum dikonversi)
+> {{4|Perubahan 4}}: UU 11/2020 tentang Cipta Kerja, Pasal 112
 >
 > {{5|Perubahan 5}}: UU 7/2021 tentang Harmonisasi Peraturan Perpajakan (HPP), Pasal 4
 >
-> {{6|Perubahan 6}}: Perpu 2/2022 tentang Cipta Kerja (ditetapkan dengan UU 6/2023): **belum dimasukkan**
->
-> **Perhatian:** karena perubahan 4 dan 6 belum dimasukkan, pasal yang diubah Cipta Kerja dan tidak diubah lagi oleh HPP masih memakai bunyi sebelum Cipta Kerja. Pasal yang diubah HPP sudah memakai bunyi HPP.
+> {{6|Perubahan 6}}: Perpu 2/2022 tentang Cipta Kerja, Pasal 112 (ditetapkan dengan UU 6/2023)
 >
 > Pasal yang berubah diberi kotak; warna kotak mengikuti perubahan terakhirnya, dan labelnya menyebut semua perubahan atas pasal itu. Di dalam kotak, tiap kata distabilo menurut perubahan yang memasukkannya. Bunyi sebelum setiap perubahan dapat dibuka lewat "Lihat bunyi sebelum diubah". Pasal tanpa kotak tidak pernah diubah sejak 1983.
 
@@ -374,7 +374,7 @@ w. Masa Pajak adalah jangka waktu yang lamanya sama dengan satu bulan takwim, ke
 
 :::
 
-:::ubah 3 Disisipkan oleh UU 18/2000 (Pasal I angka 2); Diubah oleh UU 42/2009 (Pasal I angka 2)
+:::ubah 6 Disisipkan oleh UU 18/2000 (Pasal I angka 2); Diubah oleh UU 42/2009 (Pasal I angka 2); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 112 angka 1); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 112 angka 1)
 
 ### {{2|Pasal 1A}}
 
@@ -382,7 +382,7 @@ w. Masa Pajak adalah jangka waktu yang lamanya sama dengan satu bulan takwim, ke
 
 a. {{2|penyerahan hak atas Barang Kena Pajak karena suatu perjanjian;}}
 
-b. {{2|pengalihan Barang Kena Pajak karena suatu perjanjian sewa beli}} {{3|dan/atau}} {{2|perjanjian}} {{3|sewa guna usaha (leasing);}}
+b. {{2|pengalihan Barang Kena Pajak karena suatu perjanjian sewa beli}} {{3|dan/atau}} {{2|perjanjian}} {{3|sewa guna usaha}} {{6|(leasirq);}}
 
 c. {{2|penyerahan Barang Kena Pajak kepada pedagang perantara atau melalui juru lelang;}}
 
@@ -390,9 +390,9 @@ d. {{2|pemakaian sendiri}} {{3|dan/atau}} {{2|pemberian cuma-cuma atas Barang Ke
 
 e. {{2|Barang Kena Pajak}} {{3|berupa persediaan dan/atau}} {{2|aktiva yang menurut tujuan semula tidak untuk diperjualbelikan, yang masih tersisa pada saat pembubaran perusahaan;}}
 
-f. {{2|penyerahan Barang Kena Pajak dari pusat ke cabang atau sebaliknya}} {{3|dan/atau}} {{2|penyerahan Barang Kena Pajak antar cabang;}}
+f. {{2|penyerahan Barang Kena Pajak dari pusat ke cabang atau sebaliknya}} {{3|dan/atau}} {{2|penyerahan Barang Kena Pajak}} {{4|antarcabang;}}
 
-g. {{2|penyerahan Barang Kena Pajak secara konsinyasi;}} {{3|dan}}
+{{6|C.}} {{4|dihapus;}} {{3|dan}}
 
 h. {{3|penyerahan Barang Kena Pajak oleh Pengusaha Kena Pajak dalam rangka perjanjian pembiayaan yang dilakukan berdasarkan prinsip syariah, yang penyerahannya dianggap langsung dari Pengusaha Kena Pajak kepada pihak yang membutuhkan Barang Kena Pajak.}}
 
@@ -404,9 +404,79 @@ b. {{2|penyerahan Barang Kena Pajak untuk jaminan}} {{3|utang-piutang;}}
 
 c. {{2|penyerahan Barang Kena Pajak sebagaimana dimaksud}} {{3|pada}} {{2|ayat (1) huruf f dalam hal Pengusaha Kena Pajak}} {{3|melakukan}} {{2|pemusatan tempat pajak terutang;}}
 
-d. {{3|pengalihan Barang Kena Pajak dalam rangka penggabungan, peleburan, pemekaran, pemecahan, dan pengambilalihan usaha dengan syarat pihak yang melakukan pengalihan dan yang menerima pengalihan adalah Pengusaha Kena Pajak; dan}}
+d. {{3|pengalihan Barang Kena Pajak dalam rangka penggabungan, peleburan, pemekaran, pemecahan, dan pengambilalihan usaha,}} {{4|serta pengalihan Barang Kena Pajak untuk}} {{6|tqiuan}} {{4|setoran modal pengganti saham,}} {{3|dengan syarat pihak yang melakukan pengalihan dan yang menerima pengalihan adalah Pengusaha Kena Pajak; dan}}
 
-e. {{3|Barang Kena Pajak berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan, yang masih tersisa pada saat pembubaran perusahaan, dan yang Pajak Masukan atas perolehannya tidak dapat dikreditkan sebagaimana dimaksud dalam Pasal 9 ayat (8) huruf b dan huruf c.}}
+e. {{3|Barang Kena Pajak berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan, yang masih tersisa pada saat pembubaran perusahaan, dan yang Pajak Masukan atas perolehannya tidak dapat dikreditkan sebagaimana dimaksud dalam}}
+
+{{3|Pasal 9 ayat (8) huruf b.}}
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
+
+(1) Yang termasuk dalam pengertian penyerahan Barang Kena Pajak adalah:
+
+a. penyerahan hak atas Barang Kena Pajak karena suatu perjanjian;
+
+b. pengalihan Barang Kena Pajak karena suatu perjanjian sewa beli dan/atau perjanjian sewa guna usaha (leasing);
+
+c. penyerahan Barang Kena Pajak kepada pedagang perantara atau melalui juru lelang;
+
+d. pemakaian sendiri dan/atau pemberian cuma-cuma atas Barang Kena Pajak;
+
+e. Barang Kena Pajak berupa persediaan dan/atau aktiva yang menurut tujuan semula tidak untuk diperjualbelikan, yang masih tersisa pada saat pembubaran perusahaan;
+
+f. penyerahan Barang Kena Pajak dari pusat ke cabang atau sebaliknya dan/atau penyerahan Barang Kena Pajak antarcabang;
+
+g. dihapus; dan
+
+h. penyerahan Barang Kena Pajak oleh Pengusaha Kena Pajak dalam rangka perjanjian pembiayaan yang dilakukan berdasarkan prinsip syariah, yang penyerahannya dianggap langsung dari Pengusaha Kena Pajak kepada pihak yang membutuhkan Barang Kena Pajak.
+
+(2) Yang tidak termasuk dalam pengertian penyerahan Barang Kena Pajak adalah:
+
+a. penyerahan Barang Kena Pajak kepada makelar sebagaimana dimaksud dalam Kitab Undang-Undang Hukum Dagang;
+
+b. penyerahan Barang Kena Pajak untuk jaminan utang-piutang;
+
+c. penyerahan Barang Kena Pajak sebagaimana dimaksud pada ayat (1) huruf f dalam hal Pengusaha Kena Pajak melakukan pemusatan tempat pajak terutang;
+
+d. pengalihan Barang Kena Pajak dalam rangka penggabungan, peleburan, pemekaran, pemecahan, dan pengambilalihan usaha, serta pengalihan Barang Kena Pajak untuk tujuan setoran modal pengganti saham, dengan syarat pihak yang melakukan pengalihan dan yang menerima pengalihan adalah Pengusaha Kena Pajak; dan
+
+e. Barang Kena Pajak berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan, yang masih tersisa pada saat pembubaran perusahaan, dan yang Pajak Masukan atas perolehannya tidak dapat dikreditkan sebagaimana dimaksud dalam Pasal 9 ayat (8) huruf b dan huruf c.
+
+:::
+
+:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
+
+(1) Yang termasuk dalam pengertian penyerahan Barang Kena Pajak adalah:
+
+a. penyerahan hak atas Barang Kena Pajak karena suatu perjanjian;
+
+b. pengalihan Barang Kena Pajak karena suatu perjanjian sewa beli dan/atau perjanjian sewa guna usaha (leasing);
+
+c. penyerahan Barang Kena Pajak kepada pedagang perantara atau melalui juru lelang;
+
+d. pemakaian sendiri dan/atau pemberian cuma-cuma atas Barang Kena Pajak;
+
+e. Barang Kena Pajak berupa persediaan dan/atau aktiva yang menurut tujuan semula tidak untuk diperjualbelikan, yang masih tersisa pada saat pembubaran perusahaan;
+
+f. penyerahan Barang Kena Pajak dari pusat ke cabang atau sebaliknya dan/atau penyerahan Barang Kena Pajak antar cabang;
+
+g. penyerahan Barang Kena Pajak secara konsinyasi; dan
+
+h. penyerahan Barang Kena Pajak oleh Pengusaha Kena Pajak dalam rangka perjanjian pembiayaan yang dilakukan berdasarkan prinsip syariah, yang penyerahannya dianggap langsung dari Pengusaha Kena Pajak kepada pihak yang membutuhkan Barang Kena Pajak.
+
+(2) Yang tidak termasuk dalam pengertian penyerahan Barang Kena Pajak adalah:
+
+a. penyerahan Barang Kena Pajak kepada makelar sebagaimana dimaksud dalam Kitab Undang-Undang Hukum Dagang;
+
+b. penyerahan Barang Kena Pajak untuk jaminan utang-piutang;
+
+c. penyerahan Barang Kena Pajak sebagaimana dimaksud pada ayat (1) huruf f dalam hal Pengusaha Kena Pajak melakukan pemusatan tempat pajak terutang;
+
+d. pengalihan Barang Kena Pajak dalam rangka penggabungan, peleburan, pemekaran, pemecahan, dan pengambilalihan usaha dengan syarat pihak yang melakukan pengalihan dan yang menerima pengalihan adalah Pengusaha Kena Pajak; dan
+
+e. Barang Kena Pajak berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan, yang masih tersisa pada saat pembubaran perusahaan, dan yang Pajak Masukan atas perolehannya tidak dapat dikreditkan sebagaimana dimaksud dalam Pasal 9 ayat (8) huruf b dan huruf c.
+
+:::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 42/2009
 
@@ -624,7 +694,7 @@ b. diatur penyerahan jenis-jenis jasa yang dikenakan Pajak Pertambahan Nilai.
 
 :::
 
-:::ubah 5 Disisipkan oleh UU 11/1994 (Pasal I angka 7); Diubah oleh UU 18/2000 (Pasal I angka 7); Diubah oleh UU 42/2009 (Pasal I angka 5); Diubah oleh UU 7/2021 (HPP) (Pasal 4 angka 1)
+:::ubah 5 Disisipkan oleh UU 11/1994 (Pasal I angka 7); Diubah oleh UU 18/2000 (Pasal I angka 7); Diubah oleh UU 42/2009 (Pasal I angka 5); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 112 angka 2); Diubah oleh UU 7/2021 (HPP) (Pasal 4 angka 1)
 
 ### {{1|Pasal 4A}}
 
@@ -677,6 +747,58 @@ p. {{5|dihapus;}} {{3|dan}}
 q. {{3|jasa boga atau katering,}} {{5|meliputi semua kegiatan pelayanan penyediaan makanan dan minuman yang merupakan objek pajak daerah dan retribusi daerah sesuai dengan ketentuan peraturan perundang-undangan di bidang pajak daerah dan retribusi daerah.}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
+
+(1) Dihapus.
+
+(2) Jenis barang yang tidak dikenai Pajak Pertambahan Nilai adalah barang tertentu dalam kelompok barang sebagai berikut:
+
+a. barang hasil pertambangan atau hasil pengeboran yang diambil langsung dari sumbernya, tidak termasuk hasil pertambangan batu bara;
+
+b. barang kebutuhan pokok yang sangat dibutuhkan oleh rakyat banyak;
+
+c. makanan dan minuman yang disajikan di hotel, restoran, rumah makan, warung, dan sejenisnya, meliputi makanan dan minuman baik yang dikonsumsi di tempat maupun tidak, termasuk makanan dan minuman yang diserahkan oleh usaha jasa boga atau katering; dan
+
+d. uang, emas batangan, dan surat berharga.
+
+(3) Jenis jasa yang tidak dikenai Pajak Pertambahan Nilai adalah jasa tertentu dalam kelompok jasa sebagai berikut:
+
+a. jasa pelayanan kesehatan medis;
+
+b. jasa pelayanan sosial;
+
+c. jasa pengiriman surat dengan perangko;
+
+d. jasa keuangan;
+
+e. jasa asuransi;
+
+f. jasa keagamaan;
+
+g. jasa pendidikan;
+
+h. jasa kesenian dan hiburan;
+
+i. jasa penyiaran yang tidak bersifat iklan;
+
+j. jasa angkutan umum di darat dan di air serta jasa angkutan udara dalam negeri yang menjadi bagian yang tidak terpisahkan dari jasa angkutan udara luar negeri;
+
+k. jasa tenaga kerja;
+
+l. jasa perhotelan;
+
+m. jasa yang disediakan oleh pemerintah dalam rangka menjalankan pemerintahan secara umum;
+
+n. jasa penyediaan tempat parkir;
+
+o. jasa telepon umum dengan menggunakan uang logam;
+
+p. jasa pengiriman uang dengan wesel pos; dan
+
+q. jasa boga atau katering.
+
+:::
+
+:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Dihapus.
 
@@ -1008,7 +1130,7 @@ c. ekspor Jasa Kena Pajak.
 
 :::
 
-:::ubah 5 Diubah oleh UU 11/1994 (Pasal I angka 13); Diubah oleh UU 18/2000 (Pasal I angka 11); Diubah oleh UU 42/2009 (Pasal I angka 11); Diubah oleh UU 7/2021 (HPP) (Pasal 4 angka 4)
+:::ubah 5 Diubah oleh UU 11/1994 (Pasal I angka 13); Diubah oleh UU 18/2000 (Pasal I angka 11); Diubah oleh UU 42/2009 (Pasal I angka 11); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 112 angka 3); Diubah oleh UU 7/2021 (HPP) (Pasal 4 angka 4)
 
 ### Pasal 9
 
@@ -1016,7 +1138,7 @@ c. ekspor Jasa Kena Pajak.
 
 (2) Pajak Masukan dalam suatu Masa Pajak dikreditkan dengan Pajak Keluaran {{3|dalam}} Masa {{1|Pajak}} yang sama.
 
-(2a) {{3|Bagi Pengusaha Kena Pajak yang}} {{2|belum}} {{3|melakukan penyerahan}} {{5|Barang Kena Pajak dan/atau Jasa Kena Pajak dan/atau ekspor Barang Kena Pajak dan/atau Jasa Kena}} {{2|Pajak, Pajak Masukan}} {{3|atas perolehan}} {{5|Barang Kena Pajak}} {{3|dan/atau}} {{5|Jasa Kena Pajak,}} {{3|impor Barang}} {{5|Kena Pajak, serta pemanfaatan Barang Kena Pajak Tidak Berwujud dan/atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean di dalam Daerah Pabean}} {{2|dapat dikreditkan}} {{5|sepanjang memenuhi ketentuan pengkreditan sesuai dengan Undang-Undang ini.}}
+(2a) {{3|Bagi Pengusaha Kena Pajak yang}} {{2|belum}} {{3|melakukan penyerahan}} {{4|Barang Kena Pajak dan/atau Jasa Kena Pajak dan/atau ekspor Barang Kena Pajak dan/atau Jasa Kena}} {{2|Pajak, Pajak Masukan}} {{3|atas perolehan}} {{4|Barang Kena Pajak}} {{3|dan/atau}} {{4|Jasa Kena Pajak,}} {{3|impor Barang}} {{4|Kena Pajak, serta pemanfaatan Barang Kena Pajak Tidak Berwujud dan/atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean di dalam Daerah Pabean}} {{2|dapat dikreditkan}} {{4|sepanjang memenuhi ketentuan pengkreditan sesuai dengan Undang-Undang ini.}}
 
 (2b) {{3|Pajak Masukan yang dikreditkan harus menggunakan Faktur Pajak yang memenuhi persyaratan sebagaimana dimaksud dalam Pasal 13 ayat (5) dan ayat (9).}}
 
@@ -1038,7 +1160,7 @@ d. {{3|Pengusaha Kena Pajak yang melakukan ekspor Barang Kena Pajak Tidak Berwuj
 
 e. {{3|Pengusaha Kena Pajak yang melakukan ekspor Jasa Kena Pajak; dan/atau}}
 
-f. {{5|dihapus.}}
+f. {{4|dihapus.}}
 
 (4c) {{3|Pengembalian kelebihan Pajak Masukan kepada Pengusaha Kena Pajak sebagaimana dimaksud pada ayat (4b) huruf a sampai dengan huruf e, yang mempunyai kriteria sebagai Pengusaha Kena Pajak berisiko rendah, dilakukan dengan pengembalian pendahuluan kelebihan pajak sesuai ketentuan sebagaimana dimaksud dalam Pasal 17C ayat (1) Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan dan perubahannya.}}
 
@@ -1060,33 +1182,33 @@ a. {{1|penyerahan}} yang {{1|terutang pajak}} {{5|dan Pajak Masukan yang berkena
 
 b. {{5|penyerahan yang terutang pajak dan Pajak Masukan yang berkenaan dengan penyerahannya tidak dapat dikreditkan dan/atau}} {{1|penyerahan yang tidak terutang pajak, sedangkan Pajak Masukan}} {{5|sehubungan dengan}} {{1|penyerahan yang terutang}} pajak {{5|sebagaimana dimaksud dalam huruf a}} tidak dapat diketahui dengan pasti, jumlah Pajak Masukan yang dapat dikreditkan {{1|dihitung dengan menggunakan pedoman}} {{5|pengkreditan Pajak Masukan.}}
 
-(6a) {{5|Apabila sampai dengan jangka waktu 3 (tiga) tahun sejak Masa Pajak pengkreditan pertama kali Pajak Masukan sebagaimana dimaksud pada ayat (2a) Pengusaha Kena Pajak belum melakukan penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak dan/atau ekspor Barang Kena Pajak dan/atau Jasa Kena Pajak terkait dengan Pajak Masukan tersebut,}} {{3|Pajak Masukan yang telah dikreditkan}} {{5|dalam jangka waktu 3 (tiga) tahun tersebut menjadi tidak dapat dikreditkan.}}
+(6a) {{4|Apabila sampai dengan jangka waktu 3 (tiga) tahun sejak Masa Pajak pengkreditan pertama kali Pajak Masukan sebagaimana dimaksud pada ayat (2a) Pengusaha Kena Pajak belum melakukan penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak dan/atau ekspor Barang Kena Pajak dan/atau Jasa Kena Pajak terkait dengan Pajak Masukan tersebut,}} {{3|Pajak Masukan yang telah dikreditkan}} {{4|dalam jangka waktu 3 (tiga) tahun tersebut menjadi tidak dapat dikreditkan.}}
 
-(6b) {{5|Dihapus.}}
+(6b) {{4|Dihapus.}}
 
-(6c) {{5|Jangka waktu}} {{3|sebagaimana dimaksud pada ayat}} {{5|(6a) bagi sektor usaha tertentu dapat ditetapkan lebih dari 3 (tiga) tahun.}}
+(6c) {{4|Jangka waktu}} {{3|sebagaimana dimaksud pada ayat}} {{4|(6a) bagi sektor usaha tertentu dapat ditetapkan lebih dari 3 (tiga) tahun.}}
 
-(6d) {{5|Ketentuan sebagaimana dimaksud pada ayat (6a) berlaku juga bagi Pengusaha Kena Pajak yang melakukan pembubaran (pengakhiran) usaha, melakukan pencabutan Pengusaha Kena Pajak, atau dilakukan pencabutan Pengusaha Kena Pajak secara jabatan dalam jangka waktu 3 (tiga) tahun sejak Masa Pajak pengkreditan pertama kali Pajak Masukan.}}
+(6d) {{4|Ketentuan sebagaimana dimaksud pada ayat (6a) berlaku juga bagi Pengusaha Kena Pajak yang melakukan pembubaran (pengakhiran) usaha, melakukan pencabutan Pengusaha Kena Pajak, atau dilakukan pencabutan Pengusaha Kena Pajak secara jabatan dalam jangka waktu 3 (tiga) tahun sejak Masa Pajak pengkreditan pertama kali Pajak Masukan.}}
 
-(6e) {{5|Pajak Masukan yang tidak dapat dikreditkan sebagaimana dimaksud pada ayat (6a):}}
+(6e) {{4|Pajak Masukan yang tidak dapat dikreditkan sebagaimana dimaksud pada ayat (6a):}}
 
-a. {{3|wajib dibayar kembali}} {{5|ke kas negara}} {{3|oleh Pengusaha Kena Pajak, dalam hal Pengusaha Kena Pajak:}}
+a. {{3|wajib dibayar kembali}} {{4|ke kas negara}} {{3|oleh Pengusaha Kena Pajak, dalam hal Pengusaha Kena Pajak:}}
 
-1. {{5|telah menerima pengembalian kelebihan pembayaran pajak atas Pajak Masukan dimaksud; dan/atau}}
+1. {{4|telah menerima pengembalian kelebihan pembayaran pajak atas Pajak Masukan dimaksud; dan/atau}}
 
-2. {{5|telah mengkreditkan Pajak Masukan dimaksud dengan Pajak Keluaran yang terutang}} {{3|dalam}} {{5|suatu Masa Pajak; dan/atau}}
+2. {{4|telah mengkreditkan Pajak Masukan dimaksud dengan Pajak Keluaran yang terutang}} {{3|dalam}} {{4|suatu Masa Pajak; dan/atau}}
 
-b. {{5|tidak dapat dikompensasikan ke Masa Pajak berikutnya dan tidak dapat diajukan permohonan pengembalian, setelah}} {{3|jangka waktu 3 (tiga) tahun sebagaimana dimaksud pada ayat (6a)}} {{5|berakhir}} {{3|atau}} {{5|pada saat pembubaran (pengakhiran) usaha, atau pencabutan}} {{3|Pengusaha Kena}} {{1|Pajak sebagaimana dimaksud}} {{3|pada ayat}} {{5|(6d)}} {{1|oleh}} {{3|Pengusaha Kena Pajak,}} {{5|dalam hal Pengusaha Kena Pajak}} {{3|melakukan}} {{5|kompensasi atas kelebihan pembayaran pajak dimaksud.}}
+b. {{4|tidak dapat dikompensasikan ke Masa Pajak berikutnya dan tidak dapat diajukan permohonan pengembalian, setelah}} {{3|jangka waktu 3 (tiga) tahun}} {{4|sebagaimana dimaksud pada ayat (6a) berakhir atau pada saat pembubaran (pengakhiran) usaha, atau pencabutan Pengusaha Kena}} {{3|Pajak}} {{4|sebagaimana dimaksud pada ayat (6d) oleh Pengusaha Kena Pajak, dalam hal Pengusaha Kena Pajak melakukan kompensasi atas kelebihan pembayaran pajak dimaksud.}}
 
-(6f) {{5|Pembayaran kembali}} {{3|Pajak Masukan sebagaimana dimaksud pada ayat}} {{5|(6e) huruf a dilakukan paling lambat:}}
+(6f) {{4|Pembayaran kembali}} {{3|Pajak Masukan}} {{4|sebagaimana dimaksud pada ayat (6e) huruf a dilakukan paling lambat:}}
 
-a. {{5|akhir bulan berikutnya setelah tanggal berakhirnya jangka waktu 3 (tiga) tahun sebagaimana dimaksud pada ayat (6a);}}
+a. {{4|akhir bulan berikutnya setelah tanggal berakhirnya jangka}} {{3|waktu}} {{4|3 (tiga) tahun sebagaimana dimaksud pada ayat (6a);}}
 
-b. {{5|akhir bulan berikutnya setelah tanggal berakhirnya jangka waktu bagi sektor}} {{3|usaha tertentu sebagaimana dimaksud pada ayat}} {{5|(6c); atau}}
+b. {{4|akhir bulan berikutnya setelah tanggal berakhirnya jangka waktu bagi sektor usaha tertentu sebagaimana dimaksud pada ayat (6c); atau}}
 
-c. {{5|akhir bulan berikutnya setelah tanggal pembubaran (pengakhiran) usaha atau pencabutan Pengusaha Kena}} {{3|Pajak sebagaimana dimaksud pada ayat}} {{5|(6d).}}
+c. {{4|akhir bulan berikutnya setelah tanggal pembubaran (pengakhiran) usaha atau pencabutan Pengusaha Kena Pajak sebagaimana dimaksud pada ayat (6d).}}
 
-(6g) {{5|Dalam hal Pengusaha Kena Pajak tidak melaksanakan kewajiban pembayaran kembali sesuai dengan jangka waktu sebagaimana dimaksud pada ayat (6f), Direktur Jenderal Pajak menerbitkan Surat Ketetapan Pajak Kurang Bayar atas jumlah pajak yang seharusnya dibayar kembali sebagaimana dimaksud pada ayat (6e) huruf a oleh Pengusaha Kena Pajak ditambah sanksi administrasi berupa bunga sebagaimana dimaksud dalam Pasal 13 ayat (2a) Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum}} {{3|dan}} {{5|Tata Cara Perpajakan dan perubahannya.}}
+(6g) {{4|Dalam hal Pengusaha Kena Pajak tidak melaksanakan kewajiban}} {{3|pembayaran}} {{4|kembali sesuai dengan jangka waktu sebagaimana dimaksud pada ayat (6f), Direktur Jenderal Pajak menerbitkan Surat Ketetapan Pajak Kurang Bayar atas jumlah pajak yang seharusnya dibayar}} {{3|kembali sebagaimana dimaksud pada ayat}} {{4|(6e) huruf a oleh Pengusaha Kena Pajak ditambah sanksi administrasi berupa bunga sebagaimana dimaksud dalam Pasal 13 ayat (2a) Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan dan perubahannya.}}
 
 (7) {{5|Dihapus.}}
 
@@ -1096,33 +1218,33 @@ c. {{5|akhir bulan berikutnya setelah tanggal pembubaran (pengakhiran) usaha ata
 
 (8) {{3|Pengkreditan}} Pajak Masukan {{3|sebagaimana dimaksud pada ayat (2)}} tidak dapat {{3|diberlakukan}} bagi pengeluaran untuk:
 
-a. {{5|dihapus;}}
+a. {{4|dihapus;}}
 
 b. {{1|perolehan Barang Kena Pajak atau Jasa Kena Pajak yang tidak mempunyai hubungan langsung dengan kegiatan usaha;}}
 
 c. {{5|dihapus;}}
 
-d. {{5|dihapus;}}
+d. {{4|dihapus;}}
 
 e. {{3|dihapus;}}
 
 f. {{1|perolehan Barang Kena Pajak atau Jasa Kena Pajak yang Faktur Pajaknya tidak memenuhi ketentuan sebagaimana dimaksud dalam Pasal 13 ayat (5)}} {{3|atau ayat (9) atau tidak mencantumkan nama, alamat, dan Nomor Pokok Wajib Pajak pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak;}}
 
-g. {{1|pemanfaatan Barang Kena Pajak Tidak Berwujud atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean}} {{5|di dalam Daerah Pabean}} {{1|yang Faktur Pajaknya tidak memenuhi ketentuan sebagaimana dimaksud dalam Pasal 13 ayat (6);}}
+g. {{1|pemanfaatan Barang Kena Pajak Tidak Berwujud atau pemanfaatan Jasa Kena Pajak dari luar}} {{5|Daerah Pabean di dalam}} {{1|Daerah Pabean yang Faktur Pajaknya tidak memenuhi ketentuan sebagaimana dimaksud dalam Pasal 13 ayat (6);}}
 
-h. {{5|dihapus;}}
+h. {{4|dihapus;}}
 
-i. {{5|dihapus;}} {{3|dan}}
+i. {{4|dihapus;}} {{3|dan}}
 
-j. {{5|dihapus.}}
+j. {{4|dihapus.}}
 
-(9) {{1|Pajak Masukan yang dapat dikreditkan tetapi belum dikreditkan dengan Pajak Keluaran pada Masa Pajak yang sama dapat dikreditkan pada Masa Pajak berikutnya}} {{2|paling}} {{3|lama}} {{2|3 (tiga)}} {{5|Masa Pajak}} {{1|setelah berakhirnya}} {{2|Masa Pajak}} {{5|saat Faktur Pajak dibuat}} {{1|sepanjang belum dibebankan sebagai biaya}} {{5|atau}} {{1|belum}} {{5|ditambahkan (dikapitalisasi) dalam harga perolehan Barang Kena Pajak atau Jasa Kena Pajak serta memenuhi ketentuan pengkreditan sesuai dengan Undang-Undang ini.}}
+(9) {{1|Pajak Masukan yang dapat dikreditkan tetapi belum dikreditkan dengan Pajak Keluaran pada Masa Pajak yang sama dapat dikreditkan pada Masa Pajak berikutnya}} {{2|paling}} {{3|lama}} {{2|3 (tiga)}} {{4|Masa Pajak}} {{1|setelah berakhirnya}} {{2|Masa Pajak}} {{4|saat Faktur Pajak dibuat}} {{1|sepanjang belum dibebankan sebagai biaya}} {{4|atau}} {{1|belum}} {{4|ditambahkan (dikapitalisasi) dalam harga perolehan Barang Kena Pajak atau Jasa Kena Pajak serta memenuhi ketentuan pengkreditan sesuai dengan Undang-Undang ini.}}
 
-(9a) {{5|Pajak Masukan atas perolehan Barang Kena Pajak dan/atau Jasa Kena Pajak, impor Barang Kena Pajak, serta pemanfaatan Barang Kena Pajak Tidak Berwujud dan/atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean di dalam Daerah Pabean sebelum Pengusaha dikukuhkan sebagai Pengusaha Kena Pajak, dapat dikreditkan oleh Pengusaha Kena Pajak dengan menggunakan pedoman pengkreditan Pajak Masukan sebesar 80% (delapan puluh persen) dari Pajak Keluaran yang seharusnya dipungut.}}
+(9a) {{4|Pajak Masukan atas perolehan Barang Kena Pajak dan/atau Jasa Kena Pajak, impor Barang Kena Pajak, serta pemanfaatan Barang Kena Pajak Tidak Berwujud dan/atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean di dalam Daerah Pabean sebelum Pengusaha dikukuhkan sebagai Pengusaha Kena Pajak, dapat dikreditkan oleh Pengusaha Kena Pajak dengan menggunakan pedoman pengkreditan Pajak Masukan sebesar 80% (delapan puluh persen) dari Pajak Keluaran yang seharusnya dipungut.}}
 
-(9b) {{5|Pajak Masukan atas perolehan Barang Kena Pajak dan/atau Jasa Kena Pajak, impor Barang Kena Pajak, serta pemanfaatan Barang Kena Pajak Tidak Berwujud dan/atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean di dalam Daerah Pabean yang tidak dilaporkan dalam Surat Pemberitahuan Masa Pajak Pertambahan Nilai yang diberitahukan dan/atau ditemukan pada waktu}} {{1|dilakukan pemeriksaan}} {{5|dapat dikreditkan oleh Pengusaha Kena Pajak sepanjang memenuhi ketentuan pengkreditan sesuai dengan Undang-Undang ini.}}
+(9b) {{4|Pajak Masukan atas perolehan Barang Kena Pajak dan/atau Jasa Kena Pajak, impor Barang Kena Pajak, serta pemanfaatan Barang Kena Pajak Tidak Berwujud dan/atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean di dalam Daerah Pabean yang tidak dilaporkan dalam Surat Pemberitahuan Masa Pajak Pertambahan Nilai yang diberitahukan dan/atau ditemukan pada waktu}} {{1|dilakukan pemeriksaan}} {{4|dapat dikreditkan oleh Pengusaha Kena Pajak sepanjang memenuhi ketentuan pengkreditan sesuai dengan Undang-Undang ini.}}
 
-(9c) {{5|Pajak Masukan atas perolehan Barang Kena Pajak dan/atau Jasa Kena Pajak, impor Barang Kena Pajak, serta pemanfaatan Barang Kena Pajak Tidak Berwujud dan/atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean di dalam Daerah Pabean yang ditagih dengan penerbitan ketetapan pajak dapat dikreditkan oleh Pengusaha Kena Pajak sebesar jumlah pokok Pajak Pertambahan Nilai yang tercantum dalam ketetapan pajak dengan ketentuan ketetapan pajak dimaksud telah dilakukan pelunasan dan tidak dilakukan upaya hukum serta memenuhi ketentuan pengkreditan sesuai dengan Undang-Undang ini.}}
+(9c) {{4|Pajak Masukan atas perolehan Barang Kena Pajak dan/atau Jasa Kena Pajak, impor Barang Kena Pajak, serta pemanfaatan Barang Kena Pajak Tidak Berwujud dan/atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean di dalam Daerah Pabean yang ditagih dengan penerbitan ketetapan pajak dapat dikreditkan oleh Pengusaha Kena Pajak sebesar jumlah pokok Pajak Pertambahan Nilai yang tercantum dalam ketetapan pajak dengan ketentuan ketetapan pajak dimaksud telah dilakukan pelunasan dan tidak dilakukan upaya hukum serta memenuhi ketentuan pengkreditan sesuai dengan Undang-Undang ini.}}
 
 (10) {{2|Dihapus.}}
 
@@ -1135,6 +1257,138 @@ j. {{5|dihapus.}}
 (14) {{3|Dalam hal terjadi pengalihan Barang Kena Pajak dalam rangka penggabungan, peleburan, pemekaran, pemecahan, dan pengambilalihan usaha, Pajak Masukan atas Barang Kena Pajak yang dialihkan yang belum dikreditkan oleh Pengusaha Kena Pajak yang mengalihkan dapat dikreditkan oleh Pengusaha Kena Pajak yang menerima pengalihan sepanjang Faktur Pajaknya diterima setelah terjadinya pengalihan dan Pajak Masukan tersebut belum dibebankan sebagai biaya atau dikapitalisasi.}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
+
+(1) Dihapus.
+
+(2) Pajak Masukan dalam suatu Masa Pajak dikreditkan dengan Pajak Keluaran dalam Masa Pajak yang sama.
+
+(2a) Bagi Pengusaha Kena Pajak yang belum melakukan penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak dan/atau ekspor Barang Kena Pajak dan/atau Jasa Kena Pajak, Pajak Masukan atas perolehan Barang Kena Pajak dan/atau Jasa Kena Pajak, impor Barang Kena Pajak, serta pemanfaatan Barang Kena Pajak Tidak Berwujud dan/atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean di dalam Daerah Pabean dapat dikreditkan sepanjang memenuhi ketentuan pengkreditan sesuai dengan Undang-Undang ini.
+
+(2b) Pajak Masukan yang dikreditkan harus menggunakan Faktur Pajak yang memenuhi persyaratan sebagaimana dimaksud dalam Pasal 13 ayat (5) dan ayat (9).
+
+(3) Apabila dalam suatu Masa Pajak, Pajak Keluaran lebih besar daripada Pajak Masukan, selisihnya merupakan Pajak Pertambahan Nilai yang harus disetor oleh Pengusaha Kena Pajak.
+
+(4) Apabila dalam suatu Masa Pajak, Pajak Masukan yang dapat dikreditkan lebih besar daripada Pajak Keluaran, selisihnya merupakan kelebihan pajak yang dikompensasikan ke Masa Pajak berikutnya.
+
+(4a) Atas kelebihan Pajak Masukan sebagaimana dimaksud pada ayat (4) dapat diajukan permohonan pengembalian pada akhir tahun buku.
+
+(4b) Dikecualikan dari ketentuan sebagaimana dimaksud pada ayat (4) dan ayat (4a), atas kelebihan Pajak Masukan dapat diajukan permohonan pengembalian pada setiap Masa Pajak oleh:
+
+a. Pengusaha Kena Pajak yang melakukan ekspor Barang Kena Pajak Berwujud;
+
+b. Pengusaha Kena Pajak yang melakukan penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak kepada Pemungut Pajak Pertambahan Nilai;
+
+c. Pengusaha Kena Pajak yang melakukan penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak yang Pajak Pertambahan Nilainya tidak dipungut;
+
+d. Pengusaha Kena Pajak yang melakukan ekspor Barang Kena Pajak Tidak Berwujud;
+
+e. Pengusaha Kena Pajak yang melakukan ekspor Jasa Kena Pajak; dan/atau
+
+f. Dihapus.
+
+(4c) Pengembalian kelebihan Pajak Masukan kepada Pengusaha Kena Pajak sebagaimana dimaksud pada ayat (4b) huruf a sampai dengan huruf e, yang mempunyai kriteria sebagai Pengusaha Kena Pajak berisiko rendah, dilakukan dengan pengembalian pendahuluan kelebihan pajak sesuai ketentuan sebagaimana dimaksud dalam Pasal 17C ayat (1) Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan dan perubahannya.
+
+(4d) Ketentuan mengenai Pengusaha Kena Pajak berisiko rendah yang diberikan pengembalian pendahuluan kelebihan pajak sebagaimana dimaksud pada ayat (4c) diatur dengan Peraturan Menteri Keuangan.
+
+(4e) Direktur Jenderal Pajak dapat melakukan pemeriksaan terhadap Pengusaha Kena Pajak sebagaimana dimaksud pada ayat (4c) dan menerbitkan surat ketetapan pajak setelah melakukan pengembalian pendahuluan kelebihan pajak.
+
+(4f) Apabila berdasarkan hasil pemeriksaan sebagaimana dimaksud pada ayat (4e), Direktur Jenderal Pajak menerbitkan Surat Ketetapan Pajak Kurang Bayar, jumlah kekurangan pajak ditambah dengan sanksi administrasi berupa bunga sebagaimana dimaksud dalam Pasal 13 ayat (2) Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan dan perubahannya.
+
+(5) Apabila dalam suatu Masa Pajak Pengusaha Kena Pajak selain melakukan penyerahan yang terutang pajak juga melakukan penyerahan yang tidak terutang pajak, sepanjang bagian penyerahan yang terutang pajak dapat diketahui dengan pasti dari pembukuannya, jumlah Pajak Masukan yang dapat dikreditkan adalah Pajak Masukan yang berkenaan dengan penyerahan yang terutang pajak.
+
+(6) Apabila dalam suatu Masa Pajak Pengusaha Kena Pajak selain melakukan penyerahan yang terutang pajak juga melakukan penyerahan yang tidak terutang pajak, sedangkan Pajak Masukan untuk penyerahan yang terutang pajak tidak dapat diketahui dengan pasti, jumlah Pajak Masukan yang dapat dikreditkan untuk penyerahan yang terutang pajak dihitung dengan menggunakan pedoman yang diatur dengan Peraturan Menteri Keuangan.
+
+(6a) Apabila sampai dengan jangka waktu 3 (tiga) tahun sejak Masa Pajak pengkreditan pertama kali Pajak Masukan sebagaimana dimaksud pada ayat (2a) Pengusaha Kena Pajak belum melakukan penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak dan/atau ekspor Barang Kena Pajak dan/atau Jasa Kena Pajak terkait dengan Pajak Masukan tersebut, Pajak Masukan yang telah dikreditkan dalam jangka waktu 3 (tiga) tahun tersebut menjadi tidak dapat dikreditkan.
+
+(6b) Dihapus.
+
+(6c) Jangka waktu sebagaimana dimaksud pada ayat (6a) bagi sektor usaha tertentu dapat ditetapkan lebih dari 3 (tiga) tahun.
+
+(6d) Ketentuan sebagaimana dimaksud pada ayat (6a) berlaku juga bagi Pengusaha Kena Pajak yang melakukan pembubaran (pengakhiran) usaha, melakukan pencabutan Pengusaha Kena Pajak, atau dilakukan pencabutan Pengusaha Kena Pajak secara jabatan dalam jangka waktu 3 (tiga) tahun sejak Masa Pajak pengkreditan pertama kali Pajak Masukan.
+
+(6e) Pajak Masukan yang tidak dapat dikreditkan sebagaimana dimaksud pada ayat (6a):
+
+a. wajib dibayar kembali ke kas negara oleh Pengusaha Kena Pajak, dalam hal Pengusaha Kena Pajak:
+
+1. telah menerima pengembalian kelebihan pembayaran pajak atas Pajak Masukan dimaksud; dan/atau
+
+2. telah mengkreditkan Pajak Masukan dimaksud dengan Pajak Keluaran yang terutang dalam suatu Masa Pajak;
+
+dan/atau
+
+b. tidak dapat dikompensasikan ke Masa Pajak berikutnya dan tidak dapat diajukan permohonan pengembalian, setelah jangka waktu 3 (tiga) tahun sebagaimana dimaksud pada ayat (6a) berakhir atau pada saat pembubaran (pengakhiran) usaha, atau pencabutan Pengusaha Kena Pajak sebagaimana dimaksud pada ayat (6d) oleh Pengusaha Kena Pajak, dalam hal Pengusaha Kena Pajak melakukan kompensasi atas kelebihan pembayaran pajak dimaksud.
+
+(6f) Pembayaran kembali Pajak Masukan sebagaimana dimaksud pada ayat (6e) huruf a dilakukan paling lambat:
+
+a. akhir bulan berikutnya setelah tanggal berakhirnya jangka waktu 3 (tiga) tahun sebagaimana dimaksud pada ayat (6a);
+
+b. akhir bulan berikutnya setelah tanggal berakhirnya jangka waktu bagi sektor usaha tertentu sebagaimana dimaksud pada ayat (6c); atau
+
+c. akhir bulan berikutnya setelah tanggal pembubaran (pengakhiran) usaha atau pencabutan Pengusaha Kena Pajak sebagaimana dimaksud pada ayat (6d).
+
+(6g) Dalam hal Pengusaha Kena Pajak tidak melaksanakan kewajiban pembayaran kembali sesuai dengan jangka waktu sebagaimana dimaksud pada ayat (6f), Direktur Jenderal Pajak menerbitkan Surat Ketetapan Pajak Kurang Bayar atas jumlah pajak yang seharusnya dibayar kembali sebagaimana dimaksud pada ayat (6e) huruf a oleh Pengusaha Kena Pajak ditambah sanksi administrasi berupa bunga sebagaimana dimaksud dalam Pasal 13 ayat (2a) Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan dan perubahannya.
+
+(7) Besarnya Pajak Masukan yang dapat dikreditkan oleh Pengusaha Kena Pajak yang peredaran usahanya dalam 1 (satu) tahun tidak melebihi jumlah tertentu, kecuali Pengusaha Kena Pajak sebagaimana dimaksud pada ayat (7a) dapat dihitung dengan menggunakan pedoman penghitungan pengkreditan Pajak Masukan.
+
+(7a) Besarnya Pajak Masukan yang dapat dikreditkan oleh Pengusaha Kena Pajak yang melakukan kegiatan usaha tertentu dihitung dengan menggunakan pedoman penghitungan pengkreditan Pajak Masukan.
+
+(7b) Ketentuan mengenai peredaran usaha sebagaimana dimaksud pada ayat (7), kegiatan usaha tertentu sebagaimana dimaksud pada ayat (7a), dan pedoman penghitungan pengkreditan Pajak Masukan sebagaimana dimaksud pada ayat (7) dan ayat (7a) diatur dengan atau berdasarkan Peraturan Menteri Keuangan.
+
+(8) Pengkreditan Pajak Masukan sebagaimana dimaksud pada ayat (2) tidak dapat diberlakukan bagi pengeluaran untuk:
+
+a. dihapus;
+
+b. perolehan Barang Kena Pajak atau Jasa Kena Pajak yang tidak mempunyai hubungan langsung dengan kegiatan usaha;
+
+c. perolehan dan pemeliharaan kendaraan bermotor berupa sedan dan station wagon, kecuali merupakan barang dagangan atau disewakan;
+
+d. dihapus;
+
+e. dihapus;
+
+f. perolehan Barang Kena Pajak atau Jasa Kena Pajak yang Faktur Pajaknya tidak memenuhi ketentuan sebagaimana dimaksud dalam Pasal 13 ayat (5) atau ayat (9) atau tidak mencantumkan nama, alamat, dan Nomor Pokok Wajib Pajak pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak;
+
+g. pemanfaatan Barang Kena Pajak Tidak Berwujud atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean yang Faktur Pajaknya tidak memenuhi ketentuan sebagaimana dimaksud dalam Pasal 13 ayat (6);
+
+h. dihapus;
+
+i. dihapus; dan
+
+j. dihapus.
+
+(9) Pajak Masukan yang dapat dikreditkan tetapi belum dikreditkan dengan Pajak Keluaran pada Masa Pajak yang sama dapat dikreditkan pada Masa Pajak berikutnya paling lama 3 (tiga) Masa Pajak setelah berakhirnya Masa Pajak saat Faktur Pajak dibuat sepanjang belum dibebankan sebagai biaya atau belum ditambahkan (dikapitalisasi) dalam harga perolehan Barang Kena Pajak atau Jasa Kena Pajak serta memenuhi ketentuan pengkreditan sesuai dengan Undang-Undang ini.
+
+(9a) Pajak Masukan atas perolehan Barang Kena Pajak dan/atau Jasa Kena Pajak, impor Barang Kena Pajak serta pemanfaatan Barang Kena Pajak Tidak Berwujud dan/atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean di dalam Daerah Pabean sebelum Pengusaha dikukuhkan sebagai Pengusaha Kena Pajak, dapat dikreditkan oleh Pengusaha Kena Pajak dengan menggunakan pedoman pengkreditan Pajak Masukan sebesar 80% (delapan puluh persen) dari Pajak Keluaran yang seharusnya dipungut.
+
+(9b) Pajak Masukan atas perolehan Barang Kena Pajak dan/atau Jasa Kena Pajak, impor Barang Kena Pajak, serta pemanfaatan Barang Kena Pajak Tidak Berwujud dan/atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean di dalam Daerah Pabean yang tidak dilaporkan dalam Surat Pemberitahuan Masa Pajak Pertambahan Nilai yang diberitahukan dan/atau ditemukan pada waktu dilakukan pemeriksaan dapat dikreditkan oleh Pengusaha Kena Pajak sepanjang memenuhi ketentuan pengkreditan sesuai dengan Undang-Undang ini.
+
+(9c) Pajak Masukan atas perolehan Barang Kena Pajak dan/atau Jasa Kena Pajak, impor Barang Kena Pajak, serta pemanfaatan Barang Kena Pajak Tidak Berwujud dan/atau pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean di dalam Daerah Pabean yang ditagih dengan penerbitan ketetapan pajak dapat dikreditkan oleh Pengusaha Kena Pajak sebesar jumlah pokok Pajak Pertambahan Nilai yang tercantum dalam ketetapan pajak dengan ketentuan ketetapan pajak dimaksud telah dilakukan pelunasan dan tidak dilakukan upaya hukum serta memenuhi ketentuan pengkreditan sesuai dengan Undang-Undang ini.
+
+(10) Dihapus.
+
+(11) Dihapus.
+
+(12) Dihapus.
+
+(13) Ketentuan lebih lanjut mengenai:
+
+a. kriteria belum melakukan penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak dan/atau ekspor Barang Kena Pajak dan/atau Jasa Kena Pajak sebagaimana dimaksud pada ayat (2a);
+
+b. penghitungan dan tata cara pengembalian kelebihan Pajak Masukan sebagaimana dimaksud pada ayat (4a), ayat (4b), dan ayat (4c);
+
+c. penentuan sektor usaha tertentu sebagaimana dimaksud pada ayat (6c);
+
+d. tata cara pembayaran kembali Pajak Masukan sebagaimana dimaksud pada ayat (6e) huruf a; dan
+
+e. tata cara pengkreditan Pajak Masukan sebagaimana dimaksud pada ayat (9a), ayat (9b), dan ayat (9c)
+
+diatur dengan atau berdasarkan Peraturan Menteri Keuangan.
+
+(14) Dalam hal terjadi pengalihan Barang Kena Pajak dalam rangka penggabungan, peleburan, pemekaran, pemecahan, dan pengambilalihan usaha, Pajak Masukan atas Barang Kena Pajak yang dialihkan yang belum dikreditkan oleh Pengusaha Kena Pajak yang mengalihkan dapat dikreditkan oleh Pengusaha Kena Pajak yang menerima pengalihan sepanjang Faktur Pajaknya diterima setelah terjadinya pengalihan dan Pajak Masukan tersebut belum dibebankan sebagai biaya atau dikapitalisasi.
+
+:::
+
+:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Dihapus.
 
@@ -1524,19 +1778,19 @@ f. ekspor Barang Kena Pajak.
 
 :::
 
-:::ubah 3 Diubah oleh UU 11/1994 (Pasal I angka 17); Diubah oleh UU 18/2000 (Pasal I angka 15); Diubah oleh UU 42/2009 (Pasal I angka 14)
+:::ubah 6 Diubah oleh UU 11/1994 (Pasal I angka 17); Diubah oleh UU 18/2000 (Pasal I angka 15); Diubah oleh UU 42/2009 (Pasal I angka 14); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 112 angka 4); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 112 angka 2)
 
 ### Pasal 13
 
 (1) Pengusaha Kena Pajak wajib membuat Faktur Pajak {{1|untuk setiap:}}
 
-a. penyerahan Barang Kena Pajak {{1|sebagaimana dimaksud dalam Pasal 4}} {{3|ayat (1)}} {{1|huruf a}} atau {{1|huruf f}} {{3|dan/atau Pasal 16D;}}
+a. penyerahan Barang Kena Pajak {{1|sebagaimana dimaksud dalam Pasal 4}} {{3|ayat}} {{6|(Ll}} {{1|huruf a}} atau {{1|huruf f}} {{3|dan/atau Pasal 16D;}}
 
 b. {{1|penyerahan}} Jasa Kena Pajak {{1|sebagaimana dimaksud dalam Pasal 4}} {{3|ayat (1)}} {{1|huruf c;}}
 
 c. {{3|ekspor Barang Kena Pajak Tidak Berwujud sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf g; dan/atau}}
 
-d. {{3|ekspor Jasa Kena Pajak sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf h.}}
+d. {{3|ekspor Jasa Kena Pajak sebagaimana dimaksud dalam Pasal 4}} {{6|ayal(Ll hurufh.}}
 
 (1a) {{3|Faktur Pajak sebagaimana dimaksud pada ayat (1) harus dibuat pada:}}
 
@@ -1544,11 +1798,13 @@ a. {{3|saat penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak;}}
 
 b. {{3|saat penerimaan pembayaran dalam hal penerimaan pembayaran terjadi sebelum penyerahan Barang Kena Pajak dan/atau sebelum penyerahan Jasa Kena Pajak;}}
 
-c. {{3|saat penerimaan pembayaran termin dalam hal penyerahan sebagian tahap pekerjaan; atau}}
+c. {{3|saat penerimaan pembayaran termin dalam hal penyerahan sebagian tahap pekerjaan;}}
+
+{{3|atau}}
 
 d. {{3|saat lain yang diatur dengan atau berdasarkan Peraturan Menteri Keuangan.}}
 
-(2) {{3|Dikecualikan}} dari {{1|ketentuan sebagaimana dimaksud}} {{3|pada}} ayat (1), Pengusaha Kena Pajak dapat membuat {{3|1 (satu)}} Faktur Pajak meliputi seluruh penyerahan yang dilakukan kepada pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak yang sama selama {{3|1 (satu) bulan kalender.}}
+(2) {{3|Dikecualikan}} dari {{1|ketentuan sebagaimana dimaksud}} {{3|pada}} ayat (1), Pengusaha Kena Pajak dapat membuat {{3|1 (satu)}} Faktur Pajak meliputi seluruh penyerahan yang dilakukan kepada pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak yang sama selama {{6|I}} {{3|(satu) bulan kalender.}}
 
 (2a) {{3|Faktur Pajak sebagaimana dimaksud pada ayat (2) harus dibuat paling lama pada akhir bulan penyerahan.}}
 
@@ -1560,7 +1816,11 @@ d. {{3|saat lain yang diatur dengan atau berdasarkan Peraturan Menteri Keuangan.
 
 a. nama, alamat, {{3|dan}} Nomor Pokok Wajib {{1|Pajak}} yang menyerahkan Barang Kena Pajak atau Jasa Kena Pajak;
 
-b. nama, alamat, dan Nomor Pokok Wajib Pajak pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak;
+b. {{4|identitas}} pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak {{4|yang meliputi:}}
+
+1. {{4|nama, alamat, dan Nomor Pokok Wajib Pajak atau nomor induk kependudukan atau nomor paspor bagi subjek pajak luar negeri orang pribadi; atau}}
+
+2. {{4|nama dan alamat, dalam hal pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak merupakan subjek pajak luar negeri badan atau bukan merupakan subjek pajak sebagaimana dimaksud dalam Pasal 3 Undang-Undang}} {{6|tentang}} {{4|Pajak Penghasilan;}}
 
 c. jenis {{2|barang atau jasa,}} jumlah Harga Jual atau Penggantian, {{1|dan potongan harga;}}
 
@@ -1568,9 +1828,9 @@ d. Pajak Pertambahan Nilai yang dipungut;
 
 e. Pajak Penjualan atas Barang Mewah yang dipungut;
 
-f. {{2|kode,}} {{1|nomor}} {{2|seri,}} {{1|dan tanggal pembuatan Faktur Pajak;}} {{2|dan}}
+f. {{2|kode,}} {{1|nomor}} {{2|seri,}} {{1|dan tanggal pembuatan Faktur Pajak;}} {{2|dan}} {{6|A.}} {{1|nama dan tanda tangan yang berhak menandatangani Faktur Pajak.}}
 
-g. {{1|nama dan tanda tangan yang berhak menandatangani Faktur Pajak.}}
+(5a) {{4|Pengusaha Kena Pajak pedagang eceran dapat membuat Faktur Pajak tanpa mencantumkan keterangan mengenai identitas pembeli serta nama dan tanda tangan penjual dalam hal melakukan penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak kepada pembeli dengan karakteristik konsumen akhir yang diatur lebih lanjut dengan Peraturan Menteri Keuangan.}}
 
 (6) {{1|Direktur Jenderal Pajak dapat menetapkan}} {{2|dokumen}} {{1|tertentu}} {{3|yang kedudukannya dipersamakan dengan}} {{1|Faktur Pajak.}}
 
@@ -1579,6 +1839,124 @@ g. {{1|nama dan tanda tangan yang berhak menandatangani Faktur Pajak.}}
 (8) {{3|Ketentuan lebih lanjut mengenai tata cara pembuatan}} Faktur Pajak {{3|dan tata cara pembetulan atau penggantian Faktur Pajak diatur}} {{2|dengan}} {{3|atau berdasarkan Peraturan Menteri Keuangan.}}
 
 (9) {{3|Faktur}} Pajak {{3|harus memenuhi persyaratan formal dan material.}}
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
+
+(1) Pengusaha Kena Pajak wajib membuat Faktur Pajak untuk setiap:
+
+a. penyerahan Barang Kena Pajak sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf a atau huruf f dan/atau Pasal 16D;
+
+b. penyerahan Jasa Kena Pajak sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf c;
+
+c. ekspor Barang Kena Pajak Tidak Berwujud sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf g; dan/atau
+
+d. ekspor Jasa Kena Pajak sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf h.
+
+(1a) Faktur Pajak sebagaimana dimaksud pada ayat (1) harus dibuat pada:
+
+a. saat penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak;
+
+b. saat penerimaan pembayaran dalam hal penerimaan pembayaran terjadi sebelum penyerahan Barang Kena Pajak dan/atau sebelum penyerahan Jasa Kena Pajak;
+
+c. saat penerimaan pembayaran termin dalam hal penyerahan sebagian tahap pekerjaan; atau
+
+d. saat lain yang diatur dengan atau berdasarkan Peraturan Menteri Keuangan.
+
+(2) Dikecualikan dari ketentuan sebagaimana dimaksud pada ayat (1), Pengusaha Kena Pajak dapat membuat 1 (satu) Faktur Pajak meliputi seluruh penyerahan yang dilakukan kepada pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak yang sama selama 1 (satu) bulan kalender.
+
+(2a) Faktur Pajak sebagaimana dimaksud pada ayat (2) harus dibuat paling lama pada akhir bulan penyerahan.
+
+(3) Dihapus.
+
+(4) Dihapus.
+
+(5) Dalam Faktur Pajak harus dicantumkan keterangan tentang penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak yang paling sedikit memuat:
+
+a. nama, alamat, dan Nomor Pokok Wajib Pajak yang menyerahkan Barang Kena Pajak atau Jasa Kena Pajak;
+
+b. identitas pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak yang meliputi:
+
+1. nama, alamat, dan Nomor Pokok Wajib Pajak atau nomor induk kependudukan atau nomor paspor bagi subjek pajak luar negeri orang pribadi; atau
+
+2. nama dan alamat, dalam hal pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak merupakan subjek pajak luar negeri badan atau bukan merupakan subjek pajak sebagaimana dimaksud dalam Pasal 3 Undang-Undang mengenai Pajak Penghasilan;
+
+c. jenis barang atau jasa, jumlah Harga Jual atau Penggantian, dan potongan harga;
+
+d. Pajak Pertambahan Nilai yang dipungut;
+
+e. Pajak Penjualan atas Barang Mewah yang dipungut;
+
+f. kode, nomor seri, dan tanggal pembuatan Faktur Pajak; dan
+
+g. nama dan tanda tangan yang berhak menandatangani Faktur Pajak.
+
+(5a) Pengusaha Kena Pajak pedagang eceran dapat membuat Faktur Pajak tanpa mencantumkan keterangan mengenai identitas pembeli serta nama dan tanda tangan penjual dalam hal melakukan penyerahan Barang Kena Pajak dan/atau Jasa Kena Pajak kepada pembeli dengan karakteristik konsumen akhir yang diatur lebih lanjut dengan Peraturan Menteri Keuangan.
+
+(6) Direktur Jenderal Pajak dapat menetapkan dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak.
+
+(7) Dihapus.
+
+(8) Ketentuan lebih lanjut mengenai tata cara pembuatan Faktur Pajak dan tata cara pembetulan atau penggantian Faktur Pajak diatur dengan atau berdasarkan Peraturan Menteri Keuangan.
+
+(9) Faktur Pajak harus memenuhi persyaratan formal dan material.
+
+:::
+
+:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
+
+(1) Pengusaha Kena Pajak wajib membuat Faktur Pajak untuk setiap:
+
+a. penyerahan Barang Kena Pajak sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf a atau huruf f dan/atau Pasal 16D;
+
+b. penyerahan Jasa Kena Pajak sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf c;
+
+c. ekspor Barang Kena Pajak Tidak Berwujud sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf g; dan/atau
+
+d. ekspor Jasa Kena Pajak sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf h.
+
+(1a) Faktur Pajak sebagaimana dimaksud pada ayat (1) harus dibuat pada:
+
+a. saat penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak;
+
+b. saat penerimaan pembayaran dalam hal penerimaan pembayaran terjadi sebelum penyerahan Barang Kena Pajak dan/atau sebelum penyerahan Jasa Kena Pajak;
+
+c. saat penerimaan pembayaran termin dalam hal penyerahan sebagian tahap pekerjaan; atau
+
+d. saat lain yang diatur dengan atau berdasarkan Peraturan Menteri Keuangan.
+
+(2) Dikecualikan dari ketentuan sebagaimana dimaksud pada ayat (1), Pengusaha Kena Pajak dapat membuat 1 (satu) Faktur Pajak meliputi seluruh penyerahan yang dilakukan kepada pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak yang sama selama 1 (satu) bulan kalender.
+
+(2a) Faktur Pajak sebagaimana dimaksud pada ayat (2) harus dibuat paling lama pada akhir bulan penyerahan.
+
+(3) Dihapus.
+
+(4) Dihapus.
+
+(5) Dalam Faktur Pajak harus dicantumkan keterangan tentang penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak yang paling sedikit memuat:
+
+a. nama, alamat, dan Nomor Pokok Wajib Pajak yang menyerahkan Barang Kena Pajak atau Jasa Kena Pajak;
+
+b. nama, alamat, dan Nomor Pokok Wajib Pajak pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak;
+
+c. jenis barang atau jasa, jumlah Harga Jual atau Penggantian, dan potongan harga;
+
+d. Pajak Pertambahan Nilai yang dipungut;
+
+e. Pajak Penjualan atas Barang Mewah yang dipungut;
+
+f. kode, nomor seri, dan tanggal pembuatan Faktur Pajak; dan
+
+g. nama dan tanda tangan yang berhak menandatangani Faktur Pajak.
+
+(6) Direktur Jenderal Pajak dapat menetapkan dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak.
+
+(7) Dihapus.
+
+(8) Ketentuan lebih lanjut mengenai tata cara pembuatan Faktur Pajak dan tata cara pembetulan atau penggantian Faktur Pajak diatur dengan atau berdasarkan Peraturan Menteri Keuangan.
+
+(9) Faktur Pajak harus memenuhi persyaratan formal dan material.
+
+:::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 42/2009
 
@@ -2434,7 +2812,7 @@ Namun demikian, Menteri Keuangan diberi wewenang untuk menentukan Masa Pajak lai
 
 :::
 
-:::ubah 3 Disisipkan oleh UU 18/2000 (Pasal I angka 2); Diubah oleh UU 42/2009 (Pasal I angka 2)
+:::ubah 6 Disisipkan oleh UU 18/2000 (Pasal I angka 2); Diubah oleh UU 42/2009 (Pasal I angka 2); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 112 angka 1); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 112 angka 1)
 
 ### {{2|Pasal 1A}}
 
@@ -2442,61 +2820,59 @@ Namun demikian, Menteri Keuangan diberi wewenang untuk menentukan Masa Pajak lai
 
 {{2|Huruf a}}
 
-{{2|Yang}} {{3|dimaksud dengan “perjanjian”}} {{2|meliputi jual beli,}} {{3|tukar-menukar,}} {{2|jual beli dengan angsuran, atau perjanjian lain yang mengakibatkan penyerahan hak atas barang.}}
+{{2|Yang}} {{3|dimaksud dengan}} {{4|"perjanjian"}} {{2|meliputi jual beli,}} {{3|tukar-menukar,}} {{2|jual beli dengan angsuran, atau perjanjian lain yang mengakibatkan penyerahan hak atas barang.}}
 
 {{2|Huruf b}}
 
-{{2|Penyerahan Barang Kena Pajak dapat terjadi karena perjanjian sewa beli}} {{3|dan/atau}} {{2|perjanjian sewa guna usaha (leasing).}}
+{{2|Penyerahan Barang Kena Pajak dapat terjadi karena perjanjian sewa beli}} {{3|dan/atau}} {{2|perjanjian sewa guna usaha (leasing) Yang dimaksud dengan}} {{6|upengalihan}} {{3|Barang Kena Pajak}} {{2|karena}} {{3|suatu}} {{2|perjanjian sewa guna usaha}} {{4|(leasing)"}} {{2|adalah penyerahan}} {{3|Barang Kena Pajak}} {{2|yang disebabkan oleh perjanjian sewa guna usaha (leasing) dengan hak opsi.}}
 
-{{2|Yang dimaksud dengan}} {{3|“pengalihan Barang Kena Pajak}} {{2|karena}} {{3|suatu}} {{2|perjanjian sewa guna usaha}} {{3|(leasing)”}} {{2|adalah penyerahan}} {{3|Barang Kena Pajak}} {{2|yang disebabkan oleh perjanjian sewa guna usaha (leasing) dengan hak opsi.}}
-
-{{3|Dalam hal}} {{2|penyerahan Barang Kena Pajak}} {{3|oleh Pengusaha Kena Pajak dalam rangka}} {{2|perjanjian}} {{3|sewa guna usaha (leasing) dengan hak opsi,}} {{2|Barang Kena Pajak}} {{3|dianggap diserahkan langsung dari Pengusaha Kena Pajak pemasok (supplier) kepada pihak yang membutuhkan barang (lessee).}}
+{{3|Dalam hal}} {{2|penyerahan Barang Kena Pajak}} {{3|oleh Pengusaha Kena Pajak dalam rangka}} {{2|perjanjian}} {{3|sewa guna}} {{6|us aha (leasingl}} {{3|dengan hak opsi,}} {{2|Barang Kena Pajak}} {{3|dianggap diserahkan langsung dari Pengusaha Kena Pajak pemasok (supplier) kepada pihak yang membutuhkan barang (lessee).}}
 
 {{2|Huruf c}}
 
-{{2|Yang dimaksud dengan}} {{3|“pedagang perantara” adalah}} {{2|orang pribadi atau badan yang dalam kegiatan usaha atau pekerjaannya dengan nama sendiri melakukan perjanjian atau perikatan atas dan untuk tanggungan orang lain dengan mendapat upah atau balas jasa tertentu, misalnya komisioner.}}
+{{2|Yang dimaksud dengan}} {{4|"pedagang perantara"}} {{3|adalah}} {{2|orang pribadi atau badan yang dalam kegiatan usaha atau pekerjaannya dengan nama sendiri melakukan perjanjian atau perikatan atas dan untuk tanggungan}} {{6|or€rng}} {{2|lain dengan mendapat upah atau balas jasa tertentu, misalnya komisioner.}}
 
-{{2|Yang dimaksud dengan}} {{3|“juru lelang”}} {{2|adalah juru lelang Pemerintah atau yang ditunjuk oleh Pemerintah.}}
+{{2|Yang dimaksud dengan}} {{4|"juru lelang"}} {{2|adalah juru lelang pemerintah atau yang ditunjuk oleh pemerintah.}}
 
 {{2|Huruf d}}
 
-{{3|Yang dimaksud dengan “pemakaian sendiri” adalah}} {{2|pemakaian untuk kepentingan pengusaha sendiri, pengurus, atau}} {{3|karyawan,}} {{2|baik barang produksi sendiri maupun bukan produksi sendiri.}}
+{{3|Yang dimaksud dengan}} {{4|"pemakaian sendiri"}} {{3|adalah}} {{2|pemakaian untuk kepentingan pengusaha sendiri, pengurus, atau}} {{6|kar5iawan,}} {{2|baik barang produksi sendiri maupun bukan produksi sendiri.}}
 
-{{3|Yang dimaksud dengan “pemberian cuma-cuma” adalah}} {{2|pemberian yang diberikan tanpa pembayaran baik barang produksi sendiri maupun bukan produksi sendiri,}} {{3|seperti}} {{2|pemberian contoh barang untuk promosi kepada relasi atau pembeli.}}
+{{3|Yang dimaksud dengan}} {{4|"pemberian cuma-cuma"}} {{3|adalah}} {{2|pemberian yang diberikan tanpa pembayaran baik barang produksi sendiri maupun bukan produksi sendiri,}} {{3|seperti}} {{2|pemberian contoh barang untuk promosi kepada relasi atau pembeli.}}
 
 {{2|Huruf e}}
 
 {{2|Barang Kena Pajak}} {{3|berupa persediaan dan/atau}} {{2|aktiva yang menurut tujuan semula tidak untuk diperjualbelikan, yang masih tersisa pada saat pembubaran perusahaan, disamakan dengan pemakaian sendiri sehingga dianggap sebagai penyerahan Barang Kena Pajak.}}
 
-{{3|Dikecualikan dari ketentuan}} {{2|pada}} {{3|huruf e ini adalah penyerahan sebagaimana dimaksud dalam Pasal 1A ayat (2) huruf e.}}
+{{3|Dikecualikan dari ketentuan}} {{2|pada}} {{3|huruf e ini adalah penyerahan sebagaimana dimaksud dalam}}
+
+{{3|Pasal 1A}} {{6|ayat(2) hurufe.}}
 
 {{2|Huruf f}}
 
 {{3|Dalam hal}} {{2|suatu perusahaan mempunyai lebih dari satu tempat pajak terutang baik sebagai pusat maupun sebagai cabang perusahaan, pemindahan Barang Kena Pajak}} {{3|antartempat}} {{2|tersebut merupakan penyerahan Barang Kena Pajak.}}
 
-{{2|Yang dimaksud dengan}} {{3|“pusat” adalah tempat tinggal atau tempat kedudukan.}}
+{{2|Yang dimaksud dengan}} {{4|"pusat"}} {{3|adalah tempat tinggal atau tempat kedudukan.}}
 
-{{3|Yang dimaksud dengan “cabang”}} {{2|antara lain lokasi usaha, perwakilan, unit pemasaran, dan}} {{3|tempat kegiatan usaha}} {{2|sejenisnya.}}
+{{3|Yang dimaksud dengan}} {{4|"cabang"}} {{2|antara lain lokasi usaha, perwakilan, unit pemasaran, dan}} {{3|tempat kegiatan usaha}} {{2|sejenisnya.}}
 
 {{2|Huruf g}}
 
-{{2|Dalam hal penyerahan secara konsinyasi, Pajak Pertambahan Nilai yang sudah dibayar pada waktu Barang Kena Pajak yang bersangkutan diserahkan untuk dititipkan dapat dikreditkan dengan Pajak Keluaran pada Masa Pajak terjadinya penyerahan Barang Kena Pajak yang dititipkan tersebut.}}
-
-{{2|Sebaliknya, jika Barang Kena Pajak titipan tersebut tidak laku dijual dan diputuskan untuk dikembalikan kepada pemilik Barang Kena Pajak, pengusaha yang menerima titipan tersebut dapat menggunakan ketentuan mengenai pengembalian Barang Kena Pajak (retur) sebagaimana dimaksud dalam Pasal 5A Undang-Undang ini.}}
+{{4|Dihapus.}}
 
 {{3|Huruf h}}
 
 {{3|Contoh:}}
 
-{{3|Dalam transaksi murabahah, bank syariah bertindak sebagai penyedia dana untuk membeli sebuah kendaraan bermotor dari Pengusaha Kena Pajak A atas pesanan nasabah bank syariah (Tuan B). Meskipun berdasarkan prinsip syariah, bank syariah harus membeli dahulu kendaraan bermotor tersebut dan kemudian menjualnya kepada Tuan B, berdasarkan Undang-Undang ini, penyerahan kendaraan bermotor tersebut dianggap dilakukan langsung oleh Pengusaha Kena Pajak A kepada Tuan B.}}
+{{6|Da-lam}} {{3|transaksi murabahah, bank syariah bertindak sebagai penyedia dana untuk membeli sebuah kendaraan bermotor dari Pengusaha Kena Pajak A atas pesanan nasabah bank syariah}} {{6|(T\ran}} {{3|B). Meskipun berdasarkan prinsip syariah, bank syariah harus membeli dahulu kendaraan bermotor tersebut dan kemudian menjualnya kepada Tuan B, berdasarkan Undang-Undang ini, penyerahan kendaraan bermotor tersebut dianggap dilakukan langsung oleh Pengusaha Kena Pajak A kepada}} {{6|T\ran}} {{3|B.}}
 
 {{2|Ayat (2)}}
 
 {{2|Huruf a}}
 
-{{2|Yang dimaksud dengan}} {{3|”makelar”}} {{2|adalah makelar sebagaimana dimaksud dalam Kitab}} {{3|Undang- Undang}} {{2|Hukum Dagang, yaitu pedagang perantara yang diangkat oleh Presiden atau oleh pejabat yang oleh Presiden dinyatakan berwenang untuk itu.}}
+{{2|Yang dimaksud dengan}} {{4|"makelar"}} {{2|adalah makelar sebagaimana dimaksud dalam Kitab}} {{4|Undang-Undang}} {{2|Hukum Dagang, yaitu pedagang perantara yang diangkat oleh Presiden atau oleh pejabat yang oleh Presiden dinyatakan berwenang untuk itu.}}
 
-{{2|Mereka menyelenggarakan perusahaan mereka dengan melakukan pekerjaan dengan mendapat upah atau provisi tertentu, atas amanat dan atas nama}} {{3|orangorang}} {{2|lain yang dengan mereka tidak terdapat hubungan kerja.}}
+{{2|Mereka menyelenggarakan perusahaan mereka dengan melakukan pekerjaan dengan mendapat upah atau provisi tertentu, atas amanat dan atas nama}} {{6|orzrng-orang}} {{2|lain yang dengan mereka tidak terdapat hubungan kerja.}}
 
 {{2|Huruf b}}
 
@@ -2506,13 +2882,195 @@ Namun demikian, Menteri Keuangan diberi wewenang untuk menentukan Masa Pajak lai
 
 {{2|Dalam hal Pengusaha Kena Pajak mempunyai lebih dari satu tempat}} {{3|kegiatan}} {{2|usaha, baik sebagai pusat maupun}} {{3|cabang}} {{2|perusahaan, dan Pengusaha Kena Pajak tersebut telah}} {{3|menyampaikan pemberitahuan secara tertulis kepada}} {{2|Direktur Jenderal Pajak, pemindahan Barang Kena Pajak dari satu tempat}} {{3|kegiatan}} {{2|usaha ke tempat}} {{3|kegiatan}} {{2|usaha lainnya (pusat ke cabang atau sebaliknya atau}} {{3|antarcabang)}} {{2|dianggap tidak termasuk dalam pengertian penyerahan Barang Kena Pajak, kecuali pemindahan Barang Kena Pajak}} {{3|antartempat}} {{2|pajak terutang.}}
 
-{{3|Huruf d}}
+{{4|Huruf d}}
 
-{{3|Yang dimaksud dengan “pemecahan usaha” adalah pemisahan usaha sebagaimana dimaksud dalam Undang-Undang yang mengatur mengenai perseroan terbatas.}}
+{{3|Yang dimaksud dengan}} {{4|"pemecahan usaha"}} {{3|adalah pemisahan usaha sebagaimana dimaksud dalam undang-undang yang mengatur mengenai perseroan terbatas.}}
+
+{{4|Pengalihan Barang Kena Pajak dalam rangka penggabungan, peleburan, pemekaran, pemecahan, dan pengambilalihan usaha, serta pengalihan Barang Kena Pajak untuk tujuan setoran modal pengganti saham, yang dilakukan oleh:}}
+
+a. {{4|Pengusaha Kena Pajak kepada Pengusaha Kena Pajak lainnya, tidak termasuk dalam pengertian penyerahan Barang Kena Pajak sehingga tidak ada Pajak Pertambahan Nilai yang terutang;}}
+
+b. {{4|pengusaha yang belum atau tidak dikukuhkan sebagai Pengusaha Kena Pajak, termasuk dalam pengertian penyerahan Barang Kena Pajak sehingga terdapat Pajak Pertambahan}} {{6|Nilai}} {{4|yang terutang namun tidak dipungut oleh pengusaha tersebut karena belum atau tidak dikukuhkan sebagai Pengusaha Kena Pajak; atau}}
+
+c. {{4|Pengusaha Kena Pajak kepada pengusaha yang belum atau tidak dikukuhkan sebagai Pengusaha Kena Pajak, termasuk dalam pengertian penyerahan Barang Kena Pajak sehingga terdapat Pajak Pertambahan Nilai yang terutang yang harus dipungut oleh Pengusaha Kena Pajak. Dalam hal Barang Kena Pajak yang dialihkan berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan maka Pajak Pertambahan Nilai yang dikenakan atas pengalihan Barang Kena Pajak tersebut dilakukan sesuai}} {{6|dengan}} {{4|ketentuan yang mengatur mengenai penyerahan Barang Kena Pajak berupa aktiva yang menurut}} {{6|tqjuan}} {{4|semula tidak untuk diperjualbelikan.}}
+
+{{6|Hurufe.}}
 
 {{3|Huruf e}}
 
-{{3|Barang Kena Pajak berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan yang masih tersisa pada saat pembubaran perusahaan, yang Pajak Masukan atas perolehannya tidak dapat dikreditkan karena tidak mempunyai hubungan langsung dengan kegiatan usaha sebagaimana dimaksud dalam Pasal 9 ayat (8) huruf b dan/atau aktiva berupa kendaraan bermotor sedan dan station wagon yang Pajak Masukan atas perolehannya tidak dapat dikreditkan sebagaimana dimaksud dalam Pasal 9 ayat (8) huruf c tidak termasuk dalam pengertian penyerahan Barang Kena Pajak.}}
+{{3|Barang Kena Pajak berupa aktiva yang menurut}} {{6|tqjuan}} {{3|semula tidak untuk diperjualbelikan yang masih tersisa pada saat pembubaran perusahaan, yang Pajak Masukan atas perolehannya tidak dapat dikreditkan karena tidak mempunyai hubungan langsung dengan kegiatan usaha sebagaimana dimaksud dalam Pasal 9 ayat (8) huruf b tidak termasuk dalam pengertian penyerahan Barang Kena Pajak.}}
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
+
+Ayat (1)
+
+Huruf a
+
+Yang dimaksud dengan "perjanjian" meliputi jual beli, tukar-menukar, jual beli dengan angsuran, atau perjanjian lain yang mengakibatkan penyerahan hak atas barang.
+
+Huruf b
+
+Penyerahan Barang Kena Pajak dapat terjadi karena perjanjian sewa beli dan/atau perjanjian sewa guna usaha (leasing).
+
+Yang dimaksud dengan "pengalihan Barang Kena Pajak karena suatu perjanjian sewa guna usaha (leasing)" adalah penyerahan Barang Kena Pajak yang disebabkan oleh perjanjian sewa guna usaha (leasing) dengan hak opsi.
+
+Dalam hal penyerahan Barang Kena Pajak oleh Pengusaha Kena Pajak dalam rangka perjanjian sewa guna usaha (leasing) dengan hak opsi, Barang Kena Pajak dianggap diserahkan langsung dari Pengusaha Kena Pajak pemasok (supplier) kepada pihak yang membutuhkan barang (lessee).
+
+Huruf c
+
+Yang dimaksud dengan "pedagang perantara" adalah orang pribadi atau badan yang dalam kegiatan usaha atau pekerjaannya dengan nama sendiri melakukan perjanjian atau perikatan atas dan untuk tanggungan orang lain dengan mendapat upah atau balas jasa tertentu, misalnya komisioner.
+
+Yang dimaksud dengan "juru lelang" adalah juru lelang Pemerintah atau yang ditunjuk oleh Pemerintah.
+
+Huruf d
+
+Huruf d
+
+Yang dimaksud dengan "pemakaian sendiri" adalah pemakaian untuk kepentingan pengusaha sendiri, pengurus, atau karyawan, baik barang produksi sendiri maupun bukan produksi sendiri.
+
+Yang dimaksud dengan "pemberian cuma-cuma" adalah pemberian yang diberikan tanpa pembayaran baik barang produksi sendiri maupun bukan produksi sendiri, seperti pemberian contoh barang untuk promosi kepada relasi atau pembeli.
+
+Huruf e
+
+Barang Kena Pajak berupa persediaan dan/atau aktiva yang menurut tujuan semula tidak untuk diperjualbelikan, yang masih tersisa pada saat pembubaran perusahaan, disamakan dengan pemakaian sendiri sehingga dianggap sebagai penyerahan Barang Kena Pajak.
+
+Dikecualikan dari ketentuan pada huruf e ini adalah penyerahan sebagaimana dimaksud dalam
+
+Pasal 1A ayat (2) huruf e.
+
+Huruf f
+
+Dalam hal suatu perusahaan mempunyai lebih dari satu tempat pajak terutang baik sebagai pusat maupun sebagai cabang perusahaan, pemindahan Barang Kena Pajak antartempat tersebut merupakan penyerahan Barang Kena Pajak.
+
+Yang dimaksud dengan "pusat" adalah tempat tinggal atau tempat kedudukan.
+
+Yang dimaksud dengan "cabang" antara lain lokasi usaha, perwakilan, unit pemasaran, dan tempat kegiatan usaha sejenisnya.
+
+Huruf g
+
+Dihapus
+
+Huruf h
+
+Contoh:
+
+Dalam Dalam transaksi murabahah, bank syariah bertindak sebagai penyedia dana untuk membeli sebuah kendaraan bermotor dari Pengusaha Kena Pajak A atas pesanan nasabah bank syariah (Tuan B). Meskipun berdasarkan prinsip syariah, bank syariah harus membeli dahulu kendaraan bermotor tersebut dan kemudian menjualnya kepada Tuan B, berdasarkan Undang-Undang ini, penyerahan kendaraan bermotor tersebut dianggap dilakukan langsung oleh Pengusaha Kena Pajak A kepada Tuan B.
+
+Ayat (2)
+
+Huruf a
+
+Yang dimaksud dengan "makelar" adalah makelar sebagaimana dimaksud dalam Kitab Undang-Undang Hukum Dagang, yaitu pedagang perantara yang diangkat oleh Presiden atau oleh pejabat yang oleh Presiden dinyatakan berwenang untuk itu. Mereka menyelenggarakan perusahaan mereka dengan melakukan pekerjaan dengan mendapat upah atau provisi tertentu, atas amanat dan atas nama orang-orang lain yang dengan mereka tidak terdapat hubungan kerja.
+
+Huruf b
+
+Cukup jelas.
+
+Huruf c
+
+Dalam hal Pengusaha Kena Pajak mempunyai lebih dari satu tempat kegiatan usaha, baik sebagai pusat maupun cabang perusahaan, dan Pengusaha Kena Pajak tersebut telah menyampaikan pemberitahuan secara tertulis kepada Direktur Jenderal Pajak, pemindahan Barang Kena Pajak dari satu tempat kegiatan usaha ke tempat kegiatan usaha lainnya (pusat ke cabang atau sebaliknya atau antarcabang) dianggap tidak termasuk dalam pengertian penyerahan Barang Kena Pajak, kecuali pemindahan Barang Kena Pajak antartempat pajak terutang.
+
+Huruf d .
+
+Huruf d
+
+Yang dimaksud dengan "pemecahan usaha" adalah pemisahan usaha sebagaimana dimaksud dalam undang-undang yang mengatur mengenai perseroan terbatas.
+
+Pengalihan Barang Kena Pajak dalam rangka penggabungan, peleburan, pemekaran, pemecahan, dan pengambilalihan usaha, serta pengalihan Barang Kena Pajak untuk tujuan setoran modal pengganti saham, yang dilakukan oleh:
+
+a. Pengusaha Kena Pajak kepada Pengusaha Kena Pajak lainnya, tidak termasuk dalam pengertian penyerahan Barang Kena Pajak sehingga tidak ada Pajak Pertambahan Nilai yang terutang;
+
+b. pengusaha yang belum atau tidak dikukuhkan sebagai Pengusaha Kena Pajak, termasuk dalam pengertian penyerahan Barang Kena Pajak sehingga terdapat Pajak Pertambahan Niiai yang terutang namun tidak dipungut oleh pengusaha tersebut karena belum atau tidak dikukuhkan sebagai Pengusaha Kena Pajak; atau
+
+c. Pengusaha Kena Pajak kepada pengusaha yang belum atau tidak dikukuhkan sebagai Pengusaha Kena Pajak, termasuk dalam pengertian penyerahan Barang Kena Pajak sehingga terdapat Pajak Pertambahan Nilai yang terutang yang harus dipungut oleh Pengusaha Kena Pajak. Dalam hal Barang Kena Pajak yang dialihkan berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan maka Pajak Pertambahan Nilai yang dikenakan atas pengalihan Barang Kena Pajak tersebut dilakukan sesuai ketentuan yang mengatur mengenai penyerahan Barang Kena Pajak berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan.
+
+Huruf e .
+
+Huruf e
+
+Barang Kena Pajak berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan yang masih tersisa pada saat pembubaran perusahaan, yang Pajak Masukan atas perolehannya tidak dapat dikreditkan karena tidak mempunyai hubungan langsung dengan kegiatan usaha sebagaimana dimaksud dalam Pasal 9 ayat (8) huruf b dan/atau aktiva berupa kendaraan bermotor sedan dan station wagon yang Pajak Masukan atas perolehannya tidak dapat dikreditkan sebagaimana dimaksud dalam Pasal 9 ayat (8) huruf c tidak termasuk dalam pengertian penyerahan Barang Kena Pajak.
+
+:::
+
+:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
+
+Ayat (1)
+
+Huruf a
+
+Yang dimaksud dengan “perjanjian” meliputi jual beli, tukar-menukar, jual beli dengan angsuran, atau perjanjian lain yang mengakibatkan penyerahan hak atas barang.
+
+Huruf b
+
+Penyerahan Barang Kena Pajak dapat terjadi karena perjanjian sewa beli dan/atau perjanjian sewa guna usaha (leasing).
+
+Yang dimaksud dengan “pengalihan Barang Kena Pajak karena suatu perjanjian sewa guna usaha (leasing)” adalah penyerahan Barang Kena Pajak yang disebabkan oleh perjanjian sewa guna usaha (leasing) dengan hak opsi.
+
+Dalam hal penyerahan Barang Kena Pajak oleh Pengusaha Kena Pajak dalam rangka perjanjian sewa guna usaha (leasing) dengan hak opsi, Barang Kena Pajak dianggap diserahkan langsung dari Pengusaha Kena Pajak pemasok (supplier) kepada pihak yang membutuhkan barang (lessee).
+
+Huruf c
+
+Yang dimaksud dengan “pedagang perantara” adalah orang pribadi atau badan yang dalam kegiatan usaha atau pekerjaannya dengan nama sendiri melakukan perjanjian atau perikatan atas dan untuk tanggungan orang lain dengan mendapat upah atau balas jasa tertentu, misalnya komisioner.
+
+Yang dimaksud dengan “juru lelang” adalah juru lelang Pemerintah atau yang ditunjuk oleh Pemerintah.
+
+Huruf d
+
+Yang dimaksud dengan “pemakaian sendiri” adalah pemakaian untuk kepentingan pengusaha sendiri, pengurus, atau karyawan, baik barang produksi sendiri maupun bukan produksi sendiri.
+
+Yang dimaksud dengan “pemberian cuma-cuma” adalah pemberian yang diberikan tanpa pembayaran baik barang produksi sendiri maupun bukan produksi sendiri, seperti pemberian contoh barang untuk promosi kepada relasi atau pembeli.
+
+Huruf e
+
+Barang Kena Pajak berupa persediaan dan/atau aktiva yang menurut tujuan semula tidak untuk diperjualbelikan, yang masih tersisa pada saat pembubaran perusahaan, disamakan dengan pemakaian sendiri sehingga dianggap sebagai penyerahan Barang Kena Pajak.
+
+Dikecualikan dari ketentuan pada huruf e ini adalah penyerahan sebagaimana dimaksud dalam Pasal 1A ayat (2) huruf e.
+
+Huruf f
+
+Dalam hal suatu perusahaan mempunyai lebih dari satu tempat pajak terutang baik sebagai pusat maupun sebagai cabang perusahaan, pemindahan Barang Kena Pajak antartempat tersebut merupakan penyerahan Barang Kena Pajak.
+
+Yang dimaksud dengan “pusat” adalah tempat tinggal atau tempat kedudukan.
+
+Yang dimaksud dengan “cabang” antara lain lokasi usaha, perwakilan, unit pemasaran, dan tempat kegiatan usaha sejenisnya.
+
+Huruf g
+
+Dalam hal penyerahan secara konsinyasi, Pajak Pertambahan Nilai yang sudah dibayar pada waktu Barang Kena Pajak yang bersangkutan diserahkan untuk dititipkan dapat dikreditkan dengan Pajak Keluaran pada Masa Pajak terjadinya penyerahan Barang Kena Pajak yang dititipkan tersebut.
+
+Sebaliknya, jika Barang Kena Pajak titipan tersebut tidak laku dijual dan diputuskan untuk dikembalikan kepada pemilik Barang Kena Pajak, pengusaha yang menerima titipan tersebut dapat menggunakan ketentuan mengenai pengembalian Barang Kena Pajak (retur) sebagaimana dimaksud dalam Pasal 5A Undang-Undang ini.
+
+Huruf h
+
+Contoh:
+
+Dalam transaksi murabahah, bank syariah bertindak sebagai penyedia dana untuk membeli sebuah kendaraan bermotor dari Pengusaha Kena Pajak A atas pesanan nasabah bank syariah (Tuan B). Meskipun berdasarkan prinsip syariah, bank syariah harus membeli dahulu kendaraan bermotor tersebut dan kemudian menjualnya kepada Tuan B, berdasarkan Undang-Undang ini, penyerahan kendaraan bermotor tersebut dianggap dilakukan langsung oleh Pengusaha Kena Pajak A kepada Tuan B.
+
+Ayat (2)
+
+Huruf a
+
+Yang dimaksud dengan ”makelar” adalah makelar sebagaimana dimaksud dalam Kitab Undang- Undang Hukum Dagang, yaitu pedagang perantara yang diangkat oleh Presiden atau oleh pejabat yang oleh Presiden dinyatakan berwenang untuk itu.
+
+Mereka menyelenggarakan perusahaan mereka dengan melakukan pekerjaan dengan mendapat upah atau provisi tertentu, atas amanat dan atas nama orangorang lain yang dengan mereka tidak terdapat hubungan kerja.
+
+Huruf b
+
+Cukup jelas.
+
+Huruf c
+
+Dalam hal Pengusaha Kena Pajak mempunyai lebih dari satu tempat kegiatan usaha, baik sebagai pusat maupun cabang perusahaan, dan Pengusaha Kena Pajak tersebut telah menyampaikan pemberitahuan secara tertulis kepada Direktur Jenderal Pajak, pemindahan Barang Kena Pajak dari satu tempat kegiatan usaha ke tempat kegiatan usaha lainnya (pusat ke cabang atau sebaliknya atau antarcabang) dianggap tidak termasuk dalam pengertian penyerahan Barang Kena Pajak, kecuali pemindahan Barang Kena Pajak antartempat pajak terutang.
+
+Huruf d
+
+Yang dimaksud dengan “pemecahan usaha” adalah pemisahan usaha sebagaimana dimaksud dalam Undang-Undang yang mengatur mengenai perseroan terbatas.
+
+Huruf e
+
+Barang Kena Pajak berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan yang masih tersisa pada saat pembubaran perusahaan, yang Pajak Masukan atas perolehannya tidak dapat dikreditkan karena tidak mempunyai hubungan langsung dengan kegiatan usaha sebagaimana dimaksud dalam Pasal 9 ayat (8) huruf b dan/atau aktiva berupa kendaraan bermotor sedan dan station wagon yang Pajak Masukan atas perolehannya tidak dapat dikreditkan sebagaimana dimaksud dalam Pasal 9 ayat (8) huruf c tidak termasuk dalam pengertian penyerahan Barang Kena Pajak.
+
+:::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 42/2009
 
@@ -2994,13 +3552,13 @@ Cukup jelas.
 
 :::
 
-:::ubah 5 Disisipkan oleh UU 11/1994 (Pasal I angka 7); Diubah oleh UU 18/2000 (Pasal I angka 7); Diubah oleh UU 42/2009 (Pasal I angka 5); Diubah oleh UU 7/2021 (HPP) (Pasal 4 angka 1)
+:::ubah 5 Disisipkan oleh UU 11/1994 (Pasal I angka 7); Diubah oleh UU 18/2000 (Pasal I angka 7); Diubah oleh UU 42/2009 (Pasal I angka 5); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 112 angka 2); Diubah oleh UU 7/2021 (HPP) (Pasal 4 angka 1)
 
 ### {{1|Pasal 4A}}
 
 {{2|Ayat (1)}}
 
-{{5|Dihapus.}}
+{{4|Dihapus.}}
 
 {{2|Ayat (2)}}
 
@@ -3012,7 +3570,7 @@ Cukup jelas.
 
 {{5|Dihapus.}}
 
-{{2|Huruf c}}
+{{4|Huruf c}}
 
 {{5|Cukup jelas.}}
 
@@ -3042,7 +3600,7 @@ Cukup jelas.
 
 {{5|Dihapus.}}
 
-{{3|Huruf f}}
+{{4|Huruf f}}
 
 {{3|Jasa keagamaan meliputi:}}
 
@@ -3074,7 +3632,7 @@ Cukup jelas.
 
 {{5|Dihapus.}}
 
-{{3|Huruf l}}
+{{3|Huruf}} {{5|l}}
 
 {{5|Cukup jelas.}}
 
@@ -3099,6 +3657,214 @@ Cukup jelas.
 {{3|Cukup jelas.}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
+
+Ayat (1)
+
+Dihapus.
+
+Ayat (2)
+
+Huruf a
+
+Barang hasil pertambangan atau hasil pengeboran yang diambil langsung dari sumbernya meliputi:
+
+a. minyak mentah (cntde oit);
+
+b. gas bumi, tidak termasuk gas bumi seperti elpiji yang siap dikonsumsi langsung oleh masyarakat;
+
+c. panas bumi;
+
+d. asbes, batu tulis, batu setengah permata, batu kapur, batu apung, batu permata, bentonit, dolomit, felspar (feldspafl, garam batu (halite), grafit, granitf andesit, gips, kalsit, kaolin, leusit, magnesit, mika, marmer, nitrat, opsidien, oker, pasir dan kerikil, pasir kuarsa, perlit, fosfat (lthospat), talk, tanah serap (fullers earth), tanah diatome, tanah liat, tawas (alum), tras, yarosif, zeolit, basal, dan trakkit; dan
+
+e. bijih e buih besi, bUih timah, bijih emas, bljih tembaga, bijih nikel, bijih perak, serta bijih bauksit.
+
+Huruf b
+
+Barang kebutuhan pokok yang sangat dibutuhkan oleh rakyat banyak meliputi:
+
+a. beras;
+
+b. gabah;
+
+c. jagung;
+
+d. sagu;
+
+e. kedelai;
+
+f. garam, baik yang beryodium maupun yang tidak beryodium;
+
+g. daging, yaitu daging segar yang tanpa diolah, tetapi telah melalui proses disembelih, dikuliti, dipotong, didinginkan, dibekukan, dikemas atau tidak dikemas, digarami, dikapur, diasamkan, diawetkan dengan cara lain, dan f atau direbus;
+
+h. telur, yaitu telur yang tidak diolah, termasuk telur yang dibersihkan, diasinkan, atau dikemas;
+
+i. susu, yaitu susu perah baik yang telah melalui proses didinginkan maupun dipanaskan, tidak mengandung tambahan gula atau bahan lainnya, dan/atau dikemas atau tidak dikemas;
+
+j. buah-buahan, yaitu buah-buahan segar yang dipetik, baik yang telah melalui proses dicuci, disortasi, dikupas, dipotong, diiris, di-grading, dan/atau dikemas atau tidak dikemas; dan
+
+k. sayur-saJruran, yaitu sayuran segar yang dipetik, dicuci, ditiriskan, dan/atau disimpan pada suhu rendah, termasuk sayuran segar yang dicacah.
+
+Huruf c
+
+Huruf c
+
+Ketentuan ini dimaksudkan untuk menghindari pengenaan pajak berganda karena sudah merupakan objek pengenaan Pajak Daerah.
+
+Huruf d
+
+Cukup jelas.
+
+Ayat (3)
+
+Huruf a
+
+Jasa pelayanan kesehatan medis meiiputi:
+
+1. jasa dokter umum, dokter spesialis, dan dokter gigi;
+
+2. jasa dokter hewan;
+
+3. jasa ahli kesehatan seperti ahli akupunktur, ahli gigi, ahli gizi, dan ahli fisioterapi;
+
+4. jasa kebidanan dan dukun bayi;
+
+5. jasa paramedis dan perawat;
+
+6. jasa rumah sakit, rumah bersalin, klinik kesehatan, laboratorium kesehatan, dan sanatorium;
+
+7. jasa psikolog dan psikiater; dan
+
+8. jasa pengobatan alternatif, termasuk yang dilakukan oleh paranormal.
+
+Huruf b
+
+Jasa pelayanan sosial meliputi:
+
+1. jasa pelayanan panti asuhan dan panti jompo;
+
+2. jasa pemadam kebakaran;
+
+3. jasa pemberian pertolongan pada kecelakaan;
+
+4. jasa lembaga rehabilitasi;
+
+5. jasa penyediaan rumah duka atau jasa pemakaman, termasuk krematorium; dan
+
+6. jasa di bidang olah raga kecuali yang bersifat komersial.
+
+Huruf c
+
+Huruf c
+
+Jasa pengiriman surat dengan perangko meliputi jasa pengiriman surat dengan menggunakan perangko tempel dan menggunakan cara lain pengganti perangko tempel.
+
+Huruf d
+
+Jasa keuangan meliputi:
+
+1. jasa menghimpun dana dari masyarakat berupa giro, deposito berjangka, sertifikat deposito, tabungan, dan/atau bentuk lain yang dipersamakan dengan itu;
+
+2. jasa menempatkan dana, meminjam dana, atau meminjamkan dana kepada pihak lain dengan menggunakan surat, sarana telekomunikasi maupun dengan wesel unjuk, cek, atau sarana lainnya;
+
+3. jasa pembiayaan, termasuk pembiayaan berdasarkan prinsip syariah, berupa:
+
+a) sewa guna usaha dengan hak oPsi;
+
+b) anjak piutang;
+
+c) usaha kartu kredit; dan/atau
+
+d) pembiayaan konsumen;
+
+4. jasa penyaluran pinjaman atas dasar hukum gadai, termasuk gadai syariah dan fidusia;
+
+dan
+
+5. Jasa penJamlnan.
+
+Huruf e
+
+Yang dimaksud dengan 'Jasa asuransi" adalah jasa pertanggungan yang meliputi asuransi kerugian, asuransi jiwa, dan reasuransi, yang dilakukan oleh perusahaan asuransi kepada pemegang polis asuransi, tidak termasuk jasa penunjang asuransi seperti agen asuransi, penilai kerugian asuransi, dan konsultan asuransi.
+
+Huruf f .
+
+Huruf f
+
+Jasa keagamaan meliputi:
+
+1. jasa pelayanan rumah ibadah;
+
+2. jasa pemberian khotbah atau dakwah;
+
+3. jasa penyelenggaraan kegiatan keagamaan;
+
+dan
+
+4. jasa lainnya di bidang keagamaan.
+
+Huruf g
+
+Jasa pendidikan meliputi:
+
+1. jasa penyelenggaraan pendidikan sekolah, seperti jasa penyelenggaraan pendidikan umum, pendidikan kejuruan, pendidikan luar biasa, pendidikan kedinasan, pendidikan keagamaan, pendidikan akademik, dan pendidikan profesional; dan
+
+2. jasa penyelenggaraan pendidikan luar sekolah.
+
+Huruf h
+
+Jasa kesenian dan hiburan meliputi semua jenis jasa yang dilakukan oleh pekerja seni dan hiburan.
+
+Huruf i
+
+Jasa penyiaran yang tidak bersifat ikian meliputi jasa penyiaran radio atau televisi yang dilakukan oleh instansi pemerintah atau swasta yang tidak bersifat iklan dan tidak dibiayai oleh sponsor yang bertujuan komersial.
+
+Huruf j
+
+Cukup jelas.
+
+Huruf k
+
+Jasa tenaga kerja meliputi:
+
+1. jasa tenaga kerja;
+
+2. jasa penyediaan tenaga kerja sepanjang pengusaha penyedia tenaga kerja tidak bertanggung jawab atas hasil kerja dari tenaga kerja tersebut; dan
+
+3. jasa
+
+3. jasa penyelenggaraan pelatihan bagi tenaga kerja.
+
+Huruf 1
+
+Jasa perhotelan meliputi:
+
+1. jasa penyewaan kamar, termasuk tambahannya di hotel, rumah penginapan, motel, losmen, hostel, serta fasilitas yang terkait dengan kegiatan perhotelan untuk tamu yang menginap; dan
+
+2. jasa penyewaan ruangan untuk kegiatan acara atau pertemuan di hotel, rumah penginapan, motel, losmen, dan hostel.
+
+Huruf m
+
+Jasa yang disediakan oleh pemerintah dalam rangka menjalankan pemerintahan secara umum meliputi jenis-jenis jasa yang dilaksanakan oleh instansi pemerintah, antara lain pembertan lzin Mendirikan Bangunan, pemberian lzin Usaha Perdagangan, pemberian Nomor Pokok Wajib Pajak, dan pembuatan Kartu Tanda Penduduk.
+
+Huruf n
+
+Yang dimaksud dengan "jasa penyediaan tempat parkir" adalah jasa penyediaan tempat parkir yang dilakukan oleh pemilik tempat parkir dan/atau pengusaha kepada pengguna tempat parkir dengan dipungut bayaran.
+
+Huruf o
+
+Yang dimaksud dengan 'Jasa telepon umum dengan menggunakan uang logam" adalah jasa telepon umum dengan menggunakan uang logam atau koin, yang diselenggarakan oleh pemerintah maupun swasta.
+
+Huruf p
+
+Cukup jelas.
+
+Huruf q
+
+Cukup jelas.
+
+:::
+
+:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -3908,13 +4674,13 @@ b. penyerahan Barang Kena Pajak yang dibutuhkan oleh masyarakat banyak, seperti 
 
 :::
 
-:::ubah 5 Diubah oleh UU 11/1994 (Pasal I angka 13); Diubah oleh UU 18/2000 (Pasal I angka 11); Diubah oleh UU 42/2009 (Pasal I angka 11); Diubah oleh UU 7/2021 (HPP) (Pasal 4 angka 4)
+:::ubah 5 Diubah oleh UU 11/1994 (Pasal I angka 13); Diubah oleh UU 18/2000 (Pasal I angka 11); Diubah oleh UU 42/2009 (Pasal I angka 11); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 112 angka 3); Diubah oleh UU 7/2021 (HPP) (Pasal 4 angka 4)
 
 ### Pasal 9
 
 Ayat (1)
 
-{{5|Dihapus.}}
+{{4|Dihapus.}}
 
 Ayat (2)
 
@@ -3926,13 +4692,13 @@ Ayat (2)
 
 {{2|Ayat (2a)}}
 
-{{5|Cukup jelas.}}
+{{4|Cukup jelas.}}
 
 Ayat {{3|(2b)}}
 
 {{3|Untuk keperluan mengkreditkan Pajak Masukan, Pengusaha Kena Pajak menggunakan Faktur Pajak yang memenuhi ketentuan sebagaimana dimaksud dalam Pasal 13 ayat (5).}}
 
-{{3|Selain itu, Pajak Masukan yang akan dikreditkan juga harus memenuhi persyaratan kebenaran formal dan material sebagaimana dimaksud dalam Pasal 13 ayat (9).}}
+{{3|Selain itu, Pajak Masukan yang akan dikreditkan juga harus memenuhi persyaratan kebenaran formal dan material sebagaimana dimaksud dalam Pasal 13 ayat}} {{5|(9).}}
 
 {{3|Ayat}} (3)
 
@@ -3952,13 +4718,13 @@ Ayat (4)
 
 {{3|Ayat (4a)}}
 
-{{3|Kelebihan Pajak Masukan dalam suatu Masa Pajak sesuai dengan ketentuan pada ayat}} {{5|(4)}} {{3|dikompensasikan pada Masa Pajak berikutnya.}}
+{{3|Kelebihan Pajak Masukan dalam suatu Masa Pajak sesuai dengan ketentuan pada ayat}} {{4|(4)}} {{3|dikompensasikan pada Masa Pajak berikutnya.}}
 
 {{3|Namun, apabila kelebihan Pajak Masukan terjadi pada Masa Pajak akhir tahun buku, kelebihan Pajak Masukan tersebut dapat diajukan permohonan pengembalian (restitusi).}}
 
 {{3|Termasuk dalam pengertian akhir tahun buku dalam ketentuan ini adalah Masa Pajak saat Wajib Pajak melakukan pengakhiran usaha (bubar).}}
 
-{{3|Ayat (4b)}}
+{{3|Ayat}} {{5|(4b)}}
 
 {{3|Cukup jelas.}}
 
@@ -3966,7 +4732,7 @@ Ayat (4)
 
 {{3|Cukup jelas.}}
 
-{{3|Ayat (4d)}}
+{{3|Ayat}} {{5|(4d)}}
 
 {{5|Dihapus.}}
 
@@ -3974,19 +4740,19 @@ Ayat (4)
 
 {{3|Untuk mengurangi penyalahgunaan pemberian kemudahan percepatan pengembalian kelebihan pajak, Direktur Jenderal Pajak dapat melakukan pemeriksaan setelah memberikan pengembalian pendahuluan kelebihan pajak.}}
 
-{{3|Ayat (4f)}}
+{{3|Ayat}} {{5|(4f)}}
 
 {{3|Dalam hal Direktur Jenderal Pajak setelah melakukan pemeriksaan menerbitkan Surat Ketetapan Pajak Kurang Bayar, sanksi kenaikan sebagaimana dimaksud dalam Pasal 17C ayat (5) Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan dan perubahannya tidak diterapkan walaupun pada tahap sebelumnya sudah diterbitkan Surat Keputusan Pengembalian Pendahuluan Kelebihan Pajak.}}
 
-{{3|Sebaliknya, sanksi administrasi yang dikenakan}} {{5|sesuai dengan}} {{3|Pasal 13 ayat (2) Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan dan perubahannya.}}
+{{3|Sebaliknya, sanksi administrasi yang dikenakan}} {{4|sesuai dengan}} {{3|Pasal 13 ayat (2) Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan dan perubahannya.}}
 
 {{5|No. 6736}} {{3|Apabila dalam pemeriksaan dimaksud ditemukan adanya indikasi tindak pidana di bidang perpajakan, ketentuan ini tidak berlaku.}}
 
 {{1|Ayat (5)}}
 
-{{1|Yang dimaksud dengan}} {{5|"penyerahan}} {{1|yang terutang}} {{5|pajak"}} {{1|adalah penyerahan barang atau jasa yang sesuai dengan ketentuan Undang-Undang ini}} {{3|dikenai}} {{1|Pajak Pertambahan Nilai.}} {{5|Terdapat dua perlakuan Pajak Masukan atas penyerahan yang terutang pajak yaitu dapat dikreditkan atau tidak dapat dikreditkan.}}
+{{1|Yang dimaksud dengan}} {{4|"penyerahan}} {{1|yang terutang}} {{4|pajak"}} {{1|adalah penyerahan barang atau jasa yang sesuai dengan ketentuan Undang-Undang ini}} {{3|dikenai}} {{1|Pajak Pertambahan Nilai.}} {{5|Terdapat dua perlakuan Pajak Masukan atas penyerahan yang terutang pajak yaitu dapat dikreditkan atau tidak dapat dikreditkan.}}
 
-{{2|Yang dimaksud dengan}} {{5|"penyerahan}} {{2|yang tidak terutang}} {{5|pajak"}} {{2|adalah penyerahan barang dan jasa yang}} {{3|tidak dikenai}} {{2|Pajak Pertambahan Nilai sebagaimana dimaksud dalam Pasal 4A dan yang dibebaskan dari pengenaan Pajak Pertambahan Nilai sebagaimana dimaksud}} {{3|dalam}} {{2|Pasal 16B.}}
+{{2|Yang dimaksud dengan}} {{4|"penyerahan}} {{2|yang tidak terutang}} {{4|pajak"}} {{2|adalah penyerahan barang dan jasa yang}} {{3|tidak dikenai}} {{2|Pajak Pertambahan Nilai sebagaimana dimaksud dalam Pasal 4A dan yang dibebaskan dari pengenaan Pajak Pertambahan Nilai sebagaimana dimaksud}} {{3|dalam}} {{2|Pasal}} {{5|16B.}}
 
 {{5|Pajak Masukan atas penyerahan yang tidak terutang pajak tidak dapat dikreditkan.}}
 
@@ -3996,17 +4762,17 @@ Ayat (4)
 
 {{1|Pengusaha Kena Pajak melakukan}} {{2|beberapa}} {{1|macam penyerahan, yaitu:}}
 
-a. {{1|penyerahan}} {{3|yang}} {{1|terutang pajak}} {{5|dan Pajak Masukannya dapat dikreditkan dengan harga jual sebesar}} {{2|Rp25.000.000,00}} {{5|(dua puluh lima juta rupiah) dengan}} {{1|Pajak Keluaran}} {{5|sebesar Rp3.000.000,00 (tiga juta rupiah) dengan asumsi No. 6736 pengenaan tarif normal sebesar 12% (dua belas persen);}}
+a. {{1|penyerahan}} {{5|yang terutang pajak dan Pajak Masukannya dapat dikreditkan dengan harga jual sebesar Rp25.000.000,00 (dua puluh lima juta rupiah) dengan Pajak Keluaran sebesar Rp3.000.000,00 (tiga juta rupiah) dengan asumsi No. 6736 pengenaan tarif normal sebesar 12% (dua belas persen);}}
 
-b. {{5|penyerahan yang terutang pajak dan Pajak Masukannya tidak dapat dikreditkan dengan harga jual sebesar Rp20.000.000,00 (dua puluh juta rupiah) dengan Pajak Keluaran sebesar Rp400.000,00 (empat ratus ribu rupiah) dengan asumsi pengenaan tarif final sebesar 2% (dua persen);}}
+b. {{4|penyerahan}} {{3|yang}} {{1|terutang}} {{5|pajak dan Pajak Masukannya tidak dapat dikreditkan dengan harga jual sebesar Rp20.000.000,00 (dua puluh juta rupiah) dengan}} {{1|Pajak Keluaran}} {{5|sebesar Rp400.000,00 (empat ratus ribu rupiah) dengan asumsi pengenaan tarif final sebesar 2% (dua persen);}}
 
-c. {{1|penyerahan}} {{2|yang}} {{1|tidak}} {{3|terutang Pajak Pertambahan Nilai}} {{5|sebesar}} {{2|Rp5.000.000,00}} {{5|(lima juta rupiah) tanpa memungut}} {{3|Pajak Keluaran.}}
+c. {{1|penyerahan}} {{2|yang}} {{1|tidak}} {{3|terutang Pajak Pertambahan Nilai}} {{5|sebesar}} {{2|Rp5.000.000,00}} {{5|(lima juta rupiah) tanpa memungut}} {{1|Pajak Keluaran.}}
 
-{{5|Jumlah}} {{1|Pajak Keluaran}} {{5|yang harus dipungut sebesar Rp3.400.000,00 (tiga juta empat ratus ribu rupiah).}}
+{{5|Jumlah Pajak Keluaran yang harus dipungut sebesar Rp3.400.000,00 (tiga juta empat ratus ribu rupiah).}}
 
 {{1|Pajak Masukan yang dibayar atas perolehan:}}
 
-a. {{1|Barang Kena Pajak}} {{5|dan/atau}} {{1|Jasa Kena Pajak yang berkaitan dengan penyerahan yang terutang pajak}} {{5|dan Pajak Masukannya dapat dikreditkan sebesar}} {{2|Rp1.500.000,00}} {{5|(satu juta lima ratus ribu rupiah);}}
+a. {{1|Barang Kena Pajak}} {{5|dan/atau}} {{1|Jasa Kena Pajak yang berkaitan dengan penyerahan yang terutang}} {{5|pajak dan Pajak Masukannya dapat dikreditkan sebesar}} {{2|Rp1.500.000,00}} {{5|(satu juta lima ratus ribu rupiah);}}
 
 b. {{1|Barang Kena Pajak}} {{5|dan/atau}} {{1|Jasa Kena Pajak yang berkaitan dengan penyerahan yang}} {{5|terutang pajak dan Pajak Masukannya}} {{1|tidak}} {{5|dapat dikreditkan sebesar Rp1.000.000,00 (satu juta rupiah);}}
 
@@ -4026,11 +4792,11 @@ Ayat (6)
 
 {{1|Pengusaha Kena Pajak melakukan}} {{5|3 (tiga)}} {{1|macam penyerahan, yaitu:}}
 
-a. {{1|penyerahan}} {{3|yang}} {{1|terutang pajak}} {{5|dan Pajak Masukannya dapat dikreditkan sebesar}} {{2|Rp35.000.000,00}} {{5|(tiga puluh lima juta rupiah) dengan}} {{1|Pajak Keluaran}} {{5|sebesar Rp4.200.000,00 (empat juta dua ratus ribu rupiah) dengan asumsi pengenaan tarif normal 12% (dua belas persen);}}
+a. {{1|penyerahan}} {{3|yang}} {{1|terutang}} {{5|pajak dan Pajak Masukannya dapat dikreditkan sebesar}} {{2|Rp35.000.000,00}} {{5|(tiga puluh lima juta rupiah) dengan}} {{1|Pajak Keluaran}} {{5|sebesar Rp4.200.000,00 (empat juta dua ratus ribu rupiah) dengan asumsi pengenaan tarif normal 12% (dua belas persen);}}
 
-b. {{5|penyerahan yang terutang pajak dan Pajak Masukannya tidak dapat dikreditkan sebesar Rp20.000.000,00 (dua puluh juta rupiah) dengan Pajak Keluaran sebesar Rp400.000,00 (empat ratus ribu rupiah) dengan asumsi pengenaan tarif final 2% (dua persen);}}
+b. {{1|penyerahan}} {{3|yang}} {{5|terutang pajak dan Pajak Masukannya tidak dapat dikreditkan sebesar Rp20.000.000,00 (dua puluh juta rupiah) dengan Pajak Keluaran sebesar Rp400.000,00 (empat ratus ribu rupiah) dengan asumsi pengenaan tarif final 2% (dua persen);}}
 
-c. {{1|penyerahan}} {{3|yang}} {{1|tidak terutang pajak}} {{5|sebesar}} {{2|Rp15.000.000,00}} {{5|(lima belas juta rupiah) tanpa memungut}} {{1|Pajak Keluaran.}}
+c. {{5|penyerahan yang}} {{1|tidak terutang}} {{5|pajak sebesar}} {{2|Rp15.000.000,00}} {{5|(lima belas juta rupiah) tanpa memungut}} {{1|Pajak Keluaran.}}
 
 {{5|Jumlah Pajak Keluaran yang harus dipungut sebesar Rp4.600.000,00 (empat juta enam ratus ribu rupiah).}}
 
@@ -4040,29 +4806,29 @@ c. {{1|penyerahan}} {{3|yang}} {{1|tidak terutang pajak}} {{5|sebesar}} {{2|Rp15
 
 Ayat {{3|(6a)}}
 
-{{5|Cukup jelas.}}
+{{4|Cukup jelas.}}
 
 {{3|Ayat (6b)}}
 
-{{5|Dihapus.}}
+{{4|Dihapus.}}
 
-{{5|Ayat (6c)}}
+{{4|Ayat (6c)}}
 
-{{5|Cukup jelas.}}
+{{4|Cukup jelas.}}
 
-{{5|Ayat (6d)}}
+{{4|Ayat (6d)}}
 
-{{5|Cukup jelas.}}
+{{4|Cukup jelas.}}
 
-{{5|Ayat (6e)}}
+{{4|Ayat (6e)}}
 
-{{5|Cukup jelas.}}
+{{4|Cukup jelas.}}
 
-{{5|Ayat (6f)}}
+{{4|Ayat (6f)}}
 
-{{5|Cukup jelas.}}
+{{4|Cukup jelas.}}
 
-{{5|Ayat (6g)}}
+{{4|Ayat}} {{5|(6g)}}
 
 {{3|Cukup jelas.}}
 
@@ -4070,7 +4836,7 @@ Ayat {{3|(6a)}}
 
 {{5|Dihapus.}}
 
-{{3|Ayat (7a)}}
+{{3|Ayat}} {{5|(7a)}}
 
 {{5|Dihapus.}}
 
@@ -4086,13 +4852,13 @@ Akan tetapi, untuk pengeluaran {{2|yang}} dimaksud {{2|dalam}} ayat ini, Pajak M
 
 Huruf a
 
-{{5|Dihapus.}}
+{{4|Dihapus.}}
 
 {{1|Huruf b}}
 
 {{1|Yang dimaksud dengan pengeluaran yang langsung berhubungan dengan kegiatan usaha adalah pengeluaran untuk}} {{3|kegiatan}} {{1|produksi,}} {{5|No. 6736}} {{1|distribusi, pemasaran, dan manajemen.}}
 
-{{1|Ketentuan ini berlaku untuk semua bidang usaha.}}
+{{4|Ketentuan}} {{1|ini berlaku untuk semua bidang usaha.}}
 
 {{3|Agar dapat dikreditkan, Pajak Masukan juga harus memenuhi syarat bahwa pengeluaran tersebut berkaitan dengan adanya penyerahan yang terutang Pajak Pertambahan Nilai. Oleh karena itu, meskipun suatu pengeluaran telah memenuhi syarat adanya hubungan langsung dengan kegiatan usaha, masih dimungkinkan Pajak Masukan tersebut tidak dapat dikreditkan, yaitu apabila pengeluaran dimaksud tidak ada kaitannya dengan penyerahan yang terutang Pajak Pertambahan Nilai.}}
 
@@ -4102,11 +4868,11 @@ Huruf a
 
 {{1|Huruf d}}
 
-{{5|Dihapus.}}
+{{4|Dihapus.}}
 
 {{1|Huruf e}}
 
-{{5|Dihapus.}}
+{{4|Dihapus.}}
 
 {{1|Huruf f}}
 
@@ -4118,55 +4884,297 @@ Huruf a
 
 {{1|Huruf h}}
 
-{{5|Dihapus.}}
+{{4|Dihapus.}}
 
 {{1|Huruf i}}
 
-{{5|Dihapus.}}
+{{4|Dihapus.}}
 
 {{3|Huruf j}}
 
-{{5|Dihapus.}}
+{{4|Dihapus.}}
 
-{{5|Ayat (9)}}
-
-{{3|Cukup jelas.}}
-
-{{1|Ayat}} {{5|(9a)}}
+{{4|Ayat (9)}}
 
 {{3|Cukup jelas.}}
 
-{{1|Ayat}} {{5|(9b)}}
+{{1|Ayat}} {{4|(9a)}}
 
 {{3|Cukup jelas.}}
 
-{{1|Ayat}} {{5|(9c)}}
+{{1|Ayat}} {{4|(9b)}}
+
+{{3|Cukup jelas.}}
+
+{{1|Ayat}} {{4|(9c)}}
 
 {{3|Cukup jelas.}}
 
 {{5|No. 6736}}
 
-{{5|Ayat (10)}}
+{{4|Ayat}} {{5|(10)}}
 
-{{5|Dihapus.}}
+{{4|Dihapus.}}
 
-{{5|Ayat (11)}}
+{{4|Ayat}} {{5|(11)}}
 
-{{5|Dihapus.}}
+{{4|Dihapus.}}
 
-{{5|Ayat (12)}}
+{{4|Ayat (12)}}
 
-{{5|Dihapus.}}
+{{4|Dihapus.}}
 
 {{1|Ayat (13)}}
 
 {{5|Dihapus.}}
 
-{{1|Ayat (14)}}
+{{1|Ayat}} {{5|(14)}}
 
 {{3|Cukup jelas.}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
+
+Ayat (1)
+
+Dihapus.
+
+Ayat (2)
+
+Pembeli Barang Kena Pajak, penerima Jasa Kena Pajak, pengimpor Barang Kena Pajak, pihak yang memanfaatkan Barang Kena Pajak Tidak Berwujud dari luar Daerah Pabean, atau pihak yang memanfaatkan Jasa Kena Pajak dari luar Daerah Pabean wajib membayar Pajak Pertambahan Nilai dan berhak menerima bukti pungutan pajak. Pajak Pertambahan Nilai yang seharusnya sudah dibayar tersebut merupakan Pajak Masukan bagi pembeli Barang Kena Pajak, penerima Jasa Kena Pajak, pengimpor Barang Kena Pajak, pihak yang memanfaatkan Barang Kena Pajak Tidak Berwujud dari luar Daerah Pabean, atau pihak yang memanfaatkan Jasa Kena Pajak dari luar Daerah Pabean, yang berstatus sebagai Pengusaha Kena Pajak.
+
+Pajak Masukan yang wajib dibayar tersebut oleh Pengusaha Kena Pajak dapat dikreditkan dengan Pajak Keluaran yang dipungutnya dalam Masa Pajak yang sama.
+
+Ayat (2a)
+
+Cukup jelas.
+
+Ayat (2b)
+
+Untuk keperluan mengkreditkan Pajak Masukan, Pengusaha Kena Pajak menggunakan Faktur Pajak yang memenuhi ketentuan sebagaimana dimaksud dalam Pasal 13 ayat (5).
+
+Selain itu, Pajak Masukan yang akan dikreditkan juga harus memenuhi persyaratan kebenaran formal dan material sebagaimana dimaksud dalam Pasal 13 ayat (e).
+
+Ayat (3)
+
+Cukup jelas.
+
+Ayat (4)
+
+Pajak Masukan yang dimaksud pada ayat ini adalah Pajak Masukan yang dapat dikreditkan.
+
+Dalam suatu Masa Pajak dapat terjadi Pajak Masukan yang dapat dikreditkan lebih besar daripada Pajak Keluaran. Kelebihan Pajak Masukan tersebut tidak dapat diminta kembali pada Masa Pajak yang bersangkutan, tetapi dikompensasikan ke Masa Pajak berikutnya.
+
+Contoh:
+
+Masa Pajak Mei 2O2l Pajak Keluaran= Rp2.000.000,00 Pajak Masukan yang dapatdikreditkan= Rp4.500.000,00 (-) Pajak yang lebih dibayar= Rp2.500.000,00 Pajak yang lebih dibayar tersebut dikompensasikan ke Masa Pajak Juni 2021.
+
+Masa Pajak Juni 2O2l Pajak Keluaran= Rp3.000.000,00 Pajak Masukan yang dapat dikreditkan= Rp2.000.000,00 (-) Pajak yang kurang dibayar= Rp1.000.000,00 Pajak yang lebih dibayar dari Masa Pajak Mei 2021 yang dikompensasikan Ke Masa Pajak Juni 2O2t= Rp2.500.000,00 (-) Pajak Pajak yang lebih dibayar Masa Pajak Juni 2O2L: Rpl.500.000,00 Pajak yang lebih dibayar tersebut dikompensasikan ke Masa Pajak Juli 2021.
+
+Ayat (4a)
+
+Kelebihan Pajak Masukan dalam suatu Masa Pajak sesuai dengan ketentuan pada ayat (4) dikompensasikan pada Masa Pajak berikutnya.
+
+Namun, apabila kelebihan Pajak Masukan terjadi pada Masa Pajak akhir tahun buku, kelebihan Pajak Masukan tersebut dapat diajukan permohonan pengembalian (restitusi).
+
+Termasuk dalam pengertian akhir tahun buku dalam ketentuan ini adalah Masa Pajak saat Wajib Pajak melakukan pengakhiran usaha (bubar).
+
+Ayat (ab)
+
+Cukup jelas.
+
+Ayat (4c)
+
+Cukup jelas.
+
+Ayat (ad)
+
+Cukup jelas.
+
+Ayat (4e)
+
+Untuk mengurangi penyalahgunaan pemberian kemudahan percepatan pengembalian kelebihan pajak, Direktur Jenderal Pajak dapat melakukan pemeriksaan setelah memberikan pengembalian pendahuluan kelebihan pajak.
+
+Ayat (af .
+
+Ayat (af)
+
+Dalam hal Direktur Jenderal Pajak setelah melakukan pemeriksaan menerbitkan Surat Ketetapan Pajak Kurang Bayar, sanksi kenaikan sebagaimana dimaksud dalam Pasal 17C ayat (5) Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan dan perubahannya tidak diterapkan walaupun pada tahap sebelumnya sudah diterbitkan Surat Keputusan Pengembalian Pendahuluan Kelebihan Pajak.
+
+Sebaliknya, sanksi administrasi yang dikenakan sesuai dengan Pasal 13 ayat (2) Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan dan perubahannya.
+
+Apabila dalam pemeriksaan dimaksud ditemukan adanya indikasi tindak pidana di bidang perpajakan, ketentuan ini tidak berlaku.
+
+Ayat (5)
+
+Yang dimaksud dengan "penyerahan yang terutang pajak" adalah penyerahan barang atau jasa yang sesuai dengan ketentuan Undang-Undang ini dikenai Pajak Pertambahan Nilai.
+
+Yang dimaksud dengan "penyerahan yang tidak terutang pajak" adalah penyerahan barang dan jasa yang tidak dikenai Pajak Pertambahan Nilai sebagaimana dimaksud dalam Pasal 4A dan yang dibebaskan dari pengenaan Pajak Pertambahan Nilai sebagaimana dimaksud dalam Pasal 168.
+
+Pengusaha Kena Pajak yang dalam suatu Masa Pajak melakukan penyerahan yang terutang pajak dan penyerahan yang tidak terutang pajak hanya dapat mengkreditkan Pajak Masukan yang berkenaan dengan penyerahan yang terutang pajak. Bagian penyerahan yang terutang pajak tersebut harus dapat diketahui dengan pasti dari pembukuan Pengusaha Kena Pajak.
+
+Contoh:
+
+Pengusaha Kena Pajak melakukan beberapa macam penyerahan, yaitu:
+
+a. penyerahan.
+
+a. penyerahan yang terutang pajak= Rp25.000.000,00 Pajak Keluaran = Rp2.500.000,00
+
+b. penyerahan yang tidak terutang Pajak Pertambahan Nilai= RpS.000.000,00 Pajak Keluaran= nihil
+
+c. penyerahan yang dibebaskan dari pengenaan Pajak Pertambahan Nilai = Rp5.000.000,00 Pajak Keluaran = nihil Pajak Masukan yang dibayar atas perolehan:
+
+a. Barang Kena Pajak dan Jasa Kena Pajak yang berkaitan dengan penyerahan yang terutang pajak= Rp1.500.000,00
+
+b. Barang Kena Pajak dan Jasa Kena Pajak yang berkaitan dengan penyerahan yang tidak dikenai Pajak Pertambahan Nilai: Rp300. 000,00
+
+c. Barang Kena Pajak dan Jasa Kena Pajak yang berkaitan dengan penyerahan yang dibebaskan dari pengenaan Pajak Pertambahan Nilai= Rp500.000,00 Menurut ketentuan ini, Pajak Masukan yang dapat dikreditkan dengan Pajak Keluaran sebesar Rp2.500.000,00 hanya sebesar Rp1.500.000,00.
+
+Ayat (6)
+
+Dalam hal Pajak Masukan untuk penyerahan yang terutang pajak tidak dapat diketahui dengan pasti, cara pengkreditan Pajak Masukan dihitung berdasarkan pedoman yang diatur dengan Peraturan Menteri Keuangan, yang dimaksudkan untuk memberikan kemudahan dan kepastian kepada Pengusaha Kena Pajak.
+
+Contoh:
+
+Pengusaha Kena Pajak melakukan 2 (dua) macam penyerahan, yaitu:
+
+a. penyerahan yang terutang pajak= Rp35.000.000,00 Pajak Keluaran: Rp3.500.000,00
+
+b. penyerahan yang tidak terutang pajak= Rp15.000.000,00 Pajak Keluaran = nihil Pajak Masukan yang dibayar atas perolehan Barang Kena Pajak dan Jasa Kena Pajak yang berkaitan dengan keseluruhan penyerahan sebesar Rp2.500.000,00, sedangkan Pajak Masukan yang berkaitan dengan penyerahan yang terutang pajak tidak dapat diketahui dengan pasti. Menurut ketentuan ini, Pajak Masukan sebesar Rp2.500.000,00 tidak seluruhnya dapat dikreditkan dengan Pajak Keluaran sebesar Rp3.500.000,00.
+
+Besarnya Pajak Masukan yang dapat dikreditkan dihitung berdasarkan pedoman yang diatur dengan Peraturan Menteri Keuangan.
+
+Ayat (6a)
+
+Cukup jelas.
+
+Ayat (6b)
+
+Dihapus.
+
+Ayat (6c)
+
+Cukup jelas.
+
+Ayat (6d)
+
+Cukup jelas.
+
+Ayat (6e)
+
+Cukup jelas.
+
+Ayat (6f)
+
+Cukup jelas.
+
+Ayat (69)
+
+Cukup jelas.
+
+Ayat (7)
+
+Dalam rangka menyederhanakan penghitungan Pajak Pertambahan Nilai yang harus disetor, Pengusaha Kena Pajak yang peredaran usahanya dalam 1 (satu) tahun tidak melebihi jumlah tertentu dapat menghitung besarnya Pajak Masukan yang dapat dikreditkan dengan menggunakan pedoman penghitungan pengkreditan Pajak Masukan.
+
+Ayat (7 a)
+
+Dalam rangka memberikan kemudahan dalam menghitung Pajak Pertambahan Nilai yang harus disetor, Pengusaha Kena Pajak yang melakukan kegiatan usaha tertentu menghitung besarnya Pajak Masukan yang dapat dikreditkan dengan menggunakan pedoman penghitungan pengkreditan Pajak Masukan.
+
+Ayat (7b)
+
+Cukup jelas.
+
+Ayat (8)
+
+Pajak Masukan pada dasarnya dapat dikreditkan dengan Pajak Keluaran. Akan tetapi, untuk pengeluaran yang dimaksud dalam ayat ini, Pajak Masukannya tidak dapat dikreditkan.
+
+Huruf a
+
+Dihapus
+
+Huruf b
+
+Yang dimaksud dengan pengeluaran yang langsung berhubungan dengan kegiatan usaha adalah pengeluaran untuk kegiatan produksi, distribusi, pemasaran, dan manajemen.
+
+Ketentuan .
+
+Ketentuan ini berlaku untuk semua bidang usaha.
+
+Agar dapat dikreditkan, Pajak Masukan juga harus memenuhi syarat bahwa pengeluaran tersebut berkaitan dengan adanya penyerahan yang terutang Pajak Pertambahan Nilai. Oleh karena itu, meskipun suatu pengeluaran telah memenuhi syarat adanya hubungan langsung dengan kegiatan usaha, masih dimungkinkan Pajak Masukan tersebut tidak dapat dikreditkan, yaitu apabila pengeluaran dimaksud tidak ada kaitannya dengan penyerahan yang terutang Pajak Pertambahan Nilai.
+
+Huruf c
+
+Cukup jelas.
+
+Huruf d
+
+Dihapus.
+
+Huruf e
+
+Dihapus.
+
+Huruf f
+
+Cukup jelas.
+
+Huruf g
+
+Cukup jelas.
+
+Huruf h
+
+Dihapus.
+
+Huruf i
+
+Dihapus.
+
+Huruf j
+
+Dihapus.
+
+Ayat (9)
+
+Cukup jelas.
+
+Ayat (9a)
+
+Cukup jelas.
+
+Ayat (9b)
+
+Cukup jelas.
+
+Ayat (9c)
+
+Ayat (9c)
+
+Cukup jelas.
+
+Ayat (1o)
+
+Dihapus.
+
+Ayat (1 1)
+
+Dihapus.
+
+Ayat (12)
+
+Dihapus.
+
+Ayat (13)
+
+Cukup jelas.
+
+Ayat (la)
+
+Cukup jelas.
+
+:::
+
+:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -5302,31 +6310,25 @@ Cukup jelas.
 
 :::
 
-:::ubah 3 Diubah oleh UU 11/1994 (Pasal I angka 17); Diubah oleh UU 18/2000 (Pasal I angka 15); Diubah oleh UU 42/2009 (Pasal I angka 14)
+:::ubah 6 Diubah oleh UU 11/1994 (Pasal I angka 17); Diubah oleh UU 18/2000 (Pasal I angka 15); Diubah oleh UU 42/2009 (Pasal I angka 14); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 112 angka 4); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 112 angka 2)
 
 ### Pasal 13
 
-Ayat (1)
+Ayat {{6|(1)}}
 
-{{2|Dalam hal terjadi}} penyerahan Barang Kena Pajak {{3|dan/atau penyerahan}} Jasa Kena Pajak, Pengusaha Kena Pajak {{2|yang menyerahkan Barang Kena Pajak}} {{3|dan/atau menyerahkan}} {{2|Jasa Kena Pajak itu wajib memungut Pajak Pertambahan Nilai yang terutang dan memberikan Faktur Pajak sebagai bukti pungutan pajak. Faktur Pajak tidak perlu}} dibuat {{2|secara khusus atau berbeda dengan}} faktur {{2|penjualan.}}
+{{2|Dalam}} {{6|hal}} {{2|terjadi}} penyerahan Barang Kena Pajak {{3|dan/atau penyerahan}} Jasa Kena Pajak, Pengusaha Kena Pajak {{2|yang menyerahkan Barang Kena Pajak}} {{3|dan/atau menyerahkan}} {{2|Jasa Kena Pajak itu wajib memungut Pajak Pertambahan Nilai yang terutang dan memberikan Faktur Pajak sebagai bukti pungutan pajak. Faktur Pajak tidak perlu}} dibuat {{2|secara khusus atau berbeda dengan}} faktur {{2|penjualan. Faktur Pajak dapat berupa faktur}} {{3|penjualan atau dokumen}} {{2|tertentu yang ditetapkan sebagai Faktur Pajak oleh Direktur Jenderal}} Pajak.
 
-{{2|Faktur Pajak dapat berupa faktur}} {{3|penjualan atau dokumen}} {{2|tertentu yang ditetapkan sebagai Faktur Pajak oleh Direktur Jenderal}} Pajak.
-
-{{3|Berdasarkan ketentuan ini, atas setiap penyerahan Barang Kena Pajak berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan sebagaimana dimaksud dalam Pasal 16D wajib diterbitkan Faktur Pajak.}}
+{{3|Berdasarkan ketentuan ini, atas setiap penyerahan Barang Kena Pajak berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan sebagaimana dimaksud dalam Pasal 16D wajib}} {{4|dibuatkan}} {{3|Faktur Pajak.}}
 
 {{3|Ayat (1a)}}
 
 {{3|Pada prinsipnya Faktur Pajak harus dibuat pada saat penyerahan atau pada saat penerimaan pembayaran dalam hal pembayaran terjadi sebelum penyerahan.}}
 
-{{3|Dalam hal tertentu dimungkinkan saat pembuatan Faktur Pajak tidak sama dengan saat-saat tersebut, misalnya dalam hal terjadi penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak kepada bendahara pemerintah. Oleh karena itu, Menteri Keuangan berwenang untuk mengatur saat lain sebagai saat pembuatan Faktur Pajak.}}
+{{3|Dalam hal tertentu dimungkinkan saat pembuatan Faktur Pajak tidak sama dengan saat-saat tersebut, misalnya dalam hal terjadi penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak kepada}} {{4|instansi}} {{3|pemerintah. Oleh karena itu, Menteri Keuangan berwenang untuk mengatur saat lain sebagai saat pembuatan Faktur Pajak.}}
 
 {{1|Ayat (2)}}
 
-{{3|Dikecualikan}} {{1|dari ketentuan sebagaimana dimaksud}} {{3|pada}} {{1|ayat}}
-
-{{1|**(1),**}}
-
-{{1|untuk meringankan beban administrasi, kepada Pengusaha Kena Pajak diperkenankan untuk membuat}} {{3|1 (satu)}} Faktur Pajak yang meliputi semua penyerahan Barang Kena Pajak atau penyerahan Jasa Kena Pajak yang terjadi selama {{3|1 (satu)}} bulan {{3|kalender}} kepada pembeli yang sama {{1|atau penerima Jasa Kena Pajak yang sama, yang disebut}} Faktur Pajak {{1|gabungan.}}
+{{3|Dikecualikan}} {{1|dari ketentuan sebagaimana dimaksud}} {{3|pada}} {{1|ayat (1), untuk meringankan beban administrasi, kepada Pengusaha Kena Pajak diperkenankan untuk membuat}} {{3|1 (satu)}} Faktur Pajak yang meliputi semua penyerahan Barang Kena Pajak atau penyerahan Jasa kena Pajak yang terjadi selama {{3|1 (satu)}} bulan {{3|kalender}} kepada pembeli {{4|Barang Kena Pajak}} yang sama {{1|atau penerima Jasa Kena Pajak yang sama, yang disebut}} Faktur Pajak {{1|gabungan.}}
 
 Ayat {{3|(2a)}}
 
@@ -5334,61 +6336,243 @@ Ayat {{3|(2a)}}
 
 {{3|Contoh 1:}}
 
-{{3|Dalam hal Pengusaha Kena Pajak A melakukan penyerahan Barang Kena Pajak kepada pengusaha B pada tanggal 1, 5, 10, 11, 12, 20, 25, 28, dan 31 Juli 2010, tetapi sampai dengan tanggal 31 Juli 2010 sama sekali belum ada pembayaran atas penyerahan tersebut, Pengusaha Kena Pajak A diperkenankan membuat 1 (satu) Faktur Pajak gabungan yang meliputi seluruh penyerahan yang dilakukan pada bulan Juli, yaitu paling lama tanggal 31 Juli 2010.}}
+{{3|Dalam hal Pengusaha Kena Pajak A melakukan penyerahan Barang Kena Pajak kepada pengusaha B pada tanggal 1, 5, 10,}} {{6|Ll,}} {{3|12, 20, 25, 28, dan 31 Juli}} {{6|2023, letapi}} {{3|sampai dengan tanggal 31 Juli}} {{6|2023}} {{3|sama sekali belum ada pembayaran atas penyerahan tersebut, Pengusaha Kena Pajak A diperkenankan membuat 1 (satu) Faktur Pajak gabungan yang meliputi seluruh penyerahan yang dilakukan pada bulan Juli}} {{6|2023,}} {{3|yaitu paling lama tanggal 31 Juli}} {{6|2023.}}
 
 {{3|Contoh 2:}}
 
-{{3|Pengusaha Kena Pajak A melakukan penyerahan Barang Kena Pajak kepada pengusaha B pada tanggal 2, 7, 9, 10, 12, 20, 26, 28, 29, dan 30 September 2010. Pada tanggal 28 September 2010 terdapat pembayaran oleh pengusaha B atas penyerahan tanggal 2 September 2010. Dalam hal Pengusaha Kena Pajak A menerbitkan Faktur Pajak gabungan, Faktur Pajak gabungan dibuat pada tanggal 30 September 2010 yang meliputi seluruh penyerahan yang terjadi pada bulan September.}}
+{{6|Pengusaha}} {{3|Pengusaha Kena Pajak A melakukan penyerahan Barang Kena Pajak kepada pengusaha B pada tanggal}} {{6|2,7,9, LO,12,20,26,28,29,}} {{3|dan 30}} {{6|September 2O23.}}
+
+{{3|Pada tanggal 28 September}} {{6|2023}} {{3|terdapat pembayaran oleh pengusaha B atas penyerahan}} {{4|pada}} {{3|tanggal 2 September}} {{6|2023.}} {{3|Dalam hal Pengusaha Kena Pajak A}} {{4|membuat}} {{3|Faktur Pajak gabungan, Faktur Pajak gabungan dibuat pada tanggal}} {{6|3O}} {{3|September}} {{6|2023}} {{3|yang meliputi seluruh penyerahan yang terjadi pada bulan September}} {{6|2023.}}
 
 {{3|Contoh 3:}}
 
-{{3|Pengusaha Kena Pajak A melakukan penyerahan Barang Kena Pajak kepada pengusaha B pada tanggal 2, 7, 9, 10, 12, 20, 26, 28, 29, dan 30 September 2010. Pada tanggal 28 September 2010 terdapat pembayaran atas penyerahan tanggal 2 September 2010 dan pembayaran uang muka untuk penyerahan yang akan dilakukan pada bulan Oktober 2010 oleh pengusaha B. Dalam hal Pengusaha Kena Pajak A menerbitkan Faktur Pajak gabungan, Faktur Pajak gabungan dibuat pada tanggal 30 September 2010 yang meliputi seluruh penyerahan dan pembayaran uang muka yang dilakukan pada bulan September.}}
+{{3|Pengusaha Kena Pajak A melakukan penyerahan Barang Kena Pajak kepada pengusaha B pada tanggal}} {{6|2,7, a,}} {{4|LO,}} {{6|L2,20, 26,2a,}} {{3|29, dan}} {{6|3O}} {{3|September}} {{6|2O23.}}
+
+{{3|Pada tanggal 28 September}} {{6|2023}} {{3|terdapat pembayaran atas penyerahan tanggal 2 September}} {{6|2023}} {{3|dan pembayaran uang muka untuk penyerahan yang akan dilakukan pada bulan Oktober}} {{6|2O23}} {{3|oleh pengusaha B.}}
+
+{{3|Dalam hal Pengusaha Kena Pajak A}} {{4|membuat}} {{3|Faktur Pajak gabungan, Faktur Pajak gabungan dibuat pada tanggal}} {{6|3O}} {{3|September}} {{6|2023}} {{3|yang meliputi seluruh penyerahan dan pembayaran uang muka yang dilakukan pada bulan September}} {{6|2023.}}
 
 {{3|Ayat}} {{1|(3)}}
 
-{{2|Cukup jelas.}}
+{{4|Dihapus.}}
 
 {{1|Ayat}} (4)
 
-{{3|Cukup jelas.}}
+{{4|Dihapus.}}
 
 Ayat (5)
 
-{{1|Faktur Pajak merupakan bukti pungutan pajak dan dapat digunakan sebagai sarana untuk mengkreditkan Pajak Masukan. Faktur Pajak harus diisi secara lengkap,}} jelas, {{2|dan}} {{1|benar}} {{3|serta}} {{1|ditandatangani oleh}} {{3|pihak}} {{1|yang ditunjuk oleh Pengusaha Kena Pajak untuk menandatanganinya.}}
+{{1|Faktur Pajak merupakan bukti pungutan pajak dan dapat digunakan sebagai sarana untuk mengkreditkan Pajak Masukan. Faktur Pajak harus diisi secara}} {{4|benar,}} {{1|lengkap,}} {{4|dan}} jelas {{3|serta}} {{1|ditandatangani oleh}} {{3|pihak}} {{1|yang ditunjuk oleh Pengusaha Kena Pajak untuk menandatanganinya.}} {{2|Namun, keterangan mengenai Pajak Penjualan atas Barang Mewah hanya diisi apabila atas penyerahan Barang Kena Pajak terutang Pajak Penjualan atas Barang Mewah.}} {{1|Faktur Pajak yang tidak diisi sesuai dengan ketentuan dalam ayat ini}} {{2|mengakibatkan}} {{1|Pajak Pertambahan Nilai yang tercantum}} {{3|di dalamnya}} {{1|tidak dapat dikreditkan sesuai dengan ketentuan dalam Pasal 9 ayat (8) huruf f.}}
 
-{{2|Namun, keterangan mengenai Pajak Penjualan atas Barang Mewah hanya diisi apabila atas penyerahan Barang Kena Pajak terutang Pajak Penjualan atas Barang Mewah.}} {{1|Faktur Pajak yang tidak diisi sesuai dengan ketentuan dalam ayat ini}} {{2|mengakibatkan}} {{1|Pajak Pertambahan Nilai yang tercantum}} {{3|di dalamnya}} {{1|tidak dapat dikreditkan sesuai dengan ketentuan dalam Pasal 9 ayat (8) huruf f.}}
+Ayat {{4|(5a)}}
 
-Ayat (6)
+{{4|Cukup jelas.}}
 
-{{3|Dikecualikan}} {{1|dari ketentuan sebagaimana dimaksud}} {{3|pada}} {{1|ayat}}
+{{4|Ayat}} (6)
 
-{{1|**(5),**}}
-
-{{1|Direktur Jenderal Pajak dapat menentukan}} {{3|dokumen}} {{1|yang biasa digunakan dalam dunia usaha}} {{3|yang kedudukannya dipersamakan dengan}} {{1|Faktur Pajak.}}
+{{3|Dikecualikan}} {{1|dari ketentuan sebagaimana dimaksud}} {{3|pada}} {{1|ayat (5), Direktur Jenderal Pajak dapat menentukan}} {{3|dokumen}} {{1|yang biasa digunakan dalam dunia usaha}} {{3|yang kedudukannya dipersamakan dengan}} {{1|Faktur Pajak.}}
 
 {{1|Ketentuan ini diperlukan,}} {{3|antara lain,}} {{1|karena:}}
 
 a. {{1|faktur penjualan yang digunakan oleh pengusaha}} {{2|telah}} {{1|dikenal oleh masyarakat luas,}} {{3|seperti}} {{1|kuitansi pembayaran}} {{2|telepon}} {{1|dan tiket pesawat udara;}}
 
-b. {{1|untuk adanya bukti pungutan pajak harus ada Faktur Pajak, sedangkan pihak yang seharusnya membuat Faktur Pajak, yaitu pihak yang menyerahkan Barang Kena Pajak atau Jasa Kena Pajak, berada di luar Daerah Pabean, misalnya, dalam hal}} {{2|pemanfaatan Jasa}} {{1|Kena Pajak}} {{2|dari luar Daerah Pabean, Surat Setoran Pajak}} {{1|dapat ditetapkan sebagai Faktur Pajak;}} {{3|dan}}
+b. {{1|untuk adanya bukti pungutan pajak harus ada}} {{6|Faltur}} {{1|Pajak, sedangkan pihak yang seharusnya membuat Faktur Pajak, yaitu pihak yang menyerahkan Barang Kena Pajak atau Jasa Kena Pajak, berada di luar Daerah Pabean, misalnya, dalam hal}} {{2|pemanfaatan Jasa}} {{1|Kena Pajak}} {{2|dari luar Daerah Pabean, Surat Setoran Pajak}} {{1|dapat ditetapkan sebagai Faktur Pajak;}} {{3|dan}}
 
 c. {{3|terdapat dokumen tertentu yang digunakan dalam hal impor atau ekspor Barang Kena Pajak Berwujud.}}
 
 Ayat (7)
 
-{{3|Cukup jelas.}}
+{{4|Dihapus.}}
 
 {{3|Ayat (8)}}
 
-{{2|Faktur Pajak}} {{3|yang dibetulkan adalah, antara lain, Faktur}} {{2|Pajak yang}} {{3|salah dalam pengisian atau salah dalam penulisan. Termasuk dalam pengertian salah dalam pengisian atau salah dalam penulisan adalah, antara lain, adanya penyesuaian Harga Jual akibat berkurangnya kuantitas atau kualitas Barang}} {{2|Kena Pajak}} {{3|yang wajar terjadi pada saat pengiriman.}}
+{{2|Faktur Pajak}} {{3|yang dibetulkan adalah, antara lain, Faktur}} {{2|Pajak yang}} {{3|salah dalam pengisian atau salah dalam penulisan. Termasuk dalam pengertian salah dalam pengisian atau salah dalam penulisan adalah antara lain, adanya penyesuaian Harga Jual akibat berkurangnya kuantitas atau kualitas Barang}} {{2|Kena Pajak}} {{3|yang wajar terjadi pada saat pengiriman.}}
 
-{{3|Ayat (9)}}
+{{4|Ayat (9)}}
 
-{{3|Faktur Pajak memenuhi persyaratan formal apabila diisi secara lengkap, jelas, dan benar sesuai dengan persyaratan sebagaimana dimaksud pada ayat (5) atau persyaratan yang diatur dengan Peraturan Direktur Jenderal Pajak sebagaimana dimaksud pada ayat (6).}}
+{{3|Faktur Pajak memenuhi persyaratan formal apabila diisi secara}} {{4|benar,}} {{3|lengkap,}} {{4|dan}} {{3|jelas sesuai dengan persyaratan sebagaimana dimaksud pada ayat (5) atau persyaratan yang diatur dengan Peraturan Direktur Jenderal Pajak sebagaimana dimaksud pada ayat (6).}}
 
 {{3|Faktur Pajak atau dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak memenuhi persyaratan material apabila berisi keterangan yang sebenarnya atau sesungguhnya mengenai}} {{1|penyerahan Barang Kena Pajak}} {{3|dan/atau}} {{1|penyerahan Jasa Kena Pajak,}} {{3|ekspor Barang Kena}} {{1|Pajak}} {{3|Berwujud, ekspor Barang Kena}} Pajak {{3|Tidak Berwujud, ekspor Jasa Kena}} Pajak, {{3|impor}} {{1|Barang Kena Pajak, atau}} {{3|pemanfaatan}} {{1|Jasa Kena Pajak}} {{3|dan pemanfaatan Barang Kena Pajak Tidak Berwujud dari luar Daerah Pabean di dalam Daerah Pabean.}}
 
-{{3|Dengan demikian, walaupun Faktur}} {{1|Pajak atau}} {{3|dokumen tertentu yang kedudukannya dipersamakan dengan}} Faktur Pajak {{3|sudah memenuhi ketentuan formal dan sudah dibayar Pajak Pertambahan Nilainya, apabila keterangan yang tercantum dalam Faktur Pajak atau dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak tidak sesuai dengan kenyataan yang sebenarnya mengenai penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak, ekspor Barang Kena Pajak Berwujud, ekspor Barang Kena Pajak Tidak Berwujud, ekspor Jasa Kena Pajak, impor Barang Kena Pajak, atau pemanfaatan Jasa Kena Pajak dan pemanfaatan Barang Kena Pajak Tidak Berwujud dari luar Daerah Pabean di dalam Daerah Pabean, Faktur Pajak atau dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak tersebut tidak memenuhi syarat material.}}
+{{3|Dengan demikian, walaupun Faktur}} {{1|Pajak atau}} {{3|dokumen tertentu yang kedudukannya dipersamakan dengan}} Faktur Pajak {{3|sudah memenuhi ketentuan formal dan sudah dibayar Pajak Pertambahan Nilainya, apabila keterangan yang tercantum dalam Faktur Pajak atau dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak tidak sesuai dengan kenyataan yang sebenarnya mengenai penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak, ekspor Barang Kena Pajak Berwujud, ekspor Barang Kena Pajak Tidak Berwujud, ekspor Jasa Kena Pajak, impor Barang Kena Pajak, atau pemanfAatan Jasa Kena Pajak dan pemanfaatan Barang Kena Pajak Tidak Berwujud dari luar Daerah Pabean di dalam Daerah Pabean, Faktur Pajak atau dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak tersebut tidak memenuhi syarat material.}}
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
+
+Ayat ( 1)
+
+Dalam hat terjadi penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak, Pengusaha Kena Pajak yang menyerahkan Barang Kena Pajak dan/atau menyerahkan Jasa Kena Pajak itu wajib memungut Pajak Pertambahan Nilai yang terutang dan memberikan Faktur Pajak sebagai bukti pungutan pajak. Faktur Pajak tidak perlu dibuat secara khusus atau berbeda dengan faktur penjualan. Faktur Pajak dapat berupa faktur penjualan atau dokumen tertentu yang ditetapkan sebagai Faktur Pajak oleh Direktur Jenderal Pajak.
+
+Berdasarkan ketentuan ini, atas setiap penyerahan Barang Kena Pajak berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan sebagaimana dimaksud dalam Pasal 16D wajib dibuatkan Faktur Pajak.
+
+Ayat (1a)
+
+Ayat (1a)
+
+Pada prinsipnya Faktur Pajak harus dibuat pada saat penyerahan atau pada saat penerimaan pembayaran dalam hal pembayaran terjadi sebelum penyerahan.
+
+Dalam hal tertentu dimungkinkan saat pembuatan Faktur Pajak tidak sama dengan saat-saat tersebut, misalnya dalam hal terjadi penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak kepada instansi pemerintah. Oleh karena itu, Menteri Keuangan berwenang untuk mengatur saat lain sebagai saat pembuatan Faktur Pajak.
+
+Ayat (2)
+
+Dikecualikan dari ketentuan sebagaimana dimaksud pada ayat (1), untuk meringankan beban administrasi, kepada Pengusaha Kena Pajak diperkenankan untuk membuat 1 (satu) Faktur Pajak yang meliputi semua penyerahan Barang Kena Pajak atau penyerahan Jasa Kena Pajak yang terjadi selama 1 (satu) bulan kalender kepada pembeli Barang Kena Pajak yang sama atau penerima Jasa Kena Pajak yang sama, yang disebut Faktur Pajak gabungan.
+
+Ayat (2a)
+
+Untuk meringankan beban administrasi, Pengusaha Kena Pajak diperkenankan membuat Faktur Pajak gabungan paling lama pada akhir bulan penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak meskipun di dalam bulan penyerahan telah terjadi pembayaran baik sebagian maupun seluruhnya.
+
+Contoh 1:
+
+Dalam hal Pengusaha Kena Pajak A melakukan penyerahan Barang Kena Pajak kepada pengusaha B pada tanggal 1, 5, 10, 11, 12, 20, 25, 28, dan 31 Juli 2021, tetapi sampai dengan tanggal 31 Juli 2O2l sama sekali belum ada pembayaran atas penyerahan tersebut, Pengusaha Kena Pajak A diperkenankan membuat 1 (satu) Faktur Pajak gabungan yang meliputi seluruh penyerahan yang dilakukan pada bulan Juli 2021, yaitu paling lama tanggal 31 Juli 2027.
+
+Contoh 2:
+
+Pengusaha Kena Pajak A melakukan penyerahan Barang Kena Pajak kepada pengusaha B pada tanggal 2, 7 , 9 , LO, 12, 20, 26, 28, 29 , dan 30 Septembe r 2O2l .
+
+Pada tanggal 28 September 2O2l terdapat pembayaran oleh pengusaha B atas penyerahan pada tanggal 2 September 2021. Dalam hal Pengusaha Kena Pajak A membuat Faktur Pajak gabungan, Faktur Pajak gabungan dibuat pada tanggal 30 September 2O2l yang meliputi seluruh penyerahan yang terjadi pada bulan September 2027.
+
+Contoh 3:
+
+Pengusaha Kena Pajak A melakukan penyerahan Barang Kena Pajak kepada pengusaha B pada tanggal 2, 7, 8, lO, 12, 20, 26, 28, 29, dan 30 September 2021.
+
+Pada tanggal 28 September 2O2I terdapat pembayaran atas penyerahan tanggal 2 September 2021 dan pembayaran uang muka untuk penyerahan yang akan dilakukan pada bulan Oktober 2021 oleh pengusaha B.
+
+Dalam hal Pengusaha Kena Pajak A membuat Faktur Pajak gabungan, Faktur Pajak gabungan dibuat pada tanggal 30 September 2021 yang meliputi seluruh penyerahan dan pembayaran uang muka yang dilakukan pada bulan September 2021.
+
+Ayat (3)
+
+Dihapus.
+
+Ayat (4)
+
+Dihapus.
+
+Ayat (5)
+
+Faktur Pajak merupakan bukti pungutan pajak dan dapat digunakan sebagai sarana untuk mengkreditkan Pajak Masukan. Faktur Pajak harus diisi secara benar, lengkap, dan jelas serta ditandatangani oleh pihak yang ditunjuk oleh Pengusaha Kena Pajak untuk menandatanganinya. Namun, keterangan mengenai Pajak Penjualan atas Barang Mewah hanya diisi apabila atas penyerahan Barang Kena Pajak terutang Pajak Penjualan atas Barang Mewah. Faktur Pajak yang tidak diisi sesuai dengan ketentuan dalam ayat ini mengakibatkan Pajak Pertambahan Nilai yang tercantum di dalamnya tidak dapat dikreditkan sesuai dengan ketentuan dalam Pasal 9 ayat (8) huruf f.
+
+Ayat (5a)
+
+Cukup jelas.
+
+Ayat (6)
+
+Dikecualikan dari ketentuan sebagaimana dimaksud pada ayat (5), Direktur Jenderal Pajak dapat menentukan dokumen yang biasa digunakan dalam dunia usaha yang kedudukannya dipersamakan dengan Faktur Pajak.
+
+Ketentuan ini diperlukan, antara lain, karena:
+
+a. faktur penjualan yang digunakan oleh pengusaha telah dikenal oleh masyarakat luas, seperti kuitansi pembayaran telepon dan tiket pesawat udara;
+
+b. untuk adanya bukti pungutan pajak harus ada Faktur Pajak, sedangkan pihak yang seharusnya membuat Faktur Pajak, yaitu pihak yang menyerahkan Barang Kena Pajak atau Jasa Kena Pajak, berada di luar Daerah Pabean, misalnya, dalam hal pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean, Surat Setoran Pajak dapat ditetapkan sebagai Faktur Pajak; dan
+
+c. terdapat dokumen tertentu yang digunakan dalam hal impor atau ekspor Barang Kena Pajak Berwujud.
+
+Ayat (7)
+
+Dihapus
+
+Ayat (8)
+
+Faktur Pajak yang dibetulkan adalah, antara lain, Faktur Pajak yang salah dalam pengisian atau salah dalam penulisan. Termasuk dalam pengertian salah dalam pengisian atau salah dalam penulisan adalah antara lain, adanya penyesuaian Harga Jual akibat berkurangnya kuantitas atau kualitas Barang Kena Pajak yang wajar terjadi pada saat pengiriman.
+
+Ayat (9)
+
+Ayat (9)
+
+Faktur Pajak memenuhi persyaratan formal apabila diisi secara benar, lengkap, dan jelas sesuai dengan persyaratan sebagaimana dimaksud pada ayat (5) atau persyaratan yang diatur dengan Peraturan Direktur Jenderal Pajak sebagaimana dimaksud pada ayat (6).
+
+Faktur Pajak atau dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak memenuhi persyaratan material apabila berisi keterangan yang sebenarnya atau sesungguhnya mengenai penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak, ekspor Barang Kena Pajak Berwujud, ekspor Barang Kena Pajak Tidak Berwujud, ekspor Jasa Kena Pajak, impor Barang Kena Pajak, atau pemanfaatan Jasa Kena Pajak dan pemanfaatan Barang Kena Pajak Tidak Berwujud dari luar Daerah Pabean di dalam Daerah Pabean.
+
+Dengan demikian, walaupun Faktur Pajak atau dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak sudah memenuhi ketentuan formal dan sudah dibayar Pajak Pertambahan Nilainya, apabila keterangan yang tercantum dalam Faktur Pajak atau dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak tidak sesuai dengan kenyataan yang sebenarnya mengenai penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak, ekspor Barang Kena Pajak Berwujud, ekspor Barang Kena Pajak Tidak Berwujud, ekspor Jasa Kena Pajak, impor Barang Kena Pajak, atau pemanfaatan Jasa Kena Pajak dan pemanfaatan Barang Kena Pajak Tidak Berwujud dari luar Daerah Pabean di dalam Daerah Pabean, Faktur Pajak atau dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak tersebut tidak memenuhi syarat material.
+
+:::
+
+:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
+
+Ayat (1)
+
+Dalam hal terjadi penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak, Pengusaha Kena Pajak yang menyerahkan Barang Kena Pajak dan/atau menyerahkan Jasa Kena Pajak itu wajib memungut Pajak Pertambahan Nilai yang terutang dan memberikan Faktur Pajak sebagai bukti pungutan pajak. Faktur Pajak tidak perlu dibuat secara khusus atau berbeda dengan faktur penjualan.
+
+Faktur Pajak dapat berupa faktur penjualan atau dokumen tertentu yang ditetapkan sebagai Faktur Pajak oleh Direktur Jenderal Pajak.
+
+Berdasarkan ketentuan ini, atas setiap penyerahan Barang Kena Pajak berupa aktiva yang menurut tujuan semula tidak untuk diperjualbelikan sebagaimana dimaksud dalam Pasal 16D wajib diterbitkan Faktur Pajak.
+
+Ayat (1a)
+
+Pada prinsipnya Faktur Pajak harus dibuat pada saat penyerahan atau pada saat penerimaan pembayaran dalam hal pembayaran terjadi sebelum penyerahan.
+
+Dalam hal tertentu dimungkinkan saat pembuatan Faktur Pajak tidak sama dengan saat-saat tersebut, misalnya dalam hal terjadi penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak kepada bendahara pemerintah. Oleh karena itu, Menteri Keuangan berwenang untuk mengatur saat lain sebagai saat pembuatan Faktur Pajak.
+
+Ayat (2)
+
+Dikecualikan dari ketentuan sebagaimana dimaksud pada ayat
+
+**(1),**
+
+untuk meringankan beban administrasi, kepada Pengusaha Kena Pajak diperkenankan untuk membuat 1 (satu) Faktur Pajak yang meliputi semua penyerahan Barang Kena Pajak atau penyerahan Jasa Kena Pajak yang terjadi selama 1 (satu) bulan kalender kepada pembeli yang sama atau penerima Jasa Kena Pajak yang sama, yang disebut Faktur Pajak gabungan.
+
+Ayat (2a)
+
+Untuk meringankan beban administrasi, Pengusaha Kena Pajak diperkenankan membuat Faktur Pajak gabungan paling lama pada akhir bulan penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak meskipun di dalam bulan penyerahan telah terjadi pembayaran baik sebagian maupun seluruhnya.
+
+Contoh 1:
+
+Dalam hal Pengusaha Kena Pajak A melakukan penyerahan Barang Kena Pajak kepada pengusaha B pada tanggal 1, 5, 10, 11, 12, 20, 25, 28, dan 31 Juli 2010, tetapi sampai dengan tanggal 31 Juli 2010 sama sekali belum ada pembayaran atas penyerahan tersebut, Pengusaha Kena Pajak A diperkenankan membuat 1 (satu) Faktur Pajak gabungan yang meliputi seluruh penyerahan yang dilakukan pada bulan Juli, yaitu paling lama tanggal 31 Juli 2010.
+
+Contoh 2:
+
+Pengusaha Kena Pajak A melakukan penyerahan Barang Kena Pajak kepada pengusaha B pada tanggal 2, 7, 9, 10, 12, 20, 26, 28, 29, dan 30 September 2010. Pada tanggal 28 September 2010 terdapat pembayaran oleh pengusaha B atas penyerahan tanggal 2 September 2010. Dalam hal Pengusaha Kena Pajak A menerbitkan Faktur Pajak gabungan, Faktur Pajak gabungan dibuat pada tanggal 30 September 2010 yang meliputi seluruh penyerahan yang terjadi pada bulan September.
+
+Contoh 3:
+
+Pengusaha Kena Pajak A melakukan penyerahan Barang Kena Pajak kepada pengusaha B pada tanggal 2, 7, 9, 10, 12, 20, 26, 28, 29, dan 30 September 2010. Pada tanggal 28 September 2010 terdapat pembayaran atas penyerahan tanggal 2 September 2010 dan pembayaran uang muka untuk penyerahan yang akan dilakukan pada bulan Oktober 2010 oleh pengusaha B. Dalam hal Pengusaha Kena Pajak A menerbitkan Faktur Pajak gabungan, Faktur Pajak gabungan dibuat pada tanggal 30 September 2010 yang meliputi seluruh penyerahan dan pembayaran uang muka yang dilakukan pada bulan September.
+
+Ayat (3)
+
+Cukup jelas.
+
+Ayat (4)
+
+Cukup jelas.
+
+Ayat (5)
+
+Faktur Pajak merupakan bukti pungutan pajak dan dapat digunakan sebagai sarana untuk mengkreditkan Pajak Masukan. Faktur Pajak harus diisi secara lengkap, jelas, dan benar serta ditandatangani oleh pihak yang ditunjuk oleh Pengusaha Kena Pajak untuk menandatanganinya.
+
+Namun, keterangan mengenai Pajak Penjualan atas Barang Mewah hanya diisi apabila atas penyerahan Barang Kena Pajak terutang Pajak Penjualan atas Barang Mewah. Faktur Pajak yang tidak diisi sesuai dengan ketentuan dalam ayat ini mengakibatkan Pajak Pertambahan Nilai yang tercantum di dalamnya tidak dapat dikreditkan sesuai dengan ketentuan dalam Pasal 9 ayat (8) huruf f.
+
+Ayat (6)
+
+Dikecualikan dari ketentuan sebagaimana dimaksud pada ayat
+
+**(5),**
+
+Direktur Jenderal Pajak dapat menentukan dokumen yang biasa digunakan dalam dunia usaha yang kedudukannya dipersamakan dengan Faktur Pajak.
+
+Ketentuan ini diperlukan, antara lain, karena:
+
+a. faktur penjualan yang digunakan oleh pengusaha telah dikenal oleh masyarakat luas, seperti kuitansi pembayaran telepon dan tiket pesawat udara;
+
+b. untuk adanya bukti pungutan pajak harus ada Faktur Pajak, sedangkan pihak yang seharusnya membuat Faktur Pajak, yaitu pihak yang menyerahkan Barang Kena Pajak atau Jasa Kena Pajak, berada di luar Daerah Pabean, misalnya, dalam hal pemanfaatan Jasa Kena Pajak dari luar Daerah Pabean, Surat Setoran Pajak dapat ditetapkan sebagai Faktur Pajak; dan
+
+c. terdapat dokumen tertentu yang digunakan dalam hal impor atau ekspor Barang Kena Pajak Berwujud.
+
+Ayat (7)
+
+Cukup jelas.
+
+Ayat (8)
+
+Faktur Pajak yang dibetulkan adalah, antara lain, Faktur Pajak yang salah dalam pengisian atau salah dalam penulisan. Termasuk dalam pengertian salah dalam pengisian atau salah dalam penulisan adalah, antara lain, adanya penyesuaian Harga Jual akibat berkurangnya kuantitas atau kualitas Barang Kena Pajak yang wajar terjadi pada saat pengiriman.
+
+Ayat (9)
+
+Faktur Pajak memenuhi persyaratan formal apabila diisi secara lengkap, jelas, dan benar sesuai dengan persyaratan sebagaimana dimaksud pada ayat (5) atau persyaratan yang diatur dengan Peraturan Direktur Jenderal Pajak sebagaimana dimaksud pada ayat (6).
+
+Faktur Pajak atau dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak memenuhi persyaratan material apabila berisi keterangan yang sebenarnya atau sesungguhnya mengenai penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak, ekspor Barang Kena Pajak Berwujud, ekspor Barang Kena Pajak Tidak Berwujud, ekspor Jasa Kena Pajak, impor Barang Kena Pajak, atau pemanfaatan Jasa Kena Pajak dan pemanfaatan Barang Kena Pajak Tidak Berwujud dari luar Daerah Pabean di dalam Daerah Pabean.
+
+Dengan demikian, walaupun Faktur Pajak atau dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak sudah memenuhi ketentuan formal dan sudah dibayar Pajak Pertambahan Nilainya, apabila keterangan yang tercantum dalam Faktur Pajak atau dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak tidak sesuai dengan kenyataan yang sebenarnya mengenai penyerahan Barang Kena Pajak dan/atau penyerahan Jasa Kena Pajak, ekspor Barang Kena Pajak Berwujud, ekspor Barang Kena Pajak Tidak Berwujud, ekspor Jasa Kena Pajak, impor Barang Kena Pajak, atau pemanfaatan Jasa Kena Pajak dan pemanfaatan Barang Kena Pajak Tidak Berwujud dari luar Daerah Pabean di dalam Daerah Pabean, Faktur Pajak atau dokumen tertentu yang kedudukannya dipersamakan dengan Faktur Pajak tersebut tidak memenuhi syarat material.
+
+:::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 42/2009
 
