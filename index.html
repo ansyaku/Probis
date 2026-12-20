@@ -1150,8 +1150,9 @@
     // Contoh: { id: 'sop-contoh-2026', level: 'sop', num: 'SOP-1/IJ/2026', year: 2026, title: '...', sub: '12 hal • ...', ready: true }
     const catalogRows = [
       { id: 'satu-uu-1-2009', level: 'satu-naskah', num: 'UU 1/2009 jo. UU 21/2025', year: 2025, title: 'Penerbangan, versi terbaru', sub: 'Satu naskah • pasal yang dicabut UU 21/2025 ditandai • Cipta Kerja (perubahan 1–2) belum dimasukkan', ready: true },
-      { id: 'satu-uu-4-2009', level: 'satu-naskah', num: 'UU 4/2009 jo. UU 2/2025', year: 2025, title: 'Pertambangan Mineral dan Batubara (UU Minerba), versi terbaru', sub: 'Satu naskah • perubahan 1 dan 4 (UU 3/2020, UU 2/2025) distabilo • Cipta Kerja (perubahan 2–3) belum dimasukkan', ready: true },
+      { id: 'satu-uu-4-2009', level: 'satu-naskah', num: 'UU 4/2009 jo. UU 2/2025', year: 2025, title: 'Pertambangan Mineral dan Batubara (UU Minerba), versi terbaru', sub: 'Satu naskah • perubahan 1, 2, 4 (UU 3/2020, Cipta Kerja UU 11/2020, UU 2/2025) distabilo • UU 6/2023 belum dimasukkan', ready: true },
       { id: 'satu-uu-19-2003', level: 'satu-naskah', num: 'UU 19/2003 jo. UU 16/2025', year: 2025, title: 'Badan Usaha Milik Negara (UU BUMN), versi terbaru', sub: 'Satu naskah • perubahan 3–4 (UU 1/2025, UU 16/2025) distabilo • Cipta Kerja (perubahan 1–2) belum dimasukkan', ready: true },
+      { id: 'satu-uu-32-2014', level: 'satu-naskah', num: 'UU 32/2014 jo. UU 11/2020', year: 2020, title: 'Kelautan, versi terbaru', sub: 'Satu naskah • perubahan Cipta Kerja (UU 11/2020) distabilo • UU 6/2023 belum dimasukkan', ready: true },
       { id: 'satu-uu-11-1995', level: 'satu-naskah', num: 'UU 11/1995 jo. UU 7/2021', year: 2021, title: 'Cukai, versi terbaru', sub: 'Satu naskah • perubahan 1–2 (UU 39/2007, HPP) distabilo • belum diperiksa', ready: true },
       { id: 'satu-uu-40-2014', level: 'satu-naskah', num: 'UU 40/2014 jo. UU 4/2023', year: 2023, title: 'Perasuransian, versi terbaru', sub: 'Satu naskah • perubahan oleh P2SK distabilo • belum diperiksa', ready: true },
       { id: 'satu-uu-10-1995', level: 'satu-naskah', num: 'UU 10/1995 jo. UU 17/2006', year: 2006, title: 'Kepabeanan, versi terbaru', sub: 'Satu naskah • perubahan oleh UU 17/2006 distabilo • konversi Python, belum diperiksa agy', ready: true },
@@ -1550,7 +1551,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261220-124`;
+        s.src = `data/${folder}/${id}.js?v=20261220-126`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
