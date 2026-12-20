@@ -1156,6 +1156,7 @@
       { id: 'satu-uu-1-2009', level: 'satu-naskah', num: 'UU 1/2009 jo. UU 21/2025', year: 2025, title: 'Penerbangan', sub: 'Draf OCR • Pasal 58 UU 11/2020 dan Perpu 2/2022 beserta penjelasan • cek PDF sebelum mengutip', ready: true },
       { id: 'satu-uu-4-2009', level: 'satu-naskah', num: 'UU 4/2009 jo. UU 2/2025', year: 2025, title: 'Pertambangan Mineral dan Batubara (UU Minerba)', sub: 'Draf OCR • Pasal 39 UU 11/2020 dan Perpu 2/2022 beserta penjelasan • cek PDF sebelum mengutip', ready: true },
       { id: 'satu-uu-19-2003', level: 'satu-naskah', num: 'UU 19/2003 jo. UU 16/2025', year: 2025, title: 'Badan Usaha Milik Negara (UU BUMN)', sub: 'Draf OCR • Pasal 120 UU 11/2020 dan Perpu 2/2022 beserta penjelasan • cek PDF sebelum mengutip', ready: true },
+      { id: 'satu-uu-5-1990', level: 'satu-naskah', num: 'UU 5/1990 jo. UU 32/2024', year: 2024, title: 'Konservasi Sumber Daya Alam Hayati dan Ekosistemnya, versi terbaru', sub: 'Satu naskah • perubahan oleh UU 32/2024 distabilo • dikonversi agy dari gambar', ready: true },
       { id: 'satu-uu-32-2014', level: 'satu-naskah', num: 'UU 32/2014 jo. UU 6/2023', year: 2023, title: 'Kelautan', sub: 'Draf OCR • Pasal 19 UU 11/2020 dan Perpu 2/2022 beserta penjelasan • cek PDF sebelum mengutip', ready: true },
       { id: 'satu-uu-11-1995', level: 'satu-naskah', num: 'UU 11/1995 jo. UU 7/2021', year: 2021, title: 'Cukai, versi terbaru', sub: 'Satu naskah • perubahan 1–2 (UU 39/2007, HPP) distabilo • belum diperiksa', ready: true },
       { id: 'satu-uu-40-2014', level: 'satu-naskah', num: 'UU 40/2014 jo. UU 4/2023', year: 2023, title: 'Perasuransian, versi terbaru', sub: 'Satu naskah • perubahan oleh P2SK distabilo • belum diperiksa', ready: true },
@@ -1225,6 +1226,7 @@
       { id: 'uu-16-2025', level: 'uu-pp', num: 'UU 16/2025', year: 2025, title: 'Perubahan Keempat atas UU 19/2003 tentang Badan Usaha Milik Negara', sub: '81 hal • Perubahan keempat UU BUMN • konversi agy dari gambar halaman', ready: true },
       { id: 'uu-5-1960', level: 'uu-pp', num: 'UU 5/1960', year: 1960, title: 'Peraturan Dasar Pokok-Pokok Agraria (UUPA)', sub: '33 hal • IV BAB • 58 Pasal + ketentuan konversi Pasal I–IX • dikonversi Codex/agy dari gambar', ready: true },
       { id: 'uu-5-1999', level: 'uu-pp', num: 'UU 5/1999', year: 1999, title: 'Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat', sub: '56 hal • XI BAB • 53 Pasal • diubah Cipta Kerja • dikonversi Codex/agy dari gambar', ready: true },
+      { id: 'uu-5-1990', level: 'uu-pp', num: 'UU 5/1990', year: 1990, title: 'Konservasi Sumber Daya Alam Hayati dan Ekosistemnya', sub: '28 hal • XIV BAB • 45 Pasal • diubah UU 32/2024 • dikonversi agy dari gambar', ready: true },
       { id: 'uu-32-2024', level: 'uu-pp', num: 'UU 32/2024', year: 2024, title: 'Perubahan atas UU 5/1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya', sub: '48 hal • dikonversi agy dari gambar', ready: true },
       { id: 'uu-25-2007', level: 'uu-pp', num: 'UU 25/2007', year: 2007, title: 'Penanaman Modal', sub: '43 hal • XVIII BAB • 40 Pasal • diubah Cipta Kerja • konversi Python, belum diperiksa', ready: true },
       { id: 'uu-30-2009', level: 'uu-pp', num: 'UU 30/2009', year: 2009, title: 'Ketenagalistrikan', sub: '43 hal • XVII BAB • 58 Pasal • diubah Cipta Kerja • konversi Python, belum diperiksa', ready: true },
@@ -1565,7 +1567,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261220-179`;
+        s.src = `data/${folder}/${id}.js?v=20261220-181`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
