@@ -1152,6 +1152,8 @@
       { id: 'satu-uu-1-2009', level: 'satu-naskah', num: 'UU 1/2009 jo. UU 21/2025', year: 2025, title: 'Penerbangan, versi terbaru', sub: 'Satu naskah • pasal yang dicabut UU 21/2025 ditandai • Cipta Kerja (perubahan 1–2) belum dimasukkan', ready: true },
       { id: 'satu-uu-4-2009', level: 'satu-naskah', num: 'UU 4/2009 jo. UU 2/2025', year: 2025, title: 'Pertambangan Mineral dan Batubara (UU Minerba), versi terbaru', sub: 'Satu naskah • perubahan 1 dan 4 (UU 3/2020, UU 2/2025) distabilo • Cipta Kerja (perubahan 2–3) belum dimasukkan', ready: true },
       { id: 'satu-uu-19-2003', level: 'satu-naskah', num: 'UU 19/2003 jo. UU 16/2025', year: 2025, title: 'Badan Usaha Milik Negara (UU BUMN), versi terbaru', sub: 'Satu naskah • perubahan 3–4 (UU 1/2025, UU 16/2025) distabilo • Cipta Kerja (perubahan 1–2) belum dimasukkan', ready: true },
+      { id: 'satu-uu-11-1995', level: 'satu-naskah', num: 'UU 11/1995 jo. UU 7/2021', year: 2021, title: 'Cukai, versi terbaru', sub: 'Satu naskah • perubahan 1–2 (UU 39/2007, HPP) distabilo • belum diperiksa', ready: true },
+      { id: 'satu-uu-40-2014', level: 'satu-naskah', num: 'UU 40/2014 jo. UU 4/2023', year: 2023, title: 'Perasuransian, versi terbaru', sub: 'Satu naskah • perubahan oleh P2SK distabilo • belum diperiksa', ready: true },
       { id: 'satu-uu-10-1995', level: 'satu-naskah', num: 'UU 10/1995 jo. UU 17/2006', year: 2006, title: 'Kepabeanan, versi terbaru', sub: 'Satu naskah • perubahan oleh UU 17/2006 distabilo • konversi Python, belum diperiksa agy', ready: true },
       { id: 'satu-uu-17-2008', level: 'satu-naskah', num: 'UU 17/2008 jo. UU 66/2024', year: 2024, title: 'Pelayaran, versi terbaru', sub: 'Satu naskah • perubahan ketiga (UU 66/2024) distabilo • perubahan Cipta Kerja belum dimasukkan', ready: true },
       { id: 'satu-uu-8-1995', level: 'satu-naskah', num: 'UU 8/1995 jo. UU 4/2023', year: 2023, title: 'Pasar Modal, versi terbaru', sub: 'Satu naskah • perubahan oleh P2SK distabilo • konversi Python, belum diperiksa agy', ready: true },
@@ -1216,6 +1218,8 @@
       { id: 'uu-2-2025', level: 'uu-pp', num: 'UU 2/2025', year: 2025, title: 'Perubahan Keempat atas UU 4/2009 tentang Pertambangan Mineral dan Batubara', sub: '39 hal • Perubahan keempat UU Minerba • konversi agy dari gambar halaman', ready: true },
       { id: 'uu-1-2025', level: 'uu-pp', num: 'UU 1/2025', year: 2025, title: 'Perubahan Ketiga atas UU 19/2003 tentang Badan Usaha Milik Negara', sub: '153 hal • Perubahan ketiga UU BUMN • konversi agy dari gambar halaman', ready: true },
       { id: 'uu-16-2025', level: 'uu-pp', num: 'UU 16/2025', year: 2025, title: 'Perubahan Keempat atas UU 19/2003 tentang Badan Usaha Milik Negara', sub: '81 hal • Perubahan keempat UU BUMN • konversi agy dari gambar halaman', ready: true },
+      { id: 'uu-11-1995', level: 'uu-pp', num: 'UU 11/1995', year: 1995, title: 'Cukai', sub: '106 hal • 72 Pasal • telah diubah, terakhir HPP • dikonversi Codex dari gambar', ready: true },
+      { id: 'uu-40-2014', level: 'uu-pp', num: 'UU 40/2014', year: 2014, title: 'Perasuransian', sub: '86 hal • XVIII BAB • 92 Pasal • diubah P2SK • dikonversi agy dan Codex dari gambar', ready: true },
       { id: 'uu-10-1995', level: 'uu-pp', num: 'UU 10/1995', year: 1995, title: 'Kepabeanan', sub: '135 hal • XVIII BAB • 118 Pasal • diubah UU 17/2006 • konversi Python, belum diperiksa agy', ready: true },
       { id: 'uu-17-2006', level: 'uu-pp', num: 'UU 17/2006', year: 2006, title: 'Perubahan atas UU 10/1995 tentang Kepabeanan', sub: '109 hal • 101 angka perubahan • konversi Python, belum diperiksa agy', ready: true },
       { id: 'uu-39-2007', level: 'uu-pp', num: 'UU 39/2007', year: 2007, title: 'Perubahan atas UU 11/1995 tentang Cukai', sub: '55 hal • perubahan pertama UU Cukai • konversi Python, belum diperiksa agy', ready: true },
@@ -1542,7 +1546,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261220-116`;
+        s.src = `data/${folder}/${id}.js?v=20261220-120`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
