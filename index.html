@@ -416,6 +416,7 @@
       outline: none;
     }
     .doc-search-input:focus { border-color: var(--tosca); }
+    .bab-select { cursor: pointer; color: var(--text); }
 
     .font-switcher {
       display: inline-flex;
@@ -1023,9 +1024,12 @@
             </div>
 
             <div class="reader-toolbar">
-              <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-                <input type="text" class="doc-search-input" id="in-doc-search" placeholder="🔍 Cari kata di dalam naskah ini..." oninput="highlightInDoc(this.value)" />
-                <span id="in-doc-stats" style="font-size: 12.5px; color: var(--text-muted);"></span>
+              <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px;">
+                <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                  <input type="text" class="doc-search-input" id="in-doc-search" placeholder="🔍 Cari kata di dalam naskah ini..." oninput="highlightInDoc(this.value)" />
+                  <span id="in-doc-stats" style="font-size: 12.5px; color: var(--text-muted);"></span>
+                </div>
+                <select class="doc-search-input bab-select" id="bab-filter" onchange="filterBab(this.value)" aria-label="Tampilkan BAB" style="display: none;"></select>
               </div>
               <div class="font-switcher" aria-label="Ukuran Font">
                 <span class="font-switcher-label">Ukuran Teks:</span>
@@ -1180,7 +1184,7 @@
       { id: 'pp-60-2008', level: 'uu-pp', num: 'PP 60/2008', year: 2008, title: 'Sistem Pengendalian Intern Pemerintah', sub: '128 hal • 4 BAB • 61 Pasal', ready: true },
       { id: 'uu-30-2014', level: 'uu-pp', num: 'UU 30/2014', year: 2014, title: 'Administrasi Pemerintahan', sub: '99 hal • 14 BAB • 89 Pasal', ready: true },
       { id: 'uu-9-2016', level: 'uu-pp', num: 'UU 9/2016', year: 2016, title: 'Pencegahan dan Penanganan Krisis Sistem Keuangan', sub: '59 hal • 8 BAB • 55 Pasal • naskah asli (diubah UU 4/2023)', ready: true },
-      { id: 'uu-4-2023', level: 'uu-pp', num: 'UU 4/2023', year: 2023, title: 'Pengembangan dan Penguatan Sektor Keuangan (P2SK)', sub: '603 dari 819 hal: batang tubuh 1–527, penjelasan 528–570, 787–819 • belum lengkap', ready: true },
+      { id: 'uu-4-2023', level: 'uu-pp', num: 'UU 4/2023', year: 2023, title: 'Pengembangan dan Penguatan Sektor Keuangan (P2SK)', sub: '635 dari 819 hal: batang tubuh 1–527, penjelasan 528–602, 787–819 • belum lengkap', ready: true },
       { id: 'pp-21-2018', level: 'uu-pp', num: 'PP 21/2018', year: 2018, title: 'Tata Cara Penghapusbukuan dan Penghapustagihan Aset yang Tersisa dari Program Restrukturisasi Perbankan', sub: '13 hal • 4 BAB • 10 Pasal', ready: true },
       { id: 'pp-34-2023', level: 'uu-pp', num: 'PP 34/2023', year: 2023, title: 'Besaran Bagian Premi untuk Pendanaan Program Restrukturisasi Perbankan', sub: '19 hal • 11 BAB • 17 Pasal • lampiran tabel', ready: true },
       { id: 'uu-17-2003', level: 'uu-pp', num: 'UU 17/2003', year: 2003, title: 'Keuangan Negara', sub: '41 hal • 11 BAB • 39 Pasal', ready: true },
@@ -1479,7 +1483,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261220-47`;
+        s.src = `data/${folder}/${id}.js?v=20261220-48`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -1503,6 +1507,7 @@
       document.getElementById('outline-list').innerHTML = '';
       document.getElementById('in-doc-search').value = '';
       document.getElementById('in-doc-stats').textContent = '';
+      document.getElementById('bab-filter').style.display = 'none';
       window.scrollTo({ top: 0, behavior: 'smooth' });
 
       try {
@@ -1518,6 +1523,7 @@
         const parsed = parseMarkdownToHtml(body, id);
         currentRawHtml = parsed.html;
         document.getElementById('reader-body').innerHTML = parsed.html;
+        isiPilihanBab();
 
         const outlineEl = document.getElementById('outline-list');
         if (parsed.outline.length) {
@@ -1557,6 +1563,7 @@
       if (!currentRawHtml) return;
       if (term.length < 3) {
         body.innerHTML = currentRawHtml;
+        tandaiBab(); terapkanBab();
         stats.textContent = '';
         return;
       }
@@ -1568,10 +1575,53 @@
         return `${pre}<mark class="hl">${hit}</mark>`;
       });
       body.innerHTML = highlighted;
-      stats.textContent = count > 0 ? `${count} kecocokan ditemukan` : 'Tidak ditemukan';
-      const firstHit = body.querySelector('mark.hl');
+      tandaiBab(); terapkanBab();
+      const kena = [...body.querySelectorAll('mark.hl')].filter(m => m.offsetParent);
+      const pilih = document.getElementById('bab-filter');
+      const diBab = pilih.value !== '' && pilih.style.display !== 'none';
+      stats.textContent = kena.length > 0 ? `${kena.length} kecocokan ditemukan${diBab ? ' di bagian ini' : ''}` + (diBab && count > kena.length ? ` (${count} di seluruh naskah)` : '') : (diBab && count ? `Tidak ada di bagian ini (${count} di seluruh naskah)` : 'Tidak ditemukan');
+      const firstHit = kena[0];
       if (firstHit) firstHit.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
+
+    // ==================== FILTER PER BAB ====================
+    // Anak langsung #reader-body dikelompokkan per judul ## (h2); yang sebelum h2 pertama = Pembukaan.
+    function tandaiBab() {
+      let idx = 0; const label = ['Pembukaan'];
+      [...document.getElementById('reader-body').children].forEach(el => {
+        const h2 = el.tagName === 'H2' ? el : el.querySelector('h2');
+        if (h2) { const t = h2.textContent.trim(); if (/^II\.\s*PASAL DEMI PASAL/i.test(t)) { el.dataset.bab = idx; return; } idx = label.length; label.push(t); }
+        el.dataset.bab = idx;
+      });
+      return label;
+    }
+    function isiPilihanBab() {
+      const label = tandaiBab(), pilih = document.getElementById('bab-filter');
+      const jumlahBab = label.filter(t => /^BAB\b/i.test(t)).length;
+      if (jumlahBab < 2) { pilih.style.display = 'none'; pilih.value = ''; return; }
+      pilih.innerHTML = '<option value="">📚 Tampilkan: Semua BAB</option>' + label.map((t, i) => `<option value="${i}">${escapeHtml(t.length > 70 ? t.slice(0, 68) + '…' : t)}</option>`).join('');
+      pilih.value = ''; pilih.style.display = '';
+    }
+    function terapkanBab() {
+      const v = document.getElementById('bab-filter').value;
+      [...document.getElementById('reader-body').children].forEach(el => { el.style.display = (v === '' || el.dataset.bab === v) ? '' : 'none'; });
+    }
+    function filterBab(v) {
+      terapkanBab();
+      const q = document.getElementById('in-doc-search').value;
+      if (q.trim().length >= 3) highlightInDoc(q);
+      document.getElementById('reader-body').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    // Klik daftar isi atau bookmark ke bagian yang sedang disembunyikan: pindahkan pilihan ke bagian itu.
+    document.addEventListener('click', e => {
+      const a = e.target.closest('a[href^="#sec-"]');
+      if (!a) return;
+      const el = document.getElementById(a.getAttribute('href').slice(1));
+      const pilih = document.getElementById('bab-filter');
+      if (!el || pilih.value === '' || el.offsetParent) return;
+      let top = el; while (top.parentElement && top.parentElement.id !== 'reader-body') top = top.parentElement;
+      pilih.value = top.dataset.bab || ''; terapkanBab();
+    }, true);
 
     // ==================== OUTLINE & BOOKMARKS (PERSISTENT PER NASKAH) ====================
     function getBookmarks(docId) {
