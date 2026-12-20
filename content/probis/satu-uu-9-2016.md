@@ -5,16 +5,15 @@ nomor: "UU 9/2016 jo. UU 4/2023"
 tahun: 2023
 judul: "Pencegahan dan Penanganan Krisis Sistem Keuangan (Satu Naskah)"
 status: "Konsolidasi tidak resmi"
-catatan: "UU 9/2016 sebagaimana diubah UU 4/2023 Pasal 276. Stabilo kuning = perubahan 1"
+catatan: "UU 9/2016 sebagaimana diubah UU 4/2023 Pasal 6 dan Pasal 276. Stabilo kuning = perubahan 1"
 sumber_pdf: "UU Nomor 9 Tahun 2016 - Pencegahan dan Penanganan Krisis Sistem Keuangan.pdf; UU Nomor 4 Tahun 2023 - Pengembangan dan Penguatan Sektor Keuangan.pdf"
 halaman: 59
 ---
-
 > **Naskah Satu Naskah (konsolidasi tidak resmi).** Teks ini menggabungkan UU 9/2016 dengan perubahannya supaya mudah dibaca. Yang berlaku tetap naskah resmi masing-masing undang-undang.
 >
 > **Keterangan warna:**
 >
-> {{1|Perubahan 1}}: UU 4/2023 tentang Pengembangan dan Penguatan Sektor Keuangan, Pasal 276 (33 angka perubahan)
+> {{1|Perubahan 1}}: UU 4/2023 tentang Pengembangan dan Penguatan Sektor Keuangan, Pasal 6 (10 angka, tentang kelembagaan KSSK) dan Pasal 276 (33 angka, tentang stabilitas sistem keuangan)
 >
 > {{2|Perubahan 2}} · {{3|Perubahan 3}} · {{4|Perubahan 4}} · {{5|Perubahan 5}}: belum ada
 >
@@ -62,7 +61,39 @@ UNDANG-UNDANG TENTANG PENCEGAHAN DAN PENANGANAN KRISIS SISTEM KEUANGAN.
 
 ## BAB I — KETENTUAN UMUM
 
+:::ubah 1 Diubah oleh UU 4/2023 (Pasal 6 angka 1)
+
 ### Pasal 1
+
+Dalam Undang-Undang ini yang dimaksud dengan:
+
+1. Sistem Keuangan adalah {{1|suatu kesatuan}} yang terdiri atas lembaga jasa keuangan, pasar keuangan, dan infrastruktur keuangan, termasuk sistem pembayaran, yang berinteraksi dalam memfasilitasi pengumpulan dana masyarakat dan pengalokasiannya untuk mendukung aktivitas perekonomian {{1|nasional, serta korporasi dan rumah tangga yang terhubung dengan lembaga jasa keuangan.}}
+
+2. Stabilitas Sistem Keuangan adalah kondisi Sistem Keuangan yang berfungsi efektif dan efisien serta mampu bertahan dari gejolak yang bersumber dari dalam negeri dan luar negeri.
+
+3. Krisis Sistem Keuangan adalah kondisi Sistem Keuangan yang gagal menjalankan fungsi dan perannya secara efektif dan efisien, yang ditunjukkan dengan memburuknya berbagai indikator ekonomi dan keuangan.
+
+4. Bank adalah bank sebagaimana dimaksud dalam undang-undang mengenai perbankan dan undang-undang mengenai perbankan syariah.
+
+5. Bank Sistemik adalah Bank yang karena ukuran aset, modal, dan kewajiban; luas jaringan atau kompleksitas transaksi atas jasa perbankan; serta keterkaitan dengan sektor keuangan lain dapat mengakibatkan gagalnya sebagian atau keseluruhan Bank lain atau sektor jasa keuangan, baik secara operasional maupun finansial, jika Bank tersebut mengalami gangguan atau gagal.
+
+6. Surat Berharga Negara adalah surat utang negara sebagaimana dimaksud dalam undang-undang mengenai surat utang negara dan surat berharga syariah negara sebagaimana dimaksud dalam undang-undang mengenai surat berharga syariah negara.
+
+7. Bank Perantara adalah bank umum yang didirikan oleh Lembaga Penjamin Simpanan untuk digunakan sebagai sarana resolusi dengan menerima pengalihan sebagian atau seluruh aset dan/atau kewajiban Bank yang ditangani Lembaga Penjamin Simpanan, selanjutnya menjalankan kegiatan usaha perbankan, dan akan dialihkan kepemilikannya kepada pihak lain.
+
+8. Program Restrukturisasi Perbankan adalah program yang diselenggarakan untuk menangani permasalahan perbankan yang membahayakan perekonomian nasional.
+
+9. Bank Indonesia adalah Bank Sentral Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+
+10. Otoritas Jasa Keuangan adalah Otoritas Jasa Keuangan sebagaimana dimaksud dalam undang-undang mengenai Otoritas Jasa Keuangan.
+
+11. Lembaga Penjamin Simpanan adalah Lembaga Penjamin Simpanan sebagaimana dimaksud dalam undang-undang mengenai Lembaga Penjamin Simpanan.
+
+12. Pemerintah Pusat yang selanjutnya disebut Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+
+13. Menteri Keuangan adalah menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan.
+
+:::lama Lihat bunyi sebelum diubah
 
 Dalam Undang-Undang ini yang dimaksud dengan:
 
@@ -91,6 +122,10 @@ Dalam Undang-Undang ini yang dimaksud dengan:
 12. Pemerintah Pusat yang selanjutnya disebut dengan Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
 
 13. Menteri Keuangan adalah menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan.
+
+:::
+
+:::
 
 ### Pasal 2
 
@@ -142,7 +177,27 @@ f. resolusi Bank.
 
 **Bagian Kesatu — Pembentukan**
 
+:::ubah 1 Diubah oleh UU 4/2023 (Pasal 6 angka 2)
+
 ### Pasal 4
+
+(1) {{1|Berdasarkan}} undang-undang {{1|mengenai pencegahan dan penanganan krisis sistem keuangan}} dibentuk Komite Stabilitas Sistem Keuangan.
+
+(2) Komite Stabilitas Sistem Keuangan sebagaimana dimaksud pada ayat (1) menyelenggarakan pencegahan dan penanganan Krisis Sistem Keuangan untuk melaksanakan kepentingan dan ketahanan negara di bidang perekonomian.
+
+(3) Komite Stabilitas Sistem Keuangan beranggotakan:
+
+a. Menteri Keuangan sebagai koordinator merangkap anggota dengan hak suara;
+
+b. Gubernur Bank Indonesia sebagai anggota dengan hak suara;
+
+c. Ketua Dewan Komisioner Otoritas Jasa Keuangan sebagai anggota dengan hak suara; dan
+
+d. Ketua Dewan Komisioner Lembaga Penjamin Simpanan sebagai anggota {{1|dengan}} hak suara.
+
+(4) Setiap anggota Komite Stabilitas Sistem Keuangan sebagaimana dimaksud pada ayat (3) bertindak untuk dan atas nama lembaga yang dipimpinnya sesuai dengan ketentuan peraturan perundang-undangan.
+
+:::lama Lihat bunyi sebelum diubah
 
 (1) Dengan Undang-Undang ini dibentuk Komite Stabilitas Sistem Keuangan.
 
@@ -160,7 +215,13 @@ d. Ketua Dewan Komisioner Lembaga Penjamin Simpanan sebagai anggota tanpa hak su
 
 (4) Setiap anggota Komite Stabilitas Sistem Keuangan sebagaimana dimaksud pada ayat (3) bertindak untuk dan atas nama lembaga yang dipimpinnya sesuai dengan ketentuan peraturan perundang-undangan.
 
+:::
+
+:::
+
 **Bagian Kedua — Tugas dan Wewenang**
+
+:::ubah 1 Diubah oleh UU 4/2023 (Pasal 6 angka 3)
 
 ### Pasal 5
 
@@ -170,9 +231,47 @@ a. melakukan koordinasi dalam rangka pemantauan dan pemeliharaan Stabilitas Sist
 
 b. melakukan penanganan Krisis Sistem Keuangan; dan
 
+c. melakukan {{1|koordinasi}} penanganan permasalahan Bank {{1|Sistemik}} baik dalam kondisi Stabilitas Sistem Keuangan normal maupun kondisi Krisis Sistem Keuangan.
+
+:::lama Lihat bunyi sebelum diubah
+
+Komite Stabilitas Sistem Keuangan bertugas:
+
+a. melakukan koordinasi dalam rangka pemantauan dan pemeliharaan Stabilitas Sistem Keuangan;
+
+b. melakukan penanganan Krisis Sistem Keuangan; dan
+
 c. melakukan penanganan permasalahan Bank Sistemik, baik dalam kondisi Stabilitas Sistem Keuangan normal maupun kondisi Krisis Sistem Keuangan.
 
+:::
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (Pasal 6 angka 4)
+
 ### Pasal 6
+
+Komite Stabilitas Sistem Keuangan berwenang:
+
+a. menetapkan keputusan mengenai tata kelola Komite Stabilitas Sistem Keuangan dan sekretariat Komite Stabilitas Sistem Keuangan;
+
+b. membentuk gugus tugas atau kelompok kerja untuk membantu pelaksanaan tugas Komite Stabilitas Sistem Keuangan;
+
+c. menetapkan kriteria dan indikator untuk penilaian kondisi Stabilitas Sistem Keuangan;
+
+d. melakukan penilaian terhadap kondisi Stabilitas Sistem Keuangan berdasarkan masukan dari setiap anggota Komite Stabilitas Sistem Keuangan, beserta data dan informasi pendukungnya;
+
+e. menetapkan langkah koordinasi untuk mencegah Krisis Sistem Keuangan dengan mempertimbangkan rekomendasi {{1|dan/atau kesepakatan}} dari anggota Komite Stabilitas Sistem Keuangan;
+
+f. merekomendasikan kepada Presiden untuk memutuskan perubahan status Stabilitas Sistem Keuangan, dari kondisi normal menjadi kondisi Krisis Sistem Keuangan atau dari kondisi Krisis Sistem Keuangan menjadi kondisi normal;
+
+g. merekomendasikan kepada Presiden untuk memutuskan langkah penanganan Krisis Sistem Keuangan;
+
+h. {{1|mengoordinasikan}} langkah yang harus dilakukan oleh anggota Komite Stabilitas Sistem Keuangan untuk mendukung pelaksanaan penanganan permasalahan Bank Sistemik oleh Lembaga Penjamin {{1|Simpanan, termasuk}} pembelian oleh Bank Indonesia atas Surat Berharga Negara yang dimiliki Lembaga Penjamin Simpanan untuk penanganan {{1|Bank Sistemik;}} dan
+
+i. merekomendasikan kepada Presiden untuk memutuskan penyelenggaraan dan pengakhiran Program Restrukturisasi Perbankan.
+
+:::lama Lihat bunyi sebelum diubah
 
 Komite Stabilitas Sistem Keuangan berwenang:
 
@@ -198,9 +297,35 @@ j. menetapkan keputusan pembelian oleh Bank Indonesia atas Surat Berharga Negara
 
 k. merekomendasikan kepada Presiden untuk memutuskan penyelenggaraan dan pengakhiran Program Restrukturisasi Perbankan.
 
+:::
+
+:::
+
 **Bagian Ketiga — Kesekretariatan**
 
+:::ubah 1 Diubah oleh UU 4/2023 (Pasal 6 angka 5)
+
 ### Pasal 7
+
+(1) Dalam menjalankan tugas sebagaimana dimaksud dalam Pasal 5 dan wewenang sebagaimana dimaksud dalam Pasal 6, Komite Stabilitas Sistem Keuangan dibantu oleh sekretariat Komite Stabilitas Sistem Keuangan yang dipimpin oleh sekretaris Komite Stabilitas Sistem Keuangan.
+
+(2) {{1|Sekretaris Komite Stabilitas Sistem Keuangan sebagaimana dimaksud pada ayat (1) merupakan pejabat eselon I Kementerian Keuangan.}}
+
+(3) {{1|Organisasi dan tata kerja}} sekretariat Komite Stabilitas Sistem Keuangan {{1|ditetapkan oleh Menteri Keuangan sesuai dengan ketentuan peraturan perundang-undangan.}}
+
+(4) {{1|Dalam rangka mendukung pelaksanaan tugas dan wewenang Komite Stabilitas Sistem Keuangan, sekretariat Komite Stabilitas Sistem Keuangan melakukan analisis, riset, dan/atau asesmen Stabilitas Sistem Keuangan.}}
+
+(5) {{1|Dalam melakukan analisis, riset, dan/atau asesmen Stabilitas Sistem Keuangan sebagaimana dimaksud pada ayat (4), sekretariat Komite Stabilitas Sistem Keuangan:}}
+
+a. {{1|menggunakan data dan informasi}} dari {{1|sarana pertukaran informasi secara terintegrasi sebagaimana dimaksud dalam undang-undang mengenai Otoritas Jasa Keuangan;}} dan
+
+b. {{1|mendapatkan akses atas data dan informasi yang tersedia di masing-masing lembaga anggota Komite Stabilitas Sistem Keuangan dan/atau yang berasal dari forum koordinasi antarlembaga anggota Komite Stabilitas Sistem Keuangan.}}
+
+(6) Sekretariat Komite Stabilitas Sistem Keuangan dapat menyelenggarakan rapat yang dihadiri oleh pejabat Kementerian Keuangan, Bank Indonesia, Otoritas Jasa Keuangan, dan Lembaga Penjamin Simpanan untuk mempersiapkan pelaksanaan rapat Komite Stabilitas Sistem Keuangan.
+
+(7) {{1|Anggaran}} sekretariat Komite Stabilitas Sistem Keuangan {{1|bersumber dari Anggaran Pendapatan dan Belanja Negara.}}
+
+:::lama Lihat bunyi sebelum diubah
 
 (1) Dalam menjalankan tugas sebagaimana dimaksud dalam Pasal 5 dan wewenang sebagaimana dimaksud dalam Pasal 6, Komite Stabilitas Sistem Keuangan dibantu oleh sekretariat Komite Stabilitas Sistem Keuangan yang dipimpin oleh sekretaris Komite Stabilitas Sistem Keuangan.
 
@@ -209,6 +334,10 @@ k. merekomendasikan kepada Presiden untuk memutuskan penyelenggaraan dan pengakh
 (3) Sekretariat Komite Stabilitas Sistem Keuangan dapat menyelenggarakan rapat yang dihadiri oleh pejabat Kementerian Keuangan, Bank Indonesia, Otoritas Jasa Keuangan, dan Lembaga Penjamin Simpanan untuk mempersiapkan pelaksanaan rapat Komite Stabilitas Sistem Keuangan.
 
 (4) Organisasi dan tata kerja sekretariat Komite Stabilitas Sistem Keuangan ditetapkan oleh Menteri Keuangan sesuai dengan ketentuan peraturan perundang-undangan.
+
+:::
+
+:::
 
 **Bagian Keempat — Rapat dan Tata Cara Pengambilan Keputusan**
 
@@ -220,7 +349,35 @@ k. merekomendasikan kepada Presiden untuk memutuskan penyelenggaraan dan pengakh
 
 (3) Rapat sewaktu-waktu sebagaimana dimaksud pada ayat (1) diselenggarakan berdasarkan permintaan anggota Komite Stabilitas Sistem Keuangan.
 
+:::ubah 1 Disisipkan oleh UU 4/2023 (Pasal 6 angka 6)
+
+### {{1|Pasal 8A}}
+
+{{1|Selain rapat secara berkala atau sewaktu-waktu sebagaimana dimaksud dalam Pasal 8, Komite Stabilitas Sistem Keuangan dapat menyelenggarakan rapat koordinasi dalam rangka pemantauan dan pemeliharaan Stabilitas Sistem Keuangan.}}
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (Pasal 6 angka 7)
+
 ### Pasal 9
+
+(1) Rapat Komite Stabilitas Sistem Keuangan harus dihadiri oleh seluruh anggota Komite Stabilitas Sistem {{1|Keuangan secara fisik dan/atau secara virtual.}}
+
+(2) Rapat Komite Stabilitas Sistem Keuangan dipimpin oleh koordinator Komite Stabilitas Sistem Keuangan.
+
+(3) {{1|Pengambilan keputusan Komite Stabilitas Sistem Keuangan dilakukan dalam rapat Komite Stabilitas Sistem Keuangan secara musyawarah untuk mufakat.}}
+
+(4) Dalam hal {{1|musyawarah untuk mufakat sebagaimana dimaksud pada ayat (3) tidak tercapai, pengambilan keputusan dilakukan berdasarkan suara terbanyak.}}
+
+(5) {{1|Dalam hal pengambilan keputusan berdasarkan suara terbanyak sebagaimana dimaksud pada ayat (4) tidak tercapai, Menteri Keuangan sebagai koordinator Komite Stabilitas Sistem Keuangan mengambil keputusan atas nama Komite Stabilitas Sistem Keuangan.}}
+
+(6) {{1|Keputusan Komite Stabilitas Sistem Keuangan dalam rapat Komite Stabilitas Sistem Keuangan dan/atau pelaksanaan dari keputusan sebagaimana dimaksud pada ayat (3) sampai dengan ayat (5) oleh setiap}} anggota Komite Stabilitas Sistem Keuangan {{1|sah}} dan {{1|mengikat setiap}} anggota Komite Stabilitas Sistem Keuangan dan/atau {{1|pihak terkait.}}
+
+(7) {{1|Setiap keputusan Komite Stabilitas Sistem Keuangan ditandatangani oleh seluruh anggota Komite Stabilitas Sistem Keuangan.}}
+
+(8) Dalam hal koordinator dan/atau anggota Komite Stabilitas Sistem Keuangan {{1|berhalangan hadir dalam rapat Komite Stabilitas Sistem Keuangan baik secara fisik maupun secara virtual atau}} berhalangan tetap, koordinator dan/atau anggota Komite Stabilitas Sistem Keuangan yang bersangkutan diwakili oleh pejabat pengganti sesuai dengan ketentuan peraturan perundang-undangan.
+
+:::lama Lihat bunyi sebelum diubah
 
 (1) Rapat Komite Stabilitas Sistem Keuangan harus dihadiri oleh seluruh anggota Komite Stabilitas Sistem Keuangan.
 
@@ -238,7 +395,17 @@ k. merekomendasikan kepada Presiden untuk memutuskan penyelenggaraan dan pengakh
 
 (8) Pelaksanaan rapat Komite Stabilitas Sistem Keuangan harus didokumentasikan secara utuh mulai dari awal sampai dengan berakhirnya rapat.
 
+:::
+
+:::
+
+:::ubah 1 Dihapus oleh UU 4/2023 (Pasal 6 angka 8)
+
 ### Pasal 10
+
+{{1|Dihapus.}}
+
+:::lama Lihat bunyi sebelum dihapus
 
 (1) Pengambilan keputusan Komite Stabilitas Sistem Keuangan dilakukan dalam rapat Komite Stabilitas Sistem Keuangan.
 
@@ -246,7 +413,17 @@ k. merekomendasikan kepada Presiden untuk memutuskan penyelenggaraan dan pengakh
 
 (3) Ketua Dewan Komisioner Lembaga Penjamin Simpanan berhak menyampaikan pendapat dalam rapat Komite Stabilitas Sistem Keuangan, tetapi tidak berhak memberikan suara dalam pengambilan keputusan.
 
+:::
+
+:::
+
+:::ubah 1 Dihapus oleh UU 4/2023 (Pasal 6 angka 9)
+
 ### Pasal 11
+
+{{1|Dihapus.}}
+
+:::lama Lihat bunyi sebelum dihapus
 
 (1) Pengambilan keputusan sebagaimana dimaksud dalam Pasal 10 ayat (1) dilakukan berdasarkan musyawarah untuk mufakat.
 
@@ -259,6 +436,10 @@ k. merekomendasikan kepada Presiden untuk memutuskan penyelenggaraan dan pengakh
 (5) Setiap keputusan rapat Komite Stabilitas Sistem Keuangan ditandatangani oleh seluruh anggota Komite Stabilitas Sistem Keuangan sebagaimana dimaksud dalam Pasal 4 ayat (3).
 
 (6) Anggota Komite Stabilitas Sistem Keuangan yang tidak hadir dalam rapat, dianggap menyetujui keputusan rapat tanpa harus menandatangani keputusan rapat.
+
+:::
+
+:::
 
 **Bagian Kelima — Pertukaran Data dan Informasi**
 
@@ -1190,6 +1371,14 @@ Dalam hal Presiden menolak rekomendasi status Stabilitas Sistem Keuangan sebagai
 
 Dalam hal Presiden memutuskan Stabilitas Sistem Keuangan dalam kondisi Krisis Sistem Keuangan sebagaimana dimaksud dalam Pasal 32 ayat (9), Presiden dapat menerima sebagian atau seluruh rekomendasi langkah penanganan yang disampaikan oleh Komite Stabilitas Sistem Keuangan sebagaimana dimaksud dalam Pasal 32 ayat (8).
 
+:::ubah 1 Disisipkan oleh UU 4/2023 (Pasal 6 angka 10)
+
+### {{1|Pasal 34A}}
+
+{{1|Dalam hal Presiden memutuskan kondisi Krisis Sistem Keuangan sebagaimana dimaksud dalam Pasal 34, Menteri Keuangan, Gubernur Bank Indonesia, Ketua Dewan Komisioner Otoritas Jasa Keuangan, dan Ketua Dewan Komisioner Lembaga Penjamin Simpanan bersama-sama melaksanakan langkah penanganan Krisis Sistem Keuangan.}}
+
+:::
+
 ### Pasal 35
 
 Selain langkah penanganan sebagaimana dimaksud dalam Pasal 34, Komite Stabilitas Sistem Keuangan dapat mengusulkan kepada Presiden untuk memutuskan perubahan besaran nilai simpanan nasabah penyimpan pada Bank yang dijamin oleh Lembaga Penjamin Simpanan.
@@ -1671,7 +1860,27 @@ Ayat (4)
 
 Cukup jelas.
 
+:::ubah 1 Diubah oleh UU 4/2023 (Pasal 6 angka 2)
+
 ### Pasal 4
+
+Ayat (1)
+
+{{1|Yang dimaksud dengan "undang-undang mengenai pencegahan dan penanganan krisis sistem keuangan" adalah Undang-Undang Nomor 9 Tahun 2016 tentang Pencegahan dan Penanganan Krisis Sistem Keuangan.}}
+
+Ayat (2)
+
+Cukup jelas.
+
+Ayat (3)
+
+{{1|Cukup jelas.}}
+
+Ayat (4)
+
+Cukup jelas.
+
+:::lama Lihat penjelasan sebelum diubah
 
 Ayat (1)
 
@@ -1689,11 +1898,55 @@ Ayat (4)
 
 Cukup jelas.
 
+:::
+
+:::
+
 ### Pasal 5
 
 Cukup jelas.
 
+:::ubah 1 Diubah oleh UU 4/2023 (Pasal 6 angka 4)
+
 ### Pasal 6
+
+Huruf a
+
+Cukup jelas.
+
+Huruf b
+
+Cukup jelas.
+
+Huruf c
+
+Dalam menetapkan kriteria dan indikator, Komite Stabilitas Sistem Keuangan mempertimbangkan kerangka kerja penilaian kondisi Stabilitas Sistem Keuangan yang digunakan oleh setiap anggota Komite Stabilitas Sistem Keuangan.
+
+Huruf d
+
+Cukup jelas.
+
+Huruf e
+
+Cukup jelas.
+
+Huruf f
+
+Cukup jelas.
+
+Huruf g
+
+Cukup jelas.
+
+Huruf h
+
+Cukup jelas.
+
+Huruf i
+
+Cukup jelas.
+
+:::lama Lihat penjelasan sebelum diubah
 
 Huruf a
 
@@ -1739,15 +1992,107 @@ Huruf k
 
 Cukup jelas.
 
+:::
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (Pasal 6 angka 5)
+
 ### Pasal 7
 
+{{1|Ayat (1)}}
+
 Cukup jelas.
+
+{{1|Ayat (2)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (3)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (4)}}
+
+{{1|Hasil analisis, hasil riset, dan/atau hasil asesmen Stabilitas Sistem Keuangan dapat digunakan:}}
+
+a. {{1|sebagai informasi kepada Komite Stabilitas Sistem Keuangan dan/atau rekomendasi kepada koordinator Komite Stabilitas Sistem Keuangan dalam rangka pengambilan keputusan Komite Stabilitas Sistem Keuangan;}}
+
+b. {{1|untuk koordinasi kebijakan Stabilitas Sistem Keuangan; dan}}
+
+c. {{1|untuk kepentingan lainnya.}}
+
+{{1|Ayat (5)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (6)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (7)}}
+
+{{1|Cukup jelas.}}
+
+:::lama Lihat penjelasan sebelum diubah
+
+Cukup jelas.
+
+:::
+
+:::
 
 ### Pasal 8
 
 Cukup jelas.
 
+:::ubah 1 Disisipkan oleh UU 4/2023 (Pasal 6 angka 6)
+
+### {{1|Pasal 8A}}
+
+{{1|Cukup jelas.}}
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (Pasal 6 angka 7)
+
 ### Pasal 9
+
+Ayat (1)
+
+Cukup jelas.
+
+Ayat (2)
+
+Cukup jelas.
+
+Ayat (3)
+
+Cukup jelas.
+
+Ayat (4)
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (5)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (6)}}
+
+{{1|Keputusan Komite Stabilitas Sistem Keuangan mempunyai kekuatan hukum mengikat (*final and binding*) terhitung sejak pengambilan keputusan dalam rapat Komite Stabilitas Sistem Keuangan.}}
+
+{{1|Pihak terkait juga mencakup pejabat dan/atau pegawai dari Kementerian Keuangan, Bank Indonesia, Otoritas Jasa Keuangan, dan Lembaga Penjamin Simpanan.}}
+
+{{1|Ayat (7)}}
+
+{{1|Dalam hal digunakan naskah dinas elektronik, keputusan rapat Komite Stabilitas Sistem Keuangan dapat ditandatangani secara elektronik.}}
+
+{{1|Ayat (8)}}
+
+Yang dimaksud dengan {{1|"berhalangan tetap"}} adalah meninggal dunia, mengalami cacat fisik, atau cacat mental yang tidak memungkinkan yang bersangkutan untuk melaksanakan tugasnya.
+
+:::lama Lihat penjelasan sebelum diubah
 
 Ayat (1)
 
@@ -1783,7 +2128,17 @@ Ayat (8)
 
 Pendokumentasian dilakukan secara tertulis dan/atau secara elektronik.
 
+:::
+
+:::
+
+:::ubah 1 Dihapus oleh UU 4/2023 (Pasal 6 angka 8)
+
 ### Pasal 10
+
+{{1|Dihapus.}}
+
+:::lama Lihat penjelasan sebelum dihapus
 
 Ayat (1)
 
@@ -1797,7 +2152,17 @@ Ayat (3)
 
 Kehadiran Ketua Dewan Komisioner Lembaga Penjamin Simpanan dalam rapat Komite Stabilitas Sistem Keuangan tetap diperlukan karena informasi dan pendapat dari Lembaga Penjamin Simpanan diperlukan untuk pengambilan keputusan.
 
+:::
+
+:::
+
+:::ubah 1 Dihapus oleh UU 4/2023 (Pasal 6 angka 9)
+
 ### Pasal 11
+
+{{1|Dihapus.}}
+
+:::lama Lihat penjelasan sebelum dihapus
 
 Ayat (1)
 
@@ -1822,6 +2187,10 @@ Jika rapat diselenggarakan dengan sarana komunikasi elektronik, tanda tangan ang
 Ayat (6)
 
 Cukup jelas.
+
+:::
+
+:::
 
 ### Pasal 12
 
@@ -2944,6 +3313,14 @@ Jika rekomendasi Komite Stabilitas Sistem Keuangan ditolak oleh Presiden, status
 ### Pasal 34
 
 Cukup jelas.
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (Pasal 6 angka 10)
+
+### {{1|Pasal 34A}}
+
+{{1|Cukup jelas.}}
+
+:::
 
 ### Pasal 35
 

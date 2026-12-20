@@ -1141,7 +1141,7 @@
     ];
     // Contoh: { id: 'sop-contoh-2026', level: 'sop', num: 'SOP-1/IJ/2026', year: 2026, title: '...', sub: '12 hal • ...', ready: true }
     const catalogRows = [
-      { id: 'satu-uu-9-2016', level: 'satu-naskah', num: 'UU 9/2016 jo. UU 4/2023', year: 2023, title: 'Pencegahan dan Penanganan Krisis Sistem Keuangan (UU PPKSK), versi terbaru', sub: 'Satu naskah • 33 angka perubahan distabilo • kotak per pasal yang berubah', ready: true },
+      { id: 'satu-uu-9-2016', level: 'satu-naskah', num: 'UU 9/2016 jo. UU 4/2023', year: 2023, title: 'Pencegahan dan Penanganan Krisis Sistem Keuangan (UU PPKSK), versi terbaru', sub: 'Satu naskah • 43 angka perubahan (UU 4/2023 Pasal 6 dan 276) distabilo • kotak per pasal yang berubah', ready: true },
       { id: 'kmk-158-2020', level: 'peta-proses', num: 'KMK 158/KMK.01/2020', year: 2020, title: 'Peta Proses Bisnis Kementerian Keuangan', sub: '11 hal • Kode proses Level 0–2: manajemen (M), utama (I), dan pendukung (P)', ready: true },
       { id: 'kmk-1-km9-2025', level: 'pmk-kmk', num: 'KMK 1/KM.9/2025', year: 2025, title: 'Petunjuk Pelaksanaan Sistem Pengendalian Intern Terintegrasi di Lingkungan Kementerian Keuangan', sub: '89 hal • Penerapan SPI, RCM, pengawasan tiga lini, pelaporan, dan pembinaan UKI', ready: true },
       { id: 'pmk-222-2021', level: 'pmk-kmk', num: 'PMK 222/PMK.01/2021', year: 2021, title: 'Manajemen Risiko Pengelolaan Keuangan Negara', sub: '21 hal • 4 BAB • 18 Pasal', ready: true },
@@ -1180,7 +1180,7 @@
       { id: 'pp-60-2008', level: 'uu-pp', num: 'PP 60/2008', year: 2008, title: 'Sistem Pengendalian Intern Pemerintah', sub: '128 hal • 4 BAB • 61 Pasal', ready: true },
       { id: 'uu-30-2014', level: 'uu-pp', num: 'UU 30/2014', year: 2014, title: 'Administrasi Pemerintahan', sub: '99 hal • 14 BAB • 89 Pasal', ready: true },
       { id: 'uu-9-2016', level: 'uu-pp', num: 'UU 9/2016', year: 2016, title: 'Pencegahan dan Penanganan Krisis Sistem Keuangan', sub: '59 hal • 8 BAB • 55 Pasal • naskah asli (diubah UU 4/2023)', ready: true },
-      { id: 'uu-4-2023', level: 'uu-pp', num: 'UU 4/2023', year: 2023, title: 'Pengembangan dan Penguatan Sektor Keuangan (P2SK)', sub: 'Petikan BAB XXI Pasal 274–276 dan penjelasannya • belum lengkap (819 hal)', ready: true },
+      { id: 'uu-4-2023', level: 'uu-pp', num: 'UU 4/2023', year: 2023, title: 'Pengembangan dan Penguatan Sektor Keuangan (P2SK)', sub: 'Petikan hal 1–40 dan BAB XXI Pasal 274–276, dengan penjelasan Pasal 3–6 dan 274–276 • belum lengkap (819 hal)', ready: true },
       { id: 'pp-21-2018', level: 'uu-pp', num: 'PP 21/2018', year: 2018, title: 'Tata Cara Penghapusbukuan dan Penghapustagihan Aset yang Tersisa dari Program Restrukturisasi Perbankan', sub: '13 hal • 4 BAB • 10 Pasal', ready: true },
       { id: 'pp-34-2023', level: 'uu-pp', num: 'PP 34/2023', year: 2023, title: 'Besaran Bagian Premi untuk Pendanaan Program Restrukturisasi Perbankan', sub: '19 hal • 11 BAB • 17 Pasal • lampiran tabel', ready: true },
       { id: 'uu-17-2003', level: 'uu-pp', num: 'UU 17/2003', year: 2003, title: 'Keuangan Negara', sub: '41 hal • 11 BAB • 39 Pasal', ready: true },
@@ -1479,7 +1479,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261220-21`;
+        s.src = `data/${folder}/${id}.js?v=20261220-23`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
