@@ -38,7 +38,7 @@ Web statis ini punya tiga tab: **Peta Peraturan** (peta hubungan UU sampai pedom
 - Heading yang konsisten (`##` lalu `###`) membentuk daftar isi di panel kanan.
 - Bagan disimpan sebagai `assets/images/<id>-bagan-<hal>.png` dan dipanggil dengan `![keterangan](assets/images/...)` pada baris tersendiri.
 - Kotak format/formulir ditulis dengan `> ` di tiap baris (baris kosongnya `>`), kotak di dalam kotak `>> `; web menampilkannya sebagai satu kotak. Blok kode memakai tiga backtick.
-- **Satu Naskah** (`kategori: satu-naskah`, id `satu-<id asli>`): naskah gabungan versi terbaru, tidak resmi. Stabilo ditulis `{{N|teks}}`, dengan N = perubahan ke-N: 1 kuning, 2 cyan, 3 hijau muda, 4 pink, 5 abu-abu. Pasal yang berubah dibungkus kotak `:::ubah N <label>` … `:::`; bunyi lamanya di dalam kotak `:::lama <judul tombol>` … `:::`. Pasal tanpa kotak berarti tidak berubah.
+- **Satu Naskah** (`kategori: satu-naskah`, id `satu-<id asli>`): naskah gabungan versi terbaru, tidak resmi. Stabilo ditulis `{{N|teks}}`, dengan N = perubahan ke-N: 1 kuning, 2 cyan, 3 hijau muda, 4 pink, 5 abu-abu, 6 oranye muda, 7 ungu muda. Pasal yang berubah dibungkus kotak `:::ubah N <label>` … `:::`; bunyi lamanya di dalam kotak `:::lama <judul tombol>` … `:::`. Pasal tanpa kotak berarti tidak berubah.
 - Tanda bintang catatan kaki ditulis `\*)`, `\*\*)`, dst. Naskah yang sudah dicabut diberi `status: "Dicabut"`, `catatan` penggantinya, dan `revoked: true` di katalog.
 
 ---

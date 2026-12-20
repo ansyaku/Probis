@@ -689,19 +689,23 @@
       margin-bottom: 4px;
     }
     .outline-list a.lv-h3 { padding-left: 16px; }
-    /* Stabilo Satu Naskah: 1 kuning, 2 cyan, 3 hijau muda, 4 pink, 5 abu-abu */
+    /* Stabilo Satu Naskah: 1 kuning, 2 cyan, 3 hijau muda, 4 pink, 5 abu-abu, 6 oranye muda, 7 ungu muda */
     mark.stb { color: inherit; padding: 0 2px; border-radius: 3px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
     mark.stb1 { background: #fff176; }
     mark.stb2 { background: #a5f3fc; }
     mark.stb3 { background: #bbf7d0; }
     mark.stb4 { background: #fbcfe8; }
     mark.stb5 { background: #d1d5db; }
+    mark.stb6 { background: #fed7aa; }
+    mark.stb7 { background: #ddd6fe; }
     .kotak-ubah { position: relative; margin: 18px 0; padding: 30px 16px 6px; border: 1px solid #e5e7eb; border-left: 6px solid; border-radius: 8px; }
     .kotak-ubah.kotak1 { border-left-color: #f5d000; background: #fffde7; }
     .kotak-ubah.kotak2 { border-left-color: #06b6d4; background: #ecfeff; }
     .kotak-ubah.kotak3 { border-left-color: #22c55e; background: #f0fdf4; }
     .kotak-ubah.kotak4 { border-left-color: #ec4899; background: #fdf2f8; }
     .kotak-ubah.kotak5 { border-left-color: #6b7280; background: #f3f4f6; }
+    .kotak-ubah.kotak6 { border-left-color: #f97316; background: #fff7ed; }
+    .kotak-ubah.kotak7 { border-left-color: #8b5cf6; background: #f5f3ff; }
     .kotak-label { position: absolute; top: 6px; right: 10px; font: 600 11.5px/1.4 system-ui, sans-serif; color: #374151; background: rgba(255,255,255,.85); border: 1px solid #e5e7eb; padding: 2px 8px; border-radius: 999px; }
     .kotak-lama { margin: 10px 0 12px; padding: 6px 12px; background: #fff; border: 1px dashed #cbd5e1; border-radius: 6px; color: #4b5563; }
     .kotak-lama summary { cursor: pointer; font: 600 12.5px system-ui, sans-serif; color: var(--tosca); }
@@ -1184,10 +1188,10 @@
       { id: 'pp-60-2008', level: 'uu-pp', num: 'PP 60/2008', year: 2008, title: 'Sistem Pengendalian Intern Pemerintah', sub: '128 hal • 4 BAB • 61 Pasal', ready: true },
       { id: 'uu-30-2014', level: 'uu-pp', num: 'UU 30/2014', year: 2014, title: 'Administrasi Pemerintahan', sub: '99 hal • 14 BAB • 89 Pasal', ready: true },
       { id: 'uu-9-2016', level: 'uu-pp', num: 'UU 9/2016', year: 2016, title: 'Pencegahan dan Penanganan Krisis Sistem Keuangan', sub: '59 hal • 8 BAB • 55 Pasal • naskah asli (diubah UU 4/2023)', ready: true },
-      { id: 'uu-6-1983', level: 'uu-pp', num: 'UU 6/1983', year: 1983, title: 'Ketentuan Umum dan Tata Cara Perpajakan (KUP)', sub: '51 hal • XI BAB • 50 Pasal • telah diubah 4 kali, lalu oleh HPP • konversi Python, belum diperiksa agy', ready: true },
-      { id: 'uu-9-1994', level: 'uu-pp', num: 'UU 9/1994', year: 1994, title: 'Perubahan atas UU KUP', sub: '75 hal • Perubahan kesatu UU KUP • konversi Python, belum diperiksa agy', ready: true },
-      { id: 'uu-16-2000', level: 'uu-pp', num: 'UU 16/2000', year: 2000, title: 'Perubahan Kedua atas UU KUP', sub: '79 hal • Perubahan kedua UU KUP • konversi Python, belum diperiksa agy', ready: true },
-      { id: 'uu-28-2007', level: 'uu-pp', num: 'UU 28/2007', year: 2007, title: 'Perubahan Ketiga atas UU KUP', sub: '128 hal • Perubahan ketiga UU KUP • konversi Python, belum diperiksa agy', ready: true },
+      { id: 'uu-6-1983', level: 'uu-pp', num: 'UU 6/1983', year: 1983, title: 'Ketentuan Umum dan Tata Cara Perpajakan (KUP)', sub: '51 hal • XI BAB • 50 Pasal • telah diubah 4 kali, lalu oleh HPP • konversi Python, diperiksa agy', ready: true },
+      { id: 'uu-9-1994', level: 'uu-pp', num: 'UU 9/1994', year: 1994, title: 'Perubahan atas UU KUP', sub: '75 hal • Perubahan kesatu UU KUP • konversi Python, diperiksa agy', ready: true },
+      { id: 'uu-16-2000', level: 'uu-pp', num: 'UU 16/2000', year: 2000, title: 'Perubahan Kedua atas UU KUP', sub: '79 hal • Perubahan kedua UU KUP • konversi Python, diperiksa agy', ready: true },
+      { id: 'uu-28-2007', level: 'uu-pp', num: 'UU 28/2007', year: 2007, title: 'Perubahan Ketiga atas UU KUP', sub: '128 hal • Perubahan ketiga UU KUP • konversi Python, diperiksa agy', ready: true },
       { id: 'uu-16-2009', level: 'uu-pp', num: 'UU 16/2009', year: 2009, title: 'Penetapan Perpu 5/2008 tentang Perubahan Keempat atas UU KUP', sub: '11 hal • Perubahan keempat UU KUP • konversi Python, diperiksa agy', ready: true },
       { id: 'uu-7-2021', level: 'uu-pp', num: 'UU 7/2021', year: 2021, title: 'Harmonisasi Peraturan Perpajakan (HPP)', sub: '236 hal • IX BAB • 19 Pasal • mengubah KUP, PPh, PPN, Cukai • konversi Python, belum diperiksa agy', ready: true },
       { id: 'perpu-1-2020', level: 'uu-pp', num: 'Perpu 1/2020', year: 2020, title: 'Kebijakan Keuangan Negara dan Stabilitas Sistem Keuangan untuk Penanganan Pandemi COVID-19', sub: '46 hal • 5 BAB • 29 Pasal • ditetapkan menjadi UU 2/2020', ready: true },
@@ -1291,7 +1295,7 @@
       s = s.replace(/\\([<>])/g, '$1');
       s = escapeHtml(s);
       s = s.replace(/&lt;br\s*\/?&gt;/gi, '<br />');
-      s = s.replace(/\{\{([1-5])\|(.+?)\}\}/g, '<mark class="stb stb$1">$2</mark>');
+      s = s.replace(/\{\{([1-7])\|(.+?)\}\}/g, '<mark class="stb stb$1">$2</mark>');
       s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
       s = s.replace(/\*(.+?)\*/g, '<em>$1</em>');
       s = s.replace(/\u2217\u200b/g, '*');
@@ -1342,10 +1346,10 @@
         }
 
         // Kotak perubahan Satu Naskah:
-        //   :::ubah 1 Diubah oleh UU 4/2023   (angka 1-5 = warna perubahan)
+        //   :::ubah 1 Diubah oleh UU 4/2023   (angka 1-7 = warna perubahan)
         //   :::lama                             (bunyi sebelum diubah, terlipat)
         //   :::                                 (menutup kotak terakhir)
-        const km = trimmed.match(/^:::(ubah\s+([1-5])\s*(.*)|lama\s*(.*))?$/);
+        const km = trimmed.match(/^:::(ubah\s+([1-7])\s*(.*)|lama\s*(.*))?$/);
         if (km) {
           if (!km[1]) {
             html.push(kotakTerbuka.pop() || '');
@@ -1400,7 +1404,7 @@
         const hm = trimmed.match(/^(#{2,4})\s+(.+)$/);
         if (hm) {
           const level = hm[1].length;
-          const text = hm[2].trim().replace(/\{\{[1-5]\|(.+?)\}\}/g, '$1');
+          const text = hm[2].trim().replace(/\{\{[1-7]\|(.+?)\}\}/g, '$1');
           const textHtml = inlineFormat(hm[2].trim());
           headingCounter++;
           const hid = `sec-${headingCounter}`;
@@ -1490,7 +1494,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261220-58`;
+        s.src = `data/${folder}/${id}.js?v=20261220-62`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
