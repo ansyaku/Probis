@@ -688,6 +688,23 @@
       margin-bottom: 4px;
     }
     .outline-list a.lv-h3 { padding-left: 16px; }
+    /* Stabilo Satu Naskah: 1 kuning, 2 cyan, 3 hijau muda, 4 pink, 5 abu-abu */
+    mark.stb { color: inherit; padding: 0 2px; border-radius: 3px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    mark.stb1 { background: #fff176; }
+    mark.stb2 { background: #a5f3fc; }
+    mark.stb3 { background: #bbf7d0; }
+    mark.stb4 { background: #fbcfe8; }
+    mark.stb5 { background: #d1d5db; }
+    .kotak-ubah { position: relative; margin: 18px 0; padding: 30px 16px 6px; border: 1px solid #e5e7eb; border-left: 6px solid; border-radius: 8px; }
+    .kotak-ubah.kotak1 { border-left-color: #f5d000; background: #fffde7; }
+    .kotak-ubah.kotak2 { border-left-color: #06b6d4; background: #ecfeff; }
+    .kotak-ubah.kotak3 { border-left-color: #22c55e; background: #f0fdf4; }
+    .kotak-ubah.kotak4 { border-left-color: #ec4899; background: #fdf2f8; }
+    .kotak-ubah.kotak5 { border-left-color: #6b7280; background: #f3f4f6; }
+    .kotak-label { position: absolute; top: 6px; right: 10px; font: 600 11.5px/1.4 system-ui, sans-serif; color: #374151; background: rgba(255,255,255,.85); border: 1px solid #e5e7eb; padding: 2px 8px; border-radius: 999px; }
+    .kotak-lama { margin: 10px 0 12px; padding: 6px 12px; background: #fff; border: 1px dashed #cbd5e1; border-radius: 6px; color: #4b5563; }
+    .kotak-lama summary { cursor: pointer; font: 600 12.5px system-ui, sans-serif; color: var(--tosca); }
+    .kotak-lama[open] summary { margin-bottom: 6px; }
     .outline-list a:hover { background: var(--blue-soft); color: var(--tosca); }
     .saved-empty { font-size: 12.5px; color: var(--text-muted); text-align: center; padding: 18px 8px; }
 
@@ -1113,6 +1130,7 @@
     // ==================== CATALOG DATA ====================
     // Kategori. Menambah atau mengganti kategori cukup di sini; urutannya dipakai untuk pengurutan.
     const kategori = [
+      { key: 'satu-naskah', label: 'Satu Naskah' },
       { key: 'uu-pp', label: 'UU / PP' },
       { key: 'peta-proses', label: 'Peta Proses Bisnis' },
       { key: 'sop', label: 'SOP' },
@@ -1123,6 +1141,7 @@
     ];
     // Contoh: { id: 'sop-contoh-2026', level: 'sop', num: 'SOP-1/IJ/2026', year: 2026, title: '...', sub: '12 hal • ...', ready: true }
     const catalogRows = [
+      { id: 'satu-uu-9-2016', level: 'satu-naskah', num: 'UU 9/2016 jo. UU 4/2023', year: 2023, title: 'Pencegahan dan Penanganan Krisis Sistem Keuangan (UU PPKSK), versi terbaru', sub: 'Satu naskah • 33 angka perubahan distabilo • kotak per pasal yang berubah', ready: true },
       { id: 'kmk-158-2020', level: 'peta-proses', num: 'KMK 158/KMK.01/2020', year: 2020, title: 'Peta Proses Bisnis Kementerian Keuangan', sub: '11 hal • Kode proses Level 0–2: manajemen (M), utama (I), dan pendukung (P)', ready: true },
       { id: 'kmk-1-km9-2025', level: 'pmk-kmk', num: 'KMK 1/KM.9/2025', year: 2025, title: 'Petunjuk Pelaksanaan Sistem Pengendalian Intern Terintegrasi di Lingkungan Kementerian Keuangan', sub: '89 hal • Penerapan SPI, RCM, pengawasan tiga lini, pelaporan, dan pembinaan UKI', ready: true },
       { id: 'pmk-222-2021', level: 'pmk-kmk', num: 'PMK 222/PMK.01/2021', year: 2021, title: 'Manajemen Risiko Pengelolaan Keuangan Negara', sub: '21 hal • 4 BAB • 18 Pasal', ready: true },
@@ -1131,6 +1150,7 @@
       { id: 'pmk-10-2015', level: 'pmk-kmk', num: 'PMK 10/PMK.09/2015', year: 2015, title: 'Standar Reviu atas Laporan Keuangan Bendahara Umum Negara', sub: '198 hal • 5 Pasal • Standar Reviu, Juknis Reviu, Format 1–18', ready: true },
       { id: 'pmk-255-2015', level: 'pmk-kmk', num: 'PMK 255/PMK.09/2015', year: 2015, title: 'Standar Reviu atas Laporan Keuangan Kementerian Negara/Lembaga', sub: '166 hal • 5 Pasal • Standar Reviu, Juknis Reviu, Format 1–14', ready: true },
       { id: 'pmk-239-2016', level: 'pmk-kmk', num: 'PMK 239/PMK.09/2016', year: 2016, title: 'Evaluasi atas Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah di Lingkungan Kementerian Keuangan', sub: '9 hal • 5 BAB • 12 Pasal', ready: true },
+      { id: 'pmk-64-2025', level: 'pmk-kmk', num: 'PMK 64/2025', year: 2025, title: 'Organisasi dan Tata Kerja Sekretariat Komite Stabilitas Sistem Keuangan', sub: '14 hal • 8 BAB • 44 Pasal • bagan organisasi (Mermaid)', ready: true },
       { id: 'pmk-109-2021', level: 'pmk-kmk', num: 'PMK 109/PMK.09/2021', year: 2021, title: 'Tata Kelola Pengawasan Intern di Lingkungan Kementerian Keuangan', sub: '34 hal • 14 BAB • 53 Pasal', ready: true },
       { id: 'per-6-ij-2020', level: 'perirjen', num: 'PER-6/IJ/2020', year: 2020, title: 'Pedoman Pemantauan Tindak Lanjut Rekomendasi Hasil Pengawasan Inspektorat Jenderal', sub: '17 hal • 6 BAB • 29 Pasal', ready: true },
       { id: 'per-6-ij-2021', level: 'perirjen', num: 'PER-6/IJ/2021', year: 2021, title: 'Pedoman Komunikasi Hasil Pengawasan Intern Inspektorat Jenderal Kementerian Keuangan', sub: '32 hal • 5 BAB • 26 Pasal', ready: true },
@@ -1159,6 +1179,10 @@
       { id: 'kep-93-ij-2026', level: 'perirjen', num: 'KEP-93/IJ/2026', year: 2026, title: 'Pedoman Pemeriksaan dan Pengelolaan Forensik Digital di Lingkungan Inspektorat Jenderal Kementerian Keuangan', sub: '43 hal', ready: true },
       { id: 'pp-60-2008', level: 'uu-pp', num: 'PP 60/2008', year: 2008, title: 'Sistem Pengendalian Intern Pemerintah', sub: '128 hal • 4 BAB • 61 Pasal', ready: true },
       { id: 'uu-30-2014', level: 'uu-pp', num: 'UU 30/2014', year: 2014, title: 'Administrasi Pemerintahan', sub: '99 hal • 14 BAB • 89 Pasal', ready: true },
+      { id: 'uu-9-2016', level: 'uu-pp', num: 'UU 9/2016', year: 2016, title: 'Pencegahan dan Penanganan Krisis Sistem Keuangan', sub: '59 hal • 8 BAB • 55 Pasal • naskah asli (diubah UU 4/2023)', ready: true },
+      { id: 'uu-4-2023', level: 'uu-pp', num: 'UU 4/2023', year: 2023, title: 'Pengembangan dan Penguatan Sektor Keuangan (P2SK)', sub: 'Petikan BAB XXI Pasal 274–276 dan penjelasannya • belum lengkap (819 hal)', ready: true },
+      { id: 'pp-21-2018', level: 'uu-pp', num: 'PP 21/2018', year: 2018, title: 'Tata Cara Penghapusbukuan dan Penghapustagihan Aset yang Tersisa dari Program Restrukturisasi Perbankan', sub: '13 hal • 4 BAB • 10 Pasal', ready: true },
+      { id: 'pp-34-2023', level: 'uu-pp', num: 'PP 34/2023', year: 2023, title: 'Besaran Bagian Premi untuk Pendanaan Program Restrukturisasi Perbankan', sub: '19 hal • 11 BAB • 17 Pasal • lampiran tabel', ready: true },
       { id: 'uu-17-2003', level: 'uu-pp', num: 'UU 17/2003', year: 2003, title: 'Keuangan Negara', sub: '41 hal • 11 BAB • 39 Pasal', ready: true },
       { id: 'uu-1-2004', level: 'uu-pp', num: 'UU 1/2004', year: 2004, title: 'Perbendaharaan Negara', sub: '42 hal • 14 BAB • 74 Pasal', ready: true },
       { id: 'uu-15-2004', level: 'uu-pp', num: 'UU 15/2004', year: 2004, title: 'Pemeriksaan Pengelolaan dan Tanggung Jawab Keuangan Negara', sub: '30 hal • 8 BAB • 29 Pasal', ready: true },
@@ -1256,6 +1280,7 @@
       s = s.replace(/\\([<>])/g, '$1');
       s = escapeHtml(s);
       s = s.replace(/&lt;br\s*\/?&gt;/gi, '<br />');
+      s = s.replace(/\{\{([1-5])\|(.+?)\}\}/g, '<mark class="stb stb$1">$2</mark>');
       s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
       s = s.replace(/\*(.+?)\*/g, '<em>$1</em>');
       s = s.replace(/\u2217\u200b/g, '*');
@@ -1281,6 +1306,7 @@
       const lines = md.split('\n');
       let html = [];
       let outline = [];
+      const kotakTerbuka = [];
       let i = 0;
       let headingCounter = 0;
       const savedMap = getBookmarks(docId);
@@ -1301,6 +1327,25 @@
           }
           i++; // skip closing ```
           html.push(`<div class="mermaid">${escapeHtml(code.join('\n'))}</div>`);
+          continue;
+        }
+
+        // Kotak perubahan Satu Naskah:
+        //   :::ubah 1 Diubah oleh UU 4/2023   (angka 1-5 = warna perubahan)
+        //   :::lama                             (bunyi sebelum diubah, terlipat)
+        //   :::                                 (menutup kotak terakhir)
+        const km = trimmed.match(/^:::(ubah\s+([1-5])\s*(.*)|lama\s*(.*))?$/);
+        if (km) {
+          if (!km[1]) {
+            html.push(kotakTerbuka.pop() || '');
+          } else if (km[2]) {
+            html.push(`<div class="kotak-ubah kotak${km[2]}"><div class="kotak-label">${inlineFormat(km[3] || 'Diubah')}</div>`);
+            kotakTerbuka.push('</div>');
+          } else {
+            html.push(`<details class="kotak-lama"><summary>${inlineFormat(km[4] || 'Lihat bunyi sebelum diubah')}</summary>`);
+            kotakTerbuka.push('</details>');
+          }
+          i++;
           continue;
         }
 
@@ -1344,7 +1389,8 @@
         const hm = trimmed.match(/^(#{2,4})\s+(.+)$/);
         if (hm) {
           const level = hm[1].length;
-          const text = hm[2].trim();
+          const text = hm[2].trim().replace(/\{\{[1-5]\|(.+?)\}\}/g, '$1');
+          const textHtml = inlineFormat(hm[2].trim());
           headingCounter++;
           const hid = `sec-${headingCounter}`;
           if (level === 2 || level === 3) {
@@ -1353,9 +1399,9 @@
           if (level === 3) {
             const isStarred = !!savedMap[hid];
             const safeLabel = text.replace(/'/g, "\\'").replace(/"/g, '&quot;');
-            html.push(`<h3 id="${hid}"><span>${inlineFormat(text)}</span><button class="btn-star ${isStarred ? 'starred' : ''}" onclick="toggleBookmark(this, '${hid}', '${safeLabel}')" title="Bookmark">${isStarred ? '★' : '☆'}</button></h3>`);
+            html.push(`<h3 id="${hid}"><span>${textHtml}</span><button class="btn-star ${isStarred ? 'starred' : ''}" onclick="toggleBookmark(this, '${hid}', '${safeLabel}')" title="Bookmark">${isStarred ? '★' : '☆'}</button></h3>`);
           } else {
-            html.push(`<h${level} id="${hid}">${inlineFormat(text)}</h${level}>`);
+            html.push(`<h${level} id="${hid}">${textHtml}</h${level}>`);
           }
           i++;
           continue;
@@ -1423,6 +1469,7 @@
         i++;
       }
 
+      while (kotakTerbuka.length) html.push(kotakTerbuka.pop());
       return { html: html.join('\n'), outline };
     }
 
@@ -1432,7 +1479,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261220-13`;
+        s.src = `data/${folder}/${id}.js?v=20261220-21`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -1592,7 +1639,7 @@
     updateCategoryCounts();
     renderCatalogTable();
   </script>
-  <script src="data/peta-peraturan.js?p=20261215-10"></script>
+  <script src="data/peta-peraturan.js?p=20261220-1"></script>
   <script src="assets/peta.js?p=20261220-1"></script>
   <script src="assets/tombol-home.js"></script>
 </body>

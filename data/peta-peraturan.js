@@ -12,6 +12,7 @@ window.PETA_PERATURAN = {
   100,
   102,
   3,
+  124,
   4,
   5,
   109
@@ -1009,6 +1010,38 @@ window.PETA_PERATURAN = {
    "nomor": "KMK Nomor 370/KM.1/2021",
    "judul": "Pedoman Pembangunan ZI menuju WBK WBBM di Lingkungan Kementerian Keuangan",
    "ubah": ""
+  },
+  {
+   "id": 124,
+   "urut": 2800,
+   "jenis": "UU",
+   "nomor": "UU No 9 Tahun 2016",
+   "judul": "Pencegahan dan Penanganan Krisis Sistem Keuangan",
+   "ubah": "UU No 4 Tahun 2023"
+  },
+  {
+   "id": 125,
+   "urut": 2801,
+   "jenis": "PP",
+   "nomor": "PP No 21 Tahun 2018",
+   "judul": "Tata Cara Penghapusbukuan dan Penghapustagihan Aset yang Tersisa dari Program Restrukturisasi Perbankan",
+   "ubah": ""
+  },
+  {
+   "id": 126,
+   "urut": 2802,
+   "jenis": "PP",
+   "nomor": "PP No 34 Tahun 2023",
+   "judul": "Besaran Bagian Premi untuk Pendanaan Program Restrukturisasi Perbankan",
+   "ubah": ""
+  },
+  {
+   "id": 127,
+   "urut": 2803,
+   "jenis": "PMK",
+   "nomor": "PMK 64/2025",
+   "judul": "Organisasi dan Tata Kerja Sekretariat Komite Stabilitas Sistem Keuangan",
+   "ubah": ""
   }
  ],
  "edges": [
@@ -1963,6 +1996,24 @@ window.PETA_PERATURAN = {
   {
    "s": 45,
    "t": 106,
+   "pasal": "",
+   "utama": true
+  },
+  {
+   "s": 124,
+   "t": 125,
+   "pasal": "",
+   "utama": true
+  },
+  {
+   "s": 124,
+   "t": 126,
+   "pasal": "",
+   "utama": true
+  },
+  {
+   "s": 124,
+   "t": 127,
    "pasal": "",
    "utama": true
   }
