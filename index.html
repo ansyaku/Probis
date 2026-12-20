@@ -1149,6 +1149,7 @@
     ];
     // Contoh: { id: 'sop-contoh-2026', level: 'sop', num: 'SOP-1/IJ/2026', year: 2026, title: '...', sub: '12 hal • ...', ready: true }
     const catalogRows = [
+      { id: 'satu-uu-6-1983', level: 'satu-naskah', num: 'UU 6/1983 jo. UU 7/2021', year: 2021, title: 'Ketentuan Umum dan Tata Cara Perpajakan (UU KUP), versi terbaru', sub: 'Satu naskah • perubahan 1–4 dan HPP distabilo, 6 warna • Cipta Kerja belum dimasukkan', ready: true },
       { id: 'satu-uu-9-2016', level: 'satu-naskah', num: 'UU 9/2016 jo. UU 4/2023', year: 2023, title: 'Pencegahan dan Penanganan Krisis Sistem Keuangan (UU PPKSK), versi terbaru', sub: 'Satu naskah • 43 angka perubahan (UU 4/2023 Pasal 6 dan 276) distabilo • kotak per pasal yang berubah', ready: true },
       { id: 'kmk-158-2020', level: 'peta-proses', num: 'KMK 158/KMK.01/2020', year: 2020, title: 'Peta Proses Bisnis Kementerian Keuangan', sub: '11 hal • Kode proses Level 0–2: manajemen (M), utama (I), dan pendukung (P)', ready: true },
       { id: 'kmk-1-km9-2025', level: 'pmk-kmk', num: 'KMK 1/KM.9/2025', year: 2025, title: 'Petunjuk Pelaksanaan Sistem Pengendalian Intern Terintegrasi di Lingkungan Kementerian Keuangan', sub: '89 hal • Penerapan SPI, RCM, pengawasan tiga lini, pelaporan, dan pembinaan UKI', ready: true },
@@ -1494,7 +1495,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261220-62`;
+        s.src = `data/${folder}/${id}.js?v=20261220-64`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
