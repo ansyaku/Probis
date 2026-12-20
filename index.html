@@ -1189,8 +1189,8 @@
       { id: 'pp-60-2008', level: 'uu-pp', num: 'PP 60/2008', year: 2008, title: 'Sistem Pengendalian Intern Pemerintah', sub: '128 hal • 4 BAB • 61 Pasal', ready: true },
       { id: 'uu-30-2014', level: 'uu-pp', num: 'UU 30/2014', year: 2014, title: 'Administrasi Pemerintahan', sub: '99 hal • 14 BAB • 89 Pasal', ready: true },
       { id: 'uu-9-2016', level: 'uu-pp', num: 'UU 9/2016', year: 2016, title: 'Pencegahan dan Penanganan Krisis Sistem Keuangan', sub: '59 hal • 8 BAB • 55 Pasal • naskah asli (diubah UU 4/2023)', ready: true },
-      { id: 'uu-19-2003', level: 'uu-pp', num: 'UU 19/2003', year: 2003, title: 'Badan Usaha Milik Negara (BUMN)', sub: '48 hal • XI BAB • 95 Pasal • telah diubah, terakhir UU 16/2025 • konversi Python, belum diperiksa agy', ready: true },
-      { id: 'uu-1-2022', level: 'uu-pp', num: 'UU 1/2022', year: 2022, title: 'Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah (HKPD)', sub: '143 hal • XII BAB • 193 Pasal • konversi Python, belum diperiksa agy', ready: true },
+      { id: 'uu-19-2003', level: 'uu-pp', num: 'UU 19/2003', year: 2003, title: 'Badan Usaha Milik Negara (BUMN)', sub: '48 hal • XI BAB • 95 Pasal • telah diubah, terakhir UU 16/2025 • konversi Python, diperiksa agy', ready: true },
+      { id: 'uu-1-2022', level: 'uu-pp', num: 'UU 1/2022', year: 2022, title: 'Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah (HKPD)', sub: '143 hal • XII BAB • 193 Pasal • konversi Python, diperiksa agy', ready: true },
       { id: 'uu-6-1983', level: 'uu-pp', num: 'UU 6/1983', year: 1983, title: 'Ketentuan Umum dan Tata Cara Perpajakan (KUP)', sub: '51 hal • XI BAB • 50 Pasal • telah diubah 4 kali, lalu oleh HPP • konversi Python, diperiksa agy', ready: true },
       { id: 'uu-9-1994', level: 'uu-pp', num: 'UU 9/1994', year: 1994, title: 'Perubahan atas UU KUP', sub: '75 hal • Perubahan kesatu UU KUP • konversi Python, diperiksa agy', ready: true },
       { id: 'uu-16-2000', level: 'uu-pp', num: 'UU 16/2000', year: 2000, title: 'Perubahan Kedua atas UU KUP', sub: '79 hal • Perubahan kedua UU KUP • konversi Python, diperiksa agy', ready: true },
@@ -1497,7 +1497,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261220-66`;
+        s.src = `data/${folder}/${id}.js?v=20261220-68`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
