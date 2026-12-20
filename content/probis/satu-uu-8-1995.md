@@ -5,7 +5,7 @@ nomor: "UU 8/1995 jo. UU 4/2023"
 tahun: 2023
 judul: "Pasar Modal (Satu Naskah)"
 status: "Konsolidasi tidak resmi"
-catatan: "UU 8/1995 sebagaimana diubah UU 4/2023 (P2SK) Pasal 22. Penjelasan P2SK atas Pasal 22 belum ada di naskah P2SK kita"
+catatan: "UU 8/1995 sebagaimana diubah UU 4/2023 (P2SK) Pasal 22"
 sumber_pdf: "UU Nomor 8 Tahun 1995 - Pasar Modal.pdf; UU Nomor 4 Tahun 2023 - Pengembangan dan Penguatan Sektor Keuangan.pdf"
 halaman: 950
 ---
@@ -15,7 +15,7 @@ halaman: 950
 >
 > {{1|Perubahan 1}}: UU 4/2023 tentang Pengembangan dan Penguatan Sektor Keuangan (P2SK), Pasal 22
 >
-> UU Cipta Kerja tidak mengubah UU ini (P2SK menyebut UU 8/1995 belum pernah diubah). Penjelasan P2SK atas Pasal 22 belum ada di naskah P2SK kita, jadi penjelasan pasal yang diubah masih bunyi lama.
+> UU Cipta Kerja tidak mengubah UU ini (P2SK menyebut UU 8/1995 belum pernah diubah).
 >
 > Pasal yang berubah diberi kotak; di dalam kotak, kata yang dimasukkan P2SK distabilo. Bunyi sebelum perubahan dapat dibuka lewat "Lihat bunyi sebelum diubah". Pasal tanpa kotak tidak pernah diubah sejak 1995.
 
@@ -2563,7 +2563,13 @@ LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1995 NOMOR 64
 
 ## II. PASAL DEMI PASAL
 
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 1)
+
 ### Pasal 1
+
+CukuP jelas.
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Angka 1
 
@@ -3105,6 +3111,10 @@ Angka 30
 
 **Cukup jelas**
 
+:::
+
+:::
+
 ### Pasal 2
 
 **Kebijaksanaan umum adalah kebijaksanaan di bidang Pasar Modal yang secara**
@@ -3145,7 +3155,13 @@ Ayat (2)
 
 **Cukup jelas**
 
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 2)
+
 ### Pasal 5
+
+Huruf a
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Huruf a
 
@@ -3689,6 +3705,122 @@ Huruf q
 
 **kepada Bapepam sebagaimana ditetapkan dalam Pasal 14 ayat (4).**
 
+:::
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 3)
+
+### {{1|Pasal 5A}}
+
+{{1|Ayat (1)}}
+
+{{1|Tata kelola yang baik di antaranya mencakup:}}
+
+a. {{1|pelaksanaan kerangka tata kelola yang efektif;}}
+
+b. {{1|persamaan hak dan perlakuan pengendali dan pemegang saham perusahaan, nasabah kelembagaan, dan lembaga intermediasi lainnya;}}
+
+c. {{1|peran pemegang saham dalam tata kelola perusahaan;}}
+
+d. {{1|keterbukaan dan transparansi; dan}}
+
+e. {{1|pertanggungiawaban direksi dan dewan komisaris.}}
+
+{{1|Ayat (2)}}
+
+{{1|Otoritas Jasa Keuangan dapat menggunakan peraturan perundang-undangan yang bukan merupakan peraturan perundang-undangan di bidang Pasar Modal misalnya undang-undang mengenai perseroan terbatas, undang-undang mengenai pelindungan konsumen, Kitab Undang-Undang Hukum Perdata, dan/atau peraturan perundang-undangan lainnya yang bersifat umum dalam memastikan kepatuhan tata kelola pelaku di bidang Pasar Modal sebagai acuan dalam melakukan tindakan pengawasan dan penegakan hukum.}}
+
+{{1|Yang dimaksud dengan "penegakan hukum" adalah pengenaan sanksi administratif oleh Otoritas Jasa Keuangan sesuai dengan ketentuan peraturan perundang-undangan.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 3)
+
+### {{1|Pasal 5B}}
+
+{{1|Kegiatan yang dilakukan oleh:}}
+
+a. {{1|anggota direksi;}}
+
+b. {{1|anggota dewan komisaris;}}
+
+c. {{1|pemegang saham utama;}}
+
+d. {{1|pemegang saham pengendali;}}
+
+e. {{1|karyawan; dan}}
+
+f. {{1|Pihak lain yang bekerja untuk Pihak yang memperoleh izin, persetujuan, pernyataan efektifnya Pernyataan Pendaftaran, dan surat tanda terdaftar dari Otoritas Jasa Keuangan, mertrpakan kegiatan yang untuk dan atas nama Pihak.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 3)
+
+### {{1|Pasal 5C}}
+
+{{1|Huruf a}}
+
+{{1|Cukup jelas.}}
+
+{{1|Huruf b}}
+
+{{1|Yang dimaksud dengan "pemegang saham" adalah pemegang saham secara langsung dan pemegang saham tidak langsung.}}
+
+{{1|Huruf c}}
+
+{{1|Cukup jelas.}}
+
+{{1|Huruf d}}
+
+{{1|Kesalahan atau kelalaian anggota direksi dan/atau anggota dewan komisaris termasuk jika anggota direksi dan/atau anggota dewan komisaris tersebut tidak mengambil tindakan untuk mencegah timbul atau berlanjutnya kerugian tersebut.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 3)
+
+### {{1|Pasal 5D}}
+
+{{1|Ayat (1)}}
+
+{{1|Penyelenggara Pasar di luar Bursa Efek di antaranya mencakup Pihak yang menyelenggarakan dan menyediakan sistem untuk mempertemukan Transaksi Efek antar pengguna jasa secara terus-menerus di luar Bursa Efek.}}
+
+{{1|Penyelenggarazu-r dan penyediaan sistem tersebut dapat dilakukan secara elektronik.}}
+
+{{1|Ayat (2)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (3)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (4)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (5)}}
+
+{{1|Secara kelembagaan, Penyelenggara Pasar yang pada awalnya menjalankan kegiatan di Pasar Modal dimaksud mendapat izin dari Otoritas Jasa Keuangan tanpa menghilangkan kewajiban pemenuhan persyaratan dari otoritas terkait yang melaksanakan pengawasan kegiatan di luar Pasar Modal.}}
+
+{{1|Ayat (6)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (7)}}
+
+{{1|Materi muatan Peraturan Otoritas Jasa Keuangan di antaranya mencakup pengatur€rn mengenai persyaratan yang terkait dengan:}}
+
+a. {{1|izin usaha;}}
+
+b. {{1|ketentuan yang wajib diatur dalam anggaran dasar;}}
+
+c. {{1|kepengurusan; dan}}
+
+d. {{1|permodalan.}}
+
+:::
+
 ### Pasal 6
 
 Ayat (1)
@@ -3767,6 +3899,20 @@ Apabila berdasarkan hasil penelitian Bapepam rencana anggaran tahunan dan penggu
 
 Oleh karena tujuan Bursa Efek adalah untuk menyediakan sistem dan atau sarana perdagangan Efek dan yang dapat melakukan perdagangan Efek di Bursa Efek hanya Perusahaan Efek yang melakukan kegiatan sebagai Perantara Pedagang Efek, pemegang saham Bursa Efek dibatasi hanya pada Perusahaan Efek yang telah memperoleh izin usaha dari Bapepam sebagai Perantara Pedagang Efek.
 
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 4)
+
+### {{1|Pasal 8A}}
+
+{{1|Ayat (1)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (2)}}
+
+{{1|Yang dimaksud dengan "DPR" adalah alat kelengkapan DPR yang bersifat tetap, yaitu komisi yang tugas dan kewenangannya di bidang keuangan, perbankan, dan perenc€rnaan pemba.ngunan.}}
+
+:::
+
 ### Pasal 9
 
 Ayat (1)
@@ -3813,7 +3959,27 @@ Ayat (3)
 
 Ketentuan ini dimaksudkan agar Bursa Efek mengadministrasikan semua laporan satuan pemeriksa secara baik sehingga selalu tersedia apabila sewaktu-waktu diperlukan oleh Bapepam.
 
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 5)
+
 ### Pasal 13
+
+Ayat (1)
+
+{{1|Cukup jelas.}}
+
+Ayat (2)
+
+{{1|Materi muatan Peraturan Otoritas Jasa Keuangan di antaranya mencakup pen gaturan mengenai persyaratan}} dan tata cara perizinan {{1|yang terkait dengan:}}
+
+a. izin usaha;
+
+b. ketentuan {{1|yangwajib}} diatur dalam anggaran dasar;
+
+c. kepengurusan; dan
+
+d. permodalan.
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -3835,7 +4001,31 @@ c. kepengurusan; dan
 
 d. permodalan.
 
+:::
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 6)
+
 ### Pasal 14
+
+Ayat (1)
+
+Kegiatan kliring pada dasarnya merupakan suatu proses yang digunakan untuk menetapkan hak dan kewajiban para {{1|Pihak}} atas Transaksi {{1|Efek}} yang mereka lakukan sehingga mereka mengetahui hak dan kewajiban masing-masing.
+
+Ayat (2)
+
+Cukup jelas.
+
+Ayat (3)
+
+{{1|Cukup jelas.}}
+
+Ayat (4)
+
+{{1|Cukup jelas.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -3864,6 +4054,10 @@ d. mengembangkan sistem keamanan penyimpanan Efek .
 Rencana anggaran tahunan dan penggunaan laba Lembaga Kliring dan Penjaminan serta Lembaga Penyimpanan dan Penyelesaian diputuskan oleh Rapat Umum Pemegang Saham dan diajukan kepada Bapepam.
 
 Apabila berdasarkan hasil penelitian Bapepam, rencana anggaran tahunan dan penggunaan laba Lembaga Kliring dan Penjaminan serta Lembaga Penyimpanan dan Penyelesaian tidak sesuai dengan hal-hal tersebut di atas, Bapepam dapat menolak rencana anggaran tahunan dan penggunaan laba tersebut. Dalam hal Bapepam menolak rencana anggaran tahunan dan penggunaan laba dimaksud, maka direksi Lembaga Kliring dan Penjaminan serta Lembaga Penyimpanan dan Penyelesaian wajib melakukan penyesuaian dan meminta persetujuan komisaris Lembaga Kliring dan Penjaminan serta Lembaga Penyimpanan dan Penyelesaian sebelum diajukan kembali kepada Bapepam untuk memperoleh persetujuan. Rencana anggaran tahunan dan penggunaan laba dimaksud dapat dilaksanakan setelah memperoleh persetujuan Bapepam.
+
+:::
+
+:::
 
 ### Pasal 15
 
@@ -4039,7 +4233,31 @@ Yang dimaksud dengan "hari bursa dalam Pasal ini adalah hari dimana Bursa Efek m
 
 Yang dimaksud dengan nilai aktiva bersih dalam Pasal ini adalah nilai pasar yang wajar dari suatu Efek dan kekayaan lain dari Reksa Dana dikurangi seluruh kewajibannya.
 
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 7)
+
 ### Pasal 24
+
+Ayat (1)
+
+{{1|Pada dasarnya,}} Reksa Dana {{1|dapat menerima dan/atau memberikan pinjaman. Namun, dalam kondisi tertentu, Otoritas Jasa Keuangan dapat dimungkinkan untuk memberlakukan larangan bagi Reksa Dana menerima dan/}} atau {{1|memberikan pinjaman.}}
+
+Ayat (2)
+
+{{1|Cukup jelas.}}
+
+Ayat (3)
+
+{{1|Hal}} yang berkaitan dengan pembatasan investasi, {{1|di antaranya}} mengenai:
+
+1. jumlah investasi dalam {{1|1 (satuljenis}} Efek;
+
+2. batasan dalam investasi pada Efek di luar negeri;
+
+dan
+
+3. {{1|jenis}} instrumen yang dilarang dibeli oleh Reksa Dana.
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -4056,6 +4274,10 @@ a. jumlah investasi dalam satu jenis Efek;
 b. batasan dalam investasi pada Efek di luar negeri; dan
 
 c. jenis-jenis instrumen yang dilarang dibeli oleh Reksa Dana.
+
+:::
+
+:::
 
 ### Pasal 25
 
@@ -4145,7 +4367,95 @@ Ayat (1) dan Ayat (2) Pada dasarnya semua keuntungan yang diperoleh Reksa Dana a
 
 Reksa Dana tidak mempunyai pinjaman dari Pihak ketiga. Oleh karena itu, tidak diperlukan dana cadangan untuk melindungi dana Pihak ketiga. Akan tetapi, untuk mempertahankan dan meningkatkan nilai investasinya, Reksa Dana dapat membentuk dana cadangan.
 
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 9)
+
+### {{1|Pasal 29A}}
+
+{{1|Cukup jelas.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 9)
+
+### {{1|Pasal 29B}}
+
+{{1|Ayat (1)}}
+
+{{1|Pembelian kembali Unit Penyertaan produk investasi kolektif selain Reksa Dana atau tanda bukti investasi lain dilakukan oleh Manajer Investasi dan dibebankan kepada rekening produk investasi kolektif selain Reksa Dana. Dana yang dipergunakan untuk membeli kembali Unit Penyertaan yang dilakukan oleh Manajer [nvestasi berasal dari kekayaan produk investasi kolektif selain Reksa Dana.}}
+
+{{1|Ayat (2)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (3)}}
+
+{{1|Huruf a}}
+
+{{1|Yang dimaksud dengan "sebagian besaf adalah sejumlah nilai tertentu yang dapat mempengaruhi secara material perhitungan nilai portofolio dan nilai aset bersih per Unit Penyertaan produk investasi kolektif selain Reksa Dana. Perhitungan nilai portofolio dan aset bersih per Unit Penyertaan berdasarkan harga Efek di Bursa Efek yang portofolio produk investasi kolektif selain Reksa Dana diperdagangkan. Apabila Bursa Efek tersebut ditutup, tidak ada harga bagi Efek yang menjadi dasar perhitungan nilai portofolio dan nilai aset bersih per Unit Penyertaan dari produk investasi kolektif selain Reksa Dana.}}
+
+{{1|Huruf b}}
+
+{{1|Apabila suatu Efek yang menjadi bagian portofolio produk investasi kolektif selain Reksa Dana dihentikan perdagangannya di Bursa Efek, tidak ada harga bagi Efek tersebut.}}
+
+{{1|Huruf c}}
+
+{{1|Yang dimaksud dengan "keadaan darurat" adalah suatu keadaan memaksa di luar kemampuan Pihak sebagai akibat, di antaranya adanya perang, peristiwa alam seperti gempa bumi atau banjir, pemogokan, sabotase, atau huru-hara, terjadinya penjualan kembali (redemption/ saham atau Unit Penyertaan produk investasi kolektif selain Reksa Dana sedemikian besar dan material sifatnya yang terjadi secara mendadak (crash), dihentikannya perdagangan Efek atas sebagian besar Portofolio Efek produk investasi kolektif selain Reksa Dana di Bursa Efek, atau ditutupnya Bursa Efek dimana sebagian besar Portofolio Efek produk investasi kolektif selain Reksa Dana diperdagangkan.}}
+
+{{1|Huruf d}}
+
+{{1|Cukup jelas.}}
+
+{{1|Huruf e}}
+
+{{1|Ketentuan ini dimaksudkan untuk mengantisipasi perkembangan Pasar Modal yang memungkinkan adanya situasi di luar huruf a, huruf b, dan huruf c yang Lazimnya diatur berdasarkan kontrak para Pihak berdasarkan prinsip kebebasan berkontrak sebagaimana diatur dalam Kitab Undang-Undang Hukum Perdata. Oleh karena itu, apabila ada hal lain di luar huruf a, huruf b, dan huruf c tersebut, perlu persetujuan terlebih dahulu dari Otoritas Jasa Keuangan sebelum kontrak berlaku dan mengikat para Pihak.}}
+
+{{1|Persetujuan Otoritas Jasa Keuangan dapat merupakan bagian dari pernyataan efektif Pernyataan Pendaftaran produk investasi kolektif selain Reksa Dana, surat pencatatan produk investasi kolektif selain Reksa Dana, atau persetujuan Otoritas Jasa Keuangan terhadap perubahan Kontrak lnvestasi Kolektif.}}
+
+{{1|Ayat (4)}}
+
+{{1|Kondisi tertentu di antaranya mencakup portofolio investasi dari Kontrak lnvestasi Kolektif dimaksud tidak dapat dijual atau ketika dijual realisasi harga penjualan sangat berbeda dengan nilai aktiva bersihnya.}}
+
+{{1|Ayat (5)}}
+
+{{1|Cukup jelas.}}
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 11)
+
 ### Pasal 30
+
+Ayat (1)
+
+Untuk melaksanakan kegiatan sebagai Perusahaan Efek diperlukan berbagai persyaratan di antaranya keahlian dan permodalan yang cukup.
+
+Ayat (2)
+
+{{1|Untuk mencegah tedadinya benturan kepentingan dalam Perusahaan Efek yang melakukan kegiatan Manajer Investasi dengan kegiatan}} Penjamin Emisi Efek {{1|dan/atau}} Perantara Pedagang Efek {{1|maka}} Perusahaan Efek yang bertindak sebagai {{1|Manajer Investasi}} tidak dapat melakukan kegiatan sebagai Penjamin Emisi Efek {{1|dan/atau Perantara Pedagang Efek.}}
+
+{{1|Kegiatan lain termasuk memfasilitasi perdagangan instrumen di Pasar Uang atau penawaran Efek yang telah tercatat pada Bursa Efek di luar negeri (offshore product).}}
+
+Ayat (3)
+
+{{1|Cukup jelas.}}
+
+Ayat {{1|(4)}}
+
+{{1|Oleh}} karena kegiatan {{1|tersebut}} dapat dilakukan oleh Pihak yang telah mendapatkan izin usaha dari {{1|Otoritas Jasa Keuangan,}} dan juga karena ada kemungkinan Efek baru yang diperdagangkan dalam kegiatan tersebut belum ada {{1|lembaga}} yang mengatur dan mengawasinya, {{1|Otoritas Jasa Keuangan}} dapat melaksanakan kewenangannya berdasarkan Undang-Undang ini dan {{1|/}} atau peraturan pelaksanaannya.
+
+Ayat {{1|(5)}}
+
+Yang dimaksud dengan {{1|"perubahan kegiatan usaha" adalah perubahan kegiatan usaha yang berdasarkan ketentuan peraturan perundang-undangan tidak dapat dilakukan oleh Perusahaan Efek.}}
+
+{{1|Ayat (6)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (7)}}
+
+{{1|Pengaturan tentang persyaratan}} dan tata cara perizinan, {{1|persetujuan, pendaftaran, atau pembubaran termasuk pengaturan tentang Perusahaan Efek yang didirikan berdasarkan kekhususan karakteristik suatu daerah.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -4170,6 +4480,10 @@ Yang dimaksud dengan "persyaratan dan tata cara perizinan dalam ayat ini adalah 
 a. persyaratan kepengurusan, permodalan dan tenaga ahli; dan
 
 b. tata cara pengajuan permohonan izin.
+
+:::
+
+:::
 
 ### Pasal 31
 
@@ -4314,6 +4628,92 @@ Ketentuan ini dimaksudkan untuk melindungi kepentingan Reksa Dana dari pengenaan
 Mengingat keputusan investasi harus dilakukan semata-mata untuk kepentingan pemegang saham Reksa Dana berbentuk Perseroan atau pemegang Unit Penyertaan kontrak investasi kolektif, Manajer Investasi dilarang menerima imbalan dalam bentuk apapun yang dapat mempengaruhi keputusannya dalam melakukan pembelian atau penjualan Efek untuk Reksa Dana tersebut.
 
 Komisi yang diperoleh Perusahaan Efek dalam rangka pemberian jasa sebagai Perantara Pedagang Efek dengan tidak melanggar ketentuan sebagaimana dimaksud dalam Pasal 41 dan imbalan lain yang berkaitan dengan pengelolaan dana investasi sebagaimana dituangkan dalam kontrak pengelolaan investasi bukan merupakan imbalan yang dilarang berdasarkan ketentuan ini.
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 12)
+
+### {{1|Pasal 42A}}
+
+{{1|Contoh hubungan Afiliasi mencakup:}}
+
+a. {{1|hubungan Afiliasi yang timbul karena perkawinan sampai dengan derajat kedua, baik secara horizontal maupun vertikal, yaitu hubungan seseorang dengan:}}
+
+1. {{1|suami atau istri;}}
+
+2. {{1|orang tua dari suami atau istri dan suami atau istri dari anak (derajat I vertikal);}}
+
+3. {{1|kakek dan nenek dari suami atau istri dan suami atau istri dari cucu (derajat II vertikal);}}
+
+4. {{1|saudara dari suami atau istri beserta suami atau istrinya dari saudara yang bersangkutan (derajat tI horizontal); dan}}
+
+5. {{1|suami atau istri dari saudara orangyang bersangkutan (derajat II horizontal).}}
+
+b. {{1|hubungan Afrliasi yang timbul karena keturunan sampai dengan derajat kedua, baik secara horizontal maupun vertikal, yaitu hubungan seseorang dengan:}}
+
+1. {{1|orang tua dan anak (derajat I vertikal);}}
+
+2. {{1|kakek dan nenek serta cucu (derajat II vertikal); dan}}
+
+3. {{1|saudara dari orang yang bersangkutan (derajat II horizontal).}}
+
+c. {{1|hubungan Afiliasi yang timbul antara Pihak dengan pegawai, direktur, atau komisaris dari Pihak tersebut.}}
+
+{{1|Pegawai merupakan seseorang yang bekerja pada Pihak lain, di mana Pihak lain tersebut mempunyai kewenangan untuk mengendalikan dan mengarahkan orang dimaksud untuk melakukan pekerjaan dengan memperoleh upah atau gaji secara berkala.}}
+
+d. {{1|hubungan Afiliasi yang timbul antara 2 (dua) perusahaan dimana terdapat satu atau lebih anggota direksi atau dewan komisaris yang sama.}}
+
+{{1|Sebagai contoh, hubungan antara 2 (dua) pemsahaan di mana terdapat 1 (satu) atau lebih anggota direksi atau dewan komisaris yang sama adalah sebagai berikut:}}
+
+{{1|T\ran A menduduki jabatan rangkap sebagai Direktur PT X dan PT Y, Komisaris PT X dan PT Y, atau Direktur PT X dan Komisaris PT Y.}}
+
+e. {{1|hubungan Afiliasi yang timbul antara perusahaan dan Pihak, baik langsung maupun tidak langsung, dengan cara apa putr, mengendalikan atau dikendalikan oleh perusahaan atau Pihak tersebut dalam menentukan pengelolaan dan/atau kebijakan perusahaan atau Pihak dimaksud.}}
+
+{{1|Pengendalian merupakan kemampuan untuk menentukan, baik langsung maupun tidak langsung, dengan cara apa pun pengelolaan dan atau kebijaksanaan perusahaan.}}
+
+{{1|Sebagai contoh hubungan perusahaan dengan Pihak yang langsung mengendalikan perusahaan tersebut adalah sebagai berikut:}}
+
+{{1|Tfian A mengendalikan PT X.}}
+
+{{1|Sebagai contoh, hubungan perusahaan dengan Pihak yang tidak langsung mengendalikan perusahaan tersebut adalah sebagai berikut:}}
+
+{{1|T\ran A mengendalikan PT X dan PT X mengendalikan PT Y. Dengan demikian, TUan A mengendalikan secara tidak langsung PT Y.}}
+
+{{1|Sebagai contoh, hubungan antara perusahaan dan Pihak yang dikendalikan secara langsung oleh perusahaan tersebut adalah sebagai berikut:}}
+
+{{1|PT Y dikendalikan oleh PT X.}}
+
+{{1|Sebagai contoh, hubungan antara perusahaan dan Pihak yang dikendalikan secara tidak langsung oleh perusahaan tersebut adalah sebagai berikut:}}
+
+{{1|W Z dikendalikan oleh PT Y dan PT Y dikendalikan oleh}}
+
+{{1|PT X.}}
+
+{{1|Dengan demikian, ff Z dikendalikan secara tidak langsung oleh PT X.}}
+
+f. {{1|hubungan Afiliasi yang timbul antara 2 (dua) atau lebih perusahaan yang dikendalikan, baik langsung maupun tidak langsung, dengan cara apa pur, dalam menentukan pengelolaan dan/atau kebijakan perusahaan oleh Pihak yang sama.}}
+
+{{1|Sebagai contoh, hubungan antara 2 (dua) perusahaan yang dikendalikan secara langsung oleh Pihak yang sama adalah sebagai berikut:}}
+
+{{1|PT X dan PT Y dikendalikan oleh T\ran A.}}
+
+{{1|Sebagai contoh, hubungan antara 2 (dua) pemsahaan yang dikendalikan secara tidak langsung oleh Pihak yang sama adalah sebagai berikut:}}
+
+{{1|PT A dikendalikan oleh PT B dan PT C dikendalikan oleh PT D, selanjutnya PT B dan PT D dikendalikan oleh T\ran A. Dengan demikian, PT A dan PT C dikendalikan secara tidak langsung oleh T[ran A.}}
+
+{{1|t'o hubungan Afiliasi yang timbul antara penrsahaan dan pemegang saham utama. Pemegang saham utama merupakan Pihak yang baik secara langsung maupun tidak langsung, memiliki paling sedikit 2Oo/o (dua puluh persen) hak suara dari seluruh saham yang mempunyai hak suara yang dikeluarkan oleh suatu Perseroan atau jumlah yang lebih kecil dari itu sebagaimana ditetapkan oleh Otoritas Jasa Keuangan.}}
+
+{{1|Sebagai contoh, hubungan antara perusahaan dan pemegang saham utama adalah sebagai berikut:}}
+
+{{1|T\ran A memilikr 20% (dua puluh persen) hak suara dari seluruh saham yang mempunyai hak suara yang dikeluarkan oleh PT X.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 12)
+
+### {{1|Pasal 42B}}
+
+{{1|Cukup jelas.}}
+
+:::
 
 ### Pasal 43
 
@@ -4475,7 +4875,39 @@ Ketentuan dalam Pasal ini memberikan hak kepada pemegang Efek bersifat utang unt
 
 Larangan sebagaimana dimaksud dalam Pasal ini dimaksudkan untuk menghindarkan terjadinya benturan kepentingan Wali Amanat selaku wakil pemegang Efek bersifat utang dengan kepentingan Wali Amanat selaku penanggung yang justru wajib memenuhi kewajiban Emiten terhadap pemegang Efek bersifat utang dalam hal terjadi wanprestasi oleh Emiten.
 
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 15)
+
 ### Pasal 55
+
+Ayat (1)
+
+Yang dimaksud dengan "penyelesaian pembukuan" (book entry {{1|settlementl}} adalah pemenuhan hak dan kewajiban yang timbul sebagai akibat adanya Transaksi {{1|Efek}} yang dilaksanakan dengan cara {{1|mengur€rngi}} Efek {{1|dan/atau dana}} dari rekening Efek yang satu dan menambahkan Efek {{1|dan/atau dana}} dimaksud pada rekening Efek yang lain pada Kustodian, yang dalam hal ini dapat dilakukan secara elektronik.
+
+Ayat (2)
+
+{{1|Dalam Peraturan Otoritas Jasa Keuangan dapat ditetapkan jenis}} Transaksi {{1|Efek yang}} wajib {{1|dijamin}} oleh {{1|Irmbaga Kliring dan Penjaminart dan Transaksi Efek}} yang {{1|dapat dijamin}} oleh Lembaga Kliring dan Penjaminan.
+
+Ayat (3)
+
+{{1|Cukup jelas.}}
+
+Ayat (4)
+
+Cukup jelas.
+
+Ayat (5)
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (6)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (7)}}
+
+{{1|Cukup jelas.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -4510,6 +4942,18 @@ Ayat (4)
 Cukup jelas
 
 Ayat (5)
+
+:::
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 16)
+
+### {{1|Pasal 55A}}
+
+{{1|Cukup jelas.}}
+
+:::
 
 ### Pasal 56
 
@@ -4587,9 +5031,21 @@ Ayat (2)
 
 Ketentuan dalam ayat ini dimaksudkan untuk menjamin agar hak pemegang rekening berupa dividen, bunga, saham bonus, atau hak lain dapat segera diterima oleh pemegang rekening yang bersangkutan. Hal ini diperlukan untuk menghindari kerugian yang mungkin timbul yang diderita oleh pemegang rekening akibat keterlambatan penyerahan hak dimaksud.
 
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 17)
+
 ### Pasal 61
 
+Ketentuan ini dimaksudkan untuk menegaskan bahwa pemegang rekening sewaktu-waktu dapat meminjamkan atau menjaminkan Efek yang tercatat dalam rekening Efek tanpa mengeluarkan Efek tersebut dari Penitipan Kolektif. Hal ini diperlukan agar peminjaman atau penjaminan Efek itu terlaksana dengan aman dan efisien.
+
+Peminjaman atau penjaminan Efek dilakukan dengan pemberitahuan secara tertulis oleh pemegang rekening kepada Lembaga Penyimpanan dan Penyelesaian atau bank Kustodian yang menerangkan jumlah, jenis Efek yang dipinjamkan atau dijaminkan, Pihak yang menerima pinjaman atau penjaminan, dan persyaratan peminjaman atau penjaminan.
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
+
 Ketentuan dalam Pasal ini dimaksudkan untuk menegaskan bahwa pemegang rekening sewaktu-waktu dapat meminjamkan atau menjaminkan Efek yang tercatat dalam rekening Efek tanpa mengeluarkan Efek tersebut dari Penitipan Kolektif. Hal ini diperlukan agar peminjaman atau penjaminan Efek itu terlaksana dengan aman dan efisien. Peminjaman atau penjaminan Efek dilakukan dengan pemberitahuan secara tertulis oleh pemegang rekening kepada Lembaga Penyimpanan dan Penyelesaian atau Bank Kustodian yang menerangkan jumlah, jenis Efek yang dipinjamkan atau dijaminkan, Pihak yang menerima pinjaman atau penjaminan, dan persyaratan peminjaman atau penjaminan.
+
+:::
+
+:::
 
 ### Pasal 62
 
@@ -4609,7 +5065,67 @@ Ketentuan mengenai Penitipan Kolektif diperlukan agar pemegang Efek, khususnya p
 
 Cukup jelas
 
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 18)
+
 ### Pasal 64
+
+Ayat (1)
+
+{{1|Hutrf}} a {{1|Yang dimaksud dengan "akuntan publik"}} adalah akuntan {{1|publik}} yang telah memperoleh izin dari {{1|pihak yang berwenang}} dan terdaftar di {{1|Otoritas Jasa Keuangan.}}
+
+Huruf b
+
+{{1|Yang dimaksud dengan "konsultan hukum"}} adalah ahli hukum yang memberikan pendapat hukum kepada Pihak lain dan terdaftar di {{1|Otoritas Jasa Keuangan.}}
+
+Huruf c
+
+{{1|Yang dimaksud dengan "penilai"}} adalah Pihak yang memberikan penilaian atas {{1|properti dan/atau penilaian usaha}} dan terdaftar di {{1|Otoritas Jasa Keuangan.}}
+
+Huruf d
+
+{{1|Yang dimaksud dengan "notaris"}} adalah pejabat umum yang berwenang membuat akta otentik dan terdaftar di {{1|Otoritas Jasa Keuangan.}}
+
+{{1|Huruf e}}
+
+Huruf e
+
+Ketentuan ini dimaksudkan untuk menampung kemungkinan diperlukannya jasa profesi lain untuk memberikan pendapat atau penilaian sesuai dengan perkembangan Pasar Modal di masa mendatang dan terdaftar di {{1|Otoritas Jasa Keuangan.}}
+
+{{1|Profesi lain di antaranya:}}
+
+1. {{1|penyedia jasa penyiapan dokumen Pernyataan Pendaftaran; dan}}
+
+2. {{1|pihak yang melalrukan analisis dan memberikan pendapat atas:}}
+
+a) {{1|kelayakan aksi korporasi;}}
+
+b) {{1|potensipertambangan;}}
+
+c) {{1|transaksi; atau}}
+
+d) {{1|kesesuaian dengan prinsip Keuangan Berkelanjutan.}}
+
+Ayat (2)
+
+Pendapat {{1|dan/atau}} penilaian Profesi Penunjang Pasar Modal sangat penting bagi pemodal {{1|atau investor}} dalam mengambil keputusan investasinya maka kegiatan profesi tersebut di Pasar Modal perlu diawasi dengan mewajibkannya mendaftar di {{1|Otoritas Jasa Keuangan.}}
+
+Ayat (3)
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (4)}}
+
+{{1|Pengecualian pada}} ayat ini {{1|diperlukan untuk mengakomodir perkembangan aktivitas di bidang Pasar Modal yang memerlukan opini dari pihak yang memiliki keahlian tertentu yang berkaitan dengan aktivitas yang akan dilakukan di Pasar Modal. Pengecualian dimaksud di antaranya mempertimbangkan:}}
+
+a. {{1|belum terdapat asosiasi profesi yang menaungi pihak yang memiliki keahlian dimaksud;}} dan
+
+b. {{1|pihak tersebut telah memperoleh}} izin dari {{1|otoritas di bidang Pasar Modal di negara lain atau berdasarkan hukum di negara lain dimaksud dapat melakukan kegiatan di Pasar Modal tanpa izin, persetujuan, atau pendaftaran dari otoritas di bidang Pasar Modal.}}
+
+{{1|Ayat (5)}}
+
+{{1|Ketentuan ini dimaksudkan di antaranya untuk mendorong penyediaan akses keuangan di daerah khususnya untuk pelaku Usaha Mikro, Kecil,}} dan {{1|Menengah.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -4649,6 +5165,10 @@ c. persyaratan izin profesi bagi profesi yang memerlukan izin dari instansi yang
 
 d. tata cara pengajuan permohonan pendaftaran.
 
+:::
+
+:::
+
 ### Pasal 65
 
 Ayat (1)
@@ -4667,9 +5187,41 @@ Yang dimaksud dengan jasa lain dalam ayat ini adalah jasa yang bukan menjadi pen
 
 Ayat (4)
 
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 19)
+
 ### Pasal 66
 
+{{1|Ayat (1)}}
+
+Kode etik dan standar profesi merupakan suatu standar pemenuhan kualitas minimal jasa yang diberikan kepada {{1|pengguna jasanya,}} dan merupakan suatu kewajiban bagi setiap profesi penunjang Pasar Modal untuk menaatinya. Namun, dalam hal kode etik dan standar profesi dimaksud bertentangan dengan Undang-Undang ini dan peraturan pelaksanaannya, profesi penunjang Pasar Modal harus mengikuti ketentuan yang diatur dalam Undang-Undang ini {{1|dan/atau}} peraturan {{1|pelaks€rna€rnnya.}} Hal ini penting untuk melindungi kepentingan para pemodal {{1|atau investor.}}
+
+{{1|Standar profesi di antaranya meliputi standar profesional akuntan publik, standar profesi himpunan konsultan hukum Pasar Modal, standar penilaian Indonesia, dan ketentuan peraturan penrndang-undangan yang berkaitan dengan profesi notaris.}}
+
+{{1|Ayat (2)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (3)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (4)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (5)}}
+
+{{1|Standar profesi di bidang Pasar Modal termasuk standar profesi pelaku dan penunjang di bidang Pasar Modal.}}
+
+{{1|Pengaturan Otoritas Jasa Keuangan mempertimbangkan peraturan perundang-undangan yang berlaku untuk profesi dan dapat menambahkan standar dalam rangka menegakkan tata kelola di Pasar Modal.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
+
 Kode etik dan standar profesi merupakan suatu standar pemenuhan kualitas minimal jasa yang diberikan kepada nasabahnya, dan merupakan suatu kewajiban bagi setiap Profesi Penunjang Pasar Modal untuk menaatinya. Namun, dalam hal kode etik dan standar profesi dimaksud bertentangan dengan Undang-undang ini dan peraturan pelaksanaannya, Profesi Penunjang Pasar Modal harus mengikuti ketentuan yang diatur dalam Undang-undang ini dan atau peraturan pelaksanaannya. Hal ini penting untuk melindungi kepentingan para pemodal.
+
+:::
+
+:::
 
 ### Pasal 67
 
@@ -4691,7 +5243,159 @@ Ayat (2)
 
 Meskipun pengaturan suatu hal tertentu sudah diatur dalam Standar Akuntansi Keuangan sebagaimana dimaksud dalam penjelasan ayat (1), tetapi apabila belum mencakup hal-hal yang dibutuhkan di Pasar Modal seperti dalam rangka memenuhi asas keterbukaan, Bapepam dapat menetapkan ketentuan mengenai hal tersebut secara khusus untuk melindungi kepentingan publik.
 
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 22)
+
+### {{1|Pasal 69A}}
+
+{{1|Ayat (1)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (2)}}
+
+{{1|Dalam rangka melindungi pemodal atau investor dalam aktivitas penawaran Efek dengan menggunakan jasa penyelenggara sistem elektronik (seanrities crowdfundingl, Otoritas Jasa Keuangan wajib menyesuaikan standar compliane dan persyaratan bagi penerbit seq.rities crowdfundfng sesuai dengan jumlah penghimpunan dana dan jumlah pemodal atau investor.}}
+
+{{1|Ayat (3)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (4)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (5)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (6)}}
+
+{{1|Pengaturan khusus mengenai penghimpunan dana masyarakat melalui penawaran Efek dengan menggunakan jasa penyelenggara sistem elektronik (searities uowdfurdingl bertujuan untuk mengecualikan beberapa ketentuan dalam undang-undang mengenai perseroan terbatas, mengingat kewenangan Otoritas Jasa Keuangan untuk mengecualikan ketentuan dalam undang-undang mengenai perseroan terbatas adalah dalam hal perusahaan tersebut berbentuk perusahaan terbuka, sedangkan Usaha Mikro, Kecil, dan Menengah umumnya berbentuk perusahaan tertutup.}}
+
+{{1|Pengaturan ini dilandasi oleh kebutuhan untuk lebih memperrnudah proses penawaran Efek bagi Usaha Mikro, Kecil, dan Menengah misalnya terkait dengan persyaratan kewajiban setiap pemindahan hak atas saham yang diwqjibkan menggunakan akta, persyaratan pengurus minimum bagi perrrsahaan yang akan menghimpun dana dari masyarakat, dan kewajiban penyelenggaraan rapat umum pemegang saham di tempat kedudukan perusahaan tersebut atau tempat kegiatannya yang diatur dalam undang-undang mengenai perseroan terbatas.}}
+
+{{1|Dalam pengaturan sectrities crowdfundirq, penerbit didorong untuk mengikuti standar keterbukaan dan persyaratan tata kelola selayaknya Perusahaan Rlblik.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 22)
+
+### {{1|Pasal 69B}}
+
+{{1|Ayat (1)}}
+
+{{1|Penyelenggara dana perlindungan pemodal merupakan perseroan terbatas yang mendapatkan izin usaha untuk menyelenggarakan dan mengelola dana perlindungan pemodal.}}
+
+{{1|Dana perlindungan pemodal merupakan kumpulan dana yang dibentuk untuk melindungi pemodal atau investor dari hilangnya aset pemodal atau investor.}}
+
+{{1|Ayat (2)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (3)}}
+
+{{1|Otoritas Jasa Keuangan melakukan pengawasan dalam rangka pelindungan pemodal atau investor, di antaranya dengan pengawasan terhadap penyelenggara untuk mengurangi asimetri informasi antara pemodal atau investor dan penerbit, termasuk dengan memperrnudah pemodal atau investor untuk memantau portofolio investasinya.}}
+
+{{1|Ayat (4)}}
+
+{{1|Cukup jelas.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 22)
+
+### {{1|Pasal 69C}}
+
+{{1|Ayat (1)}}
+
+{{1|Karakteristik tertentu perusahaan berinovasi tinggi dengan pertumbuhan cepat dapat diukur di antaranya dari pertumbuhan aset, pendapatan, pengguna jasa, atau nilai usaha luar biasa yang dicapai dalam waktu relatif singkat, atau lazim disebut sebagai hgpergrowth.}}
+
+{{1|Selain ukuran tersebut di atas, karakteristik tertentu tersebut dapat juga didasarkan pada bidang usaha tertentu yang menjadi prioritas pengembangan oleh Pemerintah untuk menciptakan kegiatan ekonomi baru, misalnya kegiatan ekonomi berbasis teknologi informasi.}}
+
+{{1|Ayat (2)}}
+
+{{1|Huruf a}}
+
+{{1|Klasifikasi saham di antaranya mencakup klasifikasi saham yang didasarkan pada perbedaan hak suara, termasuk persyaratan pemegang saham, peralihan saham, dan kondisi tertentu hak suara dapat digunakan dengan tetap memperhatikan kepentingan dan hak pemegang saham publik.}}
+
+{{1|Pada dasarnya setiap saham dapat mempunyai lebih dari 1 (satu) hak suara atas saham sebagaimana diatur dalam undang-undang mengenai perseroan terbatas.}}
+
+{{1|Huruf b}}
+
+{{1|Cukup jelas.}}
+
+{{1|Huruf c}}
+
+{{1|Transaksi tertentu di antaranya mencakup pelaksanaan transaksi yang dilaksanakan dengan prosedur khusus yang berbeda dengan prosedur transaksi bagi perusahaan yang tidak memiliki karakteristik khusus.}}
+
+{{1|Huruf d}}
+
+{{1|Pencatatan Efek di antaranya untuk memberikan dasar bagi Penyelenggara Pasar di Pasar Modal termasuk Bursa Efek untuk membuat peraturan pencatatan dengan persyaratan yang khusus, termasuk jika diperlukan bentuk papan perdagangan khusus.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 22)
+
+### {{1|Pasal 69D}}
+
+{{1|Cukup jelas.}}
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 23)
+
 ### Pasal 70
+
+Ayat (1)
+
+Kegiatan Penawaran Umum merupakan salah satu cara untuk menghimpun dana masyarakat. Untuk itu, kepentingan masyarakat yang akan menanamkan dananya pada Efek perlu mendapatkan {{1|pelindungan.}}
+
+Oleh karena itu, setiap Pihak yang bermaksud menghimpun dana melalui Penawaran Umum diwajibkan terlebih dahulu menyampaikan Pernyataan Pendaftaran kepada {{1|Otoritas Jasa Keuangan}} dan Penawaran Umum tersebut baru dapat dilakukan setelah Pernyataan Pendaftaran dimaksud efektif.
+
+{{1|Penawaran Umum meliputi penawarEln Efek oleh Emiten yang dilakukan dalam wilayah Republik Indonesia atau kepada warga negara Indonesia dengan menggunakan media massa atau ditawarkan kepada lebih dari 1OO (seratus) Pihak atau telah dijual kepada lebih dari 50 (lima puluh) Pihak dalam batas nilai serta batas waktu tertentu.}}
+
+{{1|Media massa di antaranya mencakup surat kabar, majalah, film, televisi, radio, dan media elektronik lainnya, serta surat, brosur dan barang cetak lain yang dibagikan kepada lebih dari lOO (seratus) Pihak.}}
+
+{{1|Ketentuan Ketentuan Penawaran Umum berlaku juga bagi Emiten dalam negeri yang melakukan Penawaran Umum di luar negeri kepada warga negara Indonesia. Hal ini diperlukan dalam rangka melindungi warga negara Indonesia yang melakukan investasi dalam Efek yang ditawarkan oleh Pihak tersebut di luar wilayah Republik Indonesia.}}
+
+{{1|Penawaran Efek kepada lebih dari 1O0 (seratus) Pihak tersebut tidak dikaitkan dengan apakah penawaran tersebut diikuti dengan pembelian Efek atau tidak.}}
+
+{{1|Sedangkan penjualan Efek kepada lebih dari 5O (lima puluh) Pihak tersebut lebih ditekankan kepada realisasi penjualan Efek dimaksud tanpa memperhatikan apakah penjualan tersebut dilakukan melalui penawaran atau tidak.}}
+
+{{1|Pengertian telah dijual dan penjualan Efek kepada lebih dari 50 (lima puluh) Pihak di atas termasuk pula perjanjian jual beli Efek yang pembayaran dan penyerahan Efek dimaksud dilakukan pada masa yang akan datang yang telah disepakati.}}
+
+{{1|Jumlah 1OO (seratus) Pihak dalam penawaran Efek dan 50 (lima puluh) Pihak dalam penjualan Efek sebagaimana dimaksud dalam penjelasan ini dapat benrbah sesuai dengan perkembangan Pasar Modal.}}
+
+{{1|Perubahan tersebut ditetapkan lebih lanjut oleh Otoritas Jasa Keuangan.}}
+
+Ayat (2)
+
+{{1|Huruf a}}
+
+Pengecualian pelaksanaan ketentuan {{1|ini}} diperlukan mengingat pengaturan dan pengawasan Efek dimaksud {{1|dilaksanakan oleh Bank Indonesia.}}
+
+Huruf b
+
+{{1|Pengecualian}} untuk penawaran Efek yang diterbitkan {{1|dan/atau}} dijamin oleh Pemerintah {{1|lndonesia dalam}} ketentuan {{1|ini diperlukan}} mengingat Pemerintah sebagai Pihak yang menerbitkan atau menjamin Efek dimaksud memiliki kemampuan untuk memenuhi segala kewajiban dalam penerbitan Efek tersebut.
+
+{{1|Huruf c}}
+
+{{1|Huruf c}}
+
+{{1|Cukup jelas.}}
+
+{{1|Huruf d}}
+
+Efek {{1|atau surat berharga}} yang {{1|secara khusus diatur dalam Undang-Undang di antaranya mencakup sertifikat deposito yang diatur dengan undang-undang mengenai perbankan, resi gudang yang diatur dengan undang-undang mengenai sistem resi gudang, dan polis asuransi yang diatur dengan undang-undang mengenai perasuransian.}}
+
+{{1|Huruf e}}
+
+{{1|Yang dimaksud dengan "penawaran Efek lain" adalah penawaran Efek untuk Efek yang telah ada dan telah dikenal pada saat Undang-Undang ini}} ditetapkan {{1|dan untuk jenis Efek baru yang akan ada kemudian serta jenis penawaran tertentu atas Efek yang sudah ada dan}} dimaksudkan untuk mengantisipasi kemungkinan adanya penerbitan Efek yang {{1|perlu}} dikecualikan dari kewajiban {{1|ketentuan ini.}}
+
+Ayat {{1|(3)}}
+
+{{1|Cukup jelas.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -4702,6 +5406,18 @@ Ayat (2)
 Pengecualian pelaksanaan ketentuan sebagaimana dimaksud dalam ayat (1) diperlukan mengingat pembinaan, pengaturan, dan pengawasan Efek dimaksud dalam huruf a, huruf b, dan huruf c ayat ini dilaksanakan oleh instansi lain.
 
 Khusus untuk penawaran Efek yang diterbitkan atau dijamin oleh Pemerintah Indonesia, ketentuan ayat (1) juga tidak berlaku mengingat Pemerintah sebagai Pihak yang menerbitkan atau menjamin Efek dimaksud memiliki kemampuan untuk memenuhi segala kewajiban dalam penerbitan Efek tersebut. Sedangkan pengecualian terhadap Efek lain yang ditetapkan oleh Bapepam dimaksudkan untuk mengantisipasi kemungkinan adanya penerbitan Efek yang oleh karena satu dan lain hal harus dikecualikan dari kewajiban sebagaimana dimaksud dalam ayat (1).
+
+:::
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 24)
+
+### {{1|Pasal 70A}}
+
+{{1|Cukup jelas.}}
+
+:::
 
 ### Pasal 71
 
@@ -4723,7 +5439,49 @@ Ayat (3)
 
 Untuk melindungi kepentingan pemegang saham perusahaan yang telah memenuhi persyaratan sebagai Perusahaan Publik, perusahaan yang bersangkutan wajib menyampaikan Pernyataan Pendaftaran.
 
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 25)
+
 ### Pasal 74
+
+Ayat (1)
+
+Ketentuan ini dimaksudkan agar Emiten memperoleh kepastian bahwa dalam hal Pernyataan Pendaftaran yang disampaikannya kepada {{1|Otoritas Jasa Keuangan}} telah lengkap dan memenuhi persyaratan dan prosedur yang ditetapkan, apabila {{1|Otoritas Jasa Keuangan}} tidak melakukan sesuatu, Pernyataan Pendaftaran tersebut menjadi efektif dengan sendirinya pada hari {{1|ke-2O (kedua puluh).}}
+
+Ayat (2)
+
+Cukup jelas.
+
+Ayat (3)
+
+{{1|Cukup jelas.}}
+
+Ayat (4)
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (5)}}
+
+Terdapat kemungkinan bahwa Pernyataan Pendaftaran yang disampaikan kepada {{1|Otoritas Jasa Keuangan}} belum lengkap dan belum memenuhi persyaratan sehingga {{1|jangka waktu}} efektifnya Pernyataan Pendaftaran {{1|dihitung sejak diterimanya seluruh persyaratan secara lengkap oleh Otoritas Jasa Keuangan.}}
+
+{{1|Otoritas Jasa Keuangan}} dapat meminta perubahan dan atau tambahan informasi kepada Emiten atau Perusahaan Publik yang bersangkutan.
+
+Pernyataan Pendaftaran baru dapat dinyatakan efektif apabila:
+
+a. {{1|penrbahan dan/atau}} tambahan informasi yang diminta oleh {{1|Otoritas Jasa Keuangan}} telah dipenuhi;
+
+dan
+
+b. perubahan {{1|dan/atau}} tambahan informasi dimaksud telah memenuhi persyaratan.
+
+{{1|Ayat (6)}}
+
+{{1|Perkembangan kondisi perekonomian yang bergerak cepat membutuhkan kecepatan proses penawaran umum. Untuk itu, proses pemberian pernyataan efektif atas kegiatan Pernyataan Pendaftaran perlu penyesuaian seiring waktu sesuai kebutuhan sebagai dukungan agar Pasar Modal Indonesia lebih kompetitif.}}
+
+{{1|Ayat (7)}}
+
+{{1|Culmp jelas.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -4748,6 +5506,10 @@ Pernyataan Pendaftaran baru dapat dinyatakan efektif apabila:
 a. perubahan dan atau tambahan informasi yang diminta oleh Bapepam telah dipenuhi; dan
 
 b. perubahan dan atau tambahan informasi dimaksud telah memenuhi persyaratan.
+
+:::
+
+:::
 
 ### Pasal 75
 
@@ -4855,7 +5617,57 @@ Ayat (2)
 
 Cukup jelas
 
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 26)
+
 ### Pasal 82
+
+Ayat (1)
+
+Hak {{1|memes€rn}} Efek terlebih dahulu {{1|merupakan}} hak yang melekat pada saham yang memberikan kesempatan bagi {{1|pemegErng}} saham yang bersangkutan untuk membeli Efek {{1|barrr}} sebelum ditawarkan kepada Pihak lain.
+
+Ayat (2)
+
+Untuk melindungi kepentingan pemegang saham independen yang umumnya merupakan pemegang saham minoritas dari kemungkinan adanya penetapan harga yang tidak wajar atas transaksi yang dilakukan oleh Emiten {{1|atau Perusahaan R.rblik}} disebabkan oleh adanya benturan kepentingan antara pribadi direktur, komisaris, atau pemegang saham utama, {{1|Otoritas Jasa Keuangan}} dapat mewajibkan Emiten {{1|atau Perusahaan Publik}} untuk terlebih dahulu memperoleh persetujuan mayoritas dari pemegang saham independen.
+
+Ayat (3)
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (4)}}
+
+Yang dimaksud dengan {{1|"transaksi material" adalah setiap transaksi di antaranya mencakup:}}
+
+a. {{1|penyertaan dalam badan usaha, proyek, dan/atau kegiatan usaha tertentu;}}
+
+b. {{1|pembelian, penjualan, pengalihan, tukar menukar aset atau segmen usaha;}}
+
+c. {{1|sewa menyewa aset;}}
+
+d. {{1|pinjam meminjam dana;}}
+
+e. {{1|menjaminkan aset; dan/atau}}
+
+f. {{1|memberikan jaminan perusahaan, dengan nilai tertentu yang ditetapkan oleh Otoritas Jasa Keuangan sebagai nilai material.}}
+
+{{1|Ayat (5)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (6)}}
+
+{{1|Ketentuan mengenai}} persyaratan dan tata cara penerbitan hak memesan Efek terlebih dahulu, transaksi yang mempunyai benturan kepentingan, {{1|serta transaksi material dan/atau perubahan kegiatan usaha utama yang diatur}} dalam {{1|Peraturan Otoritas Jasa Keuangan, di antaranya memuat:}}
+
+a. bentuk dan isi Pernyataan Pendaftaran dalam rangka penerbitan hak memesan Efek terlebih dahulu;
+
+b. {{1|dokumen}} yang wajib disampaikan dalam Pernyataan Pendaftaran;
+
+c. bentuk dan isi Prospektus dalam rangka penerbitan hak memesan Efek terlebih dahulu;
+
+d. {{1|informasi yang wajib disampaikan kepada pemegang saham dalam rangka transaksi yang mempunyai benturan kepentingan, transaksi material, dan/ atau perrrbahan kegiatan usaha utama;}} dan
+
+e. tata cara pelaksanaan penentuan {{1|kuorum}} dan suara dalam rapat umum pemegang saham untuk memperoleh persetujuan pemegang saham.
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -4877,6 +5689,10 @@ c. bentuk dan isi Prospektus dalam rangka penerbitan hak memesan Efek terlebih d
 
 d. tata cara pelaksanaan penentuan korum dan suara dalam Rapat Umum Pemegang Saham untuk memperoleh persetujuan pemegang saham independen.
 
+:::
+
+:::
+
 ### Pasal 83
 
 Yang dimaksud dengan "penawaran tender dalam Pasal ini adalah penawaran melalui media massa untuk memperoleh Efek bersifat ekuitas dengan cara pembelian atau pertukaran dengan Efek lainnya.
@@ -4893,11 +5709,53 @@ Ketentuan yang dimaksud dalam Pasal ini ditujukan untuk melindungi kepentingan p
 
 Pelaksanaan ketentuan ini dilakukan tanpa mengurangi ketentuan Undang-undang Nomor 1 Tahun 1995 tentang Perseroan Terbatas.
 
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 27)
+
+### {{1|Pasal 84A}}
+
+{{1|Ayat (1)}}
+
+{{1|Perusahaan terbuka dapat dibatalkan pencatatan efeknya oleh Bursa Efek termasuk apabila terdapat tindakan pemegang saham pengendali perusahaan terbuka yang mengakibatkan keberlangsungan usaha (going ooncent) perusahaan terbuka terganggu.}}
+
+{{1|Ayat (2)}}
+
+{{1|Cukup jelas.}}
+
+:::
+
 ### Pasal 85
 
 Yang dimaksud dengan laporan dalam Pasal ini adalah laporan berkala dan laporan insidental lainnya.
 
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 28)
+
 ### Pasal 86
+
+Ayat (1)
+
+Oleh karena informasi mengenai Emiten atau Perusahaan {{1|Rrblik}} mempunyai peranan yang penting bagi pemodal {{1|atau investor, selain}} untuk efektivitas pengawasan oleh {{1|Otoritas Jasa Keuangan,}} kewajiban untuk menyampaikan dan mengumumkan laporan bagi Emiten atau Perusahaan Publik dimaksudkan juga agar informasi mengenai jalannya usaha perusahaan tersebut selalu tersedia bagi masyarakat.
+
+Huruf a
+
+{{1|Laporan secara}} berkala tentang kegiatan usaha dan keadaan keuangan Emiten atau Perusahaan Publik diperlukan oleh pemodal {{1|atau investor}} sebagai dasar pengambilan keputusan investasi atas Efek. Oleh karena itu, Emiten atau Perusahaan Publik wajib menyampaikan laporan berkala untuk setiap akhir periode tertentu kepada {{1|Otoritas Jasa Keuangan}} dan laporan tersebut terbuka untuk umum.
+
+Huruf b
+
+Selain tambahan dari laporan berkala, apabila terjadi peristiwa yang sifatnya material, Emiten atau Perusahaan Publik wajib menyampaikan laporan kepada {{1|Otoritas Jasa Keuangan}} dan mengumumkannya kepada masyarakat {{1|sesegera mungkin}} setelah terjadinya peristiwa yang sifatnya material tersebut.
+
+Ayat (2)
+
+Ketentuan ini dimaksudkan untuk memberikan kewenangan kepada {{1|Otoritas Jasa Keuangan}} untuk menetapkan persyaratan tertentu {{1|bagi}} Emiten yang pernyataan pendaftarannya telah menjadi efektif {{1|atau Perusahaan Publik menjadi}} tidak diwajibkan menyampaikan laporan. Persyaratan dimaksud, {{1|di antaranya}} berupa penentuan maksimal jumlah pemegang saham dan modal disetor Perusahaan Publik yang tidak diwajibkan untuk menyampaikan laporan.
+
+Ketentuan ini tidak berarti bahwa {{1|Emiten}} yang pernyataan pendaftarannya telah menjadi efektif {{1|atau Perusahaan hrblik menjadi}} tidak wajib menyampaikan laporan meskipun tidak memenuhi persyaratan sebagai {{1|Pemsahaan}} Publik.
+
+{{1|Ayat (3)}}
+
+{{1|Perkembangan pasar yang dinamis membutuhkan informasi lebih cepat dari praktik penyampaian informasi saat ini yang menetapkan jangka waktu paling lambat akhir hari kerja ke-2 (kedua).}}
+
+{{1|Otoritas Jasa Keuangan menentukan jangka waktu sesegera mungkin berdasarkan perkembangan dan kebutuhan pasar'yang bergerak semakin cepat dan membutuhkan informasi lebih cepat.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -4919,7 +5777,31 @@ Persyaratan dimaksud, antara lain, berupa penentuan maksimal jumlah pemegang sah
 
 Ketentuan ini tidak berarti bahwa Perusahaan Publik yang Pernyataan Pendaftarannya telah menjadi efektif tidak wajib menyampaikan laporan sebagaimana dimaksud dalam ayat (1) meskipun tidak memenuhi persyaratan sebagai Perusahaan Publik.
 
+:::
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 29)
+
 ### Pasal 87
+
+Ayat (1)
+
+Yang {{1|dimaksud dengan "Emiten" adalah}} Emiten {{1|yang melakukan penawaran umum saham.}}
+
+Ayat (2)
+
+Cukup jelas.
+
+Ayat (3)
+
+Jangka waktu pelaporan kepemilikan atau perubahan kepemilikan dihitung sejak terjadinya transaksi.
+
+{{1|Ayat (4)}}
+
+{{1|Jangka waktu pelaporan kepemilikan atau perubahan kepemilikan dihitung sejak terjadinya transaksi.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -4932,6 +5814,24 @@ Cukup jelas
 Ayat (3)
 
 Jangka waktu pelaporan kepemilikan atau perubahan kepemilikan sebagaimana dimaksud dalam ayat ini dihitung sejak terjadinya transaksi.
+
+:::
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 30)
+
+### {{1|Pasal 87A}}
+
+{{1|Ayat (1)}}
+
+{{1|Pemegang saham publik dimaksud diposisikan I (satu) tingkat di bawah kreditur konkuren dan di atas pemegang saham pengendali. Pembayaran sisa kekayaan hasil likuidasi kepada pemegang saham pengendali dilakukan setelah pembayaran kepada kreditur Emiten dan Perusahaan Publik tersebut.}}
+
+{{1|Ayat (2)}}
+
+{{1|Cukup jelas.}}
+
+:::
 
 ### Pasal 88
 
@@ -4955,11 +5855,145 @@ Ayat (2)
 
 Yang dimaksud dengan pengecualian dalam ayat ini, antara lain berupa formula rahasia produk atau jasa yang dihasilkan oleh perusahaan.
 
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 32)
+
+### {{1|Pasal 89A}}
+
+{{1|Ayat (1)}}
+
+{{1|Kondisi kesulitan yang membahayakan kelangsungan usaha tidak hanya diukur dari keadaan keuangan Penyelenggara Pasar di Pasar Modal, Bursa Efek, L,embaga Kliring dan Penjaminan, atau Lembaga Penyimpanan dan Penyelesaian namun juga mempertimbangkan faktor nonkeuangan.}}
+
+{{1|Huruf a}}
+
+{{1|Penambahan modal dilakukan dengan perubahan nilai nominal saham tanpa penerbitan saham baru.}}
+
+{{1|Huruf b}}
+
+{{1|T\rgas pengelola statuter adalah pengelolaan atau pengurusan Penyelenggara Pasar di Pasar Modal, Bursa Efek, Lembaga Kliring dan Penjaminan, atau Lembaga Penyimpanan dan Penyelesaian termasuk penyelenggaraan rapat umum pemegang saham.}}
+
+{{1|Huruf c}}
+
+{{1|Cukup jelas.}}
+
+{{1|Huruf d}}
+
+{{1|Cukup jelas.}}
+
+{{1|Huruf e}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (2)}}
+
+{{1|Huruf a}}
+
+{{1|Pencabutan tidak mengakibatkan perbuatan hukum yang dilakukan sebelum pencabutan menjadi batal dan tidak menghapus kewajiban kepada pemegang saham, nasabah, dan/atau Pihak ketiga lainnya.}}
+
+{{1|Huruf b}}
+
+{{1|Cukup jelas.}}
+
+{{1|Huruf c}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (3)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (4)}}
+
+{{1|Cukup jelas.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 32)
+
+### {{1|Pasal 89B}}
+
+{{1|Ayat (1)}}
+
+{{1|Kondisi kesulitan yang membahayakan kelangsungan usaha tidak hanya diukur dari keadaan keuangan Perusahaan Efek namun juga mempertimbangkan faktor nonkeuangan. Faktor nonkeuangan di antaranya mencakup faktor risiko operasional misalnya terjadi serangan siber, faktor risiko reputasi yang timbul akibat gugatan hukum pada manajemen yang memegang peranan kritikal pada perusahaan yang dampaknya mempengaruhi keberlangsungan usaha perusahaan.}}
+
+{{1|Huruf a}}
+
+{{1|Cukup jelas.}}
+
+{{1|Huruf b}}
+
+{{1|T\rgas pengelola statuter termasuk meliputi pengelolaan atau pengurusan Penrsahaan Efek termasuk penyelenggaraan rapat umum pemegELng saham.}}
+
+{{1|Huruf c}}
+
+{{1|Cukup jelas.}}
+
+{{1|Huruf d}}
+
+{{1|Cukup jelas,}}
+
+{{1|Huruf e}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (2)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (3)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (4)}}
+
+{{1|Cukup jelas.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 32)
+
+### {{1|Pasal 89C}}
+
+{{1|Ayat (1)}}
+
+{{1|Pembubaran dan likuidasi dilakukan berdasarkan keputusan rapat umum pemegang saham Penyelenggara Pasar di Pasar Modal, Bursa Efek, kmbaga Kliring dan Penjaminan, Lembaga Penyimpanan dan Penyelesaian, atau Perusahaan Efek tersebut, atau berdasarkan penetapan pengadilan atas permohonan Otoritas Jasa Keuangan.}}
+
+{{1|Ayat (2)}}
+
+{{1|Yang dimaksud dengan "dilikuidasi" adalah proses likuidasi yang dimulai dengan penetapan likuidator sampai dengan berakhirnya status badan hukum perseroan terbatas.}}
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 33)
+
 ### Pasal 90
+
+Yang dimaksud dengan {{1|"kegiatan}} perdagangan {{1|Efelf}} adalah kegiatan yang meliputi kegiatan penawaran, pembelian, {{1|dan/atau}} penjualan Efek yang terjadi dalam rangka Penawaran Umum, terjadi di Bursa Efek, {{1|atau terjadi di Penyelenggara Pasar di luar Bursa Efek yang menjalankan kegiatan di Pasar Modal, dan}} kegiatan penawaran, pembelian, {{1|dan/atau}} penjualan Efek di luar Bursa Efek.
+
+{{1|Yang dimaksud dengan "kegiatan pengelolaan investasi" adalah pengelolaan Portofolio}} Efek {{1|untuk nasabah individual}} atau {{1|pengelolaan portofolio investasi kolektif untuk sekelompok nasabah yang dilakukan oleh pengelola investasi, di antaranya mencakup kegiatan penawaran jasa pengelolaan investasi.}}
+
+{{1|Hurrf a}}
+
+{{1|Cukup jelas.}}
+
+{{1|Huruf b}}
+
+{{1|Larangan ini dimaksudkan agar pernyataan yang dibuat tidak menyesatkan mengenai keadaan yang terjadi pada saat pernyataan dibuat.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Yang dimaksud dengan kegiatan perdagangan Efek dalam Pasal ini adalah kegiatan yang meliputi kegiatan penawaran, pembelian, dan atau penjualan Efek yang terjadi dalam rangka Penawaran Umum, atau terjadi di Bursa Efek, maupun kegiatan penawaran, pembelian dan atau penjualan Efek di luar Bursa Efek atas Efek Emiten atau Perusahaan Publik.
 
+:::
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 34)
+
 ### Pasal 91
+
+{{1|Cukup jelas.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Masyarakat pemodal sangat memerlukan informasi mengenai kegiatan perdagangan, keadaan pasar, atau harga Efek di Bursa Efek yang tercermin dari kekuatan penawaran jual dan penawaran beli Efek sebagai dasar untuk mengambil keputusan investasi dalam Efek. Sehubungan dengan itu, ketentuan ini melarang adanya tindakan yang dapat menciptakan gambaran semu mengenai kegiatan perdagangan, keadaan pasar, atau harga Efek, antara lain:
 
@@ -4967,21 +6001,65 @@ a. melakukan transaksi Efek yang tidak mengakibatkan perubahan pemilikan; atau
 
 b. melakukan penawaran jual atau penawaran beli Efek pada harga tertentu, di mana Pihak tersebut juga telah bersekongkol dengan Pihak lain yang melakukan penawaran beli atau penawaran jual Efek yang sama pada harga yang kurang lebih sama.
 
+:::
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 35)
+
 ### Pasal 92
+
+Ketentuan ini melarang dilakukannya serangkaian transaksi Efek oleh satu Pihak atau beberapa Pihak yang bersekongkol sehingga menciptakan harga Efek {{1|tetap, naik, atau turun yang semu.}}
+
+{{1|Harga Efek tetap, naik, atau turun}} yang semu di {{1|antaranya mencakup harga}} Efek {{1|tetap, naik, atau turun yang}} tidak didasarkan pada kekuatan permintaan jual atau beli Efek yang sebenarnya dengan maksud menguntungkan diri sendiri atau Pihak lain.
+
+{{1|Dampak menciptakan harga Efek tetap, naik, atau turun yang semu dapat mempengaruhi Pihak lain untuk membeli, menjual, atau menahan Efek.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ketentuan ini melarang dilakukannya serangkaian transaksi Efek oleh satu Pihak atau beberapa Pihak yang bersekongkol sehingga menciptakan harga Efek yang semu di Bursa Efek karena tidak didasarkan pada kekuatan permintaan jual atau beli Efek yang sebenarnya dengan maksud menguntungkan diri sendiri atau Pihak lain.
 
+:::
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 36)
+
 ### Pasal 93
+
+{{1|Harga Efek yang terpengaruh oleh pernyataan atau keterangan yang tidak benar atau menyesatkan dapat berupa harga Efek di Bursa Efek dan/atau di luar Bursa Efek, baik yang terorganisasi maupun yang tidak terorganisasi.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Cukup jelas
 
+:::
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 37)
+
 ### Pasal 94
+
+Tindakan tertentu {{1|di antaranya mencakup:}}
+
+a. stabilisasi harga Efek dalam rangka Penawaran Umum sepanjang hal tersebut dicantumkan dalam Prospektus;
+
+dan
+
+b. penjualan dan pembelian Efek oleh Perusahaan Efek {{1|atau Pengguna Jasa}} selaku pembentuk pasar untuk rekeningnya sendiri secara terus-menerus untuk menjaga likuiditas perdagangan Efek {{1|pada penyelenggara pasar.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Yang dimaksud dengan tindakan tertentu dalam Pasal ini, antara lain menyangkut:
 
 a. stabilisasi harga Efek dalam rangka Penawaran Umum sepanjang hal tersebut dicantumkan dalam Prospektus; dan
 
 b. penjualan dan pembelian Efek oleh Perusahaan Efek selaku pembentuk pasar untuk rekeningnya sendiri secara terus-menerus untuk menjaga likuiditas perdagangan Efek.
+
+:::
+
+:::
 
 ### Pasal 95
 
@@ -5017,7 +6095,13 @@ Orang dalam sebagaimana dimaksud dalam Pasal 95 dilarang mempengaruhi Pihak lain
 
 Selain itu, orang dalam dilarang memberikan informasi orang dalam kepada Pihak lain yang diduga akan menggunakan informasi tersebut untuk melakukan pembelian dan atau penjualan Efek. Dengan demikian, orang dalam mempunyai kewajiban untuk berhati-hati dalam menyebarkan informasi agar informasi tersebut tidak disalahgunakan oleh Pihak yang menerima informasi tersebut untuk melakukan pembelian atau penjualan atas Efek.
 
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 38)
+
 ### Pasal 97
+
+{{1|Cukup jelas.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -5036,6 +6120,10 @@ Ayat (2)
 Sebagai contoh, apabila seseorang yang bukan orang dalam meminta informasi dari Emiten atau Perusahaan Publik dan kemudian memperolehnya dengan mudah tanpa pembatasan, orang tersebut tidak dikenakan larangan yang berlaku bagi orang dalam.
 
 Namun, apabila pemberian informasi orang dalam disertai dengan persyaratan untuk merahasiakannya atau persyaratan lain yang bersifat pembatasan, terhadap Pihak yang memperoleh informasi orang dalam berlaku larangan sebagaimana dimaksud dalam Pasal 95 dan Pasal 96.
+
+:::
+
+:::
 
 ### Pasal 98
 
@@ -5083,7 +6171,117 @@ Ayat (4)
 
 Yang dimaksud dengan pegawai Bapepam sebagaimana dimaksud dalam Pasal ini adalah Pegawai Negeri Sipil di lingkungan Bapepam.
 
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 40)
+
+### {{1|Pasal 100A}}
+
+{{1|Ayat (1)}}
+
+{{1|Pelanggaran yang tedadi di Pasar Modal sangat beragam dilihat dari segi jenis, modus operandi, atau kerugian yang mungkin ditimbulkannya.}}
+
+{{1|Oleh karena itu, Otoritas Jasa Keuangan diberikan wewenang untuk mempertimbangkan konsekuensi dari pelanggaran yang terjadi dan wewenang untuk meneruskannya ke tahap penyidikan berdasarkan pertimbangan dimaksud. Pertimbangan untuk melanjutkan ke tahap penyidikan atau tidak didasarkan pada penerapan prinsip una via yang membuka pemitihan antara sanksi pidana dan sanksi administratif.}}
+
+{{1|Prinsip ini merupakan perluasan dari prinsip ne bis in idem. Penerapan prinsip una uia atas dugaan tindak pidana di bidang Pasar Modal melalui pengenaan sanksi atau tindakan administratif lainnya tidak hanya ditujukan untuk menghukum pelangg&r, tetapi juga untuk memperbaiki tatanan hukum yang terganggu akibat pelanggaran tersebut (resto ratiue justice ).}}
+
+{{1|Ayat (2)}}
+
+{{1|Ayat (2)}}
+
+{{1|Tidak semua pelanggaran terhadap Undang-Undang ini harus dilanjutkan ke tahap penyidikan karena hal tersebut justru dapat menghambat kegiatan penawaran dan/atau perdagangan Efek secara keseluruhan.}}
+
+{{1|Apabila kerugian yang ditimbulkan membahayakan sistem Pasar Modal atau kepentingan pemodal atau investor dan/atau masyarakat, atau apabila tidak tercapai penyelesaian atas kerugian yang telah timbul, Otoritas Jasa Keuangan dapat memulai tindakan penyidikan dalam rangka penuntutan tindak pidana.}}
+
+{{1|Tindakan untuk memulai penyidikan oleh penyidik Otoritas Jasa Keuangan dilakukan setelah memperoleh penetapan dari pimpinan Otoritas Jasa Keuangan.}}
+
+{{1|Ayat (3)}}
+
+{{1|Penegakan hukum di bidang Pasar Modal menekankan pada prinsip restoratiue iustice yang menitikberatkan pada upaya pemulihan atau perbaikan kondisi akibat suatu pelanggaran dengan tetap mengupayakan terwujudnya efek jera bagi pelaku pelanggaran.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 40)
+
+### {{1|Pasal 100B}}
+
+{{1|Cukup jelas.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 40)
+
+### {{1|Pasal 100C}}
+
+{{1|Cukup jelas.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 40)
+
+### {{1|Pasal 100D}}
+
+{{1|Ayat (1)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (2)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (3)}}
+
+{{1|Cukup jelas.}}
+
+{{1|Ayat (4)}}
+
+{{1|Materi muatan yang diatur dalam Peraturan Otoritas Jasa Keuangan di antaranya memuat:}}
+
+a. {{1|kriteria mengenai kerugian industri Pasar Modal;}}
+
+b. {{1|penentuan pihak-pihak yang dirugikan;}}
+
+c. {{1|obyek yang dirugikan;}}
+
+d. {{1|mekanisme pembayaran ganti rugi; dan}}
+
+e. {{1|biaya yang dikeluarkan dalam rangka penetapan besarnya ganti rugi dan pemanfaatannya.}}
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 41)
+
 ### Pasal 101
+
+Ayat (1)
+
+Yang dimaksud {{1|dengan "penyidikan atas tindak pidana}} di bidang Pasar {{1|Modal"}} adalah serangkaian tindakan penyidik untuk mencari serta mengumpulkan bukti yang diperlukan sehingga dapat membuat terang tentang tindak pidana di bidang Pasar Modal yang terjadi, menemukan tersangka, serta mengetahui besarnya kerugian yang ditimbulkannya.
+
+Penyidik {{1|Otoritas Jasa Keuangan}} adalah pejabat {{1|atau}} pegawai tertentu di lingkungan {{1|Otoritas Jasa Keuangan}} yang diangkat oleh menteri {{1|yang menyelenggarakan urusan pemerintahan di bidang hukum sebagai penyidik}} sesuai dengan ketentuan peraturan perundang-undangan.
+
+{{1|Ayat (2)}}
+
+{{1|Cukup jelas.}}
+
+Ayat (3)
+
+Cukup jelas.
+
+Ayat (4)
+
+{{1|Cukup jelas.}}
+
+Ayat (5)
+
+Cukup jelas.
+
+Ayat (6)
+
+{{1|Cukup jelas.}}
+
+Ayat {{1|(7)}}
+
+Cukup jelas.
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -5151,6 +6349,10 @@ Yang dimaksud dengan aparat penegak hukum lain dalam ayat ini antara lain aparat
 
 Ayat 7 Cukup jelas
 
+:::
+
+:::
+
 ### Pasal 102
 
 Ayat (1)
@@ -5193,7 +6395,13 @@ Ayat (3)
 
 Cukup jelas
 
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 42)
+
 ### Pasal 103
+
+Cukup jelas.
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -5203,13 +6411,51 @@ Ayat (2)
 
 Cukup jelas
 
+:::
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 43)
+
 ### Pasal 104
+
+{{1|Cukup jelas.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
+
+:::
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 44)
+
+### {{1|Pasal 104A}}
+
+{{1|Cukup jelas.}}
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 45)
 
 ### Pasal 105
 
+Cukup jelas.
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
+
 Cukup jelas
 
+:::
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 46)
+
 ### Pasal 106
+
+{{1|Cukup jelas.}}
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
 
 Ayat (1)
 
@@ -5221,17 +6467,75 @@ Ayat (2)
 
 Yang dimaksud dengan Pihak dalam ayat ini adalah Perusahaan Publik sebagaimana dimaksud dalam Pasal 1 angka 22.
 
+:::
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 47)
+
+### {{1|Pasal 106A}}
+
+{{1|Cukup jelas.}}
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 47)
+
+### {{1|Pasal 106C}}
+
+{{1|Cukup jelas.}}
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 48)
+
 ### Pasal 107
 
+Cukup jelas.
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
+
 Cukup jelas
+
+:::
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 49)
 
 ### Pasal 108
 
+Cukup jelas.
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
+
 Cukup jelas
+
+:::
+
+:::
+
+:::ubah 1 Diubah oleh UU 4/2023 (P2SK) (Pasal 22 angka 50)
 
 ### Pasal 109
 
+Cukup jelas.
+
+:::lama Lihat bunyi sebelum diubah oleh UU 4/2023 (P2SK)
+
 Cukup jelas
+
+:::
+
+:::
+
+:::ubah 1 Disisipkan oleh UU 4/2023 (P2SK) (Pasal 22 angka 51)
+
+### {{1|Pasal 109A}}
+
+{{1|Cukup jelas.}}
+
+:::
 
 ### Pasal 110
 
