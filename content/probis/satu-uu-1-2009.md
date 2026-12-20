@@ -11,8 +11,6 @@ halaman: 318
 ---
 > **Draf untuk pemeriksaan.** Teks Cipta Kerja dan penjelasannya berasal dari konversi otomatis. Hasil OCR dapat keliru, termasuk angka dan rujukan pasal. Cocokkan dengan PDF asli sebelum mengutip. Riwayat menampilkan UU 11/2020 dan Perpu 2/2022 secara berurutan.
 >
-> **Draf untuk pemeriksaan.** Teks Cipta Kerja dan penjelasannya berasal dari konversi otomatis. Hasil OCR dapat keliru, termasuk angka dan rujukan pasal. Cocokkan dengan PDF asli sebelum mengutip. Riwayat menampilkan UU 11/2020 dan Perpu 2/2022 secara berurutan.
->
 > **Naskah Satu Naskah (konsolidasi tidak resmi).** Teks ini menggabungkan UU 1/2009 tentang Penerbangan dengan perubahannya supaya mudah dibaca. Yang berlaku tetap naskah resmi masing-masing undang-undang.
 >
 > **Keterangan warna:**
@@ -378,8 +376,6 @@ f. peningkatan keselamatan, keamanan, dan pelayanan penerbangan.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 1); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 1)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 1); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 1)
-
 ### Pasal 13
 
 (1) Pesawat Udara, mesin Pesawat Udara, dan baling-baling Pesawat Terbang yang akan dibuat untuk digunakan secara sah {{2|(eligiblel}} harus memiliki rancang bangun.
@@ -389,22 +385,6 @@ f. peningkatan keselamatan, keamanan, dan pelayanan penerbangan.
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 (1) Pesawat udara, mesin pesawat udara, dan baling-baling pesawat terbang yang akan dibuat untuk digunakan secara sah (eligible) harus memiliki rancang bangun.
-
-(2) Rancang bangun pesawat udara, mesin pesawat udara, dan baling-baling pesawat terbang sebagaimana dimaksud pada ayat (1) harus mendapat persetujuan dari Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-(1) Pesawat Udara, mesin Pesawat Udara, dan baling-baling Pesawat Terbang yang akan dibuat untuk digunakan secara sah {{2|(eligiblel harus}} memiliki rancang bangun.
-
-{{2|_426_}}
-
-(2) Rancang bangun Pesawat Udara, mesin Pesawat Udara, dan baling-baling Pesawat Terbang sebagaimana dimaksud pada ayat (1) harus mendapat persetujuan {{1|dari Pemerintah Pusat.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Pesawat udara, mesin pesawat udara, dan baling-baling pesawat terbang yang akan dibuat untuk digunakan secara sah (eligible) }:,arus memiliki rancang bangun.
 
 (2) Rancang bangun pesawat udara, mesin pesawat udara, dan baling-baling pesawat terbang sebagaimana dimaksud pada ayat (1) harus mendapat persetujuan dari Pemerintah Pusat.
 
@@ -424,23 +404,7 @@ f. peningkatan keselamatan, keamanan, dan pelayanan penerbangan.
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 2); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 2)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 2); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 2)
-
 ### Pasal 14
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -460,23 +424,7 @@ Setiap orang yang melakukan kegiatan rancang bangun pesawat udara, mesin pesawat
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 3); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 3)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 3); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 3)
-
 ### Pasal 15
-
-Pesawat Udara, mesin Pesawat Udara, atau baling-baling Pesawat Terbang yang dibuat berdasarkan rancang bangun sebagaimana dimaksud dalam Pasal 13 untuk diproduksi harus memiliki sertifikat tipe.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Pesawat udara, mesin pesawat udara, atau baling-baling pesawat terbang yang dibuat berdasarkan rancang bangun sebagaimana dimaksud dalam Pasal 13 untuk diproduksi harus memiliki sertifikat tipe.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Pesawat Udara, mesin Pesawat Udara, atau baling-baling Pesawat Terbang yang dibuat berdasarkan rancang bangun sebagaimana dimaksud dalam Pasal 13 untuk diproduksi harus memiliki sertifikat tipe.
 
@@ -498,27 +446,7 @@ Pesawat udara, mesin pesawat udara, atau baling-baling pesawat terbang yang dibu
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 4); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 4)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 4); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 4)
-
 ### Pasal 16
-
-(1) Setiap Pesawat Udara, mesin Pesawat Udara, dan baling-baling Pesawat Terbang yang dirancang dan diproduksi di luar negeri dan diimpor ke Indonesia harus mendapat {{2|sertiflkat}} validasi tipe.
-
-(2) Sertifikat validasi tipe sebagaimana dimaksud pada ayat (1) dilaksanakan berdasarkan perjanjian antarnegara di bidang Kelaikudaraan.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Setiap pesawat udara, mesin pesawat udara, dan baling-baling pesawat terbang yang dirancang dan diproduksi di luar negeri dan diimpor ke Indonesia harus mendapat sertifikat validasi tipe.
-
-(2) Sertifikat validasi tipe sebagaimana dimaksud pada ayat (1) dilaksanakan berdasarkan perjanjian antarnegara di bidang kelaikudaraan.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Setiap Pesawat Udara, mesin Pesawat Udara, dan baling-baling Pesawat Terbang yang dirancang dan diproduksi di luar negeri dan diimpor ke Indonesia harus mendapat {{2|sertiflkat}} validasi tipe.
 
@@ -546,23 +474,7 @@ Pesawat udara, mesin pesawat udara, atau baling-baling pesawat terbang yang dibu
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 5); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 5)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 5); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 5)
-
 ### Pasal 17
-
-Setiap perubahan terhadap rancang bangun Pesawat Udara, mesin Pesawat Udara, atau baling-baling Pesawat Terbang yang telah mendapat {{2|sertifrkat}} tipe sebagaimana dimaksud dalam Pasal 15 harus mendapat {{2|persetqjuan}} dari Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Setiap perubahan terhadap rancang bangun pesawat udara, mesin pesawat udara, atau baling-baling pesawat terbang yang telah mendapat sertifikat tipe sebagaimana dimaksud dalam Pasal 15 harus mendapat persetujuan dari Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Setiap perubahan terhadap rancang bangun Pesawat Udara, mesin Pesawat Udara, atau baling-baling Pesawat Terbang yang telah mendapat {{2|sertifrkat}} tipe sebagaimana dimaksud dalam Pasal 15 harus mendapat {{2|persetqjuan}} {{1|dari Pemerintah Pusat.}}
 
@@ -592,23 +504,7 @@ c. amendemen sertifikat tipe (amendment).
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 6); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 6)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 6); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 6)
-
 ### Pasal 18
-
-Ketentuan lebih lanjut mengenai tata cara dan prosedur mendapatkan persetujuan rancang bangun, kegiatan rancang bangun, perubahan rancang bangun Pesawat Udara, {{2|sertilikat}} validasi tipe, dan {{2|sertiflkat}} tipe diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai tata cara dan prosedur mendapatkan persetujuan rancang bangun, kegiatan rancang bangun, perubahan rancang bangun pesawat udara, sertifikat validasi tipe, dan sertifikat tipe diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai tata cara dan prosedur mendapatkan persetujuan rancang bangun, kegiatan rancang bangun, perubahan rancang bangun Pesawat Udara, {{2|sertilikat}} validasi tipe, {{1|dan}} {{2|sertiflkat}} {{1|tipe}} diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -626,31 +522,11 @@ Ketentuan lebih lanjut mengenai tata cara dan prosedur mendapatkan surat persetu
 
 :::
 
-:::
-
-:::
-
 **Bagian Kedua — Produksi Pesawat Udara**
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 7); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 7)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 7); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 7)
-
 ### Pasal 19
-
-(1) Setiap badan hukum Indonesia yang melakukan kegiatan produksi dan/atau perakitan Pesawat Udara, mesin Pesawat Udara, dan/atau baling-baling Pesawat Terbang wajib memiliki sertifikat produksi.
-
-(2) Ketentuan lebih lanjut mengenai sertifikat produksi sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Setiap badan hukum Indonesia yang melakukan kegiatan produksi dan/atau perakitan pesawat udara, mesin pesawat udara, dan/atau baling-baling pesawat terbang wajib memiliki sertifikat produksi.
-
-(2) Ketentuan lebih lanjut mengenai sertifikat produksi sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Setiap badan hukum Indonesia yang melakukan kegiatan produksi dan/atau perakitan Pesawat Udara, mesin Pesawat Udara, dan/atau baling-baling Pesawat Terbang wajib memiliki sertifikat produksi.
 
@@ -690,23 +566,7 @@ f. sistem pemeriksaan produk dan pengujian produksi.
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 8); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 8)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 8); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 8)
-
 ### Pasal 20
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -726,23 +586,7 @@ Ketentuan lebih lanjut mengenai tata cara dan prosedur memperoleh sertifikat pro
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 9); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 9)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 9); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 9)
-
 ### Pasal 21
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -762,12 +606,6 @@ Proses sertifikasi pesawat udara, mesin pesawat udara, dan baling-baling pesawat
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 10); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 10)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 10); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 10)
-
 ### Pasal 22
 
 {{2|Dihapus.}}
@@ -780,21 +618,7 @@ Dihapus.
 
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
 Proses sertifikasi sebagaimana dimaksud dalam Pasal 21 dikenakan biaya.
-
-:::
-
-:::
 
 :::
 
@@ -826,19 +650,7 @@ e. dimiliki oleh warga negara asing atau badan hukum asing yang pesawat udaranya
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 11); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 11)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 11); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 11)
-
 ### Pasal 26
-
-Pesawat Udara yang telah didaftarkan dan memenuhi persyaratan sebagaimana dimaksud dalam Pasal 25 diterbitkan {{2|sertilikat}} pendaftaran.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Pesawat udara yang telah didaftarkan dan memenuhi persyaratan sebagaimana dimaksud dalam Pasal 25 diterbitkan sertifikat pendaftaran.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Pesawat Udara {{1|yang telah didaftarkan dan memenuhi persyaratan}} sebagaimana dimaksud dalam Pasal 25 {{1|diterbitkan}} {{2|sertilikat}} pendaftaran.
 
@@ -865,10 +677,6 @@ e. bukti terpenuhinya persyaratan pengadaan pesawat udara.
 (2) Pesawat udara yang telah memenuhi persyaratan sebagaimana dimaksud pada ayat (1) diberi sertifikat pendaftaran.
 
 (3) Sertifikat pendaftaran sebagaimana dimaksud pada ayat (2) berlaku selama 3
-
-:::
-
-:::
 
 :::
 
@@ -922,19 +730,7 @@ b. tidak dapat mempertahankan sertifikat kelaikudaraan secara terus-menerus sela
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 12); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 12)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 12); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 12)
-
 ### Pasal 30
-
-Ketentuan lebih lanjut mengenai tata cara dan prosedur pendaftaran dan penghapusan tanda pendaftaran dan tanda kebangsaan Indonesia serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai tata cara dan prosedur pendaftaran dan penghapusan tanda pendaftaran dan tanda kebangsaan Indonesia serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai tata cara dan prosedur pendaftaran dan penghapusan tanda pendaftaran dan tanda kebangsaan Indonesia serta {{1|kriteria, jenis, besaran denda, dan tata cara pengenaan}} sanksi administratif diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -954,23 +750,7 @@ Ketentuan lebih lanjut mengenai tata cara dan prosedur pendaftaran dan penghapus
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 13); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 13)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 13); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 13)
-
 ### Pasal 31
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -990,23 +770,7 @@ Proses sertifikasi pendaftaran pesawat udara sebagaimana dimaksud dalam Pasal 26
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 14); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 14)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 14); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 14)
-
 ### Pasal 32
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -1026,12 +790,6 @@ Proses sertifikasi pendaftaran pesawat udara sebagaimana dimaksud dalam Pasal 31
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 15); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 15)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 15); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 15)
-
 ### Pasal 33
 
 {{2|Dihapus.}}
@@ -1044,21 +802,7 @@ Dihapus.
 
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
 Ketentuan lebih lanjut mengenai lembaga penyelenggara pelayanan umum, serta proses dan biaya sertifikasi diatur dalam Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -1088,21 +832,7 @@ Sertifikat kelaikudaraan standar diberikan untuk pesawat terbang kategori transp
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 16); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 16)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 16); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 16)
-
 ### Pasal 37
-
-Sertifikat Kelaikudaraan standar sebagaimana dimaksud dalam Pasal 36 terdiri atas:
-
-a. {{2|sertilikat}} Kelaikudaraan standar pertama (initial {{2|ainaorthiness ertificate)}} yang diberikan untuk Pesawat Udara pertama kali dioperasikan oleh Setiap Orang; dan b sertifikat Kelaikudaraan standar lanjutan {{2|(antinous ainu orthiness ertificatel}} yang diberikan untuk Pesawat Udara setelah sertifikat {{2|Kelaikudaraan}} standar pertama dan akan dioperasikan secara terus menerus.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Sertifikat kelaikudaraan standar sebagaimana dimaksud dalam Pasal 36 terdiri atas: a sertifikat kelaikudaraan standar pertama (initial airutorthiness certificate) yang diberikan untuk pesawat udara pertama kali dioperasikan oleh setiap orang; dan b sertifikat kelaikudaraan standar lanjutan (continous airworthiness certificatel yang diberikan untuk pesawat udara setelah sertifikat kelaikudaraatT standar pertama dan akan dioperasikan secara terus menerus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Sertifikat Kelaikudaraan standar sebagaimana dimaksud dalam Pasal 36 terdiri atas:
 
@@ -1152,10 +882,6 @@ g. memenuhi ketentuan standar kebisingan dan standar emisi gas buang.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 38
 
 Sertifikat kelaikudaraan khusus diberikan untuk pesawat udara yang penggunaannya khusus secara terbatas (restricted), percobaan (experimental), dan kegiatan penerbangan yang bersifat khusus.
@@ -1172,19 +898,7 @@ c. pencabutan sertifikat.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 17); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 17)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 17); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 17)
-
 ### Pasal 40
-
-Ketentuan lebih lanjut mengenai tata cara dan prosedur untuk memperoleh sertifikat Kelaikudaraan dan kriteria, jenis, besaran denda, dan tata cara {{2|pengen€ran}} sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai tata cara dan prosedur untuk memperoleh sertifikat kelaikudaraan dan kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai tata cara dan prosedur untuk memperoleh sertifikat Kelaikudaraan dan {{1|kriteria, jenis, besaran denda, dan tata cara}} {{2|pengen€ran}} sanksi administratif diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -1202,39 +916,11 @@ Ketentuan lebih lanjut mengenai tata cara dan prosedur untuk memperoleh sertifik
 
 :::
 
-:::
-
-:::
-
 **Bagian Kedua — Operasi Pesawat Udara**
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 18); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 18)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 18); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 18)
-
 ### Pasal 41
-
-(1) Setiap Orang yang mengoperasikan Pesawat Udara untuk kegiatan Angkutan Udara wajib memiliki sertifikat.
-
-(2) {{2|Sertifrkat}} sebagaimana dimaksud pada ayat (1) terdiri atas:
-
-a. {{2|sertilikat}} operator Pesawat Udara (air operator {{2|ertificatel}} yang diberikan kepada badan hukum Indonesia yang mengoperasikan Pesawat Udara Sipil untuk Angkutan Udara Niaga; atau
-
-b. {{2|sertiflkat}} pengoperasian Pesawat Udara (operating {{2|ertificatel}} yang diberikan kepada orang atau badan hukum Indonesia yang Pesawat Udara Sipil untuk Angkutan Udara Bukan Niaga.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Setiap orang yang mengoperasikan pesawat udara untuk kegiatan angkutan udara wajib memiliki sertifikat.
-
-(2) Sertifikat sebagaimana dimaksud pada ayat (1) terdiri atas:
-
-a. sertifikat operator pesawat udara (air operator certificatel yang diberikan kepada badan hukum Indonesia yang mengoperasikan pesawat udara sipil untuk angkutan udara niaga; atau
-
-b. sertifikat pengoperasian pesawat udara (operating certificatel yang diberikan kepada orang atau badan hukum Indonesia yang mengoperasikan pesawat udara sipil untuk angkutan udara bukan niaga.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Setiap Orang yang mengoperasikan Pesawat Udara untuk kegiatan Angkutan Udara wajib memiliki sertifikat.
 
@@ -1274,23 +960,7 @@ b. sertifikat pengoperasian pesawat udara (operating certificate), yang diberika
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 19); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 19)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 19); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 19)
-
 ### Pasal 42
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -1336,23 +1006,7 @@ m. memiliki pedoman sistem manajemen keselamatan (safety management system manua
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 20); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 20)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 20); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 20)
-
 ### Pasal 43
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -1380,10 +1034,6 @@ e. memiliki standar perawatan pesawat udara.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 44
 
 Setiap orang yang melanggar ketentuan sertifikat operasi pesawat udara sebagaimana dimaksud dalam Pasal 41 ayat (1) dikenakan sanksi administratif berupa:
@@ -1396,19 +1046,7 @@ c. pencabutan sertifikat.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 21); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 21)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 21); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 21)
-
 ### Pasal 45
-
-Ketentuan lebih lanjut mengenai tata cara dan prosedur memperoleh {{2|sertifrkat}} operator Pesawat Udara atau {{2|sertilikat}} pengoperasian Pesawat Udara dan kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai tata cara dan prosedur memperoleh sertifikat operator pesawat udara atau sertifikat pengoperasian pesawat udara dan kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai tata cara dan prosedur memperoleh {{2|sertifrkat}} operator Pesawat Udara atau {{2|sertilikat}} pengoperasian Pesawat Udara dan {{1|kriteria, jenis, besaran denda, dan tata cara pengenaan}} sanksi administratif diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -1426,13 +1064,7 @@ Ketentuan lebih lanjut mengenai tata cara dan prosedur memperoleh sertifikat ope
 
 :::
 
-:::
-
-:::
-
 **Bagian Ketiga — Perawatan Pesawat Udara**
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 22); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 22)
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 22); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 22)
 
@@ -1440,21 +1072,7 @@ Ketentuan lebih lanjut mengenai tata cara dan prosedur memperoleh sertifikat ope
 
 (1) Setiap Orang yang mengoperasikan Pesawat Udara wajib merawat Pesawat Udara, mesin Pesawat Udara, baling-baling Pesawat Terbang, dan komponennya untuk mempertahankan keandalan dan Kelaikudaraan secara berkelanjutan.
 
-(2) Dalam perawatan Pesawat Udara, mesin Pesawat Udara, baling-baling Pesawat Terbang, dan komponennya sebagaimana dimaksud pada ayat (1), Setiap Orang harus membuat program perawatan Pesawat Udara yang disahkan oleh Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Setiap orang yang mengoperasikan pesawat udara wajib merawat pesawat udara, mesin pesawat udara, baling-baling pesawat terbang, dan komponennya untuk mempertahankan keandalan dan kelaikudaraan secara berkelanjutan.
-
-(2) Dalam perawatan pesawat udara, mesin pesawat udara, baling-baling pesawat terbang, dan komponennya sebagaimana dimaksud pada ayat (1), setiap orang harus membuat program perawatan pesawat udara yang disahkan oleh Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-(1) Setiap Orang yang mengoperasikan Pesawat Udara wajib merawat Pesawat Udara, mesin Pesawat Udara, baling-baling Pesawat Terbang, dan komponennya untuk mempertahankan keandalan dan Kelaikudaraan secara berkelanjutan.
-
-{{2|l2l}} Dalam perawatan Pesawat Udara, mesin Pesawat Udara, baling-baling Pesawat Terbang, dan komponennya sebagaimana dimaksud pada ayat (1), Setiap Orang harus membuat program perawatan Pesawat Udara yang disahkan oleh {{1|Pemerintah Pusat.}}
+(2) Dalam perawatan Pesawat Udara, mesin Pesawat Udara, baling-baling Pesawat Terbang, dan komponennya sebagaimana dimaksud pada ayat (1), Setiap Orang harus membuat program perawatan Pesawat Udara yang disahkan oleh {{1|Pemerintah Pusat.}}
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
@@ -1476,31 +1094,7 @@ Ketentuan lebih lanjut mengenai tata cara dan prosedur memperoleh sertifikat ope
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 23); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 23)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 23); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 23)
-
 ### Pasal 47
-
-Perawatan Pesawat Udara, mesin Pesawat Udara, baling-baling Pesawat Terbang, dan komponennya sebagaimana dimaksud dalam Pasal 46 hanya dapat dilakukan oleh:
-
-a. perusahaan Angkutan Udara yang telah memiliki sertifikat operator Pesawat Udara;
-
-b. badan hukum organisasi perawatan Pesawat Udara yang telah memiliki sertifikat organisasi perawatan Pesawat Udara {{2|(approued maintenane organizationl; alau}}
-
-c. personel ahli perawatan Pesawat Udara yang telah memiliki Lisensi ahli perawatan Pesawat Udara (aircrafi maintenance engineer licensel.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Perawatan pesawat udara, mesin pesawat udara, serta baling-baling pesawat terbang dan komponennya sebagaimana dimaksud dalam Pasal 46 hanya dapat dilakukan oleh:
-
-a. perusahaan angkutan udara yang telah memiliki sertifikat operator pesawat udara; b badan hukum organisasi perawatan pesawat udara yang telah memiliki sertifikat organisasi perawatan pesawat udara (approu e d maintenance org anizationl ; atau c personel ahli perawatan pesawat udara yang telah memiliki lisensi ahli perawatan pesawat udara (aircrafi maintenance engineer licensel.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Perawatan Pesawat Udara, mesin Pesawat Udara, baling-baling Pesawat Terbang, dan komponennya sebagaimana dimaksud dalam Pasal 46 hanya dapat dilakukan oleh:
 
@@ -1536,23 +1130,7 @@ c. personel ahli perawatan pesawat udara yang telah memiliki lisensi ahli perawa
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 24); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 24)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 24); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 24)
-
 ### Pasal 48
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -1586,23 +1164,7 @@ g. memiliki pedoman sistem manajemen keselamatan.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 25); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 25)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 25); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 25)
-
 ### Pasal 49
-
-Sertifikat organisasi perawatan Pesawat Udara sebagaimana dimaksud dalam Pasal 47 huruf b dapat diberikan kepada organisasi perawatan Pesawat Udara {{2|(approued maintenance organizationl}} di luar negeri yang memenuhi persyaratan setelah memiliki sertifikat organisasi perawatan Pesawat Udara yang diterbitkan oleh otoritas penerbangan negara yang bersangkutan.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Sertifikat organisasi perawatan pesawat udara sebagaimana dimaksud dalam Pasal 47 huruf b dapat diberikan kepada organisasi perawatan pesawat udara di luar negeri yang memenuhi persyaratan setelah memiliki sertifikat organisasi perawatan pesawat udara yang diterbitkan oleh otoritas penerbangan negara yang bersangkutan.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Sertifikat organisasi perawatan Pesawat Udara sebagaimana dimaksud dalam Pasal 47 huruf b dapat diberikan kepada organisasi perawatan Pesawat Udara {{2|(approued maintenance organizationl}} di luar negeri yang memenuhi persyaratan setelah memiliki sertifikat organisasi perawatan Pesawat Udara yang diterbitkan oleh otoritas penerbangan negara yang bersangkutan.
 
@@ -1622,23 +1184,7 @@ Sertifikat organisasi perawatan pesawat udara sebagaimana dimaksud dalam Pasal 4
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 26); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 26)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 26); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 26)
-
 ### Pasal 50
-
-Setiap Orang yang melanggar ketentuan perawatan Pesawat Udara sebagaimana dimaksud dalam Pasal 47 dikenai sanksi administratif.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Setiap orang yang melanggar ketentuan perawatan pesawat udara sebagaimana dimaksud dalam Pasal 47 dikenai sanksi administratif.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Setiap Orang yang melanggar ketentuan perawatan Pesawat Udara sebagaimana dimaksud dalam Pasal 47 {{1|dikenai}} sanksi administratif.
 
@@ -1662,23 +1208,7 @@ b. pencabutan sertifikat.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 27); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 27)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 27); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 27)
-
 ### Pasal 51
-
-Ketentuan lebih lanjut mengenai tata cara, prosedur, dan pemberian sertifikat organisasi perawatan Pesawat Udara dan Lisensi ahli perawatan Pesawat Udara dan kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai tata cara, prosedur, dan pemberian sertifikat organisasi perawatan pesawat udara dan lisensi ahli perawatan pesawat udara dan kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai tata cara, prosedur, dan pemberian sertifikat organisasi perawatan Pesawat Udara dan Lisensi ahli perawatan Pesawat Udara dan {{1|kriteria, jenis, besaran denda, dan tata cara pengenaan}} sanksi administratif diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -1691,10 +1221,6 @@ Ketentuan lebih lanjut mengenai tata cara, prosedur, dan pemberian sertifikat or
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai tata cara, prosedur, dan pemberian sertifikat organisasi perawatan pesawat udara dan lisensi ahli perawatan pesawat udara dan pemberian sanksi administratif diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -1766,23 +1292,7 @@ Ketentuan lebih lanjut mengenai keselamatan dan keamanan dalam pesawat udara, ke
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 28); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 28)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 28); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 28)
-
 ### Pasal 58
-
-(1) Setiap personel Pesawat Udara wajib memiliki Lisensi atau Sertifikat Kompetensi.
-
-(2) Personel Pesawat Udara yang terkait langsung dengan pelaksanaan pengoperasian Pesawat Udara wajib memiliki Lisensi yang sah dan masih berlaku.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Setiap personel pesawat udara wajib memiliki lisensi atau sertifikat kompetensi.
-
-(2) Personel pesawat udara yang terkait langsung dengan pelaksanaan pengoperasian pesawat udara wajib memiliki lisensi yang sah dan masih berlaku.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Setiap personel Pesawat Udara wajib memiliki Lisensi atau Sertifikat Kompetensi.
 
@@ -1818,10 +1328,6 @@ d. lulus ujian.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 59
 
 (1) Personel pesawat udara yang telah memiliki lisensi wajib:
@@ -1842,19 +1348,7 @@ c. pencabutan lisensi.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 29); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 29)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 29); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 29)
-
 ### Pasal 60
-
-Lisensi personel Pesawat Udara yang diberikan oleh negara lain dapat diakui melalui pengesahan oleh Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Lisensi personel pesawat udara yang diberikan oleh negara lain dapat diakui melalui pengesahan oleh Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Lisensi personel Pesawat Udara yang diberikan oleh negara lain dapat diakui melalui pengesahan oleh {{1|Pemerintah Pusat.}}
 
@@ -1874,23 +1368,7 @@ Lisensi personel pesawat udara yang diberikan oleh negara lain dapat diakui mela
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 30); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 30)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 30); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 30)
-
 ### Pasal 61
-
-Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh Lisensi, atau {{2|Sertiflkat}} Kompetensi dan lembaga pendidikan dan/atau sertifikat pelatihan diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh lisensi, atau sertifikat kompetensi dan lembaga pendidikan dan/atau sertifikat pelatihan diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh Lisensi, atau {{2|Sertiflkat}} Kompetensi dan lembaga pendidikan dan/atau {{1|sertifikat}} pelatihan diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -1903,10 +1381,6 @@ Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh l
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh lisensi, atau sertifikat kompetensi dan lembaga pendidikan dan/atau pelatihan diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -1942,39 +1416,7 @@ c. pencabutan sertifikat.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 31); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 31)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 31); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 31)
-
 ### Pasal 63
-
-(1) Pesawat Udara yang dapat dioperasikan di wilayah Negara Kesatuan Republik Indonesia hanya Pesawat Udara Indonesia.
-
-(2) Dalam keadaan tertentu dan dalam waktu terbatas Pesawat Udara {{2|Sipil}} Asing dapat dioperasikan setelah mendapat {{2|persetqiuan}} dari Pemerintah Pusat.
-
-(3) Pesawat Udara Sipil Asing dapat dioperasikan oleh perusahaan Angkutan Udara nasional untuk penerbangan ke dan dari luar negeri setelah adanya {{2|perjanj}} ian antarnegara.
-
-(4) Pesawat Udara Sipil Asing yang akan dioperasikan sebagaimana dimaksud pada ayat {{2|(2)}} dan ayat {{2|(3)}} harus memenuhi persyaratan Kelaikudaraan yang ditetapkan oleh Pemerintah Pusat.
-
-(5) Setiap Orang yang melanggar ketentuan sebagaimana dimaksud pada ayat (1), ayat (2), ayat (3), dan ayat (4) dikenai sanksi administratif.
-
-(6) Ketentuan lebih lanjut mengenai pengoperasian Pesawat Udara Sipil serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (5) diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Pesawat udara yang dapat dioperasikan di wilayah Negara Kesatuan Republik Indonesia hanya pesawat udara Indonesia.
-
-(2) Dalam keadaan tertentu dan dalam waktu terbatas pesawat udara asing dapat dioperasikan setelah mendapat persetujuan dari Pemerintah Pusat.
-
-(3) Pesawat udara sipil asing dapat dioperasikan oleh perusahaan angkutan udara nasional untuk penerbangan ke dan dari luar negeri setelah adanya perj anj ian antarnegara.
-
-(4) Pesawat udara sipil asing yang akan dioperasikan sebagaimana dimaksud pada ayat (1) dan ayat (2) harus memenuhi persyaratan kelaikudaraan yang ditetapkan oleh Pemerintah Pusat.
-
-(5) Setiap orang yang melanggar ketentuan sebagaimana dimaksud pada ayat (1), ayat (2), ayat (3), dan ayat (4) dikenai sanksi administratif.
-
-(6) Ketentuan lebih lanjut mengenai pengoperasian pesawat udara sipil serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (5) diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Pesawat Udara yang dapat dioperasikan di wilayah Negara Kesatuan Republik Indonesia hanya Pesawat Udara Indonesia.
 
@@ -1984,7 +1426,7 @@ c. pencabutan sertifikat.
 
 (4) Pesawat Udara Sipil Asing yang akan dioperasikan sebagaimana dimaksud pada ayat {{2|(2)}} dan ayat {{2|(3)}} harus memenuhi persyaratan Kelaikudaraan {{1|yang ditetapkan oleh Pemerintah Pusat.}}
 
-(5) Setiap Orang yang melanggar ketentuan sebagaimana dimaksud pada ayat (1), ayat {{2|(2]',}} ayat (3), dan ayat (4) {{1|dikenai}} sanksi administratif.
+(5) Setiap Orang yang melanggar ketentuan sebagaimana dimaksud pada ayat (1), ayat (2), ayat (3), dan ayat (4) {{1|dikenai}} sanksi administratif.
 
 (6) Ketentuan lebih lanjut mengenai pengoperasian Pesawat Udara Sipil {{1|serta kriteria, jenis, besaran denda,}} dan {{1|tata cara pengenaan}} sanksi administratif sebagaimana dimaksud pada ayat (5) diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -2030,23 +1472,7 @@ c. pencabutan sertifikat.
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 32); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 32)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 32); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 32)
-
 ### Pasal 64
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -2064,29 +1490,13 @@ Proses sertifikasi kelaikudaraan sebagaimana dimaksud dalam Pasal 34 ayat (2), s
 
 :::
 
-:::
-
-:::
-
 ### Pasal 65
 
 Proses sertifikasi dan lisensi sebagaimana dimaksud dalam Pasal 64 dikenakan biaya.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 33); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 33)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 33); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 33)
-
 ### Pasal 66
-
-Ketentuan lebih lanjut mengenai proses dan biaya sertifikasi diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai proses dan biaya sertifikasi diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai proses dan biaya sertifikasi diatur dalam Peraturan {{1|Pemerintah.}}
 
@@ -2104,31 +1514,11 @@ Ketentuan lebih lanjut mengenai lembaga penyelenggara pelayanan umum, serta pros
 
 :::
 
-:::
-
-:::
-
 **Bagian Kedelapan — Pesawat Udara Negara**
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 34); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 34)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 34); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 34)
-
 ### Pasal 67
-
-(1) Setiap Pesawat Udara Negara yang dibuat dan dioperasikan harus memenuhi standar rancang bangun, produksi, dan Kelaikudaraan yang ditetapkan oleh Pemerintah Pusat.
-
-(2) Pesawat Udara Negara sebagaimana dimaksud pada ayat (1) wajib memiliki tanda identitas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Setiap pesawat udara negara yang dibuat dan dioperasikan harus memenuhi standar rancang bangun, produksi, dan kelaikudaraan yang ditetapkan oleh Pemerintah Pusat.
-
-(2) Pesawat udara negara sebagaimana dimaksud pada ayat (1) wajib memiliki tanda identitas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Setiap Pesawat Udara Negara yang dibuat dan dioperasikan harus memenuhi standar rancang bangun, produksi, dan Kelaikudaraan {{1|yang ditetapkan oleh Pemerintah Pusat.}}
 
@@ -2147,10 +1537,6 @@ Ketentuan lebih lanjut mengenai lembaga penyelenggara pelayanan umum, serta pros
 (1) Setiap pesawat udara negara yang dibuat dan dioperasikan harus memenuhi standar rancang bangun, produksi, dan kelaikudaraan.
 
 (2) Pesawat udara negara sebagaimana dimaksud pada ayat (1) wajib memiliki tanda identitas.
-
-:::
-
-:::
 
 :::
 
@@ -2258,19 +1644,7 @@ b. angkutan udara niaga luar negeri.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 35); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 35)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 35); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 35)
-
 ### Pasal 84
-
-Angkutan Udara Niaga dalam negeri hanya dapat dilakukan oleh Badan Usaha Angkutan Udara nasional yang telah {{2|memenuhi}} Perizinan Berusaha dari Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Angkutan udara niaga dalam negeri hanya dapat dilakukan oleh badan usaha angkutan udara nasional yang telah memenuh i Perizinan Berusaha dari Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Angkutan Udara Niaga dalam negeri hanya dapat dilakukan oleh Badan Usaha Angkutan Udara nasional yang telah {{2|memenuhi}} {{1|Perizinan Berusaha dari Pemerintah Pusat.}}
 
@@ -2290,35 +1664,7 @@ Angkutan udara niaga dalam negeri hanya dapat dilakukan oleh badan usaha angkuta
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 36); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 36)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 36); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 36)
-
 ### Pasal 85
-
-(1) Angkutan Udara Niaga berjadwal dalam negeri hanya dapat dilakukan oleh Badan Usaha Angkutan Udara nasional yang telah memenuhi Perizinan Berusaha terkait Angkutan Udara Niaga berjadwal.
-
-(2) Badan Usaha Angkutan Udara niaga berjadwal sebagaimana dimaksud pada ayat (1) dalam keadaan tertentu dan bersifat sementara dapat melakukan kegiatan Angkutan Udara Niaga tidak berjadwal setelah mendapat persetujuan dari Pemerintah Pusat.
-
-(3) Kegiatan Angkutan Udara Niaga tidak berjadwal yang bersifat sementara sebagaimana dimaksud pada ayat (2) dapat dilakukan atas inisiatif instansi pemerintah dan/atau atas permintaan Badan Usaha Angkutan Udara niaga nasional.
-
-(4) Kegiatan Angkutan Udara Niaga tidak berjadwal yang dilaksanakan oleh Badan Usaha Angkutan Udara niaga berjadwal sebagaimana dimaksud pada ayat (2) tidak menyebabkan terganggunya pelayanan pada rute yang menjadi tanggung jawabnya dan pada rute yang masih dilayani oleh Badan Usaha Angkutan Udara niaga berjadwal lainnya.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Angkutan udara niaga berjadwal dalam negeri hanya dapat dilakukan oleh badan usaha angkutan udara nasional yang telah memenuhi Perizinan Berusaha terkait angkutan udara niaga berjadwal.
-
-(2) Badan usaha angkutan udara niaga berjadwal sebagaimana dimaksud pada ayat (1) dalam keadaan tertentu dan bersifat sementara dapat melakukan kegiatan angkutan udara niaga tidak berjadwal setelah mendapat persetujuan dari Pemerintah Pusat.
-
-(3) Kegiatan angkutan udara niaga tidak berjadwal yang bersifat sementara sebagaimana dimaksud pada ayat (2) dapat dilakukan atas inisiatif instansi Pemerintah dan/atau atas permintaan badan usaha angkutan udara niaga nasional.
-
-(4) Kegiatan angkutan udara niaga tidak berjadwal yang dilaksanakan oleh badan usaha angkutan udara niaga berjadwal sebagaimana dimaksud pada ayat (2) tidak menyebabkan terganggunya pelayanan pada rute yang menjadi tanggung jawabnya dan pada rute yang masih dilayani oleh badan usaha angkutan udara niaga berjadwal lainnya.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Angkutan Udara Niaga berjadwal dalam negeri hanya dapat dilakukan oleh Badan Usaha Angkutan Udara nasional yang telah {{1|memenuhi Perizinan Berusaha terkait}} Angkutan Udara Niaga berjadwal.
 
@@ -2349,10 +1695,6 @@ Angkutan udara niaga dalam negeri hanya dapat dilakukan oleh badan usaha angkuta
 (3) Kegiatan angkutan udara niaga tidak berjadwal yang bersifat sementara sebagaimana dimaksud pada ayat (2) dapat dilakukan atas inisiatif instansi Pemerintah dan/atau atas permintaan badan usaha angkutan udara niaga nasional.
 
 (4) Kegiatan angkutan udara niaga tidak berjadwal yang dilaksanakan oleh badan usaha angkutan udara niaga berjadwal sebagaimana dimaksud pada ayat (2) tidak menyebabkan terganggunya pelayanan pada rute yang menjadi tanggung jawabnya dan pada rute yang masih dilayani oleh badan usaha angkutan udara niaga berjadwal lainnya.
-
-:::
-
-:::
 
 :::
 
@@ -2398,35 +1740,7 @@ Angkutan udara niaga dalam negeri hanya dapat dilakukan oleh badan usaha angkuta
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 37); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 37)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 37); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 37)
-
 ### Pasal 91
-
-(1) Angkutan Udara Niaga tidak berjadwal dalam negeri hanya dapat dilakukan oleh Badan Usaha Angkutan Udara nasional yang telah memenuhi {{2|Peizinar,}} Berusaha dari Pemerintah Pusat.
-
-(2) Angkutan Udara Niaga tidak berjadwal dalam negeri sebagaimana dimaksud pada ayat (1) dilaksanakan berdasarkan persetujuan terbang {{2|fflight approuatl.}}
-
-(3) Badan Usaha Angkutan Udara niaga tidak berjadwal dalam negeri dalam keadaan tertentu dan bersifat sementara dapat melakukan kegiatan Angkutan Udara Niaga berjadwal setelah mendapat persetujuan dari Pemerintah Pusat.
-
-(4) Kegiatan Angkutan Udara Niaga berjadwal yang bersifat sementara sebagaimana dimaksud pada ayat (3) dapat dilakukan atas inisiatif instansi pemerintah, Pemerintah Daerah, dan/atau Badan Usaha Angkutan Udara niaga nasional.
-
-(5) Kegiatan Angkutan Udara Niaga berjadwal sebagaimana dimaksud pada ayat (3) tidak menyebabkan terganggunya pelayanan Angkutan Udara pada rute yang masih dilayani oleh Badan Usaha Angkutan Udara niaga {{2|befadwal}} lainnya.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Angkutan udara niaga tidak berjadwal dalam negeri hanya dapat dilakukan oleh badan usaha angkutan udara nasional yang telah memenuhi Perizinan Berusaha dari Pemerintah Pusat.
-
-(2) Angkutan udara niaga tidak berjadwal dalam negeri sebagaimana dimaksud pada ayat (1) dilaksanakan berdasarkan persetujuan terbang (flight approual).
-
-(3) Badan usaha angkutan udara niaga tidak berjadwal dalam negeri dalam keadaan tertentu dan bersifat sementara dapat melakukan kegiatan angkutan udara niaga berjadwal setelah mendapat persetujuan dari Pemerintah Pusat.
-
-(4) Kegiatan angkutan udara niaga berjadwal yang bersifat sementara sebagaimana dimaksud pada ayat (3) dapat dilakukan atas inisiatif instansi Pemerintah, pemerintah daerah dan/atau badan usaha angkutan udara niaga nasional.
-
-(5) Kegiatan angkutan udara niaga berjadwal sebagaimana dimaksud pada ayat (3) tidak menyebabkan terganggunya pelayanan angkutan udara pada rute yang masih dilayani oleh badan usaha angkutan udara niaga berjadwal lainnya.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Angkutan Udara Niaga tidak berjadwal dalam negeri hanya dapat dilakukan oleh Badan Usaha Angkutan Udara nasional yang telah {{1|memenuhi}} {{2|Peizinar,}} {{1|Berusaha dari Pemerintah Pusat.}}
 
@@ -2468,10 +1782,6 @@ Angkutan udara niaga dalam negeri hanya dapat dilakukan oleh badan usaha angkuta
 
 :::
 
-:::
-
-:::
-
 ### Pasal 92
 
 Kegiatan angkutan udara niaga tidak berjadwal dapat berupa:
@@ -2488,23 +1798,7 @@ e. kegiatan angkutan udara niaga tidak berjadwal lainnya.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 38); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 38)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 38); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 38)
-
 ### Pasal 93
-
-(1) Kegiatan Angkutan Udara Niaga tidak berjadwal luar negeri yang dilakukan oleh Badan Usaha Angkutan Udara niaga nasional wajib mendapatkan persetujuan terbang dari Pemerintah Pusat.
-
-(2) Kegiatan Angkutan Udara Niaga tidak berjadwal luar negeri yang dilakukan oleh perusahaan Angkutan Udara Niaga asing wajib mendapatkan persetujuan terbang dari Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Kegiatan angkutan udara niaga tidak berjadwal luar negeri yang dilakukan oleh badan usaha angkutan udara niaga nasional wajib mendapatkan persetujuan terbang dari Pemerintah Pusat.
-
-(2) Kegiatan angkutan udara niaga tidak berjadwal luar negeri yang dilakukan oleh perusahaan angkutan udara niaga asing wajib mendapatkan persetujuan terbang dari Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Kegiatan Angkutan Udara Niaga tidak berjadwal luar negeri yang dilakukan oleh Badan Usaha Angkutan Udara niaga nasional wajib mendapatkan persetujuan terbang dari {{1|Pemerintah Pusat.}}
 
@@ -2530,31 +1824,7 @@ e. kegiatan angkutan udara niaga tidak berjadwal lainnya.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 39); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 39)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 39); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 39)
-
 ### Pasal 94
-
-(1) Kegiatan Angkutan Udara Niaga tidak berjadwal oleh perusahaan Angkutan Udara asing yang melayani rute ke Indonesia dilarang mengangkut penumpang dari wilayah Indonesia, kecuali penumpang sendiri yang diturunkan pada Penerbangan sebelumnya.
-
-(2) {{2|Kegiatan}} Angkutan Udara Niaga tidak berjadwal oleh perusahaan Angkutan Udara asing yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) dikenai sanksi administratif.
-
-(3) Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Kegiatan angkutan udara niaga tidak berjadwal oleh perusahaan angkutan udara asing yang melayani rute ke Indonesia dilarang mengangkut penumpang dari wilayah Indonesia, kecuali penumpang sendiri yang diturunkan pada penerbangan sebelumnya.
-
-(2) Perusahaan angkutan udara niaga tidak berjadwal oleh perusahaan angkutan udara asing yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) dikenai sanksi administratif.
-
-(3) Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) {{1|Kegiatan}} Angkutan Udara Niaga tidak berjadwal {{1|oleh perusahaan Angkutan Udara}} asing yang melayani rute ke Indonesia dilarang mengangkut penumpang dari wilayah Indonesia, kecuali {{1|penumpang}} sendiri yang diturunkan pada Penerbangan sebelumnya.
 
@@ -2586,31 +1856,7 @@ e. kegiatan angkutan udara niaga tidak berjadwal lainnya.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 40); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 40)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 40); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 40)
-
 ### Pasal 95
-
-(1) Perusahaan Angkutan Udara Niaga tidak berjadwal asing khusus pengangkut Kargo yang melayani rute ke Indonesia dilarang mengangkut Kargo dari wilayah Indonesia, {{2|kecua-li}} dengan persetujuan Pemerintah Pusat.
-
-(2) Perusahaan Angkutan Udara Niaga tidak berjadwal asing khusus pengangkut Kargo yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) dikenai sanksi administratif.
-
-(3) Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Perusahaan angkutan udara niaga tidak berjadwal asing khusus pengangkut kargo yang melayani rute ke Indonesia dilarang mengangkut kargo dari wilayah Indonesia, kecuali dengan persetujuan Pemerintah Pusat.
-
-(2) Perusahaan angkutan udara niaga tidak berjadwal asing khusus pengangkut kargo yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) dikenai sanksi administratif.
-
-(3) Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Perusahaan Angkutan Udara Niaga tidak berjadwal asing khusus pengangkut Kargo yang melayani rute ke Indonesia dilarang mengangkut Kargo dari wilayah Indonesia, {{2|kecua-li}} dengan {{1|persetujuan Pemerintah Pusat.}}
 
@@ -2642,23 +1888,7 @@ e. kegiatan angkutan udara niaga tidak berjadwal lainnya.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 41); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 41)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 41); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 41)
-
 ### Pasal 96
-
-Ketentuan lebih lanjut mengenai Angkutan Udara Niaga, kerja sama Angkutan Udara, dan sanksi administratif termasuk prosedur dan tata cara pengenaan, diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai angkutan udara niaga, kerja sama angkutan udara, dan sanksi administratif termasuk prosedur dan tata cara pengenaan, diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai Angkutan Udara Niaga, kerja sama Angkutan Udara, dan sanksi administratif {{1|termasuk prosedur dan tata cara pengenaan,}} diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -2676,43 +1906,11 @@ Ketentuan lebih lanjut mengenai angkutan udara niaga, kerja sama angkutan udara 
 
 :::
 
-:::
-
-:::
-
 **Paragraf 2 — Pelayanan Angkutan Udara Niaga Berjadwal**
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 42); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 42)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 42); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 42)
-
 ### Pasal 97
-
-(1) Pelayanan yang diberikan Badan Usaha Angkutan Udara niaga berjadwal dalam menjalankan kegiatannya dapat dikelompokkan paling sedikit dalam:
-
-a. pelayanan dengan standar maksimum;
-
-b. pelayanan dengan standar menengah; atau
-
-c. pelayanan dengan standar minimum.
-
-(2) Badan Usaha Angkutan Udara niaga berjadwal dalam menyediakan pelayanan sebagaimana dimaksud pada ayat (1) harus memberitahukan kepada pengguna jasa tentang kondisi dan spesifikasi pelayanan yang disediakan.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Pelayanan yang diberikan badan usaha angkutan udara niaga berjadwal dalam menjalankan kegiatannya dapat dikelompokkan paling sedikit dalam:
-
-a. pelayanan dengan standar maksimum;
-
-b. pelayanan dengan standar menengah; atau
-
-c. pelayanan dengan standar minimum.
-
-(2) Badan usaha angkutan udara niaga berjadwal dalam menyediakan pelayanan sebagaimana dimaksud pada ayat (1) harus memberitahukan kepada pengguna jasa tentang kondisi dan spesifikasi pelayanan yang disediakan.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Pelayanan yang diberikan Badan Usaha Angkutan Udara niaga berjadwal dalam menjalankan kegiatannya dapat dikelompokkan paling sedikit dalam:
 
@@ -2760,10 +1958,6 @@ c. pelayanan dengan standar minimum (no frills).
 
 :::
 
-:::
-
-:::
-
 ### Pasal 98
 
 (1) Badan usaha angkutan udara niaga berjadwal yang pelayanannya sebagaimana dimaksud dalam Pasal 97 ayat (1) huruf b dan huruf c merupakan badan usaha yang berbasis biaya operasi rendah.
@@ -2772,19 +1966,7 @@ c. pelayanan dengan standar minimum (no frills).
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 43); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 43)
 
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 43); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 43)
-
 ### Pasal 99
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -2808,23 +1990,7 @@ Dihapus.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 44); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 44)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 44); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 44)
-
 ### Pasal 100
-
-Ketentuan lebih lanjut mengenai pelayanan Badan Usaha Angkutan Udara niaga berjadwal diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai pelayanan badan usaha angkutan udara niaga berjadwal diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai pelayanan Badan Usaha Angkutan Udara niaga berjadwal diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -2837,10 +2003,6 @@ Ketentuan lebih lanjut mengenai pelayanan badan usaha angkutan udara niaga berja
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai pelayanan badan usaha angkutan udara niaga berjadwal diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -2928,21 +2090,9 @@ Ketentuan lebih lanjut mengenai angkutan udara perintis diatur dengan Peraturan 
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 45); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 45)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 45); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 45)
-
 ### Pasal 109
 
-Kegiatan Angkutan Udara Niaga sebagaimana dimaksud dalam Pasal 108 dilakukan oleh badan usaha di bidang Angkutan Udara Niaga nasional setelah memenuhi Perizinan Berusaha dari Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Kegiatan angkutan udara niaga sebagaimana dimaksud dalam Pasal 108 dilakukan oleh badan usaha di bidang angkutan udara niaga nasional setelah memenuhi Perizinan Berusaha dari Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-{{1|Kegiatan}} Angkutan Udara Niaga sebagaimana dimaksud dalam Pasal {{2|1O8}} {{1|dilakukan oleh}} badan usaha di bidang Angkutan Udara Niaga {{1|nasional setelah memenuhi Perizinan Berusaha}} dari {{1|Pemerintah Pusat.}}
+{{1|Kegiatan}} Angkutan Udara Niaga sebagaimana dimaksud dalam Pasal 108 {{1|dilakukan oleh}} badan usaha di bidang Angkutan Udara Niaga {{1|nasional setelah memenuhi Perizinan Berusaha}} dari {{1|Pemerintah Pusat.}}
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
@@ -2976,23 +2126,7 @@ g. rencana bisnis untuk kurun waktu paling singkat 5 (lima) tahun.
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 46); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 46)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 46); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 46)
-
 ### Pasal 110
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -3034,23 +2168,7 @@ c. keseimbangan jaringan dan rute penerbangan nasional.
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 47); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 47)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 47); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 47)
-
 ### Pasal 111
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -3080,25 +2198,7 @@ d. pada saat memimpin badan usaha angkutan udara niaga, badan usahanya tidak per
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 48); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 48)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 48); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 48)
-
 ### Pasal 112
-
-Perizinan Berusaha sebagaimana dimaksud dalam
-
-Pasal 109 berlaku selama {{2|pemegan gPerizinan}} Berusaha masih menjalankan kegiatan Angkutan Udara secara nyata dengan terus menerus mengoperasikan Pesawat Udara sesuai dengan Perizinan Berusaha yang diberikan.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Perizinan Berusaha sebagaimana dimaksud dalam Pasal 109 berlaku selama pemegang Perizinan Berusaha masih menjalankan kegiatan angkutan udara secara nyata dengan terus menerus mengoperasikan pesawat udara sesuai dengan Perizinan Berusaha yang diberikan.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{1|Perizinan Berusaha}} sebagaimana dimaksud dalam
 
@@ -3124,35 +2224,13 @@ Perizinan Berusaha sebagaimana dimaksud dalam Pasal 109 berlaku selama pemegang 
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 49); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 49)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 49); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 49)
-
 ### Pasal 113
-
-(1) Perizinan Berusaha sebagaimana dimaksud dalam
-
-Pasal 109 dilarang dipindahtangankan kepada pihak lain sebelum melakukan kegiatan usaha Angkutan Udara secara nyata dengan mengoperasikan Pesawat Udara sesuai dengan Perizinan Berusaha yang diberikan.
-
-(2) Pemegang Perizinan Berusaha yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) dikenai sanksi administratif berupa pencabutan Perizinan Berusaha.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Perizinan Berusaha sebagaimana dimaksud dalam Pasal 109 dilarang dipindahtangankan kepada pihak lain sebelum melakukan kegiatan usaha angkutan udara secara nyata dengan mengoperasikan pesawat udara sesuai dengan Perizinan Berusaha yang diberikan.
-
-(2) Pemegang Perizinan Berusaha yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) dikenai sanksi administratif berupa pencabutan Perizinan Berusaha.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) {{1|Perizinan Berusaha}} sebagaimana dimaksud dalam
 
 Pasal 109 dilarang dipindahtangankan kepada pihak lain sebelum melakukan kegiatan usaha Angkutan Udara secara nyata dengan mengoperasikan Pesawat Udara sesuai dengan {{1|Perizinan Berusaha}} yang diberikan.
 
-{{2|l2l}} Pemegang {{1|Perizinan Berusaha}} yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) {{1|dikenai}} sanksi administratif berupa pencabutan {{1|Perizinan Berusaha.}}
+(2) Pemegang {{1|Perizinan Berusaha}} yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) {{1|dikenai}} sanksi administratif berupa pencabutan {{1|Perizinan Berusaha.}}
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
@@ -3176,23 +2254,7 @@ Pasal 109 dilarang dipindahtangankan kepada pihak lain sebelum melakukan kegiata
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 50); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 50)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 50); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 50)
-
 ### Pasal 114
-
-Ketentuan lebih lanjut mengenai persyaratan, tata cara, dan prosedur memperoleh {{2|Perizinar:}} Berusaha terkait Angkutan Udara Niaga diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai persyaratan, tata cara, dan prosedur memperoleh Perizinan Berusaha terkait angkutan udara niaga diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai persyaratan, tata cara, dan prosedur memperoleh {{2|Perizinar:}} {{1|Berusaha terkait}} Angkutan Udara Niaga diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -3205,10 +2267,6 @@ Ketentuan lebih lanjut mengenai persyaratan, tata cara, dan prosedur memperoleh 
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai persyaratan, tata cara, dan prosedur memperoleh izin usaha angkutan udara niaga dan pengangkatan direksi perusahaan angkutan udara niaga diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -3270,95 +2328,7 @@ Ketentuan lebih lanjut mengenai persyaratan, tata cara, dan prosedur memperoleh 
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 51); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 51)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 51); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 51)
-
 ### Pasal 118
-
-(1) Pemegang Perizinan Berusaha Angkutan Udara Niaga wajib:
-
-a. melakukan kegiatan Angkutan Udara secara nyata paling lambat 12 (dua belas) bulan sejak Perizinan Berusaha diterbitkan dengan mengoperasikan minimal jumlah Pesawat Udara yang dimiliki dan dikuasai sesuai dengan lingkup usaha atau kegiatannya;
-
-b. memiliki dan menguasai Pesawat Udara dengan jumlah tertentu;
-
-c. mematuhi ketentuan wajib angkut, Penerbangan sipil, dan ketentuan lain sesuai dengan peraturan perundang-undangan;
-
-d. menutup asuransi Tanggung Jawab Pengangkut dengan nilai pertanggungan sebesar santunan penumpang Angkutan Udara Niaga yang dibuktikan dengan perjanjian penutupan asuransi;
-
-e. melayani calon penumpang secara adil tanpa diskriminasi atas dasar suku, {{2|agama,}} ras, antargolongan, serta strata ekonomi dan sosial;
-
-f. menyerahkan laporan kegiatan Angkutan Udara, termasuk Keterlambatan dan pembatalan Penerbangan setiap jangka waktu tertentu kepada Pemerintah Pusat;
-
-{{2|C.}} menyerahkan laporan kinerja keuangan yang telah diaudit oleh kantor akuntan publik terdaftar yang sekurang-kurangnya memuat neraca, laporan rugi laba, arus kas, dan perincian biaya, setiap tahun paling lambat akhir bulan April tahun berikutnya kepada Pemerintah Pusat;
-
-h. melaporkan apabila terjadi perubahan penanggung jawab atau pemilik Badan Usaha Angkutan Udara niaga, domisili Badan Usaha Angkutan Udara niaga, dan pemilikan Pesawat Udara kepada Pemerintah Pusat; dan
-
-i. memenuhi standar pelayanan yang ditetapkan.
-
-(2) Pemegang izin kegiatan Angkutan Udara Bukan Niaga yang dilakukan oleh Pemerintah Pusat, Pemerintah Daerah, badan usaha, dan lembaga tertentu wajib:
-
-a. mengoperasikan Pesawat Udara paling lambat 12 (dua belas) bulan setelah izin kegiatan diterbitkan;
-
-b. mematuhi peraturan perundang-undangan di bidang Penerbangan sipil dan peraturan perundang-undangan lain yang berlaku;
-
-c. menyerahkan laporan kegiatan Angkutan Udara setiap bulan paling lambat tanggal 10 (sepuluh) bulan berikutnya kepada Pemerintah Pusat; dan
-
-d. melaporkan apabila terjadi perubahan penanggung jawab, kepemilikan Pesawat Udara, dan/atau domisili kantor pusat kegiatan kepada Pemerintah Pusat.
-
-(3) Pemegang izin kegiatan Angkutan Udara Bukan Niaga yang dilakukan oleh orang perseorangan wajib:
-
-a. mengoperasikan Pesawat Udara paling lambat 12 (dua belas) bulan setelah izin diterbitkan;
-
-b. mematuhi peraturan perundang-undangan di bidang Penerbangan sipil dan peraturan perundang-undangan lain;
-
-c. menyerahkan laporan kegiatan Angkutan Udara setiap bulan paling lambat tanggal 10 (sepuluh) bulan berikutnya kepada Pemerintah Pusat; dan
-
-d. melaporkan apabila terjadi perubahan penanggung jawab, kepemilikan Pesawat Udara, dan/atau domisili {{2|pemegang izir,}} kepada Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Pemegang Perizinan Berusaha angkutan udara niaga wajib:
-
-a. melakukan kegiatan angkutan udara secara nyata paling lambat 12 (dua belas) bulan sejak Perizinan Berusaha diterbitkan dengan mengoperasikan minimal jumlah pesawat udara yang dimiliki dan dikuasai sesuai dengan lingkup usaha atau kegiatannya;
-
-b. memiliki dan menguasai pesawat udara dengan jumlah tertentu;
-
-c. mematuhi ketentuan wajib angkut, penerbangan sipil, dan ketentuan lain sesuai dengan peraturan perundang-undangan;
-
-d. menutup asuransi tanggung jawab pengangkut dengan nilai pertanggungan sebesar santunan penumpang angkutan udara niaga yang dibuktikan dengan perjanjian penutupan asuransi;
-
-e. melayani calon penumpang secara adil tanpa diskriminasi atas dasar suku, agarna, ras, antargolongan, serta strata ekonomi dan sosial;
-
-f. menyerahkan laporan kegiatan angkutan udara, termasuk keterlambatan dan pembatalan penerbangan setiap jangka waktu tertentu kepada Pemerintah Pusat;
-
-g. menyerahkan laporan kinerja keuangan yang telah diaudit oleh kantor akuntan publik terdaftar yang sekurang-kurangnya memuat neraca, laporan rugi laba, arus kas, dan perincian biaya, setiap tahun paling lambat akhir bulan April tahun berikutnya kepada Pemerintah Pusat;
-
-h. melaporkan apabila terjadi perubahan penanggung jawab atau pemilik badan usaha angkutan udara niaga, domisili badan usaha angkutan udara niaga, dan pemilikan pesawat udara kepada Pemerintah Pusat; dan
-
-i. memenuhi standar pelayanan yang ditetapkan.
-
-(2) Pemegang izin kegiatan angkutan udara bukan niaga yang dilakukan oleh Pemerintah Pusat, pemerintah daerah, badan usaha, dan lembaga tertentu wajib:
-
-a. mengoperasikan pesawat udara paling lambat 12 (dua belas) bulan setelah izin kegiatan diterbitkan;
-
-b. mematuhi peraturan perundang-undangan di bidang penerbangan sipil dan peraturan perundang-undangan lain yang berlaku;
-
-c. menyerahkan laporan kegiatan angkutan udara setiap bulan paling lambat tanggal 10 (sepuluh) bulan berikutnya kepada Pemerintah Pusat; dan
-
-d. melaporkan apabila terjadi perubahan penanggung jawab, kepemilikan pesawat udara, dan/atau domisili kantor pusat kegiatan kepada Pemerintah Pusat.
-
-(3) Pemegang izin kegiatan angkutan udara bukan niaga yang dilakukan oleh orang perseorangan wajib:
-
-a. mengoperasikan pesawat udara paling lambat 12 (dua belas) bulan setelah izin diterbitkan;
-
-b. mematuhi peraturan perundang-undangan di bidang penerbangan sipil dan peraturan perundang-undangan lain;
-
-c. menyerahkan laporan kegiatan angkutan udara setiap bulan paling lambat tanggal 10 (sepuluh) bulan berikutnya kepada Pemerintah Pusat; dan
-
-d. melaporkan apabila terjadi perubahan penanggung jawab, kepemilikan pesawat udara, dan/atau domisili pemegan g izin kepada Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Pemegang {{1|Perizinan Berusaha}} Angkutan Udara Niaga wajib:
 
@@ -3500,19 +2470,13 @@ d. melaporkan apabila terjadi perubahan penanggung jawab, kepemilikan pesawat ud
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 52); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 52)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 52); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 52)
-
 ### Pasal 119
 
-(1) Dalam hal pemegang Perizinan Berusaha Angkutan Udara Niaga dan pemegang izin kegiatan Angkutan Udara Bukan Niaga tidak melakukan kegiatan Angkutan Udara secara nyata dengan Pesawat Udara selama 12 (dua belas) bulan berturut-turut sebagaimana dimaksud dalam Pasal 118 ayat (1) {{2|hurufa, ayat(21}} huruf a dan ayat (3) huruf a, Perizinan Berusaha Angkutan Udara Niaga atau izin kegiatan Angkutan Udara Bukan Niaga yang diterbitkan tidak berlaku dengan sendirinya.
+(1) {{1|Dalam hal}} pemegang {{1|Perizinan Berusaha}} Angkutan Udara Niaga dan pemegang izin kegiatan Angkutan Udara Bukan Niaga tidak melakukan kegiatan Angkutan Udara secara nyata dengan Pesawat Udara selama 12 (dua belas) bulan berturut-turut sebagaimana dimaksud dalam Pasal 118 ayat (1) {{2|hurufa, ayat(21}} huruf a dan ayat {{1|(3)}} huruf a, {{1|Perizinan Berusaha}} Angkutan Udara Niaga atau izin kegiatan Angkutan Udara Bukan Niaga yang diterbitkan tidak berlaku dengan sendirinya.
 
-(2) Pemegang Perizinan Berusaha Angkutan Udara Niaga dan pemegang izin kegiatan Angkutan Udara Bukan Niaga yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 118 dikenai sanksi administratif.
+(2) Pemegang {{1|Perizinan Berusaha}} Angkutan Udara Niaga dan pemegang izin kegiatan Angkutan Udara Bukan Niaga yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 118 {{1|dikenai}} sanksi administratif.
 
-(3) Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat {{1|(2)}} diatur dalam Peraturan Pemerintah.
+(3) Ketentuan {{1|lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif}} sebagaimana dimaksud {{1|pada ayat (2) diatur dalam Peraturan Pemerintah.}}
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
@@ -3523,26 +2487,6 @@ d. melaporkan apabila terjadi perubahan penanggung jawab, kepemilikan pesawat ud
 (3) Pemegang Perizinan Bemsaha angkutan udara niaga dan pemegang izin kegiatan angkutan udara bukan niaga yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 118 dikenai sanksi administratif.
 
 (4) Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (2) dan ayat (3) diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-(1) {{1|Dalam hal}} pemegang {{2|PerLinan}} {{1|Berusaha}} Angkutan Udara Niaga dan pemegang izin kegiatan Angkutan Udara Bukan Niaga tidak melakukan kegiatan Angkutan Udara secara nyata dengan Pesawat Udara selama 12 (dua belas) bulan berturut-turut sebagaimana dimaksud dalam Pasal 118 ayat (1) {{2|hurufa, ayat(21}} huruf a dan ayat {{1|(3)}} huruf a, {{1|Perizinan Berusaha}} Angkutan Udara Niaga atau izin kegiatan Angkutan Udara Bukan Niaga yang diterbitkan tidak berlaku dengan sendirinya.
-
-(2) Pemegang {{1|Perizinan Berusaha}} Angkutan Udara Niaga dan pemegang izin kegiatan Angkutan Udara Bukan Niaga yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 118 {{1|dikenai}} sanksi administratif.
-
-(3) Ketentuan {{1|lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif}} sebagaimana dimaksud {{1|pada ayat}} {{2|(21}} {{1|diatur dalam Peraturan Pemerintah.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Dalam hal Pemegang Perizinan Berusaha angkutan udara niaga dan pemegang izin kegiatan angkutan udara bukan niaga tidak melakukan kegiatan angkutan udara secara nyata dengan mengoperasikan pesawat udara selama 12 (dua belas) bulan berturut-turut sebagaimana dimaksud dalam Pasal 118 ayat (1) huruf a, ayat (2) huruf a dan ayat (3) huruf a, Perizinan Berusaha angkutan udara niaga atau izin kegiatan angkutan udara bukan niaga yang diterbitkan tidak berlaku dengan sendirinya.
-
-(2) Pemegang Perizinan Berusaha angkutan udara niaga yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 118 ayat (1) huruf c dikenai sanksi administratif.
-
-(3) Pemegang Perizinan Bemsaha angkutan udara niaga dan pemegang izin kegiatan angkutan udara bukan niaga yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 118 dikenai sanksi administratif.
-
-(4) Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (21dan ayat (3) diatur dalam Peraturan Pemerintah.
 
 :::
 
@@ -3562,25 +2506,9 @@ d. melaporkan apabila terjadi perubahan penanggung jawab, kepemilikan pesawat ud
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 53); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 53)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 53); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 53)
-
 ### Pasal 120
 
-Ketentuan lebih lanjut mengenai kewajiban pemegang Perizinan Berusaha, persyaratan, dan sanksi administratif termasuk prosedur dan tata cara pengenaan sanksi diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai kewajiban pemegang Perizinan Berusaha, persyaratan, dan sanksi administratif termasuk prosedur dan tata cara pengenaan sanksi diatur, dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai kewajiban pemegang {{2|PerLinan}} {{1|Berusaha,}} persyaratan, {{1|dan sanksi administratif termasuk prosedur dan}} tata cara pengenaan sanksi diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
+Ketentuan lebih lanjut mengenai kewajiban pemegang {{1|Perizinan Berusaha,}} persyaratan, {{1|dan sanksi administratif termasuk prosedur dan}} tata cara pengenaan sanksi diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
@@ -3591,10 +2519,6 @@ Ketentuan lebih lanjut mengenai kewajiban pemegang Perizinan Berusaha, persyarat
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai kewajiban pemegang izin angkutan udara, persyaratan, tata cara, dan prosedur pengenaan sanksi diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -3714,19 +2638,7 @@ Tarif penumpang angkutan udara niaga dan angkutan kargo berjadwal luar negeri di
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 54); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 54)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 54); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 54)
-
 ### Pasal 130
-
-Ketentuan lebih lanjut mengenai tarif Angkutan Udara Niaga berjadwal dalam negeri kelas ekonomi dan Angkutan Udara Perintis serta sanksi administratif, termasuk prosedur dan tata cara pengenaan sanksi diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai tarif angkutan udara niaga berjadwal dalam negeri kelas ekonomi dan angkutan udara perintis serta sanksi administratif, termasuk prosedur dan tata cara pengenaan sanksi diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai tarif Angkutan Udara Niaga berjadwal dalam negeri kelas ekonomi dan Angkutan Udara Perintis serta {{1|sanksi administratif, termasuk prosedur dan}} tata cara pengenaan sanksi diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -3744,27 +2656,11 @@ Ketentuan lebih lanjut mengenai tarif angkutan udara niaga berjadwal dalam neger
 
 :::
 
-:::
-
-:::
-
 **Bagian Kelima — Kegiatan Usaha Penunjang Angkutan Udara**
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 55); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 55)
 
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 55); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 55)
-
 ### Pasal 131
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -3786,23 +2682,7 @@ Dihapus.
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 56); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 56)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 56); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 56)
-
 ### Pasal 132
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -3836,12 +2716,6 @@ g. kelayakan teknis dan operasi.
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 57); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 57)
 
-:::
-
-:::
-
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 57); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 57)
-
 ### Pasal 133
 
 {{2|Dihapus.}}
@@ -3854,21 +2728,7 @@ Dihapus.
 
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
 Ketentuan lebih lanjut mengenai persyaratan, tata cara, dan prosedur pemberian izin kegiatan usaha penunjang angkutan udara diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -3938,19 +2798,7 @@ j. bahan atau zat berbahaya lainnya (miscellaneous dangerous substances).
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 58); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 58)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 58); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 58)
-
 ### Pasal 137
-
-Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda dan tata cara pengenaan sanksi administratif sebagaimana dimaksud dalam Pasal 136 ayat (5) diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud dalam Pasal 136 ayat (5) diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai {{1|kriteria, jenis, besaran denda}} dan tata cara pengenaan sanksi administratif sebagaimana dimaksud dalam Pasal 136 ayat (5) diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -3970,35 +2818,7 @@ Ketentuan lebih lanjut mengenai prosedur dan tata cara pengenaan sanksi administ
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 59); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 59)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 59); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 59)
-
 ### Pasal 138
-
-(1) Pemilik, agen ekspedisi muatan Pesawat Udara, atau pengirim yang menyerahkan barang khusus dan/atau berbahaya wajib menyampaikan pemberitahuan kepada pengelola pergudangan dan/atau Badan Usaha Angkutan Udara sebelum dimuat ke dalam Pesawat Udara.
-
-(2) Badan Usaha Bandar Udara, Unit Penyelenggara Bandar Udara, badan usaha pergudangan, atau Badan Usaha Angkutan Udara niaga yang melakukan kegiatan pengangkutan barang khusus dan/atau barang berbahaya wajib menyediakan tempat penyimpanan atau penumpukan serta bertanggung jawab terhadap penyusunan sistem dan prosedur penanganan barang khusus dan/atau berbahaya selama barang tersebut belum dimuat ke dalam Pesawat Udara.
-
-(3) Pemilik, agen ekspedisi muatan Pesawat Udara, pengirim, Badan Usaha Bandar Udara, Unit Penyelenggara Bandar Udara, badan usaha pergudangan, atau Badan Usaha Angkutan Udara niaga yang melanggar ketentuan pengangkutan barang berbahaya sebagaimana dimaksud pada ayat (1) dan ayat (2) dikenai sanksi administratif.
-
-(4) Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Pemilik, agen ekspedisi muatan pesawat udara, atau pengirim yang menyerahkan barang khusus dan/atau berbahaya wajib menyampaikan pemberitahuan kepada pengelola pergudangan dan/atau badan usaha angkutan udara sebelum dimuat ke dalam pesawat udara.
-
-(2) Badan usaha bandar udara, unit penyelenggara bandar udara, badan usaha pergudangan, atau badan usaha angkutan udara niaga yang melakukan kegiatan pengangkutan barang khusus dan/atau barang berbahaya wajib menyediakan tempat penyimpanan atau penumpukan serta bertanggung jawab terhadap penyusunan sistem dan prosedur penanganan barang khusus dan/atau berbahaya selama barang tersebut belum dimuat ke dalam pesawat udara.
-
-(3) Pemilik, agen ekspedisi muatan pesawat udara, atau pengirim, badan usaha bandar udara, unit penyelenggara bandar udara, badan usaha pergudangan, atau badan usaha angkutan udara niaga yang melanggar ketentuan pengangkutan barang berbahaya sebagaimana dimaksud pada ayat (1) dan ayat (2) dikenai sanksi administratif.
-
-(4) Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Pemilik, agen ekspedisi muatan Pesawat Udara, atau pengirim yang menyerahkan barang khusus dan/atau berbahaya wajib menyampaikan pemberitahuan kepada pengelola pergudangan dan/atau Badan Usaha Angkutan Udara sebelum dimuat ke dalam Pesawat Udara.
 
@@ -4034,23 +2854,7 @@ Ketentuan lebih lanjut mengenai prosedur dan tata cara pengenaan sanksi administ
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 60); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 60)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 60); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 60)
-
 ### Pasal 139
-
-Ketentuan lebih lanjut mengenai pengangkutan barang khusus dan barang berbahaya serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai pengangkutan barang khusus dan barang berbahaya serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai pengangkutan barang khusus dan barang berbahaya serta {{1|kriteria, jenis, besaran denda, dan tata cara}} pengenaan sanksi administratif diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -4063,10 +2867,6 @@ Ketentuan lebih lanjut mengenai pengangkutan barang khusus dan barang berbahaya 
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai tata cara prosedur pengangkutan barang khusus dan barang berbahaya serta pengenaan sanksi administratif diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -4652,23 +3452,7 @@ i. batas kawasan kebisingan.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 61); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 61)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 61); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 61)
-
 ### Pasal 205
-
-(1) Daerah lingkungan kepentingan Bandar Udara sebagaimana dimaksud dalam Pasal 202 huruf g merupakan daerah di luar lingkungan kerja Bandar Udara yang digunakan untuk menjamin keselamatan dan keamanan Penerbangan serta kelancaran aksesibilitas penumpang dan Kargo.
-
-(2) Pemanfaatan daerah lingkungan kepentingan Bandar Udara harus mendapatkan {{2|persetqjuan}} dari Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Daerah lingkungan kepentingan bandar udara sebagaimana dimaksud dalam Pasal 202 huruf g merupakan daerah di luar lingkungan kerja bandar udara yang digunakan untuk menjamin keselamatan dan keamanan penerbangan serta kelancaran aksesibilitas penumpang dan kargo.
-
-(2) Pemanfaatan daerah lingkungan kepentingan bandar udara harus mendapatkan persetujuan dari Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Daerah lingkungan kepentingan Bandar Udara sebagaimana dimaksud dalam Pasal 202 huruf g merupakan daerah di luar lingkungan kerja Bandar Udara yang digunakan untuk menjamin keselamatan dan keamanan Penerbangan serta kelancaran aksesibilitas penumpang dan Kargo.
 
@@ -4687,10 +3471,6 @@ i. batas kawasan kebisingan.
 (1) Daerah lingkungan kepentingan bandar udara sebagaimana dimaksud dalam Pasal 202 huruf g merupakan daerah di luar lingkungan kerja bandar udara yang digunakan untuk menjamin keselamatan dan keamanan penerbangan, serta kelancaran aksesibilitas penumpang dan kargo.
 
 (2) Pemanfaatan daerah lingkungan kepentingan bandar udara harus mendapatkan persetujuan dari Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -4766,19 +3546,7 @@ Bandar udara sebagai bangunan gedung dengan fungsi khusus, pembangunannya wajib 
 
 :::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 62); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 62)
 
-:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 62); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 62)
-
 ### Pasal 215
-
-{{2|Dihapus.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Dihapus.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{2|Dihapus.}}
 
@@ -4803,10 +3571,6 @@ c. bukti penetapan lokasi bandar udara;
 d. rancangan teknik terinci fasilitas pokok bandar udara; dan
 
 e. kelestarian lingkungan.
-
-:::
-
-:::
 
 :::
 
@@ -4858,19 +3622,7 @@ c. pencabutan sertifikat.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 63); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 63)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 63); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 63)
-
 ### Pasal 218
-
-Ketentuan lebih lanjut mengenai keselamatan dan keamanan Penerbangan, pelayanan jasa Bandar Udara, serta tata cara dan prosedur untuk memperoleh sertifikat Bandar Udara atau register Bandar Udara dan kriteria, jenis, besaran denda, serta tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai keselamatan dan keamanan penerbangan, pelayanan jasa bandar udara, serta tata cara dan prosedur untuk memperoleh sertifikat bandar udara atau register bandar udara dan kriteria, jenis, besaran denda, serta tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai keselamatan dan keamanan Penerbangan, pelayanan jasa Bandar Udara, serta tata cara dan prosedur untuk memperoleh sertifikat Bandar Udara atau register Bandar Udara dan {{1|kriteria, jenis, besaran denda, serta tata cara}} pengenaan sanksi administratif diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -4888,35 +3640,11 @@ Ketentuan lebih lanjut mengenai keselamatan dan keamanan penerbangan, pelayanan 
 
 :::
 
-:::
-
-:::
-
 **Paragraf 2 — Fasilitas Bandar Udara**
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 64); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 64)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 64); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 64)
-
 ### Pasal 219
-
-(1) Setiap Badan Usaha Bandar Udara atau Unit Penyelenggara Bandar Udara wajib menyediakan fasilitas Bandar Udara yang memenuhi persyaratan keselamatan dan keamanan Penerbangan serta pelayanan jasa Bandar Udara sesuai dengan standar pelayanan yang ditetapkan.
-
-(2) Setiap Badan Usaha Bandar Udara atau Unit Penyelenggara Bandar Udara yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) dikenai sanksi administratif.
-
-(3) Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Setiap badan usaha bandar udara atau unit penyelenggara bandar udara wajib menyediakan fasilitas bandar udara yang memenuhi persyaratan keselamatan dan keamanan penerbangan serta pelayanan jasa bandar udara sesuai dengan standar pelayanan yang ditetapkan.
-
-(2) Setiap badan usaha bandar udara atau unit penyelenggara bandar udara yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) dikenai sanksi administratif.
-
-(3) Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (2) diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Setiap Badan Usaha Bandar Udara atau Unit Penyelenggara Bandar Udara wajib menyediakan fasilitas Bandar Udara yang memenuhi persyaratan keselamatan dan keamanan Penerbangan serta pelayanan jasa Bandar Udara sesuai dengan standar pelayanan yang ditetapkan.
 
@@ -4956,10 +3684,6 @@ c. pencabutan sertifikat.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 220
 
 (1) Pengoperasian bandar udara sebagaimana dimaksud dalam Pasal 217 ayat (1) wajib dilakukan oleh tenaga manajerial yang memiliki kemampuan dan kompetensi operasi dan manajerial di bidang teknis dan/atau operasi bandar udara.
@@ -4974,19 +3698,7 @@ c. pencabutan sertifikat.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 65); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 65)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 65); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 65)
-
 ### Pasal 221
-
-Ketentuan lebih lanjut mengenai pengoperasian fasilitas Bandar Udara serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai pengoperasian fasilitas bandar udara serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai pengoperasian fasilitas Bandar Udara serta {{1|kriteria, jenis, besaran denda, dan}} tata cara pengenaan sanksi administratif diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -5004,31 +3716,11 @@ Ketentuan lebih lanjut mengenai pengoperasian fasilitas bandar udara serta tata 
 
 :::
 
-:::
-
-:::
-
 **Paragraf 3 — Personel Bandar Udara**
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 66); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 66)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 66); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 66)
-
 ### Pasal 222
-
-(1) Setiap personel Bandar Udara wajib memiliki Lisensi atau {{2|Sertifrkat}} Kompetensi.
-
-(2) Sertifikat Kompetensi sebagaimana dimaksud pada ayat (1) diperoleh melalui pendidikan dan/atau pelatihan yang diselenggarakan lembaga yang telah diakreditasi oleh Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Setiap personel bandar udara wajib memiliki lisensi atau sertifikat kompetensi.
-
-(2) Sertifikat kompetensi sebagaimana dimaksud pada ayat (1) diperoleh melalui pendidikan dan/atau pelatihan yang diselenggarakan lembaga yang telah diakreditasi oleh Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Setiap personel Bandar Udara wajib memiliki Lisensi atau {{2|Sertifrkat}} Kompetensi.
 
@@ -5064,10 +3756,6 @@ d. lulus ujian.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 223
 
 (1) Personel bandar udara yang telah memiliki lisensi wajib:
@@ -5088,19 +3776,7 @@ c. pencabutan lisensi.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 67); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 67)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 67); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 67)
-
 ### Pasal 224
-
-Lisensi personel Bandar Udara yang diberikan oleh negara lain dinyatakan sah melalui pengesahan atau validasi oleh Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Lisensi personel bandar udara yang diberikan oleh negara lain dinyatakan sah melalui pengesahan atau validasi oleh Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Lisensi personel Bandar Udara yang diberikan oleh negara lain dinyatakan sah melalui pengesahan atau validasi oleh {{1|Pemerintah Pusat.}}
 
@@ -5120,23 +3796,7 @@ Lisensi personel bandar udara yang diberikan oleh negara lain dinyatakan sah mel
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 68); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 68)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 68); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 68)
-
 ### Pasal 225
-
-Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh Lisensi, lembaga pendidikan {{2|dan/atau}} pelatihan, serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh lisensi, lembaga pendidikan dan latau pelatihan, serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh Lisensi, lembaga pendidikan {{2|dan/atau}} pelatihan, serta {{1|kriteria, jenis, besaran denda, dan tata cara}} pengenaan sanksi administratif diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -5149,10 +3809,6 @@ Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh l
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh lisensi, lembaga pendidikan dan/atau pelatihan, serta pengenaan sanksi administratif diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -5300,39 +3956,7 @@ c. jasa terkait untuk memberikan nilai tambah bagi pengusahaan bandar udara, ter
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 69); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 69)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 69); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 69)
-
 ### Pasal 233
-
-(1) Pelayanan jasa Kebandarudaraan sebagaimana dimaksud dalam Pasal 232 ayat (2) dapat diselenggarakan oleh:
-
-a. Badan Usaha Bandar Udara untuk Bandar Udara yang {{2|diirsahakan}} secara komersial setelah memenuhi {{2|Penzrnan}} Berusaha dari Pemerintah Pusat; atau
-
-b. Unit Penyelenggara Bandar Udara untuk Bandar Udara yang belum diusahakan secara komersial yang dibentuk oleh dan bertanggung jawab kepada Pemerintah Pusat dan/atau Pemerintah Daerah sesuai kewenangan.
-
-(2) Perizinan Berusaha sebagaimana dimaksud pada ayat (1) {{2|huruf a}} tidak dapat dipindahtangankan.
-
-(3) Pelayanan jasa terkait Bandar Udara sebagaimana dimaksud dalam Pasal 232 ayat (3) dapat diselenggarakan oleh orang perseorangan warga negara Indonesia dan/atau badan hukum Indonesia.
-
-(4) Badan Usaha Bandar Udara yang memindahtangankan Perizinan Berusaha sebagaimana dimaksud pada ayat (2) dikenai sanksi administratif berupa pencabutan {{2|Perizinan Berusaha.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Pelayanan jasa kebandarudaraan sebagaimana dimaksud dalam Pasal 232 ayat (2) dapat diselenggarakan oleh:
-
-a. badan usaha bandar udara untuk bandar udara yang diusahakan secara komersial setelah memenuhi Perizinan Berusaha dari Pemerintah Pusat; atau
-
-b. unit penyelenggara bandar udara untuk bandar udara yang belum diusahakan secara komersial yang dibentuk oleh dan bertanggung jawab kepada Pemerintah Pusat dan/atau Pemerintah Daerah sesuai kewenangan.
-
-(2) Perizinan Berusaha sebagaimana dimaksud pada ayat (1) tidak dapat dipindahtangankan.
-
-(3) Pelayanan jasa terkait bandar udara sebagaimana dimaksud dalam Pasal 232 ayat (3) dapat diselenggarakan oleh orang perseorangan warga negara Indonesia dan/atau badan hukum Indonesia.
-
-(4) Badan usaha bandar udara yang memindahtangankan Perizinan Berusaha sebagaimana dimaksud pada ayat (2) dikenai sanksi administratif berupa pencabutan Pefizinan Berusahanya.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Pelayanan jasa Kebandarudaraan sebagaimana dimaksud dalam Pasal 232 ayat (2) dapat diselenggarakan oleh:
 
@@ -5377,10 +4001,6 @@ b. unit penyelenggara bandar udara untuk bandar udara yang belum diusahakan seca
 (4) Pelayanan jasa terkait dengan bandar udara sebagaimana dimaksud dalam Pasal 232 ayat (3) dapat diselenggarakan oleh orang perseorangan warga negara Indonesia dan/atau badan hukum Indonesia.
 
 (5) Badan usaha bandar udara yang memindahtangankan izin sebagaimana dimaksud pada ayat (3) dikenakan sanksi administratif berupa pencabutan izin.
-
-:::
-
-:::
 
 :::
 
@@ -5436,19 +4056,7 @@ Badan usaha bandar udara dapat menyelenggarakan 1 (satu) atau lebih bandar udara
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 70); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 70)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 70); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 70)
-
 ### Pasal 237
-
-Pemerintah Pusat mengembangkan usaha Kebandarudaraan melalui penanaman modal sesuai dengan ketentuan peraturan perundang-undangan di bidang penanaman modal.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Pemerintah Pusat mengembangkan usaha kebandarudaraan melalui penanaman modal sesuai dengan ketentuan peraturan perundang-undangan di bidang penanaman modal.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 {{1|Pemerintah Pusat mengembangkan}} usaha {{1|Kebandarudaraan melalui penanaman}} modal {{1|sesuai dengan ketentuan peraturan perundang-undangan di bidang penanaman}} modal.
 
@@ -5470,23 +4078,7 @@ Pemerintah Pusat mengembangkan usaha kebandarudaraan melalui penanaman modal ses
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 71); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 71)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 71); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 71)
-
 ### Pasal 238
-
-Ketentuan lebih lanjut mengenai kegiatan pengusahaan di Bandar Udara, serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai kegiatan pengusahaan di bandar udara, serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai kegiatan pengusahaan di Bandar Udara, serta {{1|kriteria, jenis, besaran denda, dan}} tata cara pengenaan sanksi administratif diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -5499,10 +4091,6 @@ Ketentuan lebih lanjut mengenai kegiatan pengusahaan di bandar udara, serta krit
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai kegiatan pengusahaan di bandar udara, serta tata cara dan prosedur pengenaan sanksi administratif diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -5560,19 +4148,7 @@ Orang perseorangan warga negara Indonesia dan/atau badan usaha yang melaksanakan
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 72); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 72)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 72); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 72)
-
 ### Pasal 242
-
-Ketentuan lebih lanjut mengenai tanggung jawab atas kerugian serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai tanggung jawab atas kerugian serta kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai tanggung jawab atas kerugian serta {{1|kriteria, jenis, besaran denda, dan}} tata cara pengenaan sanksi administratif diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -5585,10 +4161,6 @@ Ketentuan lebih lanjut mengenai tanggung jawab atas kerugian serta kriteria, jen
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai tanggung jawab atas kerugian serta tata cara dan prosedur pengenaan sanksi administratif diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -5624,23 +4196,7 @@ Ketentuan lebih lanjut mengenai tata cara dan prosedur pengenaan tarif jasa keba
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 73); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 73)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 73); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 73)
-
 ### Pasal 247
-
-(1) Dalam rangka menunjang kegiatan tertentu, instansi Pemerintah Pusat, Pemerintah Daerah, dan/atau badan hukum Indonesia dapat membangun Bandar Udara Khusus setelah mendapat persetujuan dari Pemerintah Pusat.
-
-(2) Ketentuan keselamatan dan keamanan Penerbangan pada Bandar Udara Khusus berlaku sebagaimana ketentuan pada Bandar Udara.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Dalam rangka menunjang kegiatan tertentu, instansi Pemerintah Pusat, Pemerintah Daerah, dan/atau badan hukum Indonesia dapat membangun bandar udara khusus setelah mendapat persetujuan dari Pemerintah Pusat.
-
-(2) Ketentuan keselamatan dan keamanan penerbangan pada bandar udara khusus berlaku sebagaimana ketentuan pada bandar udara.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Dalam rangka menunjang kegiatan tertentu, {{1|instansi}} Pemerintah {{1|Pusat,}} Pemerintah Daerah, dan/atau badan hukum Indonesia dapat membangun Bandar Udara Khusus setelah mendapat {{1|persetujuan}} dari {{1|Pemerintah Pusat.}}
 
@@ -5674,29 +4230,13 @@ d. kelestarian lingkungan.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 248
 
 Pengawasan dan pengendalian pengoperasian bandar udara khusus dilakukan oleh otoritas bandar udara terdekat yang ditetapkan oleh Menteri.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 74); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 74)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 74); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 74)
-
 ### Pasal 249
-
-Bandar Udara Khusus dilarang melayani Penerbangan langsung dari dan/atau ke luar negeri kecuali dalam keadaan tertentu dan bersifat sementara setelah memperoleh persetujuan dari Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Bandar udara khusus dilarang melayani penerbangan langsung dari dan/atau ke luar negeri kecuali dalam keadaan tertentu dan bersifat sementara setelah memperoleh persetujuan dari Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Bandar Udara Khusus dilarang melayani Penerbangan langsung dari dan/atau ke luar negeri kecuali dalam keadaan tertentu dan bersifat sementara setelah memperoleh {{1|persetujuan}} dari {{1|Pemerintah Pusat.}}
 
@@ -5716,23 +4256,7 @@ Bandar udara khusus dilarang melayani penerbangan langsung dari dan/atau ke luar
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 75); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 75)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 75); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 75)
-
 ### Pasal 250
-
-Bandar Udara Khusus dilarang digunakan untuk kepentingan umum, kecuali dalam keadaan tertentu dengan persetujuan dari Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Bandar udara khusus dilarang digunakan untuk kepentingan umum, kecuali dalam keadaan tertentu dengan persetujuan dari Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Bandar Udara Khusus dilarang digunakan untuk kepentingan umum, kecuali dalam keadaan tertentu dengan {{1|persetujuan dari Pemerintah Pusat.}}
 
@@ -5750,29 +4274,13 @@ Bandar udara khusus dilarang digunakan untuk kepentingan umum kecuali dalam kead
 
 :::
 
-:::
-
-:::
-
 ### Pasal 251
 
 Bandar udara khusus dapat berubah status menjadi bandar udara yang dapat melayani kepentingan umum setelah memenuhi persyaratan ketentuan bandar udara.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 76); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 76)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 76); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 76)
-
 ### Pasal 252
-
-Ketentuan lebih lanjut mengenai persetujuan pembangunan dan pengoperasian Bandar Udara Khusus serta perubahan status menjadi Bandar Udara yang dapat melayani kepentingan umum diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai persetujuan pembangunan dan pengoperasian bandar udara khusus serta perubahan status menjadi bandar udara yang dapat melayani kepentingan umum diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai {{1|persetujuan}} pembangunan dan pengoperasian Bandar Udara Khusus serta perubahan status menjadi Bandar Udara yang dapat melayani kepentingan umum diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -5790,39 +4298,11 @@ Ketentuan lebih lanjut mengenai izin pembangunan dan pengoperasian bandar udara 
 
 :::
 
-:::
-
-:::
-
 **Bagian Kesebelas — Tempat Pendaratan dan Lepas Landas Helikopter**
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 77); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 77)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 77); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 77)
-
 ### Pasal 253
-
-Tempat pendaratan dan lepas landas Helikopter terdiri atas:
-
-a. tempat pendaratan dan lepas landas Helikopter di daratan {{2|(surfae}} leuel heliporTl;
-
-b. tempat pendaratan dan lepas landas Helikopter di atas gedung (eleuated {{2|leliportl;}} dan
-
-c. tempat pendaratan dan lepas {{2|landas}} Helikopter di perairan {{2|(helideclQ.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Tempat pendaratan dan lepas landas helikopter terdiri atas:
-
-a. tempat pendaratan dan lepas landas helikopter di daratan (surface leuel heliportl;
-
-b. tempat pendaratan dan lepas landas helikopter di atas gedung (eleuated heliportl; dan
-
-c. tempat pendaratan dan lepas tandas helikopter di perairan (helideckl.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Tempat pendaratan dan lepas landas Helikopter terdiri atas:
 
@@ -5870,27 +4350,7 @@ c. standar teknis operasional keselamatan dan keamanan penerbangan.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 78); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 78)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 78); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 78)
-
 ### Pasal 254
-
-(1) Setiap tempat pendaratan dan lepas landas Helikopter yang dioperasikan wajib memenuhi ketentuan Keselamatan {{2|Penerbangan}} dan Keamanan Penerbangan.
-
-(2) Tempat pendaratan dan lepas landas Helikopter yang telah memenuhi ketentuan Keselamatan Penerbangan sebagaimana dimaksud pada ayat (1) diberikan tanda pendaftaran (registefi oleh Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Setiap tempat pendaratan dan lepas landas helikopter yang dioperasikan wajib memenuhi ketentuan keselamatan dan keamanan penerbangan.
-
-(2) Tempat pendaratan dan lepas landas helikopter yang telah memenuhi ketentuan keselamatan penerbangan sebagaimana dimaksud pada ayat (1) diberikan tanda pendaftaran (registefi oleh Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Setiap tempat pendaratan dan lepas landas Helikopter yang dioperasikan wajib memenuhi ketentuan Keselamatan {{2|Penerbangan}} dan Keamanan Penerbangan.
 
@@ -5916,23 +4376,7 @@ c. standar teknis operasional keselamatan dan keamanan penerbangan.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 79); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 79)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 79); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 79)
-
 ### Pasal 255
-
-Ketentuan lebih lanjut mengenai tata cara dan prosedur pemberian persetujuan pembangunan dan pengoperasian tempat pendaratan dan lepas landas Helikopter diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai tata cara dan prosedur pemberian persetujuan pembangunan dan pengoperasian tempat pendaratan dan lepas landas helikopter (lrcliport) diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai tata cara dan prosedur pemberian {{1|persetujuan}} pembangunan dan pengoperasian tempat pendaratan dan lepas landas Helikopter diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -5947,10 +4391,6 @@ Ketentuan lebih lanjut mengenai tata cara dan prosedur pemberian persetujuan pem
 Ketentuan lebih lanjut mengenai tata cara dan prosedur pemberian izin pembangunan dan pengoperasian tempat pendaratan dan lepas landas helikopter diatur dengan Peraturan Menteri.
 
 Bagian Kedua Belas Bandar Udara Internasional
-
-:::
-
-:::
 
 :::
 
@@ -6220,45 +4660,13 @@ Ketentuan lebih lanjut mengenai pengalihan jalur penerbangan oleh lembaga penyel
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 80); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 80)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 80); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 80)
-
 ### Pasal 275
-
-(1) Lembaga penyelenggara pelayanan Navigasi Penerbangan sebagaimana dimaksud dalam Pasal 271 ayat (2) wajib memiliki {{2|sertifikat}} pelayanan Navigasi Penerbangan yang ditetapkan oleh Pemerintah Pusat.
-
-(2) Sertifikat sebagaimana dimaksud pada ayat (1) diberikan kepada setiap unit pelayanan penyelenggara Navigasi Penerbangan.
-
-(3) Unit pelayanan penyelenggara Navigasi Penerbangan sebagaimana dimaksud pada ayat (2) terdiri atas:
-
-a. unit pelayanan Navigasi Penerbangan di Bandar Udara;
-
-b. unit pelayanan navigasi pendekatan; dan
-
-c. unit pelayanan Navigasi Penerbangan jelajah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Lembaga penyelenggara pelayanan navigasi penerbangan sebagaimana dimaksud dalam Pasal, 271 ayat (2) wajib memiliki sertilikat pelayanan navigasi penerbangan yang ditetapkan oleh Pemerintah Pusat.
-
-(2) Sertifikat sebagaimana dimaksud pada ayat (1) diberikan kepada setiap unit pelayanan penyelenggara navigasi penerbangan.
-
-(3) Unit pelayanan penyelenggara navigasi penerbangan sebagaimana dimaksud pada ayat (2) terdiri atas:
-
-a. unit pelayanan navigasi penerbangan di bandar udara;
-
-b. unit pelayanan navigasi pendekatan; dan
-
-c. unit pelayanan navigasi penerbangan jelajah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Lembaga penyelenggara pelayanan Navigasi Penerbangan sebagaimana dimaksud dalam Pasal 271 ayat (2) wajib memiliki {{2|sertifikat}} pelayanan Navigasi Penerbangan yang ditetapkan oleh {{1|Pemerintah Pusat.}}
 
 (2) Sertifikat sebagaimana dimaksud pada ayat (1) diberikan kepada {{1|setiap}} unit pelayanan penyelenggara Navigasi Penerbangan.
 
-(3) Unit pelayanan penyelenggara Navigasi Penerbangan sebagaimana dimaksud pada ayat {{2|(21}} terdiri atas:
+(3) Unit pelayanan penyelenggara Navigasi Penerbangan sebagaimana dimaksud pada ayat (2) terdiri atas:
 
 a. unit pelayanan Navigasi Penerbangan di Bandar Udara;
 
@@ -6300,10 +4708,6 @@ c. unit pelayanan navigasi penerbangan jelajah.
 
 :::
 
-:::
-
-:::
-
 **Paragraf 4 — Biaya Pelayanan Jasa Navigasi Penerbangan**
 
 ### Pasal 276
@@ -6314,19 +4718,7 @@ c. unit pelayanan navigasi penerbangan jelajah.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 81); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 81)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 81); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 81)
-
 ### Pasal 277
-
-Ketentuan lebih lanjut mengenai tata cara dan prosedur pembentukan dan sertifikasi lembaga penyelenggara pelayanan Navigasi Penerbangan serta biaya pelayanan jasa Navigasi Penerbangan diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai tata cara dan prosedur pembentukan dan sertifikasi lembaga penyelenggara pelayanan navigasi penerbangan serta biaya pelayanan jasa navigasi penerbangan diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai tata cara dan prosedur pembentukan dan sertifikasi lembaga penyelenggara pelayanan Navigasi Penerbangan serta biaya pelayanan jasa Navigasi Penerbangan diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -6339,10 +4731,6 @@ Ketentuan lebih lanjut mengenai tata cara dan prosedur pembentukan dan sertifika
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai tata cara dan prosedur pembentukan dan sertifikasi lembaga penyelenggara pelayanan navigasi penerbangan, serta biaya pelayanan jasa navigasi penerbangan diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -6466,23 +4854,7 @@ Ketentuan lebih lanjut mengenai tata cara dan prosedur pelayanan informasi meteo
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 82); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 82)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 82); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 82)
-
 ### Pasal 292
-
-(1) Setiap personel Navigasi Penerbangan wajib memiliki Lisensi atau {{2|Sertifrkat}} Kompetensi.
-
-(2) Personel Navigasi Penerbangan yang terkait langsung dengan pelaksanaan pengoperasian dan/atau pemeliharaan fasilitas Navigasi Penerbangan wajib memiliki Lisensi yang sah dan masih berlaku.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Setiap personel navigasi penerbangan wajib memiliki lisensi atau sertifikat kompetensi.
-
-(2) Personel navigasi penerbangan yang terkait langsung dengan pelaksanaan pengoperasian dan/atau pemeliharaan fasilitas navigasi penerbangan wajib memiliki lisensi yang sah dan masih berlaku.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Setiap personel Navigasi Penerbangan wajib memiliki Lisensi atau {{2|Sertifrkat}} Kompetensi.
 
@@ -6518,10 +4890,6 @@ d. lulus ujian.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 293
 
 (1) Personel navigasi penerbangan yang telah memiliki lisensi wajib:
@@ -6542,19 +4910,7 @@ c. pencabutan lisensi.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 83); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 83)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 83); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 83)
-
 ### Pasal 294
-
-Lisensi personel Navigasi Penerbangan yang diberikan oleh negara lain dinyatakan sah melalui pengesahan atau validasi oleh Pemerintah Pusat.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Lisensi personel navigasi penerbangan yang diberikan oleh negara lain dinyatakan sah melalui pengesahan atau validasi oleh Pemerintah Pusat.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Lisensi personel Navigasi Penerbangan yang diberikan oleh negara lain dinyatakan sah melalui pengesahan atau validasi oleh {{1|Pemerintah Pusat.}}
 
@@ -6574,23 +4930,7 @@ Lisensi personel navigasi penerbangan yang diberikan oleh negara lain dinyatakan
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 84); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 84)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 84); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 84)
-
 ### Pasal 295
-
-Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh Lisensi, kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh lisensi, kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh Lisensi, {{1|kriteria, jenis, besaran denda,}} dan {{1|tata cara}} pengenaan sanksi administratif diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -6603,10 +4943,6 @@ Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh l
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai persyaratan, tata cara dan prosedur memperoleh lisensi, lembaga pendidikan dan/atau pelatihan, dan pengenaan sanksi administratif diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -6852,19 +5188,7 @@ h. koordinasi penanggulangan gawat darurat.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 85); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 85)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 85); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 85)
-
 ### Pasal 317
-
-Ketentuan lebih lanjut mengenai sistem manajemen keselamatan penyedia jasa Penerbangan, kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai sistem manajemen keselamatan penyedia jasa penerbangan, kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi administratif diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai sistem manajemen keselamatan penyedia jasa Penerbangan, {{1|kriteria, jenis, besaran denda, dan}} tata cara pengenaan sanksi administratif diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -6877,10 +5201,6 @@ Ketentuan lebih lanjut mengenai sistem manajemen keselamatan penyedia jasa pener
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai sistem manajemen keselamatan penyedia jasa penerbangan, tata cara, dan prosedur pengenaan sanksi administratif diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -7534,19 +5854,7 @@ Penyelenggara pendidikan dan pelatihan wajib memberikan sertifikat kompetensi ke
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 86); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 86)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 86); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 86)
-
 ### Pasal 389
-
-Setiap personel di bidang Penerbangan yang telah memiliki Sertifikat Kompetensi sebagaimana dimaksud dalam Pasal 388 dapat diberi Lisensi oleh Pemerintah Pusat setelah memenuhi persyaratan.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Setiap personel di bidang penerbangan yang telah memiliki sertifikat kompetensi sebagaimana dimaksud dalam Pasal 388 dapat diberi lisensi oleh Pemerintah Pusat setelah memenuhi persyaratan.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Setiap personel di bidang Penerbangan yang telah memiliki Sertifikat Kompetensi sebagaimana dimaksud dalam Pasal 388 dapat diberi Lisensi oleh {{1|Pemerintah Pusat}} setelah memenuhi persyaratan.
 
@@ -7559,10 +5867,6 @@ Setiap personel di bidang penerbangan yang telah memiliki sertifikat kompetensi 
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Setiap personel di bidang penerbangan yang telah memiliki sertifikat kompetensi sebagaimana dimaksud dalam Pasal 388 dapat diberi lisensi oleh Menteri setelah memenuhi persyaratan.
-
-:::
-
-:::
 
 :::
 
@@ -7582,19 +5886,7 @@ b. menyusun program pelatihan di bidang penerbangan untuk mempertahankan dan men
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 87); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 87)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 87); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 87)
-
 ### Pasal 392
-
-Ketentuan lebih lanjut mengenai Sertifikat Kompetensi dan Lisensi serta {{2|penJrusunan}} program pelatihan diatur dalam Peraturan Pemerintah.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ketentuan lebih lanjut mengenai sertifikat kompetensi dan lisensi serta penyusunan program pelatihan diatur dalam Peraturan Pemerintah.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai Sertifikat Kompetensi dan Lisensi serta {{2|penJrusunan}} program pelatihan diatur {{1|dalam}} Peraturan {{1|Pemerintah.}}
 
@@ -7607,10 +5899,6 @@ Ketentuan lebih lanjut mengenai sertifikat kompetensi dan lisensi serta penyusun
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ketentuan lebih lanjut mengenai sertifikat kompetensi dan lisensi serta penyusunan program pelatihan diatur dengan Peraturan Menteri.
-
-:::
-
-:::
 
 :::
 
@@ -7790,23 +6078,13 @@ Setiap orang yang mengoperasikan pesawat udara yang tidak memiliki sertifikat pe
 
 :::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 88)
 
-:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 88)
-
 ### Pasal 409
 
 Setiap Orang selain yang ditentukan dalam Pasal 47 yang melakukan perawatan Pesawat Udara, mesin Pesawat Udara, baling-baling Pesawat Terbang dan komponennya dipidana dengan pidana penjara paling lama {{2|I}} (satu) tahun atau {{2|pidana}} denda paling banyak Rp200.000.000,00 (dua ratus juta rupiah).
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
-Setiap Orang selain yang ditentukan dalam Pasal 47 yang melakukan perawatan Pesawat Udara, mesin Pesawat Udara, baling-baling Pesawat Terbang dan komponennya dipidana dengan pidana penjara paling lama {{2|I}} (satu) tahun atau {{2|pidana}} denda paling banyak Rp200.000.000,00 (dua ratus juta rupiah).
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
 Setiap orang selain yang ditentukan dalam Pasal 47 ayat (1) yang melakukan perawatan pesawat udara, mesin pesawat udara, baling-baling pesawat terbang dan komponennya dipidana dengan pidana penjara paling lama 1 (satu) tahun atau denda paling banyak Rp200.000.000,00 (dua ratus juta rupiah).
-
-:::
-
-:::
 
 :::
 
@@ -7844,13 +6122,7 @@ Setiap orang dengan sengaja menerbangkan atau mengoperasikan pesawat udara yang 
 
 :::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 89)
 
-:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 89)
-
 ### Pasal 414
-
-Setiap Orang yang mengoperasikan Pesawat Udara {{2|Sipil}} Asing di wilayah Negara Kesatuan Republik Indonesia tanpa {{2|persetujuan}} dari Pemerintah Pusat sebagaimana dimaksud dalam Pasal 63 ayat (2) dipidana dengan pidana penjara paling lama 5 (lima) tahun atau {{2|pidana}} denda paling banyak Rp2.000.000.000,00 (dua miliar rupiah).
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 Setiap Orang yang mengoperasikan Pesawat Udara {{2|Sipil}} Asing di wilayah Negara Kesatuan Republik Indonesia tanpa {{2|persetujuan dari Pemerintah Pusat}} sebagaimana dimaksud dalam Pasal 63 ayat (2) dipidana dengan pidana penjara paling lama 5 (lima) tahun atau {{2|pidana}} denda paling banyak Rp2.000.000.000,00 (dua miliar rupiah).
 
@@ -7862,25 +6134,13 @@ Setiap orang yang mengoperasikan pesawat udara asing di wilayah Negara Kesatuan 
 
 :::
 
-:::
-
-:::
-
 ### Pasal 415
 
 Setiap orang yang mengoperasikan pesawat udara sipil asing yang dioperasikan di wilayah Negara Kesatuan Republik Indonesia yang tidak memenuhi persyaratan kelaikudaraan sebagaimana dimaksud dalam Pasal 63 ayat (4) dipidana dengan pidana penjara paling lama 5 (lima) tahun atau denda paling banyak Rp2.000.000.000,00 (dua miliar rupiah).
 
 :::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 90)
 
-:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 90)
-
 ### Pasal 416
-
-Setiap Orang yang melakukan kegiatan Angkutan Udara Niaga dalam negeri tanpa {{2|Perizinan}} Berusaha dari Pemerintah Pusat sebagaimana dimaksud dalam
-
-Pasal 84 dipidana dengan pidana penjara paling lama 1 (satu) tahun atau {{2|pidana}} denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 Setiap Orang yang melakukan kegiatan Angkutan Udara Niaga dalam negeri tanpa {{2|Perizinan Berusaha dari Pemerintah Pusat}} sebagaimana dimaksud dalam
 
@@ -7894,29 +6154,13 @@ Setiap orang yang melakukan kegiatan angkutan udara niaga dalam negeri tanpa izi
 
 :::
 
-:::
-
-:::
-
 ### Pasal 417
 
 Setiap orang yang melakukan kegiatan angkutan udara niaga berjadwal dalam negeri tanpa izin usaha angkutan udara niaga berjadwal sebagaimana dimaksud dalam Pasal 85 ayat (1) dipidana dengan pidana penjara paling lama 1 (satu) tahun atau denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 88); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 91)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 88); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 91)
-
 ### Pasal 418
-
-Setiap Orang yang melakukan kegiatan Angkutan Udara Niaga tidak berjadwal luar negeri tanpa persetujuan terbang dari Pemerintah Pusat sebagaimana dimaksud dalam Pasal 93 ayat (1) dipidana dengan pidana penjara paling lama 1 (satu) tahun atau {{2|pidana}} denda paling banyak Rp350.000.000,00 (tiga ratus lima puluh juta rupiah).
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Setiap orang yang melakukan kegiatan angkutan udara niaga tidak berjadwal luar negeri tanpa persetujuan terbang dari Pemerintah Pusat sebagaimana dimaksud dalam Pasal 93 ayat (1) dipidana dengan pidana penjara paling lama 1 (satu) tahun atau denda paling banyak Rp350.000.000,00 (tiga ratus lima puluh juta rupiah).
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Setiap Orang yang melakukan kegiatan Angkutan Udara Niaga tidak berjadwal luar negeri tanpa persetujuan terbang dari {{1|Pemerintah Pusat}} sebagaimana dimaksud dalam Pasal 93 ayat (1) dipidana dengan pidana penjara paling lama 1 (satu) tahun atau {{2|pidana}} denda paling banyak {{1|Rp350.000.000,00 (tiga}} ratus {{1|lima puluh}} juta rupiah).
 
@@ -7929,10 +6173,6 @@ Setiap orang yang melakukan kegiatan angkutan udara niaga tidak berjadwal luar n
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Setiap orang yang melakukan kegiatan angkutan udara niaga tidak berjadwal luar negeri tanpa persetujuan terbang dari Menteri sebagaimana dimaksud dalam Pasal 93 ayat (1) dipidana dengan pidana penjara paling lama 1 (satu) tahun atau denda paling banyak Rp200.000.000,00 (dua ratus juta rupiah).
-
-:::
-
-:::
 
 :::
 
@@ -7964,23 +6204,7 @@ Pemilik, agen ekspedisi muatan pesawat udara, pengirim, badan usaha bandar udara
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 89); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 92)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 89); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 92)
-
 ### Pasal 423
-
-(1) Personel Bandar Udara yang mengoperasikan dan/atau memelihara fasilitas Bandar Udara tanpa memiliki Lisensi atau Sertifikat Kompetensi sebagaimana dimaksud dalam Pasal 222 yang mengakibatkan timbulnya korban dipidana dengan pidana penjara paling lama 1 (satu) tahun dan {{2|pidana}} denda paling banyak Rp200.000.000,00 (dua ratus juta rupiah).
-
-(2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan kematian orang, pelaku dipidana dengan pidana penjara paling lama 15 (lima belas) tahun dan {{2|pidana}} denda paling banyak {{2|Rp 1.000.000.000,00}} (satu miliar rupiah).
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Personel bandar udara yang mengoperasikan dan/atau memelihara fasilitas bandar udara tanpa memiliki lisensi atau sertifikat kompetensi sebagaimana dimaksud dalam Pasal 222 yang mengakibatkan timbulnya korban dipidana dengan pidana penjara paling lama 1 (satu) tahun dan denda paling banyak Rp200.000.000,00 (dua ratus juta rupiah).
-
-(2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan kematian orang, pelaku dipidana dengan pidana penjara paling lama 15 (lima belas) tahun dan denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Personel Bandar Udara yang mengoperasikan dan/atau memelihara fasilitas Bandar Udara tanpa memiliki Lisensi atau Sertifikat Kompetensi sebagaimana dimaksud dalam Pasal 222 {{1|yang mengakibatkan timbulnya korban}} dipidana dengan pidana penjara paling lama 1 (satu) tahun {{1|dan}} {{2|pidana}} denda paling banyak Rp200.000.000,00 (dua ratus juta rupiah).
 
@@ -8004,10 +6228,6 @@ Pemilik, agen ekspedisi muatan pesawat udara, pengirim, badan usaha bandar udara
 
 :::
 
-:::
-
-:::
-
 ### Pasal 424
 
 (1) Setiap orang yang tidak bertanggung jawab terhadap kerugian yang diderita oleh pengguna jasa bandar udara dan/atau pihak ketiga sebagaimana dimaksud dalam Pasal 240 ayat (1) berupa kematian atau luka fisik orang yang diakibatkan oleh pengoperasian bandar udara sebagaimana dimaksud dalam Pasal 240 ayat (2) huruf a, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun dan denda paling banyak Rp2.000.000.000,00 (dua miliar rupiah).
@@ -8024,15 +6244,9 @@ Setiap orang yang melaksanakan kegiatan di bandar udara yang tidak bertanggung j
 
 :::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 93)
 
-:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 93)
-
 ### Pasal 426
 
-Setiap Orang yang membangun Bandar Udara Khusus tanpa {{2|persetqjuan}} dari {{2|Pemerintah}} Pusat sebagaimana dimaksud dalam Pasal 247 ayat (1) dipidana dengan pidana penjara paling lama 3 (tiga) tahun dan {{2|pidana}} denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Setiap Orang yang membangun Bandar Udara Khusus tanpa {{2|persetqjuan}} dari {{2|Pemerintah Pusat}} sebagaimana dimaksud dalam Pasal 247 {{2|ayal}} (1) dipidana dengan pidana penjara paling lama 3 (tiga) tahun dan {{2|pidana}} denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).
+Setiap Orang yang membangun Bandar Udara Khusus tanpa {{2|persetqjuan}} dari {{2|Pemerintah Pusat}} sebagaimana dimaksud dalam Pasal 247 ayat (1) dipidana dengan pidana penjara paling lama 3 (tiga) tahun dan {{2|pidana}} denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
@@ -8044,17 +6258,7 @@ Setiap orang yang membangun bandar udara khusus tanpa izin dari Menteri sebagaim
 
 :::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 94)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 94)
-
 ### Pasal 427
-
-Setiap Orang yang mengoperasikan Bandar Udara Khusus dengan melayani Penerbangan langsung dari dan/atau ke luar negeri tanpa {{2|persetujuan}} dari {{2|Pemerintah}} Pusat sebagaimana dimaksud dalam Pasal 249, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau {{2|pidana}} denda paling banyak Rp3.000.000.000,00 (tiga miliar rupiah).
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 Setiap Orang yang mengoperasikan Bandar Udara Khusus dengan melayani Penerbangan langsung dari dan/atau ke luar negeri tanpa {{2|persetujuan}} dari {{2|Pemerintah Pusat}} sebagaimana dimaksud dalam Pasal 249, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau {{2|pidana}} denda paling banyak Rp3.000.000.000,00 (tiga miliar rupiah).
 
@@ -8068,27 +6272,7 @@ Setiap orang yang mengoperasikan bandar udara khusus dengan melayani penerbangan
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 90); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 95)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 90); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 95)
-
 ### Pasal 428
-
-(1) Setiap Orang yang mengoperasikan Bandar Udara Khusus yang digunakan untuk kepentingan umum tanpa persetujuan dari Pemerintah Pusat sebagaimana dimaksud dalam Pasal 250 yang mengakibatkan timbulnya korban dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau {{2|pidana}} denda paling banyak Rp3.000.000.000,00 (tiga miliar rupiah).
-
-(2) Dalam hal tindak pidana sebagaimana dimaksud pada ayat (1) mengakibatkan kematian orang, pelaku dipidana dengan pidana penjara paling lama 15 (lima belas) tahun dan {{2|pidana}} denda paling banyak {{2|Rp15.000.000.000,00}} (lima belas miliar rupiah).
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-(1) Setiap orang yang mengoperasikan bandar udara khusus yang digunakan untuk kepentingan umum tanpa Persetujuan dari Pemerintah Pusat sebagaimana dimaksud dalam Pasal 250 yang mengakibatkan timbulnya korban dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau denda paling banyak Rp3.000.000.000,00 (tiga miliar rupiah).
-
-(2) Dalam hal tindak pidana sebagaimana dimaksud pada ayat (1) mengakibatkan kematian orang, pelaku dipidana dengan pidana penjara paling lama 15 (lima belas) tahun dan denda paling banyak Rp 15.000.000.000,00 (lima belas miliar rupiah).
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 (1) Setiap Orang yang mengoperasikan Bandar Udara Khusus yang digunakan untuk kepentingan umum tanpa {{1|persetujuan}} dari {{1|Pemerintah Pusat}} sebagaimana dimaksud dalam Pasal 250 {{1|yang mengakibatkan timbulnya korban}} dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau {{2|pidana}} denda paling banyak Rp3.000.000.000,00 (tiga miliar rupiah).
 
@@ -8107,10 +6291,6 @@ Setiap orang yang mengoperasikan bandar udara khusus dengan melayani penerbangan
 (1) Setiap orang yang mengoperasikan bandar udara khusus yang digunakan untuk kepentingan umum tanpa izin dari Menteri sebagaimana dimaksud dalam Pasal 250 dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau denda paling banyak Rp3.000.000.000,00 (tiga miliar rupiah).
 
 (2) Dalam hal tindak pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang dipidana dengan pidana penjara paling lama 15 (lima belas) tahun dan denda paling banyak Rp15.000.000.000,00 (lima belas miliar rupiah).
-
-:::
-
-:::
 
 :::
 
@@ -8573,8 +6753,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 1); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 1)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 1); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 1)
-
 ### Pasal 13
 
 Cukup jelas.
@@ -8589,20 +6767,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
 :::
 
 :::
@@ -8613,19 +6777,7 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 3); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 3)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 3); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 3)
-
 ### Pasal 15
-
-Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
 
@@ -8661,12 +6813,6 @@ e. pengujian kemampuan terbang.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 4); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 4)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 4); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 4)
-
 ### Pasal 16
 
 Cukup jelas.
@@ -8681,22 +6827,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 5); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 5)
-
 :::
 
 :::
@@ -8704,16 +6834,6 @@ Cukup jelas.
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 5); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 5)
 
 ### Pasal 17
-
-Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
 
@@ -8753,12 +6873,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 6); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 6)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 6); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 6)
-
 ### Pasal 18
 
 Cukup jelas.
@@ -8772,22 +6886,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 7); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 7)
 
 :::
 
@@ -8808,20 +6906,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -8873,8 +6957,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 11); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 11)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 11); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 11)
-
 ### Pasal 26
 
 Cukup jelas.
@@ -8888,20 +6970,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -8959,8 +7027,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 12); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 12)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 12); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 12)
-
 ### Pasal 30
 
 Cukup jelas.
@@ -8974,20 +7040,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -9029,8 +7081,6 @@ e. “kategori komuter“ terbatas pada pesawat terbang yang memiliki baling-bal
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 16); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 16)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 16); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 16)
-
 ### Pasal 37
 
 Cukup jelas.
@@ -9044,20 +7094,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -9103,8 +7139,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 17); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 17)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 17); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 17)
-
 ### Pasal 40
 
 Cukup jelas.
@@ -9118,22 +7152,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 18); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 18)
 
 :::
 
@@ -9151,19 +7169,7 @@ Cukup jelas.
 
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
-{{2|Cukup jelas.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
 Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -9233,8 +7239,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 21); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 21)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 21); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 21)
-
 ### Pasal 45
 
 Cukup jelas.
@@ -9248,22 +7252,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 22); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 22)
 
 :::
 
@@ -9285,22 +7273,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 23); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 23)
-
 :::
 
 :::
@@ -9308,36 +7280,6 @@ Cukup jelas.
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 23); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 23)
 
 ### Pasal 47
-
-Huruf a
-
-Cukup jelas.
-
-Huruf b
-
-Cukup jelas.
-
-Huruf c
-
-Personel pemegang Lisensi ahli perawatan Pesawat Udara yang dimaksud dalam ketentuan ini hanya dapat melakukan perawatan Pesawat Udara untuk perusahaan Angkutan Udara Bukan Niaga yang berkapasitas penumpang kurang dari 9 (sembilan) orang.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Huruf a
-
-Cukup jelas.
-
-Huruf b
-
-Cukup jelas.
-
-Huruf c
-
-Personel pemegang lisensi ahli perawatan pesawat udara yang dimaksud dalam ketentuan ini hanya dapat melakukan perawatan pesawat udara untuk perusahaan angkutan udara bukan niaga yang berkapasitas penumpang kurang dari 9 (sembilan) orang.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Huruf a
 
@@ -9391,15 +7333,9 @@ Cukup jelas.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 48
 
 Cukup jelas.
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 25); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 25)
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 25); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 25)
 
@@ -9416,22 +7352,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 26); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 26)
 
 :::
 
@@ -9453,22 +7373,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 27); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 27)
-
 :::
 
 :::
@@ -9488,20 +7392,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -9559,63 +7449,7 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 28); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 28)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 28); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 28)
-
 ### Pasal 58
-
-Ayat (1)
-
-Personel Pesawat Udara meliputi personel operasi Pesawat Udara, personel penunjang operasi Pesawat Udara, dan personel perawatan Pesawat Udara.
-
-Personel operasi Pesawat Udara meliputi:
-
-a. penerbang; dan
-
-b. juru mesin Pesawat Udara.
-
-Personel penunjang operasi Pesawat Udara meliputi:
-
-a. personel penunjang operasi Penerbangan; dan
-
-b. personel kabin.
-
-Personel perawatan Pesawat Udara, yaitu personel yang telah memiliki Lisensi ahli perawatan Pesawat Udara.
-
-Ayat (2)
-
-Yang dimaksud dengan {{2|usah"}} adalah dikeluarkan atau dilegalisasi oleh pejabat yang berwenang.
-
-Yang dimaksud dengan {{2|umasih}} berlaku" adalah Lisensi yang diberikan memiliki batas waktu berlakunya sesuai dengan bidang pekerjaannya.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Personel pesawat udara meliputi personel operasi pesawat udara, personel penunjang operasi pesawat udara, dan personel perawatan pesawat udara.
-
-Personel operasi pesawat udara meliputi:
-
-a. penerbang; dan
-
-b. juru mesin pesawat udara.
-
-Personel penunjang operasi pesawat udara meliputi:
-
-a. personel penunjang operasi penerbangan; dan
-
-b. personel kabin.
-
-Personel perawatan pesawat udara, yaitu personel yang telah memiliki lisensi ahli perawatan pesawat udara.
-
-Ayat (2)
-
-Yang dimaksud dengan "sah" adalah dikeluarkan atau dilegalisasi oleh pejabat yang berwenang.
-
-Yang dimaksud dengan "masih berlaku" adalah lisensi yang diberikan memiliki batas waktu berlakunya sesuai dengan bidang pekerjaannya.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -9721,10 +7555,6 @@ Cukup jelas.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 59
 
 Ayat (1)
@@ -9747,8 +7577,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 29); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 29)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 29); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 29)
-
 ### Pasal 60
 
 Cukup jelas.
@@ -9762,22 +7590,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 30); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 30)
 
 :::
 
@@ -9798,20 +7610,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -9851,83 +7649,7 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 31); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 31)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 31); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 31)
-
 ### Pasal 63
-
-Ayat (1)
-
-Cukup jelas.
-
-Ayat (2)
-
-Yang dimaksud dengan "keadaan tertentu" adalah:
-
-a. tidak tersedianya kapasitas Pesawat Udara di Indonesia;
-
-b. tidak tersedianya jenis atau kemampuan Pesawat Udara Indonesia untuk melakukan kegiatan Angkutan Udara;
-
-c. bencana alam; dan/atau
-
-d. bantuan kemanusiaan.
-
-Yang dimaksud dengan "dalam waktu yang terbatas" adalah waktu pengoperasian Pesawat Udara {{2|Sipil}} Asing dibatasi sampai dapat ditanggulanginya keadaan tertentu oleh Pesawat Udara Indonesia.
-
-Ayat (3)
-
-Yang dimaksud dengan "perjanjian antarnegara" adalah perjanjian pelimpahan kewenangan fungsi Kelaikudaraan.
-
-Ayat (4)
-
-Yang dimaksud {{2|dengan}} "persyaratan Kelaikudaraan" adalah sesuai dengan ketentuan nasional dan internasional.
-
-Ayat (5)
-
-Cukup jelas.
-
-Ayat (6)
-
-Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Cukup jelas.
-
-Ayat (2)
-
-Yang dimaksud dengan "keadaan tertentu" adalah:
-
-a. tidak tersedianya kapasitas pesawat udara di Indonesia;
-
-b. tidak tersedianya jenis atau kemampuan pesawat udara Indonesia untuk melakukan kegiatan angkutan udara;
-
-c. bencana alam; dan/atau
-
-d. bantuan kemanusiaan.
-
-Yang dimaksud dengan "dalam waktu yang terbatas" adalah waktu pengoperasian pesawat udara asing dibatasi sampai dapat ditanggulanginya keadaan tertentu oleh pesawat udara Indonesia.
-
-Ayat (3)
-
-Yang dimaksud dengan "perjanjian antarnegara" adalah perjanjian pelimpahan kewenangan fungsi kelaikudaraan.
-
-Ayat (4)
-
-Yang dimaksud "persyaratan kelaikudaraan" adalah sesuai dengan ketentuan nasional dan internasional.
-
-Ayat (5)
-
-Cukup jelas.
-
-Ayat (6)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -9949,7 +7671,7 @@ Yang dimaksud dengan {{1|"dalam}} waktu yang {{1|terbatas"}} adalah waktu pengop
 
 Ayat (3)
 
-Yang dimaksud dengan {{1|"perjanjian antarnegara"}} adalah {{2|pe{anjian}} pelimpahan kewenangan fungsi Kelaikudaraan.
+Yang dimaksud dengan {{1|"perjanjian antarnegara"}} adalah perjanjian pelimpahan kewenangan fungsi Kelaikudaraan.
 
 Ayat (4)
 
@@ -10041,10 +7763,6 @@ Cukup jelas.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 64
 
 Cukup jelas.
@@ -10052,8 +7770,6 @@ Cukup jelas.
 ### Pasal 65
 
 Cukup jelas.
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 33); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 33)
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 33); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 33)
 
@@ -10071,22 +7787,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 34); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 34)
-
 :::
 
 :::
@@ -10094,28 +7794,6 @@ Cukup jelas.
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 34); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 34)
 
 ### Pasal 67
-
-Ayat (1)
-
-Cukup jelas.
-
-Ayat (2)
-
-Yang dimaksud dengan "tanda identitas" adalah tanda pendaftaran.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Cukup jelas.
-
-Ayat (2)
-
-Yang dimaksud dengan "tanda identitas" adalah tanda pendaftaran.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -10146,10 +7824,6 @@ Cukup jelas.
 Ayat (2)
 
 Yang dimaksud dengan “tanda identitas” adalah tanda pendaftaran.
-
-:::
-
-:::
 
 :::
 
@@ -10291,8 +7965,6 @@ Yang dimaksud dengan “kegiatan angkutan udara niaga tidak berjadwal” adalah 
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 35); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 35)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 35); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 35)
-
 ### Pasal 84
 
 Cukup jelas.
@@ -10307,22 +7979,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 36); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 36)
-
 :::
 
 :::
@@ -10335,47 +7991,7 @@ Ayat (1)
 
 Cukup jelas.
 
-Ayat (2) Yang dimaksud dengan "keadaan tertentu" adalah adanya kebutuhan kapasitas Angkutan Udara pada rute tertentu yang tidak dapat dipenuhi oleh kapasitas Angkutan Udara Niaga berjadwal yang dilaksanakan sesuai dengan ketentuan Angkutan Udara Niaga tidak berjadwal, antara lain paket wisata, MICE (meeting, insentiue trauel, {{2|convention,}} and {{2|exhibitionl,}} Angkutan Udara haji, bantuan bencana alam, kegiatan kemanusiaan, dan kegiatan yang bersifat nasional dan internasional.
-
-Yang dimaksud dengan "bersifat {{2|sementara'}} adalah persetujuan yang diberikan terbatas untuk jangka waktu tertentu, paling lama 6 (enam) bulan dan hanya dapat diperpanjang untuk 1 (satu) kali pada rute yang sama.
-
-Ayat (3)
-
-Cukup jelas.
-
-Ayat (4)
-
-Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Cukup jelas.
-
-Ayat (2)
-
-Yang dimaksud dengan "keadaan tertentu" adalah adanya kebutuhan kapasitas angkutan udara pada rute tertentu yang tidak dapat dipenuhi oleh kapasitas angkutan udara niaga berjadwal yang dilaksanakan sesuai dengan ketentuan angkutan udara niaga tidak berjadwal, antara lain paket wisata, MICE (meeting, insentiue trauel, conuention, and exhibition), angkutan udara haji, bantuan bencana alam, kegiatan kemanusiaan, dan kegiatan yang bersifat nasional dan internasional.
-
-Yang dimaksud dengan "bersifat sementara" adalah persetujuan yang diberikan terbatas untuk jangka waktu tertentu, paling lama 6 (enam) bulan dan hanya dapat diperpanjang untuk 1 (satu) kali pada rute yang sama.
-
-Ayat (3)
-
-Cukup jelas.
-
-Ayat (4)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Ayat (1)
-
-Cukup jelas.
-
-{{2|Ayal (21}} Yang dimaksud dengan {{1|"keadaan tertentu"}} adalah adanya kebutuhan kapasitas Angkutan Udara pada rute tertentu yang tidak dapat dipenuhi oleh kapasitas Angkutan Udara Niaga berjadwal yang dilaksanakan sesuai dengan ketentuan Angkutan Udara Niaga tidak berjadwal, antara lain paket wisata, MICE (meeting, {{1|insentiue trauel,}} {{2|convention,}} and {{2|exhibitionl,}} Angkutan Udara haji, bantuan bencana alam, kegiatan kemanusiaan, dan kegiatan yang bersifat nasional dan internasional.
+Ayat (2) Yang dimaksud dengan {{1|"keadaan tertentu"}} adalah adanya kebutuhan kapasitas Angkutan Udara pada rute tertentu yang tidak dapat dipenuhi oleh kapasitas Angkutan Udara Niaga berjadwal yang dilaksanakan sesuai dengan ketentuan Angkutan Udara Niaga tidak berjadwal, antara lain paket wisata, MICE (meeting, {{1|insentiue trauel,}} {{2|convention,}} and {{2|exhibitionl,}} Angkutan Udara haji, bantuan bencana alam, kegiatan kemanusiaan, dan kegiatan yang bersifat nasional dan internasional.
 
 Yang dimaksud dengan {{1|"bersifat}} {{2|sementara'}} adalah persetujuan yang diberikan terbatas untuk jangka waktu tertentu, paling lama 6 (enam) bulan dan hanya dapat diperpanjang untuk 1 (satu) kali pada rute yang sama.
 
@@ -10428,10 +8044,6 @@ Cukup jelas.
 Ayat (4)
 
 Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -10495,55 +8107,7 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 37); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 37)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 37); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 37)
-
 ### Pasal 91
-
-Ayat (1)
-
-Cukup jelas.
-
-Ayat (2)
-
-Cukup jelas.
-
-Ayat {{2|(5)}}
-
-Yang dimaksud dengan "keadaan tertentu" adalah keadaan tidak terpenuhi atau tidak terlayaninya permintaan jasa Angkutan Udara oleh Badan Usaha Angkutan Udara niaga berjadwal pada rute tertentu.
-
-Ayat (4)
-
-Cukup jelas.
-
-Ayat (5)
-
-Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Cukup jelas.
-
-Ayat (2)
-
-Cukup jelas.
-
-Ayat (3)
-
-Yang dimaksud dengan "keadaan tertentu" adalah keadaan tidak terpenuhi atau tidak terlayaninya permintaan jasa angkutan udara oleh badan usaha angkutan udara niaga berjadwal pada rute tertentu.
-
-Ayat (4)
-
-Cukup jelas.
-
-Ayat (5)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -10615,10 +8179,6 @@ Cukup jelas.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 92
 
 Huruf a
@@ -10643,19 +8203,7 @@ Yang dimaksud dengan “bentuk kegiatan angkutan udara niaga tidak berjadwal lai
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 38); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 38)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 38); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 38)
-
 ### Pasal 93
-
-Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
 
@@ -10681,12 +8229,6 @@ Yang dimaksud dengan “menteri terkait” adalah menteri yang membidangi urusan
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 39); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 39)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 39); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 39)
-
 ### Pasal 94
 
 Cukup jelas.
@@ -10700,22 +8242,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 40); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 40)
 
 :::
 
@@ -10737,22 +8263,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 41); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 41)
-
 :::
 
 :::
@@ -10773,22 +8283,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 42); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 42)
-
 :::
 
 :::
@@ -10796,48 +8290,6 @@ Cukup jelas.
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 42); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 42)
 
 ### Pasal 97
-
-Ayat (1)
-
-Huruf a
-
-Yang dimaksud dengan "pelayanan {{2|dengan}} standar maksimum" antara lain, pemberian makan dan minum, makanan ringan, dan fasilitas {{2|ruang}} tunggu eksekutif (loungel untuk kelas bisnis (business class) dan kelas utama {{2|fitrst}} class).
-
-Huruf b
-
-Yang dimaksud dengan "pelayanan {{2|dengan}} standar menengah" antara lain, pemberian makanan ringan, dan fasilitas lain ruang tunggu eksekutif untuk penumpang kelas ekonomi tertentu.
-
-Huruf c
-
-Yang dimaksud dengan "pelayanan {{2|dengan}} standar minimum" antara lain, hanya ada {{2|I}} (satu) kelas pelayanan, tanpa pemberian makan dan minum, makanan ringan, fasilitas ruang tunggu eksekutif, dan dikenakan biaya untuk bagasi tercatat.
-
-Ayat (2)
-
-Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Huruf a
-
-Yang dimaksud dengan "pelayanan standar maksimum" (fiill seruicesl antara lain, pemberian makan dan minum, makanan ringan, dan fasilitas rLrang tunggu eksekutif (loungel untuk kelas bisnis (business class) dan kelas utama (ftrst class).
-
-Huruf b
-
-Yang dimaksud dengan "pelayanan standar menengah" (medium seruicesl antara lain, pemberian makanan ringan, dan fasilitas lain ruang tunggu eksekutif untuk penumpang kelas ekonomi tertentu.
-
-Huruf c
-
-Yang dimaksud dengan "pelayanan standar minimum" (no frillsl, antara lain, hanya ada 1 (satu) kelas pelayanan, tanpa pemberian makan dan minum, makanan ringan, fasilitas ruang tunggu eksekutif, dan dikenakan biaya untuk bagasi tercatat.
-
-Ayat (2)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -10915,10 +8367,6 @@ Cukup jelas.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 98
 
 Cukup jelas.
@@ -10926,8 +8374,6 @@ Cukup jelas.
 ### Pasal 99
 
 Cukup jelas.
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 44); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 44)
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 44); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 44)
 
@@ -10944,20 +8390,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -11035,8 +8467,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 45); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 45)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 45); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 45)
-
 ### Pasal 109
 
 Cukup jelas.
@@ -11050,20 +8480,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -11079,19 +8495,7 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 48); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 48)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 48); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 48)
-
 ### Pasal 112
-
-Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
 
@@ -11121,35 +8525,7 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 49); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 49)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 49); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 49)
-
 ### Pasal 113
-
-Ayat (1)
-
-Yang dimaksud dengan {{2|"dipindahtangankan'}} adalah perubahan kepemilikan sebagian atau seluruh saham Badan Usaha Angkutan Udara niaga berupa penggabungan (merger) atau pengambilalihan (akuisisi).
-
-Ayat (2)
-
-Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Yang dimaksud dengan "dipindahtangankan" adalah perubahan kepemilikan sebagian atau seluruh saham badan usaha angkutan udara niaga berupa penggabungan (merger) atau pengambilalihan (akuisisi).
-
-Ayat (2)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -11191,12 +8567,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 50); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 50)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 50); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 50)
-
 ### Pasal 114
 
 Cukup jelas.
@@ -11210,20 +8580,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -11253,19 +8609,7 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 51); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 51)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 51); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 51)
-
 ### Pasal 118
-
-Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
 
@@ -11333,12 +8677,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 52); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 52)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 52); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 52)
-
 ### Pasal 119
 
 Cukup jelas.
@@ -11352,22 +8690,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 53); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 53)
 
 :::
 
@@ -11388,20 +8710,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -11497,8 +8805,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 54); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 54)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 54); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 54)
-
 ### Pasal 130
 
 Cukup jelas.
@@ -11512,20 +8818,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -11597,8 +8889,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 58); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 58)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 58); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 58)
-
 ### Pasal 137
 
 Cukup jelas.
@@ -11612,22 +8902,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 59); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 59)
 
 :::
 
@@ -11649,22 +8923,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 60); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 60)
-
 :::
 
 :::
@@ -11684,20 +8942,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -12305,8 +9549,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 61); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 61)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 61); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 61)
-
 ### Pasal 205
 
 Cukup jelas.
@@ -12320,20 +9562,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -12459,8 +9687,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 63); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 63)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 63); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 63)
-
 ### Pasal 218
 
 Cukup jelas.
@@ -12474,22 +9700,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 64); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 64)
 
 :::
 
@@ -12511,20 +9721,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
 :::
 
 :::
@@ -12532,8 +9728,6 @@ Cukup jelas.
 ### Pasal 220
 
 Cukup jelas.
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 65); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 65)
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 65); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 65)
 
@@ -12551,22 +9745,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 66); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 66)
-
 :::
 
 :::
@@ -12574,16 +9752,6 @@ Cukup jelas.
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 66); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 66)
 
 ### Pasal 222
-
-Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
 
@@ -12635,15 +9803,9 @@ Cukup jelas.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 223
 
 Cukup jelas.
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 67); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 67)
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 67); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 67)
 
@@ -12660,22 +9822,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 68); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 68)
 
 :::
 
@@ -12696,20 +9842,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -12783,19 +9915,7 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 69); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 69)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 69); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 69)
-
 ### Pasal 233
-
-Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
 
@@ -12835,10 +9955,6 @@ Cukup jelas.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 234
 
 Cukup jelas.
@@ -12859,8 +9975,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 70); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 70)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 70); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 70)
-
 ### Pasal 237
 
 Cukup jelas.
@@ -12874,22 +9988,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 71); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 71)
 
 :::
 
@@ -12910,20 +10008,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -12991,8 +10075,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 72); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 72)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 72); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 72)
-
 ### Pasal 242
 
 Cukup jelas.
@@ -13006,20 +10088,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -13043,8 +10111,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 73); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 73)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 73); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 73)
-
 ### Pasal 247
 
 Cukup jelas.
@@ -13059,20 +10125,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
 :::
 
 :::
@@ -13083,19 +10135,7 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 74); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 74)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 74); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 74)
-
 ### Pasal 249
-
-Yang dimaksud dengan {{2|ukeadaan}} tertentu", antara lain, untuk {{2|tqiuan}} medical euaanation dan penanganan bencana.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Yang dimaksud dengan "keadaan tertentu", antara lain, untuk tujuan medical euaanation dan penanganan bencana.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Yang dimaksud dengan {{2|ukeadaan}} {{1|tertentu",}} antara lain, untuk {{2|tqiuan}} medical {{1|euaanation}} dan penanganan bencana.
 
@@ -13115,31 +10155,7 @@ Yang dimaksud dengan “keadaan tertentu”, antara lain, untuk tujuan medical e
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 75); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 75)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 75); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 75)
-
 ### Pasal 250
-
-Yang dimaksud dengan "keadaan tertentu", dapat berupa:
-
-a. terjadi bencana alam atau keadaan darurat lainnya sehingga mengakibatkan tidak berfungsinya Bandar Udara Umum; dan/atau
-
-b. pada daerah yang bersangkutan tidak terdapat Bandar Udara Umum dan belum ada moda transportasi yang memadai.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Yang dimaksud dengan "keadaan tertentu", dapat berupa:
-
-a. terjadi bencana alam atau keadaan darurat lainnya sehingga mengakibatkan tidak berfungsinya bandar udara umum; dan/atau
-
-b. pada daerah yang bersangkutan tidak terdapat bandar udara umum dan belum ada moda transportasi yang memadai.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Yang dimaksud {{1|dengan "keadaan tertentu",}} dapat berupa:
 
@@ -13171,15 +10187,9 @@ Yang dimaksud “bersifat sementara” adalah jangka waktu terbatas sampai diata
 
 :::
 
-:::
-
-:::
-
 ### Pasal 251
 
 Cukup jelas.
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 76); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 76)
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 76); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 76)
 
@@ -13196,22 +10206,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 77); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 77)
 
 :::
 
@@ -13233,22 +10227,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 78); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 78)
-
 :::
 
 :::
@@ -13256,28 +10234,6 @@ Cukup jelas.
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 78); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 78)
 
 ### Pasal 254
-
-Ayat (1)
-
-Yang dimaksud dengan "memenuhi ketentuan Keselamatan {{2|Penerbangan}} dan {{2|Keamanan Penerbangan", arrtara}} lain, memiliki buku pedoman pengoperasian tempat pendaratan dan lepas landas Helikopter {{2|(lelipoft marutall.}}
-
-Ayat (2)
-
-Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Yang dimaksud dengan "memenuhi ketentuan keselamatan dan keamanan", antara lain, memiliki buku pedoman pengoperasian tempat pendaratan dan lepas landas helikopter (heliport manuat).
-
-Ayat (2)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -13315,12 +10271,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 79); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 79)
 
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 79); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 79)
-
 ### Pasal 255
 
 Cukup jelas.
@@ -13334,20 +10284,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -13745,59 +10681,7 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 80); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 80)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 80); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 80)
-
 ### Pasal 275
-
-Ayat (1)
-
-Cukup jelas.
-
-Ayat (2)
-
-Cukup jelas.
-
-Ayat {{2|(5)}}
-
-Huruf a
-
-Yang dimaksud dengan "unit pelayanan Navigasi Penerbangan di Bandar Udara" terdiri atas pelayanan Aerodrome oleh personel pemandu (Aerodrome {{2|controll,}} pelayanan komunikasi Penerbangan (aeronautical {{2|Jlight}} information {{2|serviesl,}} dan pelayanan Aerodrome tanpa personel pemandu {{2|(unattended).}}
-
-Huruf b
-
-Yang dimaksud dengan "unit pelayanan navigasi pendekatan" adalah unit pelayanan Navigasi Penerbangan pada kawasan pendekatan kedatangan (standard {{2|arriual route)}} dan keberangkatan (standard instrument {{2|departurel.}}
-
-Huruf c
-
-Yang dimaksud dengan "unit pelayanan Navigasi Penerbangan jelajah" adalah unit pelayanan lalu lintas Penerbangan terkendali yang diberikan kepada Pesawat Udara yang mendapatkan persetujuan dari personel pemandu lalu lintas Penerbangan (air {{2|trafic}} control {{2|cLearancel,}} pelayanan informasi Penerbangan {{2|(flight}} information seruicel, dan pelayanan kesiagaan {{2|lalerting seruiel.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Cukup jelas.
-
-Ayat (2)
-
-Cukup jelas.
-
-Ayat (3)
-
-Huruf a
-
-Yang dimaksud dengan "unit pelayanan navigasi penerbangan di bandar udara" terdiri atas pelayanan aerodrome oleh personel pemandu (aerodrome control), pelayanan komunikasi penerbangan (aeronautical fligLtt information seruicesl, dan pelayanan aerodrome tanpa personel pemandu (un- attende d) .
-
-Huruf b
-
-Yang dimaksud dengan "unit pelayanan navigasi pendekatan" adalah unit pelayanan navigasi penerbangan pada kawasan pendekatan kedatangan (standard arrtual routel dan keberangkatan (standard instrument de p arturel .
-
-Huruf c
-
-Yang dimaksud dengan "unit pelayanan navigasi penerbangan jelajah" adalah unit pelayanan lalu lintas penerbangan terkendali yang diberikan kepada pesawat udara yang mendapatkan persetujuan dari personel pemandu lalu lintas penerbangan (air traffic control clearance), pelayanan informasi penerbangan lflight information seruicel, dan pelayanan kesiagaan (alerting seruice).
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -13875,15 +10759,9 @@ Yang dimaksud dengan “unit pelayanan navigasi penerbangan jelajah” adalah un
 
 :::
 
-:::
-
-:::
-
 ### Pasal 276
 
 Cukup jelas.
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 81); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 81)
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 81); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 81)
 
@@ -13900,20 +10778,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -14023,97 +10887,7 @@ Dalam penetapan tata cara dan prosedur pelayanan informasi pencarian dan pertolo
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 82); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 82)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 82); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 82)
-
 ### Pasal 292
-
-Ayat (1)
-
-Cukup jelas.
-
-Ayat (2)
-
-Yang dimaksud dengan "personel Navigasi Penerbangan yang terkait langsung dengan pelaksanaan pengoperasian dan/atau pemeliharaan fasilitas Navigasi Penerbangan" meliputi:
-
-a. personel pelayanan lalu lintas Penerbangan, yang terdiri atas:
-
-1. pemandu lalu lintas Penerbangan; dan
-
-2. pemandu komunikasi Penerbangan.
-
-b. personel teknik telekomunikasi Penerbangan, yang terdiri atas:
-
-1. teknisi komunikasi Penerbangan;
-
-2. teknisi radio Navigasi Penerbangan;
-
-3. teknisi pengamatan Penerbangan; dan
-
-4. teknisi kalibrasi Penerbangan.
-
-c. personel pelayanan informasi aeronautika; dan
-
-d. personel perancang prosedur Penerbangan adalah personel yang bertugas antara lain:
-
-1) merancang suatu prosedur pergerakan Pesawat Udara untuk:
-
-a) keberangkatan (standard {{2|instrument departurel.}} Prosedur pergerakan Pesawat Udara keberangkatan adalah jalur Penerbangan tertentu dari suatu {{2|Bandar Udara,}} ditandai oleh fasilitas navigasi, yang merupakan panduan bagi penerbang.
-
-b) {{2|kedatanga .}}
-
-b) kedatangan (standard instrument {{2|arriual}} route). Prosedur pergerakan Pesawat Udara kedatangan adalah jalur Penerbangan tertentu menuju suatu {{2|Bandar Udara,}} ditandai oleh fasilitas-fasilitas navigasi, yang merupakan panduan bagi penerbang.
-
-c) ancangan pendaratan {{2|linstrument}} approach {{2|proedurel.}} Prosedur pergerakan Pesawat Udara ancangan pendaratan adalah rangkaian manuver yang ditetapkan bagi penerbang dalam melaksanakan prosedur ancangan pendaratan dengan hanya berpedoman pada {{2|instrumen-instrumen}} yang terdapat dalam cockpit serta fasilitas komunikasi dan navigasi.
-
-d) terbang jelajah {{2|(en-routel.}} Prosedur pergerakan Pesawat Udara terbang jelajah adalah prosedur pergerakan Pesawat Udara yang dimulai dari fase keberangkatan sampai dengan awal fase kedatangan melalui suatu jalur Penerbangan dengan batas ketinggian minimum yang ditentukan (minimum en-route altitudel.
-
-2) melakukan kajian aeronautika terhadap objek halangan yang berada dalam area operasi Penerbangan.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Cukup jelas.
-
-Ayat (2)
-
-Yang dimaksud dengan "personel navigasi penerbangan yang terkait langsung dengan pelaksanaan pengoperasian dan/atau pemeliharaan fasilitas navigasi penerbangan" meliputi:
-
-a. personel pelayanan lalu lintas penerbangan, yang terdiri atas:
-
-1. pemandu lalu lintas penerbangan; dan
-
-2. pemandu komunikasi penerbangan.
-
-b. personel teknik telekomunikasi penerbangan, yang terdiri atas:
-
-1. teknisi komunikasi penerbangan;
-
-2. teknisi radio navigasi penerbangan;
-
-3. teknisi pengamatan penerbangan; dan
-
-4. teknisi kalibrasi penerbangan.
-
-c. personel pelayanan informasi aeronautika; dan
-
-d. personel perancang prosedur penerbangan adalah personel yang bertugas antara lain:
-
-1) merancang suatu prosedur pergerakan pesawat udara untuk:
-
-a) keberangkatan (standard instntment departure). Prosedur pergerakan pesawat udara keberangkatan adalah jalur penerbangan tertentu dari suatu bandara, ditandai oleh fasilitas navigasi, yang merupakan panduan bagi penerbang.
-
-b) kedatangan (standard instrument ariual route). Prosedur pergerakan pesawat udara kedatangan adalah jalur penerbangan tertentu menuju suatu bandara, ditandai oleh fasilitas-fasilitas navigasi, yang merupakan panduan bagi penerbang.
-
-c) ancangan pendaratan (instntment approach procedure). Prosedur pergerakan pesawat udara ancangan pendaratan adalah rangkaian manuver yang ditetapkan bagi penerbang dalam melaksanakan prosedur ancangan pendaratan dengan hanya berpedoman pada instrumen-inptrumen yang terdapat dalam cockpit serta fasilitas komunikasi dan navigasi.
-
-d) terbang jelajah (en-route). Prosedur pergerakan pesawat udara terbang jelajah adalah prosedur pergerakan pesawat udara yang dimulai dari fase keberangkatan sampai dengan awal fase kedatangan melalui suatu jalur penerbangan dengan batas ketinggian minimum yang ditentukan (minimum en-route altitudel .
-
-2) melakukan kajian aeronautika terhadap objek halangan yang berada dalam area operasi penerbangan.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -14263,15 +11037,9 @@ Cukup jelas.
 
 :::
 
-:::
-
-:::
-
 ### Pasal 293
 
 Cukup jelas.
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 83); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 83)
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 83); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 83)
 
@@ -14288,22 +11056,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 84); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 84)
 
 :::
 
@@ -14324,20 +11076,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -14577,8 +11315,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 85); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 85)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 85); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 85)
-
 ### Pasal 317
 
 Cukup jelas.
@@ -14592,20 +11328,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -15101,8 +11823,6 @@ Yang dimaksud dengan “penyelenggara pendidikan dan pelatihan” adalah lembaga
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 86); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 86)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 86); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 86)
-
 ### Pasal 389
 
 Cukup jelas.
@@ -15117,20 +11837,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
 :::
 
 :::
@@ -15142,8 +11848,6 @@ Cukup jelas.
 ### Pasal 391
 
 Cukup jelas.
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 87); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 87)
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 87); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 87)
 
@@ -15160,20 +11864,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -15245,8 +11935,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 88)
 
-:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 88)
-
 ### Pasal 409
 
 Cukup jelas.
@@ -15254,14 +11942,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -15285,8 +11965,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 89)
 
-:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 89)
-
 ### Pasal 414
 
 Cukup jelas.
@@ -15294,14 +11972,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -15313,8 +11983,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 90)
 
-:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 90)
-
 ### Pasal 416
 
 Cukup jelas.
@@ -15323,14 +11991,6 @@ Cukup jelas.
 
 Cukup jelas.
 
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
 :::
 
 :::
@@ -15338,8 +11998,6 @@ Cukup jelas.
 ### Pasal 417
 
 Cukup jelas.
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 88); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 91)
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 88); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 91)
 
@@ -15356,20 +12014,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -15393,8 +12037,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 89); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 92)
 
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 89); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 92)
-
 ### Pasal 423
 
 Cukup jelas.
@@ -15408,20 +12050,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
@@ -15437,8 +12065,6 @@ Cukup jelas.
 
 :::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 93)
 
-:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 93)
-
 ### Pasal 426
 
 Cukup jelas.
@@ -15446,16 +12072,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 94)
 
 :::
 
@@ -15470,16 +12086,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
-
-:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 58 angka 90); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 58 angka 95)
 
 :::
 
@@ -15500,20 +12106,6 @@ Cukup jelas.
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Cukup jelas.
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::
 
 :::
 
