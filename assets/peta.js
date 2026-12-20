@@ -192,7 +192,7 @@
     if ((m = n.nomor.match(/^(PMK|KMK)\D*?(\d+)(?:\/[A-Z.0-9]+)?\/(\d{4})/i))) id = `${m[1].toLowerCase()}-${m[2]}-${m[3]}`;
     else if ((m = n.nomor.match(/^(PER|KEP)-0*([\d.]+)\/IJ(?:\.\d+)?\/(\d{4})/i))) id = `${m[1].toLowerCase()}-${m[2].replace('.', '-')}-ij-${m[3]}`;
     else if ((m = n.nomor.match(/^SE-0*(\d+)\/MK\.(\d+)\/(\d{4})/i))) id = `se-${m[1]}-mk${m[2]}-${m[3]}`;
-    else if ((m = n.nomor.match(/^(UU|PP|Perpres)\s+(?:No\.?|Nomor)\s*(\d+)\s+Tahun\s+(\d{4})/i))) id = `${m[1].toLowerCase()}-${m[2]}-${m[3]}`;
+    else if ((m = n.nomor.match(/^(UU|PP|Perpres|PermenpanRB)\s+(?:(?:No\.?|Nomor)\s*)?(\d+)\s+Tahun\s+(\d{4})/i))) id = `${m[1].toLowerCase()}-${m[2]}-${m[3]}`;
     if (!id) return null;
     return catalogRows.some(r => r.id === id && r.ready) ? id : null;
   };

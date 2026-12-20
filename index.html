@@ -1162,6 +1162,9 @@
       { id: 'uu-15-2004', level: 'uu-pp', num: 'UU 15/2004', year: 2004, title: 'Pemeriksaan Pengelolaan dan Tanggung Jawab Keuangan Negara', sub: '30 hal • 8 BAB • 29 Pasal', ready: true },
       { id: 'pp-8-2006', level: 'uu-pp', num: 'PP 8/2006', year: 2006, title: 'Pelaporan Keuangan dan Kinerja Instansi Pemerintah', sub: '32 hal • 15 BAB • 38 Pasal • lampiran tidak ada di PDF', ready: true },
       { id: 'pp-27-2014', level: 'uu-pp', num: 'PP 27/2014', year: 2014, title: 'Pengelolaan Barang Milik Negara/Daerah', sub: '113 hal • 19 BAB • 111 Pasal • diubah PP 28/2020', ready: true },
+      { id: 'pp-28-2020', level: 'uu-pp', num: 'PP 28/2020', year: 2020, title: 'Perubahan atas PP 27/2014 tentang Pengelolaan Barang Milik Negara/Daerah', sub: '66 hal • belum lengkap (baru hal 1–20)', ready: true },
+      { id: 'perpres-29-2014', level: 'uu-pp', num: 'Perpres 29/2014', year: 2014, title: 'Sistem Akuntabilitas Kinerja Instansi Pemerintah', sub: '18 hal • 4 BAB • 36 Pasal', ready: true },
+      { id: 'permenpanrb-88-2021', level: 'lainnya', num: 'Permen PANRB 88/2021', year: 2021, title: 'Evaluasi Akuntabilitas Kinerja Instansi Pemerintah', sub: '40 hal • 3 BAB • 9 Pasal • lampiran belum (baru hal 1–6)', ready: true },
       { id: 'per-10-ij-2016', level: 'perirjen', num: 'PER-10/IJ/2016', year: 2016, title: 'Pedoman Pelaksanaan Survei Persepsi Pemangku Kepentingan Inspektorat Jenderal', sub: '9 hal • 6 Pasal', ready: true },
       { id: 'per-6-ij-2016', level: 'perirjen', num: 'PER-6/IJ/2016', year: 2016, title: 'Pedoman Pemantauan Penerapan Disiplin dan Kode Etik pada Inspektorat Jenderal', sub: '12 hal • 5 BAB • 23 Pasal', ready: true },
       { id: 'per-8-ij-2015', level: 'perirjen', num: 'PER-08/IJ/2015', year: 2015, title: 'Pedoman Audit Kinerja Inspektorat Jenderal', sub: '62 hal • 6 BAB • 5 Pasal', ready: true },
@@ -1427,7 +1430,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261220-6`;
+        s.src = `data/${folder}/${id}.js?v=20261220-9`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -1588,7 +1591,7 @@
     renderCatalogTable();
   </script>
   <script src="data/peta-peraturan.js?p=20261215-10"></script>
-  <script src="assets/peta.js?p=20261215-11"></script>
+  <script src="assets/peta.js?p=20261220-1"></script>
   <script src="assets/tombol-home.js"></script>
 </body>
 </html>
