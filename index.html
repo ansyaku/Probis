@@ -1641,6 +1641,7 @@
       const row = catalogRows.find(r => r.id === id);
       if (!row || !row.ready) return;
       currentDocId = id;
+      try { sessionStorage.setItem('probis_open_doc', id); } catch {}
 
       document.getElementById('sdsn-catalog-screen').style.display = 'none';
       document.getElementById('sdsn-reader-screen').style.display = 'block';
@@ -1693,6 +1694,7 @@
     }
 
     function backToCatalog(mode = 'sdsn') {
+      try { sessionStorage.removeItem('probis_open_doc'); } catch {}
       switchMode(mode);
       document.getElementById('sdsn-reader-screen').style.display = 'none';
       document.getElementById('sdsn-catalog-screen').style.display = 'block';
@@ -1832,6 +1834,27 @@
 
     updateCategoryCounts();
     renderCatalogTable();
+
+    // ==================== MUAT ULANG: TETAP DI NASKAH YANG DIBUKA ====================
+    // Naskah yang sedang dibaca dan posisi gulirnya disimpan per tab (sessionStorage),
+    // jadi refresh membuka naskah yang sama di posisi yang sama, bukan kembali ke katalog.
+    let simpanGulirTimer = null;
+    window.addEventListener('scroll', () => {
+      if (!currentDocId || document.getElementById('sdsn-reader-screen').style.display !== 'block') return;
+      clearTimeout(simpanGulirTimer);
+      simpanGulirTimer = setTimeout(() => {
+        try { sessionStorage.setItem('probis_scroll_' + currentDocId, String(Math.round(window.scrollY))); } catch {}
+      }, 250);
+    }, { passive: true });
+    (async () => {
+      let id = null;
+      try { id = sessionStorage.getItem('probis_open_doc'); } catch {}
+      if (!id || !catalogRows.some(r => r.id === id && r.ready)) return;
+      const y = parseInt(sessionStorage.getItem('probis_scroll_' + id) || '0', 10);
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      await openRegulation(id);
+      if (y > 0) requestAnimationFrame(() => window.scrollTo({ top: y, behavior: 'auto' }));
+    })();
   </script>
   <script src="data/peta-peraturan.js?p=20261220-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
