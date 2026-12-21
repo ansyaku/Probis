@@ -2,9 +2,10 @@
    id yang belum ada di katalog (belum dikonversi) otomatis disembunyikan, jadi boleh dicantumkan lebih dulu.
    Satu Naskah selalu tampil paling atas di tiap subtopik. */
 window.TOPIK = [
-  { key: 'energy', nama: 'Energy', ikon: '⚡', warna: '#0a6b66', ket: 'Energi, migas, minerba, listrik, dan energi terbarukan',
+  { key: 'energy', nama: 'Energy', ikon: '⚡', warna: '#0a6b66', ket: 'Energi, migas, minerba, listrik, nuklir, dan energi terbarukan',
     sub: [
-      { nama: 'Energi dan kebijakan energi nasional', items: ['uu-30-2007', 'pp-40-2025', 'pp-33-2023', 'pp-25-2021', 'pp-19-2025', 'uu-10-1997', 'pp-2-2014', 'pp-54-2012', 'pp-61-2013', 'pp-45-2023'] },
+      { nama: 'Energi dan kebijakan energi nasional', items: ['uu-30-2007', 'pp-40-2025', 'pp-33-2023', 'pp-25-2021', 'pp-19-2025'] },
+      { nama: 'Ketenaganukliran', items: ['uu-10-1997', 'pp-2-2014', 'pp-54-2012', 'pp-61-2013', 'pp-45-2023'] },
       { nama: 'Minyak dan gas bumi', items: ['satu-uu-22-2001', 'uu-22-2001', 'pp-35-2004', 'pp-34-2005', 'pp-55-2009', 'pp-36-2004', 'pp-30-2009', 'pp-67-2002', 'pp-49-2012', 'pp-79-2010', 'pp-27-2017', 'pp-53-2017', 'pp-93-2021', 'pp-27-2017'] },
       { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025'] },
       { nama: 'Ketenagalistrikan', items: ['satu-uu-30-2009', 'uu-30-2009', 'pp-14-2012', 'pp-23-2014', 'pp-62-2012'] },
