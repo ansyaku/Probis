@@ -92,7 +92,7 @@ Aturan wajib untuk setiap konversi PDF ke Markdown (`.md`) dan publikasi web:
 
 ## Catatan Tertunda
 
-- **Status, daftar PDF yang belum dikonversi (per 21 Des 2026 malam: 10 PDF, 9 di antaranya antre Codex), daftar naskah yang belum diperiksa (71 + 23 hasil Python 21 Des), dan serah terima untuk Claude/agy/Codex** ada di iCloud `Probis/AGENTS.md` bagian 8 (mulai dari 8.0). Perbarui di sana, jangan di sini.
+- **Status, daftar PDF yang belum dikonversi (per 21 Des 2026 malam: 9 PDF, semuanya antre Codex), daftar naskah yang belum diperiksa (71 + 24 hasil Python 21 Des), dan serah terima untuk Claude/agy/Codex** ada di iCloud `Probis/AGENTS.md` bagian 8 (mulai dari 8.0). Perbarui di sana, jangan di sini.
 
 - **PER-11/IJ/2022 (15 Des 2026):** teks lengkap. Tangkapan layar sudah dipasang untuk hal 25–36 (24 gambar, koordinat di `per11crop.py` folder kerja). Hal 37–209 juga penuh tangkapan layar tetapi tidak diberi penanda oleh agy/Codex, jadi belum dipasang. Naskah dan katalog sudah memberi tahu pembaca. Pemilik minta ditunda (\"lampirannya nanti aja\"); kerjakan hanya kalau diminta.
 - **PER-09/IJ/2014 (15 Des 2026):** sengaja hanya halaman 1–10 (keputusan pemilik). Tabel langkah kerja halaman 11–540 belum disalin; naskah dan katalog bertanda "belum lengkap".
