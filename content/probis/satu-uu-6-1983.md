@@ -5,12 +5,10 @@ nomor: "UU 6/1983 jo. UU 6/2023"
 tahun: 2023
 judul: "Ketentuan Umum dan Tata Cara Perpajakan (Satu Naskah)"
 status: "Konsolidasi tidak resmi"
-catatan: "Draf OCR. Termasuk Pasal 113 UU 11/2020 dan Pasal 113 Perpu 2/2022 beserta penjelasan. Periksa PDF sebelum mengutip."
+catatan: "Termasuk Pasal 113 UU 11/2020 dan Pasal 113 Perpu 2/2022 (ditetapkan UU 6/2023) beserta penjelasan Perpu, dari salinan AI lengkap kedua naskah. Konsolidasi tidak resmi; periksa PDF sebelum mengutip"
 sumber_pdf: "UU Nomor 6 Tahun 1983 - Ketentuan Umum dan Tata Cara Perpajakan.pdf; UU Nomor 9 Tahun 1994 - Perubahan atas UU Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan.pdf; UU Nomor 16 Tahun 2000 - Perubahan Kedua atas UU Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan.pdf; UU Nomor 28 Tahun 2007 - Perubahan Ketiga atas UU Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan.pdf; UU Nomor 16 Tahun 2009 - Penetapan Perpu Nomor 5 Tahun 2008 tentang Perubahan Keempat atas UU Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan.pdf; UU Nomor 7 Tahun 2021 - Harmonisasi Peraturan Perpajakan.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf; Perpu Nomor 2 Tahun 2022 - Cipta Kerja.pdf"
 halaman: 51
 ---
-> **Draf untuk pemeriksaan.** Teks Cipta Kerja dan penjelasannya berasal dari konversi otomatis. Hasil OCR dapat keliru, termasuk angka dan rujukan pasal. Cocokkan dengan PDF asli sebelum mengutip. Riwayat menampilkan UU 11/2020 dan Perpu 2/2022 secara berurutan.
->
 > **Naskah Satu Naskah (konsolidasi tidak resmi).** Teks ini menggabungkan UU 6/1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (KUP) dengan perubahannya supaya mudah dibaca. Yang berlaku tetap naskah resmi masing-masing undang-undang.
 >
 > **Keterangan warna:**
@@ -23,11 +21,11 @@ halaman: 51
 >
 > {{4|Perubahan 4}}: UU 16/2009 (penetapan Perpu 5/2008)
 >
-> {{5|Perubahan 5}}: UU 11/2020 tentang Cipta Kerja, Pasal 113
+> {{5|Perubahan 5}}: UU 11/2020 tentang Cipta Kerja, Pasal 113 (dicabut dan diganti Perpu 2/2022)
 >
 > {{6|Perubahan 6}}: UU 7/2021 tentang Harmonisasi Peraturan Perpajakan (HPP), Pasal 2
 >
-> {{7|Perubahan 7}}: Perpu 2/2022 tentang Cipta Kerja, Pasal 113 (ditetapkan dengan UU 6/2023)
+> {{7|Perubahan 7}}: Perpu 2/2022 tentang Cipta Kerja (ditetapkan menjadi UU dengan UU 6/2023), Pasal 113, termasuk penjelasannya
 >
 > Pasal yang berubah diberi kotak; warna kotak mengikuti perubahan terakhirnya, dan labelnya menyebut semua perubahan atas pasal itu. Di dalam kotak, tiap kata distabilo menurut perubahan yang memasukkannya. Bunyi sebelum setiap perubahan dapat dibuka lewat "Lihat bunyi sebelum diubah". Pasal tanpa kotak tidak pernah diubah sejak 1983.
 
@@ -919,13 +917,13 @@ d. jumlah modal menjadi lebih besar.
 
 (2) Kekurangan pembayaran pajak yang {{1|terutang}} berdasarkan Surat Pemberitahuan Tahunan {{3|Pajak Penghasilan}} harus dibayar lunas sebelum Surat Pemberitahuan {{3|Pajak Penghasilan}} disampaikan.
 
-(2a) {{2|Pembayaran atau penyetoran pajak sebagaimana dimaksud}} {{3|pada}} {{2|ayat (1),}} {{3|yang}} {{2|dilakukan setelah tanggal jatuh tempo pembayaran atau penyetoran pajak,}} {{3|dikenai}} {{2|sanksi}} {{7|administratif}} {{2|berupa bunga sebesar}} {{5|tarif bunga}} {{3|per bulan}} {{5|yang ditetapkan oleh Menteri Keuangan}} {{2|yang dihitung}} {{7|sejak berakhimya}} {{3|tanggal}} {{2|jatuh tempo pembayaran}} {{3|sampai dengan tanggal pembayaran, dan}} {{5|dikenakan paling lama 24 (dua puluh empat) bulan serta}} {{3|bagian dari bulan dihitung penuh 1 (satu) bulan.}}
+(2a) {{2|Pembayaran atau penyetoran pajak sebagaimana dimaksud}} {{3|pada}} {{2|ayat (1),}} {{3|yang}} {{2|dilakukan setelah tanggal jatuh tempo pembayaran atau penyetoran pajak,}} {{3|dikenai}} {{2|sanksi}} {{7|administratif}} {{2|berupa bunga sebesar}} {{5|tarif bunga}} {{3|per bulan}} {{5|yang ditetapkan oleh Menteri Keuangan}} {{2|yang dihitung}} {{7|sejak berakhirnya}} {{3|tanggal}} {{2|jatuh tempo pembayaran}} {{3|sampai dengan tanggal pembayaran, dan}} {{5|dikenakan paling lama 24 (dua puluh empat) bulan serta}} {{3|bagian dari bulan dihitung penuh 1 (satu) bulan.}}
 
-(2b) {{3|Atas pembayaran atau penyetoran pajak sebagaimana dimaksud pada ayat (2) yang dilakukan setelah tanggal jatuh tempo penyampaian Surat Pemberitahuan Tahunan, dikenai sanksi}} {{7|administratif}} {{3|berupa bunga sebesar}} {{5|tarif bunga}} {{3|per bulan}} {{5|yang ditetapkan oleh Menteri Keuangan}} {{3|yang dihitung}} {{7|sejak}} {{3|berakhirnya batas waktu penyampaian Surat Pemberitahuan Tahunan}} {{2|sampai dengan tanggal pembayaran, dan}} {{5|dikenakan paling lama 24 (dua puluh empat) bulan serta}} {{2|bagian dari bulan dihitung penuh}} {{7|I}} {{2|(satu) bulan.}}
+(2b) {{3|Atas pembayaran atau penyetoran pajak sebagaimana dimaksud pada ayat (2) yang dilakukan setelah tanggal jatuh tempo penyampaian Surat Pemberitahuan Tahunan, dikenai sanksi}} {{7|administratif}} {{3|berupa bunga sebesar}} {{5|tarif bunga}} {{3|per bulan}} {{5|yang ditetapkan oleh Menteri Keuangan}} {{3|yang dihitung}} {{7|sejak}} {{3|berakhirnya batas waktu penyampaian Surat Pemberitahuan Tahunan}} {{2|sampai dengan tanggal pembayaran, dan}} {{5|dikenakan paling lama 24 (dua puluh empat) bulan serta}} {{2|bagian dari bulan dihitung penuh 1 (satu) bulan.}}
 
 (2c) {{5|Tarif bunga per bulan yang ditetapkan oleh Menteri Keuangan sebagaimana dimaksud pada ayat (2a) dan ayat (2b) dihitung berdasarkan suku bunga acuan ditambah 5% (lima persen) dan dibagi 12 (dua belas) yang berlaku pada tanggal dimulainya penghitungan sanksi.}}
 
-(3) Surat Tagihan Pajak, Surat Ketetapan Pajak {{1|Kurang Bayar,}} {{3|serta}} Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan, {{1|dan Surat Keputusan}} {{3|Keberatan,}} {{1|Surat Keputusan}} {{7|Pbmbetulan,}} {{1|Putusan Banding,}} {{3|serta Putusan Peninjauan Kembali,}} {{1|yang menyebabkan jumlah pajak yang harus dibayar bertambah,}} harus dilunasi dalam jangka waktu {{2|1 (satu)}} bulan sejak tanggal diterbitkan.
+(3) Surat Tagihan Pajak, Surat Ketetapan Pajak {{1|Kurang Bayar,}} {{3|serta}} Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan, {{1|dan Surat Keputusan}} {{3|Keberatan,}} {{1|Surat Keputusan}} {{3|Pembetulan,}} {{1|Putusan Banding,}} {{3|serta Putusan Peninjauan Kembali,}} {{1|yang menyebabkan jumlah pajak yang harus dibayar bertambah,}} harus dilunasi dalam jangka waktu {{2|1 (satu)}} bulan sejak tanggal diterbitkan.
 
 (3a) {{3|Bagi Wajib Pajak usaha kecil dan Wajib Pajak di daerah tertentu, jangka waktu pelunasan sebagaimana dimaksud pada ayat (3) dapat diperpanjang paling lama menjadi 2 (dua) bulan yang ketentuannya diatur dengan atau berdasarkan Peraturan Menteri Keuangan.}}
 
@@ -1041,17 +1039,13 @@ d. jumlah modal menjadi lebih besar.
 
 ### Pasal 11
 
-(1) Atas permohonan Wajib Pajak, kelebihan pembayaran pajak sebagaimana dimaksud dalam
-
-Pasal 17, {{2|Pasal}} {{7|178,}} {{3|Pasal 17C,}} {{1|atau Pasal}} {{3|17D}} dikembalikan {{3|dengan ketentuan bahwa}} apabila {{3|ternyata Wajib Pajak mempunyai utang pajak, langsung diperhitungkan untuk melunasi terlebih dahulu utang pajak tersebut.}}
+(1) Atas permohonan Wajib Pajak, kelebihan pembayaran pajak sebagaimana dimaksud dalam Pasal 17, {{2|Pasal 17B,}} {{3|Pasal 17C,}} {{1|atau Pasal}} {{3|17D}} dikembalikan {{3|dengan ketentuan bahwa}} apabila {{3|ternyata Wajib Pajak mempunyai utang pajak, langsung diperhitungkan untuk melunasi terlebih dahulu utang pajak tersebut.}}
 
 (1a) {{3|Kelebihan pembayaran pajak sebagai akibat adanya Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Surat Keputusan Pengurangan Sanksi Administrasi, Surat Keputusan Penghapusan Sanksi Administrasi, Surat Keputusan Pengurangan Ketetapan Pajak, Surat Keputusan Pembatalan Ketetapan Pajak, dan Putusan Banding atau Putusan Peninjauan Kembali, serta Surat Keputusan Pemberian Imbalan Bunga dikembalikan kepada Wajib Pajak dengan ketentuan jika}} ternyata Wajib Pajak mempunyai {{1|utang}} pajak langsung diperhitungkan untuk melunasi {{1|terlebih}} dahulu {{1|utang}} pajak {{1|tersebut.}}
 
-(2) Pengembalian kelebihan pembayaran pajak {{7|sslagaiman4}} dimaksud {{3|pada}} ayat (1) {{3|dan ayat}} {{7|(la)}} dilakukan {{2|paling lama 1 (satu)}} bulan {{1|sejak permohonan pengembalian}} kelebihan pembayaran pajak {{3|diterima}} {{1|sehubungan}} {{3|dengan diterbitkannya}} {{1|Surat Ketetapan Pajak Lebih Bayar}} sebagaimana dimaksud dalam Pasal 17 {{3|ayat (1),}} {{1|atau sejak diterbitkannya Surat Ketetapan Pajak Lebih Bayar sebagaimana dimaksud dalam}} {{3|Pasal 17 ayat (2) dan}}
+(2) Pengembalian kelebihan pembayaran pajak sebagaimana dimaksud {{3|pada}} ayat (1) {{3|dan ayat (1a)}} dilakukan {{2|paling lama 1 (satu)}} bulan {{1|sejak permohonan pengembalian}} kelebihan pembayaran pajak {{3|diterima}} {{1|sehubungan}} {{3|dengan diterbitkannya}} {{1|Surat Ketetapan Pajak Lebih Bayar}} sebagaimana dimaksud dalam Pasal 17 {{3|ayat (1),}} {{1|atau sejak diterbitkannya Surat Ketetapan Pajak Lebih Bayar sebagaimana dimaksud dalam}} {{3|Pasal 17 ayat (2) dan}} {{1|Pasal 17B,}} {{2|atau sejak diterbitkannya Surat Keputusan Pengembalian Pendahuluan Kelebihan Pajak sebagaimana dimaksud dalam Pasal 17C}} {{3|atau Pasal 17D, atau sejak diterbitkannya Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Surat Keputusan Pengurangan Sanksi Administrasi, Surat Keputusan Penghapusan Sanksi Administrasi, Surat Keputusan Pengurangan Ketetapan Pajak, Surat Keputusan Pembatalan Ketetapan Pajak atau Surat Keputusan Pemberian Imbalan Bunga, atau sejak diterimanya Putusan Banding atau Putusan Peninjauan Kembali yang menyebabkan kelebihan pembayaran pajak.}}
 
-{{1|Pasal 17B,}} {{2|atau sejak diterbitkannya Surat Keputusan Pengembalian Pendahuluan Kelebihan Pajak sebagaimana dimaksud dalam Pasal 17C}} {{3|atau Pasal 17D, atau sejak diterbitkannya Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Surat Keputusan Pengurangan Sanksi Administrasi, Surat Keputusan Penghapusan Sanksi Administrasi, Surat Keputusan Pengurangan Ketetapan Pajak, Surat Keputusan Pembatalan Ketetapan Pajak atau Surat Keputusan Pemberian Imbalan Bunga, atau sejak diterimanya Putusan Banding atau Putusan Peninjauan Kembali yang menyebabkan kelebihan pembayaran pajak.}}
-
-(3) Apabila pengembalian kelebihan pembayaran pajak dilakukan setelah jangka waktu {{2|1 (satu)}} {{7|bu1an,}} Pemerintah memberikan {{3|imbalan}} bunga sebesar {{5|tarif bunga}} {{3|per bulan}} {{5|yang ditetapkan oleh Menteri Keuangan}} atas {{3|keterlambatan pengembalian}} kelebihan pembayaran pajak dihitung {{3|sejak}} batas waktu {{5|penerbitan Surat Keputusan Pengembalian Kelebihan Pembayaran Pajak}} {{3|berakhir}} sampai dengan saat dilakukan {{3|pengembalian}} kelebihan {{5|dan diberikan paling lama 24}} {{7|(dtua}} {{5|puluh empat) bulan, serta bagian dari bulan dihitung penuh 1 (satu) bulan.}}
+(3) Apabila pengembalian kelebihan pembayaran pajak dilakukan setelah jangka waktu {{2|1 (satu)}} bulan, Pemerintah memberikan {{3|imbalan}} bunga sebesar {{5|tarif bunga}} {{3|per bulan}} {{5|yang ditetapkan oleh Menteri Keuangan}} atas {{3|keterlambatan pengembalian}} kelebihan pembayaran pajak dihitung {{3|sejak}} batas waktu {{5|penerbitan Surat Keputusan Pengembalian Kelebihan Pembayaran Pajak}} {{3|berakhir}} sampai dengan saat dilakukan {{3|pengembalian}} kelebihan {{5|dan diberikan paling lama 24 (dua puluh empat) bulan, serta bagian dari bulan dihitung penuh 1 (satu) bulan.}}
 
 (3a) {{5|Tarif bunga per bulan yang ditetapkan oleh Menteri Keuangan sebagaimana dimaksud pada ayat (3) dihitung berdasarkan suku bunga acuan dibagi 12 (dua belas) yang berlaku pada tanggal dimulainya penghitungan imbalan bunga.}}
 
@@ -1559,9 +1553,9 @@ c. dari hasil penelitian Surat Pemberitahuan terdapat kekurangan pembayaran paja
 
 ### Pasal 15
 
-(1) Direktur Jenderal Pajak dapat menerbitkan Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan dalam jangka waktu {{3|5 (lima)}} tahun {{3|setelah}} saat {{3|terutangnya}} pajak {{3|atau}} berakhirnya Masa Pajak, bagian Tahun Pajak, atau Tahun Pajak apabila {{1|ditemukan}} data baru yang {{2|mengakibatkan}} penambahan jumlah pajak yang {{1|terutang}} {{3|setelah dilakukan}} {{7|tindalan}} {{3|pemeriksaan dalam rangka penerbitan Surat Ketetapan Pajak Kurang Bayar Tambahan.}}
+(1) Direktur Jenderal Pajak dapat menerbitkan Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan dalam jangka waktu {{3|5 (lima)}} tahun {{3|setelah}} saat {{3|terutangnya}} pajak {{3|atau}} berakhirnya Masa Pajak, bagian Tahun Pajak, atau Tahun Pajak apabila {{1|ditemukan}} data baru yang {{2|mengakibatkan}} penambahan jumlah pajak yang {{1|terutang}} {{3|setelah dilakukan tindakan pemeriksaan dalam rangka penerbitan Surat Ketetapan Pajak Kurang Bayar Tambahan.}}
 
-(2) Jumlah kekurangan pajak yang {{1|terutang}} dalam Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan ditambah dengan sanksi {{7|administratif}} berupa kenaikan sebesar {{7|l0O7o}} (seratus persen) dari jumlah kekurangan pajak tersebut.
+(2) Jumlah kekurangan pajak yang {{1|terutang}} dalam Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan ditambah dengan sanksi {{7|administratif}} berupa kenaikan sebesar 100% (seratus persen) dari jumlah kekurangan pajak tersebut.
 
 (3) Kenaikan sebagaimana dimaksud {{1|pada}} ayat (2) tidak dikenakan apabila Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan itu diterbitkan berdasarkan keterangan tertulis {{1|dari}} Wajib Pajak atas kehendak sendiri, {{1|dengan syarat}} Direktur Jenderal Pajak belum mulai melakukan tindakan pemeriksaan {{3|dalam rangka penerbitan Surat Ketetapan Pajak Kurang Bayar Tambahan.}}
 
@@ -1721,7 +1715,7 @@ Direktur Jenderal Pajak setelah melakukan pemeriksaan, menerbitkan Surat Ketetap
 
 ### {{1|Pasal 17B}}
 
-(1) {{1|Direktur Jenderal Pajak setelah melakukan pemeriksaan atas permohonan pengembalian kelebihan pembayaran pajak,}} {{2|selain permohonan pengembalian kelebihan pembayaran pajak dari Wajib Pajak sebagaimana dimaksud dalam Pasal 17C}} {{3|dan Wajib Pajak sebagaimana dimaksud dalam Pasal}} {{7|L7D,}} {{1|harus menerbitkan surat ketetapan pajak}} {{2|paling}} {{3|lama}} {{2|12 (dua belas)}} {{1|bulan sejak surat permohonan diterima}} {{3|secara lengkap.}}
+(1) {{1|Direktur Jenderal Pajak setelah melakukan pemeriksaan atas permohonan pengembalian kelebihan pembayaran pajak,}} {{2|selain permohonan pengembalian kelebihan pembayaran pajak dari Wajib Pajak sebagaimana dimaksud dalam Pasal 17C}} {{3|dan Wajib Pajak sebagaimana dimaksud dalam Pasal 17D,}} {{1|harus menerbitkan surat ketetapan pajak}} {{2|paling}} {{3|lama}} {{2|12 (dua belas)}} {{1|bulan sejak surat permohonan diterima}} {{3|secara lengkap.}}
 
 (1a) {{3|Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku terhadap Wajib Pajak yang sedang dilakukan pemeriksaan bukti permulaan tindak pidana di bidang perpajakan yang ketentuannya diatur}} {{2|dengan}} {{3|atau berdasarkan Peraturan Menteri Keuangan.}}
 
@@ -1735,21 +1729,17 @@ a. {{3|tidak dilanjutkan dengan penyidikan;}}
 
 b. {{3|dilanjutkan dengan penyidikan, tetapi tidak dilanjutkan dengan penuntutan tindak pidana di bidang perpajakan; atau}}
 
-c. {{3|dilanjutkan dengan penyidikan dan penuntutan tindak pidana di bidang perpajakan, tetapi diputus bebas atau lepas dari segala tuntutan hukum berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap,}} {{7|'Pajak}} {{3|dan dalam hal kepada Wajib diterbitkan Surat Ketetapan Pajak Lebih Bayar, kepada Wajib Pajak diberikan imbalan bunga sebesar}} {{5|tarif bunga}} {{3|per bulan}} {{5|yang ditetapkan oleh Menteri Keuangan}} {{3|dihitung sejak berakhirnya jangka waktu 12 (dua belas) bulan sebagaimana dimaksud pada ayat (1) sampai dengan saat diterbitkan Surat Ketetapan Pajak Lebih Bayar.}}
+c. {{3|dilanjutkan dengan penyidikan dan penuntutan tindak pidana di bidang perpajakan, tetapi diputus bebas atau lepas dari segala tuntutan hukum berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap,}}
 
-(5) {{5|Imbalan bunga sebagaimana dimaksud pada ayat}}
+{{3|dan dalam hal kepada Wajib Pajak diterbitkan Surat Ketetapan Pajak Lebih Bayar, kepada Wajib Pajak diberikan imbalan bunga sebesar}} {{5|tarif bunga}} {{3|per bulan}} {{5|yang ditetapkan oleh Menteri Keuangan}} {{3|dihitung sejak berakhirnya jangka waktu 12 (dua belas) bulan sebagaimana dimaksud pada ayat (1) sampai dengan saat diterbitkan Surat Ketetapan Pajak Lebih Bayar.}}
 
-(4) {{5|tidak}} {{7|diberikan}} {{5|dalam hal pemeriksaan bukti permulaan tindak pidana di bidang perpajakan:}}
+(5) {{5|Imbalan bunga sebagaimana dimaksud pada ayat (4) tidak}} {{7|diberikan}} {{5|dalam hal pemeriksaan bukti permulaan tindak pidana di bidang perpajakan:}}
 
-a. {{5|tidak dilanjutkan dengan penyidikan karena Wajib Pajak dengan kemauan sendiri mengungkapkan ketidakbenaran perbuatannya sebagaimana dimaksud dalam}}
-
-{{5|Pasal 8 ayat (3); atau}}
+a. {{5|tidak dilanjutkan dengan penyidikan karena Wajib Pajak dengan kemauan sendiri mengungkapkan ketidakbenaran perbuatannya sebagaimana dimaksud dalam Pasal 8 ayat (3); atau}}
 
 b. {{5|dilanjutkan dengan penyidikan, tetapi tidak dilanjutkan dengan penuntutan tindak pidana di bidang perpajakan karena dilakukan penghentian penyidikan tindak pidana di bidang perpajakan sebagaimana dimaksud dalam Pasal 44B.}}
 
-(6) {{5|Imbalan bunga sebagaimana dimaksud pada ayat}}
-
-(3) {{3|dan}} {{5|ayat (4) diberikan paling lama 24 (dua puluh empat) bulan, serta}} {{3|bagian dari bulan dihitung penuh 1 (satu) bulan.}}
+(6) {{5|Imbalan bunga sebagaimana dimaksud pada ayat (3)}} {{3|dan}} {{5|ayat (4) diberikan paling lama 24 (dua puluh empat) bulan, serta}} {{3|bagian dari bulan dihitung penuh 1 (satu) bulan.}}
 
 (7) {{5|Tarif bunga per bulan yang ditetapkan oleh Menteri Keuangan sebagaimana dimaksud pada ayat (3) dan ayat (4) dihitung berdasarkan suku bunga acuan dibagi 12 (dua belas) yang berlaku pada tanggal dimulainya penghitungan imbalan bunga.}}
 
@@ -1945,7 +1935,7 @@ Surat Tagihan Pajak, Surat Ketetapan Pajak, dan Surat Ketetapan Pajak Tambahan m
 
 (2) Dalam hal Wajib Pajak diperbolehkan mengangsur atau menunda pembayaran pajak juga {{3|dikenai sanksi}} {{5|administratif}} {{3|berupa}} bunga sebesar {{5|tarif bunga}} {{3|per bulan}} {{5|yang ditetapkan oleh Menteri Keuangan}} {{3|dari jumlah pajak yang masih harus dibayar}} {{2|dan}} {{5|dikenakan paling lama 24 (dua puluh empat) bulan serta}} {{2|bagian dari bulan dihitung penuh 1 (satu) bulan.}}
 
-(3) Dalam hal Wajib Pajak diperbolehkan menunda penyampaian Surat Pemberitahuan {{3|Tahunan}} dan ternyata penghitungan sementara pajak yang {{2|terutang}} sebagaimana dimaksud dalam Pasal 3 ayat (5) kurang dari jumlah pajak yang sebenarnya {{2|terutang}} atas kekurangan pembayaran pajak tersebut, {{5|Wajib Pajak}} {{3|dikenai}} {{7|sanksi administratif berupa}} bunga sebesar {{5|tarif bunga}} {{3|per bulan}} {{5|yang ditetapkan oleh Menteri Keuangan}} yang dihitung {{7|sejak}} berakhirnya {{3|batas waktu penyampaian}} Surat Pemberitahuan {{3|Tahunan}} sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf b {{3|dan huruf c}} sampai dengan {{2|tanggal}} dibayarnya kekurangan pembayaran tersebut {{2|dan}} {{5|dikenakan paling lama 24 (dua puluh empat) bulan serta}} {{2|bagian dari bulan dihitung penuh}} {{7|I}} {{2|(satu) bulan.}}
+(3) Dalam hal Wajib Pajak diperbolehkan menunda penyampaian Surat Pemberitahuan {{3|Tahunan}} dan ternyata penghitungan sementara pajak yang {{2|terutang}} sebagaimana dimaksud dalam Pasal 3 ayat (5) kurang dari jumlah pajak yang sebenarnya {{2|terutang}} atas kekurangan pembayaran pajak tersebut, {{5|Wajib Pajak}} {{3|dikenai}} {{7|sanksi administratif berupa}} bunga sebesar {{5|tarif bunga}} {{3|per bulan}} {{5|yang ditetapkan oleh Menteri Keuangan}} yang dihitung {{7|sejak}} berakhirnya {{3|batas waktu penyampaian}} Surat Pemberitahuan {{3|Tahunan}} sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf b {{3|dan huruf c}} sampai dengan {{2|tanggal}} dibayarnya kekurangan pembayaran tersebut {{2|dan}} {{5|dikenakan paling lama 24 (dua puluh empat) bulan serta}} {{2|bagian dari bulan dihitung penuh 1 (satu) bulan.}}
 
 (4) {{5|Tarif bunga per bulan yang ditetapkan oleh Menteri Keuangan sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) dihitung berdasarkan suku bunga acuan dibagi 12 (dua belas) yang berlaku pada tanggal dimulainya penghitungan sanksi.}}
 
@@ -2667,41 +2657,33 @@ Apabila pengajuan keberatan atau permohonan banding diterima sebagian atau selur
 
 (1) {{5|Wajib Pajak diberikan imbalan bunga dalam hal pengajuan keberatan, permohonan banding, atau permohonan peninjauan kembali yang dikabulkan sebagian atau seluruhnya sehingga menyebabkan kelebihan pembayaran pajak.}}
 
-(2) {{5|Imbalan bunga sebagaimana dimaksud pada ayat}}
-
-(1) {{5|diberikan terhadap kelebihan pembayaran pajak paling banyak sebesar jumlah lebih bayar yang disetujui Wajib Pajak dalam pembahasan akhir hasil pemeriksaan atas Surat Pemberitahuan yang menyatakan lebih bayar yang telah diterbitkan:}}
+(2) {{5|Imbalan bunga sebagaimana dimaksud pada ayat (1) diberikan terhadap kelebihan pembayaran pajak paling banyak sebesar jumlah lebih bayar yang disetujui Wajib Pajak dalam pembahasan akhir hasil pemeriksaan atas Surat Pemberitahuan yang menyatakan lebih bayar yang telah diterbitkan:}}
 
 a. {{5|Surat Ketetapan Pajak Kurang Bayar;}}
 
 b. {{5|Surat Ketetapan Pajak Kurang Bayar Tambahan;}}
 
-c. {{5|Surat Ketetapan Pajak}} {{7|kbih}} {{5|Bayar; atau}}
+c. {{5|Surat Ketetapan Pajak Lebih Bayar; atau}}
 
 d. {{5|Surat Ketetapan Pajak Nihil.}}
 
 (3) {{5|Wajib Pajak}} {{7|diberikan}} {{5|imbalan bunga}} {{7|sebagaimana dimaksud pada ayat (2)}} {{5|dalam hal permohonan pembetulan, permohonan pengurangan atau pembatalan surat ketetapan pajak, atau permohonan pengurangan atau pembatalan Surat Tagihan Pajak yang dikabulkan sebagian atau seluruhnya sehingga menyebabkan kelebihan pembayaran pajak.}}
 
-(4) {{5|Imbalan bunga sebagaimana dimaksud pada ayat}}
-
-(1) {{5|dan ayat (3) diberikan:}}
+(4) {{5|Imbalan bunga sebagaimana dimaksud pada ayat (1) dan ayat (3) diberikan:}}
 
 a. {{5|berdasarkan tarif bunga per bulan yang ditetapkan oleh Menteri Keuangan berdasarkan suku bunga acuan dibagi 12 (dua belas); dan}}
 
-b. {{5|diberikan paling lama 24 (dua puluh empat) bulan, serta bagian dari bulan dihitung penuh}} {{7|I}} {{5|(satu) bulan.}}
+b. {{5|diberikan paling lama 24 (dua puluh empat) bulan, serta bagian dari bulan dihitung penuh 1 (satu) bulan.}}
 
 (5) {{5|Tarif bunga per bulan sebagaimana dimaksud pada ayat (4) yang digunakan sebagai dasar penghitungan imbalan bunga adalah tarif bunga per bulan yang berlaku pada tanggal dimulainya penghitungan imbalan bunga.}}
 
-(6) {{5|Imbalan bunga sebagaimana dimaksud pada ayat}}
+(6) {{5|Imbalan bunga sebagaimana dimaksud pada ayat (1) dihitung sejak tanggal penerbitan Surat Ketetapan Pajak Kurang Bayar, Surat Ketetapan Pajak Kurang Bayar Tambahan, Surat Ketetapan Pajak Lebih Bayar, atau Surat Ketetapan Pajak Nihil sampai dengan tanggal diterbitkannya Surat Keputusan Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali.}}
 
-(1) {{5|dihitung sejak tanggal penerbitan Surat Ketetapan Pajak Kurang Bayar, Surat Ketetapan Pajak Kurang Bayar Tambahan, Surat Ketetapan Pajak Lebih Bayar, atau Surat Ketetapan Pajak Nihil sampai dengan tanggal diterbitkannya Surat Keputusan Keberatan, Putusan Banding, atau Putusan Peninjauan Kembali.}}
-
-(7) {{5|Imbalan bunga sebagaimana dimaksud pada ayat}}
-
-(3) {{5|dihitung:}}
+(7) {{5|Imbalan bunga sebagaimana dimaksud pada ayat (3) dihitung:}}
 
 a. {{5|sejak tanggal pembayaran Surat Ketetapan Pajak Kurang Bayar atau Surat Ketetapan Pajak Kurang Bayar Tambahan sampai dengan tanggal diterbitkannya Surat Keputusan Pembetulan, Surat Keputusan Pengurangan}} {{7|Ketetapan Pajak,}} {{5|atau}} {{7|Surat Keputusan}} {{5|Pembatalan Ketetapan Pajak;}}
 
-b. {{5|sejak tanggal penerbitan Surat Ketetapan Pajak}} {{7|L,ebih}} {{5|Bayar atau Surat Ketetapan Pajak Nihil sampai dengan tanggal diterbitkannya Surat Keputusan Pembetulan, Surat Keputusan Pengurangan}} {{7|Ketetapan Pajak,}} {{5|atau}} {{7|Surat Keputusan}} {{5|Pembatalan Ketetapan Pajak; atau}}
+b. {{5|sejak tanggal penerbitan Surat Ketetapan Pajak Lebih Bayar atau Surat Ketetapan Pajak Nihil sampai dengan tanggal diterbitkannya Surat Keputusan Pembetulan, Surat Keputusan Pengurangan}} {{7|Ketetapan Pajak,}} {{5|atau}} {{7|Surat Keputusan}} {{5|Pembatalan Ketetapan Pajak; atau}}
 
 c. {{5|sejak tanggal pembayaran Surat Tagihan Pajak sampai dengan tanggal diterbitkannya Surat Keputusan Pembetulan, Surat Keputusan Pengurangan}} {{7|Ketetapan Pajak,}} {{5|atau}} {{7|Surat Keputusan}} {{5|Pembatalan}} {{7|Ketetapan}} {{5|Pajak.}}
 
@@ -3463,7 +3445,9 @@ Perubahan besarnya sanksi administrasi berupa bunga, denda administrasi, dan ken
 
 a. tidak menyampaikan Surat Pemberitahuan; atau
 
-b. menyampaikan Surat Pemberitahuan, tetapi isinya tidak benar atau tidak lengkap, atau melampirkan keterangan yang {{1|isinya}} tidak benar, sehingga dapat menimbulkan kerugian pada {{1|pendapatan}} negara {{7|dipidana denda}} {{2|paling}} {{3|sedikit}} {{2|1 (satu)}} {{3|kali jumlah pajak terutang yang tidak atau kurang dibayar}} {{1|dan}} {{2|paling}} {{3|banyak}} {{2|2 (dua)}} kali jumlah pajak {{1|terutang}} yang {{1|tidak atau kurang dibayar,}} {{3|atau dipidana kurungan paling singkat 3 (tiga) bulan atau paling lama 1 (satu) tahun.}}
+b. menyampaikan Surat Pemberitahuan, tetapi isinya tidak benar atau tidak lengkap, atau melampirkan keterangan yang {{1|isinya}} tidak benar,
+
+sehingga dapat menimbulkan kerugian pada {{1|pendapatan}} negara {{7|dipidana denda}} {{2|paling}} {{3|sedikit}} {{2|1 (satu)}} {{3|kali jumlah pajak terutang yang tidak atau kurang dibayar}} {{1|dan}} {{2|paling}} {{3|banyak}} {{2|2 (dua)}} kali jumlah pajak {{1|terutang}} yang {{1|tidak atau kurang dibayar,}} {{3|atau dipidana kurungan paling singkat 3 (tiga) bulan atau paling lama 1 (satu) tahun.}}
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
@@ -5033,7 +5017,7 @@ Ayat {{5|(2b)}}
 
 {{5|Cukup jelas.}}
 
-{{5|Ayat (4)}}
+{{1|Ayat (4)}}
 
 {{1|Walaupun Direktur Jenderal Pajak}} {{3|telah melakukan pemeriksaan tetapi}} {{1|belum}} {{6|menyampaikan}} {{1|surat}} {{6|pemberitahuan hasil pemeriksaan,}} {{1|kepada Wajib Pajak baik yang telah maupun yang belum membetulkan Surat Pemberitahuan masih diberikan kesempatan untuk mengungkapkan ketidakbenaran pengisian Surat Pemberitahuan yang telah disampaikan, yang dapat berupa Surat Pemberitahuan Tahunan atau Surat Pemberitahuan Masa untuk}} {{3|Tahun}} {{6|Pajak, Bagian Tahun Pajak,}} {{1|atau}} {{3|Masa}} {{6|Pajak}} {{3|yang diperiksa.}}
 
@@ -5051,41 +5035,37 @@ Ayat {{5|(2b)}}
 
 {{2|Ayat (6)}}
 
-{{3|Sehubungan dengan diterbitkannya surat ketetapan pajak, Surat}} {{2|Keputusan Keberatan,}} {{3|Surat Keputusan Pembetulan, Putusan Banding,}} {{2|atau}} {{6|Putusan}} {{3|Peninjauan Kembali atas suatu Tahun Pajak}} {{2|yang mengakibatkan rugi fiskal}} {{3|yang}} {{2|berbeda dengan}} {{3|rugi fiskal yang telah dikompensasikan dalam Surat Pemberitahuan Tahunan tahun berikutnya atau}} {{6|tahun- tahun}} {{3|berikutnya, akan dilakukan penyesuaian rugi fiskal sesuai dengan surat}} {{2|ketetapan pajak,}} {{3|Surat}} {{2|Keputusan Keberatan,}} {{3|Surat Keputusan Pembetulan, Putusan}} {{2|Banding,}} {{3|atau Putusan Peninjauan Kembali dalam penghitungan Pajak Penghasilan tahun-tahun berikutnya, pembatasan jangka waktu 3 (tiga) bulan tersebut dimaksudkan untuk tertib administrasi tanpa menghilangkan hak}} {{2|Wajib Pajak}} {{3|atas kompensasi kerugian.}}
+{{3|Sehubungan dengan diterbitkannya surat ketetapan pajak, Surat}} {{2|Keputusan Keberatan,}} {{3|Surat Keputusan Pembetulan, Putusan Banding,}} {{2|atau Putusan}} {{3|Peninjauan Kembali atas suatu Tahun Pajak}} {{2|yang mengakibatkan rugi fiskal}} {{3|yang}} {{2|berbeda dengan}} {{3|rugi fiskal yang telah dikompensasikan dalam Surat Pemberitahuan Tahunan tahun berikutnya atau}} {{6|tahun- tahun}} {{3|berikutnya, akan dilakukan penyesuaian rugi fiskal sesuai dengan surat}} {{2|ketetapan pajak,}} {{3|Surat}} {{2|Keputusan Keberatan,}} {{3|Surat Keputusan Pembetulan, Putusan}} {{2|Banding,}} {{3|atau Putusan Peninjauan Kembali dalam penghitungan Pajak Penghasilan tahun-tahun berikutnya, pembatasan jangka waktu 3 (tiga) bulan tersebut dimaksudkan untuk tertib administrasi tanpa menghilangkan hak}} {{2|Wajib Pajak}} {{3|atas kompensasi kerugian.}}
 
-{{5|Dalam}} {{3|hal Wajib Pajak membetulkan Surat Pemberitahuan lewat jangka waktu 3 (tiga) bulan atau Wajib Pajak tidak mengajukan}} {{2|pembetulan}} {{3|sebagai akibat adanya surat ketetapan pajak, Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Putusan Banding, atau Putusan Peninjauan Kembali Tahun Pajak sebelumnya atau beberapa Tahun Pajak sebelumnya, yang menyatakan rugi fiskal yang berbeda dengan rugi fiskal yang telah dikompensasikan dalam}} {{2|Surat Pemberitahuan Tahunan Pajak Penghasilan, Direktur Jenderal Pajak}} {{3|akan memperhitungkannya dalam menetapkan kewajiban perpajakan}} {{2|Wajib}} {{6|Pajak.}}
+{{3|Dalam hal Wajib Pajak membetulkan Surat Pemberitahuan lewat jangka waktu 3 (tiga) bulan atau Wajib Pajak tidak mengajukan}} {{2|pembetulan}} {{3|sebagai akibat adanya surat ketetapan pajak, Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Putusan Banding, atau Putusan Peninjauan Kembali Tahun Pajak sebelumnya atau beberapa Tahun Pajak sebelumnya, yang menyatakan rugi fiskal yang berbeda dengan rugi fiskal yang telah dikompensasikan dalam}} {{2|Surat Pemberitahuan Tahunan Pajak Penghasilan, Direktur Jenderal Pajak}} {{3|akan memperhitungkannya dalam menetapkan kewajiban perpajakan}} {{2|Wajib Pajak.}}
 
 {{2|Untuk jelasnya diberikan contoh sebagai berikut:}}
 
 {{6|No. 6736}} {{3|Contoh 1:}}
 
-{{2|PT A menyampaikan Surat Pemberitahuan Tahunan Pajak Penghasilan tahun}} {{6|2021}} {{2|yang menyatakan:}}
+{{2|PT A menyampaikan Surat Pemberitahuan Tahunan Pajak Penghasilan tahun}} {{5|2021}} {{2|yang menyatakan:}}
 
-{{2|Penghasilan Neto sebesar}} {{6|=Rp200.000.000,00}} {{2|Kompensasi kerugian berdasarkan Surat Pemberitahuan Tahunan Pajak Penghasilan tahun}} {{6|2020}} {{3|sebesar}} {{6|=}} {{3|Rp150.000.000,00 (-)}} {{2|Penghasilan Kena Pajak}} {{3|sebesar}} {{6|=}} {{5|Rp50.000.000,00}} {{3|Terhadap}} {{2|Surat Pemberitahuan Tahunan Pajak Penghasilan tahun}} {{6|2020}} {{2|dilakukan pemeriksaan, dan}} {{6|pada}} {{2|tanggal}} {{3|6}} {{2|Januari}} {{5|2023}} {{2|diterbitkan surat ketetapan pajak yang menyatakan rugi fiskal sebesar}} {{3|Rp70.000.000,00.}}
+{{2|Penghasilan Neto sebesar}} {{6|=Rp200.000.000,00}} {{2|Kompensasi kerugian berdasarkan Surat Pemberitahuan Tahunan Pajak Penghasilan tahun}} {{5|2020}} {{3|sebesar}} {{6|=}} {{3|Rp150.000.000,00 (-)}} {{2|Penghasilan Kena Pajak}} {{3|sebesar}} {{6|=}} {{5|Rp50.000.000,00}} {{3|Terhadap}} {{2|Surat Pemberitahuan Tahunan Pajak Penghasilan tahun}} {{5|2020}} {{2|dilakukan pemeriksaan, dan pada tanggal}} {{3|6}} {{2|Januari}} {{5|2023}} {{2|diterbitkan surat ketetapan pajak yang menyatakan rugi fiskal sebesar}} {{3|Rp70.000.000,00.}}
 
-{{3|Berdasarkan}} {{2|surat ketetapan pajak tersebut}} {{3|Direktur Jenderal}} {{2|Pajak}} {{3|akan mengubah perhitungan Penghasilan Kena Pajak tahun}} {{6|2021}} {{3|menjadi sebagai berikut:}}
+{{3|Berdasarkan}} {{2|surat ketetapan pajak tersebut}} {{3|Direktur Jenderal}} {{2|Pajak}} {{3|akan mengubah perhitungan Penghasilan Kena Pajak tahun}} {{5|2021}} {{3|menjadi sebagai berikut:}}
 
-{{3|Penghasilan Neto}} {{6|=}} {{3|Rp200.000.000,00 Rugi menurut ketetapan pajak tahun}} {{6|2020 = Rp70.000.000,00(-)}} {{3|Penghasilan Kena Pajak}} {{6|sebesar = Rp130.000.000,00}} {{3|Dengan demikian Penghasilan Kena Pajak dari}} {{2|Surat}} {{3|Pemberitahuan}} {{2|yang}} {{3|semula Rp50.000.000,00 (Rp200.000.000,00}} {{6|Rp150.000.000,00)}} {{3|setelah pembetulan menjadi Rp130.000.000,00 (Rp200.000.000,00 - Rp70.000.000,00).}}
+{{3|Penghasilan Neto}} {{6|=}} {{3|Rp200.000.000,00 Rugi menurut ketetapan pajak tahun}} {{5|2020}} {{6|= Rp70.000.000,00(-)}} {{3|Penghasilan Kena Pajak}} {{6|sebesar =}} {{3|Rp130.000.000,00 Dengan demikian Penghasilan Kena Pajak dari}} {{2|Surat}} {{3|Pemberitahuan}} {{2|yang}} {{3|semula Rp50.000.000,00 (Rp200.000.000,00 Rp150.000.000,00) setelah pembetulan menjadi Rp130.000.000,00 (Rp200.000.000,00 - Rp70.000.000,00).}}
 
 {{3|Contoh 2:}}
 
-{{2|PT B menyampaikan Surat Pemberitahuan Tahunan Pajak Penghasilan tahun}} {{6|2021}} {{2|yang menyatakan:}}
+{{2|PT B menyampaikan Surat Pemberitahuan Tahunan Pajak Penghasilan tahun}} {{5|2021}} {{2|yang menyatakan:}}
 
-{{2|Penghasilan Neto sebesar}} {{6|=}} {{3|Rp300.000.000,00}} {{2|Kompensasi kerugian}} {{3|berdasarkan}} {{2|Surat Pemberitahuan Tahunan Pajak Penghasilan Tahun}} {{6|2020 =}} {{3|Rp200.000.000,00 (-)}} {{6|No. 6736 sebesar}} {{2|Penghasilan Kena Pajak}} {{3|sebesar}} {{6|= Rp100.000.000,00}} {{3|Terhadap}} {{2|Surat Pemberitahuan Tahunan Pajak Penghasilan tahun}} {{6|2020}} {{3|dilakukan pemeriksaan dan pada tanggal 6 Januari}} {{5|2023}} {{3|diterbitkan surat ketetapan pajak yang menyatakan rugi fiskal sebesar Rp250.000.000,00.}}
+{{2|Penghasilan Neto sebesar}} {{6|=}} {{3|Rp300.000.000,00}} {{2|Kompensasi kerugian}} {{3|berdasarkan}} {{2|Surat Pemberitahuan Tahunan Pajak Penghasilan Tahun}} {{5|2020}} {{6|=}} {{3|Rp200.000.000,00 (-)}} {{6|No. 6736 sebesar}} {{2|Penghasilan Kena Pajak}} {{3|sebesar}} {{6|=}} {{2|Rp100.000.000,00}} {{3|Terhadap}} {{2|Surat Pemberitahuan Tahunan Pajak Penghasilan tahun}} {{5|2020}} {{3|dilakukan pemeriksaan dan pada tanggal 6 Januari}} {{5|2023}} {{3|diterbitkan surat ketetapan pajak yang menyatakan rugi fiskal sebesar Rp250.000.000,00.}}
 
-{{3|Berdasarkan surat ketetapan pajak}} {{2|tersebut}} {{3|Direktur Jenderal Pajak akan mengubah perhitungan Penghasilan Kena Pajak tahun}} {{6|2021}} {{2|menjadi}} {{3|sebagai berikut:}}
+{{3|Berdasarkan surat ketetapan pajak}} {{2|tersebut}} {{3|Direktur Jenderal Pajak akan mengubah perhitungan Penghasilan Kena Pajak tahun}} {{5|2021}} {{2|menjadi}} {{3|sebagai berikut:}}
 
-{{2|Penghasilan Neto}} {{6|=}} {{3|Rp300.000.000,00}} {{2|Rugi menurut}} {{3|ketetapan pajak tahun}} {{6|2020 =}} {{3|Rp250.000.000,00 (-)}} {{2|Penghasilan Kena Pajak}} {{6|= Rp50.000.000,00}} {{3|Dengan demikian Penghasilan Kena Pajak dari Surat Pemberitahuan yang semula Rp100.000.000,00 (Rp300.000.000,00 Rp200.000.000,00)}} {{6|setelah}} {{3|pembetulan menjadi Rp50.000.000,00 (Rp300.000.000,00 - Rp250.000.000,00).}}
+{{2|Penghasilan Neto}} {{6|=}} {{3|Rp300.000.000,00}} {{2|Rugi menurut}} {{3|ketetapan pajak tahun}} {{5|2020}} {{6|=}} {{3|Rp250.000.000,00 (-)}} {{2|Penghasilan Kena Pajak}} {{6|= Rp50.000.000,00}} {{3|Dengan demikian Penghasilan Kena Pajak dari Surat Pemberitahuan yang semula Rp100.000.000,00 (Rp300.000.000,00 Rp200.000.000,00) setelah pembetulan menjadi Rp50.000.000,00 (Rp300.000.000,00 - Rp250.000.000,00).}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
-Ayat (1) .
+Ayat (1)
 
-Ayat (i)
-
-Terhadap kekeliruan dalam pengisian Surat Pemberitahuan yang dibuat oleh Wajib Pajak, Wajib Pajak masih berhak untuk melakukan pembetulan atas kemauan sendiri, dengan syarat Direktur Jenderal Pajak belum mulai melakukan tindakan pemeriksaan.
-
-Yang dimaksud dengan "mulai melakukan tindakan pemeriksaan" adalah pada saat Surat Pemberitahuan Pemeriksaan Pajak disampaikan kepada Wajib Pajak, wakil, kuasa, pegawai, atau anggota keluarga yang telah dewasa dari Wajib Pajak.
+Terhadap kekeliruan dalam pengisian Surat Pemberitahuan yang dibuat oleh Wajib Pajak, Wajib Pajak masih berhak untuk melakukan pembetulan atas kemauan sendiri, dengan syarat Direktur Jenderal Pajak belum mulai melakukan tindakan pemeriksaan. Yang dimaksud dengan "mulai melakukan tindakan pemeriksaan" adalah pada saat Surat Pemberitahuan Pemeriksaan Pajak disampaikan kepada Wajib Pajak, wakil, kuasa, pegawai, atau anggota keluarga yang telah dewasa dari Wajib Pajak.
 
 Ayat (1a)
 
@@ -5113,8 +5093,6 @@ Cukup jelas.
 
 Ayat (4)
 
-Ayat (4)
-
 Walaupun Direktur Jenderal Pajak telah melakukan pemeriksaan tetapi belum menerbitkan surat ketetapan pajak, kepada Wajib Pajak baik yang telah maupun yang belum membetulkan Surat Pemberitahuan masih diberikan kesempatan untuk mengungkapkan ketidakbenaran pengisian Surat Pemberitahuan yang telah disampaikan, yang dapat berupa Surat Pemberitahuan Tahunan atau Surat Pemberitahuan Masa untuk tahun atau masa yang diperiksa. Pengungkapan ketidakbenaran pengisian Surat Pemberitahuan tersebut dilakukan dalam laporan tersendiri dan harus mencerminkan keadaan yang sebenarnya sehingga dapat diketahui jumlah pajak yang sesungguhnya terutang. Namun, untuk membuktikan kebenaran laporan Wajib Pajak tersebut, proses pemeriksaan tetap dilanjutkan sampai selesai.
 
 Ayat (5)
@@ -5127,27 +5105,55 @@ Cukup jelas.
 
 Ayat (6)
 
-Sehubungan dengan diterbitkannya surat ketetapan pajak, Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Putusan Banding, atau Futusan Peninjauan Kembali atas suatu Tahun Pajak yang mengakibatkan rugi fiskal yang berbeda dengan rugi fiskal yang telah dikompensasikan dalam Surat Pemberitahuan Tahunan tahun berikutnya atau tahun-tahun berikutnya, akan dilakukan penyesuaian rugi fiskal sesuai dengan surat ketetapan pajak, Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Putusan Banding, atau Putusan Peninjauan Kembali dalam penghitungan Pajak Penghasilan tahun-tahun berikutnya, pembatasan jangka waktu 3 (tiga) bulan tersebut dimaksudkan untuk tertib administrasi tanpa menghilangkan hak Wajib Pajak atas kompensasi kerugian.
+Sehubungan dengan diterbitkannya surat ketetapan pajak, Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Putusan Banding, atau Putusan Peninjauan Kembali atas suatu Tahun Pajak yang mengakibatkan rugi fiskal yang berbeda dengan rugi fiskal yang telah dikompensasikan dalam Surat Pemberitahuan Tahunan tahun berikutnya atau tahun-tahun berikutnya, akan dilakukan penyesuaian rugi fiskal sesuai dengan surat ketetapan pajak, Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Putusan Banding, atau Putusan Peninjauan Kembali dalam penghitungan Pajak Penghasilan tahun-tahun berikutnya, pembatasan jangka waktu 3 (tiga) bulan tersebut dimaksudkan untuk tertib administrasi tanpa menghilangkan hak Wajib Pajak atas kompensasi kerugian.
 
-Dalam Dalam hal Wajib Pajak membetulkan Surat Pemberitahuan lewat jangka waktu 3 (tiga) bulan atau Wajib Pajak tidak mengajukan pembetulan sebagai akibat adanya surat ketetapan pajak, Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Putusan Banding, atau Putusan Peninjauan Kembali Tahun Pajak sebelumnya atau beberapa Tahun Pajak sebelumnya, yang menyatakan rugi fiskal yang berbeda dengan rugi fiskal yang telah dikompensasikan dalam Surat Pemberitahuan Tahunan Pajak Penghasilan, Direktur Jenderal Pajak akan memperhitungkannya dalam menetapkan kewajiban perpajakan Wajib Pajak' Untuk jelasnya diberikan contoh sebagai berikut:
+Dalam hal Wajib Pajak membetulkan Surat Pemberitahuan lewat jangka waktu 3 (tiga) bulan atau Wajib Pajak tidak mengajukan pembetulan sebagai akibat adanya surat ketetapan pajak, Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Putusan Banding, atau Putusan Peninjauan Kembali Tahun Pajak sebelumnya atau beberapa Tahun Pajak sebelumnya, yang menyatakan rugi fiskal yang berbeda dengan rugi fiskal yang telah dikompensasikan dalam Surat Pemberitahuan Tahunan Pajak Penghasilan, Direktur Jenderal Pajak akan memperhitungkannya dalam menetapkan kewajiban perpajakan Wajib Pajak.
+
+Untuk jelasnya diberikan contoh sebagai berikut:
 
 Contoh 1:
 
-PT A menyampaikan Surat Pemberitahuan Tahunan Pajak Penghasilan tahun 2O2l yang menyatakan:
+PT A menyampaikan Surat Pemberitahuan Tahunan Pajak Penghasilan tahun 2021 yang menyatakan:
 
-Penghasilan Neto sebesar Rp200.000.000,00 Kompensasi kerugian berdasarkan Surat Pemberitahuan Tahunan Pajak Penghasilan tahun 2O2O sebesar Rp150.000.000,00 (-) Penghasilan Kena Pajak sebesar Rp50.000.000,00 Terhadap Surat Pemberitahuan Tahunan Pajak Penghasilan tahun 2O2O dilakukan pemeriksaan, dan pad.a tanggal 6 Januari 2023 diterbitkan surat ketetapan pajak yang menyatakan rugi fiskal sebesar Rp70.000.000,00.
+Penghasilan Neto sebesar Rp200.000.000,00
 
-Berdasarkan surat ketetapan pajak tersebut Direktur Jenderal Pajak akan mengubah perhitungan Penghasilan Kena Pajak tahun 2O2l menjadi sebagai berikut:
+Kompensasi kerugian berdasarkan Surat Pemberitahuan Tahunan Pajak Penghasilan tahun 2020 sebesar Rp150.000.000,00 (-)
 
-Penghasilan Neto Rp200.000.000,00 Rugi Rugi menurut ketetapan pajak tahun 2O2O Rp70.000.000,00 (-) Penghasilan Kena Pajak Rp 130.000.000,00 Dengan demikian Penghasilan Kena Pajak dari Surat Pemberitahuan yang semula Rp50.000.000,00 (Rp200.000.000,00 - Rp 150.000.000,00) setelah pembetulan menjadi Rp130.000.000,00 (Rp200.000.000,00 - Rp70.000.000,00) Contoh 2:
+Penghasilan Kena Pajak sebesar Rp50.000.000,00
 
-PT B menyampaikan Surat Pemberitahuan Tahunan Pajak Penghasilan tahun 2O2l yang menyatakan:
+Terhadap Surat Pemberitahuan Tahunan Pajak Penghasilan tahun 2020 dilakukan pemeriksaan, dan pada tanggal 6 Januari 2023 diterbitkan surat ketetapan pajak yang menyatakan rugi fiskal sebesar Rp70.000.000,00.
 
-Penghasilan Neto sebesar Rp300.000.000,00 Kompensasi kerugian berdasarkan Surat Pemberitahuan Tahunan Pajak Penghasilan Tahun 2O2O sebesar Rp200.000.000,00 (-) Penghasilan Kena Pajak sebesar Rp 100.000.000,00 Terhadap Surat Pemberitahuan Tahunan Pajak Penghasilan tahun 2O2O dilakukan pemeriksaan dan pada tanggal 6 Januari 2023 diterbitkan surat ketetapan pajak yang menyatakan rugi fiskal sebesar Rp250.000.000,00.
+Berdasarkan surat ketetapan pajak tersebut Direktur Jenderal Pajak akan mengubah perhitungan Penghasilan Kena Pajak tahun 2021 menjadi sebagai berikut:
 
-Berdasarkan surat ketetapan pajak tersebut Direktur Jenderal Pajak akan mengubah perhitungan Penghasilan Kena Pajak tahun 2O2l menjadi sebagai berikut:
+Penghasilan Neto Rp200.000.000,00
 
-Penghasilan Neto Rp300.000.000,00 Rugi Rugi menurut ketetapan pajak tahun 2O2O Rp250.000.000,00 (-) Penghasilan Kena Pajak Rp 50.000.000,00 Dengan demikian Penghasilan Kena Pajak dari Surat Pemberitahuan yang semula Rp100.000.000,00 (Rp300.000.000,00 - Rp200.000.000,00) setetah pembetulan menjadi Rp50.000.000,00 (Rp300.000.000,00 - Rp250.000.000,00).
+Rugi menurut ketetapan pajak tahun 2020 Rp70.000.000,00 (-)
+
+Penghasilan Kena Pajak Rp130.000.000,00
+
+Dengan demikian Penghasilan Kena Pajak dari Surat Pemberitahuan yang semula Rp50.000.000,00 (Rp200.000.000,00 - Rp150.000.000,00) setelah pembetulan menjadi Rp130.000.000,00 (Rp200.000.000,00 - Rp70.000.000,00)
+
+Contoh 2:
+
+PT B menyampaikan Surat Pemberitahuan Tahunan Pajak Penghasilan tahun 2021 yang menyatakan:
+
+Penghasilan Neto sebesar Rp300.000.000,00
+
+Kompensasi kerugian berdasarkan Surat Pemberitahuan Tahunan Pajak Penghasilan Tahun 2020 sebesar Rp200.000.000,00 (-)
+
+Penghasilan Kena Pajak sebesar Rp100.000.000,00
+
+Terhadap Surat Pemberitahuan Tahunan Pajak Penghasilan tahun 2020 dilakukan pemeriksaan dan pada tanggal 6 Januari 2023 diterbitkan surat ketetapan pajak yang menyatakan rugi fiskal sebesar Rp250.000.000,00.
+
+Berdasarkan surat ketetapan pajak tersebut Direktur Jenderal Pajak akan mengubah perhitungan Penghasilan Kena Pajak tahun 2021 menjadi sebagai berikut:
+
+Penghasilan Neto Rp300.000.000,00
+
+Rugi menurut ketetapan pajak tahun 2020 Rp250.000.000,00 (-)
+
+Penghasilan Kena Pajak Rp 50.000.000,00
+
+Dengan demikian Penghasilan Kena Pajak dari Surat Pemberitahuan yang semula Rp100.000.000,00 (Rp300.000.000,00 - Rp200.000.000,00) setelah pembetulan menjadi Rp50.000.000,00 (Rp300.000.000,00 - Rp250.000.000,00).
 
 :::
 
@@ -5399,31 +5405,31 @@ Wajib Pajak yang melakukan pelanggaran sebagaimana di- maksud dalam Pasal 38, se
 
 :::
 
-:::ubah 7 Diubah oleh UU 9/1994 (Pasal I angka 8); Diubah oleh UU 16/2000 (Pasal I angka 9); Diubah oleh UU 28/2007 (Pasal I angka 9); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 113 angka 2); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 1)
+:::ubah 7 Diubah oleh UU 9/1994 (Pasal I angka 8); Diubah oleh UU 16/2000 (Pasal I angka 9); Diubah oleh UU 28/2007 (Pasal I angka 9); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 1)
 
 ### Pasal 9
 
 Ayat (1)
 
-Batas waktu pembayaran {{2|dan penyetoran}} {{7|pajak'yang}} {{2|terutang untuk suatu saat atau}} Masa {{2|Pajak}} {{1|ditetapkan}} oleh Menteri Keuangan dengan batas waktu tidak {{3|melampaui}} {{2|15 (lima belas)}} hari {{2|setelah}} saat {{1|terutangnya}} {{2|pajak}} atau {{3|berakhirnya}} Masa Pajak. Keterlambatan dalam pembayaran {{2|dan penyetoran}} tersebut berakibat {{3|dikenai}} sanksi {{7|administratif}} {{1|sesuai}} {{3|dengan}} {{1|ketentuan}} {{3|peraturan perundang-undangan perpajakan.}}
+Batas waktu pembayaran {{2|dan penyetoran pajak yang terutang untuk suatu saat atau}} Masa {{2|Pajak}} {{1|ditetapkan}} oleh Menteri Keuangan dengan batas waktu tidak {{3|melampaui}} {{2|15 (lima belas)}} hari {{2|setelah}} saat {{1|terutangnya}} {{2|pajak}} atau {{3|berakhirnya}} Masa Pajak. Keterlambatan dalam pembayaran {{2|dan penyetoran}} tersebut berakibat {{3|dikenai}} sanksi {{7|administratif}} {{1|sesuai}} {{3|dengan}} {{1|ketentuan}} {{3|peraturan perundang-undangan perpajakan.}}
 
 Ayat (2)
 
 {{3|Cukup jelas.}}
 
-Ayat {{7|(2al}}
+Ayat {{2|(2a)}}
 
-{{5|Cukup jelas.}}
+{{7|Cukup jelas.}}
 
-{{2|Ayat}} {{7|(2bl}}
+{{2|Ayat}} {{3|(2b)}}
 
-{{5|Cukup jelas.}}
+{{7|Cukup jelas.}}
 
-{{5|Ayat (2c)}}
+{{7|Ayat (2c)}}
 
 {{3|Cukup jelas.}}
 
-{{3|Ayat}} {{7|(5)}}
+{{3|Ayat (3)}}
 
 {{3|Cukup jelas.}}
 
@@ -5433,47 +5439,9 @@ Cukup jelas.
 
 Ayat (4)
 
-{{5|Cukup jelas.}}
+{{7|Cukup jelas.}}
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Batas waktu pembayaran dan penyetoran pajak yang terutang untuk suatu saat atau Masa Pajak ditetapkan oleh Menteri Keuangan dengan batas waktu tidak melampaui 15 (lima belas) hari setelah saat terutangnya pajak atau berakhirnya Masa Pajak.
-
-Keterlambatan dalam pembayaran dan penyetoran tersebut berakibat dikenai sanksi administrasi sesuai dengan ketentuan peraturan perundang-undangan perpajakan.
-
-Ayat (2)
-
-Cukup jelas.
-
-Ayat (2a)
-
-Cukup jelas.
-
-Ayat (2b)
-
-Cukup jelas.
-
-Ayat (2c)
-
-Cukup jelas.
-
-Ayat (3)
-
-Cukup jelas.
-
-Ayat (3a)
-
-Cukup jelas.
-
-Ayat (4)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -5639,13 +5607,13 @@ Dengan adanya penentuan tata cara pembayaran pajak, penyetoran pajak dan pelapor
 
 :::
 
-:::ubah 7 Diubah oleh UU 9/1994 (Pasal I angka 9); Diubah oleh UU 16/2000 (Pasal I angka 11); Diubah oleh UU 28/2007 (Pasal I angka 11); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 113 angka 3); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 2)
+:::ubah 7 Diubah oleh UU 9/1994 (Pasal I angka 9); Diubah oleh UU 16/2000 (Pasal I angka 11); Diubah oleh UU 28/2007 (Pasal I angka 11); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 2)
 
 ### Pasal 11
 
 Ayat (1)
 
-Jika setelah {{7|dilakukan}} {{1|penghitungan}} jumlah pajak yang sebenarnya {{1|terutang}} dengan jumlah {{1|kredit}} pajak menunjukkan jumlah selisih lebih {{7|(iumlah}} {{1|kredit}} pajak lebih besar {{3|daripada}} jumlah pajak yang {{1|terutang)}} {{2|atau telah dilakukan pembayaran pajak yang}} {{3|seharusnya}} {{2|tidak terutang,}} Wajib Pajak berhak untuk meminta kembali kelebihan pembayaran pajak, dengan catatan Wajib Pajak tersebut tidak mempunyai {{1|utang}} pajak.
+Jika setelah {{7|dilakukan}} {{1|penghitungan}} jumlah pajak yang sebenarnya {{1|terutang}} dengan jumlah {{1|kredit}} pajak menunjukkan jumlah selisih lebih (jumlah {{1|kredit}} pajak lebih besar {{3|daripada}} jumlah pajak yang {{1|terutang)}} {{2|atau telah dilakukan pembayaran pajak yang}} {{3|seharusnya}} {{2|tidak terutang,}} Wajib Pajak berhak untuk meminta kembali kelebihan pembayaran pajak, dengan catatan Wajib Pajak tersebut tidak mempunyai {{1|utang}} pajak.
 
 Dalam hal Wajib Pajak masih mempunyai {{1|utang}} pajak yang {{2|meliputi semua jenis pajak baik di pusat maupun cabang-cabangnya,}} kelebihan pembayaran tersebut harus diperhitungkan {{7|terlebih}} dahulu dengan {{1|utang}} pajak tersebut dan {{3|jika}} masih terdapat sisa lebih, dikembalikan kepada Wajib Pajak.
 
@@ -5657,77 +5625,33 @@ Ayat {{3|(1a)}}
 
 Untuk menjamin kepastian hukum bagi Wajib Pajak dan ketertiban administrasi, batas waktu pengembalian {{3|kelebihan pembayaran}} pajak ditetapkan {{2|paling lama 1 (satu)}} bulan:
 
-a. {{1|untuk Surat Ketetapan Pajak Lebih Bayar sebagaimana dimaksud dalam Pasal 17}} {{3|ayat}} {{7|(1),}} {{1|dihitung sejak tanggal diterimanya permohonan tertulis tentang pengembalian}} kelebihan pembayaran pajak;
+a. {{1|untuk Surat Ketetapan Pajak Lebih Bayar sebagaimana dimaksud dalam Pasal 17}} {{3|ayat (1),}} {{1|dihitung sejak tanggal diterimanya permohonan tertulis tentang pengembalian}} kelebihan pembayaran pajak;
 
-b. {{2|untuk Surat Ketetapan Pajak Lebih Bayar sebagaimana dimaksud dalam Pasal}} {{7|L7}} {{3|ayat (2) dan}}
+b. {{2|untuk Surat Ketetapan Pajak Lebih Bayar sebagaimana dimaksud dalam Pasal}} {{3|17 ayat (2) dan Pasal}} {{2|17B, dihitung sejak tanggal penerbitan;}}
 
-{{3|Pasal}} {{7|17El,}} {{2|dihitung sejak tanggal penerbitan;}}
-
-c. {{2|untuk Surat Keputusan Pengembalian Pendahuluan Kelebihan Pajak sebagaimana dimaksud dalam Pasal 17C}} {{3|dan Pasal}} {{5|L7D,}} {{2|dihitung sejak tanggal penerbitan;}}
+c. {{2|untuk Surat Keputusan Pengembalian Pendahuluan Kelebihan Pajak sebagaimana dimaksud dalam Pasal 17C}} {{3|dan Pasal 17D,}} {{2|dihitung sejak tanggal penerbitan;}}
 
 d. {{3|untuk Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Surat Keputusan Pengurangan Sanksi Administrasi, Surat Keputusan Penghapusan Sanksi Administrasi, Surat Keputusan Pengurangan Ketetapan Pajak, Surat Keputusan Pembatalan Ketetapan Pajak, atau Surat Keputusan Pemberian Imbalan Bunga, dihitung sejak tanggal penerbitan;}}
 
-e. {{3|untuk Putusan Banding dihitung sejak diterimanya Putusan}} {{7|Bandirig}} {{3|oleh Kantor Direktorat Jenderal Pajak yang berwenang melaksanakan putusan pengadilan; atau}}
+e. {{3|untuk Putusan Banding dihitung sejak diterimanya Putusan Banding oleh Kantor Direktorat Jenderal Pajak yang berwenang melaksanakan putusan pengadilan; atau}}
 
-f. {{3|untuk Putusan Peninjauan Kembali dihitung sejak diterimanya Putusan Peninjauan Kembali oleh Kantor Direktorat Jenderal Pajak yang berwenang melaksanakan putusan pengadilan, sampai dengan saat}} {{7|diterbitlan}} {{3|Surat Keputusan Pengembalian Kelebihan Pembayaran Pajak.}}
+f. {{3|untuk Putusan Peninjauan Kembali dihitung sejak diterimanya Putusan Peninjauan Kembali oleh Kantor Direktorat Jenderal Pajak yang berwenang melaksanakan putusan pengadilan,}}
+
+{{3|sampai dengan saat diterbitkan Surat Keputusan Pengembalian Kelebihan Pembayaran Pajak.}}
 
 Ayat {{3|(3)}}
 
-{{5|Cukup jelas.}}
+{{7|Cukup jelas.}}
 
-{{1|Ayat}} {{5|(3a)}}
+{{1|Ayat}} {{7|(3a)}}
 
-{{5|Cukup jelas.}}
+{{7|Cukup jelas.}}
 
 Ayat (4)
 
 Cukup jelas.
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Jika setelah diadakan penghitungan jumlah pajak yang sebenarnya terutang dengan jumlah kredit pajak menunjukkan jumlah selisih lebih fiumtah kredit pajak lebih besar daripada jumlah pajak yang terutang) atau telah dilakukan pembayaran pajak yang seharusnya tidak terutang, Wajib Pajak berhak untuk meminta kembali kelebihan pembayaran pajak, dengan catatan Wajib Pajak tersebut tidak mempunyai utang pajak.
-
-Dalam hal Wajib Pajak masih mempunyai utang pajak yang meliputi semua jenis pajak baik di pusat maupun cabang-cabangnya, kelebihan pembayaran tersebut harus diperhitungkan lebih dahulu dengan utang pajak tersebut dan jika masih terdapat sisa lebih, dikembalikan kepada Wajib Pajak.
-
-Ayat (1a)
-
-Cukup jelas.
-
-Ayat (2)
-
-Untuk menjamin kepastian hukum bagi Wajib Pajak dan ketertiban administrasi, batas waktu pengembalian kelebihan pembayaran pajak ditetapkan paling lama 1 (satu) bulan:
-
-a. untuk Surat Ketetapan Pajak Lebih Bayar sebagaimana dimaksud dalam Pasal 17 ayat (L), dihitung sejak tanggal diterimanya permohonan tertulis tentang pengembalian kelebihan pembayaran pajak;
-
-b. untuk Surat Ketetapan Pajak Lebih Bayar sebagaimana dimaksud dalam Pasal 17 ayat (2) dan Pasal 17B , dihitung sejak tanggal penerbitan;
-
-c. untuk.
-
-c. untuk Surat Keputusan Pengembalian Pendahuluan Kelebihan Pajak sebagaimana dimaksud dalam Pasal 17C dan Pasal L7D, dihitung sejak tanggal penerbitan;
-
-d. untuk Surat Keputusan Keberatan, Surat Keputusan Pembetulan, Surat Keputusan Pengurangan Sanksi Administrasi, Surat Keputusan Penghapusan Sanksi Administrasi, Surat Keputusan Pengurangan Ketetapan Pajak, Surat Keputusan Pembatalan Ketetapan Pajak, atau Surat Keputusan Pemberian Imbalan Bunga, dihitung sejak tanggal penerbitan;
-
-e. untuk Putusan Banding dihitung sejak diterimanya Putusan Banding oleh Kantor Direktorat Jenderal Pajak yang berwenang melaksanakan putusan pengadilan; atau
-
-f. untuk Putusan Peninjauan Kembali dihitung sejak diterimanya Putusan Peninjauan Kembali oleh Kantor Direktorat Jenderal Pajak yang berwenang melaksanakan putusan pengadilan, sampai dengan saat diterbitkan Surat Keputusan Pengembalian Kelebihan Pembayaran Pajak.
-
-Ayat (3)
-
-Cukup jelas.
-
-Ayat (3a)
-
-Cukup jelas.
-
-Ayat (4)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -5917,25 +5841,25 @@ Berdasarkan undang-undang ini Direktorat Jenderal Pajak tidak lagi berkewajiban 
 
 :::
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 10); Diubah oleh UU 28/2007 (Pasal I angka 13); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 113 angka 4); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 3)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 10); Diubah oleh UU 28/2007 (Pasal I angka 13); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 3)
 
 ### Pasal 13
 
 Ayat (1)
 
-{{5|Cukup}} jelas.
+{{6|Cukup}} jelas.
 
 Ayat (2)
 
-{{5|Cukup jelas.}}
+{{6|Cukup jelas.}}
 
-Ayat {{5|(2a)}}
+Ayat {{6|(2a)}}
 
-{{5|Cukup jelas.}}
+{{6|Cukup jelas.}}
 
-Ayat {{5|(2b)}}
+Ayat {{6|(2b)}}
 
-{{5|Cukup jelas.}}
+{{6|Cukup jelas.}}
 
 Ayat (3)
 
@@ -5943,7 +5867,7 @@ Ayat ini mengatur sanksi {{6|administratif}} dari suatu ketetapan pajak karena m
 
 Sanksi {{6|administratif}} untuk Pajak Penghasilan yang dibayar oleh Wajib Pajak {{6|dan Pajak Penghasilan yang tidak atau kurang dipotong atau dipungut}} {{3|berupa}} {{6|tarif bunga yang ditetapkan oleh Menteri Keuangan yang dihitung berdasarkan suku bunga acuan ditambah 20% (dua}} puluh persen) {{6|dan dibagi 12 (dua belas) yang berlaku pada tanggal dimulainya penghitungan sanksi, sedangkan}} untuk Pajak Penghasilan yang dipotong {{1|atau}} {{6|dipungut tetapi tidak atau kurang disetor dan}} Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah sanksi {{6|administratif}} {{3|berupa}} kenaikan sebesar {{6|75% (tujuh puluh lima}} persen).
 
-Ayat {{5|(3a)}}
+{{6|Ayat (3a)}}
 
 {{6|Cukup jelas.}}
 
@@ -5953,63 +5877,21 @@ Ayat {{5|(3a)}}
 
 {{6|Ayat (3c)}}
 
-{{5|Cukup jelas.}}
+{{6|Cukup jelas.}}
 
-{{5|Ayat}} (4)
+Ayat (4)
 
-{{5|Cukup jelas.}}
+{{6|Cukup jelas.}}
 
 {{3|Ayat (5)}}
 
-{{5|Dihapus.}}
+{{6|Dihapus.}}
 
 {{3|Ayat (6)}}
 
 {{3|Cukup jelas.}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
-
-Ayat (1)
-
-Cukup jelas.
-
-Ayat (2)
-
-Cukup jelas.
-
-Ayat (2a)
-
-Cukup jelas.
-
-Ayat (2b)
-
-Cukup jelas.
-
-Ayat (3)
-
-Ayat ini mengatur sanksi administrasi dari suatu ketetapan pajak karena melanggar kewajiban perpajakan sebagaimana dimaksud pada ayat (1) huruf b, huruf c, dan huruf d. Sanksi administrasi berupa kenaikan merupakan suatu jumlah proporsional yang harus ditambahkan pada pokok pajak yang kurang dibayar.
-
-Besarnya sanksi administrasi berupa kenaikan berbeda-beda menurut jenis pajaknya, yaitu untuk jenis Pajak Penghasilan yang dibayar oleh Wajib Pajak sanksi administrasi berupa kenaikan sebesar 50% (lima puluh persen), untuk jenis Pajak Penghasilan yang dipotong oleh orang atau badan lain sanksi administrasi berupa kenaikan sebesar IOOo/o (seratus persen), sedangkan untuk jenis Pajak Pertambahan Nilai dan Pajak Penjualan Atas Barang Mewah sanksi administrasi berupa kenaikan sebesar lOOo/o (seratus persen).
-
-Ayat (3a)
-
-Cukup jelas.
-
-Ayat (4)
-
-Cukup jelas.
-
-Ayat (5)
-
-Dihapus.
-
-Ayat (6)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -6315,7 +6197,7 @@ Dalam hal Wajib Pajak, dipidana karena melakukan tindak pidana di bidang perpaja
 
 :::
 
-:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 11); Diubah oleh UU 16/2000 (Pasal I angka 13); Diubah oleh UU 28/2007 (Pasal I angka 15); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 113 angka 6); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 4)
+:::ubah 6 Diubah oleh UU 9/1994 (Pasal I angka 11); Diubah oleh UU 16/2000 (Pasal I angka 13); Diubah oleh UU 28/2007 (Pasal I angka 15); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 4)
 
 ### Pasal 14
 
@@ -6331,25 +6213,25 @@ Surat Tagihan Pajak menurut ayat ini {{3|disamakan}} kekuatan hukumnya dengan su
 
 {{1|Ayat (3)}}
 
-{{5|Cukup jelas.}}
+{{6|Cukup jelas.}}
 
 {{1|Ayat (4)}}
 
-{{5|Cukup jelas.}}
+{{6|Cukup jelas.}}
 
 {{3|Ayat (5)}}
 
-{{5|Dihapus.}}
+{{6|Dihapus.}}
 
-{{5|Ayat (5a)}}
+{{6|Ayat (5a)}}
 
-{{5|Cukup jelas.}}
+{{6|Cukup jelas.}}
 
-{{5|Ayat (5b)}}
+{{6|Ayat (5b)}}
 
-{{5|Cukup jelas.}}
+{{6|Cukup jelas.}}
 
-{{5|Ayat (5c)}}
+{{6|Ayat (5c)}}
 
 {{3|Cukup jelas.}}
 
@@ -6358,46 +6240,6 @@ Surat Tagihan Pajak menurut ayat ini {{3|disamakan}} kekuatan hukumnya dengan su
 {{3|Cukup jelas.}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
-
-Ayat (1)
-
-Cukup jelas.
-
-Ayat (2)
-
-Surat Tagihan Pajak menurut ayat ini disamakan kekuatan hukumnya dengan surat ketetapan pajak sehingga dalam hal penagihannya dapat juga dilakukan dengan Surat Paksa.
-
-Ayat (3)
-
-Cukup jelas.
-
-Ayat (4)
-
-Cukup jelas.
-
-Ayat (5)
-
-Dihapus.
-
-Ayat (5a)
-
-Cukup jelas.
-
-Ayat (5b)
-
-Cukup jelas.
-
-Ayat (5c)
-
-Cukup jelas.
-
-Ayat (6)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -6575,7 +6417,7 @@ Surat Tagihan Pajak menurut ayat ini dipersamakan kekuatan hukumnya dengan Surat
 
 :::
 
-:::ubah 7 Diubah oleh UU 9/1994 (Pasal I angka 12); Diubah oleh UU 16/2000 (Pasal I angka 14); Diubah oleh UU 28/2007 (Pasal I angka 16); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 113 angka 7); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 4)
+:::ubah 7 Diubah oleh UU 9/1994 (Pasal I angka 12); Diubah oleh UU 16/2000 (Pasal I angka 14); Diubah oleh UU 28/2007 (Pasal I angka 16); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 4)
 
 ### Pasal 15
 
@@ -6585,35 +6427,35 @@ Untuk menampung kemungkinan terjadinya suatu Surat Ketetapan Pajak {{1|Kurang Ba
 
 Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan merupakan koreksi atas {{3|surat}} {{1|ketetapan pajak sebelumnya.}} Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan baru diterbitkan apabila {{3|sudah}} pernah diterbitkan {{3|surat}} ketetapan {{1|pajak.}} {{3|Pada prinsipnya untuk menerbitkan Surat Ketetapan Pajak Kurang Bayar Tambahan perlu dilakukan pemeriksaan. Jika surat ketetapan pajak sebelumnya diterbitkan berdasarkan pemeriksaan, perlu dilakukan pemeriksaan ulang sebelum menerbitkan Surat Ketetapan Pajak Kurang Bayar Tambahan.}}
 
-{{5|Dengan}} {{3|demikian,}} Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan tidak {{7|dapat}} diterbitkan sebelum didahului dengan penerbitan {{3|surat}} {{1|ketetapan pajak. Penerbitan}} Surat Ketetapan Pajak {{1|Kurang Bayar Tambahan dilakukan dengan syarat}} adanya data baru {{3|termasuk}} {{1|data yang semula belum terungkap yang menyebabkan penambahan pajak yang terutang}} dalam surat ketetapan pajak {{1|sebelumnya. Sejalan dengan itu, setelah Surat Ketetapan Pajak Lebih Bayar diterbitkan sebagai akibat telah lewat waktu}} {{2|12 (dua belas)}} {{1|bulan sebagaimana dimaksud dalam Pasal 17B, Surat Ketetapan Pajak Kurang Bayar}} Tambahan {{1|diterbitkan hanya dalam hal ditemukan data baru}} {{3|termasuk}} {{1|data yang semula belum terungkap.}} Dalam hal masih ditemukan lagi {{3|data baru termasuk}} data yang {{1|semula}} belum terungkap pada saat {{7|diterbitlannya}} Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan, {{3|dan/atau}} {{1|data}} baru {{3|termasuk data yang semula belum terungkap}} {{1|yang}} diketahui kemudian oleh Direktur Jenderal Pajak, Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan masih dapat diterbitkan lagi.
+{{1|Dengan}} {{3|demikian,}} Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan tidak {{7|dapat}} diterbitkan sebelum didahului dengan penerbitan {{3|surat}} {{1|ketetapan pajak. Penerbitan}} Surat Ketetapan Pajak {{1|Kurang Bayar Tambahan dilakukan dengan syarat}} adanya data baru {{3|termasuk}} {{1|data yang semula belum terungkap yang menyebabkan penambahan pajak yang terutang}} dalam surat ketetapan pajak {{1|sebelumnya. Sejalan dengan itu, setelah Surat Ketetapan Pajak Lebih Bayar diterbitkan sebagai akibat telah lewat waktu}} {{2|12 (dua belas)}} {{1|bulan sebagaimana dimaksud dalam Pasal 17B, Surat Ketetapan Pajak Kurang Bayar}} Tambahan {{1|diterbitkan hanya dalam hal ditemukan data baru}} {{3|termasuk}} {{1|data yang semula belum terungkap.}} Dalam hal masih ditemukan lagi {{3|data baru termasuk}} data yang {{1|semula}} belum terungkap pada saat diterbitkannya Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan, {{3|dan/atau}} {{1|data}} baru {{3|termasuk data yang semula belum terungkap}} {{1|yang}} diketahui kemudian oleh Direktur Jenderal Pajak, Surat Ketetapan Pajak {{1|Kurang Bayar}} Tambahan masih dapat diterbitkan lagi.
 
-{{1|Yang dimaksud dengan}} {{5|"data baru"}} {{1|adalah data}} {{2|atau keterangan mengenai segala sesuatu}} {{1|yang}} {{2|diperlukan untuk menghitung besarnya jumlah pajak yang terutang yang}} {{1|oleh Wajib Pajak}} {{2|belum diberitahukan pada waktu penetapan semula, baik}} {{1|dalam Surat Pemberitahuan}} {{2|dan lampiran-lampirannya maupun dalam pembukuan}} {{7|Wajib Pajak}} {{2|yang}} {{7|diserahkan'pada}} {{2|waktu pemeriksaan.}}
+{{1|Yang dimaksud dengan}} {{3|“data baru”}} {{1|adalah data}} {{2|atau keterangan mengenai segala sesuatu}} {{1|yang}} {{2|diperlukan untuk menghitung besarnya jumlah pajak yang terutang yang}} {{1|oleh Wajib Pajak}} {{2|belum diberitahukan pada waktu penetapan semula, baik}} {{1|dalam Surat Pemberitahuan}} {{2|dan lampiran-lampirannya maupun dalam pembukuan}} {{7|Wajib Pajak}} {{2|yang diserahkan pada waktu pemeriksaan.}}
 
 {{3|Selain itu,}} {{2|yang}} {{3|termasuk dalam data baru adalah}} {{1|data yang semula belum terungkap,}} {{3|yaitu}} {{1|data}} {{2|yang:}}
 
-a. {{2|tidak diungkapkan}} {{1|oleh Wajib Pajak}} {{7|dalam}} {{1|Surat Pemberitahuan}} {{2|beserta lampirannya (termasuk laporan keuangan);}} {{3|dan/atau}}
+a. {{2|tidak diungkapkan}} {{1|oleh Wajib Pajak dalam Surat Pemberitahuan}} {{2|beserta lampirannya (termasuk laporan keuangan);}} {{3|dan/atau}}
 
-b. {{2|pada waktu pemeriksaan untuk penetapan semula Wajib Pajak}} {{1|tidak}} {{2|mengungkapkan data}} {{3|dan/atau}} {{2|memberikan keterangan lain}} {{1|secara}} {{2|benar, lengkap, dan terinci sehingga tidak memungkinkan}} {{7|frskus}} {{2|dapat menerapkan ketentuan peraturan perundang-undangan perpajakan dengan benar dalam menghitung jumlah pajak yang terutang.}}
+b. {{2|pada waktu pemeriksaan untuk penetapan semula Wajib Pajak}} {{1|tidak}} {{2|mengungkapkan data}} {{3|dan/atau}} {{2|memberikan keterangan lain}} {{1|secara}} {{2|benar, lengkap, dan terinci sehingga tidak memungkinkan fiskus dapat menerapkan ketentuan peraturan perundang-undangan perpajakan dengan benar dalam menghitung jumlah pajak yang terutang.}}
 
 {{2|Walaupun Wajib Pajak telah memberitahukan}} {{3|data}} {{2|dalam Surat Pemberitahuan atau}} {{3|mengungkapkannya}} {{2|pada waktu pemeriksaan, tetapi apabila memberitahukannya atau mengungkapkannya dengan cara sedemikian rupa sehingga membuat fiskus tidak mungkin menghitung besarnya jumlah pajak yang terutang secara benar sehingga jumlah pajak yang terutang ditetapkan kurang}} {{1|dari}} {{2|yang seharusnya, hal tersebut termasuk dalam pengertian}} {{1|data yang semula belum terungkap.}}
 
 {{3|Contoh:}}
 
-1. {{2|Dalam Surat Pemberitahuan}} {{3|dan/atau}} {{2|laporan keuangan tertulis adanya biaya iklan}} {{7|Rp I 0.000.000,00, (sepuluh juta rupiah)}} {{2|sedangkan sesungguhnya biaya tersebut terdiri}} {{3|atas}} {{2|Rp5.000.000,00}} {{7|(lima juta rupiah)}} {{2|biaya iklan di media}} {{3|massa}} {{2|dan Rp5.000.000,00}} {{7|(lima juta rupiah)}} {{2|sisanya}} {{1|adalah sumbangan}} {{2|atau hadiah}} {{3|yang tidak boleh dibebankan sebagai biaya.}}
+1. {{2|Dalam Surat Pemberitahuan}} {{3|dan/atau}} {{2|laporan keuangan tertulis adanya biaya iklan Rp10.000.000,00,}} {{7|(sepuluh juta rupiah)}} {{2|sedangkan sesungguhnya biaya tersebut terdiri}} {{3|atas}} {{2|Rp5.000.000,00}} {{7|(lima juta rupiah)}} {{2|biaya iklan di media}} {{3|massa}} {{2|dan Rp5.000.000,00}} {{7|(lima juta rupiah)}} {{2|sisanya}} {{1|adalah sumbangan}} {{2|atau hadiah}} {{3|yang tidak boleh dibebankan sebagai biaya.}}
 
-{{2|Apabila pada saat penetapan semula Wajib Pajak}} {{7|tid'ak}} {{2|mengungkapkan perincian tersebut sehingga}} {{7|Iiskus}} {{2|tidak melakukan koreksi atas pengeluaran berupa sumbangan atau hadiah sehingga pajak}} {{1|yang}} {{2|terutang tidak dapat dihitung secara benar, data mengenai pengeluaran berupa sumbangan}} {{3|atau}} {{2|hadiah tersebut tergolong data yang semula belum terungkap.}}
+{{2|Apabila pada saat penetapan semula Wajib Pajak tidak mengungkapkan perincian tersebut sehingga fiskus tidak melakukan koreksi atas pengeluaran berupa sumbangan atau hadiah sehingga pajak}} {{1|yang}} {{2|terutang tidak dapat dihitung secara benar, data mengenai pengeluaran berupa sumbangan}} {{3|atau}} {{2|hadiah tersebut tergolong data yang semula belum terungkap.}}
 
-2. {{2|Dalam Surat Pemberitahuan}} {{3|dan/atau}} {{2|laporan keuangan disebutkan pengelompokan harta tetap yang disusutkan tanpa disertai}} {{3|dengan}} {{2|perincian harta pada setiap kelompok yang dimaksud, demikian pula pada saat pemeriksaan untuk penetapan semula Wajib Pajak tidak mengungkapkan perincian tersebut sehingga fiskus tidak dapat meneliti kebenaran pengelompokan dimaksud, misalnya harta yang seharusnya termasuk dalam kelompok harta berwujud bukan bangunan kelompok 3,}} {{3|tetapi}} {{2|dikelompokkan ke dalam kelompok 2.}} {{3|Akibatnya,}} {{2|atas kesalahan pengelompokan harta tersebut}} {{3|tidak dilakukan koreksi, sehingga}} {{2|pajak, yang terutang tidak dapat dihitung secara benar.}}
+2. {{2|Dalam Surat Pemberitahuan}} {{3|dan/atau}} {{2|laporan keuangan disebutkan pengelompokan harta tetap yang disusutkan tanpa disertai}} {{3|dengan}} {{2|perincian harta pada setiap kelompok yang dimaksud, demikian pula pada saat pemeriksaan untuk penetapan semula Wajib Pajak tidak mengungkapkan perincian tersebut sehingga fiskus tidak dapat meneliti kebenaran pengelompokan dimaksud, misalnya harta yang seharusnya termasuk dalam kelompok harta berwujud bukan bangunan kelompok 3,}} {{3|tetapi}} {{2|dikelompokkan ke dalam kelompok 2.}} {{3|Akibatnya,}} {{2|atas kesalahan pengelompokan harta tersebut}} {{3|tidak dilakukan koreksi, sehingga}} {{2|pajak yang terutang tidak dapat dihitung secara benar.}}
 
-{{5|Apabila}} {{3|setelah itu}} {{2|diketahui adanya data}} {{3|yang menyatakan bahwa}} {{2|pengelompokan harta tersebut}} {{3|tidak benar, data tersebut termasuk}} {{2|data yang semula belum terungkap.}}
+{{2|Apabila}} {{3|setelah itu}} {{2|diketahui adanya data}} {{3|yang menyatakan bahwa}} {{2|pengelompokan harta tersebut}} {{3|tidak benar, data tersebut termasuk}} {{2|data yang semula belum terungkap.}}
 
-3. {{2|Pengusaha Kena Pajak melakukan pembelian sejumlah barang dari Pengusaha Kena Pajak lain dan atas pembelian tersebut oleh Pengusaha Kena Pajak}} {{3|penjual}} {{2|diterbitkan faktur pajak. Barang-barang tersebut sebagian digunakan untuk kegiatan yang mempunyai hubungan langsung}} {{1|dengan}} {{2|kegiatan usahanya,}} {{3|seperti pengeluaran untuk kegiatan produksi, distribusi,}} {{7|pemasarErn,}} {{3|dan manajemen,}} {{2|dan sebagian}} {{3|lainnya}} {{1|tidak}} {{2|mempunyai hubungan langsung. Seluruh faktur pajak tersebut dikreditkan sebagai Pajak Masukan oleh Pengusaha Kena Pajak pembeli.}}
+3. {{2|Pengusaha Kena Pajak melakukan pembelian sejumlah barang dari Pengusaha Kena Pajak lain dan atas pembelian tersebut oleh Pengusaha Kena Pajak}} {{3|penjual}} {{2|diterbitkan faktur pajak. Barang-barang tersebut sebagian digunakan untuk kegiatan yang mempunyai hubungan langsung}} {{1|dengan}} {{2|kegiatan usahanya,}} {{3|seperti pengeluaran untuk kegiatan produksi, distribusi, pemasaran, dan manajemen,}} {{2|dan sebagian}} {{3|lainnya}} {{1|tidak}} {{2|mempunyai hubungan langsung. Seluruh faktur pajak tersebut dikreditkan sebagai Pajak Masukan oleh Pengusaha Kena Pajak pembeli.}}
 
-{{2|Apabila pada saat penetapan semula Pengusaha Kena Pajak tidak mengungkapkan}} {{3|rincian}} {{2|penggunaan barang tersebut dengan benar}} {{1|sehingga tidak}} {{7|dilaliukan}} {{2|koreksi atas pengkreditan Pajak Masukan}} {{1|tersebut}} {{3|oleh fiskus,}} {{2|sebagai akibatnya Pajak Pertambahan Nilai yang terutang}} {{1|tidak dapat}} {{2|dihitung secara benar. Apabila}} {{3|setelah itu}} {{2|diketahui adanya data atau keterangan tentang kesalahan mengkreditkan Pajak Masukan}} {{1|yang}} {{2|tidak mempunyai hubungan langsung dengan kegiatan usaha dimaksud, data atau keterangan tersebut merupakan data yang semula belum terungkap.}}
+{{2|Apabila pada saat penetapan semula Pengusaha Kena Pajak tidak mengungkapkan}} {{3|rincian}} {{2|penggunaan barang tersebut dengan benar}} {{1|sehingga tidak}} {{2|dilakukan koreksi atas pengkreditan Pajak Masukan}} {{1|tersebut}} {{3|oleh fiskus,}} {{2|sebagai akibatnya Pajak Pertambahan Nilai yang terutang}} {{1|tidak dapat}} {{2|dihitung secara benar. Apabila}} {{3|setelah itu}} {{2|diketahui adanya data atau keterangan tentang kesalahan mengkreditkan Pajak Masukan}} {{1|yang}} {{2|tidak mempunyai hubungan langsung dengan kegiatan usaha dimaksud, data atau keterangan tersebut merupakan data yang semula belum terungkap.}}
 
 Ayat (2)
 
-{{1|Dalam hal setelah diterbitkan}} {{3|surat}} {{1|ketetapan pajak ternyata masih ditemukan data baru}} {{3|termasuk}} {{1|data yang}} {{5|semula}} {{1|belum terungkap yang belum diperhitungkan sebagai dasar penetapan tersebut, atas pajak yang kurang dibayar ditagih dengan Surat Ketetapan Pajak Kurang Bayar Tambahan ditambah sanksi}} {{7|administratif}} {{1|berupa kenaikan sebesar}} {{7|100%o}} {{1|(seratus persen) dari pajak yang kurang dibayar.}}
+{{1|Dalam hal setelah diterbitkan}} {{3|surat}} {{1|ketetapan pajak ternyata masih ditemukan data baru}} {{3|termasuk}} {{1|data yang}} {{7|semula}} {{1|belum terungkap yang belum diperhitungkan sebagai dasar penetapan tersebut, atas pajak yang kurang dibayar ditagih dengan Surat Ketetapan Pajak Kurang Bayar Tambahan ditambah sanksi}} {{7|administratif}} {{1|berupa kenaikan sebesar 100% (seratus persen) dari pajak yang kurang dibayar.}}
 
 Ayat (3)
 
@@ -6621,71 +6463,13 @@ Cukup jelas.
 
 Ayat (4)
 
-{{5|Dihapus.}}
+{{7|Dihapus.}}
 
-{{1|Ayat}} {{5|(5)}}
+{{3|Ayat (5)}}
 
 {{3|Cukup jelas.}}
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (i)
-
-Ayat (1)
-
-Untuk menampung kemungkinan terjadinya suatu Surat Ketetapan Pajak Kurang Bayar yang ternyata telah ditetapkan lebih rendah atau pajak yang terutang dalam suatu Surat Ketetapan Pajak Nihil ditetapkan lebih rendah atau telah dilakukan pengembalian pajak yang tidak seharusnya sebagaimana telah ditetapkan dalam Surat Ketetapan Pajak Lebih Bayar, Direktur Jenderal Pajak berwenang untuk menerbitkan Surat Ketetapan Pajak Kurang Bayar Tambahan dalam jangka waktu 5 (lima) tahun setelah saat terutangnya pajak atau berakhirnya Masa Pajak, bagian Tahun Pajak atau Tahun Pajak.
-
-Surat Ketetapan Pajak Kurang Bayar Tambahan merupakan koreksi atas surat ketetapan pajak sebelumnya. Surat Ketetapan Pajak Kurang Bayar Tambahan baru diterbitkan apabila sudah pernah diterbitkan surat ketetapan pajak. Pada prinsipnya untuk menerbitkan Surat Ketetapan Pajak Kurang Bayar Tambahan perlu dilakukan pemeriksaan. Jika surat ketetapan pajak sebelumnya diterbitkan berdasarkan pemeriksaan, perlu dilakukan pemeriksaan ulang sebelum menerbitkan Surat Ketetapan Pajak Kurang Bayar Tambahan. Dalam hal surat ketetapan pajak sebelumnya diterbitkan berdasarkan keterangan lain sebagaimana dimaksud dalam Pasal 13 ayat (1) huruf a, Surat Ketetapan Pajak Kurang Bayar Tambahan juga harus diterbitkan berdasarkan pemeriksaan, tetapi bukan pemeriksaan ulang.
-
-Dengan Dengan demikian, Surat Ketetapan Pajak Kurang Bayar Tambahan tidak akan mungkin diterbitkan sebelum didahului dengan penerbitan surat ketetapan pajak. Penerbitan Surat Ketetapan Pajak Kurang Bayar Tambahan dilakukan dengan syarat adanya data baru termasuk data yang semula belum terungkap yang menyebabkan penambahan pajak yang terutang dalam surat ketetapan pajak sebelumnya. Sejalan dengan itu, setelah Surat Ketetapan Pajak Lebih Bayar diterbitkan sebagai akibat telah lewat waktu 12 (dua belas) bulan sebagaimana dimaksud dalam Pasal 17B, Surat Ketetapan Pajak Kurang Bayar Tambahan diterbitkan hanya dalam hal ditemukan data baru termasuk data yang semula belum terungkap. Dalam hal masih ditemukan lagi data baru termasuk data yang semula belum terungkap pada saat diterbitkannya Surat Ketetapan Pajak Kurang Bayar Tambahan, dan/atau data baru termasuk data yang semula belum terungkap yang diketahui kemudian oleh Direktur Jenderal Pajak, Surat Ketetapan Pajak Kurang Bayar Tambahan masih dapat diterbitkan lagi.
-
-Yang dimaksud dengan "data baru" adalah data atau keterangan mengenai segala sesuatu yang diperlukan untuk menghitung besarnya jumlah pajak yang terutang yang oleh Wajib Pajak belum diberitahukan pada waktu penetapan semula, baik dalam Surat Pemberitahuan dan lampiran-lampirannya maupun dalam pembukuan perusahaan yang diserahkan pada waktu pemeriksaan.
-
-Selain itu, yang termasuk dalam data baru adalah data yang semula belum terungkap, yaitu data yang:
-
-a. tidak diungkapkan oleh Wajib Pajak daiam Surat Pemberitahuan beserta lampirannya (termasuk laporan keuangan); dan/atau
-
-b. pada waktu pemeriksaan untuk penetapan semula Wajib Pajak tidak mengungkapkan data dan/atau memberikan keterangan lain secara benar, lengkap, dan terinci sehingga tidak memungkinkan fiskus dapat menerapkan ketentuan peraturan perundang-undangan perpajakan dengan benar dalam menghitung jumlah pajak yang terutang.
-
-Walaupun .
-
-Walaupun Wajib Pajak telah memberitahukan data dalam Surat Pemberitahuan atau mengungkapkannya pada waktu pemeriksaan, tetapi apabila memberitahukannya atau mengungkapkannya dengan cara sedemikian rupa sehingga membuat fiskus tidak mungkin menghitung besarnya jumlah pajak yang terutang secara benar sehingga jumlah pajak yang terutang ditetapkan kurang dari yang seharusnya, hal tersebut termasuk dalam pengertian data yang semula belum terungkap.
-
-Contoh:
-
-1. Dalam Surat Pemberitahuan dan/atau laporan keuangan tertulis adanya biaya iklan Rp10.000.000,00, sedangkan sesungguhnya biaya tersebut terdiri atas Rp5.000.000,00 biaya iklan di media massa dan Rp5.000.000,00 sisanya adalah sumbangan atau hadiah yang tidak boleh dibebankan sebagai biaya.
-
-Apabila pada saat penetapan semula Wajib Pajak tidak mengungkapkan perincian tersebut sehingga fiskus tidak melakukan koreksi atas pengeluaran berupa sumbangan atau hadiah sehingga pajak yang terutang tidak dapat dihitung secara benar, data mengenai pengeluaran berupa sumbangan atau hadiah tersebut tergolong data yang semula belum terungkap.
-
-2. Dalam Surat Pemberitahuan dan/atau laporan keuangan disebutkan pengelompokan harta tetap yang disusutkan tanpa disertai dengan perincian harta pada setiap kelompok yang dimaksud, demikian pula pada saat pemeriksaan untuk penetapan semula Wajib Pajak tidak mengungkapkan perincian tersebut sehingga fiskus tidak dapat meneliti kebenaran pengelompokan dimaksud, misalnya harta yang seharusnya termasuk dalam kelompok harta berwujud bukan bangunan kelompok 3, tetapi dikelompokkan ke dalam kelompok 2. Akibatnya, atas kesalahan pengelompokan harta tersebut tidak dilakukan koreksi, sehingga pajak yang terutang tidak dapat dihitung secara benar.
-
-Apabila Apabila setelah itu diketahui adanya data yang menyatakan bahwa pengelompokan harta tersebut tidak benar, maka data tersebut termasuk data yang semula belum terungkap.
-
-3. Pengusaha Kena Pajak melakukan pembelian sejumlah barang dari Pengusaha Kena Pajak lain dan atas pembelian tersebut oleh Pengusaha Kena Pajak penjual diterbitkan faktur pajak. Barang-barang tersebut sebagian digunakan untuk kegiatan yang mempunyai hubungan langsung dengan kegiatan usahanya, seperti pengeluaran untuk kegiatan produksi, distribusi, pemasaran, dan manajemen, dan sebagian lainnya tidak mempunyai hubungan langsung. Seluruh faktur pajak tersebut dikreditkan sebagai Pajak Masukan oleh Pengusaha Kena Pajak pembeli.
-
-Apabila pada saat penetapan semula Pengusaha Kena Pajak tidak mengungkapkan rincian penggunaan barang tersebut dengan benar sehingga tidak dilakukan koreksi atas pengkreditan Pajak Masukan tersebut oleh fiskus, sebagai akibatnya Pajak Pertambahan Nilai yang terutang tidak dapat dihitung secara benar. Apabila setelah itu diketahui adanya data atau keterangan tentang kesalahan mengkreditkan Pajak Masukan yang tidak mempunyai hubungan langsung dengan kegiatan usaha dimaksud, data atau keterangan tersebut merupakan data yang semula belum terungkap.
-
-Ayat (2)
-
-Dalam hal setelah diterbitkan surat ketetapan pajak ternyata masih ditemukan data baru termasuk data yang semula belum terungkap yang belum diperhitungkan sebagai dasar penetapan tersebut, atas pajak yang kurang dibayar ditagih dengan Surat Ketetapan Pajak Kurang Bayar Tambahan ditambah sanksi administrasi berupa kenaikan sebesar looyo (seratus persen) dari pajak yang kurang dibayar.
-
-Ayat (3)
-
-Cukup jelas.
-
-Ayat (4)
-
-Dihapus.
-
-Ayat (5)
-
-Ayat (5)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -7075,89 +6859,45 @@ c. untuk Pajak Penjualan Atas Barang Mewah, jumlah pajak yang dibayar sama denga
 
 :::
 
-:::ubah 7 Disisipkan oleh UU 9/1994 (Pasal I angka 15); Diubah oleh UU 16/2000 (Pasal I angka 16); Diubah oleh UU 28/2007 (Pasal I angka 20); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 113 angka 8); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 5)
+:::ubah 7 Disisipkan oleh UU 9/1994 (Pasal I angka 15); Diubah oleh UU 16/2000 (Pasal I angka 16); Diubah oleh UU 28/2007 (Pasal I angka 20); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 5)
 
 ### {{1|Pasal 17B}}
 
 {{1|Ayat (1)}}
 
-{{3|Yang dimaksud dengan}} {{5|"surat}} {{1|permohonan}} {{3|telah}} {{1|diterima secara}} {{5|lengkap"}} {{3|adalah}} {{1|Surat Pemberitahuan}} {{3|yang}} {{1|telah diisi lengkap sebagaimana dimaksud dalam}}
-
-{{1|Pasal 3}}
+{{3|Yang dimaksud dengan “surat}} {{1|permohonan}} {{3|telah}} {{1|diterima secara}} {{3|lengkap” adalah}} {{1|Surat Pemberitahuan}} {{3|yang}} {{1|telah diisi lengkap sebagaimana dimaksud dalam Pasal 3.}}
 
 {{1|Surat ketetapan pajak}} {{3|yang diterbitkan berdasarkan hasil pemeriksaan atas permohonan pengembalian kelebihan pembayaran pajak}} {{1|dapat berupa Surat Ketetapan Pajak Kurang Bayar, Surat Ketetapan Pajak}} {{3|Nihil,}} {{1|atau Surat Ketetapan Pajak}} {{3|Lebih Bayar.}}
 
 {{3|Ayat (1a)}}
 
-{{3|Yang dimaksud dengan}} {{5|"sedang}} {{3|dilakukan pemeriksaan bukti}} {{5|permulaan"}} {{3|adalah dimulai sejak surat pemberitahuan pemeriksaan bukti permulaan disampaikan kepada Wajib Pajak, wakil, kuasa, pegawai, atau anggota keluarga yang telah dewasa dari Wajib Pajak.}}
+{{3|Yang dimaksud dengan “sedang dilakukan pemeriksaan bukti permulaan” adalah dimulai sejak surat pemberitahuan pemeriksaan bukti permulaan disampaikan kepada Wajib Pajak, wakil, kuasa, pegawai, atau anggota keluarga yang telah dewasa dari Wajib Pajak.}}
 
 {{1|Ayat (2)}}
 
-{{1|Batas waktu}} {{3|sebagaimana dimaksud pada}} {{1|ayat (1) dimaksudkan untuk memberikan kepastian hukum terhadap permohonan Wajib Pajak atau Pengusaha Kena Pajak sehingga bila batas waktu tersebut}} {{3|dilampaui}} {{1|dan Direktur Jenderal Pajak tidak memberikan suatu keputusan, permohonan tersebut dianggap dikabulkan. Selain itu, batas waktu tersebut dimaksudkan pula untuk kepentingan tertib administrasi}} {{7|perpajakan.}}
+{{1|Batas waktu}} {{3|sebagaimana dimaksud pada}} {{1|ayat (1) dimaksudkan untuk memberikan kepastian hukum terhadap permohonan Wajib Pajak atau Pengusaha Kena Pajak sehingga bila batas waktu tersebut}} {{3|dilampaui}} {{1|dan Direktur Jenderal Pajak tidak memberikan suatu keputusan, permohonan tersebut dianggap dikabulkan. Selain itu, batas waktu tersebut dimaksudkan pula untuk kepentingan tertib administrasi perpajakan.}}
 
 {{1|Ayat}} {{3|(3)}}
 
-{{5|Cukup jelas.}}
+{{7|Cukup jelas.}}
 
 {{3|Ayat (4)}}
 
 {{3|Cukup jelas.}}
 
-{{5|Ayat (5)}}
+{{7|Ayat (5)}}
 
-{{5|Cukup jelas.}}
+{{7|Cukup jelas.}}
 
-{{5|Ayat (6)}}
+{{7|Ayat (6)}}
 
-{{5|Cukup jelas.}}
+{{7|Cukup jelas.}}
 
-{{5|Ayat (7)}}
+{{7|Ayat (7)}}
 
-{{5|Cukup jelas.}}
+{{7|Cukup jelas.}}
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Yang dimaksud dengan "surat permohonan telah diterima secara lengkap" adalah Surat Pemberitahuan yang telah diisi lengkap sebagaimana dimaksud dalam
-
-Pasal 3
-
-Surat ketetapan pajak yang diterbitkan berdasarkan hasil pemeriksaan atas permohonan pengembalian kelebihan pembayaran pajak dapat berupa Surat Ketetapan Pajak Kurang Bayar atau Surat Ketetapan Pajak Nihil atau Surat Ketetapan Pajak Lebih Bayar.
-
-Ayat (1a)
-
-Yang dimaksud dengan "sedang dilakukan pemeriksaan bukti permulaan" adalah dimulai sejak surat pemberitahuan pemeriksaan bukti permulaan disampaikan kepada Wajib Pajak, wakil, kuasa, pegawai, atau anggota keluarga yang telah dewasa dari Wajib Pajak.
-
-Ayat (2)
-
-Batas waktu sebagaimana dimaksud pada ayat (1) dimaksudkan untuk memberikan kepastian hukum terhadap permohonan Wajib Pajak atau Pengusaha Kena Pajak sehingga bila batas waktu tersebut dilampaui dan Direktur Jenderal Pajak tidak memberikan suatu keputusan, permohonan tersebut dianggap dikabulkan. Selain itu, batas waktu tersebut dimaksudkan pula untuk kepentingan tertib administrasi perpaj akan.
-
-Ayat (3)
-
-Cukup jelas.
-
-Ayat (4)
-
-Cukup jelas.
-
-Ayat (5)
-
-Ayat (5)
-
-Cukup jelas.
-
-Ayat (6)
-
-Cukup jelas.
-
-Ayat (7)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -7559,19 +7299,13 @@ Untuk tertibnya dan keseragaman tindakan dalam melaksanakan penagihan pajak, Men
 
 :::
 
-:::ubah 7 Diubah oleh UU 16/2000 (Pasal I angka 19); Diubah oleh UU 28/2007 (Pasal I angka 24); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 113 angka 9); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 6)
+:::ubah 7 Diubah oleh UU 16/2000 (Pasal I angka 19); Diubah oleh UU 28/2007 (Pasal I angka 24); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 6)
 
 ### Pasal 19
 
 Cukup jelas.
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 
@@ -8769,17 +8503,11 @@ Cukup jelas
 
 :::
 
-:::ubah 7 Disisipkan oleh UU 11/2020 (Cipta Kerja) (Pasal 113 angka 11); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 8)
+:::ubah 7 Disisipkan oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 8)
 
-### {{5|Pasal 27B}}
+### {{7|Pasal 27B}}
 
-{{5|Cukup jelas.}}
-
-:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
+{{7|Cukup jelas.}}
 
 :::
 
@@ -10187,19 +9915,13 @@ Sesuai dengan keadaan ekonomi keuangan, nilai uang akan dapat berubah-ubah. Kare
 
 :::
 
-:::ubah 7 Diubah oleh UU 9/1994 (Pasal I angka 30); Diubah oleh UU 16/2000 (Pasal I angka 37); Diubah oleh UU 28/2007 (Pasal I angka 49); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 113 angka 12); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 9)
+:::ubah 7 Diubah oleh UU 9/1994 (Pasal I angka 30); Diubah oleh UU 16/2000 (Pasal I angka 37); Diubah oleh UU 28/2007 (Pasal I angka 49); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 113 angka 9)
 
 ### Pasal 38
 
-{{5|Cukup jelas.}}
+{{7|Cukup jelas.}}
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Pelanggaran terhadap kewajiban perpajakan yang dilakukan oleh Wajib Pajak, sepanjang menyangkut tindakan administrasi perpajakan, dikenai sanksi administrasi dengan menerbitkan surat ketetapan pajak atau Surat Tagihan Pajak, sedangkan yang menyangkut tindak pidana di bidang perpajakan dikenai sanksi pidana.
 
@@ -10745,7 +10467,7 @@ Dalam hal penyidikan tindak pidana di bidang perpajakan dihentikan kecuali karen
 
 :::
 
-:::ubah 6 Disisipkan oleh UU 9/1994 (Pasal I angka 37); Diubah oleh UU 28/2007 (Pasal I angka 59); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 113 angka 13); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 16)
+:::ubah 6 Disisipkan oleh UU 9/1994 (Pasal I angka 37); Diubah oleh UU 28/2007 (Pasal I angka 59); Diubah oleh UU 7/2021 (HPP) (Pasal 2 angka 16)
 
 ### {{1|Pasal 44B}}
 
@@ -10787,27 +10509,11 @@ Dalam hal penyidikan tindak pidana di bidang perpajakan dihentikan kecuali karen
 
 {{6|Dalam hal pembayaran yang dilakukan oleh Wajib Pajak, tersangka, atau terdakwa sampai tahap persidangan tidak melunasi jumlah kerugian pada pendapatan negara; jumlah pajak terutang yang tidak atau kurang dibayar; jumlah pajak dalam faktur pajak, bukti pemungutan pajak, bukti pemotongan pajak, dan/atau bukti setoran pajak; jumlah restitusi yang dimohonkan dan/atau kompensasi atau pengkreditan pajak yang dilakukan, sesuai dengan proporsi yang menjadi bebannya ditambah sanksi administratif berupa denda, terhadap terdakwa tetap dituntut bersalah dengan penjatuhan pidana penjara bagi terdakwa orang dan pidana denda bagi terdakwa orang ataupun badan, tetapi pembayaran tersebut dapat diperhitungkan sebagai pembayaran pidana denda yang dibebankan terhadap terdakwa.}}
 
-{{5|Ayat (3)}}
+{{6|Ayat (3)}}
 
 {{6|Dihapus.}}
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
-
-Ayat (1)
-
-Untuk kepentingan penerimaan negara, atas permintaan Menteri Keuangan, Jaksa Agung dapat menghentikan penyidikan tindak pidana perpajakan sepanjang perkara pidana tersebut belum dilimpahkan ke pengadilan.
-
-Ayat (2)
-
-Cukup jelas.
-
-Ayat (3)
-
-Cukup jelas.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat (1)
 

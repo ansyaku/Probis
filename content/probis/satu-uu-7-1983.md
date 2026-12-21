@@ -5,12 +5,10 @@ nomor: "UU 7/1983 jo. UU 6/2023"
 tahun: 2023
 judul: "Pajak Penghasilan (Satu Naskah)"
 status: "Konsolidasi tidak resmi"
-catatan: "Draf OCR. Termasuk Pasal 111 UU 11/2020 dan Pasal 111 Perpu 2/2022 beserta penjelasan. Periksa PDF sebelum mengutip."
+catatan: "Termasuk Pasal 111 UU 11/2020 dan Pasal 111 Perpu 2/2022 (ditetapkan UU 6/2023) beserta penjelasan Perpu, dari salinan AI lengkap kedua naskah. Konsolidasi tidak resmi; periksa PDF sebelum mengutip"
 sumber_pdf: "UU Nomor 7 Tahun 1983 - Pajak Penghasilan.pdf; UU Nomor 7 Tahun 1991 - Perubahan atas UU Nomor 7 Tahun 1983 tentang Pajak Penghasilan.pdf; UU Nomor 10 Tahun 1994 - Perubahan atas UU Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah diubah dengan UU Nomor 7 Tahun 1991.pdf; UU Nomor 17 Tahun 2000 - Perubahan Ketiga atas UU Nomor 7 Tahun 1983 tentang Pajak Penghasilan.pdf; UU Nomor 36 Tahun 2008 - Perubahan Keempat atas UU Nomor 7 Tahun 1983 tentang Pajak Penghasilan.pdf; UU Nomor 7 Tahun 2021 - Harmonisasi Peraturan Perpajakan (Penjelasan).pdf; UU Nomor 7 Tahun 2021 - Harmonisasi Peraturan Perpajakan.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf; Perpu Nomor 2 Tahun 2022 - Cipta Kerja.pdf"
 halaman: 595
 ---
-> **Draf untuk pemeriksaan.** Teks Cipta Kerja dan penjelasannya berasal dari konversi otomatis. Hasil OCR dapat keliru, termasuk angka dan rujukan pasal. Cocokkan dengan PDF asli sebelum mengutip. Riwayat menampilkan UU 11/2020 dan Perpu 2/2022 secara berurutan.
->
 > **Naskah Satu Naskah (konsolidasi tidak resmi).** Teks ini menggabungkan UU 7/1983 tentang Pajak Penghasilan (PPh) dengan perubahannya supaya mudah dibaca. Yang berlaku tetap naskah resmi masing-masing undang-undang.
 >
 > **Keterangan warna:**
@@ -23,13 +21,11 @@ halaman: 595
 >
 > {{4|Perubahan 4}}: UU 36/2008
 >
-> {{5|Perubahan 5}}: UU 11/2020 tentang Cipta Kerja, Pasal 111
+> {{5|Perubahan 5}}: UU 11/2020 tentang Cipta Kerja, Pasal 111 (dicabut dan diganti Perpu 2/2022)
 >
 > {{6|Perubahan 6}}: UU 7/2021 tentang Harmonisasi Peraturan Perpajakan (HPP), Pasal 3
 >
-> {{7|Perubahan 7}}: Perpu 2/2022 tentang Cipta Kerja, Pasal 111 (ditetapkan dengan UU 6/2023)
->
-> **Perhatian:** UU 36/2008 di PDF kita tanpa penjelasan, jadi penjelasan pasal yang diubahnya belum ikut berubah.
+> {{7|Perubahan 7}}: Perpu 2/2022 tentang Cipta Kerja (ditetapkan menjadi UU dengan UU 6/2023), Pasal 111, termasuk penjelasannya
 >
 > Pasal yang berubah diberi kotak; warna kotak mengikuti perubahan terakhirnya, dan labelnya menyebut semua perubahan atas pasal itu. Di dalam kotak, tiap kata distabilo menurut perubahan yang memasukkannya. Bunyi sebelum setiap perubahan dapat dibuka lewat "Lihat bunyi sebelum diubah". Pasal tanpa kotak tidak pernah diubah sejak 1983.
 
@@ -108,7 +104,9 @@ Pajak Penghasilan dikenakan terhadap orang pribadi atau perseorangan dan badan b
 
 (1) Yang menjadi {{4|subjek}} pajak adalah:
 
-a. {{4|1.}} {{3|orang}} pribadi; {{5|dan}}
+{{7|a.}}
+
+1. {{3|orang}} pribadi; {{5|dan}}
 
 2. warisan yang belum terbagi sebagai {{2|satu}} kesatuan menggantikan yang berhak;
 
@@ -124,7 +122,7 @@ c. bentuk usaha tetap.
 
 a. orang {{2|pribadi,}} {{5|baik}} {{2|yang}} {{5|merupakan Warga Negara Indonesia maupun warga negara asing yang:}}
 
-{{7|l}} {{2|bertempat tinggal di Indonesia;}}
+1. {{2|bertempat tinggal di Indonesia;}}
 
 2. berada di Indonesia lebih dari 183 (seratus delapan puluh tiga) hari dalam jangka waktu {{2|12 (dua belas)}} bulan; atau
 
@@ -132,7 +130,7 @@ a. orang {{2|pribadi,}} {{5|baik}} {{2|yang}} {{5|merupakan Warga Negara Indones
 
 b. badan yang didirikan atau bertempat kedudukan di Indonesia, {{4|kecuali unit tertentu dari badan pemerintah yang memenuhi kriteria:}}
 
-1. {{7|pembentukannyaberdasarkanketentuan}} {{4|peraturan perundang-undangan;}}
+1. {{4|pembentukannya berdasarkan ketentuan peraturan perundang-undangan;}}
 
 2. {{4|pembiayaannya bersumber dari Anggaran Pendapatan dan Belanja Negara atau Anggaran Pendapatan dan Belanja Daerah;}}
 
@@ -158,11 +156,13 @@ c. {{5|Warga Negara}} {{2|Indonesia}} {{4|yang}} {{2|berada di}} {{5|luar}} {{2|
 
 4. {{5|status subjek pajak; dan/atau}}
 
-5. {{5|persyaratan tertentu lainnya, yang ketentuan lebih lanjut mengenai persyaratan tersebut diatur dalam Peraturan Menteri Keuangan;}} {{2|dan}}
+5. {{5|persyaratan tertentu lainnya,}}
 
-d. badan {{7|. , .}}
+{{5|yang ketentuan lebih lanjut mengenai persyaratan tersebut diatur dalam Peraturan Menteri Keuangan;}} {{2|dan}}
 
-d. {{7|badan}} yang tidak didirikan {{2|dan}} tidak bertempat kedudukan di Indonesia, {{5|yang menjalankan usaha atau melakukan kegiatan melalui bentuk usaha tetap di Indonesia atau}} yang dapat {{2|menerima atau memperoleh penghasilan dari Indonesia}} {{4|tidak}} {{2|dari menjalankan usaha atau melakukan kegiatan melalui bentuk usaha tetap di Indonesia.}}
+d. badan yang tidak didirikan {{2|dan}} tidak bertempat kedudukan di Indonesia,
+
+{{5|yang menjalankan usaha atau melakukan kegiatan melalui bentuk usaha tetap di Indonesia atau}} yang dapat {{2|menerima atau memperoleh penghasilan dari Indonesia}} {{4|tidak}} {{2|dari menjalankan usaha atau melakukan kegiatan melalui bentuk usaha tetap di Indonesia.}}
 
 (5) {{2|Bentuk usaha tetap adalah bentuk usaha yang dipergunakan oleh orang pribadi}} {{5|sebagaimana dimaksud pada ayat (4) huruf a, huruf b, dan huruf c,}} {{4|dan}} {{2|badan}} {{5|sebagaimana dimaksud pada ayat (4) huruf d}} {{2|untuk menjalankan usaha atau melakukan kegiatan di Indonesia yang dapat}} berupa:
 
@@ -188,13 +188,11 @@ j. {{2|wilayah kerja pertambangan}} {{4|minyak dan gas bumi;}}
 
 k. perikanan, {{2|peternakan, pertanian, perkebunan, atau kehutanan;}}
 
-1. {{2|proyek konstruksi, instalasi, atau proyek perakitan;}}
+l. {{2|proyek konstruksi, instalasi, atau proyek perakitan;}}
 
 m. pemberian jasa dalam bentuk {{4|apa pun}} oleh pegawai atau orang lain {{2|sepanjang dilakukan lebih dari 60 (enam puluh) hari dalam jangka waktu 12 (dua belas) bulan;}}
 
 n. orang atau badan yang {{2|bertindak selaku agen yang}} kedudukannya tidak bebas;
-
-o. {{7|agen}}
 
 o. {{2|agen}} atau {{2|pegawai dari}} {{5|perusahaan}} asuransi yang tidak didirikan {{2|dan}} tidak bertempat kedudukan di Indonesia yang menerima premi asuransi atau menanggung risiko di Indonesia; {{4|dan}}
 
@@ -3656,7 +3654,7 @@ f. terjadi perubahan keadaan usaha atau kegiatan Wajib Pajak.
 
 ### Pasal 26
 
-(1) Atas penghasilan tersebut di bawah ini, dengan nama dan dalam bentuk {{4|apa pun,}} yang dibayarkan, {{4|disediakan untuk dibayarkan,}} atau {{4|telah jatuh tempo pembayarannya}} oleh badan pemerintah, {{2|subjek}} pajak dalam {{2|negeri, penyelenggara kegiatan, bentuk usaha tetap, atau perwakilan perusahaan luar}} negeri lainnya kepada Wajib Pajak luar negeri {{2|selain bentuk usaha tetap di Indonesia}} dipotong pajak sebesar {{7|2Oo/o}} (dua puluh persen) dari jumlah bruto oleh pihak yang wajib membayarkan:
+(1) Atas penghasilan tersebut di bawah ini, dengan nama dan dalam bentuk {{4|apa pun,}} yang dibayarkan, {{4|disediakan untuk dibayarkan,}} atau {{4|telah jatuh tempo pembayarannya}} oleh badan pemerintah, {{2|subjek}} pajak dalam {{2|negeri, penyelenggara kegiatan, bentuk usaha tetap, atau perwakilan perusahaan luar}} negeri lainnya kepada Wajib Pajak luar negeri {{2|selain bentuk usaha tetap di Indonesia}} dipotong pajak sebesar 20% (dua puluh persen) dari jumlah bruto oleh pihak yang wajib membayarkan:
 
 a. dividen;
 
@@ -3670,25 +3668,23 @@ e. {{2|hadiah dan penghargaan;}}
 
 f. {{2|pensiun dan pembayaran berkala lainnya;}}
 
-g. {{4|premi swap dan transaksi lindung nilai lainnya;}}
-
-{{4|dan/atau}}
+g. {{4|premi swap dan transaksi lindung nilai lainnya; dan/atau}}
 
 h. {{4|keuntungan karena pembebasan utang.}}
 
-(1a) {{4|Negara domisili dari Wajib Pajak luar negeri selain yang menjalankan usaha atau melakukan kegiatan usaha melalui bentuk usaha tetap di Indonesia sebagaimana dimaksud pada ayat (1) adalah negara tempat tinggal atau tempat kedudukan Wajib Pajak luar negeri yang sebenarnya menerima manfaat dari penghasilan tersebut (beneficial owner).}}
+(1a) {{4|Negara domisili dari Wajib Pajak luar negeri selain yang menjalankan usaha atau melakukan kegiatan usaha melalui bentuk usaha tetap di Indonesia sebagaimana dimaksud pada ayat (1) adalah negara tempat tinggal atau tempat kedudukan Wajib Pajak luar negeri yang sebenarnya menerima manfaat dari penghasilan tersebut (*beneficial owner*).}}
 
-(1b) {{5|Tarif sebesar}} {{7|2OVo (d.ua}} {{5|puluh persen) dari jumlah bruto oleh pihak yang wajib membayarkan bunga termasuk premium, diskonto, dan imbalan sehubungan dengan jaminan pengembalian utang sebagaimana dimaksud pada ayat (1) huruf b dapat diturunkan dengan Peraturan Pemerintah.}}
+(1b) {{5|Tarif sebesar 20% (dua puluh persen) dari jumlah bruto oleh pihak yang wajib membayarkan bunga termasuk premium, diskonto, dan imbalan sehubungan dengan jaminan pengembalian utang sebagaimana dimaksud pada ayat (1) huruf b dapat diturunkan dengan Peraturan Pemerintah.}}
 
-(2) {{2|Atas penghasilan dari penjualan}} {{4|atau pengalihan}} {{2|harta di Indonesia, kecuali yang diatur dalam Pasal 4 ayat (2), yang diterima atau diperoleh Wajib Pajak luar negeri selain bentuk usaha tetap di Indonesia, dan premi asuransi}} yang dibayarkan {{2|kepada perusahaan asuransi luar negeri dipotong pajak}} {{7|2Oo/o}} {{4|(dua puluh persen) dari perkiraan penghasilan neto.}}
+(2) {{2|Atas penghasilan dari penjualan}} {{4|atau pengalihan}} {{2|harta di Indonesia, kecuali yang diatur dalam Pasal 4 ayat (2), yang diterima atau diperoleh Wajib Pajak luar negeri selain bentuk usaha tetap di Indonesia, dan premi asuransi}} yang dibayarkan {{2|kepada perusahaan asuransi luar negeri dipotong pajak}} {{4|20% (dua puluh persen) dari perkiraan penghasilan neto.}}
 
-(2a) {{4|Atas penghasilan dari penjualan atau pengalihan saham sebagaimana dimaksud dalam Pasal 18 ayat (3c) dipotong pajak}} {{2|sebesar}} {{7|2O%}} {{2|(dua puluh persen) dari perkiraan penghasilan neto.}}
+(2a) {{4|Atas penghasilan dari penjualan atau pengalihan saham sebagaimana dimaksud dalam Pasal 18 ayat (3c) dipotong pajak}} {{2|sebesar 20% (dua puluh persen) dari perkiraan penghasilan neto.}}
 
-(3) {{2|Pelaksanaan ketentuan sebagaimana dimaksud pada ayat (2)}} {{4|dan ayat}} {{7|(2al}} {{3|diatur dengan}} {{4|atau berdasarkan Peraturan}} {{2|Menteri Keuangan.}}
+(3) {{2|Pelaksanaan ketentuan sebagaimana dimaksud pada ayat (2)}} {{4|dan ayat (2a)}} {{3|diatur dengan}} {{4|atau berdasarkan Peraturan}} {{2|Menteri Keuangan.}}
 
-(4) {{2|Penghasilan Kena Pajak}} sesudah dikurangi pajak dari suatu bentuk usaha tetap di Indonesia {{4|dikenai}} {{2|pajak sebesar}} {{7|2oo/o (dtua}} {{2|puluh persen), kecuali penghasilan tersebut ditanamkan kembali di Indonesia, yang ketentuannya}} {{3|diatur}} {{2|lebih lanjut dengan}} {{4|atau berdasarkan Peraturan}} {{2|Menteri Keuangan.}}
+(4) {{2|Penghasilan Kena Pajak}} sesudah dikurangi pajak dari suatu bentuk usaha tetap di Indonesia {{4|dikenai}} {{2|pajak sebesar 20% (dua puluh persen), kecuali penghasilan tersebut ditanamkan kembali di Indonesia, yang ketentuannya}} {{3|diatur}} {{2|lebih lanjut dengan}} {{4|atau berdasarkan Peraturan}} {{2|Menteri Keuangan.}}
 
-(5) {{2|Pemotongan pajak sebagaimana dimaksud pada ayat (1), ayat (2),}} {{4|ayat}} {{7|(2a1,}} {{2|dan ayat (4)}} {{7|bersiflat}} {{2|final, kecuali:}}
+(5) {{2|Pemotongan pajak sebagaimana dimaksud pada ayat (1), ayat (2),}} {{4|ayat (2a),}} {{2|dan ayat (4) bersifat final, kecuali:}}
 
 a. {{2|pemotongan atas penghasilan sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf b dan huruf c;}} {{4|dan}}
 
@@ -4408,193 +4404,89 @@ Undang-undang ini mengatur pengenaan pajak atas penghasilan, baik penghasilan ya
 
 :::
 
-:::ubah 7 Diubah oleh UU 10/1994 (Pasal I angka 2); Diubah oleh UU 17/2000 (Pasal I angka 1); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 111 angka 1); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 111 angka 1)
+:::ubah 7 Diubah oleh UU 10/1994 (Pasal I angka 2); Diubah oleh UU 17/2000 (Pasal I angka 1); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 111 angka 1)
 
 ### Pasal 2
 
-Ayat {{5|(1)}}
+Ayat {{7|(1)}}
 
-{{7|Hurufa}} {{2|Orang pribadi sebagai}} {{5|subjek}} {{2|pajak dapat bertempat tinggal atau berada di Indonesia ataupun di luar Indonesia. Warisan yang belum terbagi sebagai satu kesatuan merupakan subjek pajak pengganti, menggantikan mereka yang berhak yaitu ahli waris. Penunjukan warisan yang belum terbagi sebagai subjek pajak pengganti dimaksudkan agar pengenaan pajak atas penghasilan yang berasal dari warisan tersebut tetap dapat dilaksanakan.}}
+Huruf a
+
+{{2|Orang pribadi sebagai}} {{7|subjek}} {{2|pajak dapat bertempat tinggal atau berada di Indonesia ataupun di luar Indonesia. Warisan yang belum terbagi sebagai satu kesatuan merupakan subjek pajak pengganti, menggantikan mereka yang berhak yaitu ahli waris. Penunjukan warisan yang belum terbagi sebagai subjek pajak pengganti dimaksudkan agar pengenaan pajak atas penghasilan yang berasal dari warisan tersebut tetap dapat dilaksanakan.}}
 
 {{2|Huruf b}}
 
-{{2|Badan}} {{3|adalah sekumpulan orang}} {{5|dan/atau}} {{3|modal yang merupakan kesatuan baik yang melakukan usaha maupun}} {{5|yang}} {{3|tidak melakukan usaha yang meliputi}} {{2|perseroan terbatas, perseroan komanditer, perseroan lainnya, badan usaha milik negara}} {{3|atau}} {{5|badan usaha milik}} {{3|daerah dengan nama}} {{2|dan}} {{3|dalam bentuk}} {{7|apa pun,}} {{2|firma, kongsi, koperasi,}} {{3|dana pensiun, persekutuan, perkumpulan,}} {{2|yayasan, organisasi}} {{5|massa, organisasi sosial politik, atau organisasi lainnya,}} {{2|lembaga, dan bentuk badan}} {{3|lainnya termasuk}} {{5|kontrak investasi kolektif dan}} {{3|bentuk}} {{2|usaha}} {{3|tetap.}}
+{{2|Badan}} {{3|adalah sekumpulan orang}} {{7|dan/atau}} {{3|modal yang merupakan kesatuan baik yang melakukan usaha maupun}} {{7|yang}} {{3|tidak melakukan usaha yang meliputi}} {{2|perseroan terbatas, perseroan komanditer, perseroan lainnya, badan usaha milik negara}} {{3|atau}} {{7|badan usaha milik}} {{3|daerah dengan nama}} {{2|dan}} {{3|dalam bentuk}} {{7|apa pun,}} {{2|firma, kongsi, koperasi,}} {{3|dana pensiun, persekutuan, perkumpulan,}} {{2|yayasan, organisasi}} {{7|massa, organisasi sosial politik, atau organisasi lainnya,}} {{2|lembaga, dan bentuk badan}} {{3|lainnya termasuk}} {{7|kontrak investasi kolektif dan}} {{3|bentuk}} {{2|usaha}} {{3|tetap.}}
 
-{{2|Badan usaha milik negara dan}} {{5|badan usaha milik}} {{2|daerah merupakan subjek pajak tanpa memperhatikan nama dan bentuknya sehingga setiap unit tertentu dari badan Pemerintah, misalnya lembaga, badan, dan sebagainya yang dimiliki oleh Pemerintah Pusat dan Pemerintah Daerah yang menjalankan usaha atau melakukan kegiatan untuk memperoleh}} {{7|penghasilan}} {{2|merupakan subjek pajak.}}
+{{2|Badan usaha milik negara dan}} {{7|badan usaha milik}} {{2|daerah merupakan subjek pajak tanpa memperhatikan nama dan bentuknya sehingga setiap unit tertentu dari badan Pemerintah, misalnya lembaga, badan, dan sebagainya yang dimiliki oleh Pemerintah Pusat dan Pemerintah Daerah yang menjalankan usaha atau melakukan kegiatan untuk memperoleh penghasilan merupakan subjek pajak.}}
 
 {{2|Dalam pengertian perkumpulan termasuk pula asosiasi, persatuan, perhimpunan, atau ikatan dari pihak-pihak yang mempunyai kepentingan yang sama.}}
 
 {{2|Huruf c}}
 
-{{5|Cukup jelas.}}
+{{7|Cukup jelas.}}
 
-{{2|Ayat}} {{5|(1a)}}
+{{2|Ayat}} {{7|(1a)}}
 
-{{5|Cukup jelas.}}
+{{7|Cukup jelas.}}
 
 {{2|Ayat (2)}}
 
-{{2|Subjek pajak}} {{7|dibeda.kan}} {{5|menjadi}} {{2|subjek pajak dalam negeri dan subjek pajak luar negeri. Subjek pajak}} {{5|orang pribadi}} {{2|dalam negeri menjadi Wajib Pajak apabila telah menerima atau memperoleh penghasilan}} {{7|ya.ng}} {{3|besarnya melebihi Penghasilan Tidak Kena Pajak.}} {{5|Subjek pajak badan dalam negeri menjadi Wajib Pajak sejak saat didirikan, atau bertempat kedudukan di Indonesia.}}
+{{2|Subjek pajak dibedakan}} {{7|menjadi}} {{2|subjek pajak dalam negeri dan subjek pajak luar negeri. Subjek pajak}} {{7|orang pribadi}} {{2|dalam negeri menjadi Wajib Pajak apabila telah menerima atau memperoleh penghasilan}} {{3|yang besarnya melebihi Penghasilan Tidak Kena Pajak.}} {{7|Subjek pajak badan dalam negeri menjadi Wajib Pajak sejak saat didirikan, atau bertempat kedudukan di Indonesia.}} {{2|Subjek pajak luar negeri}} {{7|baik orang pribadi maupun badan}} {{2|sekaligus menjadi Wajib Pajak}} {{7|karena menerima dan/atau memperoleh}} {{2|penghasilan yang}} {{7|bersumber}} {{2|dari Indonesia atau}} {{7|menerima dan/atau memperoleh penghasilan yang bersumber dari Indonesia}} {{2|melalui bentuk usaha tetap di Indonesia. Dengan perkataan lain, Wajib Pajak adalah}} orang pribadi atau {{2|badan yang telah memenuhi kewajiban subjektif dan objektif.}} {{3|Sehubungan dengan pemilikan}} {{7|Nomor Pokok Wajib Pajak, Wajib}} {{3|Pajak orang pribadi yang menerima penghasilan di bawah}} {{7|Penghasilan}} {{3|Tidak}} {{7|Kena Pajak tidak wajib}} {{3|mendaftarkan diri untuk memperoleh}} {{7|Nomor Pokok Wajib Pajak.}}
 
-{{2|Subjek pajak luar negeri}} {{5|baik orang pribadi maupun badan}} {{2|sekaligus menjadi Wajib Pajak}} {{5|karena menerima dan/atau memperoleh}} {{2|penghasilan yang}} {{5|bersumber}} {{2|dari Indonesia atau}} {{5|menerima dan/atau memperoleh penghasilan yang bersumber dari Indonesia}} {{2|melalui bentuk usaha tetap di Indonesia. Dengan perkataan lain, Wajib Pajak adalah}} orang pribadi atau {{2|badan yang}} {{7|telah}} {{2|memenuhi kewajiban subjektif dan objektif.}}
+{{2|Perbedaan yang penting antara Wajib}} Pajak {{2|dalam negeri dan Wajib Pajak luar negeri terletak dalam pemenuhan kewajiban pajaknya, antara lain:}}
 
-{{3|Sehubungan dengan pemilikan}} {{5|Nomor Pokok Wajib Pajak, Wajib}} {{3|Pajak orang pribadi yang menerima penghasilan di bawah}} {{5|Penghasilan}} {{3|Tidak}} {{5|Kena Pajak tidak wajib}} {{3|mendaftarkan diri untuk memperoleh}} {{7|Nomor Pokok Wajib Pajak.}}
+a. {{2|Wajib Pajak dalam negeri}} {{7|dikenai}} {{2|pajak atas penghasilan}} baik {{2|yang diterima atau diperoleh dari}} Indonesia {{7|maupun}} {{2|dari}} luar Indonesia, {{2|sedangkan Wajib Pajak luar negeri}} {{7|dikenai}} {{2|pajak hanya atas penghasilan}} yang {{2|berasal}} dari {{2|sumber penghasilan}} di Indonesia;
 
-{{2|Perbedaan yang penting antara Wajib}} Pajak {{2|dalam negeri dan wajib Pajak luar negeri terletak dalam pemenuhan kewajiban pajaknya, antara lain:}}
+b. {{2|Wajib Pajak dalam negeri}} {{7|dikenai}} {{2|pajak berdasarkan penghasilan neto dengan tarif umum, sedangkan Wajib Pajak luar negeri}} {{7|dikenai}} {{2|pajak berdasarkan penghasilan bruto dengan tarif pajak sepadan;}} {{7|dan}}
 
-a. {{2|Wajib Pajak dalam negeri}} {{5|dikenai}} {{2|pajak atas penghasilan}} baik {{2|yang diterima atau diperoleh dari}} Indonesia {{5|maupun}} {{2|dari}} luar Indonesia, {{2|sedangkan Wajib Pajak luar negeri}} {{5|dikenai}} {{2|pajak hanya atas penghasilan}} yang {{2|berasal}} dari {{2|sumber penghasilan}} di Indonesia;
+c. {{2|Wajib Pajak dalam negeri wajib menyampaikan Surat Pemberitahuan Tahunan}} {{7|Pajak Penghasilan}} {{2|sebagai sarana untuk menetapkan pajak yang terutang dalam suatu tahun pajak, sedangkan Wajib Pajak luar negeri tidak wajib menyampaikan Surat Pemberitahuan Tahunan}} {{7|Pajak Penghasilan}} {{2|karena kewajiban pajaknya dipenuhi melalui pemotongan pajak yang bersifat final.}}
 
-b. {{2|Wajib Pajak dalam negeri}} {{5|dikenai}} {{2|pajak berdasarkan penghasilan neto dengan tarif}} {{7|umum,}} {{2|sedangkan Wajib Pajak luar negeri}} {{5|dikenai}} {{2|pajak berdasarkan penghasilan bruto dengan tarif pajak sepadan;}} {{5|dan}}
-
-c. {{2|Wajib Pajak dalam negeri wajib menyampaikan Surat Pemberitahuan Tahunan}} {{5|Pajak Penghasilan}} {{2|sebagai sarana untuk menetapkan pajak yang terutang dalam suatu tahun pajak, sedangkan Wajib Pajak luar negeri tidak wajib menyampaikan Surat Pemberitahuan Tahunan}} {{5|Pajak Penghasilan}} {{2|karena kewajiban pajaknya dipenuhi melalui pemotongan pajak yang bersifat final.}}
-
-{{2|Bagi Wajib Pajak luar negeri yang menjalankan usaha atau melakukan kegiatan melalui bentuk usaha tetap di Indonesia, pemenuhan kewajiban perpajakannya dipersamakan dengan pemenuhan kewajiban perpajakan wajib Pajak}} {{5|badan}} {{2|dalam}} {{7|qegeri}} {{2|sebagaimana diatur dalam Undang-Undang ini dan Undang-Undang}} {{5|yang mengatur mengenai}} {{2|ketentuan umum dan tata cara perpajakan.}}
+{{2|Bagi Wajib Pajak luar negeri yang menjalankan usaha atau melakukan kegiatan melalui bentuk usaha tetap di Indonesia, pemenuhan kewajiban perpajakannya dipersamakan dengan pemenuhan kewajiban perpajakan Wajib Pajak}} {{7|badan}} {{2|dalam negeri sebagaimana diatur dalam Undang-Undang ini dan Undang-Undang}} {{7|yang mengatur mengenai}} {{2|ketentuan umum dan tata cara perpajakan.}}
 
 {{2|Ayat (3)}}
 
 {{2|Huruf a}}
 
-{{2|Pada prinsipnya orang pribadi yang menjadi subjek pajak dalam negeri adalah}} orang pribadi yang bertempat tinggal atau berada di Indonesia.
+{{2|Pada prinsipnya orang pribadi yang menjadi subjek pajak dalam negeri adalah}} orang pribadi yang bertempat tinggal atau berada di Indonesia. {{2|Termasuk dalam pengertian orang pribadi}} yang bertempat tinggal di Indonesia {{2|adalah mereka yang mempunyai niat untuk bertempat tinggal}} di Indonesia. {{2|Apakah seseorang mempunyai niat untuk bertempat tinggal}} di Indonesia {{2|ditimbang menurut keadaan.}}
 
-{{2|Termasuk dalam pengertian orang pribadi}} yang bertempat tinggal di Indonesia {{2|adalah mereka yang mempunyai niat untuk bertempat tinggal}} di Indonesia. {{2|Apakah seseorang mempunyai niat untuk bertempat tinggal}} di Indonesia {{2|ditimbang menurut keadaan.}}
-
-{{2|Keberadaan orang pribadi}} di Indonesia {{7|lebih}} {{2|dari 183 (seratus delapan puluh tiga) hari}} {{7|tidaklah}} {{2|harus berturut-turut, tetapi ditentukan oleh jumlah hari orang}} tersebut {{2|berada}} di Indonesia {{2|dalam jangka waktu 12 (dua belas) bulan}} sejak {{2|kedatangannya}} di Indonesia.
+{{2|Keberadaan orang pribadi}} di Indonesia {{2|lebih dari 183 (seratus delapan puluh tiga) hari tidaklah harus berturut-turut, tetapi ditentukan oleh jumlah hari orang}} tersebut {{2|berada}} di Indonesia {{2|dalam jangka waktu 12 (dua belas) bulan}} sejak {{2|kedatangannya}} di Indonesia.
 
 Huruf b
 
 Cukup jelas.
 
-{{7|Hurrf}} c {{2|Warisan yang belum terbagi yang ditinggalkan oleh orang pribadi subjek pajak dalam negeri dianggap}} {{5|sebagai}} {{2|subjek pajak dalam negeri dalam pengertian Undang-Undang ini mengikuti status pewaris. Adapun untuk pelaksanaan pemenuhan kewajiban perpajakannya, warisan tersebut menggantikan kewajiban ahli waris yang berhak.}}
+Huruf c
 
-{{2|Apabila warisan tersebut telah dibagi, kewajiban perpajakannya beralih kepada ahli waris.}}
+{{2|Warisan yang belum terbagi yang ditinggalkan oleh orang pribadi subjek pajak dalam negeri dianggap}} {{7|sebagai}} {{2|subjek pajak dalam negeri dalam pengertian Undang-Undang ini mengikuti status pewaris. Adapun untuk pelaksanaan pemenuhan kewajiban perpajakannya, warisan tersebut menggantikan kewajiban ahli waris yang berhak. Apabila warisan tersebut telah dibagi, kewajiban perpajakannya beralih kepada ahli waris.}}
 
 {{2|Warisan yang belum terbagi yang ditinggalkan oleh orang pribadi sebagai subjek pajak luar negeri yang tidak menjalankan usaha atau melakukan kegiatan melalui suatu}} bentuk usaha tetap di Indonesia, {{2|tidak dianggap sebagai subjek pajak pengganti karena pengenaan pajak atas penghasilan yang diterima}} atau {{2|diperoleh orang pribadi dimaksud melekat pada objeknya.}}
 
-{{7|Ayat$l}} {{2|Subjek pajak}} luar negeri {{2|adalah orang pribadi atau badan yang bertempat tinggal atau bertempat kedudukan}} di luar Indonesia {{2|yang dapat menerima atau memperoleh}} penghasilan dari {{2|Indonesia, baik melalui}} {{5|maupun}} {{2|tanpa melalui}} bentuk usaha tetap. {{2|Orang pribadi yang tidak bertempat tinggal di Indonesia, tetapi berada di Indonesia}} {{5|tidak lebih}} {{2|dari 183 (seratus delapan puluh tiga) hari dalam jangka waktu 12 (dua belas) bulan maka orang tersebut adalah}} {{7|subjek,pajak}} {{2|luar negeri.}}
+{{2|Ayat (4)}}
 
-{{2|Apabila penghasilan diterima atau diperoleh melalui bentuk usaha tetap maka terhadap orang pribadi atau badan tersebut}} {{5|dikenai}} {{2|pajak melalui bentuk usaha tetap. Orang pribadi atau badan tersebut, statusnya tetap}} sebagai {{2|subjek}} pajak {{2|luar negeri. Dengan demikian, bentuk usaha tetap tersebut menggantikan orang pribadi atau badan sebagai subjek pajak luar negeri}} dalam {{2|memenuhi kewajiban perpajakannya di Indonesia. Dalam hal}} {{7|penghasilan}} {{2|tersebut diterima atau diperoleh tanpa melalui bentuk usaha tetap maka pengenaan pajaknya dilakukan langsung kepada subjek pajak luar}} negeri {{2|tersebut.}}
+{{2|Subjek pajak}} luar negeri {{2|adalah orang pribadi atau badan yang bertempat tinggal atau bertempat kedudukan}} di luar Indonesia {{2|yang dapat menerima atau memperoleh}} penghasilan dari {{2|Indonesia, baik melalui}} {{7|maupun}} {{2|tanpa melalui}} bentuk usaha tetap. {{2|Orang pribadi yang tidak bertempat tinggal di Indonesia, tetapi berada di Indonesia}} {{7|tidak lebih}} {{2|dari 183 (seratus delapan puluh tiga) hari dalam jangka waktu 12 (dua belas) bulan maka orang tersebut adalah subjek pajak luar negeri.}}
 
-{{5|Ayat (5)}}
+{{2|Apabila penghasilan diterima atau diperoleh melalui bentuk usaha tetap maka terhadap orang pribadi atau badan tersebut}} {{7|dikenai}} {{2|pajak melalui bentuk usaha tetap. Orang pribadi atau badan tersebut, statusnya tetap}} sebagai {{2|subjek}} pajak {{2|luar negeri. Dengan demikian, bentuk usaha tetap tersebut menggantikan orang pribadi atau badan sebagai subjek pajak luar negeri}} dalam {{2|memenuhi kewajiban perpajakannya di Indonesia. Dalam hal penghasilan tersebut diterima atau diperoleh tanpa melalui bentuk usaha tetap maka pengenaan pajaknya dilakukan langsung kepada subjek pajak luar}} negeri {{2|tersebut.}}
 
-{{2|Suatu bentuk usaha tetap mengandung pengertian adanya suatu tempat usaha}} {{7|Qtlae}} {{2|of}} {{3|business)}} {{2|yaitu fasilitas}} yang dapat {{2|berupa tanah dan gedung termasuk juga mesin-mesin,}} {{5|peralatan, gudang}} {{2|dan}} {{5|komputer atau agen elektronik atau}} {{2|peralatan}} {{7|otofnatis}} {{5|(automated}} {{7|equipmenf}} {{5|yang dimiliki, disewa, atau digunakan oleh penyelenggara transaksi elektronik untuk menjalankan aktivitas usaha melalui internet.}}
+{{2|Ayat (5)}}
+
+{{2|Suatu bentuk usaha tetap mengandung pengertian adanya suatu tempat usaha}} {{3|(*place}} {{2|of}} {{3|business*)}} {{2|yaitu fasilitas}} yang dapat {{2|berupa tanah dan gedung termasuk juga mesin-mesin,}} {{7|peralatan, gudang}} {{2|dan}} {{7|komputer atau agen elektronik atau}} {{2|peralatan}} {{7|otomatis (*automated equipment*) yang dimiliki, disewa, atau digunakan oleh penyelenggara transaksi elektronik untuk menjalankan aktivitas usaha melalui internet.}}
 
 {{2|Tempat usaha tersebut bersifat permanen dan digunakan untuk menjalankan usaha atau melakukan kegiatan dari orang pribadi yang tidak bertempat tinggal atau badan yang tidak didirikan dan tidak bertempat kedudukan di Indonesia.}}
 
 {{2|Pengertian bentuk usaha tetap mencakup pula orang pribadi atau badan selaku agen yang kedudukannya tidak bebas yang bertindak untuk dan atas nama orang pribadi atau badan yang tidak bertempat tinggal atau tidak bertempat kedudukan di Indonesia. Orang pribadi yang tidak bertempat tinggal atau badan yang tidak didirikan dan tidak bertempat kedudukan di Indonesia tidak dapat dianggap}} mempunyai bentuk usaha tetap di Indonesia {{2|apabila orang pribadi atau}} badan {{2|dalam menjalankan usaha atau melakukan kegiatan di Indonesia menggunakan agen, broker atau perantara yang mempunyai kedudukan bebas, asalkan agen atau perantara tersebut dalam kenyataannya bertindak sepenuhnya dalam rangka menjalankan perusahaannya sendiri.}}
 
-Perusahaan {{2|asuransi yang didirikan dan bertempat kedudukan}} di luar Indonesia dianggap mempunyai bentuk usaha tetap di Indonesia apabila perusahaan {{2|asuransi}} tersebut menerima pembayaran premi asuransi atau menanggung risiko di Indonesia melalui {{2|pegawai, perwakilan}} atau {{2|agennya di Indonesia.}}
+Perusahaan {{2|asuransi yang didirikan dan bertempat kedudukan}} di luar Indonesia dianggap mempunyai bentuk usaha tetap di Indonesia apabila perusahaan {{2|asuransi}} tersebut menerima pembayaran premi asuransi atau menanggung risiko di Indonesia melalui {{2|pegawai, perwakilan}} atau {{2|agennya di Indonesia. Menanggung risiko di Indonesia tidak berarti bahwa peristiwa}} yang {{2|mengakibatkan risiko tersebut terjadi di Indonesia. Yang perlu diperhatikan adalah bahwa pihak tertanggung bertempat tinggal, berada, atau bertempat kedudukan di Indonesia.}}
 
-{{2|Menanggung risiko di Indonesia tidak berarti bahwa peristiwa}} yang {{2|mengakibatkan risiko tersebut terjadi di Indonesia. Yang perlu diperhatikan adalah bahwa pihak tertanggung bertempat tinggal, berada, atau bertempat kedudukan di Indonesia.}}
-
-{{5|Ayat (6)}}
+{{2|Ayat (6)}}
 
 {{2|Penentuan tempat tinggal orang pribadi atau tempat kedudukan badan penting untuk menetapkan Kantor Pelayanan Pajak mana}} yang mempunyai {{2|yurisdiksi pemajakan}} atas penghasilan yang diterima atau diperoleh {{2|orang pribadi atau badan tersebut.}}
 
-{{2|Pada dasarnya tempat tinggal orang pribadi atau tempat kedudukan badan ditentukan menurut keadaan}} yang {{2|sebenarnya.}} Dengan {{2|demikian penentuan tempat}} tinggal atau {{2|tempat}} kedudukan {{2|tidak hanya didasarkan pada yang bersifat formal, tetapi lebih didasarkan pada}} kenyataan.
+{{2|Pada dasarnya tempat tinggal orang pribadi atau tempat kedudukan badan ditentukan menurut keadaan}} yang {{2|sebenarnya.}} Dengan {{2|demikian penentuan tempat}} tinggal atau {{2|tempat}} kedudukan {{2|tidak hanya didasarkan pada pertimbangan yang bersifat formal, tetapi lebih didasarkan pada}} kenyataan.
 
 {{2|Beberapa hal}} yang {{2|perlu dipertimbangkan oleh}} Direktur Jenderal Pajak {{2|dalam menentukan tempat tinggal}} seseorang atau {{2|tempat kedudukan}} badan {{2|tersebut, antara lain domisili, alamat tempat}} tinggal, {{2|tempat tinggal keluarga, tempat menjalankan usaha pokok}} atau {{2|hal-hal lain yang perlu dipertimbangkan}} untuk {{2|memudahkan pelaksanaan pemenuhan kewajiban pajak.}}
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Ayat (1)
-
-Huruf a
-
-Orang pribadi sebagai subjek pajak dapat bertempat tinggal atau berada di Indonesia ataupun di luar Indonesia. Warisan yang belum terbagi sebagai satu kesatuan merupakan subjek pajak pengganti, menggantikan mereka yang berhak yaitu ahli waris. Penunjukan warisan yang belum terbagi sebagai subjek pajak pengganti dimaksudkan agar pengenaan pajak atas penghasilan yang berasal dari warisan tersebut tetap dapat dilaksanakan.
-
-Huruf b
-
-Badan adalah sekumpulan orang dan/atau modal yang merupakan kesatuan baik yang melakukan usaha maupun yang tidak melakukan usaha yang meliputi perseroan terbatas, perseroan komanditer, perseroan lainnya, badan usaha milik negara atau badan usaha milik daerah dengan nama dan dalam bentuk apapun, firma, kongsi, koperasi, dana pensiun, persekutuan, perkumpulan, yayasan, organisasi massa, organisasi sosial politik, atau organisasi lainnya, lembaga, dan bentuk badan lainnya termasuk kontrak investasi kolektif dan bentuk usaha tetap.
-
-Badan usaha milik negara dan badan usaha milik daerah merupakan subjek pajak tanpa memperhatikan nama dan bentuknya sehingga setiap unit tertentu dari badan Pemerintah, misalnya lembaga, badan, dan sebagainya yang dimiliki oleh Pemerintah Pusat dan pemerintah Daerah yang menjalankan usaha atau melakukan kegiatan untuk memperoleh penghasiian merupakan subjek pajak.
-
-Dalam pengertian perkumpulan termasuk pula asosiasi, persatuan, perhimpunan, atau ikatan dari pihak-pihak yang mempunyai kepentingan yang sama.
-
-Huruf c
-
-Huruf c
-
-Cukup jelas.
-
-Ayat (1a)
-
-Cukup jelas.
-
-Ayat (2)
-
-Subjek pajak dibedakan menjadi subjek pajak dalam negeri dan subjek pajak luar negeri. Subjek pajak orang pribadi dalam negeri menjadi Wajib Pajak apabila telah menerima atau memperoleh penghasilan yang besarnya melebihi Penghasilan Tidak Kena Pajak.
-
-Subjek pajak badan dalam negeri menjadi Wajib Pajak sejak saat didirikan, atau bertempat kedudukan di Indonesia. Subjek pajak luar negeri baik orang pribadi maupun badan sekaligus menjadi Wajib Pajak karena menerima dan/atau memperoleh penghasilan yang bersumber dari Indonesia atau menerima dan/atau memperoleh penghasilan yang bersumber dari Indonesia melalui bentuk usaha tetap di Indonesia.
-
-Dengan perkataan lain, Wajib Pajak adalah orang pribadi atau badan yang teiah memenuhi kewajiban subjektif dan objektif. Sehubungan dengan pemilikan Nomor Pokok Wajib Pajak (NPWP), Wajib Pajak orang pribadi yang menerima penghasilan di bawah Penghasilan Tidak Kena Pajak (PTKP) tidak wajib mendaftarkan diri untuk memperoleh NPWP.
-
-Perbedaan yang penting antara Wajib Pajak dalam negeri dan Wajib Pajak luar negeri terletak dalam pemenuhan kewajiban pajaknya, antara lain:
-
-a. Wajib Pajak dalam negeri dikenai pajak atas penghasilan baik yang diterima atau diperoleh dari Indonesia maupun dari luar Indonesia, sedangkan Wajib Pajak luar negeri dikenai pajak hanya atas penghasilan yang berasal dari sumber penghasilan di Indonesia;
-
-b. Wajib Pajak dalam negeri dikenai pajak berdasarkan penghasilan neto dengan tarif Lrmum, sedangkan Wajib Pajak luar negeri dikenai pajak berdasarkan penghasilan bruto dengan tarif pajak sepadan; dan
-
-c. Wajib Pajak dalam negeri wajib menyampaikan Surat Pemberitahuan Tahunan Pajak Penghasilan sebagai sarana untuk menetapkan pajak yang terutang dalam suatu tahun pajak, sedangkan Wajib Pajak luar negeri tidak wajib menyampaikan Surat Pemberitahuan Tahunan Pajak Penghasilan karena kewajiban pajaknya dipenuhi melalui pemotongan pajak yang bersifat final.
-
-Bagi Wajib Pajak luar negeri yang menjalankan usaha atau melakukan kegiatan melalui bentuk usaha tetap di Indonesia, pemenuhan kewajiban perpajakannya dipersamakan dengan pemenuhan kewajiban perpajakan Wajib Pajak badan dalam negeri sebagaimana diatur dalam Undang-Undang ini dan Undang-Undang yang mengatur mengenai ketentuan umum dan tata cara perpajakan.
-
-Ayat (3)
-
-Huruf a
-
-Pada prinsipnya orang pribadi yang menjadi subjek pajak dalam negeri adalah orang pribadi yang bertempat tinggal atau berada di Indonesia.
-
-Termasuk dalam pengertian orang pribadi yang bertempat tinggal di Indonesia adalah mereka yang mempunyai niat untuk bertempat tinggal di Indonesia. Apakah seseorang mempunyai niat untuk bertempat tinggal di Indonesia ditimbang menurut keadaan.
-
-Keberadaan orang pribadi di Indonesia tebih dari 183 (seratus delapan puluh tiga) hari tidaktah harus berturut-turut, tetapi ditentukan oleh jumlah hari orang tersebut berada di Indonesia dalam jangka waktu 12 (dua belas) bulan sejak kedatangannya di Indonesia.
-
-Huruf b
-
-Cukup jelas.
-
-Huruf c .
-
-Huruf c
-
-Warisan yang belum terbagi yang ditinggalkan oleh orang pribadi subjek pajak dalam negeri dianggap sebagai subjek pajak dalam negeri dalam pengertian Undang-Undang ini mengikuti status pewaris. Adapun untuk pelaksanaan pemenuhan kewajiban perpajakannya, warisan tersebut menggantikan kewajiban ahli waris yang berhak.
-
-Apabila warisan tersebut telah dibagi, kewajiban perpajakannya beralih kepada ahli waris.
-
-Warisan yang belum terbagi yang ditinggalkan oleh orang pribadi sebagai subjek pajak luar negeri yang tidak menjalankan usaha atau melakukan kegiatan melalui suatu bentuk usaha tetap di Indonesia, tidak dianggap sebagai subjek pajak pengganti karena pengenaan pajak atas penghasilan yang diterima atau diperoleh orang pribadi dimaksud melekat pada objeknya.
-
-Ayat (4)
-
-Subjek pajak luar negeri adalah orang pribadi atau badan yang bertempat tinggal atau bertempat kedudukan di luar Indonesia yang dapat menerima atau memperoleh penghasilan dari Indonesia, baik melalui maupun tanpa melalui bentuk usaha tetap.
-
-Orang pribadi yang tidak bertempat tinggal di Indonesia, tetapi berada di Indonesia tidak lebih dari 183 (seratus delapan puluh tiga) hari dalam jangka waktu 12 (dua belas) bulan maka orang tersebut adalah subjek pajak luar negeri.
-
-Apabila penghasilan diterima atau diperoleh melalui bentuk usaha tetap maka terhadap orang pribadi atau badan tersebut dikenai pajak melalui bentuk usaha tetap. Orang pribadi atau badan tersebut, statusnya tetap sebagai subjek pajak luar negeri. Dengan demikian, bentuk usaha tetap tersebut menggantikan orang pribadi atau badan sebagai subjek pajak luar negeri dalam memenuhi kewajiban perpajakannya di Indonesia. Dalam hal penghasiian tersebut diterima atau diperoleh tanpa melalui bentuk usaha tetap maka pengenaan pajaknya dilakukan langsung kepada subjek pajak luar negeri tersebut.
-
-Ayat (5)
-
-Ayat (5)
-
-Suatu bentuk usaha tetap mengandung pengertian adanya suatu tempat usaha (place of business) yaitu fasilitas yang dapat berupa tanah dan gedung termasuk juga mesin-mesin, peralatan, gudang dan komputer atau agen elektronik atau peralatan otomatis (automated equipmentl yang dimiliki, disewa, atau digunakan oleh penyelenggara transaksi elektronik untuk menjalankan aktivitas usaha melalui internet.
-
-Tempat usaha tersebut bersifat permanen dan digunakan untuk menjalankan usaha atau melakukan kegiatan dari orang pribadi yang tidak bertempat tinggal atau badan yang tidak didirikan dan tidak bertempat kedudukan di Indonesia.
-
-Pengertian bentuk usaha tetap mencakup pula orang pribadi atau badan selaku agen yang kedudukannya tidak bebas yang bertindak untuk dan atas nama orang pribadi atau badan yang tidak bertempat tinggal atau tidak bertempat kedudukan di Indonesia. Orang pribadi yang tidak bertempat tinggal atau badan yang tidak didirikan dan tidak bertempat kedudukan di Indonesia tidak dapat dianggap mempunyai bentuk usaha tetap di Indonesia apabila orang pribadi atau badan dalam menjalankan usaha atau melakukan kegiatan di Indonesia menggunakan agen, broker atau perantara yang mempunyai kedudukan bebas, asalkan agen atau perantara tersebut dalam kenyataannya bertindak sepenuhnya dalam rangka menjalankan perusahaannya sendiri.
-
-Perusahaan asuransi yang didirikan dan bertempat kedudukan di luar Indonesia dianggap mempunyai bentuk usaha tetap di Indonesia apabila perusahaan asuransi tersebut menerima pembayaran premi asuransi atau menanggung risiko di Indonesia melalui pegawai, perwakilan atau agennya di Indonesia.
-
-Menanggung risiko di Indonesia tidak berarti bahwa peristiwa yang mengakibatkan risiko tersebut terjadi di Indonesia. Yang perlu diperhatikan adalah bahwa pihak tertanggung bertempat tinggal, berada, atau bertempat kedudukan di Indonesia.
-
-Ayat (6)
-
-Ayat (6)
-
-Penentuan tempat tinggal orang pribadi atau tempat kedudukan badan penting untuk menetapkan Kantor Pelayanan Pajak mana yang mempunyai yurisdiksi pemajakan atas penghasilan yang diterima atau diperoleh orang pribadi atau badan tersebut.
-
-Pada dasarnya tempat tinggal orang pribadi atau tempat kedudukan badan ditentukan menurut keadaan yang sebenarnya. Dengan demikian penentuan tempat tinggal atau tempat kedudukan tidak hanya didasarkan pada pertimbangan yang bersifat formal, tetapi lebih didasarkan pada kenyataan Beberapa hal yang perlu dipertimbangkan oleh Direktur Jenderal Pajak dalam menentukan tempat tinggal seseorang atau tempat kedudukan badan tersebut, antara lain domisili, alamat tempat tinggal, tempat tinggal keluarga, tempat menjalankan usaha pokok atau hal-hal lain yang perlu dipertimbangkan untuk memudahkan pelaksanaan pemenuhan kewajiban pajak.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Ayat
 
@@ -5012,9 +4904,9 @@ Berdasarkan tujuan dan sifat dari Perusahaan Jawatan, maka Perusahaan Jawatan da
 
 Undang-Undang ini {{2|menganut prinsip pemajakan atas penghasilan dalam}} pengertian yang luas, yaitu {{2|bahwa pajak dikenakan atas}} setiap tambahan kemampuan ekonomis yang diterima atau diperoleh {{2|Wajib Pajak dari manapun asalnya yang dapat dipergunakan untuk konsumsi}} atau {{2|menambah kekayaan Wajib Pajak tersebut.}}
 
-{{2|Pengertian penghasilan dalam Undang-Undang ini tidak memperhatikan adanya penghasilan dari sumber tertentu, tetapi pada adanya tambahan kemampuan ekonomis. Tambahan kemampuan ekonomis yang diterima atau diperoleh Wajib Pajak}} {{6|merupakan}} ukuran terbaik mengenai kemampuan {{2|Wajib Pajak tersebut}} untuk ikut bersama-sama memikul biaya yang diperlukan pemerintah {{2|untuk kegiatan}} rutin {{2|dan}} pembangunan.
+{{2|Pengertian penghasilan dalam Undang-Undang ini tidak memperhatikan adanya penghasilan dari sumber tertentu, tetapi pada adanya tambahan kemampuan ekonomis. Tambahan kemampuan ekonomis yang diterima atau diperoleh Wajib Pajak}} merupakan ukuran terbaik mengenai kemampuan {{2|Wajib Pajak tersebut}} untuk ikut bersama-sama memikul biaya yang diperlukan pemerintah {{2|untuk kegiatan}} rutin {{2|dan}} pembangunan.
 
-Dilihat dari mengalirnya tambahan kemampuan ekonomis kepada Wajib Pajak, {{2|penghasilan}} dapat dikelompokkan {{6|menjadi:}}
+Dilihat dari mengalirnya tambahan kemampuan ekonomis kepada Wajib Pajak, {{2|penghasilan}} dapat dikelompokkan menjadi:
 
 {{6|No. 6736}}
 
@@ -5030,7 +4922,7 @@ Dilihat dari penggunaannya, penghasilan dapat dipakai untuk konsumsi dan dapat p
 
 {{6|Contoh}} {{2|penghasilan yang disebut dalam ketentuan ini dimaksudkan untuk memperjelas pengertian tentang penghasilan yang luas yang}} tidak terbatas pada {{6|contoh}} {{2|dimaksud.}}
 
-{{5|Huruf a}}
+Huruf a
 
 Semua {{2|pembayaran atau}} imbalan {{2|sehubungan dengan}} pekerjaan, {{2|seperti}} upah, gaji, premi asuransi jiwa, {{5|dan}} asuransi kesehatan yang {{6|No. 6736}} dibayar oleh pemberi kerja, {{2|atau imbalan dalam bentuk lainnya adalah objek pajak. Pengertian imbalan dalam bentuk lainnya termasuk imbalan}} dalam bentuk natura {{6|dan/atau kenikmatan}} {{2|yang pada}} {{5|hakikatnya}} {{2|merupakan}} penghasilan.
 
@@ -5052,11 +4944,11 @@ Huruf d
 
 Apabila Wajib Pajak menjual harta {{2|dengan harga yang}} lebih {{2|tinggi}} dari {{2|nilai}} sisa buku atau {{2|lebih tinggi dari harga atau nilai}} perolehan, selisih harga tersebut merupakan {{2|keuntungan. Dalam hal penjualan}} harta {{2|tersebut terjadi antara badan usaha}} {{5|dan}} {{2|pemegang sahamnya, harga jual}} yang {{2|dipakai sebagai dasar untuk penghitungan}} {{6|No. 6736}} {{2|keuntungan dari penjualan tersebut adalah harga pasar.}}
 
-{{2|Misalnya,}} {{6|PT}} {{2|S memiliki sebuah mobil yang digunakan dalam kegiatan usahanya dengan nilai sisa buku sebesar}} {{5|Rp40.000.000,00}} {{3|(empat puluh juta rupiah).}} {{2|Mobil tersebut}} dijual {{2|dengan harga}} {{5|Rp60.000.000,00}} {{3|(enam puluh juta rupiah).}}
+{{2|Misalnya, PT S memiliki sebuah mobil yang digunakan dalam kegiatan usahanya dengan nilai sisa buku sebesar}} {{5|Rp40.000.000,00}} {{3|(empat puluh juta rupiah).}} {{2|Mobil tersebut}} dijual {{2|dengan harga}} {{5|Rp60.000.000,00}} {{3|(enam puluh juta rupiah).}}
 
 {{2|Dengan demikian, keuntungan PT S}} yang diperoleh {{2|karena penjualan mobil tersebut}} adalah {{5|Rp20.000.000,00}} {{3|(dua puluh juta rupiah).}} {{2|Apabila mobil tersebut dijual kepada salah seorang pemegang sahamnya dengan}} harga {{5|Rp55.000.000,00}} {{3|(lima puluh}} {{5|lima}} {{3|juta rupiah),}} nilai jual mobil {{2|tersebut tetap dihitung berdasarkan}} harga {{2|pasar}} sebesar {{5|Rp60.000.000,00}} {{3|(enam puluh juta rupiah).}}
 
-Selisih sebesar {{5|Rp20.000.000,00}} {{3|(dua puluh juta rupiah)}} merupakan {{2|keuntungan}} bagi {{6|PT}} {{2|S}} dan bagi pemegang saham yang membeli {{2|mobil tersebut selisih sebesar}} {{6|Rp5.000.000,00}} {{5|(lima}} {{3|juta rupiah)}} merupakan penghasilan.
+Selisih sebesar {{5|Rp20.000.000,00}} {{3|(dua puluh juta rupiah)}} merupakan {{2|keuntungan}} bagi {{2|PT S}} dan bagi pemegang saham yang membeli {{2|mobil tersebut selisih sebesar}} {{5|Rp5.000.000,00 (lima}} {{3|juta rupiah)}} merupakan penghasilan.
 
 {{2|Apabila suatu badan dilikuidasi, keuntungan dari penjualan harta, yaitu selisih antara harga jual berdasarkan harga pasar}} {{5|dan}} {{2|nilai sisa buku harta tersebut, merupakan objek pajak. Demikian juga selisih lebih antara harga pasar}} {{5|dan}} {{2|nilai sisa buku dalam hal terjadi penggabungan, peleburan, pemekaran, pemecahan, dan pengambilalihan usaha merupakan penghasilan.}}
 
@@ -5114,7 +5006,7 @@ Dalam {{5|praktik}} sering dijumpai {{2|pembagian atau pembayaran}} dividen seca
 
 Huruf h
 
-{{5|Royalti adalah suatu jumlah yang dibayarkan atau terutang dengan cara atau perhitungan apa}} {{6|pun,}} {{5|baik dilakukan secara berkala maupun tidak, sebagai}} {{2|imbalan}} {{5|atas:}}
+{{5|Royalti adalah suatu jumlah yang dibayarkan atau terutang dengan cara atau perhitungan apa pun, baik dilakukan secara berkala maupun tidak, sebagai}} {{2|imbalan}} {{5|atas:}}
 
 1. {{5|penggunaan atau hak menggunakan hak cipta di bidang kesusastraan, kesenian atau karya ilmiah, paten, desain atau model, rencana, formula atau proses rahasia, merek dagang, atau bentuk hak kekayaan intelektual/industrial atau hak serupa lainnya;}}
 
@@ -5130,7 +5022,7 @@ b) {{5|penggunaan atau hak menggunakan rekaman gambar atau rekaman suara atau ke
 
 c) {{5|penggunaan atau hak menggunakan sebagian atau seluruh spektrum radio komunikasi;}}
 
-5. {{5|penggunaan atau hak menggunakan film gambar hidup (motion picture films),}} {{6|film}} {{5|atau pita video untuk siaran televisi, atau pita suara untuk siaran radio; dan}}
+5. {{5|penggunaan atau hak menggunakan film gambar hidup (motion picture films), film atau pita video untuk siaran televisi, atau pita suara untuk siaran radio; dan}}
 
 6. {{5|pelepasan seluruhnya atau sebagian hak yang berkenaan dengan penggunaan atau pemberian hak kekayaan intelektual/industrial atau hak-hak lainnya sebagaimana}} {{2|tersebut}} di {{5|atas.}}
 
@@ -5148,7 +5040,7 @@ Huruf k
 
 Pembebasan {{2|utang}} oleh pihak yang {{2|berpiutang dianggap sebagai}} penghasilan bagi pihak yang semula {{2|berutang, sedangkan bagi pihak yang berpiutang dapat dibebankan sebagai biaya.}}
 
-{{3|Namun, dengan Peraturan Pemerintah dapat ditetapkan bahwa pembebasan utang debitur kecil misalnya Kredit Usaha Keluarga Prasejahtera (Kukesra), Kredit Usaha Tani (KUT),}} {{5|Kredit Usaha Rakyat (KUR),}} {{3|kredit untuk perumahan sangat sederhana, serta kredit kecil lainnya sampai dengan}} {{6|jumlah}} {{3|tertentu dikecualikan sebagai objek pajak.}}
+{{3|Namun, dengan Peraturan Pemerintah dapat ditetapkan bahwa pembebasan utang debitur kecil misalnya Kredit Usaha Keluarga Prasejahtera (Kukesra), Kredit Usaha Tani (KUT),}} {{5|Kredit Usaha Rakyat (KUR),}} {{3|kredit untuk perumahan sangat sederhana, serta kredit kecil lainnya sampai dengan jumlah tertentu dikecualikan sebagai objek pajak.}}
 
 {{2|Huruf}} {{3|l}}
 
@@ -5160,7 +5052,7 @@ Pembebasan {{2|utang}} oleh pihak yang {{2|berpiutang dianggap sebagai}} penghas
 
 {{2|Huruf n}}
 
-{{2|Dalam pengertian premi asuransi termasuk premi}} {{6|reasuransi.}}
+{{2|Dalam pengertian premi asuransi termasuk premi reasuransi.}}
 
 {{2|Huruf o}}
 
@@ -5168,13 +5060,13 @@ Pembebasan {{2|utang}} oleh pihak yang {{2|berpiutang dianggap sebagai}} penghas
 
 {{2|Huruf p}}
 
-{{2|Tambahan kekayaan neto pada hakekatnya merupakan akumulasi}} {{6|penghasilan}} {{2|baik yang telah dikenakan pajak dan yang bukan objek pajak serta yang belum dikenakan pajak. Apabila diketahui adanya tambahan kekayaan neto yang melebihi akumulasi penghasilan yang telah dikenakan pajak dan yang bukan objek pajak, maka tambahan kekayaan neto tersebut}} {{6|No. 6736}} {{2|merupakan penghasilan.}}
+{{2|Tambahan kekayaan neto pada hakekatnya merupakan akumulasi penghasilan baik yang telah dikenakan pajak dan yang bukan objek pajak serta yang belum dikenakan pajak. Apabila diketahui adanya tambahan kekayaan neto yang melebihi akumulasi penghasilan yang telah dikenakan pajak dan yang bukan objek pajak, maka tambahan kekayaan neto tersebut}} {{6|No. 6736}} {{2|merupakan penghasilan.}}
 
 {{5|Huruf q}}
 
-{{5|Kegiatan usaha berbasis syariah memiliki landasan}} {{6|filosofi}} {{5|yang berbeda dengan kegiatan usaha yang bersifat konvensional.}}
+{{5|Kegiatan usaha berbasis syariah memiliki landasan filosofi yang berbeda dengan kegiatan usaha yang bersifat konvensional.}}
 
-{{5|Namun, penghasilan yang diterima atau diperoleh dari kegiatan usaha berbasis syariah tersebut tetap merupakan objek pajak menurut Undang-Undang}} {{6|ini.}}
+{{5|Namun, penghasilan yang diterima atau diperoleh dari kegiatan usaha berbasis syariah tersebut tetap merupakan objek pajak menurut Undang-Undang ini.}}
 
 {{5|Huruf r}}
 
@@ -5222,19 +5114,19 @@ Ayat (3)
 
 Huruf a
 
-{{5|Bantuan}} atau {{2|sumbangan bagi pihak}} yang {{2|menerima bukan merupakan objek pajak sepanjang}} diterima tidak {{2|dalam rangka hubungan kerja, hubungan}} usaha, {{2|hubungan kepemilikan,}} atau {{2|hubungan penguasaan}} {{5|di}} {{2|antara}} pihak-pihak yang bersangkutan. {{3|Zakat,}} {{6|infak, dan sedekah}} {{3|yang diterima oleh badan}} {{6|amil}} {{3|zakat atau lembaga}} {{6|amil}} {{3|zakat yang dibentuk atau disahkan oleh pemerintah dan para penerima zakat yang berhak}} {{5|serta sumbangan keagamaan yang sifatnya wajib bagi pemeluk agama lainnya yang diakui di Indonesia yang diterima oleh lembaga keagamaan yang dibentuk atau disahkan oleh pemerintah dan yang diterima oleh penerima sumbangan yang berhak}} {{6|diperlakukan}} {{3|sama seperti bantuan atau sumbangan.}}
+{{2|Bantuan}} atau {{2|sumbangan bagi pihak}} yang {{2|menerima bukan merupakan objek pajak sepanjang}} diterima tidak {{2|dalam rangka hubungan kerja, hubungan}} usaha, {{2|hubungan kepemilikan,}} atau {{2|hubungan penguasaan}} {{5|di}} {{2|antara}} pihak-pihak yang bersangkutan. {{3|Zakat,}} {{6|infak, dan sedekah}} {{3|yang diterima oleh badan amil zakat atau lembaga amil zakat yang dibentuk atau disahkan oleh pemerintah dan para penerima zakat yang berhak}} {{5|serta sumbangan keagamaan yang sifatnya wajib bagi pemeluk agama lainnya yang diakui di Indonesia yang diterima oleh lembaga keagamaan yang dibentuk atau disahkan oleh pemerintah dan yang diterima oleh penerima sumbangan yang berhak}} {{3|diperlakukan sama seperti bantuan atau sumbangan.}}
 
-{{3|Yang dimaksud dengan}} {{5|"zakat" adalah}} {{3|zakat sebagaimana}} {{5|dimaksud}} {{3|dalam Undang-Undang}} {{5|yang mengatur}} {{6|mengenai zakat.}}
+{{3|Yang dimaksud dengan}} {{5|"zakat" adalah}} {{3|zakat sebagaimana}} {{5|dimaksud}} {{3|dalam Undang-Undang}} {{5|yang mengatur mengenai}} {{3|zakat.}}
 
 {{2|Hubungan usaha antara pihak yang memberi dan yang menerima dapat terjadi, misalnya PT A}} sebagai {{2|produsen suatu jenis barang}} yang {{2|bahan baku utamanya diproduksi oleh PT B. Apabila PT B memberikan sumbangan bahan baku kepada PT A, sumbangan bahan baku yang diterima oleh PT}} {{3|A}} {{2|merupakan objek pajak.}}
 
-{{6|No. 6736}} Harta hibahan {{2|bagi pihak yang menerima bukan merupakan objek pajak apabila diterima oleh keluarga sedarah dalam garis keturunan lurus satu derajat, dan oleh badan keagamaan, badan pendidikan,}} {{6|atau}} {{2|badan sosial termasuk yayasan atau}} {{5|orang pribadi yang menjalankan usaha mikro dan}} {{2|kecil termasuk koperasi, sepanjang diterima}} tidak {{2|dalam rangka hubungan kerja, hubungan usaha, hubungan kepemilikan, atau hubungan penguasaan antara pihak-pihak yang bersangkutan.}}
+{{6|No. 6736}} Harta hibahan {{2|bagi pihak yang menerima bukan merupakan objek pajak apabila diterima oleh keluarga sedarah dalam garis keturunan lurus satu derajat, dan oleh badan keagamaan, badan pendidikan, atau badan sosial termasuk yayasan atau}} {{5|orang pribadi yang menjalankan usaha mikro dan}} {{2|kecil termasuk koperasi, sepanjang diterima}} tidak {{2|dalam rangka hubungan kerja, hubungan usaha, hubungan kepemilikan, atau hubungan penguasaan antara pihak-pihak yang bersangkutan.}}
 
 Huruf b
 
 {{2|Cukup jelas.}}
 
-{{5|Huruf c}}
+{{2|Huruf c}}
 
 {{2|Pada prinsipnya harta, termasuk setoran tunai, yang diterima oleh badan merupakan tambahan kemampuan ekonomis bagi badan tersebut.}}
 
@@ -5246,9 +5138,9 @@ Huruf b
 
 {{6|No. 6736}}
 
-{{5|Huruf e}}
+Huruf e
 
-{{2|Penggantian atau santunan}} yang {{2|diterima oleh orang pribadi dari perusahaan asuransi sehubungan dengan polis asuransi kesehatan, asuransi kecelakaan, asuransi jiwa, asuransi dwiguna, dan asuransi}} {{5|beasiswa,}} {{2|bukan merupakan objek pajak. Hal ini selaras dengan ketentuan dalam Pasal 9 ayat}} {{6|(1)}} {{2|huruf d, yaitu bahwa premi asuransi}} yang {{2|dibayar oleh Wajib Pajak orang pribadi}} untuk {{2|kepentingan dirinya}} tidak {{2|boleh dikurangkan dalam penghitungan}} Penghasilan {{2|Kena Pajak.}}
+{{2|Penggantian atau santunan}} yang {{2|diterima oleh orang pribadi dari perusahaan asuransi sehubungan dengan polis asuransi kesehatan, asuransi kecelakaan, asuransi jiwa, asuransi dwiguna, dan asuransi}} {{5|beasiswa,}} {{2|bukan merupakan objek pajak. Hal ini selaras dengan ketentuan dalam Pasal 9 ayat (1) huruf d, yaitu bahwa premi asuransi}} yang {{2|dibayar oleh Wajib Pajak orang pribadi}} untuk {{2|kepentingan dirinya}} tidak {{2|boleh dikurangkan dalam penghitungan}} Penghasilan {{2|Kena Pajak.}}
 
 Huruf f
 
@@ -5260,7 +5152,7 @@ Huruf g
 
 {{3|Huruf h}}
 
-{{3|Sebagaimana tersebut dalam huruf}} {{6|g,}} {{3|pengecualian sebagai objek pajak berdasarkan ketentuan ini hanya berlaku bagi dana pensiun yang pendiriannya telah mendapat pengesahan dari}} {{6|Otoritas Jasa}} {{3|Keuangan. Yang dikecualikan dari objek pajak dalam hal ini adalah}} {{2|penghasilan dari modal yang ditanamkan di bidang-bidang}} {{6|No. 6736}} {{2|tertentu. Penanaman modal oleh dana pensiun dimaksudkan untuk pengembangan dan}} {{3|merupakan}} {{2|dana untuk pembayaran kembali kepada peserta pensiun di kemudian hari, sehingga penanaman modal tersebut perlu diarahkan pada bidang-bidang yang tidak bersifat spekulatif atau yang berisiko tinggi.}}
+{{3|Sebagaimana tersebut dalam huruf g, pengecualian sebagai objek pajak berdasarkan ketentuan ini hanya berlaku bagi dana pensiun yang pendiriannya telah mendapat pengesahan dari}} {{6|Otoritas Jasa}} {{3|Keuangan. Yang dikecualikan dari objek pajak dalam hal ini adalah}} {{2|penghasilan dari modal yang ditanamkan di bidang-bidang}} {{6|No. 6736}} {{2|tertentu. Penanaman modal oleh dana pensiun dimaksudkan untuk pengembangan dan}} {{3|merupakan}} {{2|dana untuk pembayaran kembali kepada peserta pensiun di kemudian hari, sehingga penanaman modal tersebut perlu diarahkan pada bidang-bidang yang tidak bersifat spekulatif atau yang berisiko tinggi.}}
 
 {{2|Huruf}} {{3|i}}
 
@@ -5270,7 +5162,7 @@ Huruf g
 
 {{5|Cukup jelas.}}
 
-{{5|Huruf k}}
+{{2|Huruf}} {{3|k}}
 
 {{5|Yang dimaksud dengan "perusahaan}} {{2|modal}} {{5|ventura"}} {{2|adalah suatu perusahaan yang kegiatan usahanya membiayai badan usaha (sebagai pasangan usaha)}} dalam {{2|bentuk penyertaan modal untuk suatu jangka waktu tertentu. Berdasarkan ketentuan ini, bagian laba yang diterima atau diperoleh}} dari {{2|perusahaan pasangan usaha}} tidak {{2|termasuk}} sebagai {{2|objek pajak, dengan syarat perusahaan pasangan usaha tersebut merupakan perusahaan}} {{5|mikro,}} {{2|kecil, menengah, atau}} yang {{2|menjalankan usaha atau melakukan kegiatan dalam sektor-sektor tertentu yang ditetapkan oleh Menteri Keuangan, dan saham perusahaan}} tersebut tidak {{2|diperdagangkan di bursa efek di Indonesia.}}
 
@@ -5278,7 +5170,7 @@ Huruf g
 
 {{2|Agar kegiatan perusahaan modal ventura dapat diarahkan kepada sektor-sektor kegiatan ekonomi}} yang {{2|memperoleh prioritas untuk dikembangkan, misalnya untuk meningkatkan ekspor nonmigas, usaha}} atau {{2|kegiatan}} dari {{2|perusahaan pasangan usaha tersebut diatur}} oleh Menteri Keuangan.
 
-{{2|Mengingat perusahaan modal ventura merupakan alternatif pembiayaan}} dalam {{2|bentuk penyertaan modal, penyertaan}} modal {{6|yang}} {{2|akan dilakukan oleh perusahaan modal ventura diarahkan pada perusahaan-perusahaan}} yang {{2|belum mempunyai akses ke bursa efek.}}
+{{2|Mengingat perusahaan modal ventura merupakan alternatif pembiayaan}} dalam {{2|bentuk penyertaan modal, penyertaan}} modal yang {{2|akan dilakukan oleh perusahaan modal ventura diarahkan pada perusahaan-perusahaan}} yang {{2|belum mempunyai akses ke bursa efek.}}
 
 {{5|Huruf l}}
 
@@ -5310,21 +5202,19 @@ Huruf g
 
 :::lama Lihat bunyi sebelum diubah oleh UU 7/2021 (HPP)
 
-Ayat (1)
+**Ayat (1)**
 
-Undang-Undang ini menganut prinsip pemajakan atas penghasilan dalam pengertian yang luas, yaitu bahwa pajak dikenakan atas setiap tambahan kemampuan ekonomis yang diterima atau diperoleh Wajib pajak dari manapun asalnya yang dapat dipergunakan untuk konsumsi atau menambah kekayaan Wajib pajak tersebut.
+Undang-Undang ini menganut prinsip pemajakan atas penghasilan dalam pengertian yang luas, yaitu bahwa pajak dikenakan atas setiap tambahan kemampuan ekonomis yang diterima atau diperoleh Wajib Pajak dari manapun asalnya yang dapat dipergunakan untuk konsumsi atau menambah kekayaan Wajib Pajak tersebut.
 
-Pengertian penghasilan dalam Undang-Undang ini tidak memperhatikan adanya penghasilan dari sumber tertentu, tetapi pada adanya tambahan kemampuan ekonomis. Tambahan kemampuan ekonomis yang diterima atau diperoleh Wajib Pajak -.rrpakan ukuran terbaik mengenai kemampuan Wajib pajak tersebut untuk ikut bersama-sama memikul biaya yang diperlukan pemerintah untuk kegiatan rutin dan pembangunan.
+Pengertian penghasilan dalam Undang-Undang ini tidak memperhatikan adanya penghasilan dari sumber tertentu, tetapi pada adanya tambahan kemampuan ekonomis. Tambahan kemampuan ekonomis yang diterima atau diperoleh Wajib Pajak merupakan ukuran terbaik mengenai kemampuan Wajib Pajak tersebut untuk ikut bersama-sama memikul biaya yang diperlukan pemerintah untuk kegiatan rutin dan pembangunan.
 
-Dilihat dari mengalirnya tambahan kemampuan ekonomis kepada Wajib Pajak, penghasilan dapat dikelompokkan menj adi :
+Dilihat dari mengalirnya tambahan kemampuan ekonomis kepada Wajib Pajak, penghasilan dapat dikelompokkan menjadi:
 
 i. penghasilan dari pekerjaan dalam hubungan kerja dan pekerjaan bebas seperti gaji, honorarium, penghasilan dari praktik dokter, notaris, aktuaris, akuntan, pengacara, dan sebagainya;
 
 ii. penghasilan dari usaha dan kegiatan;
 
-iii. penghasilan dari modal, yang berupa harta gerak ataupun harta tak gerak, seperti bunga, dividen, royalti, sewa, dan keuntungan penjualan harta atau hak yang tidak dipergunakan untuk usaha;
-
-dan
+iii. penghasilan dari modal, yang berupa harta gerak ataupun harta tak gerak, seperti bunga, dividen, royalti, sewa, dan keuntungan penjualan harta atau hak yang tidak dipergunakan untuk usaha; dan
 
 iv. penghasilan lain-lain, seperti pembebasan utang dan hadiah.
 
@@ -5334,59 +5224,51 @@ Karena Undang-Undang ini menganut pengertian penghasilan yang luas maka semua je
 
 Contoh-contoh penghasilan yang disebut dalam ketentuan ini dimaksudkan untuk memperjelas pengertian tentang penghasilan yang luas yang tidak terbatas pada contoh-contoh dimaksud.
 
-Huruf a .
-
-Huruf a
+**Huruf a**
 
 Semua pembayaran atau imbalan sehubungan dengan pekerjaan, seperti upah, gaji, premi asuransi jiwa, dan asuransi kesehatan yang dibayar oleh pemberi kerja, atau imbalan dalam bentuk lainnya adalah Objek Pajak.
 
 Pengertian imbalan dalam bentuk lainnya termasuk imbalan dalam bentuk natura yang pada hakikatnya merupakan penghasilan.
 
-Huruf b
+**Huruf b**
 
 Dalam pengertian hadiah termasuk hadiah dari undian, pekerjaan, dan kegiatan seperti hadiah undian tabungan, hadiah dari pertandingan olahraga dan lain sebagainya.
 
 Yang dimaksud dengan penghargaan adalah imbalan yang diberikan sehubungan dengan kegiatan tertentu, misalnya imbalan yang diterima sehubungan dengan penemuan benda-benda purbakala.
 
-Huruf c
+**Huruf c**
 
 Cukup jelas.
 
-Huruf d
+**Huruf d**
 
 Apabila Wajib Pajak menjual harta dengan harga yang lebih tinggi dari nilai sisa buku atau lebih tinggi dari harga atau nilai perolehan, selisih harga tersebut merupakan keuntungan. Dalam hal penjualan harta tersebut terjadi antara badan usaha dan pemegang sahamnya, harga jual yang dipakai sebagai dasar untuk penghitungan keuntungan dari penjualan tersebut adalah harga pasar.
 
-Misalnya Misalnya, H S memiliki sebuah mobil yang digunakan dalam kegiatan usahanya dengan nilai sisa buku sebesar Rp40.000.000,00 (empat puluh juta rupiah). Mobil tersebut dijual dengan harga Rp60.000.000,00 (enam puluh juta rupiah).
-
-Dengan demikian, keuntungan PT S yang diperoleh karena penjualan mobil tersebut adalah Rp20.000.000,00 (dua puluh juta rupiah). Apabila mobil tersebut dijual kepada salah seorang pemegang sahamnya dengan harga Rp55.000.000,00 (lima puluh lima juta rupiah), nilai jual mobil tersebut tetap dihitung berdasarkan harga pasar sebesar Rp60.000.000,00 (enam puluh juta rupiah).
-
-Selisih sebesar Rp20.000.000,00 (dua puluh juta rupiah) merupakan keuntungan bagi Pf S dan bagi pemegang saham yang membeli mobil tersebut selisih sebesar RpS.000.00O,0O (lima juta rupiah) merupakan penghasilan.
+Misalnya, PT S memiliki sebuah mobil yang digunakan dalam kegiatan usahanya dengan nilai sisa buku sebesar Rp40.000.000,00 (empat puluh juta rupiah). Mobil tersebut dijual dengan harga Rp60.000.000,00 (enam puluh juta rupiah). Dengan demikian, keuntungan PT S yang diperoleh karena penjualan mobil tersebut adalah Rp20.000.000,00 (dua puluh juta rupiah). Apabila mobil tersebut dijual kepada salah seorang pemegang sahamnya dengan harga Rp55.000.000,00 (lima puluh lima juta rupiah), nilai jual mobil tersebut tetap dihitung berdasarkan harga pasar sebesar Rp60.000.000,00 (enam puluh juta rupiah). Selisih sebesar Rp20.000.000,00 (dua puluh juta rupiah) merupakan keuntungan bagi PT S dan bagi pemegang saham yang membeli mobil tersebut selisih sebesar Rp5.000.000,00 (lima juta rupiah) merupakan penghasilan.
 
 Apabila suatu badan dilikuidasi, keuntungan dari penjualan harta, yaitu selisih antara harga jual berdasarkan harga pasar dan nilai sisa buku harta tersebut, merupakan objek pajak. Demikian juga selisih lebih antara harga pasar dan nilai sisa buku dalam hal terjadi penggabungan, peleburan, pemekaran, pemecahan, dan pengambilalihan usaha merupakan penghasilan.
 
 Dalam hal terjadi pengalihan harta sebagai pengganti saham atau penyertaan modal, keuntungan berupa selisih antara harga pasar dari harta yang diserahkan dan nilai bukunya merupakan penghasilan.
 
-Keuntungan Keuntungan berupa selisih antara harga pasar dan nilai perolehan atau nilai sisa buku atas pengalihan harta berupa hibah, bantuan atau sumbangan merupakan penghasilan bagi pihak yang mengalihkan kecuali harta tersebut dihibahkan kepada keluarga sedarah dalam garis keturunan lurus satu derajat. Demikian juga, keuntungan berupa selisih antara harga pasar dan nilai perolehan atau nilai sisa buku atas pengalihan harta berupa bantuan atau sumbangan dan hibah kepada badan keagamaan, badan pendidikan, badan sosial termasuk yayasan, koperasi, atau orang pribadi yang menjalankan usaha mikro dan kecil, yang ketentuannya diatur lebih lanjut dengan Peraturan Menteri Keuangan bukan merupakan penghasilan, sepanjang tidak ada hubungannya dengan usaha, pekerjaan, kepemilikan, atau penguasaan di antara pihak-pihak yang bersangkutan.
+Keuntungan berupa selisih antara harga pasar dan nilai perolehan atau nilai sisa buku atas pengalihan harta berupa hibah, bantuan atau sumbangan merupakan penghasilan bagi pihak yang mengalihkan kecuali harta tersebut dihibahkan kepada keluarga sedarah dalam garis keturunan lurus satu derajat. Demikian juga, keuntungan berupa selisih antara harga pasar dan nilai perolehan atau nilai sisa buku atas pengalihan harta berupa bantuan atau sumbangan dan hibah kepada badan keagamaan, badan pendidikan, badan sosial termasuk yayasan, koperasi, atau orang pribadi yang menjalankan usaha mikro dan kecil, yang ketentuannya diatur lebih lanjut dengan Peraturan Menteri Keuangan bukan merupakan penghasilan, sepanjang tidak ada hubungannya dengan usaha, pekerjaan, kepemilikan, atau penguasaan di antara pihak-pihak yang bersangkutan.
 
 Dalam hal Wajib Pajak pemilik hak penambangan mengalihkan sebagian atau seluruh hak tersebut kepada Wajib Pajak lain, keuntungan yang diperoleh merupakan objek pajak.
 
-Huruf e
+**Huruf e**
 
 Pengembalian pajak yang telah dibebankan sebagai biaya pada saat menghitung Penghasilan Kena Pajak merupakan objek pajak.
 
 Sebagai contoh, Pajak Bumi dan Bangunan yang sudah dibayar dan dibebankan sebagai biaya, yang karena sesuatu sebab dikembalikan, maka jumlah sebesar pengembalian tersebut merupakan penghasilan.
 
-Huruf f
+**Huruf f**
 
 Dalam pengertian bunga termasuk pula premium, diskonto dan imbalan sehubungan dengan jaminan pengembalian utang.
 
-Premium Premium terjadi apabila misalnya surat obligasi dijual di atas nilai nominalnya sedangkan diskonto terjadi apabila surat obligasi dibeli di bawah nilai nominalnya. Premium tersebut merupakan penghasilan bagi yang menerbitkan obligasi dan diskonto merupakan penghasilan bagi yang membeli obligasi.
+Premium terjadi apabila misalnya surat obligasi dijual di atas nilai nominalnya sedangkan diskonto terjadi apabila surat obligasi dibeli di bawah nilai nominalnya. Premium tersebut merupakan penghasilan bagi yang menerbitkan obligasi dan diskonto merupakan penghasilan bagi yang membeli obligasi.
 
-Huruf g
+**Huruf g**
 
-Dividen merupakan bagian laba yang diperoleh pemegang saham atau pemegang polis asuransi.
-
-Termasuk dalam pengertian dividen adalah:
+Dividen merupakan bagian laba yang diperoleh pemegang saham atau pemegang polis asuransi. Termasuk dalam pengertian dividen adalah:
 
 1) pembagian laba baik secara langsung ataupun tidak langsung, dengan nama dan dalam bentuk apapun;
 
@@ -5398,11 +5280,11 @@ Termasuk dalam pengertian dividen adalah:
 
 5) pencatatan tambahan modal yang dilakukan tanpa penyetoran;
 
-6) jumlah yang melebihi jumlah setoran sahamnya yang diterima atau diperoleh pemegang saham karena pembelian kembali saham-saham oleh perseroan Yang bersangkutan;
+6) jumlah yang melebihi jumlah setoran sahamnya yang diterima atau diperoleh pemegang saham karena pembelian kembali saham-saham oleh perseroan yang bersangkutan;
 
-7) pembayaran kembali seluruhnya atau sebagian dari modal yang disetorkan, jika dalam tahun-tahun yang lampau diperoleh keuntungan, kecuali jika pembayaran kembali itu adalah akibat dari pengecilan modal dasar (statuter) yang dilakukan secara sah;
+7) pembayaran kembali seluruhnya atau sebagian dari modal yang disetorkan, jika dalam tahun-tahun yang lampau diperoleh keuntungan, kecuali jika pembayaran kembali itu adalah akibat dari pengecilan modal dasar (*statuter*) yang dilakukan secara sah;
 
-S) pembayaran sehubungan dengan tanda-tanda laba, termasuk yang diterima sebagai penebusan tanda-tanda laba tersebut;
+8) pembayaran sehubungan dengan tanda-tanda laba, termasuk yang diterima sebagai penebusan tanda-tanda laba tersebut;
 
 9) bagian laba sehubungan dengan pemilikan obligasi;
 
@@ -5412,19 +5294,17 @@ S) pembayaran sehubungan dengan tanda-tanda laba, termasuk yang diterima sebagai
 
 Dalam praktik sering dijumpai pembagian atau pembayaran dividen secara terselubung, misalnya dalam hal pemegang saham yang telah menyetor penuh modalnya dan memberikan pinjaman kepada perseroan dengan imbalan bunga yang melebihi kewajaran. Apabila terjadi hal yang demikian maka selisih lebih antara bunga yang dibayarkan dan tingkat bunga yang berlaku di pasar, diperlakukan sebagai dividen. Bagian bunga yang diperlakukan sebagai dividen tersebut tidak boleh dibebankan sebagai biaya oleh perseroan yang bersangkutan.
 
-Huruf h
+**Huruf h**
 
-Royalti adalah suatu jumlah yang dibayarkan atau terutang dengan cara atau perhitungan apa PUfl, baik dilakukan secara berkala maupun tidak, sebagai imbalan atas:
+Royalti adalah suatu jumlah yang dibayarkan atau terutang dengan cara atau perhitungan apa pun, baik dilakukan secara berkala maupun tidak, sebagai imbalan atas:
 
-1. penggunaan atau hak menggunakan hak cipta di bidang kesusastraan, kesenian atau karya ilmiah, paten, desain atau model, rencana, formula atau proses rahasia, merek dagang, atau bentuk hak kekaYaan intelektual/industrial atau hak serupa lainnya;
+1. penggunaan atau hak menggunakan hak cipta di bidang kesusastraan, kesenian atau karya ilmiah, paten, desain atau model, rencana, formula atau proses rahasia, merek dagang, atau bentuk hak kekayaan intelektual/industrial atau hak serupa lainnya;
 
 2. penggunaan atau hak menggunakan peralatan/perlengkapan industrial, komersial, atau ilmiah;
 
 3. pemberian pengetahuan atau informasi di bidang ilmiah, teknikal, industrial, atau komersial;
 
-4. pemberian .
-
-4 pemberian bantuan tambahan atau pelengkap sehubungan dengan penggunaan atau hak menggunakan hak-hak tersebut pada angka 1, penggunaan atau hak menggunakan peralatan/perlengkapan tersebut pada angka 2, atau pemberian pengetahuan atau informasi tersebut pada angka 3, berupa:
+4. pemberian bantuan tambahan atau pelengkap sehubungan dengan penggunaan atau hak menggunakan hak-hak tersebut pada angka 1, penggunaan atau hak menggunakan peralatan/perlengkapan tersebut pada angka 2, atau pemberian pengetahuan atau informasi tersebut pada angka 3, berupa:
 
 a) penerimaan atau hak menerima rekaman gambar atau rekaman suara atau keduanya, yang disalurkan kepada masyarakat melalui satelit, kabel, serat optik, atau teknologi yang serupa;
 
@@ -5432,13 +5312,13 @@ b) penggunaan atau hak menggunakan rekaman gambar atau rekaman suara atau keduan
 
 c) penggunaan atau hak menggunakan sebagian atau seluruh spektrum radio komunikasi;
 
-5 penggunaan atau hak menggunakan film gambar hidup (motion picture films), hlm atau pita video untuk siaran televisi, atau pita suara untuk siaran radio; dan 6 pelepasan seluruhnya atau sebagian hak yang berkenaan dengan penggunaan atau pemberian hak kekayaan intelektual/industrial atau hak-hak lainnya sebagaimana tersebut di atas.
+5. penggunaan atau hak menggunakan film gambar hidup (*motion picture films*), film atau pita video untuk siaran televisi, atau pita suara untuk siaran radio; dan
 
-Huruf i
+6. pelepasan seluruhnya atau sebagian hak yang berkenaan dengan penggunaan atau pemberian hak kekayaan intelektual/industrial atau hak-hak lainnya sebagaimana tersebut di atas.
+
+**Huruf i**
 
 Dalam pengertian sewa termasuk imbalan yang diterima atau diperoleh dengan nama dan dalam bentuk apapun sehubungan dengan penggunaan harta gerak atau harta tak gerak, misalnya sewa mobil, sewa kantor, sewa rumah, dan sewa gudang.
-
-Huruf j
 
 Huruf j
 
@@ -5446,9 +5326,7 @@ Penerimaan berupa pembayaran berkala, misalnya "alimentasi" atau tunjangan seumu
 
 Huruf k
 
-Pembebasan utang oleh pihak yang berpiutang dianggap sebagai penghasilan bagi pihak yang semula berutang, sedangkan bagi pihak yang berpiutang dapat dibebankan sebagai biaya.
-
-Namun, dengan Peraturan Pemerintah dapat ditetapkan bahwa pembebasan utang debitur kecil misalnya Kredit Usaha Keluarga Prasejahtera (Kukesra), Kredit Usaha Tani (KUT), Kredit Usaha Rakyat (KUR), kredit untuk perumahan sangat sederhana, serta kredit kecil lainnya sampai dengan jumtah tertentu dikecualikan sebagai objek pajak.
+Pembebasan utang oleh pihak yang berpiutang dianggap sebagai penghasilan bagi pihak yang semula berutang, sedangkan bagi pihak yang berpiutang dapat dibebankan sebagai biaya. Namun, dengan Peraturan Pemerintah dapat ditetapkan bahwa pembebasan utang debitur kecil misalnya Kredit Usaha Keluarga Prasejahtera (Kukesra), Kredit Usaha Tani (KUT), Kredit Usaha Rakyat (KUR), kredit untuk perumahan sangat sederhana, serta kredit kecil lainnya sampai dengan jumlah tertentu dikecualikan sebagai objek pajak.
 
 Huruf l
 
@@ -5460,7 +5338,7 @@ Selisih lebih karena penilaian kembali aktiva sebagaimana dimaksud dalam Pasal 1
 
 Huruf n
 
-Dalam pengertian premi asuransi termasuk premi reasuransl.
+Dalam pengertian premi asuransi termasuk premi reasuransi.
 
 Huruf o
 
@@ -5468,13 +5346,11 @@ Cukup jelas.
 
 Huruf p
 
-Huruf p
-
-Tambahan kekayaan neto pada hakekatnya merupakan akumulasi penghasiian baik yang telah dikenakan pajak dan yang bukan Objek Pajak serta yang belum dikenakan pajak. Apabila diketahui adanya tambahan kekayaan neto yang melebihi akumulasi penghasilan yang telah dikenakan pajak dan yang bukan Objek Pajak, maka tambahan kekayaan neto tersebut merupakan penghasilan.
+Tambahan kekayaan neto pada hakekatnya merupakan akumulasi penghasilan baik yang telah dikenakan pajak dan yang bukan Objek Pajak serta yang belum dikenakan pajak. Apabila diketahui adanya tambahan kekayaan neto yang melebihi akumulasi penghasilan yang telah dikenakan pajak dan yang bukan Objek Pajak, maka tambahan kekayaan neto tersebut merupakan penghasilan.
 
 Huruf q
 
-Kegiatan usaha berbasis syariah memiliki landasan lilosofi yang berbeda dengan kegiatan usaha yang bersifat konvensional. Namun, penghasilan yang diterima atau diperoleh dari kegiatan usaha berbasis syariah tersebut tetap merupakan objek pajak menurut Undang-Undang 1nl.
+Kegiatan usaha berbasis syariah memiliki landasan filosofi yang berbeda dengan kegiatan usaha yang bersifat konvensional. Namun, penghasilan yang diterima atau diperoleh dari kegiatan usaha berbasis syariah tersebut tetap merupakan objek pajak menurut Undang-Undang ini.
 
 Huruf r
 
@@ -5504,17 +5380,13 @@ Ayat (2)
 
 Sesuai dengan ketentuan pada ayat (1), penghasilan-penghasilan sebagaimana dimaksud pada ayat ini merupakan objek pajak. Berdasarkan pertimbangan-pertimbangan antara lain:
 
-perlu adanya dorongan dalam rangka perkembangan investasi dan tabungan masyarakat;
+- perlu adanya dorongan dalam rangka perkembangan investasi dan tabungan masyarakat; - kesederhanaan dalam pemungutan pajak; - berkurangnya beban administrasi baik bagi Wajib Pajak maupun Direktorat Jenderal Pajak; - pemerataan dalam pengenaan pajaknya; dan - memerhatikan perkembangan ekonomi dan moneter,
 
-kesederhanaan dalam pemungutan pajak;
-
-berkurangnya beban administrasi baik bagi Wajib Pajak maupun Direktorat Jenderal Pajak;
-
-pemerataan dalam pengenaan pajaknya; dan memerhatikan perkembangan ekonomi dan moneter, atas penghasilan-penghasilan tersebut perlu diberikan perlakuan tersendiri dalam pengenaan pajaknya.
+atas penghasilan-penghasilan tersebut perlu diberikan perlakuan tersendiri dalam pengenaan pajaknya.
 
 Perlakuan tersendiri dalam pengenaan pajak atas jenis penghasilan tersebut termasuk sifat, besarnya, dan tata cara pelaksanaan pembayaran, pemotongan, atau pemungutan diatur dalam Peraturan Pemerintah.
 
-Obligasi sebagaimana dimaksud pada ayat ini termasuk surat utang berjangka waktu lebih dari 12 (dua belas) bulan, seperti Medium Term Note, Floating Rate Note yang berjangka waktu lebih dari 12 (dua belas) bulan.
+Obligasi sebagaimana dimaksud pada ayat ini termasuk surat utang berjangka waktu lebih dari 12 (dua belas) bulan, seperti *Medium Term Note*, *Floating Rate Note* yang berjangka waktu lebih dari 12 (dua belas) bulan.
 
 Surat Utang Negara yang dimaksud pada ayat ini meliputi Obligasi Negara dan Surat Perbendaharaan Negara.
 
@@ -5522,35 +5394,31 @@ Ayat (3)
 
 Huruf a
 
-Bantuan Bantuan atau sumbangan bagi pihak yang menerima bukan merupakan objek pajak sepanjang diterima tidak dalam rangka hubungan kerja, hubungan usaha, hubungan kepemilikan, atau hubungan penguasaan di antara pihak-pihak yang bersangkutan. Zakat yang diterima oleh badan arnrl zakat atau lembaga amrl zakat yang dibentuk atau disahkan oleh pemerintah dan para penerima zakat yang berhak serta sumbangan keagamaan yang sifatnya wajib bagi pemeluk agama lainnya yang diakui di Indonesia yang diterima oleh lembaga keagamaan yang dibentuk atau disahkan oleh pemerintah dan yang diterima oleh penerima sumbangan yang berhak diperiakukan sama seperti bantuan atau sumbangan. Yang dimaksud dengan "zakat" adalah zakat sebagaimana dimaksud dalam Undang-Undang yang mengatur mengenan zakaL Hubungan usaha antara pihak yang memberi dan yang menerima dapat terjadi, misalnya PT A sebagai produsen suatu jenis barang yang bahan baku utamanya diproduksi oleh PT B. Apabila PT B memberikan sumbangan bahan baku kepada PT A, sumbangan bahan baku yang diterima oleh PT A merupakan objek pajak.
+Bantuan atau sumbangan bagi pihak yang menerima bukan merupakan objek pajak sepanjang diterima tidak dalam rangka hubungan kerja, hubungan usaha, hubungan kepemilikan, atau hubungan penguasaan di antara pihak-pihak yang bersangkutan. Zakat yang diterima oleh badan amil zakat atau lembaga amil zakat yang dibentuk atau disahkan oleh pemerintah dan para penerima zakat yang berhak serta sumbangan keagamaan yang sifatnya wajib bagi pemeluk agama lainnya yang diakui di Indonesia yang diterima oleh lembaga keagamaan yang dibentuk atau disahkan oleh pemerintah dan yang diterima oleh penerima sumbangan yang berhak diperlakukan sama seperti bantuan atau sumbangan. Yang dimaksud dengan "zakat" adalah zakat sebagaimana dimaksud dalam Undang-Undang yang mengatur mengenai zakat.
 
-Harta hibahan bagi pihak yang menerima bukan merupakan objek pajak apabila diterima oleh keluarga sedarah dalam garis keturunan lurus satu derajat, dan oleh badan keagamaan, badan pendidikan, atant badan sosial termasuk yayasan atau orang pribadi yang menjalankan usaha mikro dan kecil termasuk koperasi yang ditetapkan oleh Menteri Keuangan, sepanjang diterima tidak dalam rangka hubungan kerja, hubungan usaha, hubungan kepemilikan, atau hubungan penguasaan antara pihak-pihak yang bersangkutan.
+Hubungan usaha antara pihak yang memberi dan yang menerima dapat terjadi, misalnya PT A sebagai produsen suatu jenis barang yang bahan baku utamanya diproduksi oleh PT B. Apabila PT B memberikan sumbangan bahan baku kepada PT A, sumbangan bahan baku yang diterima oleh PT A merupakan objek pajak.
+
+Harta hibahan bagi pihak yang menerima bukan merupakan objek pajak apabila diterima oleh keluarga sedarah dalam garis keturunan lurus satu derajat, dan oleh badan keagamaan, badan pendidikan, atau badan sosial termasuk yayasan atau orang pribadi yang menjalankan usaha mikro dan kecil termasuk koperasi yang ditetapkan oleh Menteri Keuangan, sepanjang diterima tidak dalam rangka hubungan kerja, hubungan usaha, hubungan kepemilikan, atau hubungan penguasaan antara pihak-pihak yang bersangkutan.
 
 Huruf b
 
 Cukup jelas.
 
-Huruf c .
-
 Huruf c
 
-Pada prinsipnya harta, termasuk setoran tunai, yang diterima oleh badan merupakan tambahan kemampuan ekonomis bagi badan tersebut.
-
-Namun karena harta tersebut diterima sebagai pengganti saham atau penyertaan modal, maka berdasarkan ketentuan ini, harta yang diterima tersebut bukan merupakan objek pajak.
+Pada prinsipnya harta, termasuk setoran tunai, yang diterima oleh badan merupakan tambahan kemampuan ekonomis bagi badan tersebut. Namun karena harta tersebut diterima sebagai pengganti saham atau penyertaan modal, maka berdasarkan ketentuan ini, harta yang diterima tersebut bukan merupakan objek pajak.
 
 Huruf d
 
 Penggantian atau imbalan dalam bentuk natura atau kenikmatan berkenaan dengan pekerjaan atau jasa merupakan tambahan kemampuan ekonomis yang diterima bukan dalam bentuk uang. Penggantian atau imbalan dalam bentuk natura seperti beras, gula, dan sebagainya, dan imbalan dalam bentuk kenikmatan, seperti penggunaan mobil, rumah, dan fasilitas pengobatan bukan merupakan objek pajak.
 
-Apabila yang memberi imbalan berupa natura atau kenikmatan tersebut bukan Wajib Pajak atau Wajib Pajak yang dikenai Pajak Penghasilan yang bersifat final dan Wajib Pajak yang dikenai Pajak Penghasilan berdasarkan norma penghitungan khusus (deemed profit), imbalan dalam bentuk natura atau kenikmatan tersebut merupakan penghasilan bagi yang menerima atau memperolehnya.
+Apabila yang memberi imbalan berupa natura atau kenikmatan tersebut bukan Wajib Pajak atau Wajib Pajak yang dikenai Pajak Penghasilan yang bersifat final dan Wajib Pajak yang dikenai Pajak Penghasilan berdasarkan norma penghitungan khusus (*deemed profit*), imbalan dalam bentuk natura atau kenikmatan tersebut merupakan penghasilan bagi yang menerima atau memperolehnya.
 
 Misalnya, seorang penduduk Indonesia menjadi pegawai pada suatu perwakilan diplomatik asing di Jakarta. Pegawai tersebut memperoleh kenikmatan menempati rumah yang disewa oleh perwakilan diplomatik tersebut atau kenikmatan-kenikmatan lainnya. Kenikmatan-kenikmatan tersebut merupakan penghasilan bagi pegawai tersebut sebab perwakilan diplomatik yang bersangkutan bukan merupakan Wajib Pajak.
 
 Huruf e
 
-Huruf e
-
-Penggantian atau santunan yang diterima oleh orang pribadi dari perusahaan asuransi sehubungan dengan polis asuransi kesehatan, asuransi kecelakaan, asuransi jiwa, asuransi dwiguna, dan asuransi beasiswa, bukan merupakan Objek Pajak. Hal ini selaras dengan ketentuan dalam Pasal 9 ayat (i) huruf d, yaitu bahwa premi asuransi yang dibayar oleh Wajib Pajak orang pribadi untuk kepentingan dirinya tidak boleh dikurangkan dalam penghitungan Penghasilan Kena Pajak.
+Penggantian atau santunan yang diterima oleh orang pribadi dari perusahaan asuransi sehubungan dengan polis asuransi kesehatan, asuransi kecelakaan, asuransi jiwa, asuransi dwiguna, dan asuransi beasiswa, bukan merupakan Objek Pajak. Hal ini selaras dengan ketentuan dalam Pasal 9 ayat (1) huruf d, yaitu bahwa premi asuransi yang dibayar oleh Wajib Pajak orang pribadi untuk kepentingan dirinya tidak boleh dikurangkan dalam penghitungan Penghasilan Kena Pajak.
 
 Huruf f
 
@@ -5562,11 +5430,7 @@ Pengecualian sebagai Objek Pajak berdasarkan ketentuan ini hanya berlaku bagi da
 
 Huruf h
 
-Huruf h
-
-Sebagaimana tersebut dalam huruf E, pengecualian sebagai Objek Pajak berdasarkan ketentuan ini hanya berlaku bagi dana pensiun yang pendiriannya telah mendapat pengesahan dari Menteri Keuangan. Yang dikecualikan dari Objek Pajak dalam hal ini adalah penghasilan dari modal yang ditanamkan di bidang-bidang tertentu berdasarkan Keputusan Menteri Keuangan.
-
-Penanaman modal oleh dana pensiun dimaksudkan untuk pengembangan dan merupakan dana untuk pembayaran kembali kepada peserta pensiun di kemudian hari, sehingga penanaman modal tersebut perlu diarahkan pada bidang-bidang yang tidak bersifat spekulatif atau yang berisiko tinggi. Oleh karena itu penentuan bidang-bidang tertentu dimaksud ditetapkan dengan Keputusan Menteri Keuangan.
+Sebagaimana tersebut dalam huruf g, pengecualian sebagai Objek Pajak berdasarkan ketentuan ini hanya berlaku bagi dana pensiun yang pendiriannya telah mendapat pengesahan dari Menteri Keuangan. Yang dikecualikan dari Objek Pajak dalam hal ini adalah penghasilan dari modal yang ditanamkan di bidang-bidang tertentu berdasarkan Keputusan Menteri Keuangan. Penanaman modal oleh dana pensiun dimaksudkan untuk pengembangan dan merupakan dana untuk pembayaran kembali kepada peserta pensiun di kemudian hari, sehingga penanaman modal tersebut perlu diarahkan pada bidang-bidang yang tidak bersifat spekulatif atau yang berisiko tinggi. Oleh karena itu penentuan bidang-bidang tertentu dimaksud ditetapkan dengan Keputusan Menteri Keuangan.
 
 Huruf i
 
@@ -5578,21 +5442,17 @@ Cukup jelas.
 
 Huruf k
 
-Huruf k
-
 Yang dimaksud dengan "perusahaan modal ventura" adalah suatu perusahaan yang kegiatan usahanya membiayai badan usaha (sebagai pasangan usaha) dalam bentuk penyertaan modal untuk suatu jangka waktu tertentu. Berdasarkan ketentuan ini, bagian laba yang diterima atau diperoleh dari perusahaan pasangan usaha tidak termasuk sebagai objek pajak, dengan syarat perusahaan pasangan usaha tersebut merupakan perusahaan mikro, kecil, menengah, atau yang menjalankan usaha atau melakukan kegiatan dalam sektor-sektor tertentu yang ditetapkan oleh Menteri Keuangan, dan saham perusahaan tersebut tidak diperdagangkan di bursa efek di Indonesia.
 
 Apabila pasangan usaha perusahaan modal ventura memenuhi ketentuan sebagaimana dimaksud pada ayat (3) huruf f, dividen yang diterima atau diperoleh perusahaan modal ventura bukan merupakan objek pajak.
 
 Agar kegiatan perusahaan modal ventura dapat diarahkan kepada sektor-sektor kegiatan ekonomi yang memperoleh prioritas untuk dikembangkan, misalnya untuk meningkatkan ekspor nonmigas, usaha atau kegiatan dari perusahaan pasangan usaha tersebut diatur oleh Menteri Keuangan.
 
-Mengingat perusahaan modal ventura merupakan alternatif pembiayaan dalam bentuk penyertaan modal, penyertaan modal yar,g akan dilakukan oleh perusahaan modal ventura diarahkan pada perusahaan-perusahaan yang belum mempunyai akses ke bursa efek.
+Mengingat perusahaan modal ventura merupakan alternatif pembiayaan dalam bentuk penyertaan modal, penyertaan modal yang akan dilakukan oleh perusahaan modal ventura diarahkan pada perusahaan-perusahaan yang belum mempunyai akses ke bursa efek.
 
 Huruf l
 
 Cukup jelas.
-
-Huruf m
 
 Huruf m
 
@@ -10890,7 +10750,7 @@ Jenis usaha apa saja yang dapat menghitung besarnya angsuran pajak untuk setiap 
 
 :::
 
-:::ubah 7 Diubah oleh UU 10/1994 (Pasal I angka 28); Diubah oleh UU 17/2000 (Pasal I angka 15); Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 111 angka 3); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 111 angka 2)
+:::ubah 7 Diubah oleh UU 10/1994 (Pasal I angka 28); Diubah oleh UU 17/2000 (Pasal I angka 15); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 111 angka 2)
 
 ### Pasal 26
 
@@ -10900,7 +10760,7 @@ Jenis usaha apa saja yang dapat menghitung besarnya angsuran pajak untuk setiap 
 
 {{2|Ayat (1)}}
 
-{{2|Pemotongan pajak berdasarkan ketentuan ini wajib dilakukan oleh badan pemerintah, subjek pajak dalam negeri, penyelenggara kegiatan, bentuk usaha tetap, atau perwakilan perusahaan luar negeri lainnya yang melakukan pembayaran}} kepada Wajib Pajak luar negeri {{2|selain bentuk usaha tetap di Indonesia dengan tarif sebesar}} {{7|2Oo/o}} {{2|(dua puluh persen) dari jumlah bruto.}}
+{{2|Pemotongan pajak berdasarkan ketentuan ini wajib dilakukan oleh badan pemerintah, subjek pajak dalam negeri, penyelenggara kegiatan, bentuk usaha tetap, atau perwakilan perusahaan luar negeri lainnya yang melakukan pembayaran}} kepada Wajib Pajak luar negeri {{2|selain bentuk usaha tetap di Indonesia dengan tarif sebesar 20% (dua puluh persen) dari jumlah bruto.}}
 
 {{2|Jenis-jenis penghasilan yang wajib dilakukan pemotongan dapat digolongkan dalam:}}
 
@@ -10908,157 +10768,65 @@ Jenis usaha apa saja yang dapat menghitung besarnya angsuran pajak untuk setiap 
 
 2. {{2|imbalan sehubungan dengan jasa, pekerjaan,}} {{3|atau}} {{2|kegiatan;}}
 
-3. {{2|hadiah dan penghargaan dengan nama dan}} {{7|dalam}} {{2|bentuk}} {{5|apa pun;}}
+3. {{2|hadiah dan penghargaan dengan nama dan dalam bentuk}} {{7|apa pun;}}
 
 4. {{2|pensiun dan pembayaran berkala lainnya;}}
 
-5. {{5|premi swap dan transaksi lindung nilai lainnya;}}
+5. {{7|premi swap dan transaksi lindung nilai lainnya; dan/atau}}
 
-{{5|dan/atau}}
+6. {{7|keuntungan karena pembebasan utang.}}
 
-6. {{5|keuntungan karena pembebasan utang.}}
+{{2|Sesuai dengan ketentuan ini, misalnya suatu badan}} {{7|subjek}} {{2|pajak dalam negeri membayarkan royalti sebesar}} {{7|Rp100.000.000,00 (seratus juta rupiah)}} {{2|kepada Wajib Pajak luar negeri, subjek pajak dalam negeri tersebut berkewajiban untuk memotong Pajak Penghasilan sebesar 20% (dua puluh persen) dari}} {{7|Rp100.000.000,00 (seratus juta rupiah).}}
 
-{{2|Sesuai dengan ketentuan ini, misalnya suatu badan}} {{5|subjek}} {{2|pajak dalam negeri membayarkan royalti sebesar}} {{5|Rp100.000.000,00 (seratus juta rupiah)}} {{2|kepada Wajib Pajak luar negeri, subjek pajak dalam negeri tersebut berkewajiban untuk memotong Pajak Penghasilan sebesar}} {{5|2Oo/o}} {{2|(dua puluh persen) dari}} {{7|Rp100.000.q00,00}} {{5|(seratus juta rupiah).}}
+{{2|Sebagai contoh lain, seorang}} {{7|atlet}} {{2|dari luar negeri yang ikut mengambil bagian dalam perlombaan lari maraton di Indonesia kemudian merebut hadiah uang maka atas hadiah tersebut}} {{7|dikenai}} {{2|pemotongan Pajak Penghasilan sebesar}} 20% (dua puluh persen).
 
-{{2|Sebagai contoh lain, seorang}} {{5|atlet}} {{2|dari luar negeri yang ikut mengambil bagian dalam perlombaan lari maraton di Indonesia kemudian merebut hadiah uang maka atas hadiah tersebut}} {{5|dikenai}} {{2|pemotongan Pajak Penghasilan sebesar}} {{5|2Oo/o}} (dua puluh persen).
+{{2|Ayat}} {{7|(1a)}}
 
-{{2|Ayat}} {{5|(1a)}}
+{{7|Negara domisili dari Wajib Pajak luar negeri selain yang menjalankan usaha atau melakukan kegiatan usaha melalui bentuk usaha tetap di Indonesia yang menerima penghasilan dari Indonesia ditentukan berdasarkan tempat tinggal atau tempat kedudukan Wajib Pajak yang sebenarnya menerima manfaat dari penghasilan tersebut (*beneficial owner*). Oleh karena itu, negara domisili tidak hanya ditentukan berdasarkan Surat Keterangan Domisili, tetapi juga tempat tinggal, atau tempat kedudukan dari penerima manfaat dari penghasilan dimaksud.}}
 
-{{5|Negara domisili dari Wajib Pajak luar negeri selain yang menjalankan usaha atau melakukan kegiatan usaha melalui bentuk usaha tetap di Indonesia yang menerima penghasilan dari Indonesia ditentukan berdasarkan tempat tinggal atau tempat kedudukan Wajib Pajak yang sebenarnya menerima manfaat dari penghasilan tersebut (beneficial}} {{7|ownet).}} {{5|Oleh karena itu, negara domisili tidak hanya ditentukan berdasarkan Surat Keterangan Domisili, tetapi juga tempat tinggal, atau tempat kedudukan dari penerima manfaat dari penghasilan dimaksud.}}
+{{7|Dalam hal penerima manfaat adalah orang pribadi, negara domisilinya adalah negara tempat orang pribadi tersebut bertempat tinggal atau berada, sedangkan apabila penerima manfaat adalah badan, negara domisilinya adalah negara tempat pemilik atau lebih dari 50% (lima puluh persen) pemegang saham baik sendiri-sendiri maupun bersama-sama berkedudukan atau efektif manajemennya berada.}}
 
-{{5|Dalam hal penerima manfaat adalah orang pribadi, negara domisilinya adalah negara tempat orang pribadi tersebut bertempat tinggal atau berada, sedangkan apabila penerima manfaat adalah badan, negara domisilinya adalah negara tempat pemilik atau lebih dari 50% (lima puluh persen) pemegang saham baik sendiri-sendiri maupun bersama-sama berkedudukan atau efektif manajemennya berada.}}
+{{7|Ayat (1b)}}
 
-{{5|Ayat}} {{7|(lb)}}
+{{7|Cukup jelas.}}
 
-{{5|Cukup jelas.}}
+{{7|Ayat}} {{2|(2)}}
 
-{{5|Ayat}} {{2|(2)}}
+{{2|Ketentuan ini mengatur tentang}} pemotongan {{2|pajak atas penghasilan yang diterima atau diperoleh Wajib Pajak luar negeri yang bersumber di Indonesia, selain dari penghasilan sebagaimana dimaksud pada ayat (1),}} yaitu {{2|penghasilan dari penjualan}} {{7|atau pengalihan}} {{2|harta, dan premi asuransi, termasuk premi reasuransi. Atas penghasilan tersebut dipotong pajak sebesar 20% (dua puluh persen) dari perkiraan penghasilan neto dan bersifat final. Menteri Keuangan diberikan wewenang untuk menetapkan besarnya perkiraan penghasilan neto dimaksud, serta hal-hal lain dalam rangka pelaksanaan pemotongan pajak tersebut.}}
 
-{{2|Ketentuan ini mengatur tentang}} pemotongan {{2|pajak atas penghasilan yang diterima atau diperoleh Wajib Pajak luar negeri yang bersumber di Indonesia, selain dari penghasilan sebagaimana dimaksud pada ayat (1),}} yaitu {{2|penghasilan dari penjualan}} {{5|atau pengalihan}} {{2|harta, dan premi asuransi, termasuk premi reasuransi. Atas penghasilan tersebut dipotong pajak sebesar}} {{7|2Oo/o (dlua}} {{2|puluh persen) dari perkiraan penghasilan neto dan bersifat}} {{7|linal.}} {{2|Menteri Keuangan diberikan wewenang untuk menetapkan besarnya perkiraan penghasilan neto dimaksud, serta hal-hal lain dalam rangka pelaksanaan pemotongan pajak tersebut.}}
+{{2|Ketentuan ini tidak diterapkan dalam hal Wajib Pajak luar negeri tersebut menjalankan usaha atau melakukan kegiatan melalui suatu bentuk usaha tetap di Indonesia atau apabila penghasilan dari penjualan harta tersebut telah}} {{7|dikenai}} {{2|pajak berdasarkan ketentuan Pasal 4 ayat (2).}}
 
-{{2|Ketentuan ini tidak diterapkan dalam hal Wajib Pajak luar negeri tersebut menjalankan usaha atau melakukan kegiatan melalui suatu bentuk usaha tetap di Indonesia atau apabila penghasilan dari penjualan harta tersebut telah}} {{5|dikenai}} {{2|pajak berdasarkan ketentuan Pasal 4 ayat (2).}}
+{{7|Ayat (2a)}}
 
-{{5|Ayat}} {{7|(2al}}
+{{7|Cukup jelas.}}
 
-{{5|Cukup jelas.}}
+{{7|Ayat (3)}}
 
-{{5|Ayat}} {{7|(5)}}
-
-{{5|Cukup jelas.}}
+{{7|Cukup jelas.}}
 
 {{2|Ayat (4)}}
 
-{{2|Atas Penghasilan Kena Pajak sesudah dikurangi pajak dari bentuk usaha tetap di Indonesia}} {{7|dikenai}} {{2|pajak sebesar}} {{5|2Oo/o}} {{2|(dua puluh persen).}}
+{{2|Atas Penghasilan Kena Pajak sesudah dikurangi pajak dari bentuk usaha tetap di Indonesia}} {{7|dikenai}} {{2|pajak sebesar 20% (dua puluh persen).}}
 
 {{2|Contoh:}}
 
-{{2|Penghasilan Kena}} {{7|Paja-k}} {{2|bentuk}} {{7|Rp17.500.000.000,00}} {{2|usaha tetap di Indonesia}} {{5|dalam tahun}} {{7|2O23:}}
+{{2||}} {{7|| | | |---|:---:|---:| |}} {{2|Penghasilan Kena Pajak bentuk usaha tetap di Indonesia}} {{7|dalam tahun 2023: | | Rp17.500.000.000,00 | |}} Pajak Penghasilan: {{7|| | | | 22%}} {{2|x}} {{7|Rp17.500.000.000,00 |}} {{2|=}} {{7|| Rp3.850.000.000,00(-) | |}} {{2|Penghasilan Kena Pajak setelah pajak}} {{7|| | Rp13.650.000.000,00 | |}} {{3|Pajak Penghasilan Pasal 26}} yang {{3|terutang}} {{7|| | | |}} {{2|20%}} {{3|x}} {{7|Rp13.650.000.000,00 | = | Rp2.730.000.000,00 |}}
 
-Pajak Penghasilan:
-
-{{7|22o/o}} {{2|x}} {{7|RpLT .500.00O.OO0,OO Ro3.85O.0OO. o00.00t-)}} {{2|Penghasilan Kena Pajak setelah}} {{7|Rp13.650.000.000,00}} {{2|pajak}} {{3|Pajak Penghasilan Pasal 26}} yang {{3|terutang}} {{7|20%}} {{3|x}} {{7|Rp13.650.000.000,00}} {{5|Rp2.730.000.000,00}} {{2|Apabila penghasilan setelah pajak}} {{5|sebesar Rp13.650.000.000,00 (tiga belas miliar enam ratus lima puluh juta rupiah)}} tersebut {{5|ditanamkan kembali di Indonesia sesuai dengan atau berdasarkan Peraturan}} {{2|Menteri Keuangan, atas penghasilan tersebut tidak}} {{7|dikenai}} {{2|pajak.}}
+{{2|Apabila penghasilan setelah pajak}} {{7|sebesar Rp13.650.000.000,00 (tiga belas miliar enam ratus lima puluh juta rupiah)}} tersebut {{7|ditanamkan kembali di Indonesia sesuai dengan atau berdasarkan Peraturan}} {{2|Menteri Keuangan, atas penghasilan tersebut tidak}} {{7|dikenai}} {{2|pajak.}}
 
 {{2|Ayat (5)}}
 
-{{2|Pada prinsipnya pemotongan pajak atas Wajib Pajak}} {{7|Iuar}} {{2|negeri adalah}} bersifat final, {{5|tetapi}} {{2|atas penghasilan sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf b dan huruf c, dan atas penghasilan}} Wajib Pajak orang pribadi {{2|atau badan luar negeri}} yang {{2|berubah status menjadi}} Wajib Pajak {{2|dalam negeri atau bentuk usaha tetap, pemotongan pajaknya}} tidak {{2|bersifat final sehingga potongan pajak tersebut dapat dikreditkan dalam}} Surat Pemberitahuan Tahunan {{2|Pajak Penghasilan.}}
+{{2|Pada prinsipnya pemotongan pajak atas Wajib Pajak luar negeri adalah}} bersifat final, {{7|tetapi}} {{2|atas penghasilan sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf b dan huruf c, dan atas penghasilan}} Wajib Pajak orang pribadi {{2|atau badan luar negeri}} yang {{2|berubah status menjadi}} Wajib Pajak {{2|dalam negeri atau bentuk usaha tetap, pemotongan pajaknya}} tidak {{2|bersifat final sehingga potongan pajak tersebut dapat dikreditkan dalam}} Surat Pemberitahuan Tahunan {{2|Pajak Penghasilan.}}
 
 {{2|Contoh:}}
 
-{{2|A sebagai tenaga asing orang pribadi membuat perjanjian kerja}} dengan {{7|PI}} {{2|B sebagai}} Wajib Pajak {{2|dalam negeri untuk bekerja di Indonesia untuk jangka waktu 5 (lima) bulan terhitung mulai tanggal}} {{7|I Jantari 2023.}}
+{{2|A sebagai tenaga asing orang pribadi membuat perjanjian kerja}} dengan {{2|PT B sebagai}} Wajib Pajak {{2|dalam negeri untuk bekerja di Indonesia untuk jangka waktu 5 (lima) bulan terhitung mulai tanggal}} {{3|1}} {{2|Januari}} {{7|2023.}} {{2|Pada tanggal 20 April}} {{7|2023}} {{2|perjanjian kerja tersebut diperpanjang menjadi 8 (delapan) bulan sehingga akan berakhir pada tanggal 31 Agustus}} {{7|2023.}}
 
-{{2|Pada tanggal}} {{7|2O}} {{2|April}} {{7|2023}} {{2|perjanjian kerja tersebut diperpanjang menjadi 8 (delapan) bulan sehingga akan berakhir pada tanggal 31 Agustus}} {{7|2023.}}
-
-{{2|Jika perjanjian kerja tersebut tidak diperpanjang, status A adalah tetap sebagai}} Wajib {{2|Pajak luar negeri. Dengan diperpanjangnya perjanjian kerja tersebut, status A berubah dari Wajib Pajak luar negeri menjadi Wajib Pajak dalam negeri terhitung sejak tanggal 1 Januari}} {{7|2023.}} {{2|Selama bulan Januari sampai dengan}} {{7|Marel2O23}} {{2|atas penghasilan bruto A telah dipotong Pajak Penghasilan Pasal 26 oleh PT B.}}
+{{2|Jika perjanjian kerja tersebut tidak diperpanjang, status A adalah tetap sebagai}} Wajib {{2|Pajak luar negeri. Dengan diperpanjangnya perjanjian kerja tersebut, status A berubah dari Wajib Pajak luar negeri menjadi Wajib Pajak dalam negeri terhitung sejak tanggal 1 Januari}} {{7|2023.}} {{2|Selama bulan Januari sampai dengan Maret}} {{7|2023}} {{2|atas penghasilan bruto A telah dipotong Pajak Penghasilan Pasal 26 oleh PT B.}}
 
 {{2|Berdasarkan ketentuan ini, untuk menghitung Pajak Penghasilan yang terutang atas penghasilan A untuk masa Januari sampai dengan Agustus}} {{7|2023,}} {{2|Pajak Penghasilan Pasal 26 yang telah dipotong dan disetor PT B atas penghasilan A sampai dengan Maret}} {{7|2023}} {{2|tersebut dapat dikreditkan terhadap pajak A sebagai Wajib Pajak dalam negeri.}}
 
 :::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
-
-Atas penghasilan yang diterima atau diperoleh Wajib Pajak luar negeri dari Indonesia, Undang-Undang ini menganut dua sistem pengenaan pajak, yaitu pemenuhan sendiri kewajiban perpajakannya bagi Wajib Pajak luar negeri yang menjalankan usaha atau melakukan kegiatan melalui suatu bentuk usaha tetap di Indonesia dan pemotongan oleh pihak yang wajib membayar bagi Wajib Pajak luar negeri lainnya.
-
-Ketentuan ini mengatur tentang pemotongan atas penghasilan yang bersumber di Indonesia yang diterima atau diperoleh Wajib Pajak luar negeri selain bentuk usaha tetap.
-
-Ayat (1)
-
-Pemotongan pajak berdasarkan ketentuan ini wajib dilakukan oleh badan pemerintah, subjek pajak dalam negeri, penyelenggara kegiatan, bentuk usaha tetap, atau perwakilan perusahaan luar negeri lainnya yang melakukan pembayaran kepada Wajib Pajak luar negeri selain bentuk usaha tetap di Indonesia dengan tarif sebesar 20% (dua puluh persen) dari jumlah bruto.
-
-Jenis-jenis penghasilan yang wajib dilakukan pemotongan dapat digolongkan dalam:
-
-1. penghasilan yang bersumber dari modal dalam bentuk dividen, bunga termasuk premium, diskonto, dan imbalan karena jaminan pengembalian utang, royalti, dan sewa serta penghasilan lain sehubungan dengan penggunaan harta;
-
-2. imbalan sehubungan dengan jasa, pekerjaan, atau kegiatan;
-
-3. hadiah dan penghargaan dengan nama dan daiam bentuk apa pun;
-
-4. pensiun dan pembayaran berkala lainnya;
-
-5. premi swap dan transaksi lindung nilai lainnya;
-
-dan/atau
-
-6. keuntungan karena pembebasan utang.
-
-Sesuai Sesuai dengan ketentuan ini, misalnya suatu badan subjek pajak dalam negeri membayarkan royalti sebesar Rp100.000.000,00 (seratus juta rupiah) kepada Wajib Pajak luar negeri, subjek pajak dalam negeri tersebut berkewajiban untuk memotong Pajak Penghasilan sebesar 2Oo/o (dua puluh persen) dari Rp100.000.000,00 (seratus juta rupiah).
-
-Sebagai contoh lain, seorang atlet dari luar negeri yang ikut mengambil bagian dalam perlombaan lari maraton di Indonesia kemudian merebut hadiah uang maka atas hadiah tersebut dikenai pemotongan Pajak Penghasilan sebesar 2Oo/o (dua puluh persen).
-
-Ayat (1a)
-
-Negara domisili dari Wajib Pajak luar negeri selain yang menjalankan usaha atau melakukan kegiatan usaha melalui bentuk usaha tetap di Indonesia yang menerima penghasilan dari Indonesia ditentukan berdasarkan tempat tinggal atau tempat kedudukan Wajib Pajak yang sebenarnya menerima manfaat dari penghasilan tersebut (beneficial ounef. Oleh karena itu, negara domisili tidak hanya ditentukan berdasarkan Surat Keterangan Domisili, tetapi juga tempat tinggal atau tempat kedudukan dari penerima manfaat dari penghasilan dimaksud.
-
-Dalam hal penerima manfaat adalah orang pribadi, negara domisilinya adalah negara tempat orang pribadi tersebut bertempat tinggal atau berada, sedangkan apabila penerima manfaat adalah badan, negara domisilinya adalah negara tempat pemilik atau lebih dari 50% (lima puluh persen) pemegang saham baik sendiri-sendiri maupun bersama-sama berkedudukan atau efektif manajemennya berada.
-
-Ayat (1b)
-
-Cukup jelas.
-
-Ayat (2)
-
-Ketentuan ini mengatur tentang pemotongan pajak atas penghasilan yang diterima atau diperoleh Wajib Pajak luar negeri yang bersumber di Indonesia, selain dari penghasilan sebagaimana dimaksud pada ayat (1), yaitu penghasilan dari penjualan atau pengalihan harta, dan premi asuransi, termasuk premi reasuransi.
-
-Atas penghasilan tersebut dipotong pajak sebesar 2O%o (dua puluh persen) dari perkiraan penghasilan neto dan bersifat final. Menteri Keuangan diberikan wewenang untuk menetapkan besarnya perkiraan penghasilan neto dimaksud, serta hal-hal lain dalam rangka pelaksanaan pemotongan pajak tersebut.
-
-Ketentuan ini tidak diterapkan dalam hal Wajib Pajak luar negeri tersebut menjalankan usaha atau melakukan kegiatan melalui suatu bentuk usaha tetap di Indonesia atau apabila penghasilan dari penjualan harta tersebut telah dikenai pajak berdasarkan ketentuan Pasal 4 ayat (2).
-
-Ayat (2a)
-
-Cukup jelas.
-
-Ayat (3)
-
-Cukup jelas.
-
-Ayat (4)
-
-Atas Penghasilan Kena Pajak sesudah dikurangi pajak dari bentuk usaha tetap di Indonesia dipotong pajak sebesar 2Oo/o (dua puluh persen).
-
-Contoh:
-
-Penghasilan Kena Pajak bentuk usaha tetap di Indonesia dalam tahun 2O2l:
-
-Rp17.500.000.000,00 Pajak Penghasilan :
-
-22% x Rp17.500.000.000,00 = Rp3.850.000.000,00 (-) Penghasilan Kena Pajak setelah pajak Rp13.650.000.000,00 Pajak Penghasilan Pasal 26 yang terutang 2O'/o x Rp13.650.000.000 :
-
-Rp2.730.000.000,00 Apabila Apabila penghasilan setelah pajak sebesar Rp13.650.000.000,00 (tiga belas miliar enam ratus lima puluh juta rupiah) tersebut ditanamkan kembali di Indonesia sesuai dengan atau berdasarkan Peraturan Menteri Keuangan, atas penghasilan tersebut tidak dipotong pajak.
-
-Ayat (5)
-
-Pada prinsipnya pemotongan pajak atas Wajib Pajak luar negeri adalah bersifat final, tetapi atas penghasilan sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf b dan huruf c, dan atas penghasilan Wajib Pajak orang pribadi atau badan luar negeri yang berubah status menjadi Wajib Pajak dalam negeri atau bentuk usaha tetap, pemotongan pajaknya tidak bersifat final sehingga potongan pajak tersebut dapat dikreditkan dalam Surat Pemberitahuan Tahunan Pajak Penghasilan.
-
-Contoh:
-
-A sebagai tenaga asing orang pribadi membuat perjanjian kerja dengan PT B sebagai Wajib Pajak dalam negeri untuk bekerja di Indonesia untuk jangka waktu 5 (lima) bulan terhitung mulai tanggal 1 Januari 2021. Pada tanggal 20 April 2021 perjanjian kerja tersebut diperpanjang menjadi 8 (delapan) bulan sehingga akan berakhir pada tanggal 31 Agustus 2021.
-
-Jika perjanjian kerja tersebut tidak diperpanjang, status A adalah tetap sebagai Wajib Pajak luar negeri.
-
-Dengan diperpanjangnya perjanjian kerja tersebut, status A berubah dari Wajib Pajak luar negeri menjadi Wajib Pajak dalam negeri terhitung sejak tanggal 1 Januari 2021. Selama bulan Januari sampai dengan Maret 2O2I atas penghasilan bruto A telah dipotong Pajak Penghasilan Pasal 26 oleh PT B.
-
-Berdasarkan ketentuan ini, maka untuk menghitung Pajak Penghasilan yang terutang atas penghasilan A untuk masa Januari sampai dengan Agustus 2027, Pajak Penghasilan Pasal 26 yang telah dipotong dan disetor PT B atas penghasilan A sampai dengan Maret tersebut, dapat dikreditkan terhadap pajak A sebagai Wajib Pajak dalam negeri.
-
-:::
-
-:::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
 Atas penghasilan yang diterima atau diperoleh Wajib Pajak luar negeri dari Indonesia, Undang-undang ini menganut dua sistem pengenaan pajak, yaitu pemenuhan sendiri kewajiban perpajakannya bagi Wajib Pajak luar negeri yang menjalankan usaha atau melakukan kegiatan melalui suatu bentuk usaha tetap di Indonesia, dan pemotongan oleh pihak yang wajib membayar bagi Wajib Pajak luar negeri lainnya.
 
