@@ -1,23 +1,23 @@
 ---
 id: satu-uu-5-1999
 kategori: satu-naskah
-nomor: "UU 5/1999 jo. UU 11/2020"
-tahun: 2020
+nomor: "UU 5/1999 jo. Perpu 2/2022"
+tahun: 2022
 judul: "Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat (Satu Naskah)"
 status: "Konsolidasi tidak resmi"
-catatan: "Diubah UU 11/2020 (Cipta Kerja) Pasal 118. Perubahan oleh Perpu 2/2022 (UU 6/2023) dan penjelasan Cipta Kerja belum dimasukkan"
-sumber_pdf: "UU Nomor 5 Tahun 1999 - Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf"
+catatan: "Diubah UU 11/2020 (Cipta Kerja) Pasal 118, lalu Perpu 2/2022 (ditetapkan UU 6/2023) Pasal 118 termasuk penjelasannya"
+sumber_pdf: "UU Nomor 5 Tahun 1999 - Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf; Perpu Nomor 2 Tahun 2022 - Cipta Kerja.pdf"
 halaman: 56
 ---
 > **Naskah Satu Naskah (konsolidasi tidak resmi).** Teks ini menggabungkan UU 5/1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat dengan perubahannya supaya mudah dibaca. Yang berlaku tetap naskah resmi masing-masing undang-undang.
 >
 > **Keterangan warna:**
 >
-> {{1|Perubahan 1}}: UU 11/2020 tentang Cipta Kerja, Pasal 118
+> {{1|Perubahan 1}}: UU 11/2020 tentang Cipta Kerja, Pasal 118 (dicabut dan diganti Perpu 2/2022)
 >
-> {{2|Perubahan 2}}: Perpu 2/2022 tentang Cipta Kerja (ditetapkan dengan UU 6/2023): **belum dimasukkan**
+> {{2|Perubahan 2}}: Perpu 2/2022 tentang Cipta Kerja (ditetapkan menjadi UU dengan UU 6/2023), Pasal 118, termasuk penjelasannya
 >
-> Penjelasan Cipta Kerja atas pasal yang diubah belum dimasukkan.
+> Perpu 2/2022 mencabut UU 11/2020 dan mengatur ulang perubahan yang sama. Kuning menandai kata yang sudah dimasukkan UU 11/2020 dan dipertahankan Perpu; cyan menandai kata yang baru dari Perpu.
 >
 > Pasal yang berubah diberi kotak; di dalam kotak, kata yang dimasukkan perubahan distabilo. Bunyi sebelum perubahan dapat dibuka lewat "Lihat bunyi sebelum diubah". Pasal tanpa kotak tidak pernah diubah sejak 1999.
 
@@ -29,7 +29,7 @@ halaman: 56
 
 **LARANGAN PRAKTEK MONOPOLI DAN PERSAINGAN USAHA TIDAK SEHAT**
 
-**SEBAGAIMANA TELAH DIUBAH DENGAN UNDANG-UNDANG NOMOR 11 TAHUN 2020 TENTANG CIPTA KERJA**
+**SEBAGAIMANA TELAH DIUBAH DENGAN PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 2 TAHUN 2022 TENTANG CIPTA KERJA YANG TELAH DITETAPKAN MENJADI UNDANG-UNDANG DENGAN UNDANG-UNDANG NOMOR 6 TAHUN 2023**
 
 **DENGAN RAHMAT TUHAN YANG MAHA ESA**
 
@@ -528,19 +528,33 @@ e. keterangan pelaku usaha.
 
 (4) Putusan Komisi sebagaimana dimaksud dalam ayat (3) harus dibacakan dalam suatu sidang yang dinyatakan terbuka untuk umum dan segera diberitahukan kepada pelaku usaha.
 
-:::ubah 1 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 118 angka 1)
+:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 118 angka 1); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 118 angka 1)
 
 ### Pasal 44
 
+(1) Dalam waktu 30 (tiga puluh) hari sejak Pelaku Usaha menerima pemberitahuan putusan Komisi sebagaimana dimaksud dalam Pasal 43 ayat (4), Pelaku Usaha wajib melaksanakan putusan tersebut dan menyampaikan laporan pelaksanaannya kepada Komisi.
+
+(2) Pelaku Usaha dapat mengajukan keberatan kepada Pengadilan {{1|Niaga}} selambat-lambatnya 14 (empat belas) hari setelah menerima pemberitahuan putusan tersebut.
+
+(3) Pelaku Usaha yang tidak mengajukan keberatan dalam jangka waktu sebagaimana dimaksud {{2|pada}} ayat (2) dianggap menerima putusan Komisi.
+
+(4) Apabila ketentuan sebagaimana dimaksud {{2|pada}} ayat (1) dan ayat (2) tidak dijalankan oleh Pelaku Usaha, Komisi menyerahkan putusan tersebut kepada penyidik untuk dilakukan penyidikan sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
+
+(5) Putusan Komisi sebagaimana dimaksud {{2|pada}} ayat (4) merupakan bukti permulaan yang cukup bagi penyidik untuk melakukan penyidikan.
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
+
 (1) Dalam waktu 30 (tiga puluh) hari sejak pelaku usaha menerima pemberitahuan putusan Komisi sebagaimana dimaksud dalam Pasal 43 ayat (4), pelaku usaha wajib melaksanakan putusan tersebut dan menyampaikan laporan pelaksanaannya kepada Komisi.
 
-(2) Pelaku usaha dapat mengajukan keberatan kepada Pengadilan {{1|Niaga}} selambat-lambatnya 14 (empat belas) hari setelah menerima pemberitahuan putusan tersebut.
+(2) Pelaku usaha dapat mengajukan keberatan kepada Pengadilan Niaga selambat-lambatnya 14 (empat belas) hari setelah menerima pemberitahuan putusan tersebut.
 
 (3) Pelaku usaha yang tidak mengajukan keberatan dalam jangka waktu sebagaimana dimaksud dalam ayat (2) dianggap menerima putusan Komisi.
 
 (4) Apabila ketentuan sebagaimana dimaksud dalam ayat (1) dan ayat (2) tidak dijalankan oleh pelaku usaha, Komisi menyerahkan putusan tersebut kepada penyidik untuk dilakukan penyidikan sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
 
 (5) Putusan Komisi sebagaimana dimaksud dalam Pasal 43 ayat (4) merupakan bukti permulaan yang cukup bagi penyidik untuk melakukan penyidikan.
+
+:::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
@@ -558,15 +572,25 @@ e. keterangan pelaku usaha.
 
 :::
 
-:::ubah 1 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 118 angka 2)
+:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 118 angka 2); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 118 angka 2)
 
 ### Pasal 45
 
-(1) Pengadilan {{1|Niaga}} harus memeriksa keberatan pelaku usaha sebagaimana dimaksud dalam Pasal 44 ayat (2) dalam waktu 14 (empat belas) hari sejak diterimanya keberatan tersebut.
+(1) Pengadilan {{1|Niaga}} harus memeriksa keberatan Pelaku Usaha sebagaimana dimaksud dalam Pasal 44 ayat (2) dalam waktu 14 (empat belas) hari sejak diterimanya keberatan tersebut.
 
 (2) Pihak yang keberatan terhadap putusan Pengadilan {{1|Niaga}} sebagaimana dimaksud {{1|pada}} ayat {{1|(1)}} dalam waktu 14 (empat belas) hari dapat mengajukan kasasi kepada Mahkamah Agung Republik Indonesia.
 
 (3) {{1|Ketentuan mengenai tata cara pemeriksaan di Pengadilan Niaga dan}} Mahkamah Agung {{1|Republik Indonesia dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.}}
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
+
+(1) Pengadilan Niaga harus memeriksa keberatan pelaku usaha sebagaimana dimaksud dalam Pasal 44 ayat (2) dalam waktu 14 (empat belas) hari sejak diterimanya keberatan tersebut.
+
+(2) Pihak yang keberatan terhadap putusan Pengadilan Niaga sebagaimana dimaksud pada ayat (1) dalam waktu 14 (empat belas) hari dapat mengajukan kasasi kepada Mahkamah Agung Republik Indonesia.
+
+(3) Ketentuan mengenai tata cara pemeriksaan di Pengadilan Niaga dan Mahkamah Agung Republik Indonesia dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
+
+:::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
@@ -582,31 +606,43 @@ e. keterangan pelaku usaha.
 
 :::
 
+:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 118 angka 3)
+
 ### Pasal 46
+
+(1) Apabila tidak terdapat keberatan, putusan Komisi sebagaimana dimaksud dalam Pasal 43 ayat (3), telah mempunyai kekuatan hukum yang tetap.
+
+(2) Putusan Komisi sebagaimana dimaksud {{2|pada}} ayat (1) dimintakan penetapan eksekusi kepada Pengadilan {{2|Niaga.}}
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 (1) Apabila tidak terdapat keberatan, putusan Komisi sebagaimana dimaksud dalam Pasal 43 ayat (3) telah mempunyai kekuatan hukum yang tetap.
 
 (2) Putusan Komisi sebagaimana dimaksud dalam ayat (1) dimintakan penetapan eksekusi kepada Pengadilan Negeri.
 
+:::
+
+:::
+
 ## BAB VIII — SANKSI
 
 **Bagian Pertama — Tindakan Administratif**
 
-:::ubah 1 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 118 angka 3)
+:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 118 angka 3); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 118 angka 4)
 
 ### Pasal 47
 
-(1) Komisi berwenang menjatuhkan sanksi berupa tindakan administratif terhadap pelaku usaha yang melanggar ketentuan Undang-Undang ini.
+(1) Komisi berwenang menjatuhkan sanksi berupa tindakan administratif terhadap Pelaku Usaha yang melanggar ketentuan Undang-Undang ini.
 
 (2) Tindakan administratif sebagaimana dimaksud {{1|pada}} ayat (1) dapat berupa:
 
 a. penetapan pembatalan perjanjian sebagaimana dimaksud dalam Pasal 4, {{1|Pasal 5, Pasal 6, Pasal 7, Pasal 8, Pasal 9, Pasal 10, Pasal 11, Pasal 12,}} Pasal 13, Pasal 15, dan Pasal 16;
 
-b. perintah kepada pelaku usaha untuk menghentikan integrasi vertikal sebagaimana dimaksud dalam Pasal 14;
+b. perintah kepada Pelaku Usaha untuk menghentikan integrasi vertikal sebagaimana dimaksud dalam Pasal 14;
 
-c. perintah kepada pelaku usaha untuk menghentikan kegiatan yang terbukti menimbulkan {{1|praktik}} monopoli, menyebabkan persaingan usaha tidak sehat, {{1|dan/atau}} merugikan masyarakat {{1|sebagaimana dimaksud dalam Pasal 17, Pasal 18, Pasal 19, Pasal 20, Pasal 21, Pasal 22, Pasal 23, Pasal 24, Pasal 26,}} dan {{1|Pasal 27;}}
+c. perintah kepada Pelaku Usaha untuk menghentikan kegiatan yang terbukti menimbulkan {{1|praktik}} monopoli, menyebabkan Persaingan Usaha Tidak Sehat, {{1|dan/atau}} merugikan masyarakat {{1|sebagaimana dimaksud dalam Pasal 17, Pasal 18, Pasal 19, Pasal 20, Pasal 21, Pasal 22, Pasal 23, Pasal 24, Pasal 26,}} dan {{1|Pasal 27;}}
 
-d. perintah kepada pelaku usaha untuk menghentikan penyalahgunaan posisi dominan {{1|sebagaimana dimaksud dalam Pasal 25;}}
+d. perintah kepada Pelaku Usaha untuk menghentikan penyalahgunaan Posisi Dominan {{1|sebagaimana dimaksud dalam Pasal 25;}}
 
 e. penetapan pembatalan atas penggabungan atau peleburan badan usaha dan pengambilalihan saham sebagaimana dimaksud dalam Pasal 28;
 
@@ -615,6 +651,30 @@ f. penetapan pembayaran ganti rugi; {{1|dan/atau}}
 g. pengenaan denda {{1|paling sedikit Rp1.000.000.000,00}} (satu miliar rupiah).
 
 (3) {{1|Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda,}} dan {{1|tata cara pengenaan sanksi sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan Peraturan Pemerintah.}}
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
+
+(1) Komisi berwenang menjatuhkan sanksi berupa tindakan administratif terhadap pelaku usaha yang melanggar ketentuan Undang-Undang ini.
+
+(2) Tindakan administratif sebagaimana dimaksud pada ayat (1) dapat berupa:
+
+a. penetapan pembatalan perjanjian sebagaimana dimaksud dalam Pasal 4, Pasal 5, Pasal 6, Pasal 7, Pasal 8, Pasal 9, Pasal 10, Pasal 11, Pasal 12, Pasal 13, Pasal 15, dan Pasal 16;
+
+b. perintah kepada pelaku usaha untuk menghentikan integrasi vertikal sebagaimana dimaksud dalam Pasal 14;
+
+c. perintah kepada pelaku usaha untuk menghentikan kegiatan yang terbukti menimbulkan praktik monopoli, menyebabkan persaingan usaha tidak sehat, dan/atau merugikan masyarakat sebagaimana dimaksud dalam Pasal 17, Pasal 18, Pasal 19, Pasal 20, Pasal 21, Pasal 22, Pasal 23, Pasal 24, Pasal 26, dan Pasal 27;
+
+d. perintah kepada pelaku usaha untuk menghentikan penyalahgunaan posisi dominan sebagaimana dimaksud dalam Pasal 25;
+
+e. penetapan pembatalan atas penggabungan atau peleburan badan usaha dan pengambilalihan saham sebagaimana dimaksud dalam Pasal 28;
+
+f. penetapan pembayaran ganti rugi; dan/atau
+
+g. pengenaan denda paling sedikit Rp1.000.000.000,00 (satu miliar rupiah).
+
+(3) Ketentuan lebih lanjut mengenai kriteria, jenis, besaran denda, dan tata cara pengenaan sanksi sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan Peraturan Pemerintah.
+
+:::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
@@ -642,11 +702,17 @@ g. pengenaan denda serendah-rendahnya Rp 1.000.000.000,00 (satu miliar rupiah) d
 
 **Bagian Kedua — Pidana Pokok**
 
-:::ubah 1 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 118 angka 4)
+:::ubah 2 Diubah oleh UU 11/2020 (Cipta Kerja) (Pasal 118 angka 4); Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 118 angka 5)
 
 ### Pasal 48
 
 Pelanggaran terhadap ketentuan Pasal 41 Undang-Undang ini {{1|dipidana dengan}} pidana denda {{1|paling banyak Rp5.000.000.000,00}} (lima miliar rupiah) atau pidana kurungan {{1|paling lama 1 (satu) tahun sebagai}} pengganti {{1|pidana}} denda.
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
+
+Pelanggaran terhadap ketentuan Pasal 41 Undang-Undang ini dipidana dengan pidana denda paling banyak Rp5.000.000.000,00 (lima miliar rupiah) atau pidana kurungan paling lama 1 (satu) tahun sebagai pengganti pidana denda.
+
+:::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
@@ -662,11 +728,17 @@ Pelanggaran terhadap ketentuan Pasal 41 Undang-Undang ini {{1|dipidana dengan}} 
 
 **Bagian Ketiga — Pidana Tambahan**
 
-:::ubah 1 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 118 angka 5)
+:::ubah 2 Dihapus oleh UU 11/2020 (Cipta Kerja) (Pasal 118 angka 5); Dihapus oleh Perpu 2/2022 (Cipta Kerja) (Pasal 118 angka 6)
 
 ### Pasal 49
 
-{{1|Dihapus.}}
+{{2|Dihapus.}}
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
+
+Dihapus.
+
+:::
 
 :::lama Lihat bunyi sebelum diubah oleh UU 11/2020 (Cipta Kerja)
 
@@ -1434,7 +1506,31 @@ Ayat (4)
 
 Yang dimaksud *diberitahukan* adalah penyampaian petikan putusan Komisi kepada pelaku usaha.
 
+:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 118 angka 1)
+
 ### Pasal 44
+
+Ayat (1)
+
+30 (tiga puluh) hari dihitung sejak diterimanya petikan putusan Komisi oleh Pelaku Usaha atau kuasa hukumnya.
+
+Ayat (2)
+
+Cukup jelas.
+
+Ayat (3)
+
+Cukup jelas.
+
+Ayat (4)
+
+Cukup jelas.
+
+Ayat (5)
+
+Cukup jelas.
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 Ayat (1)
 
@@ -1456,7 +1552,17 @@ Ayat (5)
 
 Cukup jelas
 
+:::
+
+:::
+
+:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 118 angka 2)
+
 ### Pasal 45
+
+Cukup jelas.
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 Ayat (1)
 
@@ -1474,7 +1580,17 @@ Ayat (4)
 
 Cukup jelas
 
+:::
+
+:::
+
+:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 118 angka 3)
+
 ### Pasal 46
+
+Cukup jelas.
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 Ayat (1)
 
@@ -1484,7 +1600,53 @@ Ayat (2)
 
 Cukup jelas
 
+:::
+
+:::
+
+:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 118 angka 4)
+
 ### Pasal 47
+
+Ayat (1)
+
+Cukup jelas.
+
+Ayat (2)
+
+Huruf a
+
+Cukup jelas.
+
+Huruf b
+
+Penghentian integrasi vertikal antara lain dilaksanakan dengan pembatalan perjanjian, pengalihan sebagian perusahaan kepada Pelaku Usaha lain, atau perubahan bentuk rangkaian produksinya.
+
+Huruf c
+
+Yang diperintahkan untuk dihentikan adalah kegiatan atau tindakan tertentu dan bukan kegiatan usaha Pelaku Usaha secara keseluruhan.
+
+Huruf d
+
+Cukup jelas.
+
+Huruf e
+
+Cukup jelas.
+
+Huruf f
+
+Ganti rugi diberikan kepada Pelaku Usaha dan kepada pihak lain yang dirugikan.
+
+Huruf g
+
+Cukup jelas.
+
+{{2|Ayat (3)}}
+
+{{2|Cukup jelas.}}
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 Ayat (1)
 
@@ -1520,7 +1682,17 @@ Huruf g
 
 Cukup jelas
 
+:::
+
+:::
+
+:::ubah 2 Diubah oleh Perpu 2/2022 (Cipta Kerja) (Pasal 118 angka 5)
+
 ### Pasal 48
+
+Cukup jelas.
+
+:::lama Lihat bunyi sebelum diubah oleh Perpu 2/2022 (Cipta Kerja)
 
 Ayat (1)
 
@@ -1533,6 +1705,10 @@ Cukup jelas
 Ayat (3)
 
 Cukup jelas
+
+:::
+
+:::
 
 ### Pasal 49
 
