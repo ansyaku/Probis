@@ -4,10 +4,10 @@
 window.TOPIK = [
   { key: 'energy', nama: 'Energy', ikon: '⚡', warna: '#0a6b66', ket: 'Energi, migas, minerba, listrik, dan energi terbarukan',
     sub: [
-      { nama: 'Energi dan kebijakan energi nasional', items: ['uu-30-2007', 'pp-40-2025', 'pp-33-2023', 'uu-10-1997', 'pp-25-2021', 'pp-19-2025'] },
-      { nama: 'Minyak dan gas bumi', items: ['satu-uu-22-2001', 'uu-22-2001', 'pp-35-2004', 'pp-34-2005', 'pp-55-2009', 'pp-36-2004', 'pp-30-2009', 'pp-67-2002', 'pp-49-2012', 'pp-79-2010', 'pp-27-2017', 'pp-53-2017', 'pp-70-2001'] },
+      { nama: 'Energi dan kebijakan energi nasional', items: ['uu-30-2007', 'pp-40-2025', 'pp-33-2023', 'pp-25-2021', 'pp-19-2025', 'uu-10-1997', 'pp-2-2014', 'pp-54-2012', 'pp-61-2013'] },
+      { nama: 'Minyak dan gas bumi', items: ['satu-uu-22-2001', 'uu-22-2001', 'pp-35-2004', 'pp-34-2005', 'pp-55-2009', 'pp-36-2004', 'pp-30-2009', 'pp-67-2002', 'pp-49-2012', 'pp-79-2010', 'pp-27-2017', 'pp-53-2017', 'pp-93-2021'] },
       { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025'] },
-      { nama: 'Ketenagalistrikan', items: ['satu-uu-30-2009', 'uu-30-2009'] },
+      { nama: 'Ketenagalistrikan', items: ['satu-uu-30-2009', 'uu-30-2009', 'pp-14-2012', 'pp-23-2014', 'pp-62-2012'] },
       { nama: 'Panas bumi dan energi terbarukan', items: ['uu-21-2014', 'pp-7-2017'] }
     ] },
   { key: 'transportation', nama: 'Transportation', ikon: '🚆', warna: '#0c6f8a', ket: 'Jalan, kereta api, laut, udara, dan multimoda',
@@ -15,7 +15,7 @@ window.TOPIK = [
       { nama: 'Transportasi jalan', items: ['satu-uu-22-2009', 'uu-22-2009', 'satu-uu-38-2004', 'uu-38-2004', 'uu-2-2022'] },
       { nama: 'Transportasi perkeretaapian', items: ['satu-uu-23-2007', 'uu-23-2007'] },
       { nama: 'Transportasi laut dan pelabuhan', items: ['satu-uu-17-2008', 'uu-17-2008', 'uu-66-2024', 'satu-uu-32-2014', 'uu-32-2014'] },
-      { nama: 'Transportasi udara dan bandar udara', items: ['satu-uu-1-2009', 'uu-1-2009', 'uu-21-2025'] },
+      { nama: 'Transportasi udara dan bandar udara', items: ['satu-uu-1-2009', 'uu-1-2009', 'uu-21-2025', 'pp-70-2001'] },
       { nama: 'Transportasi multimoda', items: [] }
     ] },
   { key: 'mineral', nama: 'Mineral', ikon: '⛏️', warna: '#7a5c1e', ket: 'Usaha pertambangan, pengawasan, reklamasi, dan penerimaan negara',
