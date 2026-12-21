@@ -1307,6 +1307,14 @@
       { id: 'pp-70-2001', level: 'pp', num: 'PP 70/2001', year: 2001, title: 'Kebandarudaraan', sub: '56 hal • 15 BAB • 62 Pasal • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'pp-78-2010', level: 'pp', num: 'PP 78/2010', year: 2010, title: 'Reklamasi dan Pascatambang', sub: '29 hal • 11 BAB • 54 Pasal • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'pp-24-2015', level: 'pp', num: 'PP 24/2015', year: 2015, title: 'Penghimpunan Dana Perkebunan', sub: '19 hal • 6 BAB • 28 Pasal • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pp-23-2014', level: 'pp', num: 'PP 23/2014', year: 2014, title: 'Perubahan atas Peraturan Pemerintah Nomor 14 Tahun 2012 tentang Kegiatan Usaha Penyediaan Tenaga Listrik', sub: '9 hal • Pasal I dan II (2 angka) • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pp-30-2009', level: 'pp', num: 'PP 30/2009', year: 2009, title: 'Perubahan atas Peraturan Pemerintah Nomor 36 Tahun 2004 tentang Kegiatan Usaha Hilir Minyak dan Gas Bumi', sub: '4 hal • Pasal I dan II • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pp-34-2005', level: 'pp', num: 'PP 34/2005', year: 2005, title: 'Perubahan atas Peraturan Pemerintah Nomor 35 Tahun 2004 tentang Kegiatan Usaha Hulu Minyak dan Gas Bumi', sub: '6 hal • Pasal I dan II • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pp-49-2012', level: 'pp', num: 'PP 49/2012', year: 2012, title: 'Perubahan atas Peraturan Pemerintah Nomor 67 Tahun 2002 tentang Badan Pengatur Penyediaan dan Pendistribusian Bahan Bakar Minyak dan Kegiatan Usaha Pengangkutan Gas Bumi melalui Pipa', sub: '7 hal • Pasal I dan II (5 angka) • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pp-55-2009', level: 'pp', num: 'PP 55/2009', year: 2009, title: 'Perubahan Kedua atas Peraturan Pemerintah Nomor 35 Tahun 2004 tentang Kegiatan Usaha Hulu Minyak dan Gas Bumi', sub: '8 hal • Pasal I dan II (4 angka) • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pp-53-2017', level: 'pp', num: 'PP 53/2017', year: 2017, title: 'Perlakuan Perpajakan pada Kegiatan Usaha Hulu Minyak dan Gas Bumi dengan Kontrak Bagi Hasil Gross Split', sub: '27 hal • 12 BAB • 34 Pasal • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pp-79-2010', level: 'pp', num: 'PP 79/2010', year: 2010, title: 'Biaya Operasi yang Dapat Dikembalikan dan Perlakuan Pajak Penghasilan di Bidang Usaha Hulu Minyak dan Gas Bumi', sub: '42 hal • 12 BAB • 40 Pasal • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pp-93-2021', level: 'pp', num: 'PP 93/2021', year: 2021, title: 'Perlakuan Pajak Penghasilan atas Pengalihan Partisipasi Interes pada Kegiatan Usaha Hulu Minyak dan Gas Bumi', sub: '27 hal • 4 BAB • 12 Pasal • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'pp-60-2008', level: 'pp', num: 'PP 60/2008', year: 2008, title: 'Sistem Pengendalian Intern Pemerintah', sub: '128 hal • 4 BAB • 61 Pasal', ready: true },
       { id: 'uu-30-2014', level: 'uu-pp', num: 'UU 30/2014', year: 2014, title: 'Administrasi Pemerintahan', sub: '99 hal • 14 BAB • 89 Pasal', ready: true },
       { id: 'uu-9-2016', level: 'uu-pp', num: 'UU 9/2016', year: 2016, title: 'Pencegahan dan Penanganan Krisis Sistem Keuangan', sub: '59 hal • 8 BAB • 55 Pasal • naskah asli (diubah UU 4/2023)', ready: true },
@@ -1721,7 +1729,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261221-192`;
+        s.src = `data/${folder}/${id}.js?v=20261221-200`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
