@@ -1163,6 +1163,7 @@
       { id: 'satu-perpres-16-2018', level: 'satu-naskah', num: 'Perpres 16/2018 jo. Perpres 46/2025', year: 2025, title: 'Pengadaan Barang/Jasa Pemerintah, versi terbaru', sub: 'Satu naskah • perubahan Perpres 12/2021 dan Perpres 46/2025 distabilo', ready: true },
       { id: 'satu-pp-27-2014', level: 'satu-naskah', num: 'PP 27/2014 jo. PP 28/2020', year: 2020, title: 'Pengelolaan Barang Milik Negara/Daerah, versi terbaru', sub: 'Satu naskah • perubahan PP 28/2020 distabilo • dengan penjelasan', ready: true },
       { id: 'satu-uu-23-2014', level: 'satu-naskah', num: 'UU 23/2014 jo. UU 6/2023', year: 2023, title: 'Pemerintahan Daerah, versi terbaru', sub: 'Satu naskah • perubahan Perpu 2/2014, UU 9/2015, dan Cipta Kerja Pasal 176 distabilo • dengan penjelasan • lampiran menyusul', ready: true },
+      { id: 'satu-uu-6-2014', level: 'satu-naskah', num: 'UU 6/2014 jo. UU 3/2024', year: 2024, title: 'Desa, versi terbaru', sub: 'Satu naskah • perubahan Cipta Kerja Pasal 117 dan UU 3/2024 distabilo • dengan penjelasan', ready: true },
       { id: 'satu-uu-30-2009', level: 'satu-naskah', num: 'UU 30/2009 jo. Perpu 2/2022', year: 2022, title: 'Ketenagalistrikan, versi terbaru', sub: 'Satu naskah • perubahan Cipta Kerja (UU 11/2020 lalu Perpu 2/2022) distabilo • dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-25-2007', level: 'satu-naskah', num: 'UU 25/2007 jo. Perpu 2/2022', year: 2022, title: 'Penanaman Modal, versi terbaru', sub: 'Satu naskah • perubahan Cipta Kerja (UU 11/2020 lalu Perpu 2/2022) distabilo • dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-5-1999', level: 'satu-naskah', num: 'UU 5/1999 jo. Perpu 2/2022', year: 2022, title: 'Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat, versi terbaru', sub: 'Satu naskah • perubahan Cipta Kerja (UU 11/2020 lalu Perpu 2/2022) distabilo • dengan penjelasan Perpu', ready: true },
@@ -1278,6 +1279,7 @@
       { id: 'uu-2-2015', level: 'uu-pp', num: 'UU 2/2015', year: 2015, title: 'Penetapan Perpu 2/2014 tentang Perubahan atas UU 23/2014 (Pemda) menjadi UU', sub: '15 hal • 2 Pasal • lampiran Perpu 2/2014 • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-9-2015', level: 'uu-pp', num: 'UU 9/2015', year: 2015, title: 'Perubahan Kedua atas UU 23/2014 tentang Pemerintahan Daerah', sub: '14 hal • Pasal I (6 angka) dan II • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-6-2014', level: 'uu-pp', num: 'UU 6/2014', year: 2014, title: 'Desa', sub: '103 hal • XVI BAB • 122 Pasal • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'uu-3-2024', level: 'uu-pp', num: 'UU 3/2024', year: 2024, title: 'Perubahan Kedua atas UU 6/2014 tentang Desa', sub: '31 hal • Pasal I (26 angka) dan II • dengan penjelasan • belum dikoreksi agy', ready: true },
       { id: 'uu-17-2023', level: 'uu-pp', num: 'UU 17/2023', year: 2023, title: 'Kesehatan', sub: '300 hal • XX BAB • 458 Pasal • omnibus, mencabut UU Kesehatan, Rumah Sakit, dll. • disalin AI, lengkap dengan penjelasan', ready: true },
       { id: 'uu-24-2007', level: 'uu-pp', num: 'UU 24/2007', year: 2007, title: 'Penanggulangan Bencana', sub: '50 hal • XIII BAB • 85 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-5-1990', level: 'uu-pp', num: 'UU 5/1990', year: 1990, title: 'Konservasi Sumber Daya Alam Hayati dan Ekosistemnya', sub: '28 hal • XIV BAB • 45 Pasal • diubah UU 32/2024 • dikonversi agy dari gambar', ready: true },
@@ -1627,7 +1629,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261221-106`;
+        s.src = `data/${folder}/${id}.js?v=20261221-108`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
