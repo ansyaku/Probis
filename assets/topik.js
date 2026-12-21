@@ -5,7 +5,7 @@ window.TOPIK = [
   { key: 'energy', nama: 'Energy', ikon: '⚡', warna: '#0a6b66', ket: 'Energi, migas, minerba, listrik, dan energi terbarukan',
     sub: [
       { nama: 'Energi dan kebijakan energi nasional', items: ['uu-30-2007', 'pp-40-2025', 'pp-33-2023', 'pp-25-2021', 'pp-19-2025', 'uu-10-1997', 'pp-2-2014', 'pp-54-2012', 'pp-61-2013'] },
-      { nama: 'Minyak dan gas bumi', items: ['satu-uu-22-2001', 'uu-22-2001', 'pp-35-2004', 'pp-34-2005', 'pp-55-2009', 'pp-36-2004', 'pp-30-2009', 'pp-67-2002', 'pp-49-2012', 'pp-79-2010', 'pp-27-2017', 'pp-53-2017', 'pp-93-2021'] },
+      { nama: 'Minyak dan gas bumi', items: ['satu-uu-22-2001', 'uu-22-2001', 'pp-35-2004', 'pp-34-2005', 'pp-55-2009', 'pp-36-2004', 'pp-30-2009', 'pp-67-2002', 'pp-49-2012', 'pp-79-2010', 'pp-27-2017', 'pp-53-2017', 'pp-93-2021', 'pp-27-2017'] },
       { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025'] },
       { nama: 'Ketenagalistrikan', items: ['satu-uu-30-2009', 'uu-30-2009', 'pp-14-2012', 'pp-23-2014', 'pp-62-2012'] },
       { nama: 'Panas bumi dan energi terbarukan', items: ['uu-21-2014', 'pp-7-2017'] }
@@ -15,15 +15,15 @@ window.TOPIK = [
       { nama: 'Transportasi jalan', items: ['satu-uu-22-2009', 'uu-22-2009', 'satu-uu-38-2004', 'uu-38-2004', 'uu-2-2022'] },
       { nama: 'Transportasi perkeretaapian', items: ['satu-uu-23-2007', 'uu-23-2007'] },
       { nama: 'Transportasi laut dan pelabuhan', items: ['satu-uu-17-2008', 'uu-17-2008', 'uu-66-2024', 'satu-uu-32-2014', 'uu-32-2014'] },
-      { nama: 'Transportasi udara dan bandar udara', items: ['satu-uu-1-2009', 'uu-1-2009', 'uu-21-2025', 'pp-70-2001'] },
+      { nama: 'Transportasi udara dan bandar udara', items: ['satu-uu-1-2009', 'uu-1-2009', 'uu-21-2025', 'pp-32-2021', 'pp-70-2001'] },
       { nama: 'Transportasi multimoda', items: [] }
     ] },
   { key: 'mineral', nama: 'Mineral', ikon: '⛏️', warna: '#7a5c1e', ket: 'Usaha pertambangan, pengawasan, reklamasi, dan penerimaan negara',
     sub: [
-      { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025'] },
+      { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025', 'pp-96-2021', 'pp-25-2024'] },
       { nama: 'Pembinaan dan pengawasan', items: ['pp-55-2010'] },
       { nama: 'Reklamasi dan pascatambang', items: ['pp-78-2010'] },
-      { nama: 'Perpajakan dan PNBP pertambangan', items: ['pp-37-2018', 'pp-19-2025'] }
+      { nama: 'Perpajakan dan PNBP pertambangan', items: ['pp-37-2018', 'pp-15-2022', 'pp-19-2025'] }
     ] },
   { key: 'health', nama: 'Health', ikon: '🩺', warna: '#a33b4f', ket: 'Kesehatan dan jaminan sosial kesehatan',
     sub: [
@@ -35,6 +35,7 @@ window.TOPIK = [
       { nama: 'Perlindungan dan pengelolaan lingkungan hidup', items: ['satu-uu-32-2009', 'uu-32-2009', 'uu-16-2016'] },
       { nama: 'Kehutanan dan konservasi', items: ['uu-41-1999', 'uu-19-2004', 'satu-uu-5-1990', 'uu-5-1990', 'uu-32-2024'] },
       { nama: 'Sumber daya air, kelautan, dan perikanan', items: ['satu-uu-17-2019', 'uu-17-2019', 'satu-uu-32-2014', 'uu-32-2014', 'satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009'] },
+      { nama: 'Pendanaan lingkungan hidup (BPDLH)', items: ['pp-46-2017', 'perpres-77-2018'] },
       { nama: 'Kebencanaan', items: ['uu-24-2007', 'perka-bnpb-2-2012'] }
     ] },
   { key: 'fiskal', nama: 'Fiskal', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara, anggaran, pajak, bea cukai, PNBP, utang, dan kekayaan negara',
@@ -46,7 +47,8 @@ window.TOPIK = [
       { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025'] },
       { nama: 'Pembiayaan dan utang negara', items: ['uu-24-2002', 'uu-19-2008', 'pp-10-2011'] },
       { nama: 'Kekayaan negara, piutang, dan lelang', items: ['satu-pp-27-2014', 'satu-uu-19-2003', 'pp-44-2005', 'pp-72-2016', 'pp-63-2019', 'perpres-75-2017', 'perpu-49-1960', 'pp-28-2022', 'pp-4-2026', 'stb-189-1908', 'pmk-122-2023', 'pmk-86-2024'] },
-      { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022'] }
+      { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022'] },
+      { nama: 'BUMN dan BLU khusus Kemenkeu (SMF, SMI, Geo Dipa, BPDP, BPDLH)', items: ['perpres-19-2005', 'perpres-1-2008', 'perpres-101-2016', 'perpres-100-2020', 'pp-66-2007', 'pp-62-2011', 'pp-24-2015', 'perpres-132-2024', 'pp-46-2017', 'perpres-77-2018'] }
     ] },
   { key: 'moneter', nama: 'Moneter', ikon: '💱', warna: '#5a3d8a', ket: 'Bank sentral dan kebijakan moneter',
     sub: [
@@ -61,6 +63,7 @@ window.TOPIK = [
       { nama: 'Pasar modal dan perdagangan berjangka', items: ['satu-uu-8-1995', 'satu-uu-32-1997', 'uu-10-2011'] },
       { nama: 'Perasuransian dan jaminan', items: ['satu-uu-40-2014', 'uu-42-1999'] },
       { nama: 'Stabilitas sistem keuangan', items: ['satu-uu-9-2016', 'pmk-64-2025', 'perpu-1-2020'] },
+      { nama: 'Pembiayaan sekunder perumahan dan infrastruktur (SMF, SMI)', items: ['perpres-19-2005', 'perpres-1-2008', 'perpres-101-2016', 'perpres-100-2020', 'pp-66-2007'] },
       { nama: 'Akuntan publik dan anti pencucian uang', items: ['uu-5-2011', 'uu-8-2010'] }
     ] },
   { key: 'spasial', nama: 'Spasial', ikon: '🗺️', warna: '#8a4b2a', ket: 'Agraria, tata ruang, kawasan, dan perkotaan',
