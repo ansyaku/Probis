@@ -22,7 +22,7 @@ window.TOPIK = [
   { key: 'mineral', nama: 'Mineral', ikon: '⛏️', warna: '#7a5c1e', ket: 'Usaha pertambangan, pengawasan, reklamasi, dan penerimaan negara',
     sub: [
       { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025', 'pp-96-2021', 'pp-25-2024', 'pp-39-2025'] },
-      { nama: 'Hilirisasi dan peningkatan nilai tambah', items: ['perpres-99-2026', 'keppres-1-2025', 'permen-esdm-25-2018', 'permen-esdm-11-2019', 'permen-esdm-17-2020', 'pp-28-2025', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023'] },
+      { nama: 'Hilirisasi dan peningkatan nilai tambah', items: ['perpres-99-2026', 'keppres-1-2025', 'permen-esdm-25-2018', 'permen-esdm-50-2018', 'permen-esdm-11-2019', 'permen-esdm-17-2020', 'pp-28-2025', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023'] },
       { nama: 'Pembinaan dan pengawasan', items: ['pp-55-2010'] },
       { nama: 'Reklamasi dan pascatambang', items: ['pp-78-2010'] },
       { nama: 'Perpajakan dan PNBP pertambangan', items: ['pp-37-2018', 'pp-15-2022', 'pp-19-2025'] }
@@ -50,7 +50,7 @@ window.TOPIK = [
       { nama: 'Pembiayaan dan utang negara', items: ['uu-24-2002', 'uu-19-2008', 'pp-10-2011'] },
       { nama: 'Kekayaan negara, piutang, dan lelang', items: ['satu-pp-27-2014', 'satu-uu-19-2003', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016', 'pp-63-2019', 'perpres-75-2017', 'perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'stb-189-1908', 'pmk-122-2023', 'pmk-86-2024'] },
       { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022'] },
-      { nama: 'BUMN dan BLU khusus Kemenkeu (SMF, SMI, Geo Dipa, BPDP, BPDLH)', items: ['perpres-19-2005', 'perpres-1-2008', 'perpres-101-2016', 'perpres-100-2020', 'pp-66-2007', 'pp-62-2011', 'pp-24-2015', 'perpres-132-2024', 'pp-46-2017', 'perpres-77-2018'] }
+      { nama: 'BUMN dan BLU khusus Kemenkeu (SMF, SMI, Geo Dipa, BPDP, BPDLH)', items: ['perpres-19-2005', 'perpres-1-2008', 'perpres-101-2016', 'perpres-100-2020', 'pp-66-2007', 'pp-62-2011', 'pp-24-2015', 'perpres-132-2024', 'perpres-132-2024', 'pp-46-2017', 'perpres-77-2018'] }
     ] },
   { key: 'moneter', nama: 'Moneter', ikon: '💱', warna: '#5a3d8a', ket: 'Bank sentral dan kebijakan moneter',
     sub: [

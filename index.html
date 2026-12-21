@@ -1254,6 +1254,7 @@
       { id: 'permen-esdm-19-2010', level: 'lainnya', num: 'Permen ESDM 19/2010', year: 2010, title: 'Pemanfaatan Gas Bumi untuk Bahan Bakar Gas yang Digunakan untuk Transportasi', sub: '7 hal • 4 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'permen-esdm-25-2018', level: 'lainnya', num: 'Permen ESDM 25/2018', year: 2018, title: 'Pengusahaan Pertambangan Mineral dan Batubara', sub: '95 hal • 16 BAB • 64 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'permen-esdm-11-2019', level: 'lainnya', num: 'Permen ESDM 11/2019', year: 2019, title: 'Perubahan Kedua atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 25 Tahun 2018 tentang Pengusahaan Pertambangan Mineral dan Batubara', sub: '7 hal • Pasal I dan II (2 angka) • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'permen-esdm-50-2018', level: 'lainnya', num: 'Permen ESDM 50/2018', year: 2018, title: 'Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 25 Tahun 2018 tentang Pengusahaan Pertambangan Mineral dan Batubara', sub: '6 hal • Pasal I dan II (2 angka) • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'stb-189-1908', level: 'lainnya', num: 'Stb. 1908-189', year: 1908, title: 'Peraturan Lelang (Vendu Reglement)', sub: '12 hal • 44 Pasal • terjemahan tidak resmi • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'kmk-158-2020', level: 'lainnya', num: 'KMK 158/KMK.01/2020', year: 2020, title: 'Peta Proses Bisnis Kementerian Keuangan', sub: '11 hal • Kode proses Level 0–2: manajemen (M), utama (I), dan pendukung (P)', ready: true },
       { id: 'kmk-1-km9-2025', level: 'pmk-kmk', num: 'KMK 1/KM.9/2025', year: 2025, title: 'Petunjuk Pelaksanaan Sistem Pengendalian Intern Terintegrasi di Lingkungan Kementerian Keuangan', sub: '89 hal • Penerapan SPI, RCM, pengawasan tiga lini, pelaporan, dan pembinaan UKI', ready: true },
@@ -1752,7 +1753,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261222-11`;
+        s.src = `data/${folder}/${id}.js?v=20261222-12`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -1995,6 +1996,6 @@
   <script src="data/peta-peraturan.js?p=20261220-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261222-1"></script>
+  <script src="assets/topik.js?p=20261222-2"></script>
 </body>
 </html>
