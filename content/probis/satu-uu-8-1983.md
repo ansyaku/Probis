@@ -3,7 +3,7 @@ id: satu-uu-8-1983
 kategori: satu-naskah
 nomor: "UU 8/1983 jo. UU 6/2023"
 tahun: 2023
-judul: "Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah (Satu Naskah)"
+judul: "Susunan Dalam Satu Naskah - Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah"
 status: "Konsolidasi tidak resmi"
 catatan: "Termasuk Pasal 112 UU 11/2020 dan Pasal 112 Perpu 2/2022 (ditetapkan UU 6/2023) beserta penjelasan Perpu, dari salinan AI lengkap kedua naskah. Konsolidasi tidak resmi; periksa PDF sebelum mengutip"
 sumber_pdf: "UU Nomor 8 Tahun 1983 - Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah.pdf; UU Nomor 11 Tahun 1994 - Perubahan atas UU Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah.pdf; UU Nomor 18 Tahun 2000 - Perubahan Kedua atas UU Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah.pdf; UU Nomor 42 Tahun 2009 - Perubahan Ketiga atas UU Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah.pdf; UU Nomor 7 Tahun 2021 - Harmonisasi Peraturan Perpajakan (Penjelasan).pdf; UU Nomor 7 Tahun 2021 - Harmonisasi Peraturan Perpajakan.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf; Perpu Nomor 2 Tahun 2022 - Cipta Kerja.pdf"

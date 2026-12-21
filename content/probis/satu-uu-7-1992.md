@@ -3,7 +3,7 @@ id: satu-uu-7-1992
 kategori: satu-naskah
 nomor: "UU 7/1992 jo. UU 4/2023"
 tahun: 2023
-judul: "Perbankan (Satu Naskah)"
+judul: "Susunan Dalam Satu Naskah - Perbankan"
 status: "Konsolidasi tidak resmi"
 catatan: "Diubah UU 10/1998, UU 11/2020 dan Perpu 2/2022 (Cipta Kerja) Pasal 78, dan UU 4/2023 (P2SK) Pasal 14, termasuk penjelasan. Naskah UU 7/1992 dan UU 10/1998 konversi Python, belum dikoreksi agy"
 sumber_pdf: "UU Nomor 7 Tahun 1992 - Perbankan.pdf; UU Nomor 10 Tahun 1998 - Perubahan atas UU Nomor 7 Tahun 1992 tentang Perbankan.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf; Perpu Nomor 2 Tahun 2022 - Cipta Kerja.pdf; UU Nomor 4 Tahun 2023 - Pengembangan dan Penguatan Sektor Keuangan.pdf"

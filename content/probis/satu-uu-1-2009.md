@@ -3,7 +3,7 @@ id: satu-uu-1-2009
 kategori: satu-naskah
 nomor: "UU 1/2009 jo. UU 21/2025"
 tahun: 2025
-judul: "Penerbangan (Satu Naskah)"
+judul: "Susunan Dalam Satu Naskah - Penerbangan"
 status: "Konsolidasi tidak resmi"
 catatan: "Termasuk Pasal 58 UU 11/2020 dan Pasal 58 Perpu 2/2022 (ditetapkan UU 6/2023) beserta penjelasan Perpu, dari salinan AI lengkap kedua naskah. Konsolidasi tidak resmi; periksa PDF sebelum mengutip"
 sumber_pdf: "UU Nomor 1 Tahun 2009 - Penerbangan.pdf; UU Nomor 21 Tahun 2025 - Pengelolaan Ruang Udara.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf; Perpu Nomor 2 Tahun 2022 - Cipta Kerja.pdf"

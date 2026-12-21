@@ -3,7 +3,7 @@ id: satu-uu-5-1990
 kategori: satu-naskah
 nomor: "UU 5/1990 jo. UU 32/2024"
 tahun: 2024
-judul: "Konservasi Sumber Daya Alam Hayati dan Ekosistemnya (Satu Naskah)"
+judul: "Susunan Dalam Satu Naskah - Konservasi Sumber Daya Alam Hayati dan Ekosistemnya"
 status: "Konsolidasi tidak resmi"
 catatan: "UU 5/1990 sebagaimana diubah UU 32/2024"
 sumber_pdf: "UU Nomor 5 Tahun 1990 - Konservasi Sumber Daya Alam Hayati dan Ekosistemnya.pdf; UU Nomor 32 Tahun 2024 - Perubahan atas UU Nomor 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya.pdf"

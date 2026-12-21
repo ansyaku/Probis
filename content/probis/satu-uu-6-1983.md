@@ -3,7 +3,7 @@ id: satu-uu-6-1983
 kategori: satu-naskah
 nomor: "UU 6/1983 jo. UU 6/2023"
 tahun: 2023
-judul: "Ketentuan Umum dan Tata Cara Perpajakan (Satu Naskah)"
+judul: "Susunan Dalam Satu Naskah - Ketentuan Umum dan Tata Cara Perpajakan"
 status: "Konsolidasi tidak resmi"
 catatan: "Termasuk Pasal 113 UU 11/2020 dan Pasal 113 Perpu 2/2022 (ditetapkan UU 6/2023) beserta penjelasan Perpu, dari salinan AI lengkap kedua naskah. Konsolidasi tidak resmi; periksa PDF sebelum mengutip"
 sumber_pdf: "UU Nomor 6 Tahun 1983 - Ketentuan Umum dan Tata Cara Perpajakan.pdf; UU Nomor 9 Tahun 1994 - Perubahan atas UU Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan.pdf; UU Nomor 16 Tahun 2000 - Perubahan Kedua atas UU Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan.pdf; UU Nomor 28 Tahun 2007 - Perubahan Ketiga atas UU Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan.pdf; UU Nomor 16 Tahun 2009 - Penetapan Perpu Nomor 5 Tahun 2008 tentang Perubahan Keempat atas UU Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan.pdf; UU Nomor 7 Tahun 2021 - Harmonisasi Peraturan Perpajakan.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf; Perpu Nomor 2 Tahun 2022 - Cipta Kerja.pdf"

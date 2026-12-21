@@ -3,7 +3,7 @@ id: satu-uu-4-2009
 kategori: satu-naskah
 nomor: "UU 4/2009 jo. UU 2/2025"
 tahun: 2025
-judul: "Pertambangan Mineral dan Batubara (Satu Naskah)"
+judul: "Susunan Dalam Satu Naskah - Pertambangan Mineral dan Batubara"
 status: "Konsolidasi tidak resmi"
 catatan: "Termasuk Pasal 39 UU 11/2020 dan Pasal 39 Perpu 2/2022 (ditetapkan UU 6/2023) beserta penjelasan Perpu, dari salinan AI lengkap kedua naskah. Konsolidasi tidak resmi; periksa PDF sebelum mengutip"
 sumber_pdf: "UU Nomor 4 Tahun 2009 - Pertambangan Mineral dan Batubara.pdf; UU Nomor 3 Tahun 2020 - Perubahan atas UU Nomor 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf; UU Nomor 2 Tahun 2025 - Perubahan Keempat atas UU Nomor 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara.pdf; Perpu Nomor 2 Tahun 2022 - Cipta Kerja.pdf"

@@ -3,7 +3,7 @@ id: satu-uu-6-2014
 kategori: satu-naskah
 nomor: "UU 6/2014 jo. UU 3/2024"
 tahun: 2024
-judul: "Desa (Satu Naskah)"
+judul: "Susunan Dalam Satu Naskah - Desa"
 status: "Konsolidasi tidak resmi"
 catatan: "Diubah Cipta Kerja (UU 11/2020, Perpu 2/2022) dan UU 3/2024. Naskah sumber konversi Python, belum dikoreksi agy"
 sumber_pdf: "UU Nomor 6 Tahun 2014 - Desa.pdf; UU Nomor 3 Tahun 2024 - Perubahan Kedua atas UU Nomor 6 Tahun 2014 tentang Desa.pdf"

@@ -3,7 +3,7 @@ id: satu-uu-5-1999
 kategori: satu-naskah
 nomor: "UU 5/1999 jo. Perpu 2/2022"
 tahun: 2022
-judul: "Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat (Satu Naskah)"
+judul: "Susunan Dalam Satu Naskah - Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat"
 status: "Konsolidasi tidak resmi"
 catatan: "Diubah UU 11/2020 (Cipta Kerja) Pasal 118, lalu Perpu 2/2022 (ditetapkan UU 6/2023) Pasal 118 termasuk penjelasannya"
 sumber_pdf: "UU Nomor 5 Tahun 1999 - Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf; Perpu Nomor 2 Tahun 2022 - Cipta Kerja.pdf"

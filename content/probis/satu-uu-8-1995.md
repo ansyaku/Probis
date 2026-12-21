@@ -3,7 +3,7 @@ id: satu-uu-8-1995
 kategori: satu-naskah
 nomor: "UU 8/1995 jo. UU 4/2023"
 tahun: 2023
-judul: "Pasar Modal (Satu Naskah)"
+judul: "Susunan Dalam Satu Naskah - Pasar Modal"
 status: "Konsolidasi tidak resmi"
 catatan: "UU 8/1995 sebagaimana diubah UU 4/2023 (P2SK) Pasal 22"
 sumber_pdf: "UU Nomor 8 Tahun 1995 - Pasar Modal.pdf; UU Nomor 4 Tahun 2023 - Pengembangan dan Penguatan Sektor Keuangan.pdf"

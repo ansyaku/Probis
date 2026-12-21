@@ -3,7 +3,7 @@ id: satu-uu-9-2016
 kategori: satu-naskah
 nomor: "UU 9/2016 jo. UU 4/2023"
 tahun: 2023
-judul: "Pencegahan dan Penanganan Krisis Sistem Keuangan (Satu Naskah)"
+judul: "Susunan Dalam Satu Naskah - Pencegahan dan Penanganan Krisis Sistem Keuangan"
 status: "Konsolidasi tidak resmi"
 catatan: "UU 9/2016 sebagaimana diubah UU 4/2023 Pasal 6 dan Pasal 276. Stabilo kuning = perubahan 1"
 sumber_pdf: "UU Nomor 9 Tahun 2016 - Pencegahan dan Penanganan Krisis Sistem Keuangan.pdf; UU Nomor 4 Tahun 2023 - Pengembangan dan Penguatan Sektor Keuangan.pdf"

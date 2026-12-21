@@ -3,7 +3,7 @@ id: satu-uu-7-1983
 kategori: satu-naskah
 nomor: "UU 7/1983 jo. UU 6/2023"
 tahun: 2023
-judul: "Pajak Penghasilan (Satu Naskah)"
+judul: "Susunan Dalam Satu Naskah - Pajak Penghasilan"
 status: "Konsolidasi tidak resmi"
 catatan: "Termasuk Pasal 111 UU 11/2020 dan Pasal 111 Perpu 2/2022 (ditetapkan UU 6/2023) beserta penjelasan Perpu, dari salinan AI lengkap kedua naskah. Konsolidasi tidak resmi; periksa PDF sebelum mengutip"
 sumber_pdf: "UU Nomor 7 Tahun 1983 - Pajak Penghasilan.pdf; UU Nomor 7 Tahun 1991 - Perubahan atas UU Nomor 7 Tahun 1983 tentang Pajak Penghasilan.pdf; UU Nomor 10 Tahun 1994 - Perubahan atas UU Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah diubah dengan UU Nomor 7 Tahun 1991.pdf; UU Nomor 17 Tahun 2000 - Perubahan Ketiga atas UU Nomor 7 Tahun 1983 tentang Pajak Penghasilan.pdf; UU Nomor 36 Tahun 2008 - Perubahan Keempat atas UU Nomor 7 Tahun 1983 tentang Pajak Penghasilan.pdf; UU Nomor 7 Tahun 2021 - Harmonisasi Peraturan Perpajakan (Penjelasan).pdf; UU Nomor 7 Tahun 2021 - Harmonisasi Peraturan Perpajakan.pdf; UU Nomor 11 Tahun 2020 - Cipta Kerja.pdf; Perpu Nomor 2 Tahun 2022 - Cipta Kerja.pdf"

@@ -3,7 +3,7 @@ id: satu-perpres-16-2018
 kategori: satu-naskah
 nomor: "Perpres 16/2018 jo. Perpres 46/2025"
 tahun: 2025
-judul: "Pengadaan Barang/Jasa Pemerintah (Satu Naskah)"
+judul: "Susunan Dalam Satu Naskah - Pengadaan Barang/Jasa Pemerintah"
 status: "Konsolidasi tidak resmi"
 catatan: "Diubah Perpres 12/2021 dan Perpres 46/2025. Naskah sumber disalin AI dari gambar halaman"
 sumber_pdf: "Perpres Nomor 16 Tahun 2018 - Pengadaan Barang-Jasa Pemerintah.pdf; Perpres Nomor 12 Tahun 2021 - Perubahan atas Perpres Nomor 16 Tahun 2018 tentang Pengadaan Barang-Jasa Pemerintah.pdf; Perpres Nomor 46 Tahun 2025 - Perubahan Kedua atas Perpres Nomor 16 Tahun 2018 tentang Pengadaan Barang-Jasa Pemerintah.pdf"
