@@ -29,6 +29,39 @@ window.TOPIK = [
     sub: [
       { nama: 'Kesehatan', items: ['uu-17-2023'] },
       { nama: 'Jaminan sosial kesehatan', items: ['satu-uu-40-2004', 'uu-40-2004', 'satu-uu-24-2011', 'uu-24-2011'] }
+    ] },
+  { key: 'lingkungan', nama: 'Lingkungan', ikon: '🌿', warna: '#2f6b3a', ket: 'Lingkungan hidup, kehutanan, konservasi, air, kelautan, ruang, dan bencana',
+    sub: [
+      { nama: 'Perlindungan dan pengelolaan lingkungan hidup', items: ['satu-uu-32-2009', 'uu-32-2009', 'uu-16-2016'] },
+      { nama: 'Kehutanan dan konservasi', items: ['uu-41-1999', 'uu-19-2004', 'satu-uu-5-1990', 'uu-5-1990', 'uu-32-2024'] },
+      { nama: 'Sumber daya air, kelautan, dan perikanan', items: ['satu-uu-17-2019', 'uu-17-2019', 'satu-uu-32-2014', 'uu-32-2014', 'satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009'] },
+      { nama: 'Penataan ruang, pertanahan, dan kebencanaan', items: ['uu-26-2007', 'uu-5-1960', 'uu-24-2007', 'perka-bnpb-2-2012'] }
+    ] },
+  { key: 'fiskal', nama: 'Fiskal', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara, anggaran, pajak, bea cukai, PNBP, utang, dan kekayaan negara',
+    sub: [
+      { nama: 'Keuangan negara dan perbendaharaan', items: ['uu-17-2003', 'uu-1-2004', 'uu-15-2004', 'pp-39-2007', 'pp-23-2005', 'pp-74-2012', 'pp-71-2010', 'pp-8-2006'] },
+      { nama: 'Perencanaan dan penganggaran', items: ['uu-25-2004', 'pp-17-2017', 'permen-ppn-4-2026', 'pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026'] },
+      { nama: 'Perpajakan', items: ['satu-uu-6-1983', 'satu-uu-7-1983', 'satu-uu-8-1983', 'uu-7-2021', 'uu-19-2000'] },
+      { nama: 'Kepabeanan dan cukai', items: ['satu-uu-10-1995', 'satu-uu-11-1995'] },
+      { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025'] },
+      { nama: 'Pembiayaan dan utang negara', items: ['uu-24-2002', 'uu-19-2008', 'pp-10-2011'] },
+      { nama: 'Kekayaan negara, piutang, dan lelang', items: ['satu-pp-27-2014', 'satu-uu-19-2003', 'pp-44-2005', 'pp-72-2016', 'pp-63-2019', 'perpres-75-2017', 'perpu-49-1960', 'pp-28-2022', 'pp-4-2026', 'stb-189-1908', 'pmk-122-2023', 'pmk-86-2024'] },
+      { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022'] }
+    ] },
+  { key: 'moneter', nama: 'Moneter', ikon: '💱', warna: '#5a3d8a', ket: 'Bank sentral dan kebijakan moneter',
+    sub: [
+      { nama: 'Bank Indonesia dan kebijakan moneter', items: ['satu-uu-23-1999', 'uu-23-1999', 'uu-3-2004', 'uu-6-2009'] },
+      { nama: 'Koordinasi stabilitas dan penanganan krisis', items: ['satu-uu-9-2016', 'perpu-1-2020', 'uu-2-2020'] }
+    ] },
+  { key: 'sektor-keuangan', nama: 'Sektor Keuangan', ikon: '🏦', warna: '#1d5c7a', ket: 'Perbankan, OJK, LPS, pasar modal, asuransi, dan stabilitas sistem keuangan',
+    sub: [
+      { nama: 'Pengembangan dan penguatan sektor keuangan', items: ['uu-4-2023'] },
+      { nama: 'Perbankan', items: ['satu-uu-7-1992', 'uu-7-1992', 'uu-10-1998', 'pp-21-2018', 'pp-34-2023'] },
+      { nama: 'Pengawasan jasa keuangan dan penjaminan simpanan', items: ['satu-uu-21-2011', 'satu-uu-24-2004', 'uu-7-2009'] },
+      { nama: 'Pasar modal dan perdagangan berjangka', items: ['satu-uu-8-1995', 'satu-uu-32-1997', 'uu-10-2011'] },
+      { nama: 'Perasuransian dan jaminan', items: ['satu-uu-40-2014', 'uu-42-1999'] },
+      { nama: 'Stabilitas sistem keuangan', items: ['satu-uu-9-2016', 'pmk-64-2025', 'perpu-1-2020'] },
+      { nama: 'Akuntan publik dan anti pencucian uang', items: ['uu-5-2011', 'uu-8-2010'] }
     ] }
 ];
 
