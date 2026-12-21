@@ -1649,7 +1649,10 @@
       document.getElementById('sdsn-catalog-screen').style.display = 'none';
       document.getElementById('sdsn-reader-screen').style.display = 'block';
       document.getElementById('doc-category').textContent = row.catLabel;
-      document.getElementById('doc-title').textContent = `${row.num} — ${row.title}`;
+      const awalSN = 'Susunan Dalam Satu Naskah - ';
+      document.getElementById('doc-title').textContent = row.title.startsWith(awalSN)
+        ? `${awalSN}${row.num} — ${row.title.slice(awalSN.length)}`
+        : `${row.num} — ${row.title}`;
       document.getElementById('doc-meta').innerHTML = `<span class="meta-chip">${row.catLabel}</span><span class="meta-chip">Tahun ${row.year}</span>`;
       document.getElementById('reader-body').innerHTML = '<div class="loading-state">⏳ Memuat naskah lengkap...</div>';
       document.getElementById('outline-list').innerHTML = '';
