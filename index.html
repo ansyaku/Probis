@@ -1157,6 +1157,7 @@
       { id: 'satu-uu-4-2009', level: 'satu-naskah', num: 'UU 4/2009 jo. UU 2/2025', year: 2025, title: 'Pertambangan Mineral dan Batubara (UU Minerba)', sub: 'Satu naskah • Pasal 39 UU 11/2020 lalu Perpu 2/2022 distabilo, dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-19-2003', level: 'satu-naskah', num: 'UU 19/2003 jo. UU 16/2025', year: 2025, title: 'Badan Usaha Milik Negara (UU BUMN)', sub: 'Satu naskah • Pasal 120 UU 11/2020 lalu Perpu 2/2022 distabilo, dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-11-2020', level: 'satu-naskah', num: 'UU 11/2020 jo. Perpu 2/2022', year: 2022, title: 'Cipta Kerja, versi terbaru', sub: 'Satu naskah • teks Perpu 2/2022 (UU 6/2023) • 477 bagian yang beda dari UU 11/2020 diberi kotak • pembandingan otomatis', ready: true },
+      { id: 'satu-uu-7-1992', level: 'satu-naskah', num: 'UU 7/1992 jo. UU 4/2023', year: 2023, title: 'Perbankan, versi terbaru', sub: 'Satu naskah • perubahan UU 10/1998, Cipta Kerja, dan P2SK distabilo • dengan penjelasan • sumber belum dikoreksi agy', ready: true },
       { id: 'satu-uu-30-2009', level: 'satu-naskah', num: 'UU 30/2009 jo. Perpu 2/2022', year: 2022, title: 'Ketenagalistrikan, versi terbaru', sub: 'Satu naskah • perubahan Cipta Kerja (UU 11/2020 lalu Perpu 2/2022) distabilo • dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-25-2007', level: 'satu-naskah', num: 'UU 25/2007 jo. Perpu 2/2022', year: 2022, title: 'Penanaman Modal, versi terbaru', sub: 'Satu naskah • perubahan Cipta Kerja (UU 11/2020 lalu Perpu 2/2022) distabilo • dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-5-1999', level: 'satu-naskah', num: 'UU 5/1999 jo. Perpu 2/2022', year: 2022, title: 'Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat, versi terbaru', sub: 'Satu naskah • perubahan Cipta Kerja (UU 11/2020 lalu Perpu 2/2022) distabilo • dengan penjelasan Perpu', ready: true },
@@ -1254,6 +1255,8 @@
       { id: 'uu-39-2014', level: 'uu-pp', num: 'UU 39/2014', year: 2014, title: 'Perkebunan', sub: '74 hal • XIX BAB • 118 Pasal • diubah Cipta Kerja • PDF pindaian, disalin AI, lengkap dengan penjelasan', ready: true },
       { id: 'uu-22-2019', level: 'uu-pp', num: 'UU 22/2019', year: 2019, title: 'Sistem Budi Daya Pertanian Berkelanjutan', sub: '71 hal • XXII BAB • 132 Pasal • diubah Cipta Kerja • PDF pindaian, disalin AI, lengkap dengan penjelasan', ready: true },
       { id: 'uu-23-2019', level: 'uu-pp', num: 'UU 23/2019', year: 2019, title: 'Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara', sub: '54 hal • X BAB • 87 Pasal • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'uu-7-1992', level: 'uu-pp', num: 'UU 7/1992', year: 1992, title: 'Perbankan', sub: '68 hal • X BAB • 61 Pasal • dengan penjelasan • diubah UU 10/1998, Cipta Kerja, P2SK • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'uu-10-1998', level: 'uu-pp', num: 'UU 10/1998', year: 1998, title: 'Perubahan atas UU 7/1992 tentang Perbankan', sub: '63 hal • Pasal I (43 angka) dan II • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-17-2023', level: 'uu-pp', num: 'UU 17/2023', year: 2023, title: 'Kesehatan', sub: '300 hal • XX BAB • 458 Pasal • omnibus, mencabut UU Kesehatan, Rumah Sakit, dll. • disalin AI, lengkap dengan penjelasan', ready: true },
       { id: 'uu-24-2007', level: 'uu-pp', num: 'UU 24/2007', year: 2007, title: 'Penanggulangan Bencana', sub: '50 hal • XIII BAB • 85 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-5-1990', level: 'uu-pp', num: 'UU 5/1990', year: 1990, title: 'Konservasi Sumber Daya Alam Hayati dan Ekosistemnya', sub: '28 hal • XIV BAB • 45 Pasal • diubah UU 32/2024 • dikonversi agy dari gambar', ready: true },
@@ -1600,7 +1603,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261221-62`;
+        s.src = `data/${folder}/${id}.js?v=20261221-65`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
