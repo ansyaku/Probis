@@ -1215,6 +1215,10 @@
       { id: 'satu-uu-40-2004', level: 'satu-naskah', num: 'UU 40/2004 jo. UU 4/2023', year: 2023, title: 'Susunan Dalam Satu Naskah - Sistem Jaminan Sosial Nasional', sub: 'Satu naskah • perubahan Cipta Kerja (UU 11/2020, Perpu 2/2022) dan P2SK distabilo • dengan penjelasan • sumber belum dikoreksi agy', ready: true },
       { id: 'satu-uu-30-2002', level: 'satu-naskah', num: 'UU 30/2002 jo. UU 19/2019', year: 2019, title: 'Susunan Dalam Satu Naskah - Komisi Pemberantasan Tindak Pidana Korupsi', sub: 'Satu naskah • perubahan Perpu 1/2015 (UU 10/2015) dan UU 19/2019 distabilo • dengan penjelasan • sumber belum dikoreksi agy', ready: true },
       { id: 'satu-perpres-16-2018', level: 'satu-naskah', num: 'Perpres 16/2018 jo. Perpres 46/2025', year: 2025, title: 'Susunan Dalam Satu Naskah - Pengadaan Barang/Jasa Pemerintah', sub: 'Satu naskah • perubahan Perpres 12/2021 dan Perpres 46/2025 distabilo', ready: true },
+      { id: 'satu-pp-35-2004', level: 'satu-naskah', num: 'PP 35/2004 jo. PP 34/2005 jo. PP 55/2009', year: 2009, title: 'Susunan Dalam Satu Naskah - Kegiatan Usaha Hulu Minyak dan Gas Bumi', sub: 'Satu naskah • perubahan PP 34/2005 dan PP 55/2009 distabilo • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'satu-pp-36-2004', level: 'satu-naskah', num: 'PP 36/2004 jo. PP 30/2009', year: 2009, title: 'Susunan Dalam Satu Naskah - Kegiatan Usaha Hilir Minyak dan Gas Bumi', sub: 'Satu naskah • perubahan PP 30/2009 distabilo • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'satu-pp-14-2012', level: 'satu-naskah', num: 'PP 14/2012 jo. PP 23/2014', year: 2014, title: 'Susunan Dalam Satu Naskah - Kegiatan Usaha Penyediaan Tenaga Listrik', sub: 'Satu naskah • perubahan PP 23/2014 distabilo • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'satu-pp-67-2002', level: 'satu-naskah', num: 'PP 67/2002 jo. PP 49/2012', year: 2012, title: 'Susunan Dalam Satu Naskah - Badan Pengatur Penyediaan dan Pendistribusian Bahan Bakar Minyak dan Kegiatan Usaha Pengangkutan Gas Bumi melalui Pipa', sub: 'Satu naskah • perubahan PP 49/2012 distabilo • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'satu-pp-27-2014', level: 'satu-naskah', num: 'PP 27/2014 jo. PP 28/2020', year: 2020, title: 'Susunan Dalam Satu Naskah - Pengelolaan Barang Milik Negara/Daerah', sub: 'Satu naskah • perubahan PP 28/2020 distabilo • dengan penjelasan', ready: true },
       { id: 'satu-uu-23-2014', level: 'satu-naskah', num: 'UU 23/2014 jo. UU 6/2023', year: 2023, title: 'Susunan Dalam Satu Naskah - Pemerintahan Daerah', sub: 'Satu naskah • perubahan Perpu 2/2014, UU 9/2015, dan Cipta Kerja Pasal 176 distabilo • dengan penjelasan • lampiran menyusul', ready: true },
       { id: 'satu-uu-6-2014', level: 'satu-naskah', num: 'UU 6/2014 jo. UU 3/2024', year: 2024, title: 'Susunan Dalam Satu Naskah - Desa', sub: 'Satu naskah • perubahan Cipta Kerja Pasal 117 dan UU 3/2024 distabilo • dengan penjelasan', ready: true },
@@ -1729,7 +1733,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261221-200`;
+        s.src = `data/${folder}/${id}.js?v=20261221-204`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -1972,6 +1976,6 @@
   <script src="data/peta-peraturan.js?p=20261220-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261221-9"></script>
+  <script src="assets/topik.js?p=20261221-10"></script>
 </body>
 </html>
