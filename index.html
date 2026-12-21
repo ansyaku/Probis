@@ -1192,6 +1192,7 @@
       { id: 'satu-uu-8-1983', level: 'satu-naskah', num: 'UU 8/1983 jo. UU 6/2023', year: 2023, title: 'Susunan Dalam Satu Naskah - Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah (UU PPN)', sub: 'Satu naskah • Pasal 112 UU 11/2020 lalu Perpu 2/2022 distabilo, dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-6-1983', level: 'satu-naskah', num: 'UU 6/1983 jo. UU 6/2023', year: 2023, title: 'Susunan Dalam Satu Naskah - Ketentuan Umum dan Tata Cara Perpajakan (UU KUP)', sub: 'Satu naskah • Pasal 113 UU 11/2020 lalu Perpu 2/2022 distabilo, dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-9-2016', level: 'satu-naskah', num: 'UU 9/2016 jo. UU 4/2023', year: 2023, title: 'Susunan Dalam Satu Naskah - Pencegahan dan Penanganan Krisis Sistem Keuangan (UU PPKSK)', sub: 'Satu naskah • 43 angka perubahan (UU 4/2023 Pasal 6 dan 276) distabilo • kotak per pasal yang berubah', ready: true },
+      { id: 'stb-189-1908', level: 'lainnya', num: 'Stb. 1908-189', year: 1908, title: 'Peraturan Lelang (Vendu Reglement)', sub: '12 hal • 44 Pasal • terjemahan tidak resmi • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'kmk-158-2020', level: 'lainnya', num: 'KMK 158/KMK.01/2020', year: 2020, title: 'Peta Proses Bisnis Kementerian Keuangan', sub: '11 hal • Kode proses Level 0–2: manajemen (M), utama (I), dan pendukung (P)', ready: true },
       { id: 'kmk-1-km9-2025', level: 'pmk-kmk', num: 'KMK 1/KM.9/2025', year: 2025, title: 'Petunjuk Pelaksanaan Sistem Pengendalian Intern Terintegrasi di Lingkungan Kementerian Keuangan', sub: '89 hal • Penerapan SPI, RCM, pengawasan tiga lini, pelaporan, dan pembinaan UKI', ready: true },
       { id: 'pmk-222-2021', level: 'pmk-kmk', num: 'PMK 222/PMK.01/2021', year: 2021, title: 'Manajemen Risiko Pengelolaan Keuangan Negara', sub: '21 hal • 4 BAB • 18 Pasal', ready: true },
@@ -1199,6 +1200,7 @@
       { id: 'kmk-269-2021', level: 'pmk-kmk', num: 'KMK 269/KMK.01/2021', year: 2021, title: 'Tata Kelola Data di Lingkungan Kementerian Keuangan', sub: '21 hal • Walidata, Produsen Data, forum Data, dan pemanfaatan Data', ready: true },
       { id: 'pmk-122-2023', level: 'pmk-kmk', num: 'PMK 122/2023', year: 2023, title: 'Petunjuk Pelaksanaan Lelang', sub: '196 hal • XI BAB • 118 Pasal • lampiran A–M beserta format risalah, register, dan laporan • tabel disalin AI dari gambar halaman', ready: true },
       { id: 'pmk-86-2024', level: 'pmk-kmk', num: 'PMK 86/2024', year: 2024, title: 'Risalah Lelang', sub: '92 hal • IX BAB • 37 Pasal • lampiran standar dan format Minuta, Salinan, Kutipan, dan Grosse Risalah Lelang • tabel disalin AI dari gambar halaman', ready: true },
+      { id: 'pmk-54-2026', level: 'pmk-kmk', num: 'PMK 54/2026', year: 2026, title: 'Standar Biaya Masukan', sub: '12 hal • 6 Pasal • Lampiran I (batas tertinggi) dan II (dapat dilampaui), tanpa tabel besaran • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'pmk-10-2015', level: 'pmk-kmk', num: 'PMK 10/PMK.09/2015', year: 2015, title: 'Standar Reviu atas Laporan Keuangan Bendahara Umum Negara', sub: '198 hal • 5 Pasal • Standar Reviu, Juknis Reviu, Format 1–18', ready: true },
       { id: 'pmk-255-2015', level: 'pmk-kmk', num: 'PMK 255/PMK.09/2015', year: 2015, title: 'Standar Reviu atas Laporan Keuangan Kementerian Negara/Lembaga', sub: '166 hal • 5 Pasal • Standar Reviu, Juknis Reviu, Format 1–14', ready: true },
       { id: 'pmk-239-2016', level: 'pmk-kmk', num: 'PMK 239/PMK.09/2016', year: 2016, title: 'Evaluasi atas Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah di Lingkungan Kementerian Keuangan', sub: '9 hal • 5 BAB • 12 Pasal', ready: true },
@@ -1649,7 +1651,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261221-168`;
+        s.src = `data/${folder}/${id}.js?v=20261221-170`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
