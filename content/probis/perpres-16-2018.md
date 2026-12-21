@@ -1,6 +1,6 @@
 ---
 id: perpres-16-2018
-kategori: uu-pp
+kategori: perpres
 nomor: "Perpres Nomor 16 Tahun 2018"
 tahun: 2018
 judul: "Pengadaan Barang/Jasa Pemerintah"

@@ -1,6 +1,6 @@
 ---
 id: perpres-29-2014
-kategori: uu-pp
+kategori: perpres
 nomor: "Perpres Nomor 29 Tahun 2014"
 tahun: 2014
 judul: "Sistem Akuntabilitas Kinerja Instansi Pemerintah"

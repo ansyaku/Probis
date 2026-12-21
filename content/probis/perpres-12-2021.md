@@ -1,6 +1,6 @@
 ---
 id: perpres-12-2021
-kategori: uu-pp
+kategori: perpres
 nomor: "Perpres Nomor 12 Tahun 2021"
 tahun: 2021
 judul: "Perubahan atas Perpres 16/2018 tentang Pengadaan Barang/Jasa Pemerintah"
