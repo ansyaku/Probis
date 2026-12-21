@@ -1139,7 +1139,8 @@
     // Kategori. Menambah atau mengganti kategori cukup di sini; urutannya dipakai untuk pengurutan.
     const kategori = [
       { key: 'satu-naskah', label: 'Satu Naskah' },
-      { key: 'uu-pp', label: 'UU / Perpu' },
+      { key: 'uu-pp', label: 'UU' },
+      { key: 'perpu', label: 'Perpu' },
       { key: 'pp', label: 'PP' },
       { key: 'perpres', label: 'Perpres' },
       { key: 'pmk-kmk', label: 'PMK / KMK' },
@@ -1291,7 +1292,7 @@
       { id: 'uu-11-2009', level: 'uu-pp', num: 'UU 11/2009', year: 2009, title: 'Kesejahteraan Sosial', sub: '46 hal • XI BAB • 60 Pasal • konversi Python, belum diperiksa', ready: true },
       { id: 'uu-14-2019', level: 'uu-pp', num: 'UU 14/2019', year: 2019, title: 'Pekerja Sosial', sub: '46 hal • XII BAB • 69 Pasal • konversi Python, belum diperiksa', ready: true },
       { id: 'uu-24-2019', level: 'uu-pp', num: 'UU 24/2019', year: 2019, title: 'Ekonomi Kreatif', sub: '21 hal • VII BAB • 34 Pasal • konversi Python, belum diperiksa', ready: true },
-      { id: 'perpu-2-2022', level: 'uu-pp', num: 'Perpu 2/2022', year: 2022, title: 'Cipta Kerja', sub: 'Ditetapkan jadi UU dengan UU 6/2023 • mencabut UU 11/2020 • 1.117 hal • XV BAB • 186 Pasal • disalin AI, lengkap dengan penjelasan', ready: true },
+      { id: 'perpu-2-2022', level: 'perpu', num: 'Perpu 2/2022', year: 2022, title: 'Cipta Kerja', sub: 'Ditetapkan jadi UU dengan UU 6/2023 • mencabut UU 11/2020 • 1.117 hal • XV BAB • 186 Pasal • disalin AI, lengkap dengan penjelasan', ready: true },
       { id: 'uu-11-2020', level: 'uu-pp', num: 'UU 11/2020', year: 2020, title: 'Cipta Kerja', sub: 'Dicabut, diganti Perpu 2/2022 (UU 6/2023) • 1.187 hal • XV BAB • 186 Pasal • disalin AI, lengkap dengan penjelasan', ready: true, revoked: true },
       { id: 'uu-32-2009', level: 'uu-pp', num: 'UU 32/2009', year: 2009, title: 'Perlindungan dan Pengelolaan Lingkungan Hidup', sub: '110 hal • XVII BAB • 127 Pasal • diubah Cipta Kerja • konversi Python, belum diperiksa', ready: true },
       { id: 'uu-17-2019', level: 'uu-pp', num: 'UU 17/2019', year: 2019, title: 'Sumber Daya Air', sub: '90 hal • XVI BAB • 79 Pasal • diubah Cipta Kerja • dikonversi Codex dari gambar', ready: true },
@@ -1325,7 +1326,7 @@
       { id: 'uu-18-2000', level: 'uu-pp', num: 'UU 18/2000', year: 2000, title: 'Perubahan Kedua atas UU 8/1983 tentang PPN Barang dan Jasa dan PPnBM', sub: '43 hal • Perubahan kedua UU PPN • konversi Python, belum diperiksa agy', ready: true },
       { id: 'uu-42-2009', level: 'uu-pp', num: 'UU 42/2009', year: 2009, title: 'Perubahan Ketiga atas UU 8/1983 tentang PPN Barang dan Jasa dan PPnBM', sub: '73 hal • Perubahan ketiga UU PPN • konversi Python, belum diperiksa agy', ready: true },
       { id: 'uu-7-2021', level: 'uu-pp', num: 'UU 7/2021', year: 2021, title: 'Harmonisasi Peraturan Perpajakan (HPP)', sub: '236 hal • IX BAB • 19 Pasal • mengubah KUP, PPh, PPN, Cukai • konversi Python, belum diperiksa agy', ready: true },
-      { id: 'perpu-1-2020', level: 'uu-pp', num: 'Perpu 1/2020', year: 2020, title: 'Kebijakan Keuangan Negara dan Stabilitas Sistem Keuangan untuk Penanganan Pandemi COVID-19', sub: '46 hal • 5 BAB • 29 Pasal • ditetapkan menjadi UU 2/2020', ready: true },
+      { id: 'perpu-1-2020', level: 'perpu', num: 'Perpu 1/2020', year: 2020, title: 'Kebijakan Keuangan Negara dan Stabilitas Sistem Keuangan untuk Penanganan Pandemi COVID-19', sub: '46 hal • 5 BAB • 29 Pasal • ditetapkan menjadi UU 2/2020', ready: true },
       { id: 'uu-4-2023', level: 'uu-pp', num: 'UU 4/2023', year: 2023, title: 'Pengembangan dan Penguatan Sektor Keuangan (P2SK)', sub: '819 hal • penjelasan hal 635–786 hasil konversi otomatis, cek PDF sebelum mengutip', ready: true },
       { id: 'pp-21-2018', level: 'pp', num: 'PP 21/2018', year: 2018, title: 'Tata Cara Penghapusbukuan dan Penghapustagihan Aset yang Tersisa dari Program Restrukturisasi Perbankan', sub: '13 hal • 4 BAB • 10 Pasal', ready: true },
       { id: 'pp-34-2023', level: 'pp', num: 'PP 34/2023', year: 2023, title: 'Besaran Bagian Premi untuk Pendanaan Program Restrukturisasi Perbankan', sub: '19 hal • 11 BAB • 17 Pasal • lampiran tabel', ready: true },
@@ -1629,7 +1630,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261221-108`;
+        s.src = `data/${folder}/${id}.js?v=20261221-110`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
