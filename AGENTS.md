@@ -33,7 +33,7 @@ Web statis ini punya tiga tab: **Peta Peraturan** (peta hubungan UU sampai pedom
 ### Format sumber: Markdown (`.md`)
 
 - 1 file `.md` per naskah dengan **YAML frontmatter**: `id`, `kategori`, `nomor`, `tahun`, `judul`, `status`, `catatan`, `sumber_pdf`, `halaman`. Beberapa PDF dalam satu naskah dipisah `; ` di `sumber_pdf`. Dokumen tanpa nomor: `nomor` diisi sebutan singkatnya.
-- `kategori` sementara: `perpres` (Peraturan Presiden), `peta-proses`, `sop`, `pmk-kmk`, `perirjen`, `se-nd`, `lainnya`. Daftarnya ada di `kategori` pada `index.html` dan boleh diganti setelah dokumennya masuk.
+- `kategori`: `satu-naskah`, `uu-pp` (UU / Perpu), `pp`, `perpres`, `pmk-kmk`, `perirjen`, `se-nd`, `lainnya` (termasuk SOP dan peta proses bisnis). Daftarnya ada di `kategori` pada `index.html`.
 - Baris katalog ditambahkan di `catalogRows` pada `index.html`. `level` diisi kunci kategori; label dan urutannya otomatis.
 - Heading yang konsisten (`##` lalu `###`) membentuk daftar isi di panel kanan.
 - Bagan disimpan sebagai `assets/images/<id>-bagan-<hal>.png` dan dipanggil dengan `![keterangan](assets/images/...)` pada baris tersendiri.
