@@ -1161,6 +1161,7 @@
       { id: 'satu-uu-7-1992', level: 'satu-naskah', num: 'UU 7/1992 jo. UU 4/2023', year: 2023, title: 'Perbankan, versi terbaru', sub: 'Satu naskah • perubahan UU 10/1998, Cipta Kerja, dan P2SK distabilo • dengan penjelasan • sumber belum dikoreksi agy', ready: true },
       { id: 'satu-uu-40-2004', level: 'satu-naskah', num: 'UU 40/2004 jo. UU 4/2023', year: 2023, title: 'Sistem Jaminan Sosial Nasional, versi terbaru', sub: 'Satu naskah • perubahan Cipta Kerja (UU 11/2020, Perpu 2/2022) dan P2SK distabilo • dengan penjelasan • sumber belum dikoreksi agy', ready: true },
       { id: 'satu-uu-30-2002', level: 'satu-naskah', num: 'UU 30/2002 jo. UU 19/2019', year: 2019, title: 'Komisi Pemberantasan Tindak Pidana Korupsi, versi terbaru', sub: 'Satu naskah • perubahan Perpu 1/2015 (UU 10/2015) dan UU 19/2019 distabilo • dengan penjelasan • sumber belum dikoreksi agy', ready: true },
+      { id: 'satu-perpres-16-2018', level: 'satu-naskah', num: 'Perpres 16/2018 jo. Perpres 46/2025', year: 2025, title: 'Pengadaan Barang/Jasa Pemerintah, versi terbaru', sub: 'Satu naskah • perubahan Perpres 12/2021 dan Perpres 46/2025 distabilo', ready: true },
       { id: 'satu-uu-30-2009', level: 'satu-naskah', num: 'UU 30/2009 jo. Perpu 2/2022', year: 2022, title: 'Ketenagalistrikan, versi terbaru', sub: 'Satu naskah • perubahan Cipta Kerja (UU 11/2020 lalu Perpu 2/2022) distabilo • dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-25-2007', level: 'satu-naskah', num: 'UU 25/2007 jo. Perpu 2/2022', year: 2022, title: 'Penanaman Modal, versi terbaru', sub: 'Satu naskah • perubahan Cipta Kerja (UU 11/2020 lalu Perpu 2/2022) distabilo • dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-5-1999', level: 'satu-naskah', num: 'UU 5/1999 jo. Perpu 2/2022', year: 2022, title: 'Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat, versi terbaru', sub: 'Satu naskah • perubahan Cipta Kerja (UU 11/2020 lalu Perpu 2/2022) distabilo • dengan penjelasan Perpu', ready: true },
@@ -1322,6 +1323,7 @@
       { id: 'pp-28-2020', level: 'uu-pp', num: 'PP 28/2020', year: 2020, title: 'Perubahan atas PP 27/2014 tentang Pengelolaan Barang Milik Negara/Daerah', sub: '66 hal • 2 Pasal (36 angka perubahan) • dengan penjelasan', ready: true },
       { id: 'perpres-16-2018', level: 'perpres', num: 'Perpres 16/2018', year: 2018, title: 'Pengadaan Barang/Jasa Pemerintah', sub: '90 hal • XV BAB • 94 Pasal • diubah Perpres 12/2021 dan 46/2025 • disalin AI dari pindaian', ready: true },
       { id: 'perpres-12-2021', level: 'perpres', num: 'Perpres 12/2021', year: 2021, title: 'Perubahan atas Perpres 16/2018 tentang Pengadaan Barang/Jasa Pemerintah', sub: '47 hal • Pasal I (38 angka) dan II • disalin AI dari pindaian', ready: true },
+      { id: 'perpres-46-2025', level: 'perpres', num: 'Perpres 46/2025', year: 2025, title: 'Perubahan Kedua atas Perpres 16/2018 tentang Pengadaan Barang/Jasa Pemerintah', sub: '80 hal • Pasal I (61 angka) dan II • disalin AI dari gambar halaman', ready: true },
       { id: 'perpres-29-2014', level: 'perpres', num: 'Perpres 29/2014', year: 2014, title: 'Sistem Akuntabilitas Kinerja Instansi Pemerintah', sub: '18 hal • 4 BAB • 36 Pasal', ready: true },
       { id: 'perka-bnpb-2-2012', level: 'lainnya', num: 'Perka BNPB 2/2012', year: 2012, title: 'Pedoman Umum Pengkajian Risiko Bencana', sub: '70 hal • 4 Pasal • Lampiran VIII BAB: indeks ancaman, kerentanan, kapasitas, peta risiko • konversi agy, belum diperiksa', ready: true },
       { id: 'permenpanrb-88-2021', level: 'lainnya', num: 'Permen PANRB 88/2021', year: 2021, title: 'Evaluasi Akuntabilitas Kinerja Instansi Pemerintah', sub: '40 hal • 3 BAB • 9 Pasal • Lampiran Pedoman Evaluasi AKIP', ready: true },
@@ -1613,7 +1615,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261221-77`;
+        s.src = `data/${folder}/${id}.js?v=20261221-79`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
