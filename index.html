@@ -391,6 +391,7 @@
     }
     .breadcrumb { font-size: 12px; color: var(--text-muted); margin-bottom: 8px; }
     .reader-title { font-size: 21px; color: var(--tosca); margin-bottom: 10px; line-height: 1.35; }
+    .reader-title .sn-label { display: block; font-family: var(--font-serif); font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: var(--text-muted); margin-bottom: 4px; }
     .reader-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12.5px; }
     .meta-chip { background: var(--surface-muted); padding: 4px 10px; border-radius: 6px; font-weight: 600; color: var(--text); }
     .meta-chip.amended { background: var(--green-bg); color: var(--green-text); }
@@ -1651,7 +1652,7 @@
       document.getElementById('doc-category').textContent = row.catLabel;
       const awalSN = 'Susunan Dalam Satu Naskah - ';
       if (row.title.startsWith(awalSN)) {
-        document.getElementById('doc-title').innerHTML = [awalSN.replace(/ - $/, ''), row.num, row.title.slice(awalSN.length)].map(escapeHtml).join('<br>');
+        document.getElementById('doc-title').innerHTML = `<span class="sn-label">SUSUNAN DALAM SATU NASKAH</span>${escapeHtml(row.num)}<br>tentang ${escapeHtml(row.title.slice(awalSN.length))}`;
       } else {
         document.getElementById('doc-title').textContent = `${row.num} — ${row.title}`;
       }
