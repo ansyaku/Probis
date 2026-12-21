@@ -30,12 +30,12 @@ window.TOPIK = [
       { nama: 'Kesehatan', items: ['uu-17-2023'] },
       { nama: 'Jaminan sosial kesehatan', items: ['satu-uu-40-2004', 'uu-40-2004', 'satu-uu-24-2011', 'uu-24-2011'] }
     ] },
-  { key: 'lingkungan', nama: 'Lingkungan', ikon: '🌿', warna: '#2f6b3a', ket: 'Lingkungan hidup, kehutanan, konservasi, air, kelautan, ruang, dan bencana',
+  { key: 'lingkungan', nama: 'Lingkungan', ikon: '🌿', warna: '#2f6b3a', ket: 'Lingkungan hidup, kehutanan, konservasi, air, kelautan, dan bencana',
     sub: [
       { nama: 'Perlindungan dan pengelolaan lingkungan hidup', items: ['satu-uu-32-2009', 'uu-32-2009', 'uu-16-2016'] },
       { nama: 'Kehutanan dan konservasi', items: ['uu-41-1999', 'uu-19-2004', 'satu-uu-5-1990', 'uu-5-1990', 'uu-32-2024'] },
       { nama: 'Sumber daya air, kelautan, dan perikanan', items: ['satu-uu-17-2019', 'uu-17-2019', 'satu-uu-32-2014', 'uu-32-2014', 'satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009'] },
-      { nama: 'Penataan ruang, pertanahan, dan kebencanaan', items: ['uu-26-2007', 'uu-5-1960', 'uu-24-2007', 'perka-bnpb-2-2012'] }
+      { nama: 'Kebencanaan', items: ['uu-24-2007', 'perka-bnpb-2-2012'] }
     ] },
   { key: 'fiskal', nama: 'Fiskal', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara, anggaran, pajak, bea cukai, PNBP, utang, dan kekayaan negara',
     sub: [
@@ -62,6 +62,19 @@ window.TOPIK = [
       { nama: 'Perasuransian dan jaminan', items: ['satu-uu-40-2014', 'uu-42-1999'] },
       { nama: 'Stabilitas sistem keuangan', items: ['satu-uu-9-2016', 'pmk-64-2025', 'perpu-1-2020'] },
       { nama: 'Akuntan publik dan anti pencucian uang', items: ['uu-5-2011', 'uu-8-2010'] }
+    ] },
+  { key: 'spasial', nama: 'Spasial', ikon: '🗺️', warna: '#8a4b2a', ket: 'Agraria, tata ruang, kawasan, dan perkotaan',
+    sub: [
+      { nama: 'Agraria dan pertanahan', items: ['uu-5-1960', 'uu-2-2012'] },
+      { nama: 'Tata ruang', items: ['uu-26-2007'] },
+      { nama: 'Kawasan khusus', items: ['satu-uu-39-2009', 'uu-39-2009'] },
+      { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011'] }
+    ] },
+  { key: 'regional', nama: 'Regional', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
+    sub: [
+      { nama: 'Pemerintahan daerah', items: ['satu-uu-23-2014', 'uu-23-2014', 'uu-2-2015', 'uu-9-2015'] },
+      { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024'] },
+      { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022'] }
     ] }
 ];
 
