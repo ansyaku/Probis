@@ -1149,10 +1149,10 @@
     ];
     // Contoh: { id: 'sop-contoh-2026', level: 'sop', num: 'SOP-1/IJ/2026', year: 2026, title: '...', sub: '12 hal • ...', ready: true }
     const catalogRows = [
-      { id: 'satu-uu-23-2007', level: 'satu-naskah', num: 'UU 23/2007 jo. UU 6/2023', year: 2023, title: 'Perkeretaapian', sub: 'Draf OCR • Pasal 56 UU 11/2020 dan Perpu 2/2022 beserta penjelasan • cek PDF sebelum mengutip', ready: true },
+      { id: 'satu-uu-23-2007', level: 'satu-naskah', num: 'UU 23/2007 jo. UU 6/2023', year: 2023, title: 'Perkeretaapian', sub: 'Satu naskah • Pasal 56 UU 11/2020 lalu Perpu 2/2022 distabilo, dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-22-2009', level: 'satu-naskah', num: 'UU 22/2009 jo. UU 6/2023', year: 2023, title: 'Lalu Lintas dan Angkutan Jalan', sub: 'Draf OCR • Pasal 55 UU 11/2020 dan Perpu 2/2022 beserta penjelasan • cek PDF sebelum mengutip', ready: true },
       { id: 'satu-uu-17-2019', level: 'satu-naskah', num: 'UU 17/2019 jo. UU 6/2023', year: 2023, title: 'Sumber Daya Air', sub: 'Satu naskah • Pasal 53 UU 11/2020 lalu Perpu 2/2022 distabilo, dengan penjelasan Perpu', ready: true },
-      { id: 'satu-uu-32-2009', level: 'satu-naskah', num: 'UU 32/2009 jo. UU 6/2023', year: 2023, title: 'Perlindungan dan Pengelolaan Lingkungan Hidup', sub: 'Draf OCR • Pasal 22 UU 11/2020 dan Perpu 2/2022 beserta penjelasan • cek PDF sebelum mengutip', ready: true },
+      { id: 'satu-uu-32-2009', level: 'satu-naskah', num: 'UU 32/2009 jo. UU 6/2023', year: 2023, title: 'Perlindungan dan Pengelolaan Lingkungan Hidup', sub: 'Satu naskah • Pasal 22 UU 11/2020 lalu Perpu 2/2022 distabilo, dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-1-2009', level: 'satu-naskah', num: 'UU 1/2009 jo. UU 21/2025', year: 2025, title: 'Penerbangan', sub: 'Satu naskah • Pasal 58 UU 11/2020 lalu Perpu 2/2022 distabilo, dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-4-2009', level: 'satu-naskah', num: 'UU 4/2009 jo. UU 2/2025', year: 2025, title: 'Pertambangan Mineral dan Batubara (UU Minerba)', sub: 'Satu naskah • Pasal 39 UU 11/2020 lalu Perpu 2/2022 distabilo, dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-19-2003', level: 'satu-naskah', num: 'UU 19/2003 jo. UU 16/2025', year: 2025, title: 'Badan Usaha Milik Negara (UU BUMN)', sub: 'Satu naskah • Pasal 120 UU 11/2020 lalu Perpu 2/2022 distabilo, dengan penjelasan Perpu', ready: true },
@@ -1600,7 +1600,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261221-59`;
+        s.src = `data/${folder}/${id}.js?v=20261221-61`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
