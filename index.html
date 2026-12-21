@@ -717,6 +717,39 @@
     .outline-list a:hover { background: var(--blue-soft); color: var(--tosca); }
     .saved-empty { font-size: 12.5px; color: var(--text-muted); text-align: center; padding: 18px 8px; }
 
+    /* ==================== TAB TOPICS (rak buku) ==================== */
+    .rak { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 22px; }
+    .buku { display: flex; min-height: 250px; border: 0; padding: 0; background: none; cursor: pointer; text-align: left; font: inherit;
+      border-radius: 4px 12px 12px 4px; box-shadow: 0 6px 16px rgba(10,60,58,.18); transition: transform .18s ease, box-shadow .18s ease; }
+    .buku:hover { transform: translateY(-4px) rotate(-.6deg); box-shadow: 0 12px 24px rgba(10,60,58,.25); }
+    .buku-punggung { width: 18px; flex: none; border-radius: 4px 0 0 4px; background: var(--warna);
+      background-image: linear-gradient(90deg, rgba(0,0,0,.25), rgba(255,255,255,.12) 45%, rgba(0,0,0,.18)); }
+    .buku-sampul { flex: 1; display: flex; flex-direction: column; gap: 8px; padding: 22px 18px 16px; color: #fff; border-radius: 0 12px 12px 0;
+      background: linear-gradient(160deg, var(--warna), color-mix(in srgb, var(--warna) 70%, #000)); }
+    .buku-ikon { font-size: 30px; width: 54px; height: 54px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.16); }
+    .buku-judul { font-family: var(--font-serif); font-size: 24px; font-weight: 700; letter-spacing: .02em; margin-top: 6px; }
+    .buku-ket { font-size: 13px; line-height: 1.45; opacity: .9; flex: 1; }
+    .buku-jml { font-size: 12px; font-weight: 700; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.3); }
+    .topik-kembali { border: 1.5px solid var(--border); background: var(--surface); color: var(--tosca); font: 700 13px system-ui, sans-serif;
+      padding: 8px 14px; border-radius: 999px; cursor: pointer; margin-bottom: 14px; }
+    .topik-kepala { display: flex; gap: 14px; align-items: center; padding: 18px 20px; border-radius: 12px; color: #fff; margin-bottom: 18px;
+      background: linear-gradient(160deg, var(--warna), color-mix(in srgb, var(--warna) 70%, #000)); }
+    .topik-kepala h2 { margin: 0; font-family: var(--font-serif); font-size: 24px; }
+    .topik-kepala p { margin: 2px 0 0; font-size: 13.5px; opacity: .9; }
+    .topik-sub { margin-bottom: 22px; }
+    .topik-sub h3 { font-size: 15px; color: var(--tosca); margin: 0 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--blue-soft); }
+    .topik-sub h3 span { font-size: 11.5px; background: var(--blue-soft); color: var(--tosca); border-radius: 999px; padding: 1px 8px; margin-left: 6px; }
+    .topik-daftar { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+    .topik-naskah { display: flex; gap: 12px; align-items: flex-start; text-align: left; font: inherit; color: inherit; cursor: pointer;
+      background: var(--surface); border: 1.5px solid var(--border); border-radius: 10px; padding: 12px 14px; transition: all .15s ease; }
+    .topik-naskah:hover { border-color: var(--tosca); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .topik-naskah.sn { border-color: var(--tosca-light); background: #f2f9f8; }
+    .topik-naskah-ikon { font-size: 26px; line-height: 1; }
+    .topik-naskah-no { display: block; font-weight: 800; color: var(--tosca); font-size: 13.5px; }
+    .topik-sn { display: inline-block; font-size: 10.5px; font-weight: 700; color: #fff; background: var(--tosca); border-radius: 999px; padding: 1px 8px; margin-top: 3px; }
+    .topik-naskah-judul { display: block; font-size: 13px; color: var(--text-muted); line-height: 1.4; margin-top: 4px; }
+    .topik-kosong { font-size: 13px; color: var(--text-muted); font-style: italic; }
+
     /* ==================== VIEW 2: VISUAL TOPICS ==================== */
     .catalog-grid {
       display: grid;
@@ -933,6 +966,7 @@
       <div class="mode-tabs" role="tablist">
         <button class="mode-tab" id="tab-peta" onclick="switchMode('peta')">🧭 Peta Peraturan</button>
         <button class="mode-tab active" id="tab-sdsn" onclick="switchMode('sdsn')">📜 Naskah Probis</button>
+        <button class="mode-tab" id="tab-topik" onclick="switchMode('topik')">📚 Topics</button>
         <button class="mode-tab" id="tab-visual" onclick="switchMode('visual')">🗺️ Laman Visual per Topik</button>
       </div>
 
@@ -1074,6 +1108,18 @@
     </section>
 
     <!-- ==================== TAB 2: LAMAN VISUAL PER TOPIK ==================== -->
+    <!-- ==================== TAB TOPICS (assets/topik.js) ==================== -->
+    <section id="view-topik" class="view-section">
+      <div class="catalog-hero">
+        <div>
+          <h1>Topics</h1>
+          <p>Rak naskah per topik. Pilih satu buku untuk melihat naskahnya per subtopik; Satu Naskah (versi terbaru) tampil paling atas.</p>
+        </div>
+        <span class="meta-chip">Lintas Naskah • Per Topik</span>
+      </div>
+      <div id="topik-isi"></div>
+    </section>
+
     <section id="view-visual" class="view-section">
       <div class="catalog-hero">
         <div>
@@ -1129,7 +1175,8 @@
 
     // ==================== MODE SWITCH ====================
     function switchMode(mode) {
-      ['peta', 'sdsn', 'visual'].forEach(m => {
+      try { sessionStorage.setItem('probis_tab', mode); } catch {}
+      ['peta', 'sdsn', 'topik', 'visual'].forEach(m => {
         document.getElementById('view-' + m).classList.toggle('active', m === mode);
         document.getElementById('tab-' + m).classList.toggle('active', m === mode);
       });
@@ -1734,8 +1781,10 @@
       }
     }
 
-    function backToCatalog(mode = 'sdsn') {
+    function backToCatalog(mode) {
       try { sessionStorage.removeItem('probis_open_doc'); } catch {}
+      if (!mode) mode = window.asalTopik ? 'topik' : 'sdsn';
+      window.asalTopik = false;
       switchMode(mode);
       document.getElementById('sdsn-reader-screen').style.display = 'none';
       document.getElementById('sdsn-catalog-screen').style.display = 'block';
@@ -1900,5 +1949,6 @@
   <script src="data/peta-peraturan.js?p=20261220-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
+  <script src="assets/topik.js?p=20261221-1"></script>
 </body>
 </html>
