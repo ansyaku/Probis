@@ -278,262 +278,156 @@ Lambock V. Nahattands
 
 **PEMBIAYAAN SEKUNDER PERUMAHAN UMUM**
 
-**Kepemilikan rumah merupakan kebutuhan dasar manusia yang mutlak harus**
+Kepemilikan rumah merupakan kebutuhan dasar manusia yang mutlak harus dipenuhi oleh setiap keluarga. Pada kenyataannya, tidak setiap keluarga mampu membeli rumah secara tunai. Oleh karena itu, peran lembaga keuangan yang dapat membantu penyediaan fasilitas pendanaan mutlak dibutuhkan oleh masyarakat.
 
-**dipenuhi oleh setiap keluarga. Pada kenyataannya, tidak setiap keluarga mampu**
+Selama ini, Bank merupakan lembaga keuangan yang berperan dalam membantu masyarakat untuk memiliki rumah secara kredit.
 
-**membeli rumah secara tunai. Oleh karena itu, peran lembaga keuangan yang dapat**
+Dalam prakteknya, dana perbankan untuk penyediaan rumah secara kredit melalui penerbitan Kredit Pemilikan Rumah (KPR) yang berjangka panjang pada umumnya berasal dari tabungan, giro dan deposito yang merupakan dana jangka pendek. Apabila bank menerbitkan KPR secara terus menerus dengan pembiayaan bersumber pada dana jangka pendek, maka bank akan mengalami kesenjangan antara sumber dan penggunaan dana (mismatch funding). Untuk mengatasi permasalahan tersebut perlu dilakukan mobilisasi dana jangka panjang guna memenuhi kebutuhan pembiayaan perumahan yang berjangka panjang pula.
 
-**membantu penyediaan fasilitas pendanaan mutlak dibutuhkan oleh masyarakat.**
+Sejalan dengan program Pemerintah untuk meningkatkan kegiatan pembangunan di bidang perumahan sebagai salah satu upaya penyediaan perumahan yang layak dan terjangkau oleh masyarakat, perlu diupayakan tersedianya dana yang memadai melalui pembiayaan sekunder perumahan. Untuk melakukan kegiatan pembiayaan dimaksud, didirikan perusahaan pembiayaan sekunder perumahan.
 
-**Selama ini, Bank merupakan lembaga keuangan yang berperan dalam membantu**
-
-**masyarakat untuk memiliki rumah secara kredit.**
-
-**Dalam prakteknya, dana perbankan untuk penyediaan rumah secara kredit**
-
-**melalui penerbitan Kredit Pemilikan Rumah (KPR) yang berjangka panjang pada**
-
-**umumnya berasal dari tabungan, giro dan deposito yang merupakan dana jangka**
-
-**pendek. Apabila bank menerbitkan KPR secara terus menerus dengan pembiayaan**
-
-**bersumber pada dana jangka pendek, maka bank akan mengalami kesenjangan**
-
-**antara sumber dan penggunaan dana (mismatch funding). Untuk mengatasi**
-
-**permasalahan tersebut perlu dilakukan mobilisasi dana jangka panjang guna**
-
-**memenuhi kebutuhan pembiayaan perumahan yang berjangka panjang pula.**
-
-**Sejalan dengan program Pemerintah untuk meningkatkan kegiatan**
-
-**pembangunan di bidang perumahan sebagai salah satu upaya penyediaan**
-
-**perumahan yang layak dan terjangkau oleh masyarakat, perlu diupayakan**
-
-**tersedianya dana yang memadai melalui pembiayaan sekunder perumahan. Untuk**
-
-**melakukan kegiatan pembiayaan dimaksud, didirikan perusahaan pembiayaan**
-
-**sekunder perumahan.**
-
-**Sumber pembiayaan sekunder perumahan di samping berasal dari modal sendiri,**
-
-**juga diperoleh dari penerbitan Efek Beragun Aset dalam bentuk Surat Utang dan**
-
-**Surat Partisipasi. Dalam rangka penerbitan Efek Beragun Aset diperlukan adanya**
-
-**Special Purpose Vehicle (SPV) yang mekanisme pendiriannya dilakukan sesuai**
-
-**peraturan perundang-undangan yang berlaku.**
+Sumber pembiayaan sekunder perumahan di samping berasal dari modal sendiri, juga diperoleh dari penerbitan Efek Beragun Aset dalam bentuk Surat Utang dan Surat Partisipasi. Dalam rangka penerbitan Efek Beragun Aset diperlukan adanya Special Purpose Vehicle (SPV) yang mekanisme pendiriannya dilakukan sesuai peraturan perundang-undangan yang berlaku.
 
 **PASAL DEMI PASAL**
 
 ### Pasal 1
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 2
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 3
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 4
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 5
 
-**Pembatasan pembelian kumpulan Aset Keuangan dimaksudkan untuk memenuhi**
-
-**prinsip kehati-hatian.**
+Pembatasan pembelian kumpulan Aset Keuangan dimaksudkan untuk memenuhi prinsip kehati-hatian.
 
 ### Pasal 6
 
 Ayat (1)
 
-**Dalam hal Efek Beragun Aset yang diterbitkan berupa Surat Utang, maka**
+Dalam hal Efek Beragun Aset yang diterbitkan berupa Surat Utang, maka kepemilikan Kumpulan Piutang tersebut berpindah kepada Penerbit (SPV).
 
-**kepemilikan Kumpulan Piutang tersebut berpindah kepada Penerbit (SPV).**
-
-**Dalam operasionalnya, SPV dibatasi pada satu transaksi sekuritisasi tertentu**
-
-**saja dan dilarang melakukan kegiatan atau transaksi lainnya. Dengan**
-
-**demikian, lembaga keuangan tersebut dalam melakukan transaksi sekuritisasi**
-
-**yang merupakan kegiatan Pembiayaan Sekunder Perumahan telah memenuhi**
-
-**bankruptcy remote terhadap Kreditor Asal.**
+Dalam operasionalnya, SPV dibatasi pada satu transaksi sekuritisasi tertentu saja dan dilarang melakukan kegiatan atau transaksi lainnya. Dengan demikian, lembaga keuangan tersebut dalam melakukan transaksi sekuritisasi yang merupakan kegiatan Pembiayaan Sekunder Perumahan telah memenuhi bankruptcy remote terhadap Kreditor Asal.
 
 Ayat (2)
 
-**Dalam proses penerbitan Efek Beragun Aset, kepemilikan Kumpulan Piutang**
-
-**yang tadinya berada pada Kreditor Asal harus berpindah kepada Penerbit atau**
-
-**Pemodal. Dalam hal Penerbit menebitkan Efek Beragun Aset berupa Surat**
-
-**Partisipasi, maka kepemilikan Kumpulan Piutang tersebut berpindah kepada**
-
-**Pemodal.**
+Dalam proses penerbitan Efek Beragun Aset, kepemilikan Kumpulan Piutang yang tadinya berada pada Kreditor Asal harus berpindah kepada Penerbit atau Pemodal. Dalam hal Penerbit menebitkan Efek Beragun Aset berupa Surat Partisipasi, maka kepemilikan Kumpulan Piutang tersebut berpindah kepada Pemodal.
 
 Ayat (3)
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 7
 
 Ayat (1)
 
-**Cukup jelas**
+Cukup jelas
 
 Ayat (2)
 
-**Masing-masing pembeli/pemilik Surat Partisipasi dalam melaksanakan haknya**
-
-**terikat pada ketentuan dalam Dokumen Transaksi yang mengatur pelaksanaan**
-
-**hak secara bersama, sebagai konsekuensi kepemilikan bersama, juga**
-
-**melaksanakan hak tagih/hak eksekusi secara bersama.**
+Masing-masing pembeli/pemilik Surat Partisipasi dalam melaksanakan haknya terikat pada ketentuan dalam Dokumen Transaksi yang mengatur pelaksanaan hak secara bersama, sebagai konsekuensi kepemilikan bersama, juga melaksanakan hak tagih/hak eksekusi secara bersama.
 
 ### Pasal 8
 
-**Penetapan persyaratan bagi Aset Keuangan yang akan dibeli dari Kreditur Asal**
-
-**ditetapkan oleh Lembaga Keuangan yang dibentuk untuk melaksanakan**
-
-**kegiatan Pembiayaan Sekunder Perumahan dalam perjanjian pembelian.**
+Penetapan persyaratan bagi Aset Keuangan yang akan dibeli dari Kreditur Asal ditetapkan oleh Lembaga Keuangan yang dibentuk untuk melaksanakan kegiatan Pembiayaan Sekunder Perumahan dalam perjanjian pembelian.
 
 ### Pasal 9
 
-**Pembelian Kumpulan Aset Keuangan dituangkan dalam perjanjian. Perjanjian**
-
-**tersebut harus memuat klausul yang mewajibkan Kreditor Asal menggunakan**
-
-**dana yang diperoleh hanya untuk penerbitan KPR baru.**
+Pembelian Kumpulan Aset Keuangan dituangkan dalam perjanjian. Perjanjian tersebut harus memuat klausul yang mewajibkan Kreditor Asal menggunakan dana yang diperoleh hanya untuk penerbitan KPR baru.
 
 ### Pasal 10
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 11
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 12
 
-**Pendukung Kredit adalah Kreditor Asal atau pihak lain yaitu Perusahaan**
+Pendukung Kredit adalah Kreditor Asal atau pihak lain yaitu Perusahaan Asuransi, Bank, dan Perusahaan Efek yang bertujuan untuk meningkatkan kualitas Aset Keuangan. Peningkatan kualitas Aset Keuangan tersebut harus tercermin pada hasil pemeringkatan kredit.
 
-**Asuransi, Bank, dan Perusahaan Efek yang bertujuan untuk meningkatkan**
+Pemberi Jasa adalah pihak yang ditunjuk oleh Wali Amanat atau Administrator Transaksi untuk mengurus Aset Keuangan.
 
-**kualitas Aset Keuangan. Peningkatan kualitas Aset Keuangan tersebut harus**
+Pemberi Jasa bertugas:
 
-**tercermin pada hasil pemeringkatan kredit.**
+a. mengatur, memproses, memantau, dan menagih Aset Keuangan;
 
-**Pemberi Jasa adalah pihak yang ditunjuk oleh Wali Amanat atau Administrator**
+b. meneruskan hasil tagihan sebagaimana dimaksud pada huruf a kepada Wali Amanat atau Administrator Transaksi atau Kustodian;
 
-**Transaksi untuk mengurus Aset Keuangan.**
+c. melaksanakan eksekusi agunan yang melekat pada Aset Keuangan; dan
 
-**Pemberi Jasa bertugas:**
+d. melaksanakan hal-hal lain sebagaimana dimuat dalam Dokumen Transaksi.
 
-**a. mengatur, memproses, memantau, dan menagih Aset Keuangan;**
-
-**b. meneruskan hasil tagihan sebagaimana dimaksud pada huruf a kepada Wali**
-
-**Amanat atau Administrator Transaksi atau Kustodian;**
-
-**c. melaksanakan eksekusi agunan yang melekat pada Aset Keuangan; dan**
-
-**d. melaksanakan hal-hal lain sebagaimana dimuat dalam Dokumen Transaksi.**
-
-**Dalam hal Pemberi Jasa tidak dapat melaksanakan tugasnya, maka tugas-tugas**
-
-**tersebut dilakukan oleh Pemberi Jasa Cadangan yang ditunjuk oleh Penerbit atau**
-
-**Wali Amanat atau Administrator Transaksi yang penunjukannya dimuat dalam**
-
-**Dokumen Transaksi.**
+Dalam hal Pemberi Jasa tidak dapat melaksanakan tugasnya, maka tugas-tugas tersebut dilakukan oleh Pemberi Jasa Cadangan yang ditunjuk oleh Penerbit atau Wali Amanat atau Administrator Transaksi yang penunjukannya dimuat dalam Dokumen Transaksi.
 
 ### Pasal 13
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 14
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 15
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 16
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 17
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 18
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 19
 
-**Penempatan dana dalam Pasal ini dimaksudkan dalam rangka manajemen**
-
-**likuiditas pada instrumen keuangan yang aman.**
+Penempatan dana dalam Pasal ini dimaksudkan dalam rangka manajemen likuiditas pada instrumen keuangan yang aman.
 
 ### Pasal 20
 
 Ayat (1)
 
-**Pada saat ini, belum semua KPR yang diterbitkan Kreditor Asal dapat**
-
-**memenuhi standardisasi dokumen, seperti belum adanya klausul yang**
-
-**memberikan hak untuk mengalihkan kepada pihak lain.**
+Pada saat ini, belum semua KPR yang diterbitkan Kreditor Asal dapat memenuhi standardisasi dokumen, seperti belum adanya klausul yang memberikan hak untuk mengalihkan kepada pihak lain.
 
 Ayat (2)
 
-**Untuk menjaga kesinambungan arus kas perusahaan untuk pembayaran**
-
-**Surat Utang yang diterbitkan, maka dalam perjanjian pemberian pinjaman**
-
-**antara perusahaan dan Kreditor Asal wajib dicantumkan klausul yang**
-
-**menyatakan bahwa apabila terdapat Aset Keuangan yang tidak lancar, maka**
-
-**Kreditor Asal wajib mengganti dengan Aset Keuangan yang lancar.**
+Untuk menjaga kesinambungan arus kas perusahaan untuk pembayaran Surat Utang yang diterbitkan, maka dalam perjanjian pemberian pinjaman antara perusahaan dan Kreditor Asal wajib dicantumkan klausul yang menyatakan bahwa apabila terdapat Aset Keuangan yang tidak lancar, maka Kreditor Asal wajib mengganti dengan Aset Keuangan yang lancar.
 
 Ayat (3)
 
-**Cukup jelas**
+Cukup jelas
 
 Ayat (4)
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 21
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 22
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 23
 
-**Cukup jelas**
+Cukup jelas
 
 ### Pasal 24
 
-**Cukup jelas**
-
-**TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 4479**
+Cukup jelas TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 4479
