@@ -1258,6 +1258,7 @@
       { id: 'permen-esdm-11-2019', level: 'lainnya', num: 'Permen ESDM 11/2019', year: 2019, title: 'Perubahan Kedua atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 25 Tahun 2018 tentang Pengusahaan Pertambangan Mineral dan Batubara', sub: '7 hal • Pasal I dan II (2 angka) • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'permen-esdm-50-2018', level: 'lainnya', num: 'Permen ESDM 50/2018', year: 2018, title: 'Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 25 Tahun 2018 tentang Pengusahaan Pertambangan Mineral dan Batubara', sub: '6 hal • Pasal I dan II (2 angka) • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'permen-esdm-17-2020', level: 'lainnya', num: 'Permen ESDM 17/2020', year: 2020, title: 'Perubahan Ketiga atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 25 Tahun 2018 tentang Pengusahaan Pertambangan Mineral dan Batubara', sub: '10 hal • Pasal I dan II (8 angka) • hal 1 dibaca dari gambar • Lampiran I–II tidak ada di PDF sumber • belum dikoreksi agy', ready: true },
+      { id: 'keppres-1-2025', level: 'lainnya', num: 'Keppres 1/2025', year: 2025, title: 'Satuan Tugas Percepatan Hilirisasi dan Ketahanan Energi Nasional', sub: '6 hal • 14 Pasal • dibaca dari gambar halaman, belum dikoreksi agy', ready: true },
       { id: 'stb-189-1908', level: 'lainnya', num: 'Stb. 1908-189', year: 1908, title: 'Peraturan Lelang (Vendu Reglement)', sub: '12 hal • 44 Pasal • terjemahan tidak resmi • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'kmk-158-2020', level: 'lainnya', num: 'KMK 158/KMK.01/2020', year: 2020, title: 'Peta Proses Bisnis Kementerian Keuangan', sub: '11 hal • Kode proses Level 0–2: manajemen (M), utama (I), dan pendukung (P)', ready: true },
       { id: 'kmk-1-km9-2025', level: 'pmk-kmk', num: 'KMK 1/KM.9/2025', year: 2025, title: 'Petunjuk Pelaksanaan Sistem Pengendalian Intern Terintegrasi di Lingkungan Kementerian Keuangan', sub: '89 hal • Penerapan SPI, RCM, pengawasan tiga lini, pelaporan, dan pembinaan UKI', ready: true },
@@ -1474,6 +1475,7 @@
       { id: 'perpres-64-2012', level: 'perpres', num: 'Perpres 64/2012', year: 2012, title: 'Penyediaan, Pendistribusian, dan Penetapan Harga Bahan Bakar Gas untuk Transportasi Jalan', sub: '13 hal • 24 Pasal • dari pindaian, dicek dengan gambar halaman, belum dikoreksi agy', ready: true },
       { id: 'perpres-125-2015', level: 'perpres', num: 'Perpres 125/2015', year: 2015, title: 'Perubahan atas Peraturan Presiden Nomor 64 Tahun 2012 tentang Penyediaan, Pendistribusian, dan Penetapan Harga Bahan Bakar Gas untuk Transportasi Jalan', sub: '9 hal • Pasal I dan II (9 angka) • dari pindaian, dicek dengan gambar halaman, belum dikoreksi agy', ready: true },
       { id: 'perpres-1-2008', level: 'perpres', num: 'Perpres 1/2008', year: 2008, title: 'Perubahan atas Peraturan Presiden Nomor 19 Tahun 2005 tentang Pembiayaan Sekunder Perumahan', sub: '19 hal • Pasal I dan II (15 angka) • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'perpres-77-2018', level: 'perpres', num: 'Perpres 77/2018', year: 2018, title: 'Pengelolaan Dana Lingkungan Hidup', sub: '7 hal • 12 Pasal • dari pindaian, OCR dibetulkan, belum dikoreksi agy', ready: true },
       { id: 'perpres-29-2014', level: 'perpres', num: 'Perpres 29/2014', year: 2014, title: 'Sistem Akuntabilitas Kinerja Instansi Pemerintah', sub: '18 hal • 4 BAB • 36 Pasal', ready: true },
       { id: 'perka-bnpb-2-2012', level: 'lainnya', num: 'Perka BNPB 2/2012', year: 2012, title: 'Pedoman Umum Pengkajian Risiko Bencana', sub: '70 hal • 4 Pasal • Lampiran VIII BAB: indeks ancaman, kerentanan, kapasitas, peta risiko • konversi agy, belum diperiksa', ready: true },
       { id: 'permenpanrb-88-2021', level: 'lainnya', num: 'Permen PANRB 88/2021', year: 2021, title: 'Evaluasi Akuntabilitas Kinerja Instansi Pemerintah', sub: '40 hal • 3 BAB • 9 Pasal • Lampiran Pedoman Evaluasi AKIP', ready: true },
@@ -1765,7 +1767,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261222-25`;
+        s.src = `data/${folder}/${id}.js?v=20261222-27`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
