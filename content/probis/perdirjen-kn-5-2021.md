@@ -5,7 +5,7 @@ nomor: "Perdirjen KN Nomor 5/KN/2021"
 tahun: 2021
 judul: "Petunjuk Teknis Penilaian Kekayaan yang Dikuasai Negara Berupa Sumber Daya Alam"
 status: "Berlaku"
-catatan: "BELUM LENGKAP: baru halaman 1–108 dari 180 (batang tubuh 22 pasal lengkap, lampiran sebagian); sisanya sedang dikonversi. Dikonversi agy dari gambar halaman (PDF hasil pindaian), belum dicocokkan manusia. Disusun untuk PMK 173/PMK.06/2020 yang telah diganti PMK 99/2024; status belum dipastikan di JDIH per 23 Des 2026"
+catatan: "Dikonversi agy dari gambar halaman (PDF hasil pindaian, OCR asli tidak terbaca), tiga bagan ditangkap dari PDF; belum dicocokkan manusia. Disusun untuk PMK 173/PMK.06/2020 yang telah diganti PMK 99/2024; status belum dipastikan di JDIH per 23 Des 2026"
 sumber_pdf: "Perdirjen KN Nomor 5-KN Tahun 2021 - Petunjuk Teknis Penilaian Kekayaan yang Dikuasai Negara Berupa Sumber Daya Alam.pdf"
 halaman: 180
 ---
@@ -586,7 +586,7 @@ C. Klasifikasi cadangan Mineral dibagi menjadi:
 
 2. Cadangan terbukti (*proven reserve*) merupakan bagian dari sumber daya Mineral terukur yang dapat ditambang secara ekonomis, setelah terdapat kepastian terhadap faktor pengubah terkait yang dipertimbangkan.
 
-[BAGAN halaman 21: Gambar Hubungan Antara Hasil Eksplorasi, Sumber daya, dan Cadangan Mineral]
+![Gambar Hubungan Antara Hasil Eksplorasi, Sumber Daya, dan Cadangan Mineral](assets/images/perdirjen-kn-5-2021-bagan-21.png)
 
 D. Klasifikasi sumber daya alam Batubara dibagi menjadi:
 
@@ -1867,7 +1867,8 @@ Kepala Bagian Umum,
 
 Wahyu Setiadi
 
-**LAMPIRAN IV**
+
+## LAMPIRAN IV
 
 **PERATURAN DIREKTUR JENDERAL KEKAYAAN NEGARA**
 
@@ -2162,7 +2163,7 @@ a. Total biaya kapital yang berasal dari penjumlahan biaya kapital tangible dan 
 
 b. Volume produksi Minyak dan Gas Bumi tahunan yang diperoleh dari dokumen teknis atau dengan proyeksi volume produksi yang dikeluarkan oleh KKKS/lembaga terkait;
 
-[BAGAN halaman 85: Contoh proyeksi volume produksi]
+![Contoh proyeksi volume produksi](assets/images/perdirjen-kn-5-2021-bagan-85.png)
 
 c. Harga komoditi Minyak dan Gas Bumi dengan memperhatikan daftar harga minyak mentah Indonesia dan perjanjian jual beli Gas Bumi;
 
@@ -2695,3 +2696,1967 @@ Total arus kas bersih terdiskonto (hingga tahun ke-20),
 *Net present value* (tingkat diskonto 10%) = 223.005 Ribu US$
 
 Nilai Wajar = 223.005 Ribu US$ x 14.000 = Rp3.122.075.206.916,93
+
+25) Perhitungan arus kas pertambangan Minyak dan Gas Bumi skema *cost recovery*
+
+| Tahun | | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | 2036 | 2037 | 2038 | 2039 | 2040 | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Total biaya kapital** | **Juta US$** | 20,6 | 10,2 | 1,7 | 5,1 | 7,8 | 10,1 | 11,8 | 3,4 | 3,4 | 1,7 | 0,5 | 5 | 3 | 2,5 | 5 | - | - | - | - | - | - | 92 |
+| Biaya kapital *tangible* | **Juta US$** | 16,5 | 1,5 | 0,5 | 1,5 | 2 | 1,5 | 2 | 1 | 1 | 0,5 | - | 5 | 2,5 | 2,5 | - | - | - | - | - | - | - | 38 |
+| Biaya kapital *intangible* | **Juta US$** | 4,1 | 8,7 | 1,2 | 3,6 | 5,8 | 8,6 | 9,8 | 2,4 | 2,4 | 1,2 | 0,5 | - | 0,5 | - | 5 | - | - | - | - | - | - | 54 |
+| Produksi migas | **MMBO** | - | 0,96 | 1,1 | 1 | 1,2 | 1,3 | 1,5 | 1,6 | 1,6 | 1,7 | 1,61 | 1,4 | 1,3 | 1,2 | 1 | 0,94 | 0,8 | 1,5 | 1,5 | 0,66 | 0, | 24,97 |
+| Harga Minyak Bumi | **$** | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | |
+| ***Gross revenue*** | **Juta US$** | - | 33,8 | 40 | 38,2 | 43,2 | 47,1 | 54,3 | 57,6 | 58,3 | 59,6 | 56,3 | 51,4 | 46,6 | 42,2 | 36,8 | 33 | 29,9 | 52,5 | 52,5 | 23,4 | 16,5 | 873,9 |
+| ***First tranche petroleum*** | **Juta US$** | - | 6,7 | 8,01 | 7,6 | 8,6 | 9,4 | 10,8 | 11,5 | 11,6 | 11,9 | 11,2 | 10,2 | 9,3 | 8,4 | 7,3 | 6,6 | 5,9 | 10,5 | 10,5 | 4,6 | 3,31 | 174,7 |
+| ***Gross revenue* setelah FTP** | **Juta US$** | - | 27 | 32 | 30,5 | 34,6 | 37,7 | 43,4 | 46,1 | 46,6 | 47,6 | 45 | 41,1 | 37,3 | 33,7 | 29,4 | 26,4 | 23,9 | 42 | 42 | 18,7 | 13,2 | 699,14 |
+| **Depresiasi** | **Juta US$** | - | 4,1 | 3,4 | 2,7 | 2,4 | 6,2 | 1,4 | 1,3 | 1,5 | 1,5 | 1,1 | 0,9 | 1,7 | 1,9 | 1,9 | 1,6 | 1,8 | 1 | 0,79 | - | - | 38 |
+| ***Investment credit*** | **Juta US$** | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| **Biaya produksi** | **Juta US$** | - | 7,7 | 9,1 | 8,7 | 9,8 | 10,7 | 12, | 13,1 | 13, | 13,6 | 12,8 | 11,7 | 10,6 | 9,6 | 8,4 | 7,5 | 6,8 | 12 | 12 | 5,3 | 3,7 | **199,7** |
+| *Cost recovery* | **Juta US$** | 4,1 | 20,5 | 13,8 | 15,1 | 18,1 | 25,6 | 23,7 | 16,9 | 17,2 | 16,3 | 14,5 | 12,7 | 12,9 | 11,5 | 15,3 | 9,2 | 8,7 | 13 | 12,7 | 5,3 | 3,7 | 291,7 |
+| ***Total cost recovery*** | **Juta US$** | - | 20,5 | 13,8 | 15,1 | 18,1 | 25,6 | 23,7 | 16,9 | 17,2 | 16,3 | 14,5 | 12,7 | 12,9 | 11,5 | 15,3 | 9,2 | 8,7 | 13 | 12,7 | 5,3 | 3,7 | 287,6 |
+| *Unrecovered cost* | **Juta US$** | - | 4,1 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | 4,1 |
+| ***Equity to be split*** | **Juta US$** | - | 6,5 | 18,1 | 15,4 | 16,4 | 12,1 | 19,7 | 29,1 | 29,4 | 31,3 | 30,5 | 28,4 | 24,4 | 22,2 | 14 | 17,2 | 15,2 | 28,9 | 29,2 | 13,3 | 9,4 | 411,4 |
+| Bagian ftp kontraktor | **Juta US$** | - | 1,6 | 2 | 1,9 | 2,1 | 2,3 | 2,7 | 2,8 | 2,9 | 2,9 | 2,8 | 2,5 | 2,3 | 2,1 | 1,8 | 1,6 | 1,4 | 2,6 | 2,6 | 1,1 | 828 | 43,6 |
+| Bagian kontraktor | **Juta US$** | - | 1,6 | 4,5 | 3,8 | 4,1 | 3 | 4,9 | 7,2 | 7,3 | 7,8 | 7,6 | 7,1 | 6,1 | 5,5 | 3,5 | 4,3 | 3,8 | 7,2 | 7,3 | 3,3 | 2,3 | 102,8 |
+| Volume DMO | **MBO** | - | 60 | 72 | 68 | 77 | 84 | 97 | 103 | 104 | 106 | 101 | 92 | 83 | 75 | 66 | 59 | 53 | 94 | 94 | 42 | 30 | 1,5 |
+| Dmo *fee* | **Juta US$** | - | 2,1 | 2,5 | 2,3 | 2,7 | 2,9 | 3,3 | 3,6 | 3,6 | 3,7 | 3,5 | 3,2 | 2,9 | 2,6 | 2,3 | 2 | 1,8 | 3,2 | 3,2 | 1,4 | 1 | 54,6 |
+| Dmo *net fee* | **Juta US$** | - | - | - | - | - | - | 2,8 | 3 | 3 | 3,1 | 2,9 | 2,7 | 2,4 | 2,2 | 1,9 | 1,7 | 1,5 | 2,7 | 2,7 | 1,2 | 0,88 | 35,6 |
+| **Total perolehan kontraktor** | **Juta US$** | - | 23,9 | 20,4 | 20,8 | 24,4 | 31 | 28,4 | 24 | 24,4 | 23,9 | 21,9 | 19,6 | 18,8 | 17 | 18,7 | 13,4 | 12,4 | 20,1 | 19,9 | 8,6 | 6,1 | 398,5 |
+| Pendapatan kena pajak | **Juta US$** | - | 3,3 | 6,5 | 5,7 | 6,2 | 5 | 4,7 | 7,1 | 7,1 | 7,6 | 7,4 | 6,9 | 5,9 | 5,4 | 3,4 | 4,2 | 3,7 | 7 | 7,1 | 3,2 | 2,3 | 110,9 |
+| Pajak | **Juta US$** | - | 1,3 | 2,6 | 2,3 | 2,5 | 2,1 | 1,9 | 2,8 | 2,8 | 3 | 2,9 | 2,7 | 2,3 | 2,1 | 1,3 | 1,6 | 1,4 | 2,8 | 2,8 | 1,3 | 0,92 | 44,3 |
+| Net perolehan kontraktor | **Juta US$** | - | 1,9 | 3,9 | 3,4 | 3,7 | 3,2 | 2,8 | 4,2 | 4,3 | 4,5 | 4,4 | 4,1 | 3,5 | 3,2 | 2 | 2,5 | 2,2 | 4,2 | 4,2 | 1,9 | 1,3 | 66,5 |
+| Net perolehan kontraktor + *cost recovery* | **Juta US$** | - | 22,5 | 17,8 | 18,5 | 21,9 | 28,8 | 26,5 | 21,2 | 21,5 | 20,9 | 18,9 | 16,9 | 16,4 | 14,8 | 17,4 | 11,7 | 10,9 | 17 | 17 | 7,3 | 5,176 | 354,1 |
+| *Net cash flow* kontraktor | **Juta US$** | **(20,6)** | 4,6 | 6,8 | 4,6 | 4,1 | 7,9 | 2,3 | 4,6 | 4,8 | 5,6 | 5,6 | 0,14 | 2,8 | 2,6 | 3,9 | 4 | 4,1 | 5,2 | 5 | 1,9 | 1,3 | 62,4 |
+| ***Discounted net cash flow* kontraktor** | **Juta US$** | **(20,6)** | 4,1 | 5,7 | 3,5 | 2,8 | 4,9 | 1,3 | 2,3 | 2,2 | 2,3 | 2,1 | 49 | 0,8 | 0,7 | 1 | 1 | 0,8 | 1 | 0,9 | 0,32 | 0,2 | 18,2 |
+| **Tahun-n** | | - | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | |
+| Bagian FTP pemerintah | **Juta US$** | - | 5 | 6, | 5,7 | 6,4 | | 8,1 | 8,6 | 8,7 | 8,9 | 8,4 | 7,7 | 6,9 | 6,3 | 5,5 | 4,9 | 4,4 | 7,8 | 7,8 | 3,5 | 2,4 | 131 |
+| Bagian keuntungan Pemerintah | **Juta US$** | - | 4,8 | 13,6 | 11,5 | 12,3 | 9 | 17,7 | 24,9 | 25,1 | 26,6 | 25,9 | 24 | 20,7 | 18,8 | 12,5 | 14,6 | 12,9 | 24,4 | 24,6 | 11,2 | 7,9 | 344,2 |
+| Perolehan pemerintah | **Juta US$** | - | 9,9 | 19,6 | 17,3 | 18,8 | 16,1 | 25,8 | 33,5 | 33,9 | 35,6 | 34,3 | 31,7 | 27,7 | 25,2 | 18 | 19,6 | 17,4 | 32,3 | 32,5 | 14,7 | 10,4 | 475,3 |
+| **Perolehan pemerintah+pajak** | **Juta US$** | - | 11,2 | 22,2 | 19,6 | 21,3 | 18,3 | 27,7 | 36,4 | 36,7 | 38,6 | 37,3 | 34,5 | 30,1 | 27,3 | 19,4 | 21,3 | 18,9 | 35,2 | 35,4 | 16 | 11,3 | 519,7 |
+| ***Discounted net cash flow* pemerintah** | **Juta US$** | - | 10,2 | 18,3 | 14,7 | 14,5 | 11,3 | 15,6 | 18,6 | 17,1 | 16,4 | 14,4 | 12,1 | 9,6 | 7,9 | 5,1 | 5,1 | 4,1 | 6,9 | 6,3 | 2,6 | 1, | 213,3 |
+| **Total *cash flow*** | **Juta US$** | - | 11,9 | 23,5 | 20,7 | 22,5 | 19,4 | 28,7 | 37,8 | 38,2 | 40,2 | 38,8 | 35,9 | 31,3 | 28,4 | 20 | 22,1 | 19,7 | 36, | 36,8 | 16,7 | 11,8 | 541,9 |
+| **Total *discounted net cash flow*** | **Juta US$** | - | 10,8 | 19,4 | 15,6 | 15,4 | 12 | 16,2 | 19,4 | 17,8 | 17 | 14,97 | 12,5 | 9,9 | 8,2 | 5,2 | 5,3 | 4,2 | 7 | 6,6 | 2,7 | 1,7 | 223 |
+| **Kurs (rupiah)** | **14.000** | | | | | | | | | | | | | | | | | | | | | | |
+| **Npv (ribu us$)** | **223.005,37** | | | | | | | | | | | | | | | | | | | | | | |
+| **Npv (juta rupiah)** | **3.122.075,2** | | | | | | | | | | | | | | | | | | | | | | |
+| **Nilai Wajar (juta rupiah), pembulatan** | **3.122.075** | | | | | | | | | | | | | | | | | | | | | | |
+
+**Contoh 4: sumber daya alam berupa panas bumi**
+
+A. Perhitungan Nilai Wajar dengan pendekatan pendapatan untuk sumber daya alam berupa panas bumi menggunakan data yang diperoleh berdasarkan dokumen teknis pengusahaan dan rencana kerja anggaran dan biaya (RKAB) kontraktor.
+
+B. Dalam pengusahaan sumber daya alam berupa panas bumi terdapat dua jenis perjanjian jual beli yaitu perjanjian jual beli uap (PJBU) dan perjanjian jual beli listrik (PJBL).
+
+C. Sistem kontrak pengusahaan pertambangan panas bumi antara lain sistem JOC (*Joint Operation Contract*) dan sistem Non JOC atau IUPB (izin usaha panas bumi):
+
+1. Skema sistem kontrak JOC (*Joint Operation Contract*)
+
+Dengan sistem kontrak JOC maka kontraktor selain badan usaha milik negara (BUMN) di bidang pengusahan panas bumi tidak dapat melakukan *project financing* karena aset pengusahaan merupakan milik Pemerintah. Skema perhitungan Penilaian sumber daya alam panas bumi sebagai berikut:
+
+```mermaid
+flowchart TD
+    PK["Pendapatan Kotor (Gross Revenue)"]
+    PBO["Pengembalian Biaya Operasi (Cost Recovery)"]
+    IA["Investment Allowence"]
+    PJK["Pajak"]
+    BK["Bagian Kontraktor"]
+    PP["Perolehan Pemerintah"]
+    PKON["Perolehan Kontraktor"]
+    INV["Investasi"]
+    BB["Biaya - biaya"]
+    AKK["Arus Kas Kontraktor"]
+
+    PK -->|"(-)"| PBO
+    PK -->|"(-)"| IA
+    PK -->|"(-)"| PJK
+    PK --> BK
+    PJK --> PP
+    PBO --> PKON
+    IA --> PKON
+    BK --> PKON
+    PKON --> AKK
+    INV -->|"(-)"| AKK
+    BB -->|"(-)"| AKK
+```
+
+2. Skema perhitungan Penilaian panas bumi dengan sistem kontrak non JOC atau IUPB (izin usaha panas bumi) adalah sebagai berikut:
+
+```mermaid
+flowchart TD
+    PK["Pendapatan Kotor (Gross Revenue)"]
+    IP["Iuran Produksi, Bonus Produksi, Iuran Tetap/Landrent, Pajak Bumi dan Bangunan"]
+    PBO["Pengembalian Biaya Operasi (Cost Recovery): Operasi & Maintenance, Biaya Bunga, Depresiasi & Amortisasi"]
+    IA["Investment Allowence"]
+    PKP["Pendapatan Kena Pajak"]
+    PJK["Pajak"]
+    PKSP["Perolehan Kontraktor Setelah Pajak"]
+    PP["Perolehan Pemerintah"]
+    PIN["Pinjaman Kapital"]
+    INV["Investasi"]
+    BB["Biaya Bunga"]
+    BPP["Biaya Pokok Pinjaman"]
+    BOM["Biaya Operasi & Maintenance"]
+    AKK["Arus Kas Kontraktor"]
+
+    PK -->|"(-)"| IP
+    PK -->|"(-)"| PBO
+    PK -->|"(-)"| IA
+    PK --> PKP
+    PKP -->|"(-)"| PJK
+    PKP --> PKSP
+    PJK --> PP
+    PKSP --> AKK
+    PBO -->|"(+)"| AKK
+    IA -->|"(+)"| AKK
+    PIN -->|"(+)"| AKK
+    INV -->|"(-)"| AKK
+    BB -->|"(-)"| AKK
+    BPP -->|"(-)"| AKK
+    BOM -->|"(-)"| AKK
+```
+
+D. Tahapan dalam melakukan Penilaian wajar sumber daya alam berupa panas bumi adalah sebagai berikut:
+
+1. menghitung biaya investasi awal pengembangan sebagai berikut:
+
+a. investasi hulu, meliputi biaya pengeboran dan instalasi pemipaan;
+
+b. investasi hilir, meliputi biaya pembangunan pembangkit listrik (*powerplant*) dan pembebasan lahan;
+
+c. *expense*, adalah pengeluaran untuk membayar jasa yang diberikan oleh pihak lain untuk menyelesaikan suatu pekerjaan dengan umur manfaat kurang dari 1 tahun untuk kegiatan hulu dan hilir.
+
+2. memproyeksikan asumsi tingkat produksi berdasarkan:
+
+a. kapasitas terpasang atau *unit rate capacity* (URC) pembangkit listrik;
+
+b. waktu produksi tahunan yaitu kapasitas terpasang dikalikan dengan jumlah hari produksi dalam setahun;
+
+c. faktor kapasitas (*capacity factor*) adalah perbandingan antara beban rata-rata yang dibangkitkan oleh PLTP dalam suatu periode (*average load generated in period*) dengan beban maksimum yang dapat dibangkitkan oleh PLTP (*maximum load*). Sebagai contoh misalnya faktor kapasitas (*capacity factor*) pembangkit listrik adalah sebesar 95% maka sisa 5% (*parasitic load*) digunakan untuk kebutuhan unit kantor kontraktor;
+
+d. periode operasi yaitu jumlah waktu produksi dikalikan faktor kapasitas (*capacity factor*);
+
+e. menghitung total produksi yaitu periode operasi dikalikan kapasitas terpasang atau *unit rate capacity* (URC).
+
+3. memproyeksikan asumsi-asumsi pendapatan dan biaya antara lain:
+
+a. menghitung pendapatan kotor yang diperoleh dari total produksi dikalikan dengan harga jual uap atau harga jual listrik;
+
+b. jika terdapat insentif yang diperoleh dari adanya penerapan *clean development mechanism* (CDM) maka perhitungan insentif adalah pengurangan emisi tahunan pada sistem jaringan (ton/tahun) dikalikan dengan harga emisi (USD/Ton);
+
+c. menghitung biaya operasi dan *maintenance* meliputi biaya pada kegiatan operasi hulu dan hilir;
+
+d. memproyeksikan biaya sumur *make up*, biaya sumur injeksi, biaya *workover* dan biaya lain-lain;
+
+e. menghitung biaya asuransi yang besarannya 1% dari biaya operasi;
+
+f. menghitung kewajiban kepada pemerintah sebagai berikut:
+
+1) Sistem kontrak JOC diberlakukan pajak dengan besaran 33% kepada Pemerintah Pusat dan 1% kepada pemerintah daerah (bonus produksi);
+
+2) Sistem kontrak non JOC atau IUPB diberlakukan pungutan yang terdiri dari iuran produksi, iuran tetap/*landrent*, bonus produksi, pajak dan retribusi daerah yang besarannya sesuai ketentuan peraturan yang berlaku.
+
+g. menghitung biaya bunga dan pokok pinjaman untuk pengusahaan panas bumi.
+
+4. menghitung depresiasi dan amortisasi untuk biaya operasi kegiatan hulu dan kegiatan hilir menggunakan metode *stright line* atau *declining balance*;
+
+5. penentuan tingkat diskonto dalam perhitungan arus kas bersih (*cash flow*):
+
+a. pada Penilaian untuk tujuan perkiraan potensi maka tingkat diskonto dapat berdasarkan data *benchmark*;
+
+b. pada Penilaian untuk tujuan pengusahaan menggunakan metode *weight average cost of capital* (WACC).
+
+E. Contoh perhitungan
+
+Penilai diminta untuk menentukan Nilai Wajar sumber daya alam berupa panas bumi dengan data teknis dan ekonomi sebagai berikut:
+
+1. Aspek legalitas objek Penilaian pada bagian ini perlu dinyatakan dengan jelas, meliputi:
+
+a. Alamat objek : Kabupaten Bandung, Jawa Barat
+
+b. Nama pemegang izin : PT ABC Energy
+
+c. Alamat pemegang ijin : Kabupaten Bandung, Jawa Barat
+
+d. Jenis izin : *Join Operation Contract* (JOC)
+
+e. Luas kawasan tambang : 55.400 Ha
+
+f. Tahun perolehan izin usaha : 2009
+
+g. Tahun berakhir izin usaha : 2047
+
+h. Kewajiban yang melekat : IPPKH untuk Hutan Lindung dan pajak 34 %
+
+i. Perjanjian yang dimiliki : Perjanjian jual beli listrik (PJBL)
+
+j. Status hak tambang : Saat ini wilayah kerja pengusahaan panas bumi sebagian berada pada wilayah Hutan Lindung, namun hal ini tidak menghalangi pengusahaan objek Penilaian.
+
+2. Data teknis
+
+| No | Deskripsi | Data |
+|---|---|---|
+| 1. | Harga jual listrik (US$/mwh) | 82.5 |
+| 2. | Kenaikan harga % | 1.285 |
+| 3. | Total biaya *operating & maintenance* (US$/mwh) | 9 |
+| 4. | Biaya *operating & maintenance* hulu (US$/mwh) | 4 |
+| 5. | Biaya *operating & maintenance* hilir (US$/mwh) | 5 |
+| 6. | Eskalasi biaya % | 1.878 |
+| 7. | Insentif *clean development mechanism* us$ | 0 |
+| 8. | Tingkat diskon % | 9 |
+| 9. | Investasi awal us$ | 70.890.000 |
+| 10. | Biaya sumur make up US$ | 5.200.000 |
+| 11 | *Re-injection Well (Work Over)* US$ | 1.000.00 |
+| 12. | Total pajak | 34% |
+
+3. Data keekonomian
+
+| No | Deskripsi | Data |
+|---|---|---|
+| 1. | Tahun kontruksi | 2019 |
+| 2. | Selesai kontruksi | 2019 |
+| 3. | Operasi komersial | 2020 |
+| 4. | Umur lapangan | 1 |
+| 5. | Kapasitas terpasang | 30 Mw |
+| 6. | *Unplanned shutdown* | 5 hari setiap tahun |
+| 7. | *Minor maintenanace* | 14 hari setiap dua tahun |
+| 8. | *Major maintenance* | 30 hari setiap 4 tahun |
+| 9. | Faktor kapasitas | 90% |
+| 10. | Rencana produksi | Tahun 1 : 14.5 Mw<br>Tahun 2 : 18 Mw<br>Tahun 3 : 23 Mw<br>Tahun 4 : 28 Mw<br>Tahun 5 sd 27 : 30 Mw |
+| 11. | Depresiasi kegiatan hilir | 5% |
+| 12. | Depresiasi kegiatan hulu | 10% |
+
+4. Memproyeksikan tingkat produksi, pendapatan kotor, dan insentif CDM untuk setiap unit, berikut merupakan contoh perhitungan total produksi dan pendapatan kotor pada 1 unit.
+
+| Tahun | | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| | | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| Kapasitas terpasang | *MW / year* | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 |
+| Kapasitas produksi | *MW / year* | 14,5 | 18 | 23 | 28 | 30 | 30 | 30 | 30 | 30 |
+| Jumlah hari setahun | Hari | 365 | 365 | 365 | 365 | 365 | 365 | 365 | 365 | 365 |
+| Jumlah Hari shutdown | hari | 5 | 14 | 5 | 30 | 5 | 14 | 5 | 30 | 5 |
+| Jumlah jam operasi sehari | Jam | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 |
+| *Capacity factor* | % | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% |
+| Produksi total | *MWh / year* | 112.752 | 136.469 | 178.848 | 202.608 | 233.280 | 227.448 | 233.280 | 217.080 | 233.280 |
+| Produksi yg Dijual | *MWh / year* | 112.752 | 136.469 | 178.848 | 202.608 | 233.280 | 227.448 | 233.280 | 217.080 | 233.280 |
+| *Electric price* | *USD / MWh* | 82,50 | 83,56 | 84,63 | 85,72 | 86,83 | 87,94 | 89,07 | 90,22 | 91,38 |
+| ***Electricity revenue*** | **ribu *USD / year*** | **9.302,04** | **11.403,43** | **15.136,80** | **17.368,19** | **20.254,59** | **20.002,12** | **20.778,74** | **19.584,37** | **21.316,47** |
+| **CDM revenue** | **ribu USD / year** | - | - | - | - | - | - | - | - | - |
+
+| Tahun | | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | 2036 | 2037 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| | | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+| Kapasitas terpasang | *MW / year* | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 |
+| Kapasitas produksi | *MW / year* | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 |
+| Jumlah hari setahun | Hari | 365 | 365 | 365 | 365 | 365 | 365 | 365 | 365 | 365 |
+| Jumlah Hari shutdown | hari | 14 | 5 | 30 | 5 | 14 | 5 | 30 | 5 | 14 |
+| Jumlah jam operasi sehari | Jam | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 |
+| *Capacity factor* | % | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% |
+| Produksi total | *MWh / year* | 227.448 | 233.280 | 217.080 | 233.280 | 227.448 | 233.280 | 217.080 | 233.280 | 227.448 |
+| Produksi yg Dijual | *MWh / year* | 227.448 | 233.280 | 217.080 | 233.280 | 227.448 | 233.280 | 217.080 | 233.280 | 227.448 |
+| *Electric price* | *USD / MWh* | 92,55 | 93,74 | 94,95 | 96,17 | 97,40 | 98,66 | 99,92 | 101,21 | 102,51 |
+| CDM price | *USD / MWh* | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 |
+| ***Electricity revenue*** | **ribu *USD / year*** | **21.050,76** | **21.868,11** | **20.611,11** | **22.434,02** | **22.154,39** | **23.014,58** | **21.691,69** | **23.610,16** | **23.315,87** |
+| **CDM revenue** | **ribu USD / year** | - | - | - | - | - | - | - | - | - |
+
+| Tahun | | 2038 | 2039 | 2040 | 2041 | 2042 | 2043 | 2044 | 2045 | 2046 | 2047 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| | | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
+| Kapasitas terpasang | *MW / year* | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 |
+| Kapasitas produksi | *MW / year* | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 | 30 |
+| Jumlah hari setahun | Hari | 365 | 365 | 365 | 365 | 365 | 365 | 365 | 365 | 365 | 365 |
+| Jumlah Hari shutdown | hari | 5 | 30 | 5 | 14 | 5 | 30 | 5 | 14 | 5 | 30 |
+| Jumlah jam operasi sehari | Jam | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 | 24 |
+| *Capacity factor* | % | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% | 90,0% |
+| Produksi total | *MWh / year* | 233.280 | 217.080 | 233.280 | 227.448 | 233.280 | 217.080 | 233.280 | 227.448 | 233.280 | 217.080 |
+| Produksi yg Dijual | *MWh / year* | 233.280 | 217.080 | 233.280 | 227.448 | 233.280 | 217.080 | 233.280 | 227.448 | 233.280 | 217.080 |
+| *Electric price* | *USD / MWh* | 103,83 | 105,16 | 106,52 | 107,89 | 109,27 | 110,68 | 112,10 | 113,54 | 115,00 | 116,48 |
+| Cdm price | *USD / MWh* | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 | 0,000 |
+| ***Electricity revenue*** | **ribu *USD / year*** | **24.221,16** | **22.828,91** | **24.847,97** | **24.538,24** | **25.490,10** | **24.025,76** | **26.150,67** | **25.824,71** | **26.827,41** | **25.285,35** |
+| **CDM revenue** | **ribu USD / year** | - | - | | | | | | | | |
+
+5. Perhitungan arus kas sumber daya alam berupa panas bumi (dalam 1.000 USD)
+
+| Tahun | | | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| | | | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| *Revenue* | *MWh / year* | | 9.302,04 | 11.403,42 | 15.136,80 | 17.368,19 | 20.254,58 | 20.002,12 | 20.778,74 | 19.584,37 | 21.316,47 |
+| *CDM incentive* | USD | | | | | | | | | | |
+| **Total income** | **USD** | | **9.302,04** | **11.403,42** | **15.136,80** | **17.368,19** | **20.254,58** | **20.002,12** | **20.778,74** | **19.584,37** | **21.316,47** |
+| *Capital - power plant development* | **USD** | 47.790 | | | | | | | | | |
+| *Expenses - power plant development* | **USD** | 2.700 | | | | | | | | | |
+| *Capital - steam field development* | **USD** | 20.400 | | | | | | | | | |
+| *Expenses - steam field development* | **USD** | - | | | | | | | | | |
+| *Re-injection well (work over)* | **USD** | | 1.000 | | | | | | | | |
+| *Make up well* | **USD** | - | | 5.200 | | | | | | | |
+| *Make up well* | **USD** | - | | | 5.297,67 | | | | | | |
+| *Make up well* | **USD** | - | | | | 5.365,78 | | | | | |
+| *Make up well* | **USD** | | | | | | | | | | 5.719,69 |
+| *Make up well* | **USD** | | | | | | | | | | |
+| *Make up well* | **USD** | | | | | | | | | | |
+| Total investasi | USD | **70.890** | | | | | | | | | |
+
+| Tahun | | | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | 2036 | 2037 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+| Revenue | MWh / year | | 21.050,76 | 21.868,11 | 20.611,11 | 22.434,02 | 22.154,39 | 23.014,58 | 21.691,69 | 23.610,16 | 23.315,87 |
+| Cdm incentive | USD | | | | | | | | | | |
+| **Total income** | **USD** | | 21.050,76 | **21.868,11** | **20.611,11** | **22.434,02** | **22.154,39** | **23.014,58** | **21.691,69** | **23.610,16** | **23.315,87** |
+| Capital - power plant development | USD | 47.790 | | | | | | | | | |
+| Expenses - power plant development | USD | 2.700 | | | | | | | | | |
+| Capital - steam field development | USD | 20.400 | | | | | | | | | |
+| Expenses - steam field development | USD | - | | | | | | | | | |
+| Re-injection well (work over) | USD | | | | | | | | | | |
+| Make up well | USD | - | | | | | | | | | |
+| Make up well | USD | - | | | | | | | | | |
+| Make up well | USD | - | | | | | | | | | |
+| Make up well | USD | | | | | | | | | | |
+| Make up well | USD | | | | | | | | 6.515,40 | | |
+| Make up well | USD | | | | | | | | | | |
+| Total investasi | USD | **70.890** | | | | | | | | | |
+
+| Tahun | | | 2038 | 2039 | 2040 | 2041 | 2042 | 2043 | 2044 | 2045 | 2046 | 2047 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
+| Revenue | MWh / year | | 24.221,16 | 22.828,91 | 24.847,97 | 24.538,24 | 25.491,00 | 24.025,76 | 26.150,67 | 25.824,71 | 26.827,41 | 25.285,35 |
+| CDM incentive | USD | | | | | | | | | | | |
+| **Total income** | **USD** | | **24.221,16** | **22.828,91** | **24.847,97** | **24.538,24** | **25.491,00** | **24.025,76** | **26.150,67** | **25.824,71** | **26.827,41** | **25.285,35** |
+| Capital - power plant development | USD | 47.790 | | | | | | | | | | |
+| Expenses - power plant development | USD | 2.700 | | | | | | | | | | |
+| Capital - steam field development | USD | 20.400 | | | | | | | | | | |
+| Expenses - steam field development | USD | - | | | | | | | | | | |
+| Re-injection well (work over) | USD | | | | | | | | | | | |
+| Make up well | USD | - | | | | | | | | | | |
+| Make up well | USD | - | | | | | | | | | | |
+| Make up well | USD | - | | | | | | | | | | |
+| Make up well | USD | | | | | | | | | | | |
+| Make up well | USD | | | | | | | | | | | |
+| Make up well | USD | | | | | 7.284,98 | | | | | | |
+| Total investasi | USD | **70.890** | | | | | | | | | | |
+
+| Tahun | | | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| O & M cost | USD / year | | 2.128,68 | 2.168,66 | 2.209,39 | 2.250,89 | 2.293,17 | 2.336,24 | 2.380,11 | 2.424,82 | 2.470,36 |
+| Make up well cost | USD / year | | 1.000,00 | 5.200,00 | 5.297,67 | 5.365,78 | 0 | 0 | 0 | 0 | 5.719,69 |
+| Total GA, Salary, and Others | USD / year | | 2.275,34 | 2.318,08 | 2.361,61 | 2.405,97 | 2.451,16 | 2.497,20 | 2.544,10 | 2.591,88 | 2.640,56 |
+| Asuransi | USD / year | | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 |
+| Land rent | USD / year | | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 |
+| **Total costs** | **USD** | | **6.153,63** | **10.436,35** | **10.618,28** | **10.772,24** | **5.493,93** | **5.583,04** | **5.673,82** | **5.766,31** | **11.580,22** |
+| EBITDA | USD | | 3.148,41 | 967,08 | 4.518,51 | 6.595,94 | 14.760,65 | 14.419,07 | 15.104,92 | 13.818,06 | 9.736,25 |
+| Total depreciation for upstream and downstream | USD / year | | 5.355,00 | 5.405,00 | 5.665,00 | 5.929,88 | 6.198,17 | 6.198,17 | 6.198,17 | 6.198,17 | 3.648,17 |
+| Cashflow after depreciation (for tax calculation only) | USD | | -2.206,59 | -4.437,92 | -1.146,49 | 666,06 | 8.562,48 | 8.220,90 | 8.906,75 | 7.619,89 | 6.088,08 |
+| Biaya bunga | | | | | | | | | | | |
+| Geothermal tax | % | 34% | | | | 226,46 | 2.911,24 | 2.795,11 | 3.028,29 | 2.590,76 | 2.069,95 |
+| Net Income After Tax and interest | USD | | -2.206,59 | -4.437,92 | -1.146,49 | 439,60 | 5.651,24 | 5.425,80 | 5.878,45 | 5.029,13 | 4.018,13 |
+| Depresiasi | USD | | 5.355,00 | 5.405,00 | 5.665,00 | 5.929,88 | 6.198,17 | 6.198,17 | 6.198,17 | 6.198,17 | 3.648,17 |
+| **Net operating cash flow** | **USD** | (70.890) | **3.148,41** | **967,08** | **4.518,51** | **6.369,48** | **11.849,41** | **11.623,97** | **12.076,63** | **11.227,30** | **7.666,30** |
+| **Present value** | **USD** | (70.890) | 3.148,41 | 887,23 | 3.803,14 | 4.918,41 | 8.394,42 | 7.554,78 | 7.200,90 | 6.141,72 | 3.847,46 |
+
+| Tahun | | | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | 2036 | 2037 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+| O & M cost | USD / year | | 2.516,76 | 2.564,03 | 2.612,18 | 2.661,25 | 2.711,23 | 2.762,15 | 2.814,03 | 2.866,88 | 2.920,73 |
+| Make up well cost | USD / year | | 0 | 0 | 0 | 0 | 0 | 0 | 6.515,40 | 0 | 0 |
+| Total GA, salary, and others | USD / year | | 2.690,16 | 2.740,68 | 2.792,16 | 2.844,60 | 2.898,03 | 2.952,46 | 3.007,91 | 3.064,40 | 3.121,96 |
+| Asuransi | USD / year | | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 |
+| Land rent | USD / year | | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 |
+| **Total costs** | **USD** | | **5.956,52** | **6.054,32** | **6.153,95** | **6.255,46** | **6.358,87** | **6.464,22** | **13.086,95** | **6.680,90** | **6.792,30** |
+| EBITDA | USD | | 15.094,24 | 15.813,79 | 14.457,16 | 16.178,56 | 15.795,52 | 16.550,36 | 8.604,74 | 16.929,27 | 16.523,57 |
+| Total depreciation for upstream and downstream | USD / year | | - | - | - | - | - | - | - | - | - |
+| Cashflow after depreciation (for tax calculation only) | USD | | 15.094,24 | 15.813,79 | 14.457,16 | 16.178,56 | 15.795,52 | 16.550,36 | 8.604,74 | 16.929,27 | 16.523,57 |
+| Biaya bunga | | | | | | | | | | | |
+| Geothermal tax | % | 34% | 5.132,04 | 5.376,69 | 4.915,43 | 5.500,71 | 5.370,48 | 5.627,12 | 2.925,61 | 5.755,95 | 5.618,01 |
+| Net Income After Tax and interest | USD | | 9.962,20 | 10.437,10 | 9.541,73 | 10.677,85 | 10.425,04 | 10.923,24 | 5.679,13 | 11.173,32 | 10.905,56 |
+| Depresiasi | USD | | - | - | - | - | - | - | - | - | - |
+| **Net operating cash flow** | **USD** | (70.890) | **9.962,20** | **10.437,10** | **9.541,73** | **10.677,85** | **10.425,04** | **10.923,24** | **5.679,13** | **11.173,32** | **10.905,56** |
+| **Present value** | **USD** | (70.890) | 5.202,75 | 4.973,77 | 4.216,10 | 4.271,92 | 3.836,73 | 3.669,02 | 1.926,36 | 3.179,02 | 2.854,66 |
+
+| Tahun | | | 2038 | 2039 | 2040 | 2041 | 2042 | 2043 | 2044 | 2045 | 2046 | 2047 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 |
+| O & M cost | USD / year | | 2.975,59 | 3.031,47 | 3.088,41 | 3.146,42 | 3.205,51 | 3.265,72 | 3.327,05 | 3.389,54 | 3.453,21 | 3.518,06 |
+| Make up well cost | USD / year | | - | - | - | 7.284,98 | - | - | - | - | - | - |
+| Total GA, salary, and others | USD / year | | 3.180,60 | 3.240,33 | 3.301,19 | 3.363,20 | 3.426,36 | 3.490,72 | 3.556,28 | 3.623,07 | 3.691,12 | 3.760,45 |
+| Asuransi | USD / year | | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 | 708,90 |
+| Land rent | USD / year | | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 | 40,71 |
+| **Total costs** | **USD** | | **6.905,79** | **7.021,42** | **7.139,21** | **14.544,20** | **7.381,49** | **7.506,05** | **7.632,94** | **7.762,23** | **7.893,94** | **8.028,12** |
+| EBITDA | USD | | 17.315,37 | 15.807,50 | 17.708,75 | 9.994,04 | 18.109,51 | 16.519,71 | 18.517,72 | 18.062,48 | 18.933,47 | 17.257,23 |
+| Total depreciation for upstream and downstream | USD / year | | - | - | - | - | - | - | - | - | - | - |
+| Cashflow after depreciation (for tax calculation only) | USD | | 17.315,37 | 15.807,50 | 17.708,75 | 9.994,04 | 18.109,51 | 16.519,71 | 18.517,72 | 18.062,48 | 18.933,47 | 17.257,23 |
+| Biaya bunga | | | | | | | | | | | | |
+| Geothermal tax | % | 34% | 5.887,23 | 5.374,55 | 6.020,98 | 3.397,97 | 6.157,23 | 5.616,70 | 6.296,03 | 6.141,24 | 6.437,38 | 5.867,46 |
+| Net income after tax and interest | USD | | 11.428,14 | 10.432,95 | 11.687,78 | 6.596,07 | 11.952,28 | 10.903,01 | 12.221,70 | 11.921,24 | 12.496,09 | 11.389,77 |
+| Depresiasi | USD | | - | - | - | - | - | - | - | - | - | - |
+| **net operating cash flow** | **USD** | (70.890) | **11.428,14** | **10.432,95** | **11.687,78** | **6.596,07** | **11.952,28** | **10.903,01** | **12.221,70** | **11.921,24** | **12.496,09** | **11.389,77** |
+| **present value** | **USD** | (70.890) | 2.527,56 | 2.125,31 | 2.173,73 | 1.176,09 | 1.870,11 | 1.558,72 | 1.585,18 | 1.419,45 | 1.363,40 | 1.142,84 |
+
+| Kurs tengah | Rp 14.738 |
+| --- | --- |
+| **IRR** | **11,24%** |
+| **Total NPV (US$)** | 24.420.402 |
+| **Total NPV (Rp)** | 359.907.889.158 |
+| **Total NPV (Rp, pembulatan)** | **359.907.889.000** |
+
+Dengan demikian Nilai Wajar sumber daya alam panas bumi tersebut adalah sebesar = Rp359.907.889.000
+
+## BAB II — PENILAIAN SUMBER DAYA KEHUTANAN, KELAUTAN DAN PERIKANAN, DAN AIR PERMUKAAN DENGAN PENDEKATAN PENDAPATAN (*INCOME APPROACH*)
+
+A. Pendekatan pendapatan dalam Penilaian sumber daya kehutanan, Kelautan dan Perikanan, dan Air Permukaan digunakan pada aset sumber daya alam yang memiliki potensi menghasilkan pendapatan dalam pengusahaannya.
+
+B. Karakteristik kegiatan pengelolaan sumber daya alam pada umumnya dilakukan di masa mendatang dan memiliki jangka/daur yang panjang, maka dalam perhitungan Nilai Wajar sumber daya alam dengan menggunakan pendekatan pendapatan perlu menggunakan asumsi-asumsi yang menjadi dasar perhitungan.
+
+C. Metode yang digunakan dalam Penilaian sumber daya kehutanan, Kelautan dan Perikanan, dan Air Permukaan dengan pendekatan pendapatan sebagai berikut:
+
+1. metode arus kas yang didiskontokan, dilakukan dengan cara mengalikan proyeksi pendapatan bersih operasional objek Penilaian dengan faktor diskonto tertentu.
+
+2. metode kapitalisasi langsung, dilakukan dengan cara mengapitalisasi langsung pendapatan bersih operasi objek Penilaian dengan tingkat kapitalisasi tertentu.
+
+D. Penilaian sumber daya kehutanan, Kelautan dan Perikanan, dan Air Permukaan dengan menggunakan pendekatan pendapatan dilakukan dengan tahapan:
+
+1. mengestimasi pendapatan bersih per tahun yang dihasilkan sumber daya kehutanan, Kelautan dan Perikanan, dan Air Permukaan dengan cara:
+
+a. mengidentifikasi komoditas, jasa dan/atau manfaat yang terdapat pada sumber daya kehutanan, Kelautan dan Perikanan, dan Air Permukaan;
+
+b. menghitung pendapatan kotor dengan memproyeksikan harga komoditas, jasa dan/atau manfaat yang dihasilkan sumber daya kehutanan, Kelautan dan Perikanan, dan Air Permukaan. Terdapat beberapa cara yang dapat digunakan untuk memproyeksikan harga komoditas, jasa dan/atau manfaat yang dihasilkan yaitu metode konsensus, metode statistik, metode peramalan (*forecasting*) dan/atau metode *supply* dan *demand*;
+
+c. menentukan dan memproyeksikan biaya-biaya operasional yang dikeluarkan untuk mendapatkan komoditas, jasa dan/atau manfaat dari sumber daya kehutanan, Kelautan dan Perikanan, dan Air Permukaan;
+
+d. menentukan pendapatan bersih dari pengurangan pendapatan kotor per tahun dengan biaya operasional serta membuat proyeksi arus kas.
+
+2. menentukan tingkat kapitalisasi dan/atau tingkat diskonto yang sesuai.
+
+3. menghitung nilai kini dari pendapatan bersih (*net present value*) melalui *discounted cash flow* (DCF) *analysis* pada tingkat diskonto tertentu.
+
+Contoh Penilaian sumber daya kehutanan, Kelautan dan Perikanan, dan Air Permukaan menggunakan pendekatan pendapatan (*cost approach*)
+
+**Contoh 1: sumber daya alam berupa Hutan Produksi**
+
+Sebagai contoh, Objek Penilaian berupa Hutan Produksi tanaman Jati pada KPH Ngawi Jawa Timur dengan total wilayah kerja seluas 45.909,70 Ha, terdiri dari Hutan Produksi 42.890,30 Ha dan Hutan Lindung 19,40 Ha. Kawasan Hutan di wilayah KPH Ngawi merupakan penghasil yang utama dalam pengelolaan Hutan kayu jati. Untuk produksi kayu jati dilakukan dalam suatu perusahaan yang disebut sebagai kelas perusahaan yakni perusahaan tebang habis (diikuti permudaan buatan).
+
+Kawasan yang ditumbuhi dengan Hutan jati produktif dibagi ke dalam kelas-kelas Hutan yang didasarkan pada umur (kelas umur) dan keadaan Hutan. Semua Hutan tanaman jati yang memenuhi persyaratan tertentu dipisahkan ke dalam kelas umur, masing-masing meliputi 5 tahun. Tanaman berumur 0 s.d. 5 tahun masuk ke dalam kelas umur I, tanaman berumur 6 s.d. 10 tahun masuk ke dalam kelas umur II, dan seterusnya. Tegakan-tegakan yang berumur 120 tahun atau lebih dan berkondisi baik digolongkan ke kelas Hutan masak tebang (MT). Lahan dengan tegakan yang memiliki banyak cacat pada batang dan tajuk, digolongkan ke dalam kelas Hutan miskin riap (MR). Pada kelas Hutan ini tegakan jati yang ada disarankan untuk ditebang dan diganti dengan tanaman jati baru.
+
+Metode pendekatan pendapatan digunakan untuk menentukan harapan pendapatan di masa yang akan datang. Nilai kekayaan berupa tegakan kayu yang mendatangkan pendapatan dapat diperkirakan dari nilai saat ini dari aliran kas tunai yang paling mungkin terjadi di masa depan.
+
+Langkah-langkah dalam Penilaian manfaat hasil Hutan berupa tanaman kayu jati adalah sebagai berikut:
+
+1. Menentukan kelas perusahaan yang akan dinilai.
+
+2. Menentukan luas blok tebangan berdasarkan etat luas.
+
+Etat luas = luas areal kelas perusahaan : daur
+
+Daur disesuaikan dengan jenis tanaman pada masing-masing kelas perusahaan.
+
+3. Menentukan jatah tebangan tahunan berdasarkan etat volume.
+
+Etat volume = volume : daur
+
+4. Menentukan potensi tegakan per hektar di Hutan Produksi tanaman jati.
+
+Jumlah pohon dalam 1 hektar = luas 1 hektar : jarak tanam
+
+Sehingga:
+
+Potensi tegakan/hektar = jumlah pohon dalam 1 hektar x volume rata-rata per pohon
+
+5. Menentukan hasil penjarangan dan tebangan akhir daur (dilihat dari laporan hasil penebangan/LHP).
+
+6. Mengalikan volume produksi dengan harga akan menghasilkan pendapatan.
+
+7. Menentukan biaya-biaya yang terdiri dari:
+
+a. Biaya variabel;
+
+b. Biaya tetap;
+
+c. Provisi sumber daya Hutan.
+
+8. Mengurangkan pendapatan dengan biaya untuk mendapatkan pendapatan bersih/arus kas.
+
+9. Dalam hal menggunakan metode kapitalisasi langsung, Nilai Wajar dihitung dengan cara mengalikan pendapatan bersih/arus kas dengan tingkat diskonto.
+
+10. Dalam hal menggunakan metode DCF, Nilai Wajar dihitung dengan cara melakukan proyeksi untuk mendapatkan arus kas selama jangka waktu proyeksi selanjutnya mengalikan dengan tingkat diskonto.
+
+Penilaian menggunakan data-data yang telah tersedia, antara lain yaitu: data rencana dan realisasi tebangan (produksi) selama tiga tahun terakhir, buku pengamatan anggaran (data rencana dan realisasi anggaran), data *standing stock* eksisting serta data realisasi penjualan. Dalam penyusunan data-data tersebut, KPH Ngawi berpedoman pada Buku Rencana Pengaturan Kelestarian Hutan (RPKH) Jangka 2009 - 2018.
+
+1. Rekapitulasi pendapatan dari penjualan kayu jati dan rata-rata harga jual dasar jati
+
+| Tahun | | Jenis Penjualan | | | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **2015** | | **LANGSUNG** | | **KONTRAK** | | **LELANG** | | **Total Sum of VOL (M3)** | **Total Sum of PENDP (Rp)** | **HJD** |
+| JENIS | SORT | Sum of VOL (M3) | Sum of PENDP (Rp) | Sum of VOL (M3) | Sum of PENDP (Rp) | Sum of VOL (M3) | Sum of PENDP (Rp) | | | |
+| JATI | AI | 3.544,802 | 3.716.874.731 | 186,220 | 493.858.870 | 267,919 | 245.747.000 | 3.998,941 | 4.456.480.601 | 1.114.415,19 |
+| | AII | 344,589 | 1.461.444.967 | 171,454 | 864.746.078 | 50,125 | 115.748.000 | 566,168 | 2.441.939.045 | 4.313.099,72 |
+| | AIII | 408,760 | 4.042.289.136 | 1.068,514 | 13.550.798.504 | 24,860 | 270.013.000 | 1.502,134 | 17.863.100.640 | 11.891.815,67 |
+| JATI Total | | 4.298,151 | 9.220.608.834 | 1.426,188 | 14.909.403.452 | 342,904 | 631.508.000 | **6.067,243** | **24.761.520.286** | **4.081.181,57** |
+
+| 2016 | | EKK | | LELANG | | ECR | | ECF | | Total Sum of VOL (M3) | HJD | Total Sum of PENDP (Rp) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| JATI | AI | 2.022,585 | 2.206.507.434 | 297,386 | 351.183.000 | 1.010,013 | 1.341.389.686 | 141,899 | 268.620.327 | 3.471,883 | 1.200.415,00 | 4.167.700.447 |
+| | AII | 936,391 | 3.337.947.430 | 59,997 | 186.586.000 | 439,682 | 1.828.817.990 | 136,907 | 680.667.477 | 1.572,977 | 3.836.050,30 | 6.034.018.897 |
+| | AIII | 1.776,430 | 12.503.748.709 | 59,260 | 389.694.000 | 369,620 | 3.578.077.765 | 283,180 | 2.228.013.901 | 2.488,490 | 7.514.410,09 | 18.699.534.375 |
+| | KBP | 118,707 | 232.254.727 | 33,729 | 28.285.000 | 51,097 | 128.329.129 | | | 203,533 | 1.910.593,64 | 388.868.856 |
+| | KYBKR | 1,500 | 345.000 | | | | | | | 1,500 | 230.000,00 | 345.000 |
+| JATI Total | | 4.855,613 | 18.280.803.300 | 450,372 | 955.748.000 | 1.870,412 | 6.876.614.570 | 561,986 | 3.177.301.705 | **7.738,383** | **3.785.088,90** | **29.290.467.575** |
+
+| 2017 | | EKK | | LELANG | | ECR | | ECF | | Total Sum of VOL (M3) | HJD | Total Sum of PENDP (Rp) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| JATI | AI | 10,299 | 23.380.529 | 17,980 | 32.911.000 | 883,639 | 1.413.674.934 | 1.268,906 | 2.426.613.810 | 2.180,824 | 1.786.746,79 | 3.896.580.273 |
+| | AII | 18,261 | 86.879.710 | 378,815 | 992.852.000 | 888,172 | 2.673.537.571 | 961,929 | 3.792.446.256 | 2.247,177 | 3.357.864,35 | 7.545.715.537 |
+| | AIII | 13,950 | 140.921.308 | 96,420 | 407.215.000 | 1.579,560 | 10.163.811.146 | 1.283,290 | 9.850.485.335 | 2.973,220 | 6.915.880,02 | 20.562.432.789 |
+| | KBPAI | | | | | 31,108 | 33.596.640 | 0,710 | 785.970 | 31,818 | 1.080.602,49 | 34.382.610 |
+| | KBPAII | | | 7,790 | 10.824.000 | 61,606 | 95.012.694 | 13,795 | 21.817.830 | 83,191 | 1.534.475,17 | 127.654.524 |
+| | KBPAIII | | | 30,990 | 99.158.000 | 102,870 | 411.405.615 | 4,080 | 16.748.911 | 137,940 | 3.822.767,33 | 527.312.526 |
+| | KYB | | | | | | | 6,000 | 1.414.500 | 6,000 | 235.750,00 | 1.414.500 |
+| JATI Total | | 42,510 | 251.181.547 | 531,995 | 1.542.960.000 | 3.546,955 | 14.791.038.600 | 3.538,710 | 16.110.312.612 | **7.660,170** | **4.268.246,37** | **32.695.492.759** |
+
+| Rata-rata HJD | 4.044.838,94 |
+| --- | --- |
+
+2. Rekapitulasi biaya dalam pengelolaan Hutan jati
+
+| Rincian/detail biaya | 2015 | 2016 | 2017 | rata-rata |
+| --- | --- | --- | --- | --- |
+| **Biaya variabel** | | | | |
+| **Biaya produksi tebangan** | | | | |
+| Biaya pemeliharaan dan pembinaan Hutan (biaya perawatan Hutan) | 4.329.239.942,00 | 1.519.209.095,00 | 1.098.756.662,00 | 2.315.735.233,00 |
+| Biaya pemeliharaan dan pembinaan Hutan (biaya perawatan Hutan) | 1.332.026.950,00 | 250.516.862,00 | 298.210.128,00 | 626.917.980,00 |
+| Biaya pengendalian kebakaran dan pengamanan Hutan | 2.996.412.652,00 | 1.086.919.155,00 | 1.047.363.262,00 | 1.710.231.689,67 |
+| Biaya pemungutan hasil Hutan (biaya eksploitasi hasil tebangan) | 1.611.070.976,75 | 1.146.433.058,00 | 1.615.442.443,00 | 1.457.648.825,92 |
+| Biaya pengangkutan | 1.615.689,91 | 1.220.856.570,00 | 1.821.290.573,00 | 1.014.587.610,97 |
+| IHH/PSDH | 1.433.846.287 | 1.114.167.646,00 | 1.513.157.021,00 | 1.353.723.651,33 |
+| Biaya sarana & prasarana | 831.143.789,00 | - | - | 277.047.929,67 |
+| **Biaya penyusutan** | | | | |
+| Biaya pemeliharaan sarana & prasarana | - | - | 267.549.253,00 | 89.183.084,33 |
+| **Biaya tetap** | | | | |
+| **Biaya umum dan administrasi** | | | | |
+| Biaya pegawai | - | 16.130.003.335,00 | 20.490.451.228,00 | **12.206.818.187,67** |
+| Total | 12.535.356.286,67 | 22.468.105.721,00 | 28.152.220.570,00 | 21.051.894.192,56 |
+
+3. Perkiraan pertumbuhan hasil penjualan dan pertumbuhan HJD & produksi jati
+
+Sebelum Penilai menentukan proyeksi arus kas bersih, perlu menghitung perkiraan pertumbuhan (*growth*) yang berpengaruh dalam perhitungan arus kas.
+
+**Pertumbuhan Hasil Penjualan Jati 2015 s/d 2017**
+
+| Tahun | 2015 | 2016 | 2017 | 2018 |
+| --- | --- | --- | --- | --- |
+| **Total penjualan** | 24.761.520.286 | 29.290.467.575 | 32.695.492.759 | **37.585.968.801** |
+| ***Growth*** | | 18% | 12% | |
+| **Rata-rata** | **15%** | | | |
+
+**HJD & Produksi Kayu Jati**
+
+| TAHUN | HJD | Vol Produksi | *growth* |
+| --- | --- | --- | --- |
+| 2015 | 4.081.181,57 | 6.067,243 | - |
+| 2016 | 3.785.088,90 | 7.738,383 | 28% |
+| 2017 | 4.268.246,37 | 7.660,170 | -1% |
+| **2018** | **4.044.838,94** | **7.155,27** | **13%** |
+
+4. Perhitungan arus kas
+
+Beberapa asumsi yang digunakan dalam perhitungan proyeksi arus kas, yaitu:
+
+Daur = 20 tahun
+
+Inflasi = 4,05% berdasarkan rata-rata inflasi 5 tahun terakhir
+
+Volume panen = 15.069,94 m3/tahun
+
+*Growth* = 15% /tahun
+
+*Growth* produksi kayu = 13% /tahun
+
+| No | Keterangan | Growth | Umur Tanaman | | | | | | | | | | | | | | | | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
+| 1 | **PENDAPATAN** | | | | | | | | | | | | | | | | | | | | | | | |
+| | Harga Jual Dasar | 4,05% | 4,04 | 4,21 | 4,38 | 4,55 | 4,74 | 4,93 | 5,13 | 5,33 | 5,55 | 5,78 | 6,01 | 6,25 | 6,51 | 6,77 | 7,05 | 7,33 | 7,63 | 7,94 | 8,26 | 8,59 | 8,94 | |
+| | Produksi Kayu Jati | **var** | 7.155,27 | 7.298,37 | 7.444,34 | 7.593,22 | 7.745,09 | 7.822,54 | 7.900,77 | 7.979,77 | 8.059,57 | 8.140,17 | 8.221,57 | 8.303,78 | 8.386,82 | 8.470,69 | 8.555,40 | 8.726,50 | 8.901,04 | 9.261,17 | 9.635,88 | 10.025,75 | 10.431,39 | |
+| | **Total PENDAPATAN** | | 28.941,90 | 30.715,14 | 32.597,03 | 34.594,23 | 36.713,79 | 38.581,22 | 40.543,64 | 42.605,88 | 44.773,01 | 47.050,37 | 49.443,57 | 51.958,49 | 54.601,34 | 57.378,62 | 60.297,16 | 63.991,52 | 67.912,23 | 70.659,95 | 73.518,86 | 76.493,43 | 79.588,35 | |
+| 2 | **BIAYA** | | | | | | | | | | | | | | | | | | | | | | | |
+| | **BIAYA VARIABEL** | | | | | | | | | | | | | | | | | | | | | | | |
+| | **Biaya Produksi Tebangan** | | | | | | | | | | | | | | | | | | | | | | | |
+| | Biaya Pemeliharaan dan Pembinaan Hutan (Biaya Perawatan Hutan) | 4,05% | 2.315,74 | 2.409,43 | 2.506,92 | 2.608,35 | 2.713,88 | 2.823,68 | 2.937,93 | 3.056,80 | 3.180,48 | 3.309,16 | 3.443,05 | 3.582,35 | 3.727,29 | 3.878,10 | 4.035,01 | 4.198,26 | 4.368,13 | 4.544,86 | 4.728,75 | 4.920,07 | 5.119,14 | |
+| | Biaya Pemeliharaan dan Pembinaan Hutan (Biaya Perawatan Hutan) | 4,05% | 626,92 | 652,28 | 678,67 | 706,13 | 734,70 | 764,43 | 795,36 | 827,54 | 861,02 | 895,86 | 932,10 | 969,82 | 1.009,06 | 1.049,88 | 1.092,36 | 1.136,56 | 1.182,54 | 1.230,39 | 1.280,17 | 1.331,97 | 1.385,86 | |
+| | Biaya Pengendalian Kebakaran dan Pengamanan Hutan | 4,05% | 1.710,23 | 1.779,43 | 1.851,42 | 1.926,33 | 2.004,27 | 2.085,36 | 2.169,74 | 2.257,53 | 2.348,87 | 2.443,90 | 2.542,78 | 2.645,66 | 2.752,70 | 2.864,08 | 2.979,96 | 3.100,53 | 3.225,98 | 3.356,50 | 3.492,30 | 3.633,60 | 3.780,62 | |
+| | Biaya Pemungutan Hasil Hutan (Biaya Eksploitasi Hasil Tebangan) | 4,05% | 1.457,65 | 1.516,63 | 1.577,99 | 1.641,83 | 1.708,26 | 1.777,38 | 1.849,29 | 1.924,11 | 2.001,96 | 2.082,96 | 2.167,24 | 2.254,93 | 2.346,16 | 2.441,09 | 2.539,85 | 2.642,61 | 2.749,53 | 2.860,78 | 2.976,53 | 3.096,96 | 3.222,26 | |
+| | *Biaya Pengangkutan* | 4,05% | 1.014,59 | 1.055,64 | 1.098,35 | 1.142,79 | 1.189,03 | 1.237,13 | 1.287,19 | 1.339,27 | 1.393,45 | 1.449,83 | 1.508,49 | 1.569,53 | 1.633,03 | 1.699,10 | 1.767,85 | 1.839,38 | 1.913,80 | 1.991,23 | 2.071,79 | 2.155,62 | 2.242,84 | |
+| | *IHH/PSDH* | 4,05% | 1.353,72 | 1.408,50 | 1.465,48 | 1.524,78 | 1.586,47 | 1.650,66 | 1.717,44 | 1.786,93 | 1.859,23 | 1.934,45 | 2.012,72 | 2.094,16 | 2.178,89 | 2.267,04 | 2.358,77 | 2.454,21 | 2.553,50 | 2.656,82 | 2.764,31 | 2.876,16 | 2.992,53 | |
+| | Biaya Sarana & Prasarana | 4,05% | 277,05 | 288,26 | 299,92 | 312,05 | 324,68 | 337,82 | 351,49 | 365,71 | 380,50 | 395,90 | 411,92 | 428,58 | 445,92 | 463,96 | 482,74 | 502,27 | 522,59 | 543,73 | 565,73 | 588,62 | 612,44 | |
+| | **Biaya Penyusutan** | | | | | | | | | | | | | - | - | - | - | - | - | - | - | - | - | |
+| | Biaya Pemeliharaan Sarana & Prasarana | 4,05% | 89,18 | 92,79 | 96,55 | 100,45 | 104,52 | 108,75 | 113,14 | 117,72 | 122,49 | 127,44 | 132,60 | 137,96 | 143,54 | 149,35 | 155,40 | 161,68 | 168,22 | 175,03 | 182,11 | 189,48 | 197,15 | |
+| | **BIAYA TETAP** | | | | | | | | | | | | | - | - | - | - | - | - | - | - | - | - | |
+| | **Biaya Umum dan Administrasi** | | | | | | | | | | | | | - | - | - | - | - | - | - | - | - | - | |
+| | Biaya Pegawai | | 12.206,82 | 12.700,71 | 13.214,58 | 13.749,24 | 14.305,53 | 14.884,33 | 15.486,55 | 16.113,14 | 16.765,08 | 17.443,39 | 18.149,15 | 18.883,47 | 19.647,49 | 20.442,43 | 21.269,53 | 22.130,10 | 23.025,48 | 23.957,09 | 24.926,39 | 25.934,92 | 26.984,24 | |
+| | **TOTAL BIAYA** | | 21.051,89 | 21.903,65 | 22.789,88 | 23.711,95 | 24.671,34 | 25.669,54 | 26.708,13 | 27.788,74 | 28.913,08 | 30.082,90 | 31.300,05 | 32.566,45 | 33.884,09 | 35.255,04 | 36.681,46 | 38.165,59 | 39.709,77 | 41.316,43 | 42.988,09 | 44.727,39 | 46.537,06 | Terminal Value |
+| 3 | **Arus Kas Bersih** | | 7.890,00 | 8.811,49 | 9.807,16 | 10.882,28 | 12.042,45 | 12.911,68 | 13.835,51 | 14.817,13 | 15.859,93 | 16.967,47 | 18.143,51 | 19.392,04 | 20.717,25 | 22.123,58 | 23.615,70 | 25.825,92 | 28.202,45 | 29.343,52 | 30.530,76 | 31.766,04 | 33.051,29 | 1.234.864,66 |
+| | **Terminal Value** | | | | | | | | | | | | | | | | | | | | | | | |
+| | Faktor Diskonto | 8,35% | 1 | 0,923 | 0,852 | 0,786 | 0,726 | 0,670 | 0,618 | 0,570 | 0,526 | 0,486 | 0,448 | 0,414 | 0,382 | 0,353 | 0,325 | 0,300 | 0,277 | 0,256 | 0,236 | 0,218 | 0,201 | 0,186 |
+| | Tingkat Pertumbuhan Ekonomi | 5,45% | | | | | | | | | | | | | | | | | | | | | | | |
+| | Discounted Net Cash Flow | | **7.890,00** | **8.132,43** | **8.353,83** | **8.555,25** | **8.737,74** | **8.646,46** | **8.551,09** | **8.452,04** | **8.349,68** | **8.244,36** | **8.136,40** | **8.026,12** | **7.913,80** | **7.799,73** | **7.684,15** | **7.755,72** | **7.816,71** | **7.506,21** | **7.208,04** | **6.921,71** | **6.646,76** | **229.198,69** |
+| | **PV** | | **396.526,938** | | | | | | | | | | | | | | | | | | | | | |
+| | **Nilai Wajar** | | **396.526,938** | | | | | | | | | | | | | | | | | | | | | |
+| | **Pembulatan** | | **396.526,94** | | | | | | | | | | | | | | | | | | | | | |
+
+Berdasarkan perhitungan maka ditentukan Nilai Wajar Hutan Produksi tanaman jati dalam rangka penatausahaan sumber daya alam di wilayah kerja KPH) Ngawi adalah sebesar **Rp 396.528.938.000,00**.
+
+**Contoh 2: sumber daya alam Kelautan dan Perikanan**
+
+Suatu sumber daya alam Kelautan dan Perikanan terdiri dari mangrove, padang lamun, dan terumbu karang yang memiliki jasa sebagai berikut:
+
+A. Jasa penyediaan berupa sumber daya ikan.
+
+Potensi penerimaan dari jasa penyediaan berasal dari Perikanan tangkap berupa hasil tangkapan nelayan.
+
+B. Jasa budaya berupa wisata alam.
+
+Potensi penerimaan dari jasa budaya berasal dari wisata alam berupa penerimaan tiket, wisata *snorkeling*, wisata penyelaman, wisata pantai, dan pendapatan sewa penginapan.
+
+Berdasarkan hasil survei diketahui data dan informasi sebagai berikut:
+
+A. Data wisata
+
+1. Harga tiket masuk kawasan Rp 20.000,00/orang/kunjungan;
+
+2. Harga paket wisata di kawasan pulau tersebut adalah:
+
+a. Wisata *snorkeling* Rp 50.000,00 per frekuensi;
+
+b. Wisata penyelaman Rp 1.500.000,00 per frekuensi;
+
+c. Wisata pancing Rp 750.000,00 per frekuensi;
+
+d. Wisata pantai Rp 100.000,00 per frekuensi;
+
+e. Rata-rata harga sewa penginapan Rp 250.000,00/orang/hari.
+
+B. Data pengunjung dari tahun 2015 sampai dengan tahun 2020 adalah:
+
+Tabel 4.4. Data Pengunjung Tahun 2015 – 2020
+
+| Tahun | Jumlah (orang) | Kenaikan |
+| --- | --- | --- |
+| 2015 | 33.509 | |
+| 2016 | 34.678 | 3,49% |
+| 2017 | 36.089 | 4,07% |
+| 2018 | 38.563 | 6,86% |
+| 2019 | 40.604 | 5,29% |
+| 2020 | 42.902 | 5,66% |
+| Rata-rata kenaikan | | 5,07% |
+
+C. Data biaya pada tahun 2020 sebagai berikut:
+
+Tabel 4.5. Data Biaya Tahun 2020
+
+| Biaya Pengelola Kawasan | (jutaan Rp) |
+| --- | --- |
+| Biaya penyelenggaraan (rutin pegawai) | 900 |
+| Biaya operasional (rutin nonpegawai) | 2.400 |
+| Biaya pengawasan dan evaluasi | 300 |
+| Biaya Masyarakat (jutaan rupiah) | |
+| Biaya promosi | 60 |
+| Biaya operasional dan pemeliharaan | 600 |
+| Biaya operasional Perikanan tangkap | 780 |
+| Biaya operasional wisata pantai | 364 |
+| Biaya operasional wisata pancing | 2.600 |
+| Biaya operasional penginapan per pengunjung | 0,10 |
+
+Beberapa asumsi yang digunakan dalam perhitungan proyeksi arus kas, yaitu:
+
+1. Data tambahan yang diperoleh menyatakan bahwa dari total kunjungan per tahun, pengunjung yang melakukan kegiatan *snorkeling* sebanyak 20%, wisata pantai sebanyak 60%, penyelaman sebanyak 5%, dan wisata pancing 15%.
+
+2. Biaya promosi diperkirakan naik 10% setiap lima tahun.
+
+3. Biaya-biaya lainnya diperkirakan naik 5% setiap tahunnya.
+
+4. Rata-rata hasil penangkapan ikan di dalam kawasan per tahun oleh nelayan pada tahun 2015 sebesar Rp 2.340.000.000,00.
+
+5. *Discount rate* ditentukan sebesar 6% dan jangka waktu perhitungan selama masa daur tanaman mangrove yaitu sekitar 25 tahun.
+
+Perhitungan arus kas sumber daya alam Kelautan dan Perikanan
+
+| Tahun | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | **0** | **1** | **2** | **3** | **4** | **5** | **6** | **7** | **8** | **9** | **10** | **11** | **12** |
+| Jumlah pengunjung (orang) | 45.078 | 47.365 | 49.768 | 52.293 | 54.946 | 57.733 | 60.662 | 63.739 | 66.972 | 70.369 | 73.939 | 77.690 | 81.631 |
+| **I. Penerimaan (juta rupiah)** | | | | | | | | | | | | | |
+| 1. Penerimaan dari jasa penyediaan | | | | | | | | | | | | | |
+| a. Perikanan tangkap | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 |
+| 2. Penerimaan dari jasa budaya | | | | | | | | | | | | | |
+| a. Penerimaan tiket masuk | 902 | 947 | 995 | 1.046 | 1.099 | 1.155 | 1.213 | 1.275 | 1.339 | 1.407 | 1.479 | 1.554 | 1.633 |
+| b. Pariwisata *snorkeling* | 451 | 474 | 498 | 523 | 549 | 577 | 607 | 637 | 670 | 704 | 739 | 777 | 816 |
+| c. Pariwisata pantai | 2.705 | 2.842 | 2.986 | 3.138 | 3.297 | 3.464 | 3.640 | 3.824 | 4.018 | 4.222 | 4.436 | 4.661 | 4.898 |
+| d. Pariwisata pancing | 5.071 | 5.329 | 5.599 | 5.883 | 6.181 | 6.495 | 6.824 | 7.171 | 7.534 | 7.917 | 8.318 | 8.740 | 9.183 |
+| e. Pariwisata penyelaman | 3.381 | 3.552 | 3.733 | 3.922 | 4.121 | 4.330 | 4.550 | 4.780 | 5.023 | 5.278 | 5.545 | 5.827 | 6.122 |
+| f. Pendapatan penginapan | 11.270 | 11.841 | 12.442 | 13.073 | 13.737 | 14.433 | 15.166 | 15.935 | 16.743 | 17.592 | 18.485 | 19.423 | 20.408 |
+| **Total penerimaan (juta rupiah)** | **26.119** | **27.325** | **28.593** | **29.925** | **31.324** | **32.794** | **34.339** | **35.962** | **37.668** | **39.460** | **41.343** | **43.321** | **45.400** |
+| **II. Biaya-biaya (juta rupiah)** | | | | | | | | | | | | | |
+| 1. Biaya pengelola kawasan | | | | | | | | | | | | | |
+| a. Biaya penyelenggaraan rutin pegawai | 900 | 945 | 992 | 1.042 | 1.094 | 1.149 | 1.206 | 1.266 | 1.330 | 1.396 | 1.466 | 1.539 | 1.616 |
+| b. Biaya operasional nonpegawai | 2.400 | 2.520 | 2.646 | 2.778 | 2.917 | 3.063 | 3.216 | 3.377 | 3.546 | 3.723 | 3.909 | 4.105 | 4.310 |
+| c. Biaya pengawasan dan evaluasi | 300 | 315 | 331 | 347 | 365 | 383 | 402 | 422 | 443 | 465 | 489 | 513 | 539 |
+| 2. Biaya masyarakat | | | | | | | | | | | | | |
+| a. Biaya promosi | 60 | 66 | 73 | 80 | 88 | 97 | 116 | 139 | 167 | 200 | 240 | 313 | 406 |
+| b. Biaya operasional wisata *snorkeling* | 600 | 630 | 662 | 695 | 729 | 766 | 804 | 844 | 886 | 931 | 977 | 1.026 | 1.078 |
+| c. Biaya operasional nelayan Perikanan tangkap | 780 | 819 | 860 | 903 | 948 | 995 | 1.045 | 1.098 | 1.152 | 1.210 | 1.271 | 1.334 | 1.401 |
+| d. Biaya operasional wisata pantai | 364 | 382 | 401 | 421 | 442 | 465 | 488 | 512 | 538 | 565 | 593 | 623 | 654 |
+| e. Biaya operasional wisata pancing | 2.600 | 2.730 | 2.867 | 3.010 | 3.160 | 3.318 | 3.484 | 3.658 | 3.841 | 4.033 | 4.235 | 4.447 | 4.669 |
+| f. Biaya operasional penginapan | 4.508 | 4.733 | 4.970 | 5.219 | 5.480 | 5.753 | 6.041 | 6.343 | 6.660 | 6.993 | 7.343 | 7.710 | 8.096 |
+| **Total biaya (juta rupiah)** | **12.512** | **13.141** | **13.801** | **14.495** | **15.223** | **15.989** | **16.803** | **17.660** | **18.564** | **19.518** | **20.523** | **21.610** | **22.768** |
+| **III. Pendapatan bersih (juta rupiah)** | 13.607 | 14.184 | 14.792 | 15.430 | 16.101 | 16.805 | 17.536 | 18.302 | 19.104 | 19.942 | 20.820 | 21.711 | 22.632 |
+| **IV. PV Pendapatan bersih (juta rupiah)** | 13.607 | 13.382 | 13.165 | 12.956 | 12.753 | 12.558 | 12.362 | 12.172 | 11.986 | 11.804 | 11.626 | 11.437 | 11.247 |
+| **V. NPV (juta rupiah)** | **494.266** | | | | | | | | | | | | |
+
+| Tahun | 2033 | 2034 | 2035 | 2036 | 2037 | 2038 | 2039 | 2040 | 2041 | 2042 | 2043 | 2044 | 2045 | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | **13** | **14** | **15** | **16** | **17** | **18** | **19** | **20** | **21** | **22** | **23** | **24** | **25** | |
+| Jumlah pengunjung (orang) | 85.772 | 90.123 | 94.695 | 99.499 | 104.547 | 109.851 | 115.424 | 121.279 | 127.431 | 133.896 | 140.689 | 147.826 | 154.734 | |
+| **I. Penerimaan (juta rupiah)** | | | | | | | | | | | | | | |
+| 1. Penerimaan dari jasa penyediaan | | | | | | | | | | | | | | |
+| a. Perikanan tangkap | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | 2.340 | |
+| 2. Penerimaan dari jasa budaya | | | | | | | | | | | | | | |
+| a. Penerimaan tiket masuk | 1.715 | 1.802 | 1.894 | 1.990 | 2.091 | 2.197 | 2.308 | 2.426 | 2.549 | 2.678 | 2.814 | 2.957 | 3.095 | |
+| b. Pariwisata *snorkeling* | 858 | 901 | 947 | 995 | 1.045 | 1.099 | 1.154 | 1.213 | 1.274 | 1.339 | 1.407 | 1.478 | 1.547 | |
+| c. Pariwisata pantai | 5.146 | 5.407 | 5.682 | 5.970 | 6.273 | 6.591 | 6.925 | 7.277 | 7.646 | 8.034 | 8.441 | 8.870 | 9.284 | |
+| d. Pariwisata pancing | 9.649 | 10.139 | 10.653 | 11.194 | 11.762 | 12.358 | 12.985 | 13.644 | 14.336 | 15.063 | 15.828 | 16.630 | 17.407 | |
+| e. Pariwisata penyelaman | 6.433 | 6.759 | 7.102 | 7.462 | 7.841 | 8.239 | 8.657 | 9.096 | 9.557 | 10.042 | 10.552 | 11.087 | 11.605 | |
+| f. Pendapatan penginapan | 21.443 | 22.531 | 23.674 | 24.875 | 26.137 | 27.463 | 28.856 | 30.320 | 31.858 | 33.474 | 35.172 | 36.957 | 38.684 | |
+| **Total penerimaan (juta rupiah)** | **47.585** | **49.880** | **52.292** | **54.826** | **57.489** | **60.286** | **63.226** | **66.315** | **69.560** | **72.970** | **76.553** | **80.318** | **83.962** | |
+| **II. Biaya-biaya (juta rupiah)** | | | | | | | | | | | | | | |
+| 1. Biaya pengelola kawasan | | | | | | | | | | | | | | |
+| a. Biaya penyelenggaraan rutin pegawai | 1.697 | 1.782 | 1.871 | 1.965 | 2.063 | 2.166 | 2.274 | 2.388 | 2.507 | 2.633 | 2.764 | 2.903 | 3.048 | |
+| b. Biaya operasional nonpegawai | 4.526 | 4.752 | 4.989 | 5.239 | 5.501 | 5.776 | 6.065 | 6.368 | 6.686 | 7.021 | 7.372 | 7.740 | 8.127 | |
+| c. Biaya pengawasan dan evaluasi | 566 | 594 | 624 | 655 | 688 | 722 | 758 | 796 | 836 | 878 | 921 | 968 | 1016 | |
+| 2. Biaya masyarakat | | | | | | | | | | | | | | |
+| a. Biaya promosi | 528 | 687 | 893 | 1250 | 1750 | 2450 | 3430 | 4802 | 7202 | 10803 | 16205 | 24308 | 36461 | |
+| b. Biaya operasional wisata *snorkeling* | 1.131 | 1.188 | 1.247 | 1.310 | 1.375 | 1.444 | 1.516 | 1.592 | 1.672 | 1.755 | 1.843 | 1.935 | 2.032 | |
+| c. Biaya operasional nelayan Perikanan tangkap | 1.471 | 1.544 | 1.622 | 1.703 | 1.788 | 1.877 | 1.971 | 2.070 | 2.173 | 2.282 | 2.396 | 2.516 | 2.641 | |
+| d. Biaya operasional wisata pantai | 686 | 721 | 757 | 795 | 834 | 876 | 920 | 966 | 1014 | 1065 | 1118 | 1174 | 1233 | |
+| e. Biaya operasional wisata pancing | 4.903 | 5.148 | 5.405 | 5.675 | 5.959 | 6.257 | 6.570 | 6.899 | 7.244 | 7.606 | 7.986 | 8.385 | 8.805 | |
+| f. Biaya operasional penginapan | 8.501 | 8.926 | 9.372 | 9.840 | 10.332 | 10.849 | 11.391 | 11.961 | 12.559 | 13.187 | 13.846 | 14.539 | 15.266 | |
+| **Total biaya (juta rupiah)** | **24.008** | **25.341** | **26.780** | **28.431** | **30.290** | **32.417** | **34.895** | **37.840** | **41.893** | **47.229** | **54.452** | **64.467** | **78.628** | TERM VALUE |
+| **III. Pendapatan bersih (juta rupiah)** | 23.577 | 24.539 | 25.512 | 26.395 | 27.199 | 27.869 | 28.331 | 28.475 | 27.667 | 25.741 | 22.101 | 15.851 | 5.333 | 1.027.874 |
+| **IV. PV pendapatan bersih (juta rupiah)** | 11.054 | 10.854 | 10.645 | 10.390 | 10.101 | 9.764 | 9.364 | 8.879 | 8.138 | 7.143 | 5.786 | 3.915 | 1.243 | 225.937 |
+| **V. NPV (juta rupiah)** | **494.266** | | | | | | | | | | | | | |
+
+Berdasarkan perhitungan maka ditentukan Nilai Wajar sumber daya alam Kelautan dan Perikanan adalah sebesar **Rp 494.266.000.000,00**.
+
+DIREKTUR JENDERAL KEKAYAAN NEGARA,
+
+Ttd.
+
+RIONALD SILABAN
+
+Salinan sesuai dengan aslinya
+
+Sekretaris Direktorat Jenderal
+
+u.b.
+
+Kepala Bagian Umum,
+
+Wahyu Setiadi
+
+## LAMPIRAN V
+
+PERATURAN DIREKTUR JENDERAL KEKAYAAN NEGARA
+
+NOMOR 5/KN/2021
+
+TENTANG PETUNJUK TEKNIS PENILAIAN KEKAYAAN YANG DIKUASAI NEGARA BERUPA SUMBER DAYA ALAM
+
+**PENILAIAN SUMBER DAYA KEHUTANAN, KELAUTAN DAN PERIKANAN, DAN AIR PERMUKAAN DENGAN PENDEKATAN LAINNYA**
+
+A. Pendekatan lainnya dalam Penilaian sumber daya alam diterapkan pada aset sumber daya kehutanan, Kelautan dan Perikanan, dan Air Permukaan yang memiliki Nilai Manfaat berupa nilai moneter dan mencerminkan nilai fungsi yang dimiliki aset sumber daya alam di dalam suatu ekosistem.
+
+B. Konsep pendekatan lainnya dalam Penilaian sumber daya alam adalah menghitung Nilai Ekonomi sebagai Nilai Manfaat ekonomi aset sumber daya alam dimana nilai tersebut merupakan harga yang diberikan oleh pengguna sumber daya kehutanan, Kelautan dan Perikanan, dan Air Permukaan terhadap manfaat yang diberikan.
+
+C. Estimasi Nilai Ekonomi sumber daya kehutanan, Kelautan dan Perikanan, dan Air Permukaan dapat diperoleh dari 2 macam pendekatan yang digunakan dalam pendekatan lainnya, yaitu:
+
+1. Pendekatan atas dasar pasar.
+
+Pendekatan atas dasar pasar digunakan untuk sumber daya alam yang memiliki harga pasar dalam satuan moneter. Harga pasar tersebut diperoleh melalui interaksi antara produsen dan konsumen melalui permintaan dan penyediaan barang dan jasa (transaksi pasar). Pendekatan atas dasar pasar dilakukan dengan tahapan:
+
+a. Menyiapkan data dan informasi mengenai kuantitas sumber daya alam.
+
+b. Melakukan survei untuk mendapatkan informasi yang diperlukan mengenai kuantitas dan harga sumber daya alam.
+
+c. menghitung nilai saat ini dengan mengalikan jumlah kuantitas sumber daya alam dengan harga pasarnya.
+
+2. Pendekatan atas dasar selain pasar.
+
+Pendekatan atas dasar selain pasar diterapkan untuk barang/jasa sumber daya alam yang tidak memiliki harga pasar dalam satuan moneter. Pendekatan ini dapat digunakan pada sumber daya alam yang lebih menekankan pada manfaat yang dihasilkan dalam suatu ekosistem, baik itu manfaat yang dirasakan secara langsung ataupun tidak langsung. Pendekatan atas dasar selain pasar dilakukan dengan tahapan:
+
+a. Mengidentifikasi jenis manfaat yang dihasilkan barang/jasa sumber daya alam yang tidak memiliki harga pasar.
+
+b. Mengumpulkan informasi terkait kesediaan membayar atau *wilingness to pay* (WTP) responden yang berkaitan langsung dengan pemanfaatan barang/jasa sumber daya alam yang dinilai, sebagai kesatuan atas pengaruh variabel harga struktural (bentuk ukuran, luas dan lain-lain) dan variabel kualitas lingkungan dimana barang/jasa sumber daya alam berada.
+
+c. Mengestimasi nilai dengan menyesuaikan metode yang terdapat dalam pendekatan atas dasar selain pasar.
+
+D. Beberapa metode yang termasuk dalam pendekatan atas dasar pasar antara lain:
+
+1. Metode harga pasar (perbandingan), dilakukan dengan cara:
+
+a. menentukan kuantitas dan kualitas komoditas sumber daya alam;
+
+b. mengestimasi harga komoditas; dan
+
+c. mengalikan jumlah kuantitas sumber daya alam dengan harga komoditas, untuk menghasilkan nilai.
+
+2. Metode manfaat sosial bersih (*net social benefit method*), dilakukan dengan cara:
+
+a. mengumpulkan data permintaan dan penawaran yang lengkap berasal dari periode waktu tertentu terkait objek Penilaian; dan
+
+b. menyusun kurva permintaan dan kurva penawaran berdasarkan harga perpotongan kedua kurva tersebut, untuk menghasilkan nilai.
+
+3. Metode harga hedonis, dilakukan dengan cara:
+
+a. mengumpulkan data dan/atau informasi terkait keputusan responden dalam suatu transaksi komoditas atau objek Penilaian yang dipengaruhi oleh kualitas lingkungan;
+
+b. menentukan variabel berupa faktor-faktor kualitas lingkungan yang berpengaruh pada objek Penilaian (fungsi *hedonic price*) contohnya seperti kualitas keindahan lingkungan, lokasi atau jarak objek ke pusat kota, kualitas udara di lokasi objek, dan lain-lain; dan
+
+c. menyusun fungsi regresi dengan menggunakan variabel bebas berupa faktor-faktor kualitas lingkungan contohnya seperti kualitas keindahan lingkungan, lokasi atau jarak objek ke pusat kota, kualitas udara di lokasi objek, dan lain-lain, untuk menghasilkan nilai suatu komoditas atau aset sumber daya alam.
+
+4. Metode pendekatan produktivitas (*effect on production*), dilakukan dengan cara:
+
+a. mengidentifikasi jasa penyediaan, yaitu barang dan jasa yang dihasilkan atau disediakan oleh ekosistem dalam objek Penilaian. Penilai dapat mengumpulkan informasi awal mengenai objek Penilaian tersebut antara lain luas objek, pengelolaan objek, jumlah produksi, dan informasi lainnya;
+
+b. mengidentifikasi pemanfaat sumber daya dan menentukan responden. Identifikasi dilakukan untuk menentukan jumlah dan sebaran responden mencerminkan keterwakilan secara sosial ekonomi;
+
+c. menentukan responden guna mewakili sebaran responden secara wilayah maupun sosial ekonomi. Wilayah dapat dibagi berdasarkan batas administratif suatu daerah. Pembagian secara sosial ekonomi dapat didasarkan pada penghasilan;
+
+d. melakukan survei lapangan. Penilai melakukan survei lapangan dengan mewawancarai responden terpilih. Data yang dikumpulkan
+
+meliputi harga sumber daya, kuantitas sumber daya yang dikonsumsi, biaya ekstraksi sumber daya, luas sumber daya dan data lainnya;
+
+e. menganalisis dan mengolah data hasil survei, yaitu menyusun persamaaan permintaan dengan meregresikan antara rata-rata penggunaan suatu sumber daya dengan rata-rata harga sumber daya dan variabel-variabel sosial ekonomi lainnya.
+
+f. menganalisis surplus konsumen. Persamaan permintaan yang disusun akan menghasilkan kurva permintaan. Berdasarkan persamaan dan kurva permintaan, maka surplus konsumen dapat dihitung;
+
+g. menghitung nilai dengan mengalikan surplus konsumen dengan jumlah total pemanfaat, yang menghasilkan total surplus konsumen. Nilai merupakan total surplus konsumen.
+
+E. Beberapa metode yang termasuk dalam pendekatan atas dasar selain pasar yaitu:
+
+1. metode harga pengganti, dapat dilakukan dengan salah satu cara berikut ini:
+
+a. mengestimasi harga substitusi untuk barang/jasa objek yang tidak memiliki harga pasar;
+
+b. mengestimasi harga substitusi tidak langsung melalui harga penggunaan lain apabila barang substitusi yang digunakan tidak memiliki harga pasar;
+
+c. mengestimasi biaya oportunitas tidak langsung untuk barang/jasa objek dengan menggunakan faktor biaya pengadaannya, khususnya upah;
+
+d. mengestimasi nilai tukar perdagangan barang/jasa objek dengan menggunakan nilai pertukaran barang dengan fungsi yang sama yang ada harganya; atau
+
+e. mengestimasi biaya relokasi barang/jasa objek dengan menggunakan biaya pemindahan ke tempat lain dimana manfaat penggunaan dapat digantikan di tempat baru.
+
+2. Metode Penilaian kontingensi (*contingent valuation method*/CVM), dilakukan dengan cara:
+
+a. mengidentifikasi objek Penilaian dan menyusun kuesioner untuk survei;
+
+b. melakukan survei dengan mengumpulkan informasi terkait *willingness to pay* (WTP);
+
+c. mengolah data hasil survei dengan mengestimasi rata-rata WTP atas objek Penilaian. Pengolahan data dilakukan dengan menggunakan permodelan ekonometrika berupa analisis regresi dalam menghasilkan fungsi permintaan rata-rata Penilaian per responden atas objek Penilaian. Pertanyaan dalam kuesioner diolah menjadi variabel-variabel bebas yang mempengaruhi WTP responden dan informasi WTP responden yang dinyatakan dalam bentuk nilai uang; dan
+
+d. menentukan estimasi Nilai Manfaat objek Penilaian dengan mengalikan rata-rata WTP yang diperoleh dengan jumlah populasi.
+
+3. Metode biaya perjalanan (*travel cost method*/TCM), dilakukan dengan cara:
+
+a. mengidentifikasi objek Penilaian dan menyusun kuesioner untuk survei;
+
+b. mengumpulkan data dan informasi terkait pengelolaan objek Penilaian, antara lain luas objek, kepemilikan objek, pengelolaan objek, jumlah kunjungan wisatawan beberapa tahun terakhir, dan informasi umum lainnya;
+
+c. melakukan survei dengan mengumpulkan data dan informasi terkait biaya perjalanan dan berbagai karakteristik sosial ekonomi responden melalui pengisian kuesioner;
+
+d. mengolah data hasil survei dengan menyusun persamaaan biaya perjalanan menggunakan data yang telah dikumpulkan. Dengan meregresikan antara rata-rata biaya perjalanan dengan rata-rata kunjungan maka menghasilkan persamaan biaya perjalanan; dan
+
+e. Menganalisis surplus konsumen. Persamaan biaya perjalanan yang disusun akan menghasilkan kurva biaya perjalanan. Berdasarkan persamaan dan kurva tersebut, maka surplus konsumen dapat dihitung;
+
+f. menentukan estimasi Nilai Manfaat objek Penilaian dengan mengekstrapolasi surplus konsumen tersebut dalam lingkup populasi.
+
+4. Metode perlindungan aset, dilakukan dengan cara:
+
+a. mengidentifikasi jasa yang dihasilkan objek Penilaian;
+
+b. menentukan salah satu teknik perhitungan sebagai berikut:
+
+1) Biaya penggantian, teknik ini mengidentifikasi seluruh biaya yang dikeluarkan untuk membangun suatu aset yang diharapkan menghasilkan jasa yang sama dengan jasa dari objek Penilaian. Dalam penggunaan teknik ini, perlu diperhatikan beberapa hal sebagai berikut:
+
+a) aset pengganti menghasilkan jasa yang sama atau hampir sama dengan jasa dari objek Penilaian yang hilang.
+
+b) hilangnya jasa dari objek Penilaian merupakan akibat dari gangguan terhadap sumber daya alam tersebut, bukan akibat dari penggunaan sumber daya alam secara normal.
+
+c) asumsi yang digunakan adalah jasa yang dihasilkan dari aset pengganti melampaui biaya yang dikeluarkan untuk membangunnya.
+
+Teknik ini dilakukan dengan cara:
+
+a) menentukan aset pengganti yang menghasilkan jasa yang sama dengan jasa pada objek Penilaian;
+
+b) mengumpulkan data fisik, termasuk harga pasar untuk masing-masing komponen yang dibutuhkan sehubungan dengan fungsi pengganti; dan
+
+c) menghitung jumlah biaya yang dibutuhkan untuk mengestimasi nilai dengan membangun aset yang memiliki jasa dari objek Penilaian yang diganti.
+
+2) Biaya rehabilitasi. Teknik ini mengidentifikasi seluruh biaya yang dikeluarkan untuk merehabilitasi suatu objek Penilaian yang rusak dan diharapkan dapat mengembalikan jasa seperti semula. Teknik ini dilakukan dengan cara:
+
+a) mengumpulkan data biaya rehabilitasi yang dibutuhkan; dan
+
+b) mengestimasi nilai dengan menghitung jumlah biaya yang dibutuhkan untuk merehabilitasi objek Penilaian, sehingga dapat menghasilkan jasa kembali.
+
+F. Estimasi Nilai Ekonomi total sumber daya alam diperoleh dari penjumlahan seluruh komoditas dan jasa sumber daya alam yang dihasilkan, dalam hal Nilai Ekonomi sumber daya alam terdiri dari beberapa jasa dan/atau manfaat.
+
+**CONTOH PENILAIAN MENGGUNAKAN PENDEKATAN LAINNYA**
+
+1. Contoh perhitungan dengan pendekatan atas dasar pasar.
+
+Penilaian dengan menggunakan metode *effect on production* (EOP)
+
+**Data Hasil Survei**
+
+Jumlah responden yang berhasil ditemui dan diwawancarai adalah sebanyak 21 nelayan. Ringkasan dari hasil wawancara dengan responden disajikan pada Tabel 1. Sedangkan Tabel 2 menyajikan definisi dari variabel-variabel tersebut.
+
+Tabel 1. Ringkasan Hasil Wawancara Responden
+
+| No. | Variable | Obs | Mean | Std. Dev. | Min | Max |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1. | q | 21 | 7175.524 | 5307.982 | 648 | 18480 |
+| 2. | price | 21 | 34529.76 | 13444.98 | 16750 | 75000 |
+| 3. | age | 21 | 44.04762 | 10.50941 | 22 | 60 |
+| 4. | edu | 21 | 6.761905 | 2.896632 | 1 | 13 |
+| 5. | exp | 21 | 25.95238 | 12.06846 | 4 | 48 |
+| 6. | inc | 21 | 4.86e+07 | 3.13e+07 | 1.20e+07 | 1.44e+08 |
+| 7. | inv | 21 | 7.69e+07 | 8.07e+07 | 5050000 | 4.09e+08 |
+| 8. | opr | 21 | 9.06e+07 | 8.23e+07 | 9936000 | 3.07e+08 |
+
+Tabel 2. Definisi Variabel-Variabel
+
+| No. | Variabel | Definisi |
+| --- | --- | --- |
+| 1. | q | Jumlah sumber daya yang diminta (Kg) |
+| 2. | price | Harga sumber daya (Rp/Kg) |
+| 3. | age | Umur responden (th) |
+| 4. | edu | Lama sekolah (th) |
+| 5. | exp | Pengalaman sebagai nelayan (th) |
+| 6. | inc | Pendapatan per tahun responden (Rp/tahun) |
+| 7. | inv | Total investasi yang dikeluarkan oleh responden (Rp) |
+| 8. | opr | Biaya operasional yang dikeluarkan oleh responden (Rp/tahun) |
+
+**Data pendukung**
+
+Data pendukung yang didapatkan dari Balai Desa Karangsong adalah data jumlah nelayan baik nelayan besar dan nelayan kecil sebanyak 1.621 orang. Berdasarkan hasil wawancara dengan Kepala Desa (Kuwu) Karangsong, persentase jumlah nelayan kecil adalah 30% dari jumlah total nelayan. Sehingga jumlah nelayan kecil di Desa Karangsong adalah 540 nelayan.
+
+**Perhitungan Nilai Ekonomi**
+
+Pendekatan yang dapat digunakan pada metode EOP adalah pendekatan permintaan (*demand approach*). Dengan fungsi permintaan yang telah diestimasi, maka nilai sumber daya alam dapat dihitung dengan menduga surplus konsumen.
+
+Langkah-langkah pendugaan sebagai berikut:
+
+1) Pendugaan fungsi permintaan
+
+Q = β<sub>0</sub>X<sub>1</sub><sup>β1</sup>X<sub>2</sub><sup>β2</sup>X<sub>3</sub><sup>β3</sup> ... X<sub>n</sub><sup>βn</sup>
+
+keterangan:
+
+Q : Jumlah sumber daya yang diminta
+
+X1 : Harga
+
+X2, X3, ... Xn : Karakteristik sosial ekonomi responden
+
+Dalam Penilaian jasa penyediaan sumber daya ikan di pesisir Desa Karangsong, fungsi yang disusun adalah sebagai berikut:
+
+Q = β<sub>0</sub>P<sup>β1</sup>AGE<sup>β2</sup>EDU<sup>β3</sup>EXP<sup>β4</sup>INC<sup>β5</sup>INV<sup>β6</sup>OPR<sup>β7</sup>
+
+keterangan:
+
+Q : Jumlah sumber daya yang diminta (Kg)
+
+P : Harga sumber daya (Rp/Kg)
+
+AGE : Umur responden (th)
+
+EDU : Lama sekolah (th)
+
+EXP : Pengalaman sebagai nelayan (th)
+
+INC : Pendapatan per tahun responden (Rp/tahun)
+
+INV : Total investasi yang dikeluarkan oleh responden (Rp)
+
+OPR : Biaya operasional yang dikeluarkan oleh responden (Rp/tahun)
+
+2) Transformasi intersep baru fungsi permintaan
+
+lnQ = β<sub>0</sub> + β<sub>1</sub>LnP + β<sub>2</sub>LnAGE + β<sub>3</sub>LnEDU + β<sub>4</sub>LnEXP + β<sub>5</sub>LnINC + β<sub>6</sub>LnINV + β<sub>7</sub>LnOPR
+
+Dengan hipotesis bahwa koefisien β<sub>1</sub> bertanda negatif bahwa harga sumber daya memiliki pengaruh berlawanan terhadap jumlah sumber daya yang diminta. Pengolahan data untuk pendugaan parameter β<sub>0</sub> dan β<sub>i</sub> menggunakan teknik *ordinary least square* (OLS). Hasil pendugaan parameter disajikan dalam tabel di bawah ini.
+
+| Source | SS | df | MS | |
+| --- | --- | --- | --- | --- |
+| Model | 11.1603722 | 7 | 1.59433889 | Number of obs = 21 |
+| Residual | 5.19742935 | 13 | .399802258 | F( 7, 13) = 3.99 |
+| | | | | Prob > F = 0.0152 |
+| | | | | R-squared = 0.6823 |
+| Total | 16.3578016 | 20 | .817890078 | Adj R-squared = 0.5112 |
+| | | | | Root MSE = .6323 |
+
+| lnQ | Coef. | Std. Err. | t | P>\|t\| | [95% Conf. | Interval] |
+| --- | --- | --- | --- | --- | --- | --- |
+| lnP | -.8165536 | .5499671 | -1.48 | 0.161 | -2.004685 | .3715781 |
+| lnAGE | .4703199 | .716518 | 0.66 | 0.523 | -1.077623 | 2.018263 |
+| lnEDU | .5857639 | .3216255 | 1.82 | 0.092 | -.1090657 | 1.280593 |
+| lnEXP | -.2425913 | .3233268 | -0.75 | 0.466 | -.9410963 | .4559137 |
+| lnINC | .5881912 | .271183 | 2.17 | 0.049 | .002336 | 1.174047 |
+| lnINV | -.5693717 | .3341929 | -1.70 | 0.112 | -1.291352 | .1526082 |
+| lnOPR | .4323017 | .2395675 | 1.80 | 0.094 | -.0852525 | .9498559 |
+| _cons | 7.109952 | 10.21669 | 0.70 | 0.499 | -14.96186 | 29.18176 |
+
+Fungsi:
+
+lnQ = (β<sub>0</sub> + β<sub>2</sub>LnA̅G̅E̅ + β<sub>3</sub>LnE̅D̅U̅ + β<sub>4</sub>LnE̅X̅P̅ + β<sub>5</sub>LnI̅N̅C̅ + β<sub>6</sub>LnI̅N̅V̅ + β<sub>7</sub>LnO̅P̅R̅) + β<sub>1</sub>LnP
+
+Disederhanakan menjadi:
+
+lnQ = β' + β<sub>1</sub>LnP
+
+keterangan:
+
+β' = β<sub>0</sub> + β<sub>2</sub>LnA̅G̅E̅ + β<sub>3</sub>LnE̅D̅U̅ + β<sub>4</sub>LnE̅X̅P̅ + β<sub>5</sub>LnI̅N̅C̅ + β<sub>6</sub>LnI̅N̅V̅ + β<sub>7</sub>LnO̅P̅R̅
+
+β' = 25170652
+
+lnQ = 25170652 + (−0.8165536)LnP
+
+3) Transformasi fungsi permintaan ke fungsi permintaan asal
+
+Selanjutnya fungsi lnQ = 25170652 + (−0.8165536)LnP ditransformasikan menjadi fungsi harga sumber daya (P) yang merupakan fungsi dari jumlah sumber daya yang diminta (Q)
+
+Q = β'P<sup>β1</sup>
+
+Q = 25170652P<sup>−0.8165536</sup>
+
+P = (Q / β')<sup>1/β1</sup>
+
+P = (Q / 25170652)<sup>1/−0.8165536</sup>
+
+4) Menduga total kesediaan membayar
+
+Fungsi P = (Q/25170652)^(1 / (−0.8165536)) digambarkan sebagai kurva permintaan atas sumber daya alam dimana sumbu y yaitu harga sumber daya (P) dan sumbu x merupakan jumlah sumber daya yang diminta (Q). Kurva tersebut digambarkan sebagai berikut:
+
+![Kurva permintaan atas sumber daya alam](assets/images/perdirjen-kn-5-2021-bagan-152.png)
+
+Total kesediaan membayar (U) adalah luasan dibawah kurva yang dibatasi oleh dari Q<sub>0</sub>=0 sampai Q<sub>1</sub>=Qrata, jumlah rata-rata sumber daya yang diminta.
+
+U = ∫<sub>Q=0</sub><sup>Q=Qrata</sup> f(Q)d(Q)
+
+U = 2.549.10<sup>9</sup>
+
+5) Menduga konsumen surplus
+
+Konsumen surplus dihitung dengan mengurangkan total kesediaan menbayar (U) dengan total biaya yang dikeluarkan (b<sub>2</sub>). Total biaya yang dikeluarkan merupakan perkalian antara Qrata dengan harga sumber daya rata-rata.
+
+CS = U − b<sub>2</sub>
+
+CS = 2,549,000,000 − 157,514,601
+
+CS = 2,391,485,399
+
+Nilai konsumen surplus adalah 2,391 milliar per nelayan.
+
+NET = CS × N
+
+NET = 2,391,485,399 × 540
+
+NET = 1,291,402,115,257
+
+Dengan jumlah nelayan kecil pada Desa Karangsong sebanyak 540 nelayan, maka Nilai Ekonomi total dari jasa penyediaan sumber daya ikan adalah 1,291 trilyun Rupiah atau Rp1.291.402.115.257,00 dibulatkan menjadi Rp1.291.402.115.000,00.
+
+2. Pendekatan atas dasar selain pasar
+
+a) Contoh perhitungan Penilaian dengan menggunakan CVM
+
+Contoh perhitungan berikut ini dengan formulasi besaran WTP responden
+
+Penilaian keberadaan mangrove dilakukan dengan menggunakan CVM, yaitu dengan menghitung besaran keinginan untuk membayar (WTP). Pengumpulan data WTP dilakukan dengan melakukan wawancara terhadap para *stakeholder* yang merupakan pengelola Taman Wisata Alam Mangrove dan pengunjungnya. Wawancara yang dilakukan berhasil mendapatkan 30 responden.
+
+Tabel 1. Hasil Wawancara Kesediaan Membayar
+
+| No. | Usia (Age) (1) | Pendidikan (Edu) (2) | Pendapatan (INC) (3) | Anggota Kel (JUM) (4) | KNOWLEDGE (5) | | | | | rekap KNLWDG | WTP (6) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| | | | | | **x1** | **x2** | **x3** | **x4** | **x5** | | |
+| **1** | 42 | 18 | 240.000.000 | 2 | 5 | 5 | 5 | 5 | 5 | 25 | 150.000 |
+| **2** | 37 | 16 | 120.000.000 | 6 | 4 | 4 | 5 | 5 | 5 | 23 | 100.000 |
+| **3** | 24 | 16 | 120.000.000 | 2 | 5 | 4 | 4 | 4 | 5 | 22 | 100.000 |
+| **4** | 38 | 16 | 90.000.000 | 4 | 4 | 4 | 5 | 5 | 5 | 23 | 100.000 |
+| **5** | 37 | 16 | 125.000.000 | 5 | 4 | 4 | 5 | 4 | 4 | 21 | 120.000 |
+| **6** | 34 | 18 | 120.000.000 | 3 | 4 | 4 | 4 | 4 | 4 | 20 | 120.000 |
+| **7** | 25 | 16 | 48.000.000 | 1 | 5 | 4 | 4 | 4 | 5 | 22 | 50.000 |
+| **8** | 23 | 16 | 110.000.000 | 1 | 4 | 4 | 5 | 5 | 5 | 23 | 100.000 |
+| **9** | 38 | 12 | 120.000.000 | 4 | 4 | 4 | 5 | 5 | 5 | 23 | 120.000 |
+| **10** | 35 | 16 | 54.000.000 | 1 | 5 | 4 | 4 | 4 | 5 | 22 | 100.000 |
+| **11** | 51 | 16 | 65.000.000 | 1 | 5 | 5 | 5 | 5 | 5 | 25 | 120.000 |
+| **12** | 43 | 16 | 90.000.000 | 3 | 5 | 5 | 5 | 5 | 5 | 25 | 100.000 |
+| **13** | 52 | 12 | 65.000.000 | 4 | 4 | 4 | 4 | 4 | 4 | 20 | 100.000 |
+| **14** | 24 | 16 | 50.000.000 | 1 | 4 | 4 | 4 | 4 | 4 | 20 | 100.000 |
+| **15** | 18 | 12 | 54.000.000 | 3 | 4 | 4 | 5 | 5 | 5 | 23 | 50.000 |
+| **16** | 19 | 12 | 54.000.000 | 3 | 4 | 4 | 4 | 4 | 4 | 20 | 50.000 |
+| **17** | 20 | 12 | 36.000.000 | 1 | 4 | 4 | 4 | 4 | 4 | 20 | 50.000 |
+| **18** | 27 | 12 | 26.400.000 | 3 | 3 | 3 | 5 | 4 | 3 | 18 | 50.000 |
+| **19** | 20 | 12 | 36.000.000 | 1 | 4 | 4 | 4 | 4 | 4 | 20 | 50.000 |
+| **20** | 73 | 12 | 54.000.000 | 8 | 3 | 3 | 5 | 4 | 3 | 18 | 50.000 |
+| **21** | 26 | 12 | 54.000.000 | 5 | 4 | 4 | 4 | 3 | 4 | 19 | 50.000 |
+| **22** | 54 | 12 | 30.000.000 | 6 | 4 | 4 | 4 | 4 | 4 | 20 | 50.000 |
+| **23** | 45 | 12 | 54.000.000 | 6 | 4 | 4 | 5 | 4 | 4 | 21 | 50.000 |
+| **24** | 34 | 12 | 60.000.000 | 3 | 3 | 3 | 5 | 4 | 3 | 18 | 100.000 |
+| **25** | 23 | 12 | 40.000.000 | 5 | 4 | 4 | 4 | 3 | 4 | 19 | 50.000 |
+| **26** | 20 | 12 | 36.000.000 | 1 | 4 | 4 | 5 | 5 | 5 | 23 | 100.000 |
+| **27** | 19 | 12 | 36.000.000 | 1 | 5 | 4 | 4 | 4 | 5 | 22 | 100.000 |
+| **28** | 26 | 12 | 54.000.000 | 3 | 3 | 1 | 5 | 4 | 4 | 17 | 50.000 |
+| **29** | 22 | 12 | 30.000.000 | 1 | 5 | 4 | 4 | 4 | 5 | 22 | 50.000 |
+| **30** | 62 | 9 | 24.000.000 | 6 | 5 | 4 | 4 | 4 | 5 | 22 | 40.000 |
+
+Responden diberikan pertanyaan berkaitan dengan pengetahuan tentang ekosistem dan pemanfaatannya serta besaran WTP per tahun selain pertanyaan yang berkaitan dengan variabel sosial-ekonomi responden. Variabel sosial-ekonomi yang terdapat dalam contoh perhitungan ini yaitu:
+
+1: Usia, yaitu usia responden
+
+2: Pendidikan, yaitu tingkat pendidikan terakhir responden
+
+3: Pendapatan, yaitu jumlah pendapatan responden selama setahun
+
+4: Jumlah anggota keluarga
+
+5: *Knowledge*, yaitu tingkat pemahaman responden mengenai objek. Pada kuesioner yang diserahkan terdapat berbagai pertanyaan mengenai kedalaman pemahaman responden dan dibagi dalam 5 kelompok (x1 s.d. x5).
+
+6: *Willingness To Pay* (WTP) yaitu besaran keinginan responden untuk membayar.
+
+Selanjutnya berdasarkan data di atas, dilakukan perhitungan nilai keberadaan berdasarkan WTP responden atas keberadaan ekosistem Hutan mangrove.
+
+Tabel 2. Tabulasi Perhitungan berdasarkan WTP Responden
+
+| WTP (Rp) | Jumlah | Populasi | Jumlah Total |
+| --- | --- | --- | --- |
+| **w** | n | a= (n/N)XP | wxa |
+| **40000** | 1 | 457,192 | 18.287.666,667 |
+| **50000** | 13 | 5.943,492 | 297.174.583,333 |
+| **100000** | 11 | 5.029,108 | 502.910.833,333 |
+| **120000** | 4 | 1.828,767 | 219.452.000,000 |
+| **1500000** | 1 | 457,192 | 685.787.500,000 |
+| Jumlah | 30 | 13715,75 | **1.723.612.583,333** |
+
+Sehingga diperoleh nilai keberadaan atas ekosistem Hutan mangrove adalah sebesar Rp1.723.612.583,333 atau dibulatkan sebesar Rp1.723.612.584,00.
+
+b) Contoh perhitungan Penilaian dengan menggunakan TCM
+
+Penilaian manfaat wisata pada objek wisata alam (OWA) X dilakukan terhadap 40 orang pengunjung dengan variabel dependen berupa jumlah kunjungan ke OWA X dan variabel independen yang digunakan yaitu biaya perjalanan, pendapatan individu, tingkat pendidikan terakhir individu, dan waktu tempuh menuju OWA X. Berdasarkan variabel yang ada, dibangun fungsi permintaan linear yang terdiri dari 5 variabel.
+
+**V<sub>i</sub> = β<sub>0</sub> + β<sub>1</sub>TC<sub>i</sub> + β<sub>2</sub>DumInc1<sub>i</sub> +β<sub>3</sub> DumInc2i + β<sub>4</sub>EDU<sub>i</sub> + β<sub>5</sub>TIME<sub>i</sub> + ε<sub>i</sub>**
+
+di mana:
+
+**V<sub>i</sub>** : Jumlah kunjungan individu ke OWA X dalam setahun
+
+**TC<sub>i</sub>** : Biaya perjalanan yang dikeluarkan individu untuk mencapai OWA X
+
+**DumInc1ᵢ (d1):** *Dummy* Pendapatan per bulan individu untuk kategori utama yaitu tingkat pendapatan rendah
+
+**DumInc2ᵢ (d2):** *Dummy* Pendapatan per bulan individu untuk kategori utama yaitu tingkat pendapatan selain rendah
+
+**EDUᵢ** : Pendidikan terakhir individu
+
+**TIMEᵢ** : Waktu yang dibutuhkan individu untuk mencapai lokasi OWA X
+
+**εᵢ** : *Error term* observasi ke-**i**, **i**=1,2, ..., n
+
+**β₀** : Konstanta
+
+**β₁ – β₅** : Koefisien regresi variabel bebas
+
+Tabulasi data hasil wawancara berupa karakteristik sosial ekonomi responden beserta biaya perjalanan yang dikeluarkan responden disajikan pada Tabel 3.14 berikut ini:
+
+Tabel 1. Rekapitulasi Data Kuesioner TCM
+
+| No. | Visit | TC | d1 | d2 | EDU | TIME |
+|---|---|---|---|---|---|---|
+| 1 | 1 | 70.000 | 1 | 0 | 12 | 1 |
+| 2 | 1 | 70.000 | 1 | 0 | 12 | 1 |
+| 3 | 1 | 70.000 | 0 | 1 | 12 | 1 |
+| 4 | 1 | 60.000 | 1 | 0 | 12 | 1 |
+| 5 | 1 | 70.000 | 1 | 0 | 12 | 0,5 |
+| 6 | 1 | 90.000 | 1 | 0 | 12 | 0,5 |
+| 7 | 1 | 90.000 | 1 | 0 | 12 | 1 |
+| 8 | 1 | 150.000 | 0 | 1 | 12 | 2 |
+| 9 | 1 | 150.000 | 0 | 1 | 16 | 2 |
+| 10 | 1 | 60.000 | 1 | 0 | 12 | 1 |
+| 11 | 1 | 70.000 | 1 | 0 | 12 | 1 |
+| 12 | 1 | 90.000 | 0 | 1 | 12 | 0,5 |
+| 13 | 1 | 150.000 | 0 | 1 | 16 | 1 |
+| 14 | 1 | 160.000 | 0 | 1 | 16 | 1 |
+| 15 | 1 | 200.000 | 0 | 0 | 16 | 0,5 |
+| 16 | 1 | 90.000 | 0 | 1 | 12 | 0,5 |
+| 17 | 2 | 180.000 | 0 | 0 | 16 | 2 |
+| 18 | 1 | 70.000 | 1 | 0 | 12 | 0,5 |
+| 19 | 1 | 160.000 | 0 | 1 | 12 | 2 |
+| 20 | 2 | 90.000 | 0 | 1 | 16 | 1 |
+| 21 | 1 | 70.000 | 1 | 0 | 12 | 0,5 |
+| 22 | 1 | 90.000 | 0 | 1 | 12 | 1 |
+| 23 | 1 | 70.000 | 0 | 1 | 12 | 1 |
+| 24 | 1 | 60.000 | 1 | 0 | 12 | 0,5 |
+| 25 | 1 | 70.000 | 1 | 0 | 12 | 0,5 |
+| 26 | 1 | 75.000 | 0 | 1 | 12 | 1 |
+| 27 | 2 | 70.000 | 1 | 0 | 12 | 1 |
+| 28 | 1 | 150.000 | 1 | 0 | 16 | 2 |
+| 29 | 1 | 70.000 | 1 | 0 | 12 | 0,5 |
+| 30 | 1 | 100.000 | 0 | 1 | 12 | 1 |
+| 31 | 1 | 60.000 | 1 | 0 | 12 | 1 |
+| 32 | 2 | 180.000 | 0 | 0 | 16 | 2 |
+| 33 | 1 | 300.000 | 0 | 0 | 16 | 1 |
+| 34 | 1 | 160.000 | 0 | 0 | 12 | 1 |
+| 35 | 1 | 200.000 | 0 | 1 | 12 | 2 |
+| 36 | 1 | 60.000 | 1 | 0 | 12 | 2 |
+| 37 | 1 | 60.000 | 1 | 0 | 12 | 2 |
+| 38 | 1 | 150.000 | 0 | 1 | 12 | 2 |
+| 39 | 1 | 60.000 | 1 | 0 | 12 | 0,5 |
+| 40 | 1 | 90.000 | 0 | 1 | 12 | 1 |
+
+Selanjutnya dilakukan estimasi koefisien variabel pada model regresi yang terbentuk dengan menggunakan teknik *ordinary least square* (OLS) atau regresi linear berganda dengan hipotesis bahwa koefisien β1 bertanda negatif.
+
+Tabel 2. Hasil Pendugaan Parameter
+
+Dependent Variable: VISIT
+
+Method: Least Squares
+
+Date: 11/09/20 Time: 17:09
+
+Sample: 1 40
+
+Included observations: 40
+
+| Variable | Coefficient | Std. Error | t-Statistic | Prob. |
+|---|---|---|---|---|
+| C | 0.675692 | 0.455733 | 1.482649 | 0.1474 |
+| TC | -4.34E-06 | 1.39E-06 | -3.122150 | 0.0037 |
+| D1 | -0.584466 | 0.204128 | -2.863230 | 0.0071 |
+| D2 | -0.501104 | 0.169682 | -2.953193 | 0.0057 |
+| EDU | 0.091713 | 0.031964 | 2.869260 | 0.0070 |
+| TIME | 0.165093 | 0.080710 | 2.045512 | 0.0486 |
+
+| | | | |
+|---|---|---|---|
+| R-squared | 0.404530 | Mean dependent var | 1.100000 |
+| Adjusted R-squared | 0.316961 | S.D. dependent var | 0.303822 |
+| S.E. of regression | 0.251097 | Akaike info criterion | 0.211527 |
+| Sum squared resid | 2.143692 | Schwarz criterion | 0.464859 |
+| Log likelihood | 1.769457 | Hannan-Quinn criter. | 0.303124 |
+| F-statistic | 4.619551 | Durbin-Watson stat | 2.243067 |
+| Prob(F-statistic) | 0.002531 | | |
+
+Tabel 3. Deskripsi Statistik
+
+| | VISIT | TC | D1 | D2 | EDU | TIME |
+|---|---|---|---|---|---|---|
+| Mean | 1.100000 | 107125.0 | 0.475000 | 0.400000 | 12.90000 | 1.112500 |
+| Median | 1.000000 | 90000.00 | 0.000000 | 0.000000 | 12.00000 | 1.000000 |
+| Maximum | 2.000000 | 300000.0 | 1.000000 | 1.000000 | 16.00000 | 2.000000 |
+| Minimum | 1.000000 | 60000.00 | 0.000000 | 0.000000 | 12.00000 | 0.500000 |
+| Std. Dev. | 0.303822 | 54653.78 | 0.505736 | 0.496139 | 1.691608 | 0.560306 |
+| Skewness | 2.666667 | 1.435529 | 0.100125 | 0.408248 | 1.317106 | 0.654830 |
+| Kurtosis | 8.111111 | 4.971052 | 1.010025 | 1.166667 | 2.734767 | 2.069311 |
+| Jarque-Bera | 90.94650 | 20.21337 | 6.666834 | 6.712963 | 11.68236 | 4.302316 |
+| Probability | 0.000000 | 0.000041 | 0.035671 | 0.034858 | 0.002905 | 0.116349 |
+| Sum | 44.00000 | 4285000. | 19.00000 | 16.00000 | 516.0000 | 44.50000 |
+| Sum Sq. Dev. | 3.600000 | 1.16E+11 | 9.975000 | 9.600000 | 111.6000 | 12.24375 |
+| Observations | 40 | 40 | 40 | 40 | 40 | 40 |
+
+Berdasarkan hasil pengolahan dan telah memenuhi uji asumsi klasik sebagai persyaratan statistik pada analisis regresi linear berganda yang berbasis *ordinary least square* (OLS), maka estimasi model regresi yang terbentuk yaitu:
+
+**Vi = 0.6757 - 0.00000434TCi - -0.5845DumInc1i - -0.5011DumInc2i + 0.092EDUi + 0.1651TIMEi + εi**
+
+Estimasi Nilai Ekonomi OWA X dilakukan dengan menentukan total surplus konsumennya. Caranya yaitu dengan mengalikan surplus konsumen dengan jumlah populasi penelitian (jumlah pengunjung OWA X dalam waktu 12 bulan terakhir).
+
+Formula perhitungan surplus konsumen yaitu:
+
+CS = V² / (-2 β₁)
+
+di mana:
+
+CS = surplus konsumen
+
+V = jumlah kunjungan rata-rata individu
+
+β₁ = koefisien biaya perjalanan
+
+1) Surpus konsumen minimal (CSmin) = (V – *S.E of Regression*)² / (-2 β₁)
+
+Surplus konsumen minimal (CSmin) = (1,1 – 0,251097)² / (-2 x 0,00000433505)
+
+Surpus konsumen minimal (CSmin) = Rp83.117,00
+
+2) Surplus konsumen rata-rata (CS) = V² / (-2 β₁)
+
+Surplus konsumen rata-rata (CS) = 1,21 / (-2 x 0,00000433505)
+
+Surplus konsumen rata-rata (CS) = Rp139.561,00
+
+3) Surplus konsumen maksimal (CSmax) = (V + *S.E of Regression*)² / (-2 β₁)
+
+Surplus konsumen maksimal (CSmax) = (1,1 + 0,251097)² / (-2 x 0,00000433505)
+
+Surplus konsumen maksimal (CSmax) = Rp210.547,00
+
+Berdasarkan perhitungan surplus konsumen OWA X di atas, diperoleh nilai surplus konsumen per individu per tahun rata-rata sebesar Rp139.561,00. Surplus konsumen per individu per tahun berada pada rentang Rp83.117,00 sampai dengan Rp210.547,00. Selanjutnya, untuk memperoleh Nilai Ekonomi dari OWA X maka surplus konsumen dikalikan dengan jumlah pengunjung OWA X selama 12 bulan terakhir yaitu 164.589 orang. Perhitungan interval Nilai Ekonomi dan rata-rata Nilai Ekonomi OWA X disajikan sebagai berikut.
+
+1) Nilai Ekonomi minimal = Surplus konsumen minimal x jumlah pengunjung OWA X dalam 12 bulan terakhir
+
+Nilai Ekonomi minimal = Rp83.117,00 x 164.589 orang
+
+Nilai Ekonomi minimal = Rp13.680.143.913,00 per tahun
+
+2) Nilai Ekonomi rata-rata = Surplus konsumen rata-rata x jumlah pengunjung OWA X dalam waktu 12 bulan terakhir
+
+Nilai Ekonomi rata-rata = Rp139.561,00 x 164.589 orang
+
+Nilai Ekonomi rata-rata = Rp22.970.205.429,00 per tahun
+
+3) Nilai Ekonomi maksimal = Surplus konsumen maksimal x jumlah pengunjung OWA X dalam waktu 12 bulan terakhir
+
+Nilai Ekonomi maksimal = Rp210.547,00 x 164.589 orang
+
+Nilai Ekonomi maksimal = Rp34.653.720.183,00 per tahun
+
+Berdasarkan hasil perhitungan tersebut, maka diketahui bahwa Nilai Ekonomi rata-rata OWA X adalah Rp22.970.205.429,00 per tahun dan berada pada interval Rp13.680.143.913,00 sampai dengan Rp34.653.720.183,00 per tahun. Sehingga Nilai Manfaat wisata pada OWA X yang diperoleh adalah nilai rata-rata yaitu **Rp22.970.205.429,00** atau dibulatkan sebesar **Rp22.970.205.000,00.**
+
+Contoh Kuesioner untuk Metode *Travel Cost Method* (TCM)
+
+**KUISIONER**
+
+**PENILAIAN MANFAAT WISATA ALAM (*Pendekatan Travel Cost Method*)**
+
+Pengisian kuesioner ini dilakukan untuk mengetahui Nilai Ekonomi SDA dari Taman Wisata Alam Mangrove, Angke Kapuk. Penilaian ini juga akan menilai sejauh mana kepedulian responden terhadap pentingnya SDA di Taman Wisata Alam Mangrove Angke Kapuk.
+
+**DATA RESPONDEN**
+
+1. Jenis Kelamin : Laki-Laki ☐ Perempuan ☐
+
+2. Usia : _______ tahun
+
+3. Apa status pendidikan terakhir Anda?
+
+☐ Lulusan SD/sederajat   ☐ Lulusan SMP/sederajat   ☐ S1   ☐ S3
+
+☐ Lulusan SMU/sederajat   ☐ Akademi (D1/D3)   ☐ S2
+
+4. Pekerjaan Pokok :
+
+a. Pegawai Negeri
+
+b. TNI
+
+c. Pegawai Swasta
+
+d. Pengusaha / Wiraswasta
+
+e. Pedagang
+
+f. Petani
+
+g. Peternak
+
+h. Pelajar / Mahasiswa
+
+i. Belum / tidak bekerja
+
+j. Lainnya__________
+
+5. Status Perkawinan: Menikah / Belum Menikah (\*coret salah satu)
+
+6. Jika Anda sudah menikah, berapa jumlah anggota keluarga Anda? (__________ orang)
+
+7. Pendapatan rata-rata per bulan dalam 1 keluarga (Jika istri/suami juga bekerja, pendapatannya sudah termasuk di dalam jawaban yang dipilih)
+
+☐ Rp500.000,00
+
+☐ Rp1.000.000,00
+
+☐ Rp2.000.000,00
+
+☐ Rp3.000.000,00
+
+☐ Rp.4.000.000,00
+
+☐ Rp5.000.000,00
+
+☐ Lainnya..........................................................................
+
+Daerah asal/tempat tinggal : ..................................................
+
+Kecamatan : ..................................................
+
+Kabupaten/Kota : ..................................................
+
+Provinsi : ..................................................
+
+Tanggal wawancara: (tanggal pelaksanaan)
+
+Pewawancara: (______________________)
+
+Responden: (______________________)
+
+**BIAYA PERJALANAN**
+
+Pada bagian ini Anda diminta untuk menjawab pertanyaan terkait dengan biaya perjalanan Anda.
+
+1. Jenis perjalanan seperti apakah yang Anda lakukan?
+
+☐ Perjalanan pendek   ☐ Perjalanan panjang   ☐ Singgah
+
+☐ Lainnya..........................................................................
+
+2. Dengan siapakah Anda datang ke tempat ini?
+
+☐ Sendiri
+
+☐ Teman (.......... orang)
+
+☐ Keluarga (.......... orang)
+
+☐ Rombongan (.......... orang)
+
+☐ Lainnya________________________________________
+
+3. Jika Anda datang **sendirian** atau bersama **keluarga**, transportasi apa yang Anda gunakan untuk datang ke tempat ini adalah **(pilih salah satu)**
+
+a. Kendaraan umum
+
+1) Berapa kali ganti angkutan umum? (pergi-pulang)
+
+........................................................ kali
+
+2) Berapa total biaya yang dikeluarkan untuk transportasi mencapai lokasi (pergi-pulang)?
+
+Rp........................................................................................
+
+3) Selain biaya ongkos angkutan umum, apakah ada biaya lain yang Anda keluarkan selama perjalanan dari tempat tinggal Anda ke tempat ini?
+
+☐ Ada   ☐ Tidak
+
+Jika Ada, sebutkan biaya untuk apa dan berapa besarnya?
+
+........................................................................ Rp..................
+
+b. Kendaraan Pribadi
+
+1) Jenis kendaraan yang Anda gunakan:
+
+☐ Sepeda motor   ☐ Pick up
+
+☐ Sedan   ☐ Bus
+
+☐ Minibus   ☐ Lainnya....................................
+
+2) Biaya transportasi yang Anda keluarkan untuk mencapai TWA Mangrove Angke Kapuk pergi pulang terdiri dari:
+
+a. Bahan bakar: Rp................................................................................
+
+b. Ongkos parkir : Rp................................................................................
+
+c. Upah sopir : Rp................................................................................
+
+d. Biaya perbaikan (jika ada kerusakan dalam perjalanan):
+
+Rp................................................................................
+
+e. Lain-lain.............................................. Rp..............................................
+
+4. Jika Anda datang dengan **Rombongan/Kelompok,**
+
+a. Berapakah iuran per anggota rombongan untuk melakukan perjalanan ke TWA Mangrove Angke Kapuk ini?
+
+Rp................................................................................
+
+b. Jenis kendaraan yang digunakan (sewa ataupun milik pribadi):
+
+☐ Pick up   ☐ Bus
+
+☐ Mobil   ☐ Angkutan Umum
+
+☐ Minibus   ☐ Lainnya....................................
+
+c. Iuran rombongan/kelompok tersebut meliputi biaya apa saja? (boleh diisi lebih dari dari satu)
+
+1) Transportasi sampai ke TWA Mangrove Angke Kapuk:
+
+Rp........................................................................................
+
+2) Biaya konsumsi (makan minum) selama kunjungan:
+
+Rp........................................................................................
+
+3) Penginapan jika bermalam:
+
+Rp........................................................................................
+
+4) Lainnya, sebutkan......................................................................................
+
+Rp........................................................................................
+
+5. Berapakah jarak rumah tinggal Anda ke TWA Mangrove Angke Kapuk?
+
+☐ 5 – 10 Km   ☐ 10 – 25 Km
+
+☐ 25 – 40 Km   ☐ Lainnya....................................
+
+6. Berapa lama Anda akan menghabiskan waktu di TWA Mangrove Angke Kapuk ini?
+
+☐ 1 – 2 jam   ☐ 3 – 4 jam   ☐ Setengah hari
+
+☐ Lainnya..........................................................................
+
+7. Untuk apa saja Anda menghabiskan dana Anda?
+
+☐ Parkir, konsumsi
+
+☐ Parkir, konsumsi, dokumentasi
+
+☐ Parkir, konsumsi, dokumentasi, souvenir/cinderamata
+
+☐ Lainnya..........................................................................
+
+8. Berapakah kisaran dana atau anggaran yang Anda siapkan selama kunjungan di TWA Mangrove Angke Kapuk ini?
+
+☐ Rp100.000,00   ☐ Rp200.000,00   ☐ Lainnya..........................
+
+9. Apakah Anda kehilangan kesempatan untuk mendapatkan pendapatan selama kunjungan ke TWA Mangrove Angke Kapuk ini?
+
+☐ Ya   ☐ Tidak
+
+Jika Ya, apabila dikonversikan dengan uang, berapakah pendapatan yang hilang tersebut? Rp________________________________________________
+
+**INFORMASI TENTANG KUNJUNGAN**
+
+Pada bagian ini Anda akan diminta menjawab pertanyaan seputar TWA Mangrove Angke Kapuk.
+
+1. Kunjungan ke TWA Mangrove Angke Kapuk ini merupakan kunjungan Anda yang ke berapa kalinya dalam waktu satu tahun terakhir?
+
+☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ Lainnya...................
+
+2. Apa motivasi Anda berkunjung ke TWA Mangrove Angke Kapuk?
+
+☐ Rekreasi terlepas dari rutinitas
+
+☐ Pekerjaan/perjalanan dinas
+
+☐ *Study tour* dari sekolah
+
+☐ Penelitian atau tugas dari sekolah
+
+☐ Belajar alam
+
+☐ Olahraga
+
+☐ Lainnya........................
+
+3. Apakah hanya TWA Mangrove Angke Kapuk saja tujuan Anda datang ke kota Jakarta pada hari ini? (apabila Anda berasal dari luar kota Jakarta)
+
+☐ Ya   ☐ Tidak
+
+Jika Ya, tempat atau objek wisata mana yang telah dan/atau akan Anda kunjungi pada perjalanan hari ini?
+
+................................................................................
+
+................................................................................
+
+4. Bagaimanakan aksesibilitas (kemudahan mencapai) TWA Mangrove Angke Kapuk ini? (1 = Sangat sulit, 2 = Sulit, 3 = Cukup, 4 = Mudah, 5= Sangat Mudah)
+
+☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5
+
+5. Bagaimana pendapat Anda pengenai fasilitas yang disediakan di TWA Mangrove Angke Kapuk ini? *Mushola/Masjid, Toilet, Kantin/Foodcourt, Tempat Parkir, dll
+
+☐ Kurang Lengkap   ☐ Cukup Lengkap   ☐ Sangat Lengkap
+
+6. Menurut Anda bagaimana keadaan keamanan di TWA Mangrove Angke Kapuk ini? (1 = Tidak Aman, 2 = Kurang Aman, 3= Cukup, 4 = Aman, 5= Sangat Aman)
+
+☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5
+
+7. Menurut Anda bagaimana pelayanan di tempat informasi dan informasi dari petugas TWA Mangrove Angke Kapuk? (1 = Tidak Baik, 2 = Kurang Baik, 3 = Cukup, 4 = Baik, 5 = Sangat Baik)
+
+☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5
+
+8. Dari mana Anda mengetahui lokasi TWA Mangrove Angke Kapuk?
+
+☐ Media cetak (Koran, Majalah, Brosur)   ☐ Teman
+
+☐ Internet   ☐ Televisi   ☐ Lainnya........................
+
+9. Adakah fasilitas TWA Mangrove Angke Kapuk yang menurut Anda perlu ditingkatkan? Jika ada, fasilitas apakah itu?
+
+................................................................................
+
+10. Apakah Anda berencana akan datang berkunjung kembali ke TWA Mangrove Angke Kapuk lagi?
+
+☐ Ya   ☐ Tidak   ☐ Mungkin
+
+Jika Tidak, apa alasannya?
+
+☐ Tidak Menarik   ☐ Tidak Terawat   ☐ Fasilitas Kurang/Baik
+
+☐ Lainnya........................
+
+**Informasi tentang Kesediaan Membayar/ *Willingness to Pay* (WTP)**
+
+1. Apakah Anda mau berkontribusi untuk menambah luas Hutan mangrove ini?
+
+☐ Ya   ☐ Tidak   ☐ Mungkin
+
+2. Apakah Anda bersedia menyisihkan sejumlah dana untuk mempertahankan keberadaan kawasan tersebut?
+
+☐ Ya   ☐ Tidak   ☐ Mungkin
+
+3. Berapa besar dana/uang yang bersedia Anda sisihkan agar kawasan Hutan mangrove ini tetap ada?
+
+☐ Rp.50.000/bulan
+
+☐ Rp.40.000/bulan
+
+☐ Rp.30.000/bulan
+
+☐ Rp.20.000/bulan
+
+☐ Rp.10.000/bulan
+
+☐ Lainnya........................
+
+***--Terima Kasih --***
+
+**Contoh Kuesioner untuk Metode *Contingent Valuation Method* (CVM)**
+
+**KUISIONER**
+
+**PENILAIAN MANFAAT WISATA ALAM (*Pendekatan Contingent Valuation Method*)**
+
+Pengisian kuesioner ini dilakukan untuk mengetahui Nilai Ekonomi SDA dari Taman Wisata Alam Mangrove, Angke Kapuk. Penilaian ini juga akan menilai sejauh mana kepedulian responden terhadap pentingnya SDA di Taman Wisata Alam Mangrove Angke Kapuk.
+
+**DATA RESPONDEN**
+
+1. Jenis Kelamin : Laki-Laki ☐   Perempuan ☐
+
+2. Usia : ............ tahun
+
+3. Apa status pendidikan terakhir Anda?
+
+☐ Lulusan SD/sederajat   ☐ Lulusan SMP/sederajat   ☐ S1   ☐ S3
+
+☐ Lulusan SMU/sederajat   ☐ Akademi (D1/D3)   ☐ S2
+
+4. Pekerjaan Pokok :
+
+a. Pegawai Negeri
+
+b. TNI
+
+c. Pegawai Swasta
+
+d. Pengusaha / Wiraswasta
+
+e. Pedagang
+
+f. Petani
+
+g. Peternak
+
+h. Pelajar / Mahasiswa
+
+i. Belum / tidak bekerja
+
+j. Lainnya........................
+
+5. Status Perkawinan: Menikah / Belum Menikah (*coret salah satu)
+
+6. Jika Anda sudah menikah, berapa jumlah anggota keluarga Anda? (............ orang)
+
+7. Pendapatan rata-rata per bulan dalam 1 keluarga (Jika istri/suami juga bekerja, pendapatannya sudah termasuk di dalam jawaban yang dipilih
+
+☐ Rp500.000,00
+
+☐ Rp1.000.000,00
+
+☐ Rp2.000.000,00
+
+☐ Rp3.000.000,00
+
+☐ Rp.4.000.000,00
+
+☐ Rp5.000.000,00
+
+☐ Lainnya.........................................................
+
+Daerah asal/tempat tinggal : ......................................
+
+Kecamatan : ......................................
+
+Kabupaten/Kota : ......................................
+
+Provinsi : ......................................
+
+Tanggal wawancara: (tanggal pelaksanaan)
+
+Pewawancara:
+
+(........................)
+
+Responden:
+
+(........................)
+
+**INFORMASI TENTANG KUNJUNGAN**
+
+Pada bagian ini Anda akan diminta menjawab pertanyaan seputar TWA Mangrove Angke Kapuk.
+
+1. Kunjungan ke TWA Mangrove Angke Kapuk ini merupakan kunjungan Anda yang ke berapa kalinya dalam waktu satu tahun terakhir?
+
+☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ Lainnya.............
+
+2. Apa motivasi Anda berkunjung ke TWA Mangrove Angke Kapuk?
+
+☐ Rekreasi terlepas dari rutinitas
+
+☐ Pekerjaan/perjalanan dinas
+
+☐ *Study tour* dari sekolah
+
+☐ Penelitian atau tugas dari sekolah
+
+☐ Belajar alam
+
+☐ Olahraga
+
+☐ Lainnya........................
+
+3. Bagaimanakah aksesibilitas (kemudahan mencapai) TWA Mangrove Angke Kapuk ini? (1 = Sangat sulit, 2 = Sulit, 3 = Cukup, 4 = Mudah, 5= Sangat Mudah)
+
+☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5
+
+4. Bagaimana pendapat Anda pengenai fasilitas yang disediakan di TWA Mangrove Angke Kapuk ini? *Mushola/Masjid, Toilet, Kantin/Foodcourt, Tempat Parkir, dll
+
+☐ Kurang Lengkap   ☐ Cukup Lengkap   ☐ Sangat Lengkap
+
+5. Apakah Anda mengenal lokasi objek Kawasan ini: (1 = Tidak Mengenal, 2 = Kurang Mengenal, 3= Biasa saja, 4 = Cukup Mengenal, 5= Sangat mengenal)
+
+☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5
+
+6. Apakah Saudara mengetahui fungsi ekologi, ekonomi dan sosial dari Kawasan Konservasi di lokasi ini? (1 = Tidak Tahu, 2 = Kurang Tahu, 3 = Biasa saja, 4 = Cukup Tahu, 5 = Sangat Tahu)
+
+☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5
+
+7. Apakah Saudara mendapatkan manfaat dari keberadaan Kawasan Konservasi ini di Lokasi ini: (1 = Tidak Bermanfaat, 2 = Kurang Bermanfaat, 3 = Biasa saja, 4 = Cukup Bermanfaat, 5 = Sangat Bermanfaat)
+
+☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5
+
+8. Menurut Anda bagaimana kondisi di kawasan lokasi TWA Mangrove Angke Kapuk ini? (1 = Buruk, 2 = Kurang Baik, 3 = Biasa saja, 4 = Cukup Baik, 5 = Sangat Baik)
+
+☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5
+
+9. Apakah Saudara Setuju ekosistem di Kawasan Ekosistem di Lokasi ini ditiadakan? (1 = Sangat Setuju, 2 = Setuju, 3 = Biasa saja, 4 = Tidak Setuju, 5 = Sangat Tidak Setuju)
+
+☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5
+
+10. Apakah Saudara Bersedia untuk menjaga keberadaan ekosistem di Lokasi ini? (1 = Tidak Bersedia, 2 = Kurang Bersedia, 3 = Biasa saja, 4 = Bersedia, 5 = Sangat Bersedia)
+
+☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5
+
+11. Apakah saudara/i bersedia berkontribusi untuk mempertahankan keberadaan ekosistem mangrove di kawasan ini? (1 = Tidak Bersedia, 2 = Kurang Bersedia, 3 = Biasa saja, 4 = Bersedia, 5 = Sangat Bersedia)
+
+☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5
+
+12. Dari mana Anda mengetahui lokasi TWA Mangrove Angke Kapuk?
+
+☐ Media cetak (Koran, Majalah, Brosur)   ☐ Teman
+
+☐ Internet   ☐ Televisi   ☐ Lainnya........................
+
+13. Adakah fasilitas TWA Mangrove Angke Kapuk yang menurut Anda perlu ditingkatkan? Jika ada, fasilitas apakah itu?
+
+................................................................................
+
+14. Apakah Anda berencana akan datang berkunjung kembali ke TWA Mangrove Angke Kapuk lagi?
+
+☐ Ya   ☐ Tidak   ☐ Mungkin
+
+Jika Tidak, apa alasannya?
+
+☐ Tidak Menarik   ☐ Tidak Terawat   ☐ Fasilitas Kurang/Baik
+
+☐ Lainnya........................
+
+**Informasi tentang Kesediaan Membayar/ *Willingness to Pay* (WTP)**
+
+1. Apakah Anda mau berkontribusi untuk menambah luas Hutan mangrove ini?
+
+☐ Ya   ☐ Tidak   ☐ Mungkin
+
+2. Apakah Anda bersedia menyisihkan sejumlah dana untuk mempertahankan keberadaan kawasan tersebut?
+
+☐ Ya   ☐ Tidak   ☐ Mungkin
+
+3. Berapa besar dana/uang yang bersedia Anda sisihkan agar kawasan Hutan mangrove ini tetap ada?
+
+☐ Rp.50.000/bulan
+
+☐ Rp.40.000/bulan
+
+☐ Rp.30.000/bulan
+
+☐ Rp.20.000/bulan
+
+☐ Rp.10.000/bulan
+
+☐ Lainnya........................
+
+***--Terima Kasih –***
+
+**Contoh Kuesioner untuk Metode *Effect on Production* (EOP)**
+
+**KUESIONER EOP PENANGKAP IKAN DI KAWASAN KONSERVASI PERAIRAN NASIONAL**
+
+**A. KARAKTERISTIK RESPONDEN**
+
+1. Nama : ........................................
+
+2. Jenis Kelamin : L/P
+
+3. Umur : ........................................
+
+4. Daerah asal/tempat tinggal :
+
+Kecamatan : ........................................
+
+Kabupaten/Kota : ........................................
+
+Provinsi : ........................................
+
+5. Pendidikan terakhir :
+
+a. SD
+
+b. SLTP
+
+c. SLTA/SMU
+
+d. Diploma
+
+e. S1
+
+f. S2
+
+g. S3
+
+6. Pekerjaan : ........................................
+
+7. Pendapatan/bulan : Rp......................................../bulan
+
+8. Lama kegiatan digeluti : ........................ tahun
+
+**B. KARAKTERISTIK USAHA PENANGKAPAN IKAN/BIOTA LAUT**
+
+1. Lokasi penangkapan ikan:
+
+Jarak ke lokasi : .................. Km / Mil Laut dari TPI
+
+Arah ke lokasi : ........................................
+
+Koordinat : LS ........................ BT........................
+
+2. Jenis armada Perikanan yang digunakan:
+
+a. perahu tanpa motor
+
+b. perahu motor
+
+c. lainnya (........................)
+
+Ukuran kapal : ......... GT
+
+Kekuatan mesin : ......... PK
+
+3. Alat tangkap yang digunakan :
+
+a. pancing
+
+b. jaring
+
+c. bubu
+
+d. lainnya (........................)
+
+4. Berapa biaya investasi yang dikeluarkan untuk satu buah armada penangkapan ikan lengkap dengan peralatannya
+
+| Jenis investasi | Harga (Rp/unit) | Umur teknis (tahun) |
+|---|---|---|
+| 1. Perahu | | |
+| 2. Mesin | | |
+| 3. Alat tangkap | | |
+| 4. | | |
+| 5. | | |
+
+5. Berapa biaya yang dikeluarkan untuk setiap kali penangkapan ikan yang dilakukan
+
+| Jenis Biaya | Jumlah Biaya (Rp) |
+|---|---|
+| 1. BBM | |
+| 2. Oli | |
+| 3. Umpan | |
+| 4. Es | |
+| 5. Garam | |
+| 6. Makanan dan Minuman | |
+| 7. | |
+
+6. Frekuensi penangkapan ikan per minggu? .................. kali
+
+7. Berapa minggu per tahun tidak melakukan penangkapan ikan? .................. minggu
+
+8. Berapa lama musim (bulan/minggu):
+
+| Musim Panen | Musim Biasa | Musim Paceklik |
+|---|---|---|
+| | | |
+
+9. Berapa rata-rata banyaknya ikan yang diperoleh dalam satu kali penangkapan?
+
+<table>
+<thead>
+<tr>
+<th rowspan="2">Jenis Ikan</th>
+<th colspan="3">Yang tertangkap (kg/trip)</th>
+<th colspan="3">Harga ikan (Rp/kg)</th>
+</tr>
+<tr>
+<th>Musim Panen</th>
+<th>Musim Biasa</th>
+<th>Musim Paceklik</th>
+<th>Musim Panen</th>
+<th>Musim Biasa</th>
+<th>Musim Paceklik</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1.</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2.</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3.</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+
+DIREKTUR JENDERAL KEKAYAAN NEGARA,
+
+Ttd.
+
+RIONALD SILABAN
+
+Salinan sesuai dengan aslinya
+
+Sekretaris Direktorat Jenderal
+
+u.b.
+
+Kepala Bagian Umum,
+
+Wahyu Setiadi
