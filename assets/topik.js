@@ -29,7 +29,7 @@ window.TOPIK = [
     ] },
   { key: 'health', nama: 'Health', ikon: '🩺', warna: '#a33b4f', ket: 'Kesehatan dan jaminan sosial kesehatan',
     sub: [
-      { nama: 'Kesehatan', items: ['uu-17-2023'] },
+      { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024'] },
       { nama: 'Jaminan sosial kesehatan', items: ['satu-uu-40-2004', 'uu-40-2004', 'satu-uu-24-2011', 'uu-24-2011', 'satu-perpres-82-2018', 'perpres-82-2018', 'perpres-75-2019', 'perpres-64-2020', 'perpres-59-2024', 'satu-pp-87-2013', 'pp-87-2013', 'pp-84-2015', 'pp-53-2018', 'satu-pmk-78-2020', 'pmk-78-2020', 'pmk-51-2024', 'pmk-10-2018', 'pmk-8-2022', 'pmk-206-2013', 'pmk-39-2015', 'pmk-110-2025'] },
       { nama: 'Tarif layanan dan PNBP kesehatan', items: ['pmk-45-2024', 'pmk-54-2024'] }
     ] },
