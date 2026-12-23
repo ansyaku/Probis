@@ -1242,6 +1242,7 @@
       { id: 'satu-pp-32-2009', level: 'satu-naskah', num: 'PP 32/2009 jo. 85/2015', year: 2015, title: 'Susunan Dalam Satu Naskah - PP Tempat Penimbunan Berikat', sub: 'diubah 12 pasal, disisipkan 8 (2 BAB baru) • konsolidasi tidak resmi', ready: true },
       { id: 'satu-pmk-38-2024', level: 'satu-naskah', num: 'PMK 38/2024 jo. 68/2025', year: 2025, title: 'Susunan Dalam Satu Naskah - PMK Penetapan Barang Ekspor yang Dikenakan Bea Keluar dan Tarif Bea Keluar', sub: 'diubah 2 pasal, disisipkan 1 • lampiran tarif ada di PMK 68/2025 • konsolidasi tidak resmi', ready: true },
       { id: 'satu-pmk-81-2024', level: 'satu-naskah', num: 'PMK 81/2024 jo. 11, 53, 54/2025, 1/2026', year: 2026, title: 'Susunan Dalam Satu Naskah - PMK Ketentuan Perpajakan dalam rangka Pelaksanaan Sistem Inti Administrasi Perpajakan (Coretax)', sub: 'diubah 11 pasal, disisipkan 1, dihapus 41 pasal dan 2 Bagian • lampiran tidak disalin • konsolidasi tidak resmi', ready: true },
+      { id: 'satu-uu-19-1997', level: 'satu-naskah', num: 'UU 19/1997 jo. 19/2000', year: 2000, title: 'Susunan Dalam Satu Naskah - UU Penagihan Pajak dengan Surat Paksa', sub: 'diubah 25 pasal, disisipkan 2 (termasuk BAB VIIA Ketentuan Pidana) • dengan penjelasan • konsolidasi tidak resmi', ready: true },
       { id: 'satu-pp-79-2010', level: 'satu-naskah', num: 'PP 79/2010 jo. PP 27/2017', year: 2017, title: 'Susunan Dalam Satu Naskah - Biaya Operasi yang Dapat Dikembalikan dan Perlakuan Pajak Penghasilan di Bidang Usaha Hulu Minyak dan Gas Bumi', sub: 'Satu naskah • perubahan PP 27/2017 distabilo • sebagian besar konversi Codex, belum dikoreksi agy', ready: true },
       { id: 'satu-perpres-19-2005', level: 'satu-naskah', num: 'Perpres 19/2005 jo. Perpres 1/2008 jo. Perpres 101/2016 jo. Perpres 100/2020', year: 2020, title: 'Susunan Dalam Satu Naskah - Pembiayaan Sekunder Perumahan', sub: 'Satu naskah • perubahan Perpres 1/2008, Perpres 101/2016, Perpres 100/2020 distabilo • sebagian besar konversi Codex, belum dikoreksi agy', ready: true },
       { id: 'satu-pp-27-2014', level: 'satu-naskah', num: 'PP 27/2014 jo. PP 28/2020', year: 2020, title: 'Susunan Dalam Satu Naskah - Pengelolaan Barang Milik Negara/Daerah', sub: 'Satu naskah • perubahan PP 28/2020 distabilo • dengan penjelasan', ready: true },
@@ -1542,6 +1543,7 @@
       { id: 'uu-1-2026', level: 'uu-pp', num: 'UU 1/2026', year: 2026, title: 'Penyesuaian Pidana', sub: '260 hal • 4 BAB • Pasal I–IX (penyesuaian pidana di luar KUHP, perda, dan perubahan KUHP) • dengan penjelasan • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'uu-27-2026', level: 'uu-pp', num: 'UU 27/2026', year: 2026, title: 'Pelindungan Ketenagakerjaan', sub: '176 hal • 23 BAB • 313 Pasal • dengan penjelasan • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'uu-34-1954', level: 'uu-pp', num: 'UU 34/1954', year: 1954, title: 'Pemakaian Gelar "Akuntan" ("Accountant")', sub: '5 hal • 7 Pasal • dengan penjelasan • dirapikan Claude', ready: true },
+      { id: 'uu-19-1997', level: 'uu-pp', num: 'UU 19/1997', year: 1997, title: 'Penagihan Pajak dengan Surat Paksa', sub: '59 hal • 9 BAB • 45 Pasal • dengan penjelasan • teks PDF digital, dirapikan Claude', ready: true },
       { id: 'uu-17-2023', level: 'uu-pp', num: 'UU 17/2023', year: 2023, title: 'Kesehatan', sub: '300 hal • XX BAB • 458 Pasal • omnibus, mencabut UU Kesehatan, Rumah Sakit, dll. • disalin AI, lengkap dengan penjelasan', ready: true },
       { id: 'uu-24-2007', level: 'uu-pp', num: 'UU 24/2007', year: 2007, title: 'Penanggulangan Bencana', sub: '50 hal • XIII BAB • 85 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-5-1990', level: 'uu-pp', num: 'UU 5/1990', year: 1990, title: 'Konservasi Sumber Daya Alam Hayati dan Ekosistemnya', sub: '28 hal • XIV BAB • 45 Pasal • diubah UU 32/2024 • dikonversi agy dari gambar', ready: true },
@@ -1911,7 +1913,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261224-80`;
+        s.src = `data/${folder}/${id}.js?v=20261224-83`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -2154,6 +2156,6 @@
   <script src="data/peta-peraturan.js?p=20261220-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261224-14"></script>
+  <script src="assets/topik.js?p=20261224-15"></script>
 </body>
 </html>
