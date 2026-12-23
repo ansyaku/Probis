@@ -1265,6 +1265,7 @@
       { id: 'keppres-1-2025', level: 'lainnya', num: 'Keppres 1/2025', year: 2025, title: 'Satuan Tugas Percepatan Hilirisasi dan Ketahanan Energi Nasional', sub: '6 hal • 14 Pasal • dibaca dari gambar halaman, belum dikoreksi agy', ready: true },
       { id: 'pbi-13-2024', level: 'lainnya', num: 'PBI 13/2024', year: 2024, title: 'Kebijakan Makroprudensial', sub: '24 hal • 9 BAB • 45 Pasal • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'pbi-9-2025', level: 'lainnya', num: 'PBI 9/2025', year: 2025, title: 'Kebijakan Insentif Likuiditas Makroprudensial', sub: '12 hal • 10 BAB • 20 Pasal • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pbi-9-2024', level: 'lainnya', num: 'PBI 9/2024', year: 2024, title: 'Pengelolaan Lalu Lintas Devisa', sub: '20 hal • 7 BAB • 33 Pasal • dengan penjelasan • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'stb-189-1908', level: 'lainnya', num: 'Stb. 1908-189', year: 1908, title: 'Peraturan Lelang (Vendu Reglement)', sub: '12 hal • 44 Pasal • terjemahan tidak resmi • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'kmk-158-2020', level: 'lainnya', num: 'KMK 158/KMK.01/2020', year: 2020, title: 'Peta Proses Bisnis Kementerian Keuangan', sub: '11 hal • Kode proses Level 0–2: manajemen (M), utama (I), dan pendukung (P)', ready: true },
       { id: 'kmk-1-km9-2025', level: 'pmk-kmk', num: 'KMK 1/KM.9/2025', year: 2025, title: 'Petunjuk Pelaksanaan Sistem Pengendalian Intern Terintegrasi di Lingkungan Kementerian Keuangan', sub: '89 hal • Penerapan SPI, RCM, pengawasan tiga lini, pelaporan, dan pembinaan UKI', ready: true },
@@ -1279,6 +1280,8 @@
       { id: 'pmk-62-2023', level: 'pmk-kmk', num: 'PMK 62/2023', year: 2023, title: 'Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan', sub: '670 hal • 11 BAB • 261 Pasal • lampiran belum dikonversi; lampiran berlaku ada di PMK 41/2026 • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'pmk-107-2024', level: 'pmk-kmk', num: 'PMK 107/2024', year: 2024, title: 'Perubahan atas Peraturan Menteri Keuangan Nomor 62 Tahun 2023 tentang Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan', sub: '577 hal • Pasal I (55 angka) dan II • Lampiran I–IV pengganti (sudah diganti lagi oleh PMK 41/2026) • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'pmk-41-2026', level: 'pmk-kmk', num: 'PMK 41/2026', year: 2026, title: 'Perubahan Kedua atas Peraturan Menteri Keuangan Nomor 62 Tahun 2023 tentang Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan', sub: '541 hal • Pasal I (40 angka) dan II • Lampiran I–IV yang berlaku (mengganti seluruh lampiran PMK 62/2023) • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pmk-88-2024', level: 'pmk-kmk', num: 'PMK 88/2024', year: 2024, title: 'Tata Cara Pemberian Pinjaman yang Bersumber dari Dana Saldo Anggaran Lebih', sub: '16 hal • 7 BAB • 26 Pasal • lampiran format surat • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pmk-67-2026', level: 'pmk-kmk', num: 'PMK 67/2026', year: 2026, title: 'Strategi dan Pelaksanaan Pengelolaan Kelebihan dan Kekurangan Kas Pemerintah Pusat', sub: '13 hal • 8 BAB • 30 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'pmk-10-2015', level: 'pmk-kmk', num: 'PMK 10/PMK.09/2015', year: 2015, title: 'Standar Reviu atas Laporan Keuangan Bendahara Umum Negara', sub: '198 hal • 5 Pasal • Standar Reviu, Juknis Reviu, Format 1–18', ready: true },
       { id: 'pmk-255-2015', level: 'pmk-kmk', num: 'PMK 255/PMK.09/2015', year: 2015, title: 'Standar Reviu atas Laporan Keuangan Kementerian Negara/Lembaga', sub: '166 hal • 5 Pasal • Standar Reviu, Juknis Reviu, Format 1–14', ready: true },
       { id: 'pmk-239-2016', level: 'pmk-kmk', num: 'PMK 239/PMK.09/2016', year: 2016, title: 'Evaluasi atas Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah di Lingkungan Kementerian Keuangan', sub: '9 hal • 5 BAB • 12 Pasal', ready: true },
@@ -1792,7 +1795,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261223-21`;
+        s.src = `data/${folder}/${id}.js?v=20261223-24`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -2035,6 +2038,6 @@
   <script src="data/peta-peraturan.js?p=20261220-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261223-2"></script>
+  <script src="assets/topik.js?p=20261223-3"></script>
 </body>
 </html>
