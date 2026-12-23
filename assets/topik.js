@@ -30,7 +30,8 @@ window.TOPIK = [
   { key: 'health', nama: 'Health', ikon: '🩺', warna: '#a33b4f', ket: 'Kesehatan dan jaminan sosial kesehatan',
     sub: [
       { nama: 'Kesehatan', items: ['uu-17-2023'] },
-      { nama: 'Jaminan sosial kesehatan', items: ['satu-uu-40-2004', 'uu-40-2004', 'satu-uu-24-2011', 'uu-24-2011'] }
+      { nama: 'Jaminan sosial kesehatan', items: ['satu-uu-40-2004', 'uu-40-2004', 'satu-uu-24-2011', 'uu-24-2011', 'satu-perpres-82-2018', 'perpres-82-2018', 'perpres-75-2019', 'perpres-64-2020', 'perpres-59-2024', 'satu-pp-87-2013', 'pp-87-2013', 'pp-84-2015', 'pp-53-2018', 'satu-pmk-78-2020', 'pmk-78-2020', 'pmk-51-2024', 'pmk-10-2018', 'pmk-8-2022', 'pmk-206-2013', 'pmk-39-2015', 'pmk-110-2025'] },
+      { nama: 'Tarif layanan dan PNBP kesehatan', items: ['pmk-45-2024', 'pmk-54-2024'] }
     ] },
   { key: 'lingkungan', nama: 'Lingkungan', ikon: '🌿', warna: '#2f6b3a', ket: 'Lingkungan hidup, kehutanan, konservasi, air, kelautan, dan bencana',
     sub: [
@@ -46,7 +47,7 @@ window.TOPIK = [
       { nama: 'Perencanaan dan penganggaran', items: ['uu-25-2004', 'pp-17-2017', 'permen-ppn-4-2026', 'pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026', 'pmk-73-2025', 'pmk-139-2024'] },
       { nama: 'Perpajakan', items: ['satu-uu-6-1983', 'satu-uu-7-1983', 'satu-uu-8-1983', 'uu-7-2021', 'uu-19-2000', 'pmk-67-2020'] },
       { nama: 'Kepabeanan dan cukai', items: ['satu-uu-10-1995', 'satu-uu-11-1995', 'pmk-158-2017', 'pmk-97-2020', 'satu-pmk-158-2017', 'pp-34-2011'] },
-      { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019'] },
+      { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024'] },
       { nama: 'Pembiayaan dan utang negara', items: ['uu-24-2002', 'uu-19-2008', 'pp-10-2011', 'pp-23-2003', 'pp-16-2023', 'pp-38-2025', 'pmk-88-2024', 'pmk-117-2022', 'pmk-69-2023', 'pmk-94-2025', 'pmk-36-2017'] },
       { nama: 'Kekayaan negara, piutang, dan lelang', items: ['satu-pp-27-2014', 'satu-uu-19-2003', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016', 'pp-63-2019', 'perpres-75-2017', 'perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'stb-189-1908', 'pmk-122-2023', 'pmk-86-2024', 'pmk-140-2020', 'pmk-207-2022'] },
       { nama: 'Penilaian kekayaan negara dan SDA', items: ['pmk-99-2024', 'perdirjen-kn-5-2021', 'perpres-75-2017'] },
