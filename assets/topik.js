@@ -42,7 +42,7 @@ window.TOPIK = [
     ] },
   { key: 'fiskal', nama: 'Fiskal', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara, anggaran, pajak, bea cukai, PNBP, utang, dan kekayaan negara',
     sub: [
-      { nama: 'Keuangan negara dan perbendaharaan', items: ['uu-17-2003', 'uu-1-2004', 'uu-15-2004', 'pp-39-2007', 'pp-23-2005', 'pp-74-2012', 'pp-71-2010', 'pp-8-2006', 'pp-50-2018', 'perpres-75-2021', 'pmk-67-2026', 'pmk-147-2021'] },
+      { nama: 'Keuangan negara dan perbendaharaan', items: ['uu-17-2003', 'uu-1-2004', 'uu-15-2004', 'pp-39-2007', 'pp-23-2005', 'pp-74-2012', 'pp-71-2010', 'pp-8-2006', 'pp-50-2018', 'perpres-75-2021', 'pmk-67-2026', 'pmk-147-2021', 'pp-60-2008', 'pmk-222-2021', 'kmk-105-2022', 'pmk-10-2015', 'pmk-255-2015'] },
       { nama: 'Perencanaan dan penganggaran', items: ['uu-25-2004', 'pp-17-2017', 'permen-ppn-4-2026', 'pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026'] },
       { nama: 'Perpajakan', items: ['satu-uu-6-1983', 'satu-uu-7-1983', 'satu-uu-8-1983', 'uu-7-2021', 'uu-19-2000'] },
       { nama: 'Kepabeanan dan cukai', items: ['satu-uu-10-1995', 'satu-uu-11-1995'] },
@@ -56,7 +56,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Devisa hasil ekspor', items: ['satu-pp-36-2023', 'pp-36-2023', 'pp-8-2025', 'pp-2-2026', 'pp-21-2026', 'pp-22-2024'] },
       { nama: 'Bank Indonesia dan kebijakan moneter', items: ['satu-uu-23-1999', 'uu-23-1999', 'uu-3-2004', 'uu-6-2009', 'pbi-13-2024', 'pbi-9-2025', 'keppres-23-2017', 'pbi-9-2024'] },
-      { nama: 'Koordinasi stabilitas dan penanganan krisis', items: ['satu-uu-9-2016', 'perpu-1-2020', 'uu-2-2020'] }
+      { nama: 'Koordinasi stabilitas dan penanganan krisis', items: ['satu-uu-9-2016', 'perpu-1-2020', 'uu-2-2020', 'kmk-872-2018', 'pp-33-2020'] }
     ] },
   { key: 'sektor-keuangan', nama: 'Sektor Keuangan', ikon: '🏦', warna: '#1d5c7a', ket: 'Perbankan, OJK, LPS, pasar modal, asuransi, dan stabilitas sistem keuangan',
     sub: [
@@ -71,6 +71,7 @@ window.TOPIK = [
     ] },
   { key: 'spasial', nama: 'Spasial', ikon: '🗺️', warna: '#8a4b2a', ket: 'Agraria, tata ruang, kawasan, dan perkotaan',
     sub: [
+      { nama: 'Pertanian, perkebunan, dan lahan pertanian pangan', items: ['uu-39-2014', 'uu-22-2019', 'uu-41-2009'] },
       { nama: 'Agraria dan pertanahan', items: ['uu-5-1960', 'uu-2-2012'] },
       { nama: 'Tata ruang', items: ['uu-26-2007'] },
       { nama: 'Kawasan khusus', items: ['satu-uu-39-2009', 'uu-39-2009'] },
