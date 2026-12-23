@@ -5,7 +5,7 @@ nomor: "Perdirjen KN Nomor 5/KN/2021"
 tahun: 2021
 judul: "Petunjuk Teknis Penilaian Kekayaan yang Dikuasai Negara Berupa Sumber Daya Alam"
 status: "Berlaku"
-catatan: "BELUM LENGKAP: baru halaman 1–72 dari 180 (batang tubuh 22 pasal lengkap, lampiran sebagian); sisanya sedang dikonversi. Dikonversi agy dari gambar halaman (PDF hasil pindaian), belum dicocokkan manusia. Disusun untuk PMK 173/PMK.06/2020 yang telah diganti PMK 99/2024; status belum dipastikan di JDIH per 23 Des 2026"
+catatan: "BELUM LENGKAP: baru halaman 1–108 dari 180 (batang tubuh 22 pasal lengkap, lampiran sebagian); sisanya sedang dikonversi. Dikonversi agy dari gambar halaman (PDF hasil pindaian), belum dicocokkan manusia. Disusun untuk PMK 173/PMK.06/2020 yang telah diganti PMK 99/2024; status belum dipastikan di JDIH per 23 Des 2026"
 sumber_pdf: "Perdirjen KN Nomor 5-KN Tahun 2021 - Petunjuk Teknis Penilaian Kekayaan yang Dikuasai Negara Berupa Sumber Daya Alam.pdf"
 halaman: 180
 ---
@@ -1866,3 +1866,832 @@ u.b.
 Kepala Bagian Umum,
 
 Wahyu Setiadi
+
+**LAMPIRAN IV**
+
+**PERATURAN DIREKTUR JENDERAL KEKAYAAN NEGARA**
+
+**NOMOR 5 /KN/2021**
+
+**TENTANG PETUNJUK TEKNIS PENILAIAN KEKAYAAN YANG DIKUASAI NEGARA BERUPA SUMBER DAYA ALAM**
+
+## BAB I — PENILAIAN SUMBER DAYA ENERGI, MINERAL, DAN AIR TANAH DENGAN PENDEKATAN PENDAPATAN (*INCOME APPROACH*)
+
+A. Pendekatan pendapatan (*income approach*) dalam Penilaian sumber daya alam diterapkan pada pertambangan yang sedang berada dalam tahap studi kelayakan dan operasi produksi.
+
+B. Konsep pendekatan pendapatan dalam Penilaian sumber daya alam adalah menghitung potensi keuntungan finansial di masa mendatang yang dapat dihasilkan jika sumber daya alam tersebut diproduksi. Oleh karena kegiatan pengelolaan sumber daya alam yang dinilai dilakukan di masa mendatang dan memiliki jangka/daur yang panjang, maka dalam perhitungan Nilai Wajar sumber daya alam dengan menggunakan pendekatan pendapatan perlu menggunakan asumsi-asumsi yang menjadi dasar perhitungan.
+
+C. Metode yang digunakan dalam Penilaian sumber daya alam dengan pendekatan pendapatan sebagai berikut:
+
+1. metode arus kas yang didiskontokan, dilakukan dengan cara mengalikan proyeksi pendapatan bersih operasional objek Penilaian dengan faktor diskonto tertentu.
+
+2. metode kapitalisasi langsung, dilakukan dengan cara mengapitalisasi langsung pendapatan bersih operasi objek Penilaian dengan tingkat kapitalisasi tertentu.
+
+D. Komponen Penilaian sumber daya alam yang perlu diperhatikan dalam pendekatan pendapatan antara lain:
+
+1. Cadangan
+
+Cadangan secara umum dapat didefinisikan sebagai seluruh sumber daya alam yang terdemonstrasi secara ekonomis.
+
+2. Cadangan terkira
+
+Cadangan dengan klasifikasi terkira dapat dikonversi menjadi cadangan terbukti. Penilai dalam mengonversi cadangan terkira menjadi cadangan terbukti dapat menggunakan data historis atau informasi dari narasumber ahli di bidang pertambangan.
+
+3. Sumber daya terukur
+
+Sumber daya terukur dapat dihitung dengan pendekatan pendapatan apabila telah diatur dalam standar dan/atau peraturan di bidang Penilaian yang berlaku. Sumber daya terukur perlu dikonversi menjadi cadangan terbukti dan terkira berdasarkan informasi dari narasumber ahli di bidang pertambangan.
+
+E. Sumber daya alam yang dinilai dengan pendekatan pendapatan adalah cadangan terbukti dan terkira dan/atau sumber daya terukur sesuai standar dan/peraturan di bidang Penilaian yang berlaku.
+
+F. Penentuan Nilai Wajar sumber daya alam energi, Mineral, dan Air Tanah dengan menggunakan pendekatan pendapatan dilakukan dengan tahapan sebagai berikut:
+
+1. menentukan kondisi umum harga pasar dari produk sumber daya alam;
+
+2. menentukan besarnya cadangan berdasarkan informasi pemegang kontrak/izin usaha pertambangan sumber daya alam tersebut, atau dari pihak yang memiliki kewenangan mengelola data sumber daya alam;
+
+3. mengidentifikasi kualitas dan kuantitas dari cadangan sumber daya alam yang tersedia untuk ditambang, diproses, dan dijual (*mineable reserve*);
+
+4. memproyeksikan asumsi tingkat produksi yang layak berdasarkan antara lain:
+
+a. kapasitas produksi terpasang;
+
+b. rencana penambahan kapasitas produksi;
+
+c. *recovery factor* penambangan;
+
+d. *recovery factor* proses metalurgi;
+
+e. jumlah hari kerja dalam satu tahun; dan
+
+f. perencanaan tambang (*mine plan*) hingga habis cadangan atau sesuai peraturan perundang-undangan yang berlaku.
+
+Penentuan tingkat produksi harus dibuat realistis dan perlu diperhatikan proses waktu sampai tercapainya tingkat produksi maksimal;
+
+5. memproyeksikan harga komoditas sumber daya alam untuk menghitung pendapatan kotor. Terdapat beberapa cara yang dapat digunakan untuk memproyeksikan harga komoditas yaitu metode konsensus, metode statistik, metode peramalan (*forecasting*) dan/atau metode *supply* dan *demand*;
+
+6. metode konsensus adalah perkiraan harga komoditas yang diproyeksikan berdasarkan estimasi gabungan dari beberapa lembaga dan/atau analis ahli yang mengetahui harga komoditas;
+
+7. metode statistik adalah perkiraan harga komoditas yang diproyeksikan berdasarkan prediksi menggunakan pengembangan hubungan matematis;
+
+8. metode peramalan (*forecasting*) adalah perkiraan harga komoditas yang diproyeksikan salah satunya berdasarkan historikal harga komoditas yang digunakan suatu perusahaan dalam pengusahaan sumber daya alam;
+
+9. metode *supply* dan *demand* adalah perkiraan harga komoditas yang diproyeksikan berdasarkan tingkat permintaan dan penawaran yang ada untuk menentukan harga keseimbangan (*equilibrium price*);
+
+10. memproyeksikan biaya modal, biaya produksi, biaya operasi dan biaya lainnya dari pengusahaan sumber daya alam dengan memperhatikan bagian beban tetap dan beban variabel. Proyeksi biaya pengusahaan sumber daya alam antara lain mencakup royalti, pajak, dan yang sejenisnya;
+
+11. menentukan pendapatan bersih dari penjualan sumber daya alam dengan membuat proyeksi arus kas hingga habis jumlah cadangan atau sesuai ketentuan yang berlaku;
+
+12. menghitung nilai kini dari pendapatan bersih (*net present value*) melalui *discounted cash flow* (DCF) *analysis* pada tingkat diskonto tertentu, *net present value* (NPV) juga dapat dihitung dengan menggunakan metode *real option* selama diatur dalam standar dan/atau peraturan di bidang Penilaian;
+
+13. menentukan tingkat kapitalisasi yang sesuai, dalam hal Penilai menggunakan tingkat kapitalisasi untuk menghitung Nilai Wajar sumber daya alam; dan
+
+14. menghitung Nilai Wajar objek Penilaian dengan menggunakan pendapatan bersih satu tahun dan tingkat kapitalisasi yang sesuai.
+
+**Contoh Penilaian Sumber Daya Energi, Mineral, dan Air Tanah menggunakan pendekatan pendapatan (*income approach*)**
+
+**Contoh 1: sumber daya alam berupa Mineral**
+
+Sebagai contoh, pada wilayah KPKNL Bogor, Kanwil DJKN Jawa Barat, diketahui terdapat sumber daya alam Mineral berupa emas yang berasosiasi dengan Mineral perak. Sumber daya Mineral tersebut telah diusahakan dan memiliki cadangan terbukti (*proven*) 2.428.444 *wet metric ton* (wmt) dengan *cut-off grade* 5,91–9,27 g/t emas, dan 85,67–129,08 g/t perak. Sumber daya Mineral tersebut dikerjakan dengan metode tambang tertutup (*underground mining*). *Recovery factor* penambangan adalah 10% dan *recovery factor* proses metalurgi dan untuk emas 89% dan untuk perak 46%.
+
+Kapasitas produksi 374.000–420.000 wmt/tahun dengan kapasitas maksimal dicapai pada tahun ke-4 dan akan menurun secara bertahap hingga akhir masa penambangan.
+
+Total investasi awal yang tersisa adalah US$1.000.000, dan diperlukan adanya tambahan *capital expenditure* US$1.860.387 di tahun Penilaian dan US$1.033.393 pada tahun berikutnya dengan periode depresiasi untuk peralatan 5 (lima) tahun. Penilaian dilakukan pada tanggal 2 Januari 2021 dengan nilai tukar dolar US$1 = Rp12.242. Periode Penilaian dilakukan selama umur tambang dengan mengacu kepada kapasitas produksi maksimum.
+
+A. Rencana produksi
+
+| Unit / Tahun | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Wmt | 404.591 | 405.408 | 412.940 | 418.980 | 412.251 | 374.274 |
+| Wmt | 364.132 | 364.867 | 371.646 | 377.082 | 371.026 | 336.847 |
+| g/ton | 9,27 | 6,92 | 6,54 | 6,7 | 5,91 | 5,91 |
+| g/ton | 129,08 | 101,24 | 95,58 | 103,06 | 85,67 | 85,67 |
+| Kg | 3.004 | 2.247 | 2.163 | 2.249 | 1.952 | 1.772 |
+| Kg | 21.621 | 16.992 | 16.340 | 17.877 | 14.621 | 13.275 |
+| oz | 105.970 | 79.266 | 76.305 | 79.315 | 68.839 | 62.498 |
+| oz | 762.659 | 599.376 | 576.380 | 630.578 | 515.757 | 468.245 |
+
+B. Proyeksi harga komoditi
+
+Penilai dalam menentukan proyeksi harga komoditi menggunakan metode konsensus ahli, rata-rata proyeksi dari lebih dari satu lembaga atau proyeksi dari satu lembaga yang diyakini Penilai.
+
+Contoh penentuan berdasarkan rata-rata proyeksi tiga lembaga sebagai berikut:
+
+| | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Lembaga A | 1266 | 1206 | 1253 | 1312 | 1330 | 1348 |
+| Lembaga B | 1266 | 1175 | 1156 | 1138 | 1120 | 1102 |
+| Lembaga C | 1266 | 1270 | 1275 | 1280 | 1282 | 1284 |
+| Rata-rata | 1266,0 | 1217,0 | 1228,0 | 1243,3 | 1244,0 | 1244,7 |
+
+C. Proyeksi biaya
+
+Penilai dalam menentukan proyeksi biaya dapat menggunakan hasil penelitian O’Connor, Baur, Lucey mengenai hubungan antara harga emas dengan biaya penambangan atau menggunakan *history* komponen biaya diperoleh dari perusahaan yang mengusahakan sumber daya alam tersebut.
+
+| Komponen / Tahun | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Biaya bahan | 16.992.822 | 16.368.108 | 16.822.902 | 17.282.098 | 17.013.657 | 15.454.619 |
+| Biaya pegawai | 10.519.366 | 10.132.638 | 10.414.177 | 10.698.441 | 10.532.264 | 9.567.145 |
+| Biaya jasa | 14.079.767 | 13.562.146 | 13.938.976 | 14.319.452 | 14.097.030 | 12.805.256 |
+| Biaya lain-lain | 4.126.828 | 3.975.112 | 4.085.562 | 4.197.081 | 4.131.888 | 3.753.265 |
+| Pajak dan retribusi | 3.196.269 | 3.078.763 | 3.164.308 | 3.250.680 | 3.200.188 | 2.906.940 |
+| ***Mine cash cost*** | **48.915.052** | **47.116.768** | **48.425.924** | **49.747.752** | **48.975.028** | **44.487.225** |
+| Pengolahan dan Pemurnian | 6.068.865 | 6.081.120 | 6.194.100 | 6.284.700 | 6.183.765 | 5.614.110 |
+| ***Cash cost*** | **54.983.917** | **53.197.888** | **54.620.024** | **56.032.452** | **55.158.793** | **50.101.335** |
+| Biaya pemasaran | 113.285 | 113.514 | 115.623 | 117.314 | 115.430 | 104.797 |
+| Biaya penelitian pengembangan | 623.070 | 624.328 | 635.928 | 645.229 | 634.867 | 576.382 |
+| **Biaya operasi** | 736.356 | 737.843 | 751.551 | 762.544 | 750.297 | 681.179 |
+| **Total** | **55.720.273** | **53.935.730** | **55.371.575** | **56.794.996** | **55.909.090** | **50.782.513** |
+
+D. Perhitungan arus kas pertambangan Mineral (dalam US$)
+
+| Komponen | Unit | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| | | **0** | **1** | **2** | **3** | **4** | **5** |
+| **Produksi** | | | | | | | |
+| Emas | oz | 105.970 | 79.266 | 76.305 | 79.315 | 68.839 | 62.498 |
+| Perak | oz | 762.659 | 599.376 | 576.380 | 630.578 | 515.757 | 468.245 |
+| **Revenue** | | | | | | | |
+| Emas | US$ | 129.834.517 | 99.058.739 | 97.265.598 | 103.124.730 | 91.294.392 | 84.541.941 |
+| Perak | US$ | 15.352.320 | 12.306.752 | 12.071.275 | 13.470.471 | 11.238.025 | 10.406.822 |
+| ***Total revenue*** | **US$** | **145.186.837** | **111.365.491** | **109.336.873** | **116.595.201** | **102.532.417** | **94.948.762** |
+| **Royalti** | | | | | | | |
+| Emas | 3,75% | 4.868.794 | 3.714.703 | 3.647.460 | 3.867.177 | 3.423.540 | 3.170.323 |
+| Perak | 3,25% | 498.950 | 399.969 | 392.316 | 437.790 | 365.236 | 338.222 |
+| **Total royalti** | **US$** | **5.367.745** | **4.114.672** | **4.039.776** | **4.304.968** | **3.788.776** | **3.508.544** |
+| ***Gross revenue*** | | | | | | | |
+| Emas | **US$** | **124.965.723** | **95.344.036** | **93.618.138** | **99.257.553** | **87.870.852** | **81.371.618** |
+| Perak | **US$** | **14.853.369** | **11.906.783** | **11.678.959** | **13.032.680** | **10.872.789** | **10.068.600** |
+| ***Total gross revenue*** | **US$** | **139.819.092** | **107.250.819** | **105.297.097** | **112.290.233** | **98.743.642** | **91.440.218** |
+| *Operating cost* | US$ | 55.720.273 | 53.935.730 | 55.371.575 | 56.794.996 | 55.909.090 | 50.782.513 |
+| ***Operating income*** | **US$** | **69.245.450** | **41.408.306** | **38.246.563** | **42.462.557** | **31.961.762** | **30.589.105** |
+| **Persentase *operating income* dari *gross revenue*** | | | | | | | |
+| **Emas** | **%** | **89,4%** | **88,9%** | **88,9%** | **88,4%** | **89,0%** | **89,0%** |
+| **Perak** | **%** | **10,6%** | **11,1%** | **11,1%** | **11,6%** | **11,0%** | **11,0%** |
+| Depresiasi | US$ | 15.473.232 | 1.372.077 | 578.756 | 578.756 | 578.756 | 578.756 |
+| Amortisasi | US$ | 231.592 | 231.592 | 231.592 | 231.592 | 231.592 | 231.592 |
+| ***Net income before tax*** | **US$** | **53.540.626** | **39.804.637** | **37.436.215** | **41.652.209** | **31.151.414** | **29.778.757** |
+| *Tax* | 28% | 14.991.375 | 11.145.298 | 10.482.140 | 11.662.618 | 8.722.396 | 8.338.052 |
+| ***Net income after tax*** | **US$** | **38.549.251** | **28.659.339** | **26.954.075** | **29.989.590** | **22.429.018** | **21.440.705** |
+| Depresiasi | US$ | 15.473.232 | 1.372.077 | 578.756 | 578.756 | 578.756 | 578.756 |
+| Amortisasi | US$ | 231.592 | 231.592 | 231.592 | 231.592 | 231.592 | 231.592 |
+| ***Net operating cash flow*** | US$ | 54.254.075 | 30.263.008 | 27.764.423 | 30.799.938 | 23.239.366 | 22.251.053 |
+| ***Capital cost*** | | | | | | | |
+| *Remaining initial outlay* | US$ | 1.000.000 | - | - | - | - | - |
+| *Capital expenditure* | US$ | - | - | - | - | - | - |
+| ***Cash flow*** | **US$** | **53.254.075** | **30.263.008** | **27.764.423** | **30.799.938** | **23.239.366** | **22.251.053** |
+| ***Cummulative cash flow*** | **US$** | **51.393.688** | **29.229.615** | **27.764.423** | **30.799.938** | **23.239.366** | **22.251.053** |
+| ***Present value*** | **US$** | **51.393.688** | **26.572.377** | **22.945.804** | **23.140.449** | **15.872.800** | **13.816.153** |
+| ***Present value* emas** | **US$** | **45.933.994** | **23.622.362** | **20.400.785** | **20.454.712** | **14.125.026** | **12.294.839** |
+| ***Net present value* emas** | **US$** | **136.831.718** | | | | | |
+| ***Present value* perak** | **US$** | **5.459.694** | **2.950.015** | **2.545.019** | **2.685.737** | **1.747.774** | **1.521.314** |
+| ***Net present value* perak** | **US$** | **16.909.554** | | | | | |
+
+Nilai Wajar sumber daya Mineral emas dan perak dengan klasifikasi cadangan terbukti (*proven*) 2.428.444 *wet metric ton* (wmt) dengan *cut-off grade* 5,91–9,27g/t emas, dan 85,67–129,08g/t perak adalah:
+
+| Sumber daya alam | Cadangan terbukti (Wmt) | *cut-off grade* g/t | Cadangan terbukti (*Ounces*) | Nilai US$ | Nilai rupiah |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Emas | 2.428.444 | 5,91 – 9,27 | 472.193 | 136.831.718 | 1.675.093.888.816 |
+| Perak | 2.428.444 | 85,67- 129,08 | 3.552.995 | 16.909.554 | 207.006.756.871 |
+
+**Contoh 2: sumber daya alam berupa Batubara**
+
+Sebagai contoh, berikut ini disajikan data-data suatu perusahaan tambang Batubara PT X dengan metode tambang terbuka di suatu daerah. Cadangan tertambang diketahui sebesar 28,41 juta ton, kapasitas produksi maksimum 3,79 juta ton/tahun, harga jual Batubara sebesar USD 79 per ton dengan *loses* pencucian Batubara 21%. Eskalasi harga jual diasumsikan 1% per tahun, eskalasi biaya 3% per tahun, dan *discount rate* 10%.
+
+Total investasi awal USD 59 juta, periode depresiasi untuk pabrik dan infrastruktur 10 (sepuluh) tahun dan periode depresiasi untuk peralatan 5 (lima) tahun. Periode Penilaian dilakukan selama umur tambang dengan mengacu kepada kapasitas produksi maksimum dengan rencana kerja produksi sebagai berikut:
+
+A. Rencana produksi
+
+| Tahun | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| *Coal* (Juta Ton) | 1,26 | 2,53 | 3,79 | 3,79 | 3,79 | 3,79 | 3,79 | 1,89 | 1,89 | 1,89 |
+| *Overburden* (Juta BCM) | 7,00 | 13,40 | 19,50 | 19,50 | 18,00 | 18,00 | 18,00 | 9,00 | 9,00 | 9,00 |
+| *Stripping ratio* (BCM/Ton) | 5,56 | 5,30 | 5,15 | 5,15 | 4,75 | 4,75 | 4,75 | 4,76 | 4,76 | 4,76 |
+| Coal Terjual | 1,00 | 2,00 | 2,99 | 2,99 | 2,99 | 2,99 | 2,99 | 1,49 | 1,49 | 1,49 |
+
+B. Biaya operasi
+
+| NO | KOMPONEN | BIAYA | UNIT |
+| --- | --- | ---: | --- |
+| **A** | **Biaya produksi** | | |
+| 1 | Penambangan Batubara | 2,20 | $/ton |
+| 2 | Pemindahan *overburden* | 1,70 | $/bcm |
+| 3 | Penanganan di *stockpile* | 1,50 | $/ton |
+| 4 | Transportasi ke pelabuhan | 9,24 | $/ton |
+| 5 | Penanganan di *stockyard + barge load* | 1,00 | $/ton |
+| 6 | *Barging* ke teluk i | 2,16 | $/ton |
+| 7 | Penanganan di teluk i | 0,80 | $/ton |
+| 8 | *Barging* ke teluk ii | 3,36 | $/ton |
+| 9 | Penanganan di *transhipment* (pengapalan) | 1,80 | $/ton |
+| 10 | Peralatan penunjang | 0,70 | $/ton |
+| 11 | Biaya *overhead* | 1,00 | $/ton |
+| **B** | **Biaya umum dan administrasi** | | |
+| 1 | Gaji pegawai | 0,50 | $/ton |
+| 2 | Perawatan bangunan dan pabrik | 1,00 | $/ton |
+| 3 | Administrasi | 0,30 | $/ton |
+| 4 | Biaya lingkungan dan k3 | 1,25 | $/ton |
+| 5 | Biaya csr (buat persentase keuntungan) | 0,17 | $/ton |
+| 6 | Biaya penutupan tambang | 0,50 | $/ton |
+| 7 | Biaya pemasaran | 0,30 | $/ton |
+
+Perhitungan arus kas pertambangan Batubara (dalam 1.000 USD)
+
+| Faktor eskalasi biaya | 1,00 | 1,03 | 1,06 | 1,09 | 1,13 | 1,16 | 1,19 | 1,23 | 1,27 | 1,30 | 1,34 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Faktor eskalasi harga | 1,00 | 1,01 | 1,02 | 1,03 | 1,04 | 1,05 | 1,06 | 1,07 | 1,08 | 1,09 | 1,10 |
+| Tahun | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+| Produksi Batubara (ton) | | 1.260 | 2.530 | 3.790 | 3.790 | 3.790 | 3.790 | 3.790 | 1.890 | 1.890 | 1.890 |
+| Batubara terjual (Ton) | | 995 | 1.999 | 2.994 | 2.994 | 2.994 | 2.994 | 2.994 | 1.493 | 1.493 | 1.493 |
+| **Total pendapatan kotor** | | **79.422,97** | **161.071,04** | **243.701,11** | **246.138,12** | **248.599,51** | **251,085.50** | **253.596,36** | **127,728.25** | **129.005,54** | **130.295,59** |
+| Royalti (5%) | | 3.971,15 | 8.053,55 | 12.185,06 | 12.306,91 | 12.429,98 | 12.554,28 | 12.679,82 | 6.386,41 | 6.450,28 | 6.514,78 |
+| **Pendapatan bersih** | | **75.451,82** | **153.017,48** | **231.516,06** | **233.831,22** | **236.169,53** | **238.531,23** | **240.916,54** | **121.341,84** | **122.555,26** | **123.780,81** |
+| Biaya operasi | | 41.805 | 85.273 | 130.517 | 134.433 | 135.478 | 139.543 | 143.729 | 73.866 | 76.082 | 78.364 |
+| Biaya produksi langsung | | 15.122 | 30.089 | 45.369 | 46.731 | 45.145 | 46.499 | 47.894 | 24.641 | 25.380 | 26.142 |
+| - Biaya penambangan | | 2.855 | 5.905 | 9.111 | 9.384 | 9.666 | 9.956 | 10.255 | 5.267 | 5.425 | 5.588 |
+| - Pemindahan *overburden* | | 12.267 | 24.184 | 36.258 | 37.346 | 35.479 | 36.543 | 37.639 | 19.374 | 19.955 | 20.554 |
+| Biaya produksi tidak langsung | | 26.683 | 55.185 | 85.148 | 87.702 | 90.333 | 93.043 | 95.835 | 49.225 | 50.701 | 52.222 |
+| Biaya administrasi dan umum | | 6.515 | 13.474 | 20.790 | 21.414 | 22.056 | 22.718 | 23.399 | 12.019 | 12.379 | 12.751 |
+| Depresiasi | | 7.774,16 | 7.774,16 | 7.774,16 | 7.774,16 | 7.774,16 | 3.010,82 | 3.010,82 | 3.010,82 | 3.010,82 | 3.010,82 |
+| Amortisasi | | 199,85 | 401,28 | 601,12 | 601,12 | 601,12 | 601,12 | 601,12 | 299,77 | 299,77 | 299,77 |
+| **Pendapatan sebelum pajak** | | **19.158,12** | **46.094,85** | **71.833,43** | **69.609,37** | **70.259,97** | **72.658,98** | **70.176,49** | **32.146,68** | **30.783,56** | **29.355,28** |
+| Pajak (30%) | | 5.747,44 | 13.828,46 | 21.550,03 | 20.882,81 | 21.077,99 | 21.797,69 | 21.052,95 | 9.644,00 | 9.235,07 | 8.806,58 |
+| **Pendapatan setelah pajak** | | **13.410,68** | **32.266,40** | **50.283,40** | **48.726,56** | **49.181,98** | **50.861,29** | **49.123,54** | **22.502,67** | **21.548,49** | **20.548,69** |
+| Depresiasi | | 7.774,16 | 7.774,16 | 7.774,16 | 7.774,16 | 7.774,16 | 3.010,82 | 3.010,82 | 3.010,82 | 3.010,82 | 3.010,82 |
+| Amortisasi | | 199,85 | 401,28 | 601,12 | 601,12 | 601,12 | 601,12 | 601,12 | 299,77 | 299,77 | 299,77 |
+| Biaya modal | 59.318 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ***Net cash flow*** | **(59.318)** | **21.385** | **40.442** | **58.659** | **57.102** | **57.557** | **54.473** | **52.735** | **25.813** | **24.859** | **23.859** |
+| ***Net present value*** | **201.950.970** | | | | | | | | | | |
+
+Dengan demikian nilai cadangan Batubara tersebut adalah sebesar
+
+= US$ 201.950.970 x Rp 11.500
+
+= Rp 2.322.436.155.000
+
+**Contoh 3: sumber daya alam berupa Minyak dan Gas Bumi**
+
+A. Perhitungan Nilai Wajar dengan pendekatan pendapatan untuk sumber daya alam berupa Minyak dan Gas Bumi berdasarkan pada jenis kontrak kerja sama Minyak dan Gas Bumi yang berlaku pada pengembangan lapangan Minyak dan Gas Bumi.
+
+B. Kontrak kerja sama yang berlaku di Indonesia antara lain kontrak bagi hasil *gross split*, kontrak bagi hasil dengan mekanisme pengembalian biaya operasi (*cost recovery*), dan kontrak kerja sama lainnya.
+
+C. Data yang dipergunakan dalam perhitungan arus kas (*cash flow*) diperoleh dari dokumen kontraktor kontrak kerja sama (KKKS) berupa *plan of development*, profil dan proyeksi produksi tahunan lapangan Minyak dan Gas Bumi yang telah disetujui oleh unit khusus yang mewakili negara di bidang pengusahaan hulu Minyak dan Gas Bumi.
+
+D. Penilai dapat menggunakan data yang diperoleh dari unit khusus yang mewakili negara di bidang pengusahan hulu Minyak dan Gas Bumi.
+
+E. Tahapan dalam melakukan Penilaian wajar adalah sebagai berikut:
+
+1. mengklarifikasi data kuantitas cadangan Minyak dan Gas Bumi
+
+a. Cadangan mempunyai 2 (dua) pengertian, yaitu cadangan yang terhitung dan nyata terdapat di dalam reservoir dikatakan sebagai *original oil in place* (OOIP) ataupun *original gas in place* (OGIP) dan cadangan yang mempunyai Nilai Ekonomi dalam arti dapat diproduksi secara ekonomis dikatakan sebagai *recoverable reserves*. Pada perhitungan Nilai Wajar yang digunakan adalah *recoverable reserves*, dengan formula sebagai berikut:
+
+*recoverable reserves* = OOIP atau OGIP x RF (*recovery factor*);
+
+b. Cadangan OOIP terbagi menjadi tiga estimasi, yaitu *proven* (cadangan pasti), *probable* (cadangan mungkin), dan *possible* (cadangan harapan);
+
+c. RF (*recovery factor*) atau faktor perolehan adalah perbandingan jumlah Minyak Bumi atau Gas Bumi yang dapat diambil terhadap jumlah Minyak Bumi atau Gas Bumi ditempat (*in place*) dengan menggunakan
+
+teknologi primer, sekunder, dan tersier recovery. Persentase RF diperoleh dari dokumen teknis KKKS atau lembaga terkait.
+
+2. memproyeksikan asumsi-asumsi pendapatan dan biaya antara lain:
+
+a. Total biaya kapital yang berasal dari penjumlahan biaya kapital tangible dan biaya kapital intangible;
+
+1) Biaya kapital tangible adalah biaya atas barang yang dianggap mengalami penyusutan nilai atau depresiasi terhadap waktu;
+
+2) Biaya kapital intangible, biaya yang dianggap tidak mengalami depresiasi.
+
+b. Volume produksi Minyak dan Gas Bumi tahunan yang diperoleh dari dokumen teknis atau dengan proyeksi volume produksi yang dikeluarkan oleh KKKS/lembaga terkait;
+
+[BAGAN halaman 85: Contoh proyeksi volume produksi]
+
+c. Harga komoditi Minyak dan Gas Bumi dengan memperhatikan daftar harga minyak mentah Indonesia dan perjanjian jual beli Gas Bumi;
+
+d. Biaya produksi dihitung berdasarkan jumlah produksi dikalikan dengan biaya operasional perusahaan untuk melakukan lifting Minyak dan Gas Bumi per barel; dan
+
+e. Biaya lainnya berdasarkan ekspektasi harga saat ini dan masa depan.
+
+3. menghitung penyusutan dan amortisasi aset operasi Minyak dan Gas Bumi yang dikelompokkan berdasarkan kriteria aset dan menggunakan metode tertentu sesuai dengan peraturan yang berlaku.
+
+4. menghitung pendapatan bersih dari penjualan Minyak dan Gas Bumi dan membuat proyeksi arus kas (cash flow) sesuai ketentuan peraturan perundang - undangan yang berlaku. Tahapan perhitungan pendapatan bersih di uraikan sebagai berikut:
+
+a. Skema gross split
+
+1) Dalam skema kontrak bagi hasil gross split, bagi hasil dilakukan terhadap pendapatan bruto (gross revenue) dan persentase utamanya didasarkan pada base split, variabel split, dan progresif split;
+
+2) Berdasarkan aturan menteri yang membidangi energi dan sumber daya Mineral, saat ini aset barang atau peralatan yang digunakan kontraktor dalam melakukan aktivitas produksi Minyak dan Gas Bumi menjadi milik negara. Pada saat ini peraturan yang berlaku adalah Pasal 21 Peraturan Menteri ESDM Nomor 8 Tahun 2017. Agar Penilai dapat memperhatikan apabila ada perubahan peraturan pada saat tanggal Penilaian;
+
+3) Berikut adalah skema perhitungan pendapatan bersih model gross split:
+
+```mermaid
+flowchart TD
+    PB["Pendapatan Bruto (Gross Revenue)"]
+    BKP["Bagian Keuntungan Pemerintah"]
+    BKK["Bagian Keuntungan Kontraktor"]
+    DMO["Kewajiban Penjualan Dalam Negeri (DMO)"]
+    BO["Biaya Operasi (capex + opex)"]
+    PKP["Penghasilan Kena Pajak"]
+    PJK["Pajak"]
+    PP["Perolehan Pemerintah"]
+    PK["Perolehan Kontraktor"]
+
+    PB --> BKP
+    PB --> BKK
+    BKK --> DMO
+    BKK --> BO
+    BKK --> PKP
+    DMO --> PP
+    BKP --> PP
+    PKP --> PJK
+    PJK --> PP
+    PKP --> PK
+```
+
+a) menentukan pendapatan bruto, yaitu perkalian antara harga dan jumlah produksi Minyak Bumi atau Gas Bumi sebagai berikut:
+
+pendapatan bruto = Jumlah produksi per tahun (barel) x harga Minyak Bumi atau Gas Bumi (US$);
+
+b) menentukan split, pada skema gross split terdapat tiga komponen split yang menentukan perolehan split bagi pemerintah maupun kontraktor sebagai berikut:
+
+(1) net split kontraktor = base split + variabel split + progresif split;
+
+(2) net split pemerintah = 100 - net split kontraktor;
+
+(3) dalam pelaksanaan kontrak bagi hasil gross split, ditetapkan besaran bagi hasil awal (base split) yaitu:
+
+| | Pemerintah | Kontraktor |
+| --- | --- | --- |
+| Minyak Bumi | 57% | 43% |
+| Gas Bumi | 52% | 48% |
+
+(4) mekanisme bagi hasil awal (base split) dapat disesuaikan berdasarkan komponen variabel dan komponen progresif. Bila terdapat perbedaan komponen variabel dan komponen progresif pada tahap pengembangan lapangan dengan kondisi aktual, maka dilakukan penyesuaian bagi hasil dengan mengacu pada kondisi aktual setelah adanya produksi komersial;
+
+(5) penyesuaian bagi hasil yang diakibatkan komponen progresif harga Minyak Bumi berdasarkan perhitungan harga minyak mentah Indonesia bulanan yang dievaluasi oleh unit khusus yang mewakili negara di bidang pengusahaan hulu Minyak dan Gas Bumi.
+
+c) Berikut contoh komponen variabel dan komponen progresif kontrak bagi hasil gross split berdasarkan Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 20 Tahun 2019 tentang Perubahan Kedua Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 08 Tahun 2017 Tentang Kontrak Bagi Hasil Gross Split, agar Penilai memperhatikan apabila terdapat perubahan pada tanggal Penilaian;
+
+(1) Komponen variabel kontrak bagi hasil gross split sebagai berikut:
+
+| No. | Karakteristik | Parameter | Koreksi split bagian kontraktor (%) | Keterangan |
+| --- | --- | --- | --- | --- |
+| 1 | Status lapangan | POD I | 5.0 | Plan Of Development (POD) yang pertama kali dikembangkan di dalam suatu wilayah kerja yang merubah status wilayah kerja eksplorasi menjadi wilayah kerja produksi. |
+| | | POD II | 3.0 | Plan Of Development (POD) selanjutnya yang dikembangkan di dalam suatu wilayah kerja. |
+| | | POFD | 0.0 | Pengembangan lanjut atas Plan Of Development (POD) existing yang dikembangkan di dalam suatu wilayah kerja dan/atau di tie-in terhadap lapangan/fasilitas produksi yang sudah ada. |
+| | | No POD | 0.0 | Melanjutkan produksi di dalam satu wilayah kerja terminasi tanpa melalui mekanisme Plan Of Development (POD). |
+| 2 | Lokasi lapangan (*h=kedalaman laut dalam meter) | Onshore | 0.0 | Tempat dimana sumur Minyak Bumi atau Gas Bumi terletak di daratan. |
+| | | Offshore (0<h≤20) | 8.0 | Tempat dimana sumur Minyak Bumi atau Gas Bumi terletak di lepas pantai. |
+| | | Offshore (20<h≤50) | 10.0 | |
+| | | Offshore (50<h≤150) | 12.0 | |
+| | | Offshore (150<h≤1000) | 14.0 | |
+| | | Offshore (h>1000) | 16.0 | |
+| 3 | Kedalaman reservoir (m) | ≤2500 | 0.0 | Kedalaman vertikal sumur Minyak dan Gas Bumi tempat ditemukannya hidrokarbon. |
+| | | >2500 | 1.0 | |
+| 4 | Ketersediaan infrastruktur pendukung | Well developed | 0.0 | Tersedianya infrastruktur penunjang Minyak dan Gas Bumi pada lokasi. |
+| | | New frontier offshore | 2.0 | Suatu wilayah kerja yang sama sekali belum tersedia infrastruktur penunjang Minyak dan Gas Bumi lepas pantai. |
+| | | New frontier onshore | 4.0 | Suatu wilayah kerja yang sama sekali belum tersedia infrastruktur penunjang Minyak dan Gas Bumi. |
+| 5 | Jenis reservoir | Konvensional | 0.0 | Suatu reservoir Minyak dan Gas Bumi yang berada dalam batuan selain “coal” dan “shale”, biasa terdapat dalam batuan pasir dan karbonat. |
+| | | Non konvensional | 16.0 | Suatu reservoir Minyak dan Gas Bumi yang berada dalam lapisan batuan coal/Batubara dan lapisan batuan “shale”. |
+| 6 | Kandungan CO2 (%) | <5 | 0.0 | Karbondioksida yang ikut terproduksi dan harus dipisahkan dari Gas Bumi untuk dibuang/dibakar dan/atau diinjeksikan kembali ke reservoir. |
+| | | 5≤x<10 | 0.5 | |
+| | | 10≤x<20 | 1.0 | |
+| | | 20≤x<40 | 1.5 | |
+| | | 40≤x<60 | 2.0 | |
+| | | x≥60 | 4.0 | |
+| 7 | Kandungan H2S (ppm) | <100 | 0.0 | Hidrogen sulfida yang ikut terproduksi dan harus dipisahkan dari hidrokarbon karena sangat beracun dan korosif. |
+| | | 100≤x<1000 | 1.0 | |
+| | | 1000≤x<2000 | 2.0 | |
+| | | 2000≤x<3000 | 3.0 | |
+| | | 3000≤x<4000 | 4.0 | |
+| | | x≥4000 | 5.0 | |
+| 8 | Berat jenis Minyak Bumi | <25 | 1.0 | Kualitas Minyak Bumi yang diukur berdasarkan derajat API (american petroleum institute). |
+| | | ≥25 | 0.0 | |
+| 9 | Tingkat komponen dalam negeri (%) | 30≤x<50 | 2.0 | Tingkat komponen dalam negeri wajib dipenuhi oleh kontraktor sekurang-kurangnya sebagaimana diatur dalam peraturan menteri yang mengatur tingkat komponen dalam negeri pada kegiatan usaha hulu Minyak dan Gas Bumi. |
+| | | 50≤x<70 | 3.0 | |
+| | | 70≤x<100 | 4.0 | |
+| 10 | Tahapan produksi | Primer | 0.0 | Produksi Minyak Bumi berdasarkan perbedaan tekanan reservoir dan tekanan permukaan tanpa upaya-upaya buatan lain (produksi alami). |
+| | | Sekunder | 6.0 | Produksi Minyak Bumi dengan upaya buatan memberikan tekanan ke dalam reservoir injeksi Air dan atau gas. |
+| | | Tersier | 10.0 | Produksi Minyak Bumi dengan upaya-upaya penggunaan teknologi Enhanced Oil Recovery (EOR) untuk melepas Minyak Bumi yang melekat pada batuan reservoir dengan cara antara lain steam flooding, CO2, bioteknologi, vibrasi, elektromagnetik, injeksi bahan kimia, peledakan reservoir, dan perekahan non kovensional. |
+
+(2) Komponen progresif kontrak bagi hasil gross split yang mengacu pada harga migas dan jumlah kumulatif produksi sebagai berikut:
+
+| No. | Karakteristik | Parameter | Koreksi split bagian kontraktor (%) | Keterangan |
+| --- | --- | --- | --- | --- |
+| 1 | Harga Minyak Bumi (US$/barrel) | | (85-ICP) x 0.25 | ICP adalah harga minyak mentah indonesia yang ditetapkan oleh menteri sesuai dengan ketentuan peraturan perundang undangan. |
+| 2 | Harga Gas Bumi (US$/BTU) | <7 | (7 – harga gas) x 2.5 | Harga Gas Bumi adalah harga Gas Bumi yang ditetapkan oleh menteri sesuai dengan ketentuan peraturan perundang - undangan. |
+| | | 7≤x<10 | 0 | |
+| | | ≥10 | (10 – harga gas) x 2.5 | |
+| 3 | Jumlah kumulatif produksi Minyak dan Gas Bumi (MMBOE) | <30 | 10.0 | Perhitungan jumlah kumulatif produksi Minyak dan Gas Bumi untuk lapangan atau lapangan - lapangan baru yang telah disetujui dalam suatu rencana pengembangan lapangan (Plan of Development) dimulai sejak produksi pertama kali dan atau lapangan - lapangan tersebut.<br><br>Untuk lapangan atau lapangan-lapangan yang telah berproduksi berdasarkan suatu rencana pengembangan lapangan (Plan of Development) dari suatu wilayah kerja yang dikelola berdasarkan perpanjangan kontrak kerja sama, dalam hal ini adalah perpanjangan dari kontrak bagi hasil gross split ke kontrak bagi hasil gross split, perhitungan jumlah kumulatif produksi Minyak dan Gas Bumi dilakukan dengan melanjutkan perhitungan jumlah kumulatif produksi yang diperoleh dari lapangan atau lapangan-lapangan tersebut sebelum berlakunya kontrak perpanjangan. Untuk lapangan atau lapangan-lapangan yang telah berproduksi berdasarkan suatu rencana pengembangan lapangan (Plan of Development) dari suatu wilayah kerja yang dikelola berdasarkan kontrak kerja sama baru, termasuk kontrak bagi hasil gross split yang diberlakukan pada perpanjangan kontrak kerja sama yang sebelumnya menggunakan kontrak bagi hasil dengan mekanisme pengembalian biaya operasi, jumlah kumulatif produksi Minyak dan Gas Bumi dimulai dari 0 (nol) sejak tanggal efektif kontrak kerja sama. Selanjutnya sejak tanggal efektif, parameter jumlah kumulatif produksi tersebut dijumlahkan dengan produksi berikutnya. |
+| | | 30≤x<60 | 9.0 | |
+| | | 60≤x<90 | 8.0 | |
+| | | 90≤x<125 | 6.0 | |
+| | | 125≤x<175 | 4.0 | |
+| | | ≥175 | 0 | |
+
+d) menentukan bagian keuntungan kontraktor adalah persentase yang diperoleh oleh kontraktor berasal dari base split, progresif split, dan variabel split lalu dikalikan dengan pendapatan bruto (gross revenue) sebagai berikut:
+
+bagian keuntungan kontraktor = pendapatan bruto x net split kontraktor;
+
+e) menentukan bagian keuntungan pemerintah adalah bagian dari pemerintah yang telah dikurangi oleh bagian dari kontraktor dan dikalikan dengan pendapatan bruto (gross revenue) sebagai berikut:
+
+bagian keuntungan pemerintah = pendapatan bruto x net split pemerintah;
+
+f) menentukan total biaya operasi adalah biaya yang dikeluarkan oleh kontraktor baik terhadap biaya kapital maupun biaya produksi sebagai berikut:
+
+total biaya operasi = biaya kapital + biaya produksi;
+
+g) menghitung depresiasi dan amortisasi dengan menggunakan metode garis lurus, saldo menurun ganda, atau saldo menurun;
+
+h) menentukan domestic market obligation (DMO). DMO pada skema gross split adalah kewajiban kontraktor menyediakan 25% kebutuhan migas dalam negeri yang nantinya akan dibayar oleh pemerintah sebesar harga minyak mentah Indonesia. Berdasarkan ketentuan peratutan yang berlaku saat ini, dalam skema gross split tidak diperhitungkan adanya DMO. Apabila terdapat perubahan terkait peraturan tersebut maka Penilai perlu menyesuaikan;
+
+i) menentukan pendapatan kena pajak, yaitu pendapatan yang dapat dikenai oleh pajak sebagai berikut:
+
+Pendapatan kena pajak = bagian keuntungan kontraktor – total biaya operasi – DMO;
+
+j) menentukan pajak yaitu perolehan negara yang berasal dari pendapatan kena pajak kontraktor sebagai berikut:
+
+(1) Pajak = persentase tarif pajak x pendapatan kena pajak;
+
+(2) Persentase tarif pajak berdasarkan ketentuan yang telah disepakati dalam kontrak kerja sama;
+
+k) menghitung arus kas kontraktor dengan formula sebagai berikut:
+
+net arus kas kontraktor = bagian keuntungan kontraktor – (total biaya operasi + pajak);
+
+l) menentukan perolehan kontraktor adalah perolehan akhir bagi kontraktor yang telah dipotong pajak sebagai berikut:
+
+perolehan kontraktor = pendapatan kena pajak - pajak
+
+m) menentukan perolehan pemerintah adalah bagian yang diperoleh pemerintah setelah mendapat tambahan dari DMO dan pajak sebagai berikut:
+
+perolehan pemerintah = bagian keuntungan pemerintah + DMO + pajak;
+
+n) menghitung total arus kas bersih sebagai berikut:
+
+total arus kas bersih = perolehan kontraktor + perolehan pemerintah – pajak;
+
+o) meghitung total arus kas bersih terdiskonto sebagai berikut:
+
+total arus kas bersih terdiskonto = total arus kas bersih/(1+tingkat diskonto)<sup>n-tahun</sup>.
+
+b. Skema pengembalian biaya operasi (cost recovery)
+
+1) Secara umum costs recovery dapat dikatakan sebagai semua biaya yang harus dikeluarkan, biaya ini meliputi biaya operasi (operating costs), depresiasi dari biaya kapital, dan biaya yang belum dapat dikembalikan (unrecovered costs).
+
+2) Dalam skema pengembalian biaya operasi atau cost recovery dikenal sebutan first tranche petroleum (FTP) merupakan bagian dari produksi Minyak Bumi atau Gas Bumi yang akan dibagi antara pemerintah dan kontraktor sebelum dikurangi costs recovery. FTP memiliki bagian sebesar 20% dari pendapatan bruto (gross revenue) yang akan menjadi hak bagi pemerintah dan kontraktor sebelum masuk ke tahap pengurangan cost recovery.
+
+3) Pembagian keuntungan yang ada antara pemerintah dan kontraktor pada umumnya sebesar 85% dan 15% untuk Minyak Bumi dan sebesar 70% dan 30% untuk Gas Bumi.
+
+4) Pembagian keuntungan (equity to be split) dilakukan setelah pendapatan bruto dikurangi dengan besaran FTP dan cost recovery, namun pada perkembangannya besaran persentase pembagian
+
+mengalami berbagai perubahan sesuai dengan kondisi industri Minyak dan Gas Bumi.
+
+5) Berikut adalah skema perhitungan pendapatan bersih model *cost recovery*:
+
+```mermaid
+flowchart TD
+    A["Pendapatan Bruto (Gross revenue)"] --> B["First Tranche Petroleum"]
+    B --> C["FTP Pemerintah"]
+    B --> D["FTP Kontraktor"]
+    B --> E["Pengembalian Biaya Operasi"]
+    B --> F["Pembagian Keuntungan (Equity to be Split)"]
+    C --> G["Bagian ETS Pemerintah"]
+    F --> G
+    G --> M["Perolehan Pemerintah"]
+    D --> H["Bagian ETS Kontraktor"]
+    F --> H
+    H --> I["Kewajiban Penjualan Dalam Negeri (DMO)"]
+    I --> M
+    H --> J["Penghasilan Kena Pajak"]
+    J --> K["Pajak"]
+    K --> M
+    J --> L["Bagian Keuntungan Bersih"]
+    L --> N["Perolehan Kontraktor"]
+    E --> N
+```
+
+(a) pendapatan bruto (*gross revenue*) = jumlah produksi per tahun (barel) x harga Minyak Bumi atau Gas Bumi;
+
+(b) *first tranche petroleum* (FTP) adalah pengambilan atau pembagian pertama kali saat sudah terjadinya produksi:
+
+(1) besaran pembagian yaitu 20% dari pendapatan bruto sebelum dikurangi dengan *cost recovery*;
+
+(2) terdapat 2 skema FTP yaitu *non shareable* adalah FTP yang tidak dapat dibagi dan *shareable* merupakan FTP yang dapat dibagi antara pemerintah dan kontraktor;
+
+(3) FTP = 20% x pendapatan bruto.
+
+(c) pendapatan bruto setelah FTP = pendapatan bruto – FTP;
+
+(d) menghitung depresiasi dan amortisasi dengan menggunakan metode garis lurus, saldo menurun, atau saldo menurun ganda;
+
+(e) kredit investasi = persentase kredit investasi × biaya kapital *tangible*, pada saat ini kredit investasi sudah tidak diberlakukan dan tergantung pada kesepakatan antara pemerintah dan kontraktor, maka Penilai perlu meninjau kesepakatan dalam perjanjian atau kontrak kerja sama Minyak dan Gas Bumi yang berlaku;
+
+(f) biaya produksi = biaya (US$) × total produksi per tahun (barel);
+
+(g) *cost recovery* = biaya kapital + biaya operasi produksi + kredit investasi;
+
+(h) total *recovery* di hitung dengan formula sebagai berikut:
+
+jika kredit investasi + *cost recovery* lebih kecil dari pendapatan bruto setelah FTP, maka total *recovery* adalah *cost recovery*, jika tidak maka total *recovery* adalah pendapatan bruto setelah FTP;
+
+(i) *unrecovered cost* (UR) untuk tahun pertama adalah biaya kapital *intangible* pada tahun sebelumnya dan untuk tahun selanjutnya digunakan persamaan berikut:
+
+jika pendapatan bruto setelah FTP dikurangi (kredit investasi + *cost recovery*) lebih kecil atau sama dengan 0, maka UR adalah (kredit investasi + *cost recovery*) dikurangi pendapatan bruto setelah FTP, Jika tidak, maka UR adalah 0;
+
+(j) pembagian keuntungan (*equity to be split*) = pendapatan bruto setelah FTP – total *recovery*, dengan ketentuan FTP sebagai berikut:
+
+(1) pada FTP non *shareable* untuk FTP Kontraktor adalah nol dan semua FTP masuk ke bagian pemerintah;
+
+(2) pada FTP *shareable*, FTP kontraktor = (persentase *base split* kontraktor/(1 – persentase pajak)) × FTP.
+
+(k) bagian keuntungan kontraktor = (persentase *base split* kontraktor/(1 – persentase pajak)) × pembagian keuntungan;
+
+(l) *domestic market obligation* (DMO) dihitung dengan formula sebagai berikut:
+
+(1) jika bagian keuntungan kontraktor = 0 maka DMO *volume* = 0;
+
+(2) jika bagian keuntungan kontraktor lebih besar dari 0 maka DMO *volume* = (25% × (persentase *base split* kontraktor/(1 – persentase pajak)) × jumlah produksi);
+
+(3) DMO *fee* = harga Minyak Bumi atau Gas Bumi × DMO *volume*;
+
+(4) DMO *net fee*, sampai tahun ke-5 = 0, sedangkan tahun ke-6 = DMO *fee* – (persentase DMO *fee* x DMO *fee*).
+
+(m) total perolehan kotor kontraktor = *total recovery* + FTP kontraktor + bagian keuntungan kontraktor – DMO *net fee*;
+
+(n) pendapatan kena pajak = FTP kontraktor + bagian keuntungan kontraktor + kredit investasi – DMO *net fee*;
+
+(o) pajak = persentase pajak × pendapatan kena pajak;
+
+(p) perolehan bersih kontraktor = pendapatan kena pajak – pajak;
+
+(q) total bagian keuntungan kontraktor = perolehan bersih kontraktor + *total cost recovery* – kredit investasi;
+
+(r) arus kas bersih kontraktor dihitung sebagai berikut:
+
+(1) arus kas bersih kontraktor = total bagian keuntungan kontraktor – biaya kapital – biaya operasi produksi – pajak;
+
+(2) arus kas bersih kontraktor terdiskonto = Arus kas bersih kontraktor /(1+tingkat diskonto)<sup>n-tahun</sup>.
+
+(s) FTP Pemerintah = FTP – FTP kontraktor;
+
+(t) bagian keuntungan pemerintah = Pembagian keuntungan (ETS) – bagian keuntungan kontraktor + DMO *net fee*;
+
+(u) perolehan pemerintah tanpa pajak = FTP pemerintah + bagian keuntungan pemerintah;
+
+(v) perolehan pemerintah dengan pajak = FTP pemerintah + bagian keuntungan pemerintah + pajak;
+
+(w) arus kas bersih pemerintah dihitung sebagai berikut:
+
+(1) arus kas bersih pemerintah = perolehan pemerintah dengan pajak;
+
+(2) arus kas bersih pemerintah terdiskonto = Arus kas bersih pemerintah /(1+tingkat diskonto)<sup>n-tahun</sup>.
+
+(x) total arus kas bersih = perolehan bersih kontraktor + perolehan pemerintah tanpa pajak;
+
+(y) total arus kas bersih terdiskonto = total arus kas bersih/(1+tingkat diskonto)<sup>n-tahun</sup>.
+
+### F. Contoh perhitungan
+
+1. Skema *gross split*:
+
+a. Asumsi teknis dan keekonomian:
+
+1) Waktu proyek = 20 tahun dimulai dari tahun Penilaian (2020)
+
+2) Base *split* Minyak Bumi = 57% (pemerintah), 43% (kontraktor)
+
+3) Persentase pajak = 40%
+
+4) DMO = 25%
+
+5) DMO *fee* = 100%
+
+6) Depresiasi menggunakan metode saldo menurun
+
+7) Biaya produksi Minyak Bumi = 8 US$/barel
+
+8) Tingkat diskonto = 10%
+
+9) Biaya kapital:
+
+a) *tangible* = 38.000 Ribu US$
+
+b) *intangible* = 54.000 Ribu US$
+
+b. Komponen variabel:
+
+1) Status wilayah kerja = POD II
+
+2) Lokasi wilayah kerja = *onshore*
+
+3) Kedalaman reservoir = <2500 m (1290 m)
+
+4) Ketersediaan infrastruktur pendukung = *well developed*
+
+5) Jenis reservoir = konvensional
+
+6) Kandungan CO2 = 0 (<5%)
+
+7) Kandungan H2S = 0 ppm (<100 ppm)
+
+8) Berat jenis Minyak Bumi = 25,7 (>25 API)
+
+9) TKDN = 60% (50 <= to 70%)
+
+10) Tahapan produksi = sekunder
+
+c. Komponen progresif:
+
+1) Harga Minyak Bumi = 35 US$/barel
+
+2) Kumulatif produksi = 24,96 MMBOE
+
+d. Perhitungan:
+
+1) Pendapatan bruto = jumlah produksi per tahun x harga Minyak Bumi = 24,96 MMBOE x 35 US$ = 873.935 Ribu US$
+
+2) Berikut disajikan cara perhitungan *net split* kontraktor:
+
+| No. | Karakteristik | Parameter | Tambahan *Split* |
+|---|---|---|---|
+| 1 | Status wilayah kerja | POD II | 3% |
+| 2 | Lokasi wilayah kerja | *onshore* | 0 |
+| 3 | Kedalaman reservoir | <2500 m (1290 m) | 0 |
+| 4 | Ketersediaan infrastruktur pendukung | *well developed* | 0 |
+| 5 | Jenis reservoir | *conventional* | 0 |
+| 6 | Kandungan CO2 | 0 (<5%) | 0 |
+| 7 | Kandungan H2S | 0 ppm (<100 ppm) | 0 |
+| 8 | Berat jenis Minyak Bumi | 25.7 (>25 API) | 0 |
+| 9 | TKDN | 60% (50 <= to 70%) | 3% |
+| 10 | Tahapan produksi | sekunder | 6% |
+| 11 | Harga Minyak Bumi | 35 USD/Bbl | (85-35)x0,25 = 12,5% |
+| 12 | Kumulatif produksi | 24,96 MMBOE | 10% |
+| | Total *adjustment split* | | 34,5% |
+| | Total *split* kontraktor | | 77,5% |
+
+*Net split* kontraktor = *base split* + variabel split + progresif split = *base split* + *adjusment split* = 43% + 34,5% = 77,5%
+
+3) *Net split* pemerintah = 100 % - 77,5% = 22,5%
+
+4) Bagian keuntungan kontraktor = 873.935 Ribu US$ x 77,5% = 677.300 Ribu US$
+
+5) Bagian keuntungan pemerintah = 873.935 Ribu US$ x 22,5% = 196.635 Ribu US$
+
+6) Total biaya operasi = biaya kapital + biaya produksi
+
+92.000 Ribu US$ + 199.757 Ribu US$ = 291.757 Ribu US$
+
+7) Menentukan *domestic market obligation* (DMO), DMO dalam contoh ini sama dengan 0
+
+8) Pendapatan kena pajak = 677.300 Ribu US$ – 291.757 Ribu US$ - 0 = 385.543 Ribu US$
+
+9) Pajak = 40% x 385.543 Ribu US$ = 155.857 Ribu US$
+
+10) Perolehan kontraktor = 385.543 Ribu US$ - 155.857 Ribu US$ = 229.686 Ribu US$
+
+11) Perolehan pemerintah = 196.635 Ribu US$ + 155.857 Ribu US$ = 352.493 Ribu US$
+
+12) Menghitung arus kas bersih kontraktor = 677.300 Ribu US$ - 447.614 Ribu US$ = 229.686 Ribu US$
+
+13) Menghitung arus kas bersih pemerintah = 196.635 Ribu US$ + 155.857 Ribu US$ = 352.493 Ribu US$
+
+14) Total arus kas bersih = 229.686 Ribu US$ + 352.493 Ribu US$ - 155.857 Ribu US$ = 426.321 Ribu US$
+
+15) Total arus kas bersih terdiskonto,
+
+*Net present value* (tingkat diskonto 10%) = 175.630 Ribu US$
+
+Nilai Wajar = 175.630 Ribu US$ x 14.000 = Rp2.458.814.024.080,65
+
+16) Perhitungan arus kas pertambangan Minyak dan Gas Bumi skema *gross split*
+
+| Tahun | | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | 2036 | 2037 | 2038 | 2039 | 2040 | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Total biaya kapital** | **Juta US$** | 20,6 | 10,2 | 1,76 | 5,16 | 7,86 | 10,1 | 11,8 | 3,4 | 3,4 | 1,7 | 0,5 | 5 | 3 | 2,5 | 5 | - | - | - | - | - | - | 92 |
+| Biaya kapital *tangible* | **Juta US$** | 16,5 | 1,5 | 0,5 | 1,5 | 2 | 1,5 | 2 | 1 | 1 | 0,5 | - | 5 | 2,5 | 2,5 | - | - | - | - | - | - | - | 38 |
+| Biaya kapital *intangible* | **Juta US$** | 4,1 | 8,72 | 1,26 | 3,66 | 5,86 | 8,6 | 9,8 | 2,4 | 2,4 | 1,2 | 0,5 | - | 0,5 | - | 5 | - | - | - | - | - | - | 54 |
+| Produksi | **MMSTB** | | 0,96 | 1,14 | 1,09 | 1,23 | 1,34 | 1,55 | 1,64 | 1,66 | 1,7 | 1,61 | 1,47 | 1,33 | 1,2 | 1,05 | 0,94 | 0,85 | 1,5 | 1,5 | 669 | 473 | 24,9 |
+| Harga Minyak Bumi | **$** | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | 35 | |
+| ***Gross revenue*** | **Juta US$** | - | 33,85 | 40,07 | 38,20 | 43,26 | 47,17 | 54,32 | 57,62 | 58,34 | 59,61 | 56,35 | 51,45 | 46,64 | 42,23 | 36,81 | 33,04 | 29,90 | 52,5 | 52,5 | 23,4 | 16,5 | 873,9 |
+| ***Net contractor split*** | **%** | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | 78% | |
+| ***Net government split*** | **%** | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | 23% | |
+| Biaya produksi | **Juta US$** | - | 7,73 | 9,16 | 8,73 | 9,88 | 10,78 | 12,41 | 13,17 | 13,33 | 13,62 | 12,88 | 11,76 | 10,66 | 9,65 | 8,41 | 7,55 | 6,83 | 12 | 12 | 5,3 | 3,7 | 199,7 |
+| Depresiasi | **Juta US$** | | 4,12 | 3,47 | 2,72 | 2,42 | 6,23 | 1,48 | 1,38 | 1,52 | 1,51 | 1,14 | 0,97 | 1,74 | 1,93 | 1,95 | 1,66 | 1,88 | 1,05 | 0,79 | - | - | 38 |
+| **Total biaya operasi** | **Juta US$** | 4,1 | 20,59 | 13,88 | 15,12 | 18,16 | 25,6 | 23,7 | 16,9 | 17,2 | 16,33 | 14,52 | 12,7 | 12,9 | 11,58 | 15,37 | 9,2 | 8,72 | 13 | 12 | 5,3 | 3,7 | 291,7 |
+| ***Equity to be split*** | **Juta US$** | - | 33,85 | 40,07 | 38,20 | 43,26 | 47,17 | 54,32 | 57,62 | 58,34 | 59,61 | 56,35 | 51,45 | 46,64 | 42,23 | 36,81 | 33,04 | 29,90 | 52,5 | 52,5 | 23,4 | 16,5 | 873,9 |
+| Bagian keuntungan kontraktor | **Juta US$** | - | 26,2 | 31 | 29,6 | 33,5 | 36,5 | 42,1 | 44,6 | 45,2 | 46,2 | 43,6 | 39,8 | 36,1 | 32,7 | 28,5 | 25,6 | 23,1 | 40,6 | 40,6 | 18,1 | 12,8 | 677 |
+| Bagian keuntungan pemerintah | **Juta US$** | - | 7,6 | 9 | 8,5 | 9,7 | 10,6 | 12,2 | 12,9 | 13,1 | 13,4 | 12,6 | 11,5 | 10,4 | 9,5 | 8,2 | 7,4 | 6,7 | 11,8 | 11,8 | 5,2 | 3,7 | 196 |
+| **Kewajiban penjualan dalam negeri (ddmo)** | | | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | |
+| Penghasilan kena pajak | **Juta US$** | (4,1) | 5,65 | 17,1 | 14,4 | 15,3 | 10,9 | 18,3 | 27,7 | 27,9 | 29,8 | 29,15 | 27,14 | 23,2 | 21,14 | 13,16 | 16,39 | 14,4 | 27,6 | 27,89 | 12,79 | 9,05 | 385 |
+| Pajak | **Juta US$** | - | 2,26 | 6,86 | 5,79 | 6,14 | 4,37 | 7,35 | 11 | 11,1 | 11,9 | 11,66 | 10,85 | 9,29 | 8,45 | 5,26 | 6,55 | 5,78 | 11 | 11,15 | 5,1 | 3,6 | 155 |
+| *After tax* kas masuk | **Juta US$** | - | 26,2 | 31 | 29,6 | 33,5 | 36,5 | 42,1 | 44,6 | 45,2 | 46,2 | 43,67 | 39,88 | 36,1 | 32,73 | 28,53 | 25,60 | 23,1 | 40,6 | 40,68 | 18,14 | 12,84 | 677 |
+| *After tax* kas keluar | **Juta US$** | 4,1 | 22,8 | 20,7 | 20,9 | 24,3 | 29,9 | 31 | 28,0 | 28,4 | 28,2 | 26,18 | 23,59 | 22,2 | 20 | 20,63 | 15,77 | 14,5 | 24,1 | 23,95 | 10,46 | 7,4 | 447 |
+| ***Cash flow* kontraktor** | **Juta US$** | (4,1) | 3,39 | 10,3 | 8,69 | 9,21 | 6,56 | 11 | 16,6 | 16,7 | 17,9 | 17,49 | 16,28 | 13,9 | 12,68 | 7,89 | 9,83 | 8,67 | 16,5 | 16,73 | 7,67 | 5,43 | 229 |
+| ***Discounted net cash flow* kontraktor** | **Juta US$** | (4,1) | 3,08 | 8,51 | 6,53 | 6,29 | 4,07 | 6,231 | 8,53 | 7,82 | 7,6 | 6,74 | 5,7 | 4,44 | 3,6 | 2 | 2,35 | 1,88 | 3,28 | 3 | 1,25 | 0,8 | 89 |
+| *Non discounted gross* perolehan kontraktor | **Juta US$** | - | 23,9 | 24,1 | 23,8 | 27,3 | 32,1 | 34,7 | 33,5 | 34 | 34,2 | 32,01 | 29,02 | 26,8 | 24,27 | 23,2 | 19,05 | 17,3 | 29,6 | 29,52 | 13,02 | 9,21 | 521 |
+| *Non discounted net* perolehan kontraktor | **Juta US$** | (4,1) | 3,39 | 10,3 | 8,6 | 9,2 | 6,5 | 11 | 16,6 | 16,7 | 17,9 | 17,4 | 16,2 | 13,9 | 12,6 | 7,8 | 9,8 | 8,6 | 16,5 | 16,7 | 7,6 | 5,4 | 229,6 |
+| *Non discounted* perolehan pemerintah | **Juta US$** | - | 9,88 | 15,88 | 14,3 | 15,8 | 14,9 | 19,5 | 24 | 24,3 | 25,3 | 24,3 | 22,4 | 19,7 | 17,9 | 13,5 | 13,9 | 12,5 | 22,8 | 22,9 | 10,3 | 7,3 | 352,4 |
+| *Discounted net after tax cash flow* pemerintah | **Juta US$** | - | 8,98 | 13,12 | 10,8 | 10,8 | 9,3 | 11 | 12,3 | 11,3 | 10,7 | 9,3 | 7,8 | 6,3 | 5,2 | 3,5 | 3,3 | 2,7 | 4,5 | 4,1 | 1,6 | 1 | 148,4 |
+| Tahun-n | | - | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | |
+| Total *cash flow* | **Juta US$** | (4,1) | 11 | 19,3 | 17,2 | 18,9 | 17,1 | 23,2 | 29,5 | 29,9 | 31,3 | 30,1 | 27,8 | 24,4 | 22,1 | 16,1 | 17,2 | 15,4 | 28,3 | 28,5 | 12,9 | 9,1 | 426,3 |
+| *Discounted cash flow* | **Juta US$** | (4,1) | 10 | 15,9 | 12,9 | 12,9 | 10,6 | 13,1 | 15,1 | 13,9 | 13,2 | 11,63 | 9,7 | 7,7 | 6,4 | 4,2 | 4,1 | 3,3 | 5,6 | 5,1 | 2,1 | 1,3 | 175,6 |
+| Kurs (rupiah) | **14.000** | | | | | | | | | | | | | | | | | | | | | | |
+| **Npv (ribu us$)** | **175.629,57** | | | | | | | | | | | | | | | | | | | | | | |
+| **Npv (juta rupiah)** | **2.458.814,02** | | | | | | | | | | | | | | | | | | | | | | |
+| **Nilai Wajar (juta rupiah) Pembulatan** | **2.458.814** | | | | | | | | | | | | | | | | | | | | | | |
+
+2. Skema pengembalian operasi (*cost recovery*):
+
+a. Asumsi teknis dan keekonomian:
+
+1) Waktu proyek = 20 tahun, dimulai dari tahun Penilaian (2020)
+
+2) Harga Minyak Bumi = 35 US$/barel
+
+3) *First Tranche Petroleum* (FTP) *shareable* = 20%
+
+4) *Base split* Minyak Bumi = 85% (pemerintah), 15% (kontraktor)
+
+5) *Cost recovery* = 100%
+
+6) Pajak = 40%
+
+7) DMO = 25%
+
+8) DMO *fee* = 15%
+
+9) Depresiasi menggunakan metode saldo menurun
+
+10) Biaya produksi = 8 US$/barel
+
+11) Kumulatif produksi = 24,96 MMBOE
+
+12) Biaya kapital *tangible* = 38.000 Ribu US$
+
+13) Biaya kapital *intangible* = 54.000 Ribu US$
+
+14) Tingkat diskonto = 10%
+
+b. Perhitungan:
+
+1) Pendapatan bruto = 24,96 MMBOE x 35 US$/barel = 873.935 Ribu US$
+
+2) FTP = 20% x 873.935 Ribu US$ = 174.787 Ribu US$
+
+3) Pendapatan bruto setelah FTP = 873.935 Ribu US$ - 174.787 Ribu US$ = 699.148 Ribu US$
+
+4) Depresiasi, metode yang digunakan adalah *decline balance*.
+
+5) Biaya produksi = 8 US$/bbl × 29,6 MMBOE = 199.756 Ribu US$
+
+6) *Cost recovery* = 38.000 Ribu US$ + 54.000 Ribu US$ + 199.756 Ribu US$ = 291.756 Ribu US$
+
+7) Penjumlahan total *recovery* (tahun ke 0- 20) = 287.656,62 Ribu US$
+
+8) Penjumlahan total *unrecovered cost* (UR) (tahun ke 0 - 20) = 4.100 Ribu US$
+
+9) Pembagian keuntungan (*equity to be split*) = 699.148 Ribu US$ - 287.656 Ribu US$ = 411.491 Ribu US$
+
+10) FTP kontraktor = (15%/(1 – 40%) × 174.787 Ribu US$ = 43.697 Ribu US$
+
+11) Bagian keuntungan kontraktor = (15%/(1 – 40%) × 411.491,54 Ribu US$ = 102.873 Ribu US$
+
+12) *Domestic market obligation* (DMO) dihitung dengan persamaan:
+
+a) DMO *volume*, Jika CS = 0 maka DMO *volume* = 0, jika CS > 0 maka DMO *volume* = (25% × (persentase *base split* kontraktor/(1 – persentase pajak)) × jumlah produksi), Total DMO *volume* = 1.560,60 MBO
+
+b) Total DMO *fee* = 35 US$/barel × 1.560,6 MBO = 54.621 Ribu US$
+
+c) Total DMO *net fee*, sampai tahun ke-5 = 0, sedangkan tahun ke-6 = 54.621 Ribu US$ – (15% x 54.621 Ribu US$ = 35.666 Ribu US$
+
+13) Total perolehan kotor kontraktor = 287.656 Ribu US$ + 43.697 Ribu US$ + 102.873 Ribu US$ – 35.666 Ribu US$ = 398.560 Ribu US$
+
+14) Pendapatan kena pajak = 43.697 Ribu US$ + 102.873 Ribu US$ – 35.666 Ribu US$ = 110.904 Ribu US$
+
+15) Pajak = 40% × 110.904 Ribu US$ = 44.361 Ribu US$
+
+16) Perolehan bersih kontraktor = 110.904 Ribu US$ - 44.361 Ribu US$ = 66.542 Ribu US$
+
+17) Total bagian keuntungan kontraktor = 66.542 Ribu US$ + 287.656 Ribu US$ = 354.199 Ribu US$
+
+18) Total arus kas bersih kontraktor = 354.199 Ribu US$ - 291.756 Ribu US$ = 62.442 Ribu US$
+
+Total arus kas bersih kontraktor terdiskonto (hingga tahun ke-20) = 18,284.96 Ribu US$
+
+19) FTP pemerintah = 174.787 Ribu US$ – 43.697 Ribu US$ = 131.090 Ribu US$
+
+20) Bagian keuntungan pemerintah = 411.491 Ribu US$ – 102.873 Ribu US$ + 35.666 Ribu US$ = 344.284 Ribu US$
+
+21) Perolehan pemerintah tanpa pajak = 131.090 Ribu US$ + 344.284 Ribu US$ = 475.374 Ribu US$
+
+22) Perolehan pemerintah dengan pajak = 475.374 Ribu US$ + 44.361 Ribu US$ = 519.736 Ribu US$
+
+23) Total arus kas bersih pemerintah = 519.736 Ribu US$
+
+Total arus kas bersih pemerintah terdiskonto (hingga tahun ke-20) = 213.329 Ribu US$
+
+24) Total arus kas bersih = 66.542 Ribu US$ + 475.374 Ribu US$ = 541.917 Ribu US$
+
+Total arus kas bersih terdiskonto (hingga tahun ke-20),
+
+*Net present value* (tingkat diskonto 10%) = 223.005 Ribu US$
+
+Nilai Wajar = 223.005 Ribu US$ x 14.000 = Rp3.122.075.206.916,93
