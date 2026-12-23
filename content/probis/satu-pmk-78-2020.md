@@ -9,13 +9,14 @@ catatan: "Diubah PMK 51/2024 (Pasal 1, 3, 4, 33). Lampiran PMK 78/2020 menyusul.
 sumber_pdf: "PMK Nomor 78 Tahun 2020 - Pelaksanaan Pembayaran Kontribusi Iuran Peserta Penerima Bantuan Iuran Jaminan Kesehatan, Iuran Peserta Pekerja Bukan Penerima Upah dan Peserta Bukan.pdf; PMK Nomor 51 Tahun 2024 - Perubahan atas PMK Nomor 78-PMK.02-2020.pdf"
 halaman: 55
 ---
+
 > **Naskah Satu Naskah (konsolidasi tidak resmi).** Teks ini menggabungkan Peraturan Menteri Keuangan Nomor 78/PMK.02/2020 dengan perubahannya supaya mudah dibaca. Yang berlaku tetap naskah resmi masing-masing.
 >
 > **Keterangan warna:**
 >
 > {{1|Perubahan 1}}: PMK 51 Tahun 2024
 >
-> Naskah induk dikonversi Python dengan koreksi Claude; PMK 51/2024 dikonversi agy. Keduanya belum dicocokkan manusia. Lampiran PMK 78/2020 masih menyusul. Pasal yang berubah diberi kotak dan kata yang berubah distabilo. Bunyi sebelum perubahan dapat dibuka lewat tombolnya. Pasal tanpa kotak tidak pernah diubah.
+> Naskah induk dikonversi Python dengan koreksi Claude; PMK 51/2024 dikonversi agy. Keduanya belum dicocokkan manusia. Lampiran PMK 78/2020 dikonversi agy. Pasal yang berubah diberi kotak dan kata yang berubah distabilo. Bunyi sebelum perubahan dapat dibuka lewat tombolnya. Pasal tanpa kotak tidak pernah diubah.
 >
 > Pasal II PMK 51/2024 tidak dimasukkan ke batang tubuh; bacalah di naskah PMK 51/2024.
 
@@ -227,7 +228,7 @@ a. untuk tahun 2020:
 
 2. sebesar Rp16.500,00 (enam belas ribu lima ratus rupiah) per orang per bulan dibayar oleh Pemerintah Pusat sebagai Bantuan Iuran; dan
 
-3. Iuran bagian Peserta PBPU dan Peserta BP atau pihak lain atas nama Peserta sebesar Rp25.50O,00 (dua puluh lima ribu lima ratus rupiah) per orang per bulan sebagaimana dimaksud pada angka 1, yang sebelumnya dibayarkan oleh Pemerintah Daerah sebagai bagian dari penduduk yang didaftarkan oleh Pemerintah Daerah, berdasarkan Peraturan Presiden mengenai {{1|jaminan}} kesehatan dibayarkan oleh Pemerintah Daerah;
+3. Iuran bagian Peserta PBPU dan Peserta BP atau pihak lain atas nama Peserta sebesar Rp25.500,00 (dua puluh lima ribu lima ratus rupiah) per orang per bulan sebagaimana dimaksud pada angka 1, yang sebelumnya dibayarkan oleh Pemerintah Daerah sebagai bagian dari penduduk yang didaftarkan oleh Pemerintah Daerah, berdasarkan Peraturan Presiden mengenai {{1|jaminan}} kesehatan dibayarkan oleh Pemerintah Daerah;
 
 b. {{1|untuk}} tahun 2021 {{1|dan tahun berikutnya:}}
 
@@ -245,7 +246,7 @@ b. {{1|untuk}} tahun 2021 {{1|dan tahun berikutnya:}}
 
 (2c) {{1|Dalam hal Peserta PBPU dan Peserta BP selain yang didaftarkan oleh Pemerintah Daerah melunasi tunggakan iuran, Pemerintah Pusat dan Pemerintah Daerah membayar Bantuan Iuran sebagaimana dimaksud pada ayat (1) huruf b angka 2 saat status peserta aktif kembali.}}
 
-(3) Bantuan Iuran untuk tahun 2020 sebesar {{1|Rp16.500,00}} (enam belas ribu lima ratus rupiah) per orang per bulan sebagaimana dimaksud pada ayat (1) huruf a angka 2 dibayar oleh Pemerintah Pusat untuk bulan Juli sampai dengan bulan Desember tahun 2020.
+(3) Bantuan Iuran untuk tahun 2020 sebesar Rp16.500,00 (enam belas ribu lima ratus rupiah) per orang per bulan sebagaimana dimaksud pada ayat (1) huruf a angka 2 dibayar oleh Pemerintah Pusat untuk bulan Juli sampai dengan bulan Desember tahun 2020.
 
 (4) Bantuan Iuran sebesar Rp7.000,00 (tujuh ribu rupiah) per orang per bulan sebagaimana dimaksud pada ayat (1) huruf b angka 2, mulai tahun 2021 dibayar oleh Pemerintah Pusat dan Pemerintah Daerah dengan ketentuan sebagai berikut:
 
@@ -263,7 +264,7 @@ a. untuk tahun 2020:
 
 2. sebesar Rp16.500,00 (enam belas ribu lima ratus rupiah) per orang per bulan dibayar oleh Pemerintah Pusat sebagai Bantuan Iuran; dan
 
-3. Iuran bagian Peserta PBPU dan Peserta BP atau pihak lain atas nama Peserta sebesar Rp25.50O,00 (dua puluh lima ribu lima ratus rupiah) per orang per bulan sebagaimana dimaksud pada angka 1, yang sebelumnya dibayarkan oleh Pemerintah Daerah sebagai bagian dari penduduk yang didaftarkan oleh Pemerintah Daerah, berdasarkan Peraturan Presiden mengenai Jamman kesehatan dibayarkan oleh Pemerintah Daerah;
+3. Iuran bagian Peserta PBPU dan Peserta BP atau pihak lain atas nama Peserta sebesar Rp25.500,00 (dua puluh lima ribu lima ratus rupiah) per orang per bulan sebagaimana dimaksud pada angka 1, yang sebelumnya dibayarkan oleh Pemerintah Daerah sebagai bagian dari penduduk yang didaftarkan oleh Pemerintah Daerah, berdasarkan Peraturan Presiden mengenai Jamman kesehatan dibayarkan oleh Pemerintah Daerah;
 
 b. mulai tahun 2021:
 
@@ -275,7 +276,7 @@ b. mulai tahun 2021:
 
 (2) Bantuan Iuran sebagaimana dimaksud pada ayat (1) huruf a angka 2 dan huruf b angka 2 diberikan kepada Peserta PBPU dan Peserta BP dengan status Peserta Aktif.
 
-(3) Bantuan Iuran untuk tahun 2020 sebesar Rpl6.500,00 (enam belas ribu lima ratus rupiah) per orang per bulan sebagaimana dimaksud pada ayat (1) huruf a angka 2 dibayar oleh Pemerintah Pusat untuk bulan Juli sampai dengan bulan Desember tahun 2020.
+(3) Bantuan Iuran untuk tahun 2020 sebesar Rp16.500,00 (enam belas ribu lima ratus rupiah) per orang per bulan sebagaimana dimaksud pada ayat (1) huruf a angka 2 dibayar oleh Pemerintah Pusat untuk bulan Juli sampai dengan bulan Desember tahun 2020.
 
 (4) Bantuan Iuran sebesar Rp7.000,00 (tujuh ribu rupiah) per orang per bulan sebagaimana dimaksud pada ayat (1) huruf b angka 2, mulai tahun 2021 dibayar oleh Pemerintah Pusat dan Pemerintah Daerah dengan ketentuan sebagai berikut:
 
@@ -287,7 +288,7 @@ b. sebesar Rp2.800,00 (dua ribu delapan ratus rupiah) per orang per bulan dibaya
 
 :::
 
-## BAB II — PELAKSANMN PEMBAYARAN BANTUAN IURAN OLEH PEMERINTAH PUSAT
+## BAB II — PELAKSANAAN PEMBAYARAN BANTUAN IURAN OLEH PEMERINTAH PUSAT
 
 **Bagian Kesatu — Umum**
 
@@ -705,5 +706,439 @@ BERITA NEGARA REPUBLIK INDONESIA TAHUN 2020 NOMOR 685
 
 ## LAMPIRAN
 
-*Lampiran (mulai halaman 28) berisi tabel dan format yang sedang dikonversi agy dari gambar halaman; akan dipasang menyusul. Sementara itu lihat PDF aslinya.*
+**PERATURAN MENTERI KEUANGAN REPUBLIK INDONESIA**
+
+**NOMOR 78/PMK.02/2020**
+
+**TENTANG**
+
+**PELAKSANAAN PEMBAYARAN KONTRIBUSI IURAN PESERTA PENERIMA BANTUAN IURAN JAMINAN KESEHATAN, IURAN PESERTA PEKERJA BUKAN PENERIMA UPAH DAN PESERTA BUKAN PEKERJA DENGAN MANFAAT PELAYANAN DI RUANG PERAWATAN KELAS III, DAN BANTUAN IURAN BAGI PESERTA PEKERJA BUKAN PENERIMA UPAH DAN PESERTA BUKAN PEKERJA DENGAN MANFAAT PELAYANAN DI RUANG PERAWATAN KELAS III OLEH PEMERINTAH PUSAT DAN/ATAU PEMERINTAH DAERAH**
+
+### A. FORMAT DAFTAR REKAPITULASI PERHITUNGAN BANTUAN IURAN
+
+**DAFTAR REKAPITULASI PERHITUNGAN BANTUAN IURAN JAMINAN KESEHATAN KEPADA BPJS KESEHATAN UNTUK PESERTA PBPU DAN PESERTA BP DENGAN MANFAAT PELAYANAN DI RUANG PERAWATAN KELAS III BULAN ......(1)..... TAHUN....(2)....**
+
+| No | Peserta | Jumlah Peserta (Orang) | Jumlah Iuran Yang Telah Lunas Dibayar (Rp)\* | Jumlah Bantuan Iuran Yang Dimintakan (Rp) |
+| --- | --- | --- | --- | --- |
+| 1 | Pekerja Bukan Penerima Upah Tahun 2020 | (3) | (4) | (5) |
+| 2 | Pekerja Bukan Penerima Upah Tahun 2021 dst | (6) | (7) | (8) |
+| | Sub Jumlah | (9) | (10) | (11) |
+| 3 | Bukan Pekerja 2020 | (12) | (13) | (14) |
+| 4 | Bukan Pekerja 2021 dst | (15) | (16) | (17) |
+| | Sub Jumlah | (18) | (19) | (20) |
+| | JUMLAH | (21) | (22) | (23) |
+
+\*) Termasuk pembayaran Tunggakan Iuran, Tagihan susulan Peserta dan bayi baru lahir
+
+Jakarta,.........................................................(24)
+
+....................................................................(25)
+
+....................................................................(26)
+
+....................................................................(27)
+
+**PETUNJUK PENGISIAN DAFTAR REKAPITULASI PERHITUNGAN BANTUAN IURAN JAMINAN KESEHATAN KEPADA BPJS KESEHATAN UNTUK PESERTA PBPU DAN PESERTA BP DENGAN MANFAAT PELAYANAN DI RUANG PERAWATAN KELAS III**
+
+| NOMOR | URAIAN ISIAN |
+| --- | --- |
+| (1) | Diisi nama Bulan yang ditagihkan |
+| (2) | Diisi Tahun yang ditagihkan |
+| (3) | Diisi jumlah orang peserta PBPU Tahun 2020 |
+| (4) | Diisi jumlah rupiah Iuran Yang Telah Dibayar oleh peserta PBPU Tahun 2020 |
+| (5) | Diisi jumlah rupiah Bantuan Iuran peserta PBPU Yang Dimintakan Tahun 2020 |
+| (6) | Diisi jumlah orang peserta PBPU Tahun 2021 dst |
+| (7) | Diisi jumlah rupiah Iuran Yang Telah Dibayar oleh peserta PBPU Tahun 2021 dst |
+| (8) | Diisi jumlah rupiah Bantuan Iuran peserta PBPU Yang Dimintakan Tahun 2021 dst |
+| (9) | Diisi sub jumlah orang peserta PBPU |
+| (10) | Diisi sub jumlah rupiah Iuran Yang Telah Dibayar oleh peserta PBPU |
+| (11) | Diisi sub jumlah rupiah Bantuan Iuran peserta PBPU Yang Dimintakan |
+| (12) | Diisi jumlah orang peserta BP Tahun 2020 |
+| (13) | Diisi jumlah rupiah Iuran Yang Telah Dibayar oleh peserta BP Tahun 2020 |
+| (14) | Diisi jumlah rupiah Bantuan Iuran peserta BP Yang Dimintakan Tahun 2020 |
+| (15) | Diisi jumlah orang peserta BP Tahun 2021 dst |
+| (16) | Diisi jumlah rupiah Iuran Yang Telah Dibayar oleh peserta BP Tahun 2021 dst |
+| (17) | Diisi jumlah rupiah Bantuan Iuran peserta BP Yang Dimintakan Tahun 2021 dst |
+| (18) | Diisi sub jumlah orang peserta BP |
+| (19) | Diisi sub jumlah rupiah Iuran Yang Telah Dibayar oleh peserta BP |
+| (20) | Diisi sub jumlah rupiah Bantuan Iuran peserta BP Yang Dimintakan |
+| (21) | Diisi jumlah orang peserta PBPU dan Peserta BP |
+| (22) | Diisi jumlah rupiah Iuran Yang Telah Dibayar oleh peserta PBPU dan Peserta BP |
+| (23) | Diisi jumlah rupiah Bantuan Iuran peserta PBPU dan Peserta BP Yang Dimintakan |
+| (24) | Diisi tanggal penerbitan rekapitulasi perhitungan |
+| (25) | Diisi tanda tangan disertai dengan cap dinas |
+| (26) | Diisi nama lengkap penandatangan rekapitulasi perhitungan |
+| (27) | Diisi jabatan penandatangan rekapitulasi perhitungan |
+
+### B. FORMAT KUITANSI/TANDA TERIMA
+
+**(KOP SURAT BADAN PENYELENGGARA)**
+
+Tahun Anggaran : .................... (1)
+
+Nomor Bukti : .................... (2)
+
+Kode Akun : .................... (3)
+
+**KUITANSI**
+
+Sudah Terima Dari : Kuasa Pengguna Anggaran / Pejabat Pembuat Komitmen
+
+Satuan Kerja: ................ (4)
+
+Jumlah Uang : Rp................................(5)
+
+(................................) (6)
+
+Untuk Pembayaran : Pembayaran Bantuan Iuran bulan .........Tahun .............(7)
+
+Jakarta, .......................(8)
+
+................................... (9)
+
+................................... (10)
+
+................................... (11)
+
+Setuju dibayar :
+
+a.n. Kuasa Pengguna Anggaran
+
+Pejabat Pembuat Komitmen
+
+...........................(12)
+
+...........................(13)
+
+...........................(14)
+
+**PETUNJUK PENGISIAN KUITANSI/TANDA TERIMA**
+
+| NOMOR | URAIAN ISIAN |
+| --- | --- |
+| (1) | Diisi dengan tahun anggaran berkenaan |
+| (2) | Diisi dengan nomor urut kuitansi |
+| (3) | Diisi kode akun tagihan lengkap dengan kode kegiatan, kode output, dan kode mata anggaran (xxx.xxx.xxxxxx) dapat lebih dari satu mata anggaran |
+| (4) | Diisi nama satuan kerja yang bersangkutan |
+| (5) | Diisi jumlah uang dengan angka |
+| (6) | Diisi jumlah uang dengan huruf |
+| (7) | Diisi dengan periode bulan dan tahun tagihan |
+| (8) | Diisi tanggal penerbitan kuitansi |
+| (9) | Diisi tanda tangan disertai dengan cap dinas di atas materai sesuai ketentuan |
+| (10) | Diisi nama lengkap penandatangan kuitansi |
+| (11) | Diisi jabatan penandatangan kuitansi |
+| (12) | Diisi tanda tangan Kuasa Pengguna Anggaran/Pejabat Pembuat Komitmen |
+| (13) | Diisi nama lengkap penandatangan setuju bayar |
+| (14) | Diisi Nomor Induk Pegawai penandatangan setuju bayar |
+
+### C. FORMAT SURAT PERNYATAAN TANGGUNG JAWAB MUTLAK
+
+**(KOP SURAT BPJS KESEHATAN)**
+
+**SURAT PERNYATAAN TANGGUNG JAWAB MUTLAK**
+
+Nomor ................................................. (1)
+
+Yang bertanda tangan di bawah ini:
+
+Nama : ................................................. (2)
+
+Jabatan : ................................................. (3)
+
+menyatakan dengan sesungguhnya, bahwa:
+
+1. Atas pencairan dana APBN sebagaimana tertuang dalam Kuitansi Nomor: ..................... (4), tanggal ...................... (5), sejumlah Rp. .....................(6) akan dibayarkan sesuai dengan peruntukannya;
+
+2. Kami bertanggung jawab mutlak baik secara formal maupun secara material atas kebenaran perhitungan jumlah Bantuan Iuran untuk pembayaran bulan .... tahun 20..;
+
+3. Apabila dikemudian hari terdapat kelebihan pencairan Bantuan Iuran, kami bersedia untuk segera menyetor kelebihan dimaksud ke Rekening Kas Negara; dan
+
+4. Bukti-bukti pembayaran sebagaimana tersebut pada angka 2 di atas, akan kami simpan dengan sebaik-baiknya guna kelengkapan administrasi perusahaan dan keperluan pemeriksaan oleh aparat pemeriksa.
+
+Demikian pernyataan ini kami buat dengan sesungguhnya.
+
+Jakarta,
+
+...............................................................(7)
+
+Meterai 6000
+
+........................................................................(8)
+
+........................................................................(9)
+
+........................................................................(10)
+
+**PETUNJUK PENGISIAN SURAT PERNYATAAN TANGGUNG JAWAB MUTLAK**
+
+| NOMOR | URAIAN ISIAN |
+| --- | --- |
+| (1) | Diisi dengan nomor urut Surat Pernyataan Tanggungjawab Mutlak |
+| (2) | Diisi nama lengkap penandatangan Surat Pernyataan Tanggungjawab Mutlak |
+| (3) | Diisi jabatan penandatangan Surat Pernyataan Tanggungjawab Mutlak |
+| (4) | Diisi nomor kuitansi berkenaan |
+| (5) | Diisi tanggal kuitansi berkenaan |
+| (6) | Diisi jumlah uang dalam kuitansi berkenaan |
+| (7) | Diisi tanggal penerbitan Surat Pernyataan Tanggungjawab Mutlak |
+| (8) | Diisi tanda tangan disertai dengan cap dinas |
+| (9) | Diisi nama lengkap penandatangan Surat Pernyataan Tanggungjawab Mutlak |
+| (10) | Diisi jabatan penandatangan Surat Pernyataan Tanggung Jawab Mutlak |
+
+### D. FORMAT BERITA ACARA
+
+**BERITA ACARA**
+
+**PERHITUNGAN SELISIH LEBIH ATAU SELISIH KURANG**
+
+**PEMBAYARAN BANTUAN IURAN**
+
+**TRIWULAN ................TAHUN...........**
+
+**NOMOR ................**
+
+Pada hari ini ........ telah dilaksanakan perhitungan selisih lebih atau selisih kurang atas pembayaran Bantuan Iuran untuk Triwulan .........Tahun ............. antara Kuasa Pengguna Anggaran dan BPJS Kesehatan.
+
+Materi perhitungan selisih lebih atau selisih kurang pembayaran Bantuan Iuran adalah perbandingan antara Bantuan Iuran yang telah dibayarkan kepada BPJS Kesehatan dengan data realisasi Bantuan Iuran yang seharusnya dibayarkan berdasarkan hasil reviu Inspektorat Jenderal Kementerian ....., sebagai berikut:
+
+1. Pencairan bantuan Iuran Jaminan Kesehatan
+
+a. SPM/SP2D bulan ...... Rp ......................
+
+b. SPM/SP2D bulan ...... Rp ......................
+
+Dst
+
+Jumlah Pencairan Rp ......................
+
+2. Realisasi Bantuan Iuran Jaminan Kesehatan yang seharusnya dibayarkan
+
+a. Bulan ....... Rp ......................
+
+b. Bulan ....... Rp ......................
+
+Dst
+
+Jumlah Realisasi yang seharusnya Rp ......................
+
+3. Kekurangan/kelebihan pencairan dana Rp ......................
+
+4. Rincian berita acara rekonsiliasi tersaji dalam lampiran yang merupakan bagian tidak terpisahkan dari berita acara ini.
+
+Tindak lanjut atas hasil berita acara ini \*):
+
+a. Kelebihan pencairan dana akan diperhitungkan oleh KPA pada tagihan BPJS Kesehatan pada bulan berikutnya.
+
+b. Kekurangan pencairan dana akan ditagihkan oleh BPJS Kesehatan kepda KPA pada bulan berikutnya.
+
+Kuasa Pengguna Anggaran
+
+.................................
+
+Direksi BPJS Kesehatan
+
+.................................
+
+\*)dipilih sesuai hasil berita acara
+
+### E. FORMAT BERITA ACARA REKONSILIASI
+
+**BERITA ACARA REKONSILIASI**
+
+**PENYELESAIAN KEWAJIBAN KONTRIBUSI IURAN PESERTA PBI, IURAN PESERTA PEKERJA BUKAN PENERIMA UPAH DAN PESERTA BUKAN PEKERJA DENGAN MANFAAT PELAYANAN DI RUANG PERAWATAN KELAS III, DAN BANTUAN IURAN OLEH PEMERINTAH DAERAH**
+
+**ANTARA**
+
+**BPJS KESEHATAN KEDEPUTIAN WILAYAH /KANTOR CABANG...................(1)**
+
+**DENGAN PEMERINTAH PROVINSI/KABUPATEN/KOTA..............(2)**
+
+**NOMOR.................................(3)**
+
+**NOMOR.........................(4)**
+
+Pada hari ini, .......(5) tanggal .........(6) bulan .......(7) tahun ......(8) di ......(9) telah dilaksanakan rekonsiliasi/perhitungan kembali antara BPJS Kesehatan Kedeputian Wilayah/Kantor Cabang .........(10) dengan Pemerintah Daerah Provinsi/ Kabupaten/Kota ......(11) atas kewajiban pembayaran Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat pelayanan di ruang perawatan Kelas III, dan Bantuan Iuran dengan realisasi yang telah dibayarkan oleh Pemerintah Daerah sesuai dengan ketentuan peraturan perundang-undangan.
+
+Berdasarkan data/bukti yang disampaikan oleh masing-masing pihak, rekonsiliasi menyepakati hal-hal sebagai berikut:
+
+| No. | Bulan/Tahun | Kewajiban | Realisasi dari pembayaran Pemda | Realisasi dari Kontribusi Pajak Rokok\* | Tunggakan yang Disepakati |
+| --- | --- | --- | --- | --- | --- |
+| (1) | (2) | (3) | (4) | (5) | (6) = (3) - (4) - (5) |
+| | **Kontribusi Iuran Peserta PBI** | | | | |
+| 1. | ......(12) | Rp......(13) | Rp.........(14) | Rp.........(15) | Rp..........(16) |
+| 2. | ......... | Rp......... | Rp......... | Rp......... | Rp......... |
+| 3. | ......dst | Rp......... | Rp......... | Rp......... | Rp......... |
+| | Jumlah | Rp......... | Rp......... | Rp......... | Rp......... |
+| | **Iuran Peserta PBPU dan Peserta BP dengan Manfaat Pelayanan Di Ruang Perawatan Kelas III** | | | | |
+| 1. | ......... | Rp......... | Rp......... | Rp......... | Rp......... |
+| 2. | ......... | Rp......... | Rp......... | Rp......... | Rp......... |
+| 3. | ......dst | Rp......... | Rp......... | Rp......... | Rp......... |
+| | Jumlah | Rp......... | Rp......... | Rp......... | Rp......... |
+| | **Bantuan Iuran** | | | | |
+| 1. | ......... | ......... | Rp......... | Rp......... | Rp......... |
+| 2. | ......... | ......... | Rp......... | Rp......... | Rp......... |
+| 3. | ......dst | .........dst | Rp......... | Rp......... | Rp......... |
+| | Jumlah | Rp......... | Rp......... | Rp......... | Rp......... |
+
+*Keterangan:*
+
+*\* Realisasi dari Kontribusi Pajak Rokok meliputi kontribusi dari selisih lebih jumlah realisasi kontribusi penerimaan Pajak Rokok dibandingkan realisasi jaminan kesehatan daerah pada tahun anggaran sebelumnya, dan pemotongan penerimaan Pajak Rokok yang telah disetorkan ke rekening BPJS Kesehatan pada tahun anggaran berkenaan.*
+
+Rincian selisih lebih/kurang pencairan Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat pelayanan di ruang perawatan Kelas III, dan Bantuan Iuran tersaji dalam Lampiran yang merupakan bagian tidak terpisahkan dari berita acara ini.
+
+Terhadap tunggakan pembayaran Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat pelayanan di ruang perawatan Kelas III, dan Bantuan Iuran, akan diperhitungkan dengan penyaluran DAU dan/atau DBH yang menjadi hak Pemerintah Daerah Provinsi/Kabupaten/Kota ........(17) oleh Kementerian Keuangan c.q. Direktorat Jenderal Perimbangan Keuangan.
+
+Demikian berita acara ini dibuat untuk dipergunakan sebagaimana mestinya.
+
+...................., ......................(18)
+
+Gubernur/Bupati/ Wali kota........(19)
+
+...........................(21)
+
+Meterai 6000
+
+Kepala BPJS Kesehatan Kedeputian Wilayah/ Kantor Cabang ........(20)
+
+.................................(22)
+
+### PETUNJUK PENGISIAN BERITA ACARA REKONSILIASI
+
+| NOMOR | KETERANGAN |
+|---|---|
+| (1) | Diisi nama Kedeputian Wilayah/Kantor Cabang BPJS Kesehatan |
+| (2) | Diisi nama provinsi/kabupaten/kota |
+| (3) | Diisi nomor persuratan Kedeputian Wilayah/Kantor Cabang BPJS Kesehatan |
+| (4) | Diisi nomor persuratan provinsi/kabupaten/kota |
+| (5) | Diisi nama hari pada saat dilaksanakannya rekonsiliasi |
+| (6) | Diisi tanggal pada saat dilaksanakannya rekonsiliasi dan ditulis dalam huruf |
+| (7) | Diisi bulan pada saat dilaksanakannya rekonsiliasi dan ditulis dalam huruf |
+| (8) | Diisi tahun pada saat dilaksanakannya rekonsiliasi dan ditulis dalam huruf |
+| (9) | Diisi nama daerah tempat dilaksanakannya rekonsiliasi |
+| (10) | Diisi nama Kedeputian Wilayah/Kantor Cabang BPJS Kesehatan |
+| (11) | Diisi nama provinsi/kabupaten/kota |
+| (12) | Diisi bulan/tahun periode Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat Pelayanan di Ruang Perawatan Kelas III, dan Bantuan Iuran yang direkonsiliasi |
+| (13) | Diisi jumlah kewajiban pembayaran Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat Pelayanan di Ruang Perawatan Kelas III, dan Bantuan Iuran pada bulan/tahun bersangkutan |
+| (14) | Diisi jumlah realisasi pembayaran Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat Pelayanan di Ruang Perawatan Kelas III, dan Bantuan Iuran pada bulan/tahun bersangkutan |
+| (15) | Diisi jumlah Kontribusi Pajak Rokok yang diperhitungkan sebagai pembayaran atas Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat Pelayanan di Ruang Perawatan Kelas III, dan Bantuan Iuran pada bulan/tahun bersangkutan |
+| (16) | Diisi selisih antara kewajiban dan realisasi pembayaran Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat Pelayanan di Ruang Perawatan Kelas III, dan Bantuan Iuran (tunggakan) pada bulan/tahun bersangkutan |
+| (17) | Diisi nama provinsi/kabupaten/kota |
+| (18) | Diisi nama tempat, tanggal, bulan, dan tahun pelaksanaan rekonsiliasi |
+| (19) | Diisi nama daerah gubernur/bupati/wali kota atau nama jabatan yang ditunjuk oleh gubernur/bupati/wali kota |
+| (20) | Diisi nama Kedeputian Wilayah/Kantor Cabang BPJS Kesehatan |
+| (21) | Diisi nama gubernur/bupati/wali kota atau pejabat yang ditunjuk |
+| (22) | Diisi nama Deputi Direksi Wilayah/Kepala Cabang BPJS Kesehatan |
+
+## F. FORMAT SURAT PERNYATAAN TANGGUNG JAWAB MUTLAK
+
+> (KOP SURAT BPJS KESEHATAN)
+>
+> SURAT PERNYATAAN TANGGUNG JAWAB MUTLAK
+>
+> Nomor: .................................... (1)
+>
+> Yang bertanda tangan di bawah ini:
+>
+> Nama : ................................................... (2)
+>
+> Jabatan : ................................................... (3)
+>
+> Menyatakan dengan sesungguhnya, bahwa:
+>
+> 1. Atas Penyetoran Dana hasil pemotongan DAU dan/atau DBH dalam rangka penyelesaian tunggakan Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat pelayanan di ruang perawatan Kelas III, dan/atau Bantuan Iuran, sebagaimana tertuang dalam Kuitansi Nomor: ........................ (4), tanggal..................... (5), sejumlah Rp. ................ (6) akan dibayarkan sesuai dengan peruntukannya;
+>
+> 2. Apabila dikemudian hari terdapat kelebihan atas Penyetoran Dana hasil pemotongan DAU dan/atau DBH dalam rangka penyelesaian tunggakan Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat pelayanan di ruang perawatan Kelas III, dan/atau Bantuan Iuran, kami bersedia untuk menyetor selisih lebih dimaksud ke Kas Negara; dan
+>
+> 3. Bukti-bukti penyetoran sebagaimana tersebut pada angka 1 di atas, akan kami simpan dengan sebaik-baiknya guna kelengkapan administrasi perusahaan dan keperluan pemeriksaan oleh aparat pemeriksa.
+>
+> Demikian pernyataan ini kami buat dengan sesungguhnya.
+>
+> Jakarta,.............................. (7)
+>
+> BPJS Kesehatan
+>
+> .......................................... (8)
+>
+> ......................................... (9)
+>
+> ......................................... (10)
+>
+> ........................................ (11)
+
+### PETUNJUK PENGISIAN SURAT PERNYATAAN TANGGUNG JAWAB MUTLAK
+
+| NOMOR | URAIAN ISIAN |
+|---|---|
+| (1) | Diisi nomor urut SPTJM |
+| (2) | Diisi nama lengkap pembuat SPTJM |
+| (3) | Diisi jabatan pembuat SPTJM |
+| (4) | Diisi nomor kuitansi berkenaan |
+| (5) | Diisi tanggal kuitansi berkenaan |
+| (6) | Diisi jumlah uang dalam kuitansi berkenaan |
+| (7) | Diisi tanggal penerbitan SPTJM |
+| (8) | Diisi jabatan penandatangan SPTJM |
+| (9) | Diisi tanda tangan disertai dengan stempel dinas di atas materai sesuai ketentuan |
+| (10) | Diisi nama lengkap penandatangan SPTJM |
+| (11) | Diisi nomor pegawai penandatangan SPTJM |
+
+## G. FORMAT KUITANSI PENYETORAN
+
+> Tahun Anggaran : ............ (1)
+>
+> Nomor Bukti : ............ (2)
+>
+> KUITANSI/BUKTI PENYETORAN
+>
+> Sudah Terima dari : Pejabat Pembuat Komitmen Satker ......... (3)
+>
+> Jumlah Uang : Rp ............. (4)
+>
+> Terbilang : .................. (5)
+>
+> Untuk Pembayaran : Penyetoran Dana hasil pemotongan DAU dan/atau DBH dalam rangka penyelesaian tunggakan Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat pelayanan di ruang perawatan Kelas III, dan/atau Bantuan Iuran, bulan .................. Tahun .................. (6) sebagaimana ditetapkan dalam Keputusan Menteri Keuangan Nomor ..................... (7) tanggal ................... (8)
+>
+> ............... (9), .................. (10)
+>
+> Jabatan Penerima Uang
+>
+> ..................................... (11)
+>
+> ..................................... (12)
+>
+> Menyetujui
+>
+> a.n. Kuasa Pengguna Anggaran Penyaluran Transfer Ke Daerah dan Dana Desa
+>
+> Pejabat Pembuat Komitmen
+>
+> ........................................ (13)
+>
+> ........................................ (14)
+>
+> NIP ................................. (15)
+
+### PETUNJUK PENGISIAN KUITANSI/BUKTI PEMBAYARAN
+
+| NOMOR | URAIAN ISIAN |
+|---|---|
+| (1) | Diisi dengan Tahun Anggaran berkenaan |
+| (2) | Diisi dengan nomor kuitansi/bukti pembukuan |
+| (3) | Diisi dengan nama satker |
+| (4) | Diisi dengan jumlah tagihan dengan angka |
+| (5) | Diisi dengan jumlah tagihan dengan huruf |
+| (6) | Diisi bulan dan tahun tunggakan Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat pelayanan di ruang perawatan Kelas III, dan/atau Bantuan Iuran yang diselesaikan dengan pemotongan DAU dan/atau DBH. |
+| (7) | Diisi dengan Nomor Keputusan Menteri Keuangan mengenai Pemotongan DAU dan/atau DBH dalam rangka penyelesaian tunggakan Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat pelayanan di ruang perawatan Kelas III, dan/atau Bantuan Iuran |
+| (8) | Diisi dengan tanggal Keputusan Menteri Keuangan mengenai Pemotongan DAU dan/atau DBH dalam rangka penyelesaian tunggakan Kontribusi Iuran Peserta PBI, Iuran Peserta PBPU dan Peserta BP dengan Manfaat pelayanan di ruang perawatan Kelas III, dan/atau Bantuan Iuran |
+| (9) | Diisi dengan tempat kuitansi dibuat dan ditandatangani |
+| (10) | Diisi dengan tanggal, bulan dan tahun pada saat kuitansi dibuat dan di tandatangani |
+| (11) | Diisi dengan tanda tangan pejabat yang menerima uang di atas meterai se besar Rp6.000,- (enam ribu rupiah) dan dibubuhi cap dinas |
+| (12) | Diisi dengan nama pejabat penerima uang |
+| (13) | Diisi dengan tanda tangan Pejabat Pembuat Komitmen dan dibubuhi cap dinas |
+| (14) | Diisi dengan nama Pejabat Pembuat Komitmen |
+| (15) | Diisi dengan NIP Pejabat Pembuat Komitmen |
+
+MENTERI KEUANGAN REPUBLIK INDONESIA,
+
+ttd.
+
+SRI MULYANI INDRAWATI
 
