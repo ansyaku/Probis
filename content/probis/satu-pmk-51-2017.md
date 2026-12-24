@@ -912,6 +912,8 @@ b. Nomor 86/PMK.04/2016 (Berita Negara Republik Indonesia Tahun 2016 Nomor 790);
 
 ### Pasal 29
 
+Peraturan Menteri ini mulai berlaku setelah 60 (enam puluh) hari terhitung sejak tanggal diundangkan.
+
 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
 Ditetapkan di Jakarta
