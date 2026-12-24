@@ -64,12 +64,12 @@ window.TOPIK = [
     ] },
   { key: 'perpajakan', nama: 'Perpajakan', ikon: '🧾', warna: '#6b3d8a', ket: 'Ketentuan umum perpajakan, PPh, PPN dan PPnBM, fasilitas, dan pajak minimum global',
     sub: [
-      { nama: 'Ketentuan umum dan tata cara perpajakan', items: ['satu-uu-6-1983', 'uu-7-2021', 'satu-pmk-81-2024', 'pmk-81-2024', 'pmk-54-2025', 'pmk-1-2026'] },
+      { nama: 'Ketentuan umum dan tata cara perpajakan', items: ['satu-uu-6-1983', 'uu-7-2021', 'satu-pmk-81-2024', 'pmk-81-2024', 'pmk-54-2025', 'pmk-1-2026', 'pmk-15-2025', 'pmk-111-2025'] },
       { nama: 'Penagihan pajak', items: ['satu-uu-19-1997', 'uu-19-1997', 'uu-19-2000'] },
-      { nama: 'Pajak penghasilan', items: ['satu-uu-7-1983', 'satu-pp-55-2022', 'pp-55-2022', 'pp-20-2026', 'pp-58-2023', 'pmk-96-2009', 'pmk-168-2023', 'pmk-66-2023', 'pmk-72-2023', 'pmk-51-2025', 'pp-34-2016', 'pp-34-2017', 'pp-49-2021'] },
+      { nama: 'Pajak penghasilan', items: ['satu-uu-7-1983', 'satu-pp-55-2022', 'pp-55-2022', 'pp-20-2026', 'pp-58-2023', 'pmk-96-2009', 'pmk-168-2023', 'pmk-66-2023', 'pmk-72-2023', 'pmk-51-2025', 'pp-34-2016', 'pp-34-2017', 'pp-49-2021', 'pmk-37-2025'] },
       { nama: 'Pajak minimum global', items: ['pmk-136-2024'] },
-      { nama: 'Bea meterai', items: ['uu-10-2020'] },
-      { nama: 'Pajak pertambahan nilai dan PPnBM', items: ['satu-pmk-48-2023', 'pmk-48-2023', 'pmk-52-2025', 'satu-uu-8-1983', 'satu-pmk-11-2025', 'pmk-11-2025', 'pmk-53-2025', 'pp-49-2022', 'satu-pp-73-2019', 'pp-73-2019', 'pp-74-2021', 'pp-61-2020', 'pmk-59-2024', 'pp-47-2020', 'pmk-60-2022'] },
+      { nama: 'Bea meterai', items: ['uu-10-2020', 'pmk-78-2024'] },
+      { nama: 'Pajak pertambahan nilai dan PPnBM', items: ['satu-pmk-48-2023', 'pmk-48-2023', 'pmk-52-2025', 'satu-uu-8-1983', 'satu-pmk-11-2025', 'pmk-11-2025', 'pmk-53-2025', 'pp-49-2022', 'satu-pp-73-2019', 'pp-73-2019', 'pp-74-2021', 'pp-61-2020', 'pmk-59-2024', 'pp-47-2020', 'pmk-60-2022', 'pmk-131-2024'] },
       { nama: 'Fasilitas perpajakan di kawasan', items: ['pp-41-2021'] },
       { nama: 'Perpajakan sektor migas dan minerba', items: ['pmk-67-2020', 'satu-pp-79-2010', 'pp-37-2018', 'pp-15-2022', 'pp-41-1982'] }
     ] },
