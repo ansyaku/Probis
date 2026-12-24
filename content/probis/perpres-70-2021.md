@@ -56,13 +56,13 @@ b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu mene
 
 PERATURAN PRESIDEN TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 104 TAHUN 2007 TENTANG PENYEDIAAN, PENDISTRIBUSIAN, DAN PENETAPAN HARGA LIOUEFIED PETROLEUM GAS TABUNG 3 KILOGRAM.
 
-### Pasal 1
+### Pasal I
 
 Beberapa ketentuan dalam Peraturan Presiden Nomor 104 Tahun 2007 tentang Penyediaan, Pendistribusian, dan Penetapan Harga Liquefied Petroleum Gas Tabung 3 Kilogram diubah sebagai berikut:
 
 1. Ketentuan Pasal 8 ayat (2) dan ayat (3) dihapus, sehingga Pasal 8 berbunyi sebagai berikut:
 
-### Pasal 8
+**Pasal 8**
 
 (1) Penyediaan dan pendistribusian atas volume kebutuhan tahunan LPG Tabung 3 Kg dilaksanakan oleh Badan Usaha melalui penugasan oleh Menteri.
 
@@ -72,7 +72,7 @@ Beberapa ketentuan dalam Peraturan Presiden Nomor 104 Tahun 2007 tentang Penyedi
 
 2. Ketentuan Pasal 9 diubah sehingga berbunyi sebagai berikut:
 
-### Pasal 9
+**Pasal 9**
 
 (1) Penugasan kepada Badan Usaha sebagaimana dimaksud dalam Pasal 8 dapat dilakukan melalui penunjukan langsung dan/atau melalui seleksi.
 
@@ -86,11 +86,11 @@ c. apabila hanya terdapat 1 (satu) Badan Usaha pemegang Izin Usaha Niaga Minyak 
 
 3. Di antara Pasal 9 dan Pasal 10 disisipkan 2 (dua) pasal, yakni Pasal 9A dan Pasal 9B sehingga berbunyi sebagai berikut:
 
-### Pasal 9A
+**Pasal 9A**
 
 (1) Penugasan melalui penunjukan langsung sebagaimana dimaksud dalam Pasal 8 dan Pasal 9 dapat dilaksanakan oleh anak perusahaan Badan Usaha dengan ketentuan:
 
-a. kepemilikan saham langsung oleh Badan Usaha lebit: dari 50% (lima puluh persen); dan
+a. kepemilikan saham langsung oleh Badan Usaha lebih dari 50% (lima puluh persen); dan
 
 b. memiliki Izin Usaha Niaga Minyak dan Gas Bumi.
 
@@ -102,7 +102,7 @@ b. memiliki Izin Usaha Niaga Minyak dan Gas Bumi.
 
 (5) Badan Usaha sebagaimana dimaksud pada ayat (2) bertanggung jawab atas kelancaran pelaksanaan penyediaan dan pendistribusian LPG Tabung 3 Kg yang dilaksanakan oleh anak perusahaan.
 
-### Pasal 98
+**Pasal 9B**
 
 (1) Penugasan penyediaan dan pendistribusian LPG Tabung 3 Kg sebagaimana dimaksud dalam Pasal 8 diberikan kepada Badan Usaha yang memiliki Izin Usaha Niaga Minyak dan Gas Bumi dan memiliki dan/atau menguasai fasilitas penyimpanan dan fasilitas distribusi.
 
@@ -114,11 +114,11 @@ b. memiliki Izin Usaha Niaga Minyak dan Gas Bumi.
 
 4. Di antara Pasal 16 dan Pasal 17 disisipkan 1 (satu) pasal, yakni Pasal 16A sehingga berbunyi sebagai berikut:
 
-### Pasal 16A
+**Pasal 16A**
 
 Pada saat Peraturan Presiden ini mulai berlaku, penugasan penyediaan dan pendistribusian LPG Tabung 3 Kg yang telah diberikan sebelum berlakunya Peraturan Presiden ini tetap berlaku.
 
-### Pasal 11
+### Pasal II
 
 Peraturan Presiden ini mulai berlaku pada tanggal diundangkan.
 

@@ -64,11 +64,11 @@ c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b
 
 PERATURAN MENTERI PERHUBUNGAN TENTANG PERUBAHAN ATAS PERATURAN MENTERI PERHUBUNGAN NOMOR PM 118 TAHUN 2018 TENTANG PENYELENGGARAAN ANGKUTAN SEWA KHUSUS.
 
-### Pasal 1
+### Pasal I
 
 Ketentuan Pasal 19 dalam Peraturan Menteri Perhubungan Nomor PM 118 Tahun 2018 tentang Penyelenggaraan Angkutan Sewa Khusus (Berita Negara Republik Indonesia Tahun 2018 Nomor 1675) diubah sehingga berbunyi sebagai berikut:
 
-### Pasal 19
+**Pasal 19**
 
 Izin penyelenggaraan Angkutan Sewa Khusus yang diberikan oleh Menteri sebagaimana dimaksud dalam Pasal 18 huruf a ditandatangani oleh:
 
@@ -78,7 +78,7 @@ b. Kepala Badan Pengelola Transportasi Jakarta, Bogor, Depok, Tangerang, dan Bek
 
 Jakarta, Bogor, Depok, Tangerang, dan Bekasi.
 
-### Pasal 11
+### Pasal II
 
 Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.
 

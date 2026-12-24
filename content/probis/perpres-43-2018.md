@@ -46,13 +46,13 @@ b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu mene
 
 PERATURAN PRESIDEN TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 191 TAHUN 2014 TENTANG PENYEDIAAN, PENDISTRIBUSIAN DAN HARGA JUAL ECERAN BAHAN BAKAR MINYAK.
 
-### Pasal 1
+### Pasal I
 
 Beberapa ketentuan dalam Peraturan Presiden Nomor 191 Tahun 2014 tentang Penyediaan, Pendistribusian dan Harga Jual Eceran Bahan Bakar Minyak (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 399) diubah sehingga berbunyi sebagai berikut:
 
 1. Ketentuan Pasal 3 diubah sehingga berbunyi sebagai berikut:
 
-### Pasal 3
+**Pasal 3**
 
 (1) Jenis BBM Tertentu sebagaimana dimaksud dalam Pasal 2 huruf a terdiri atas Minyak Tanah (Kerosene) dan Minyak Solar (Gas Oil).
 
@@ -66,7 +66,7 @@ Beberapa ketentuan dalam Peraturan Presiden Nomor 191 Tahun 2014 tentang Penyedi
 
 . Ketentuan Pasal 14 diubah sehingga berbunyi sebagai berikut:
 
-### Pasal 14
+**Pasal 14**
 
 (1) Harga Indeks Pasar, harga dasar dan harga jual eceran BBM untuk Jenis BBM Tertentu dan Jenis BBM Khusus Penugasan ditetapkan oleh Menteri.
 
@@ -94,7 +94,7 @@ c. ekonomi riil dan sosial masyarakat.
 
 (10) Dalam hal berdasarkan hasil pemeriksaan oleh auditor yang berwenang dalam 1 (satu) tahun anggaran terdapat kelebihan dan/atau kekurangan penerimaan Badan Usaha penerima penugasan sebagai akibat dari penetapan harga jual eceran BBM sebagaimana dimaksud pada ayat (1) dan ayat (8), menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara menetapkan kebijakan pengaturan kelebihan dan/atau kekurangan penerimaannya setelah berkoordinasi dengan Menteri dan menteri yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara.
 
-### Pasal 11
+### Pasal II
 
 Peraturan Presiden ini mulai berlaku pada tanggal diundangkan.
 

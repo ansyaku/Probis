@@ -56,13 +56,13 @@ b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu mene
 
 PERATURAN PRESIDEN TENTANG PERUBAHAN KEDUA ATAS PERATURAN PRESIDEN NOMOR 191 TAHUN 2014 TENTANG PENYEDIAAN, PENDISTRIBUSIAN DAN HARGA JUAL ECERAN BAHAN BAKAR MINYAK.
 
-### Pasal 1
+### Pasal I
 
 Beberapa ketentuan dalam Peraturan Presiden Nomor 191 Tahun 2014 tentang Penyediaan, Pendistribusian dan Harga Jual Eceran Bahan Bakar Minyak (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 399) sebagaimana telah diubah dengan Peraturan Presiden Nomor 43 Tahun 2018 tentang Perubahan Atas Peraturan Presiden Nomor 191 Tahun 2014 tentang Penyediaan, Pendistribusian dan Harga Jual Eceran Bahan Bakar Minyak (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 83) diubah sebagai berikut:
 
 1. Di antara Pasal 8 dan Pasal 9 disisipkan 1 (satu) pasal, yakni Pasal 8A sehingga berbunyi sebagai berikut:
 
-### Pasal 8A
+**Pasal 8A**
 
 (1) Penugasan melalui penunjukan langsung sebagaimana dimaksud dalam Pasal 4 dan Pasal 8 ayat (1) dapat dilaksanakan oleh anak perusahaan Badan Usaha dengan ketentuan:
 
@@ -82,7 +82,7 @@ AS,
 
 2. Ketentuan Pasal 9 diubah sehingga berbunyi sebagai berikut:
 
-### Pasal 9
+**Pasal 9**
 
 (1) Penugasan penyediaan dan pendistribusian Jenis BBM Tertentu sebagaimana dimaksud dalam Pasal 8 diberikan kepada Badan Usaha yang memiliki Izin Usaha Niaga Minyak dan Gas Bumi dan memiliki dan/atau menguasai fasilitas penyimpanan dan fasilitas distribusi.
 
@@ -96,7 +96,7 @@ AS,
 
 3. Ketentuan Pasal 14 diubah sehingga berbunyi sebagai berikut:
 
-### Pasal 14
+**Pasal 14**
 
 (1) Menteri menetapkan harga jual eceran Jenis BBM Tertentu dan Jenis BBM Khusus Penugasan.
 
@@ -132,7 +132,7 @@ c. ekonomi riil dan sosial masyarakat, berdasarkan rapat koordinasi yang dipimpi
 
 4. Di antara Pasal 14 dan Pasal 15 disisipkan 1 (satu) pasal, yakni Pasal 14A sehingga berbunyi sebagai berikut:
 
-### Pasal 14A
+**Pasal 14A**
 
 (1) Harga jual eceran Jenis BBM Umum di titik serah untuk setiap liter, dihitung dan ditetapkan oleh Badan Usaha berdasarkan formula harga tertinggi yang terdiri atas harga dasar ditambah Pajak Pertambahan Nilai dan Pajak Bahan Bakar Kendaraan Bermotor.
 
@@ -140,7 +140,7 @@ c. ekonomi riil dan sosial masyarakat, berdasarkan rapat koordinasi yang dipimpi
 
 5. Ketentuan Pasal 16 diubah sehingga berbunyi sebagai berikut:
 
-### Pasal 16
+**Pasal 16**
 
 (1) Subsidi sebagaimana dimaksud dalam Pasal 14 ayat (3) dihitung dari harga jual eceran setiap liter Jenis BBM Tertentu untuk Minyak Tanah (Kerosene) tanpa Pajak Pertambahan Nilai dikurangi harga dasar setiap liter Jenis BBM Tertentu untuk Minyak Tanah (Kerosene).
 
@@ -150,23 +150,23 @@ c. ekonomi riil dan sosial masyarakat, berdasarkan rapat koordinasi yang dipimpi
 
 6. Di antara Pasal 16 dan Pasal 17 disisipkan 1 (satu) pasal, yakni Pasal 16A sehingga berbunyi sebagai berikut:
 
-### Pasal 16A
+**Pasal 16A**
 
 Dalam hal berdasarkan hasil pemeriksaan dan/atau reviu perhitungan oleh auditor yang berwenang terdapat kelebihan dan/atau kekurangan penerimaan Badan Usaha penerima penugasan sebagai akibat dari penetapan harga jual eceran BBM sebagaimana dimaksud dalam Pasal 14 ayat (1), ayat (7), dan ayat (8), menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara menetapkan kebijakan pengaturan kelebihan dan/atau kekurangan penerimaannya setelah berkoordinasi dengan Menteri dan menteri yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara. Evi Tg, &
 
 7. Ketentuan Pasal 20 diubah sehingga berbunyi sebagai berikut:
 
-### Pasal 20
+**Pasal 20**
 
 Ketentuan mengenai penugasan penyediaan dan pendistribusian Jenis BBM Tertentu sebagaimana dimaksud dalam Pasal 8, Pasal 8A, dan Pasal 9 berlaku secara mutatis mutandis terhadap penugasan penyediaan dan pendistribusian Jenis BBM Khusus Penugasan.
 
 8. Di antara Pasal 21 dan Pasal 22 disisipkan 1 (satu) pasal, yakni Pasal 21A sehingga berbunyi sebagai berikut:
 
-### Pasal 21A
+**Pasal 21A**
 
 Pada saat Peraturan Presiden ini mulai berlaku, penugasan penyediaan dan pendistribusian Jenis BBM Tertentu dan Jenis BBM Khusus Penugasan yang telah diberikan sebelum berlakunya Peraturan Presiden ini tetap berlaku.
 
-### Pasal 11
+### Pasal II
 
 Peraturan Presiden ini mulai berlaku pada tanggal diundangkan.
 
