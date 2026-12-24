@@ -53,25 +53,25 @@ window.TOPIK = [
     sub: [
       { nama: 'Perlindungan sosial, bantuan sosial, dan data tunggal (DTSEN)', items: ['inpres-4-2025', 'permensos-3-2025', 'inpres-8-2025', 'perpres-163-2024', 'perpres-63-2017', 'satu-pmk-254-2015', 'pmk-254-2015', 'pmk-228-2016', 'pp-63-2013', 'pp-16-2015'] },
       { nama: 'Subsidi pupuk', items: ['satu-pmk-68-2016', 'pmk-68-2016', 'pmk-47-2025', 'pmk-19-2026', 'satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026'] },
-      { nama: 'Keuangan negara dan perbendaharaan', items: ['uu-17-2003', 'uu-1-2004', 'uu-15-2004', 'pp-39-2007', 'pp-23-2005', 'pp-74-2012', 'pp-71-2010', 'pp-8-2006', 'pp-50-2018', 'perpres-75-2021', 'pmk-67-2026', 'pmk-147-2021', 'pp-60-2008', 'pmk-222-2021', 'kmk-105-2022', 'pmk-10-2015', 'pmk-255-2015', 'pmk-100-2025', 'pp-45-2013'] },
-      { nama: 'Perencanaan dan penganggaran', items: ['uu-25-2004', 'pp-17-2017', 'permen-ppn-4-2026', 'pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026', 'pmk-73-2025', 'pmk-139-2024'] },
+      { nama: 'Keuangan negara dan perbendaharaan', items: ['uu-17-2003', 'uu-1-2004', 'uu-15-2004', 'pp-39-2007', 'pp-23-2005', 'pp-74-2012', 'pp-71-2010', 'pp-8-2006', 'pp-50-2018', 'perpres-75-2021', 'pmk-67-2026', 'pmk-147-2021', 'pp-60-2008', 'pmk-222-2021', 'kmk-105-2022', 'pmk-10-2015', 'pmk-255-2015', 'pmk-100-2025', 'pp-45-2013', 'pmk-129-2020', 'pmk-202-2022', 'pmk-76-2025'] },
+      { nama: 'Perencanaan dan penganggaran', items: ['uu-25-2004', 'pp-17-2017', 'permen-ppn-4-2026', 'pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026', 'pmk-73-2025', 'pmk-139-2024', 'pp-20-2004', 'pp-39-2006', 'pp-40-2006'] },
       { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024'] },
       { nama: 'Pembiayaan dan utang negara', items: ['uu-24-2002', 'uu-19-2008', 'pp-10-2011', 'pp-23-2003', 'pp-16-2023', 'pp-38-2025', 'pmk-88-2024', 'pmk-117-2022', 'pmk-69-2023', 'pmk-94-2025', 'pmk-36-2017', 'pmk-111-2024', 'pmk-114-2023'] },
       { nama: 'Kerja sama pemerintah dan badan usaha (KPBU)', items: ['perpres-38-2015', 'pmk-68-2024'] },
-      { nama: 'Kekayaan negara, piutang, dan lelang', items: ['satu-pp-27-2014', 'perpres-75-2017', 'perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'stb-189-1908', 'pmk-122-2023', 'pmk-86-2024', 'pmk-140-2020', 'pmk-207-2022', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021'] },
+      { nama: 'Kekayaan negara, piutang, dan lelang', items: ['satu-pp-27-2014', 'perpres-75-2017', 'perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'stb-189-1908', 'pmk-122-2023', 'pmk-86-2024', 'pmk-140-2020', 'pmk-207-2022', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021', 'pmk-115-2020', 'pmk-153-2021', 'pmk-207-2021', 'pmk-181-2016', 'pmk-83-2016', 'pmk-40-2024', 'pmk-145-2021', 'pmk-162-2023', 'pp-14-2005', 'pp-33-2006', 'pp-35-2017'] },
       { nama: 'Penilaian kekayaan negara dan SDA', items: ['pmk-99-2024', 'perdirjen-kn-5-2021', 'perpres-75-2017'] },
       { nama: 'Subsidi, kompensasi, dan kewajiban pelayanan publik (PSO)', items: ['pmk-20-2025', 'pmk-166-2023', 'pmk-73-2025', 'pmk-2-2024', 'pmk-97-2022', 'pmk-84-2016', 'pmk-173-2013'] },
-      { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-1-2024', 'pmk-2-2024'] },
+      { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-1-2024', 'pmk-2-2024', 'pmk-22-2026'] },
       { nama: 'Organisasi, proses bisnis, dan SOP Kementerian Keuangan', items: ['satu-pmk-131-2015', 'pmk-131-2015', 'pmk-128-2020', 'kmk-158-2020', 'kmk-269-2021'] }
     ] },
   { key: 'perpajakan', nama: 'Perpajakan', ikon: '🧾', warna: '#6b3d8a', ket: 'Ketentuan umum perpajakan, PPh, PPN dan PPnBM, bea meterai, pajak daerah, fasilitas, dan pajak minimum global',
     sub: [
       { nama: 'Ketentuan umum dan tata cara perpajakan', items: ['satu-uu-6-1983', 'uu-7-2021', 'satu-pmk-81-2024', 'pmk-81-2024', 'pmk-54-2025', 'pmk-1-2026', 'pmk-15-2025', 'pmk-111-2025', 'pmk-172-2023', 'pmk-58-2022', 'pmk-129-2023', 'pmk-18-2021', 'pp-50-2022', 'perpres-40-2018', 'pmk-108-2025', 'uu-14-2002', 'pmk-28-2026', 'pmk-17-2025', 'satu-pmk-118-2024', 'pmk-118-2024', 'pmk-71-2026', 'pmk-177-2022'] },
-      { nama: 'Penagihan pajak', items: ['satu-uu-19-1997', 'uu-19-1997', 'uu-19-2000', 'pmk-61-2023'] },
+      { nama: 'Penagihan pajak', items: ['satu-uu-19-1997', 'uu-19-1997', 'uu-19-2000', 'pmk-61-2023', 'pp-137-2000'] },
       { nama: 'Pajak penghasilan', items: ['satu-pp-41-1994', 'satu-pp-51-2008', 'pp-41-1994', 'pp-14-1997', 'pp-51-2008', 'pp-40-2009', 'pp-9-2022', 'pp-131-2000', 'pp-132-2000', 'pp-19-2009', 'pp-68-2009', 'pp-91-2021', 'satu-uu-7-1983', 'satu-pp-55-2022', 'pp-55-2022', 'pp-20-2026', 'pp-58-2023', 'pmk-96-2009', 'pmk-168-2023', 'pmk-66-2023', 'pmk-72-2023', 'pmk-51-2025', 'pp-34-2016', 'pp-34-2017', 'pp-49-2021', 'pmk-37-2025', 'pmk-141-2015', 'pmk-169-2015', 'pmk-74-2024'] },
       { nama: 'Perpajakan internasional dan pajak minimum global', items: ['pmk-136-2024', 'perpres-77-2019', 'pmk-35-2019', 'pmk-192-2018'] },
       { nama: 'Bea meterai', items: ['uu-10-2020', 'pmk-78-2024', 'pp-86-2021'] },
-      { nama: 'Pajak pertambahan nilai dan PPnBM', items: ['satu-pmk-48-2023', 'pmk-48-2023', 'pmk-52-2025', 'satu-uu-8-1983', 'satu-pmk-11-2025', 'pmk-11-2025', 'pmk-53-2025', 'pp-49-2022', 'satu-pp-73-2019', 'pp-73-2019', 'pp-74-2021', 'pp-61-2020', 'pmk-59-2024', 'pp-47-2020', 'pmk-60-2022', 'pmk-131-2024'] },
+      { nama: 'Pajak pertambahan nilai dan PPnBM', items: ['satu-pmk-48-2023', 'pmk-48-2023', 'pmk-52-2025', 'satu-uu-8-1983', 'satu-pmk-11-2025', 'pmk-11-2025', 'pmk-53-2025', 'pp-49-2022', 'satu-pp-73-2019', 'pp-73-2019', 'pp-74-2021', 'pp-61-2020', 'pmk-59-2024', 'pp-47-2020', 'pmk-60-2022', 'pmk-131-2024', 'pp-44-2022'] },
       { nama: 'Pajak daerah dan retribusi daerah', items: ['uu-1-2022', 'pp-35-2023'] },
       { nama: 'Fasilitas perpajakan di kawasan', items: ['pp-41-2021'] },
       { nama: 'Perpajakan sektor migas dan minerba', items: ['pmk-67-2020', 'satu-pp-79-2010', 'pp-37-2018', 'pp-15-2022', 'pp-41-1982'] }
@@ -79,7 +79,7 @@ window.TOPIK = [
   { key: 'pabean-cukai', nama: 'Pabean & Cukai', ikon: '🛃', warna: '#1f5f7a', ket: 'Kepabeanan impor dan ekspor, bea keluar, tempat penimbunan berikat, barang kiriman, dan cukai',
     sub: [
       { nama: 'Undang-Undang Kepabeanan dan Cukai', items: ['satu-uu-10-1995', 'uu-10-1995', 'uu-17-2006', 'satu-uu-11-1995', 'uu-11-1995', 'uu-39-2007'] },
-      { nama: 'Impor, nilai pabean, dan sanksi', items: ['pmk-46-2022', 'pmk-26-2017', 'pmk-144-2022', 'satu-pp-28-2008', 'pp-28-2008', 'pp-39-2019', 'satu-pmk-158-2017', 'pmk-158-2017', 'pmk-97-2020', 'pp-34-2011', 'pmk-145-2022', 'pmk-149-2022'] },
+      { nama: 'Impor, nilai pabean, dan sanksi', items: ['pmk-46-2022', 'pmk-26-2017', 'pmk-144-2022', 'satu-pp-28-2008', 'pp-28-2008', 'pp-39-2019', 'satu-pmk-158-2017', 'pmk-158-2017', 'pmk-97-2020', 'pp-34-2011', 'pmk-145-2022', 'pmk-149-2022', 'pmk-51-2017', 'pmk-136-2022', 'pmk-200-2011', 'pmk-258-2016', 'pp-21-1996', 'pp-55-1996', 'pp-54-2023'] },
       { nama: 'Barang kiriman', items: ['satu-pmk-96-2023', 'pmk-96-2023', 'pmk-111-2023', 'pmk-4-2025'] },
       { nama: 'Ekspor dan bea keluar', items: ['pp-55-2008', 'pmk-155-2022', 'pmk-106-2022', 'satu-pmk-38-2024', 'pmk-38-2024', 'pmk-68-2025', 'uu-2-2009', 'pp-43-2019'] },
       { nama: 'Tempat penimbunan berikat dan kawasan', items: ['satu-pp-32-2009', 'pp-32-2009', 'pp-85-2015', 'satu-pmk-131-2018', 'pmk-131-2018', 'pmk-65-2021', 'pmk-120-2013', 'satu-pmk-272-2015', 'pmk-272-2015', 'pmk-28-2018', 'pp-41-2021'] },
@@ -133,7 +133,7 @@ window.TOPIK = [
     ] },
   { key: 'regional', nama: 'Regional', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
     sub: [
-      { nama: 'Pemerintahan daerah', items: ['satu-uu-23-2014', 'uu-23-2014', 'uu-2-2015', 'uu-9-2015'] },
+      { nama: 'Pemerintahan daerah', items: ['satu-uu-23-2014', 'uu-23-2014', 'uu-2-2015', 'uu-9-2015', 'pp-12-2017'] },
       { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024'] },
       { nama: 'Ibu Kota Nusantara', items: ['satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
       { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-35-2023'] }
@@ -150,8 +150,8 @@ window.TOPIK = [
   { key: 'hukum', nama: 'Hukum & Tata Kelola', ikon: '⚖️', warna: '#5c4a3d', ket: 'Hukum pidana, pemberantasan korupsi, administrasi pemerintahan, pengadaan, dan pertahanan',
     sub: [
       { nama: 'Hukum pidana dan acara pidana', items: ['uu-1-2023', 'uu-1-2026', 'uu-20-2025'] },
-      { nama: 'Pemberantasan korupsi', items: ['uu-31-1999', 'uu-28-1999', 'satu-uu-30-2002', 'uu-30-2002', 'uu-10-2015', 'uu-19-2019'] },
-      { nama: 'Administrasi pemerintahan', items: ['uu-30-2014', 'pp-71-2019', 'uu-25-2009'] },
+      { nama: 'Pemberantasan korupsi', items: ['uu-31-1999', 'uu-28-1999', 'satu-uu-30-2002', 'uu-30-2002', 'uu-10-2015', 'uu-19-2019', 'perkpk-2-2014', 'perpres-54-2018'] },
+      { nama: 'Administrasi pemerintahan', items: ['uu-30-2014', 'pp-71-2019', 'uu-25-2009', 'uu-17-2014', 'uu-42-2014', 'uu-2-2018', 'uu-13-2019'] },
       { nama: 'Pengadaan barang/jasa pemerintah', items: ['satu-perpres-16-2018', 'perpres-16-2018', 'perpres-12-2021', 'perpres-46-2025'] },
       { nama: 'Akuntabilitas kinerja instansi pemerintah', items: ['perpres-29-2014', 'permenpanrb-88-2021', 'pmk-239-2016'] },
       { nama: 'Pertahanan negara', items: ['uu-23-2019'] }
@@ -172,7 +172,7 @@ window.TOPIK = [
       { nama: 'Audit', items: ['per-8-ij-2015', 'per-1-ij-2021', 'per-14-ij-2022', 'per-5-ij-2017', 'per-9-ij-2014', 'kep-131-ij-2021', 'per-10-ij-2014', 'kep-201-ij-2021'] },
       { nama: 'Pemeriksaan dan forensik', items: ['per-1-ij-2022', 'per-1-ij-2016', 'kep-93-ij-2026'] },
       { nama: 'Reviu, asistensi, dan konsultansi', items: ['per-3-ij-2013', 'kep-29-ij-2020', 'kep-30-ij-2020', 'se-1-mk9-2019', 'kep-146-ij-2013', 'per-6-ij-2015', 'per-10-ij-2015'] },
-      { nama: 'Integritas, kepatuhan, dan kode etik', items: ['kep-152-ij-2021', 'kep-34-ij-2020', 'per-1-ij-2018', 'per-6-ij-2016', 'per-5-ij-2019', 'per-2-ij-2017', 'per-8-ij-2022'] },
+      { nama: 'Integritas, kepatuhan, dan kode etik', items: ['kep-152-ij-2021', 'kep-34-ij-2020', 'per-1-ij-2018', 'per-6-ij-2016', 'per-5-ij-2019', 'per-2-ij-2017', 'per-8-ij-2022', 'perkpk-2-2014'] },
       { nama: 'Penjaminan mutu dan survei persepsi', items: ['kep-148-1-ij-2017', 'per-5-ij-2015', 'per-10-ij-2016'] }
     ] }
 ];
