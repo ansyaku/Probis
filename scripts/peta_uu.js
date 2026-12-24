@@ -133,6 +133,10 @@ for (const r of rows) {
     }
   }
 }
+// Pencabutan yang bunyi resminya salah sebut jenis, jadi tidak terbaca otomatis.
+// PP 40/2025 Pasal 92 menulis "Peraturan Presiden Nomor 79 Tahun 2014", maksudnya PP 79/2014 (KEN).
+const CABUT_MANUAL = { 'pp-79-2014': { oleh: 'pp-40-2025', label: 'PP 79/2014' } };
+for (const [id, v] of Object.entries(CABUT_MANUAL)) if (!cabut.has(id) && katalog.has(v.oleh)) cabut.set(id, v);
 for (const id of revoked) if (!cabut.has(id)) cabut.set(id, { oleh: null });
 // Pengganti terakhir yang ada di katalog (rantai: A dicabut B, B dicabut C -> C).
 function pengganti(id) {
@@ -210,7 +214,7 @@ for (const r of rows) {
   for (const kal of menimbang.split(/;\s*\n|\n\s*[a-z]\.\s/)) {
     if (!/(dimaksud\s+dalam|melaksanakan\s+ketentuan|amanat|diamanatkan|mendelegasikan|ketentuan\s+Pasal)/i.test(kal)) continue;
     // Butir "ketentuan dalam PMK X ... perlu dilakukan penggantian" menunjuk aturan yang diganti, bukan pemberi mandat.
-    if (/perlu\s+(?:dilakukan\s+)?(?:penggantian|diganti|mengganti)/i.test(kal) && !/melaksanakan\s+ketentuan/i.test(kal)) continue;
+    if (/perlu\s+(?:dilakukan\s+)?(?:penggantian|diganti|mengganti|pembaruan|diperbarui)/i.test(kal) && !/melaksanakan\s+ketentuan/i.test(kal)) continue;
     for (const x of rujukan(kal)) {
       if (x.id === sendiri || umum(x, kal)) continue;
       const ps = kal.slice(Math.max(0, kal.lastIndexOf('Pasal', x.pos)), x.pos).match(/Pasal[\s\S]*?(?=\s+(?:Undang|Peraturan|Keputusan)|$)/);
