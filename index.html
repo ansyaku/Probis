@@ -1737,6 +1737,7 @@
       { id: 'pp-12-1998', level: 'pp', num: 'PP 12/1998', year: 1998, title: 'Perusahaan Perseroan (Persero)', sub: '39 hal • VIII BAB • 42 Pasal • dengan penjelasan • dicabut PP 45/2005', ready: true, revoked: true },
       { id: 'pp-45-2001', level: 'pp', num: 'PP 45/2001', year: 2001, title: 'Perubahan atas PP 12/1998 tentang Perusahaan Perseroan (Persero)', sub: '7 hal • Pasal I dan II • dengan penjelasan • dicabut PP 45/2005', ready: true, revoked: true },
       { id: 'pp-21-2008', level: 'pp', num: 'PP 21/2008', year: 2008, title: 'Penyelenggaraan Penanggulangan Bencana', sub: '73 hal • VII BAB • 96 Pasal • dengan penjelasan • dari teks PDF', ready: true },
+      { id: 'pp-86-2021', level: 'pp', num: 'PP 86/2021', year: 2021, title: 'Pengadaan, Pengelolaan, dan Penjualan Meterai', sub: '14 hal • 14 Pasal • dengan penjelasan • diketik ulang dari teks PDF, dicek Claude', ready: true },
       { id: 'pp-35-2023', level: 'pp', num: 'PP 35/2023', year: 2023, title: 'Ketentuan Umum Pajak Daerah dan Retribusi Daerah', sub: '160 hal • 6 BAB • 140 Pasal • dengan penjelasan • dikonversi agy, dicek Claude', ready: true },
       { id: 'pp-99-2013', level: 'pp', num: 'PP 99/2013', year: 2013, title: 'Pengelolaan Aset Jaminan Sosial Ketenagakerjaan', sub: '55 hal • 8 BAB • 66 Pasal • dengan penjelasan • dari teks PDF, dirapikan Claude', ready: true },
       { id: 'pp-60-2008', level: 'pp', num: 'PP 60/2008', year: 2008, title: 'Sistem Pengendalian Intern Pemerintah', sub: '128 hal • 4 BAB • 61 Pasal', ready: true },
@@ -1791,6 +1792,7 @@
       { id: 'uu-2-2015', level: 'uu-pp', num: 'UU 2/2015', year: 2015, title: 'Penetapan Perpu 2/2014 tentang Perubahan atas UU 23/2014 (Pemda) menjadi UU', sub: '15 hal • 2 Pasal • lampiran Perpu 2/2014 • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'uu-9-2015', level: 'uu-pp', num: 'UU 9/2015', year: 2015, title: 'Perubahan Kedua atas UU 23/2014 tentang Pemerintahan Daerah', sub: '14 hal • Pasal I (6 angka) dan II • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'uu-40-2007', level: 'uu-pp', num: 'UU 40/2007', year: 2007, title: 'Perseroan Terbatas', sub: '140 hal • XIV BAB • 161 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
+      { id: 'uu-25-2009', level: 'uu-pp', num: 'UU 25/2009', year: 2009, title: 'Pelayanan Publik', sub: '77 hal • X BAB • 62 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'uu-6-2014', level: 'uu-pp', num: 'UU 6/2014', year: 2014, title: 'Desa', sub: '103 hal • XVI BAB • 122 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'uu-3-2024', level: 'uu-pp', num: 'UU 3/2024', year: 2024, title: 'Perubahan Kedua atas UU 6/2014 tentang Desa', sub: '31 hal • Pasal I (26 angka) dan II • dengan penjelasan • belum dikoreksi agy', ready: true },
       { id: 'uu-31-1999', level: 'uu-pp', num: 'UU 31/1999', year: 1999, title: 'Pemberantasan Tindak Pidana Korupsi', sub: '25 hal • 7 BAB • 45 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
@@ -2224,7 +2226,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261224-524`;
+        s.src = `data/${folder}/${id}.js?v=20261224-526`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -2467,6 +2469,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261224-55"></script>
+  <script src="assets/topik.js?p=20261224-56"></script>
 </body>
 </html>
