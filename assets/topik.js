@@ -9,7 +9,7 @@ window.TOPIK = [
       { nama: 'Minyak dan gas bumi', items: ['satu-perpres-191-2014', 'satu-perpres-104-2007', 'satu-uu-22-2001', 'uu-22-2001', 'perpres-95-2012', 'satu-pp-35-2004', 'pp-35-2004', 'pp-34-2005', 'pp-55-2009', 'satu-pp-36-2004', 'pp-36-2004', 'pp-30-2009', 'satu-pp-67-2002', 'pp-67-2002', 'pp-49-2012', 'satu-pp-79-2010', 'pp-79-2010', 'satu-perpres-9-2013', 'perpres-9-2013', 'perpres-36-2018', 'pp-27-2017', 'pp-53-2017', 'pp-93-2021', 'pmk-212-2021', 'pmk-51-2023', 'pmk-139-2024', 'pmk-140-2020', 'pmk-207-2022', 'pmk-64-2026', 'pmk-67-2020', 'satu-pmk-118-2019', 'pmk-118-2019', 'perpres-191-2014', 'perpres-43-2018', 'perpres-69-2021', 'perpres-117-2021', 'perpres-104-2007', 'perpres-70-2021'] },
       { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025'] },
       { nama: 'Ketenagalistrikan', items: ['satu-uu-30-2009', 'uu-30-2009', 'satu-pp-14-2012', 'pp-14-2012', 'pp-23-2014', 'pp-62-2012', 'perpres-112-2022'] },
-      { nama: 'Panas bumi dan energi terbarukan', items: ['uu-21-2014', 'pp-7-2017', 'pmk-5-2025', 'perpres-112-2022'] }
+      { nama: 'Panas bumi dan energi terbarukan', items: ['uu-21-2014', 'pp-7-2017', 'pmk-5-2025', 'perpres-112-2022', 'pmk-80-2022'] }
     ] },
   { key: 'transportation', nama: 'Transportation', ikon: '🚆', warna: '#0c6f8a', ket: 'Jalan, kereta api, laut, udara, dan multimoda',
     sub: [
@@ -50,7 +50,7 @@ window.TOPIK = [
       { nama: 'Kepabeanan dan cukai', items: ['satu-uu-10-1995', 'satu-uu-11-1995', 'pmk-158-2017', 'pmk-97-2020', 'satu-pmk-158-2017', 'pp-34-2011', 'pmk-145-2022', 'pmk-149-2022'] },
       { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024'] },
       { nama: 'Pembiayaan dan utang negara', items: ['uu-24-2002', 'uu-19-2008', 'pp-10-2011', 'pp-23-2003', 'pp-16-2023', 'pp-38-2025', 'pmk-88-2024', 'pmk-117-2022', 'pmk-69-2023', 'pmk-94-2025', 'pmk-36-2017'] },
-      { nama: 'Kerja sama pemerintah dan badan usaha (KPBU) dan penjaminan infrastruktur', items: ['perpres-38-2015', 'perpres-78-2010', 'satu-pp-35-2009', 'pp-35-2009', 'pp-50-2016', 'pp-55-2020', 'pmk-148-2022'] },
+      { nama: 'Kerja sama pemerintah dan badan usaha (KPBU) dan penjaminan infrastruktur', items: ['perpres-38-2015', 'perpres-78-2010', 'satu-pp-35-2009', 'pp-35-2009', 'pp-50-2016', 'pp-55-2020', 'pmk-148-2022', 'pmk-68-2024', 'pmk-174-2016'] },
       { nama: 'Kekayaan negara, piutang, dan lelang', items: ['satu-pp-27-2014', 'satu-uu-19-2003', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016', 'pp-63-2019', 'perpres-75-2017', 'perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'stb-189-1908', 'pmk-122-2023', 'pmk-86-2024', 'pmk-140-2020', 'pmk-207-2022', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021'] },
       { nama: 'Investasi pemerintah dan dana abadi pendidikan (LPDP)', items: ['pmk-53-2020', 'perpres-111-2021', 'pmk-238-2010', 'pmk-47-2020'] },
       { nama: 'Penilaian kekayaan negara dan SDA', items: ['pmk-99-2024', 'perdirjen-kn-5-2021', 'perpres-75-2017'] },
@@ -75,7 +75,7 @@ window.TOPIK = [
       { nama: 'Undang-Undang Kepabeanan dan Cukai', items: ['satu-uu-10-1995', 'uu-10-1995', 'uu-17-2006', 'satu-uu-11-1995', 'uu-11-1995', 'uu-39-2007'] },
       { nama: 'Impor, nilai pabean, dan sanksi', items: ['pmk-46-2022', 'pmk-26-2017', 'pmk-144-2022', 'satu-pp-28-2008', 'pp-28-2008', 'pp-39-2019', 'satu-pmk-158-2017', 'pmk-158-2017', 'pmk-97-2020', 'pp-34-2011'] },
       { nama: 'Barang kiriman', items: ['satu-pmk-96-2023', 'pmk-96-2023', 'pmk-111-2023', 'pmk-4-2025'] },
-      { nama: 'Ekspor dan bea keluar', items: ['pp-55-2008', 'pmk-155-2022', 'pmk-106-2022', 'satu-pmk-38-2024', 'pmk-38-2024', 'pmk-68-2025'] },
+      { nama: 'Ekspor dan bea keluar', items: ['pp-55-2008', 'pmk-155-2022', 'pmk-106-2022', 'satu-pmk-38-2024', 'pmk-38-2024', 'pmk-68-2025', 'uu-2-2009', 'pp-43-2019'] },
       { nama: 'Tempat penimbunan berikat dan kawasan', items: ['satu-pp-32-2009', 'pp-32-2009', 'pp-85-2015', 'satu-pmk-131-2018', 'pmk-131-2018', 'pmk-65-2021', 'pmk-120-2013', 'satu-pmk-272-2015', 'pmk-272-2015', 'pmk-28-2018', 'pp-41-2021'] },
       { nama: 'Jaminan kepabeanan dan cukai', items: ['pmk-168-2022'] },
       { nama: 'Tarif cukai', items: ['satu-pmk-192-2021', 'pmk-192-2021', 'pmk-109-2022', 'pmk-191-2022', 'pmk-97-2024', 'satu-pmk-193-2021', 'pmk-193-2021', 'pmk-192-2022', 'pmk-96-2024', 'pmk-160-2023'] },
@@ -95,7 +95,8 @@ window.TOPIK = [
       { nama: 'Pasar modal dan perdagangan berjangka', items: ['satu-uu-8-1995', 'satu-uu-32-1997', 'uu-10-2011', 'pojk-31-2015', 'pojk-32-2024', 'pojk-18-2024', 'pojk-13-2025', 'pojk-31-2025', 'pp-31-2022', 'satu-uu-9-2006', 'uu-9-2006', 'uu-9-2011', 'satu-pp-36-2007', 'pp-36-2007', 'pp-70-2013'] },
       { nama: 'Perasuransian dan jaminan', items: ['satu-uu-40-2014', 'uu-42-1999', 'uu-1-2016', 'pp-17-1965', 'pp-18-1965', 'pmk-15-2017', 'pmk-16-2017', 'satu-pojk-1-2016', 'pojk-1-2016', 'pojk-36-2016', 'pojk-26-2025'] },
       { nama: 'Stabilitas sistem keuangan', items: ['satu-uu-9-2016', 'pmk-64-2025', 'perpu-1-2020', 'kmk-872-2018', 'pmk-33-2020', 'plps-1-2024'] },
-      { nama: 'Pembiayaan sekunder perumahan dan infrastruktur (SMF, SMI)', items: ['satu-perpres-19-2005', 'perpres-19-2005', 'perpres-1-2008', 'perpres-101-2016', 'perpres-100-2020', 'pp-66-2007', 'uu-4-2016', 'satu-pp-25-2020', 'pmk-111-2021'] },
+      { nama: 'Lembaga Pembiayaan Ekspor Indonesia (LPEI)', items: ['uu-2-2009', 'pp-43-2019', 'pmk-58-2020', 'pmk-144-2021', 'pmk-183-2021', 'pmk-208-2021', 'pmk-198-2018'] },
+      { nama: 'Pembiayaan sekunder perumahan dan infrastruktur (SMF, SMI)', items: ['satu-perpres-19-2005', 'perpres-19-2005', 'perpres-1-2008', 'perpres-101-2016', 'perpres-100-2020', 'pp-66-2007', 'uu-4-2016', 'satu-pp-25-2020', 'pmk-111-2021', 'pmk-174-2016', 'pmk-80-2022'] },
       { nama: 'Profesi keuangan: akuntan, penilai, aktuaris, konsultan pajak', items: ['uu-34-1954', 'uu-5-2011', 'pp-20-2015', 'pmk-216-2017', 'satu-pmk-101-2014', 'pmk-101-2014', 'pmk-56-2017', 'pmk-228-2019', 'pmk-227-2020', 'pmk-55-2026', 'pmk-44-2026', 'pojk-5-2025'] },
       { nama: 'Dana pensiun, jaminan pensiun, dan jaminan hari tua', items: ['pojk-27-2023', 'pp-45-2015', 'satu-pp-46-2015', 'pp-46-2015', 'pp-60-2015'] },
       { nama: 'Pensiun ASN, TNI, dan Polri (Taspen dan Asabri)', items: ['pmk-82-2015', 'pmk-39-2021', 'satu-pmk-70-2018', 'pmk-70-2018', 'pmk-229-2020', 'pp-8-2024'] },
