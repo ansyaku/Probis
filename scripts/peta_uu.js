@@ -33,8 +33,8 @@ const POLA = [
   { jenis: 'pp', re: new RegExp(`Peraturan\\s+Pemerintah\\s+(?:Republik\\s+Indonesia\\s+)?Nomor\\s+(${D}+)\\s+Tahun\\s+(${D}{4})`, 'gi') },
   { jenis: 'perpres', re: new RegExp(`Peraturan\\s+Presiden\\s+(?:Republik\\s+Indonesia\\s+)?Nomor\\s+(${D}+)\\s+Tahun\\s+(${D}{4})`, 'gi') },
   { jenis: 'keppres', re: new RegExp(`Keputusan\\s+Presiden\\s+(?:Republik\\s+Indonesia\\s+)?Nomor\\s+(${D}+)\\s+Tahun\\s+(${D}{4})`, 'gi') },
-  { jenis: 'pmk', re: new RegExp(`Peraturan\\s+Menteri\\s+Keuangan\\s+(?:Republik\\s+Indonesia\\s+)?Nomor\\s+(${D}+)(?:\\s*\\/\\s*PMK\\.?\\s*[0-9O]*\\s*\\/\\s*|\\s+Tahun\\s+)(${D}{4})`, 'gi') },
-  { jenis: 'kmk', re: new RegExp(`Keputusan\\s+Menteri\\s+Keuangan\\s+(?:Republik\\s+Indonesia\\s+)?Nomor\\s+(${D}+)(?:\\s*\\/\\s*KMK\\.?\\s*[0-9O]*\\s*\\/\\s*|\\s+Tahun\\s+)(${D}{4})`, 'gi') },
+  { jenis: 'pmk', re: new RegExp(`Peraturan\\s+Menteri\\s+Keuangan\\s+(?:Republik\\s+Indonesia\\s+)?Nomor\\s+(${D}+)(?:\\s*[\\/j]\\s*PMK\\.?\\s*[0-9O]*\\s*[\\/j]\\s*|\\s+Tahun\\s+)(${D}{4})`, 'gi') },
+  { jenis: 'kmk', re: new RegExp(`Keputusan\\s+Menteri\\s+Keuangan\\s+(?:Republik\\s+Indonesia\\s+)?Nomor\\s+(${D}+)(?:\\s*[\\/j]\\s*KMK\\.?\\s*[0-9O]*\\s*[\\/j]\\s*|\\s+Tahun\\s+)(${D}{4})`, 'gi') },
   { jenis: 'permen', re: new RegExp(`Peraturan\\s+(?:Menteri|Badan|Otoritas\\s+Jasa\\s+Keuangan|Bank\\s+Indonesia)\\s+([A-Za-z ,]{0,70}?)\\s*Nomor\\s+(${D}+)\\s+Tahun\\s+(${D}{4})`, 'gi') }
 ];
 const LABEL = { uu: 'UU', perpu: 'Perpu', pp: 'PP', perpres: 'Perpres', keppres: 'Keppres', pmk: 'PMK', kmk: 'KMK', permen: 'Peraturan' };
@@ -110,13 +110,18 @@ for (const r of rows) {
   const pj = b.search(/\n#+\s*PENJELASAN/i); if (pj > 0) b = b.slice(0, pj);
   const paras = b.split(/\n\s*\n/);
   for (let i = 0; i < paras.length; i++) {
-    if (!/dicabut/i.test(paras[i]) || !/tidak\s+berlaku/i.test(paras[i])) continue;
+    // "dicabut dan dinyatakan tidak berlaku", atau gaya lama "Dengan berlakunya ... dinyatakan tidak berlaku".
+    if (!(/dicabut/i.test(paras[i]) && /tidak\s+berlaku/i.test(paras[i])) && !/^\s*Dengan\s+(?:berlakunya|ditetapkannya|diundangkannya)[\s\S]*dinyatakan\s+tidak\s+berlaku/i.test(paras[i])) continue;
     const blokPar = [paras[i]];
-    for (let j = i - 1; j >= 0 && j >= i - 30 && /^\s*(\d{1,2}\.|[a-z]\.|\d{1,2}\))\s/.test(paras[j]); j--) blokPar.unshift(paras[j]);
+    for (let j = i - 1; j >= 0 && j >= i - 80; j--) {
+      if (/^\s*\d{1,4}\)\s*;?\s*$/.test(paras[j])) continue; // sisa potongan seperti "29);" di tengah daftar
+      if (!/^\s*(\d{1,2}\.|[a-z]\.|\d{1,2}\))\s/.test(paras[j])) break;
+      blokPar.unshift(paras[j]);
+    }
     for (const seg of blokPar) for (const it of seg.split(/;\s*(?:dan\s+)?(?=\S)/)) {
       const rs = rujukan(it).filter(x => x.id !== r.id);
       // Butir lanjutan yang hanya menulis "Nomor 120/PMK.04/2013 tentang ..." (jenisnya disebut di butir sebelumnya)
-      const pendek = it.match(/^\s*(?:\d{1,2}\.|[a-z]\.)?\s*Nomor\s+(\d+)\s*\/\s*(PMK|KMK)[.\w]*\s*\/\s*(\d{4})/);
+      const pendek = it.match(/^\s*(?:\d{1,2}\.|[a-z]\.)?\s*Nomor\s+(\d+)\s*[\/j]\s*(PMK|KMK)[.\w]*?\s*[\/j]\s*(\d{4})/);
       if (pendek) rs.unshift({ pos: 0, id: `${pendek[2].toLowerCase()}-${pendek[1]}-${pendek[3]}`, jenis: pendek[2].toLowerCase(), label: `${pendek[2]} ${pendek[1]}/${pendek[3]}`, tentang: '' });
       if (!rs.length) continue;
       if (/(Pasal\s+\d|ketentuan|Lampiran|Matriks|Angka\s+[IVX])/i.test(it.slice(0, rs[0].pos))) continue;
@@ -204,6 +209,8 @@ for (const r of rows) {
   const mandat = [];
   for (const kal of menimbang.split(/;\s*\n|\n\s*[a-z]\.\s/)) {
     if (!/(dimaksud\s+dalam|melaksanakan\s+ketentuan|amanat|diamanatkan|mendelegasikan|ketentuan\s+Pasal)/i.test(kal)) continue;
+    // Butir "ketentuan dalam PMK X ... perlu dilakukan penggantian" menunjuk aturan yang diganti, bukan pemberi mandat.
+    if (/perlu\s+(?:dilakukan\s+)?(?:penggantian|diganti|mengganti)/i.test(kal) && !/melaksanakan\s+ketentuan/i.test(kal)) continue;
     for (const x of rujukan(kal)) {
       if (x.id === sendiri || umum(x, kal)) continue;
       const ps = kal.slice(Math.max(0, kal.lastIndexOf('Pasal', x.pos)), x.pos).match(/Pasal[\s\S]*?(?=\s+(?:Undang|Peraturan|Keputusan)|$)/);
