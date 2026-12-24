@@ -1204,6 +1204,8 @@
     ];
     // Contoh: { id: 'contoh-2026', level: 'lainnya', num: 'SOP-1/IJ/2026', year: 2026, title: '...', sub: '12 hal • ...', ready: true }
     const catalogRows = [
+      { id: 'satu-pp-41-1994', level: 'satu-naskah', num: 'PP 41/1994 jo. 14/1997', year: 1994, title: 'Susunan Dalam Satu Naskah - Pajak Penghasilan atas Penghasilan dari Transaksi Penjualan Saham di Bursa Efek', sub: 'jo. PP 14/1997 • konsolidasi tidak resmi', ready: true },
+      { id: 'satu-pp-51-2008', level: 'satu-naskah', num: 'PP 51/2008 jo. 40/2009 jo. 9/2022', year: 2008, title: 'Susunan Dalam Satu Naskah - Pajak Penghasilan atas Penghasilan dari Usaha Jasa Konstruksi', sub: 'jo. PP 40/2009 jo. PP 9/2022 • konsolidasi tidak resmi', ready: true },
       { id: 'satu-pp-70-2015', level: 'satu-naskah', num: 'PP 70/2015 jo. 66/2017', year: 2015, title: 'Susunan Dalam Satu Naskah - Peraturan Pemerintah Nomor 70 Tahun 2015 tentang Jaminan Kecelakaan Kerja dan Jaminan Kematian bagi Pegawai Aparatur Sipil Negara', sub: 'PP 70/2015 jo. PP 66/2017 • 5 pasal berubah • konsolidasi tidak resmi', ready: true },
       { id: 'satu-pp-37-2021', level: 'satu-naskah', num: 'PP 37/2021 jo. 6/2025', year: 2021, title: 'Susunan Dalam Satu Naskah - Peraturan Pemerintah Nomor 37 Tahun 2021 tentang Penyelenggaraan Program Jaminan Kehilangan Pekerjaan', sub: 'PP 37/2021 jo. PP 6/2025 • 20 pasal berubah • konsolidasi tidak resmi', ready: true },
       { id: 'satu-pp-44-2015', level: 'satu-naskah', num: 'PP 44/2015 jo. 82/2019 jo. 49/2023', year: 2015, title: 'Susunan Dalam Satu Naskah - Peraturan Pemerintah Nomor 44 Tahun 2015 tentang Penyelenggaraan Program Jaminan Kecelakaan Kerja dan Jaminan Kematian', sub: 'PP 44/2015 jo. PP 82/2019 jo. PP 49/2023 • 24 pasal berubah • konsolidasi tidak resmi', ready: true },
@@ -1445,6 +1447,8 @@
       { id: 'pmk-111-2023', level: 'pmk-kmk', num: 'PMK 111/2023', year: 2023, title: 'Perubahan atas Peraturan Menteri Keuangan Nomor 96 Tahun 2023 tentang Ketentuan Kepabeanan, Cukai, dan Pajak atas Impor dan Ekspor Barang Kiriman', sub: '4 hal • Pasal I dan II • dikonversi agy dari pindaian, dirapikan Claude', ready: true },
       { id: 'pmk-96-2023', level: 'pmk-kmk', num: 'PMK 96/2023', year: 2023, title: 'Ketentuan Kepabeanan, Cukai, dan Pajak atas Impor dan Ekspor Barang Kiriman', sub: '127 hal • 7 BAB • 76 Pasal • lampiran formulir tidak disalin • dikonversi agy dari pindaian, dirapikan Claude', ready: true },
       { id: 'pmk-82-2024', level: 'pmk-kmk', num: 'PMK 82/2024', year: 2024, title: 'Tata Cara Pembebasan Cukai', sub: '191 hal • 15 BAB • 58 Pasal • lampiran formulir tidak disalin • dikonversi agy dari pindaian, dirapikan Claude', ready: true },
+      { id: 'pmk-61-2023', level: 'pmk-kmk', num: 'PMK 61/2023', year: 2023, title: 'Tata Cara Pelaksanaan Penagihan Pajak atas Jumlah Pajak yang Masih Harus Dibayar', sub: '93 hal • 15 BAB • 151 Pasal • dari teks PDF, dicek Claude', ready: true },
+      { id: 'pmk-172-2023', level: 'pmk-kmk', num: 'PMK 172/2023', year: 2023, title: 'Penerapan Prinsip Kewajaran dan Kelaziman Usaha dalam Transaksi yang Dipengaruhi Hubungan Istimewa', sub: '206 hal • 11 BAB • 75 Pasal • lampiran belum dimuat • dari teks PDF, dicek Claude', ready: true },
       { id: 'pmk-232-2015', level: 'pmk-kmk', num: 'PMK 232/PMK.06/2015', year: 2015, title: 'Pelaksanaan Pengalihan Investasi Pemerintah dalam Pusat Investasi Pemerintah menjadi Penyertaan Modal Negara pada Perusahaan Perseroan (Persero) PT Sarana Multi Infrastruktur', sub: '7 hal • 6 BAB • 10 Pasal • dari teks PDF, dicek Claude', ready: true },
       { id: 'pmk-106-2022', level: 'pmk-kmk', num: 'PMK 106/PMK.04/2022', year: 2022, title: 'Pemungutan Bea Keluar', sub: '46 hal • 9 BAB • 26 Pasal • lampiran formulir tidak disalin • dikonversi agy dari pindaian, dirapikan Claude', ready: true },
       { id: 'pmk-168-2022', level: 'pmk-kmk', num: 'PMK 168/PMK.04/2022', year: 2022, title: 'Jaminan dalam rangka Kepabeanan, Cukai, dan Pajak', sub: '55 hal • 15 BAB • 44 Pasal • lampiran formulir tidak disalin • dikonversi agy dari pindaian, dirapikan Claude', ready: true },
@@ -1707,6 +1711,16 @@
       { id: 'pp-70-2015', level: 'pp', num: 'PP 70/2015', year: 2015, title: 'Jaminan Kecelakaan Kerja dan Jaminan Kematian bagi Pegawai Aparatur Sipil Negara', sub: '36 hal • 8 BAB • 44 Pasal • dengan penjelasan • dari teks PDF, dirapikan Claude • lampiran manfaat dan tabel cacat menyusul', ready: true },
       { id: 'pp-82-2019', level: 'pp', num: 'PP 82/2019', year: 2019, title: 'Perubahan atas PP Nomor 44 Tahun 2015 tentang Penyelenggaraan Program Jaminan Kecelakaan Kerja dan Jaminan Kematian', sub: '11 hal • Pasal I dan II (3 angka) • dengan penjelasan • disusun ulang dari pindaian (OCR ulang), dirapikan Claude', ready: true },
       { id: 'pp-22-2021', level: 'pp', num: 'PP 22/2021', year: 2021, title: 'Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup', sub: '483 hal • 13 BAB • 534 Pasal • dengan penjelasan • Lampiran I–XV belum dimuat', ready: true },
+      { id: 'pp-41-1994', level: 'pp', num: 'PP 41/1994', year: 1994, title: 'Pajak Penghasilan atas Penghasilan dari Transaksi Penjualan Saham di Bursa Efek', sub: '7 hal • 5 Pasal • dengan penjelasan • dari teks PDF', ready: true },
+      { id: 'pp-14-1997', level: 'pp', num: 'PP 14/1997', year: 1997, title: 'Perubahan atas PP 41/1994 tentang Pajak Penghasilan atas Penghasilan dari Transaksi Penjualan Saham di Bursa Efek', sub: '8 hal • 2 Pasal • dengan penjelasan • dari teks PDF', ready: true },
+      { id: 'pp-51-2008', level: 'pp', num: 'PP 51/2008', year: 2008, title: 'Pajak Penghasilan atas Penghasilan dari Usaha Jasa Konstruksi', sub: '10 hal • 12 Pasal • dengan penjelasan • dari teks PDF', ready: true },
+      { id: 'pp-40-2009', level: 'pp', num: 'PP 40/2009', year: 2009, title: 'Perubahan atas PP 51/2008 tentang Pajak Penghasilan atas Penghasilan dari Usaha Jasa Konstruksi', sub: '9 hal • 2 Pasal • dengan penjelasan • dari teks PDF', ready: true },
+      { id: 'pp-9-2022', level: 'pp', num: 'PP 9/2022', year: 2022, title: 'Perubahan Kedua atas PP 51/2008 tentang Pajak Penghasilan atas Penghasilan dari Usaha Jasa Konstruksi', sub: '12 hal • 2 Pasal • dengan penjelasan • diketik ulang dari gambar halaman', ready: true },
+      { id: 'pp-131-2000', level: 'pp', num: 'PP 131/2000', year: 2000, title: 'Pajak Penghasilan atas Bunga Deposito dan Tabungan serta Diskonto Sertifikat Bank Indonesia', sub: '10 hal • 7 Pasal • dengan penjelasan • dari teks PDF', ready: true },
+      { id: 'pp-132-2000', level: 'pp', num: 'PP 132/2000', year: 2000, title: 'Pajak Penghasilan atas Hadiah Undian', sub: '5 hal • 6 Pasal • dengan penjelasan • dari teks PDF', ready: true },
+      { id: 'pp-19-2009', level: 'pp', num: 'PP 19/2009', year: 2009, title: 'Pajak Penghasilan atas Dividen yang Diterima atau Diperoleh Wajib Pajak Orang Pribadi Dalam Negeri', sub: '5 hal • 4 Pasal • dengan penjelasan • dari teks PDF', ready: true },
+      { id: 'pp-68-2009', level: 'pp', num: 'PP 68/2009', year: 2009, title: 'Tarif Pajak Penghasilan Pasal 21 atas Penghasilan berupa Uang Pesangon, Uang Manfaat Pensiun, Tunjangan Hari Tua, dan Jaminan Hari Tua yang Dibayarkan Sekaligus', sub: '14 hal • 13 Pasal • dengan penjelasan • dari teks PDF', ready: true },
+      { id: 'pp-91-2021', level: 'pp', num: 'PP 91/2021', year: 2021, title: 'Pajak Penghasilan atas Penghasilan berupa Bunga Obligasi yang Diterima atau Diperoleh Wajib Pajak Dalam Negeri dan Bentuk Usaha Tetap', sub: '11 hal • 8 Pasal • dengan penjelasan • diketik ulang dari gambar halaman', ready: true },
       { id: 'pp-35-2023', level: 'pp', num: 'PP 35/2023', year: 2023, title: 'Ketentuan Umum Pajak Daerah dan Retribusi Daerah', sub: '160 hal • 6 BAB • 140 Pasal • dengan penjelasan • dikonversi agy, dicek Claude', ready: true },
       { id: 'pp-99-2013', level: 'pp', num: 'PP 99/2013', year: 2013, title: 'Pengelolaan Aset Jaminan Sosial Ketenagakerjaan', sub: '55 hal • 8 BAB • 66 Pasal • dengan penjelasan • dari teks PDF, dirapikan Claude', ready: true },
       { id: 'pp-60-2008', level: 'pp', num: 'PP 60/2008', year: 2008, title: 'Sistem Pengendalian Intern Pemerintah', sub: '128 hal • 4 BAB • 61 Pasal', ready: true },
@@ -2193,7 +2207,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261224-499`;
+        s.src = `data/${folder}/${id}.js?v=20261224-513`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -2436,6 +2450,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261224-46"></script>
+  <script src="assets/topik.js?p=20261224-47"></script>
 </body>
 </html>
