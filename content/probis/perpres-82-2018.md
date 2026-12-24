@@ -1446,6 +1446,8 @@ Ditetapkan di Jakarta
 
 pada tanggal 17 September 2018
 
+PRESIDEN REPUBLIK INDONESIA,
+
 ttd.
 
 JOKO WIDODO
