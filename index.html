@@ -1330,6 +1330,7 @@
       { id: 'pojk-2-2018', level: 'lainnya', num: 'POJK 2/POJK.03/2018', year: 2018, title: 'Penetapan Bank Sistemik dan Capital Surcharge', sub: '17 hal • 6 BAB • 18 Pasal • dengan penjelasan • dicabut POJK 5/2024', ready: true, revoked: true },
       { id: 'pojk-5-2024', level: 'lainnya', num: 'POJK 5/2024', year: 2024, title: 'Penetapan Status Pengawasan dan Penanganan Permasalahan Bank Umum', sub: '78 hal • 7 BAB • 140 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'pojk-22-2026', level: 'lainnya', num: 'POJK 22/2026', year: 2026, title: 'Perubahan atas POJK Nomor 5 Tahun 2024 tentang Penetapan Status Pengawasan dan Penanganan Permasalahan Bank Umum', sub: '18 hal • Pasal I dan II • dengan penjelasan dan lampiran • konversi Python, teks asli PDF', ready: true },
+      { id: 'plps-2-2024', level: 'lainnya', num: 'PLPS 2/2024', year: 2024, title: 'Rencana Resolusi bagi Bank Umum', sub: '24 hal • 13 BAB • 31 Pasal • dengan penjelasan • OCR ulang dari PDF pindaian, dicek Claude', ready: true },
       { id: 'pbi-13-2024', level: 'lainnya', num: 'PBI 13/2024', year: 2024, title: 'Kebijakan Makroprudensial', sub: '24 hal • 9 BAB • 45 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'pbi-9-2025', level: 'lainnya', num: 'PBI 9/2025', year: 2025, title: 'Kebijakan Insentif Likuiditas Makroprudensial', sub: '12 hal • 10 BAB • 20 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'pbi-9-2024', level: 'lainnya', num: 'PBI 9/2024', year: 2024, title: 'Pengelolaan Lalu Lintas Devisa', sub: '20 hal • 7 BAB • 33 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
@@ -1410,6 +1411,8 @@
       { id: 'pmk-118-2024', level: 'pmk-kmk', num: 'PMK 118/2024', year: 2024, title: 'Tata Cara Pembetulan, Keberatan, Pengurangan, Penghapusan, dan Pembatalan di Bidang Perpajakan', sub: '473 hal • 9 BAB • 64 Pasal • lampiran (hal 67–473) belum dimuat • konversi Python, teks asli PDF', ready: true },
       { id: 'pmk-71-2026', level: 'pmk-kmk', num: 'PMK 71/2026', year: 2026, title: 'Perubahan atas PMK Nomor 118 Tahun 2024 tentang Tata Cara Pembetulan, Keberatan, Pengurangan, Penghapusan, dan Pembatalan di Bidang Perpajakan', sub: '265 hal • Pasal I dan II • lampiran (hal 16–265) belum dimuat • konversi Python, teks asli PDF', ready: true },
       { id: 'pmk-177-2022', level: 'pmk-kmk', num: 'PMK 177/PMK.03/2022', year: 2022, title: 'Tata Cara Pemeriksaan Bukti Permulaan Tindak Pidana di Bidang Perpajakan', sub: '67 hal • 11 BAB • 32 Pasal • lampiran A–K (hal 28–67) belum dimuat • OCR dirapikan Claude', ready: true },
+      { id: 'pmk-35-2019', level: 'pmk-kmk', num: 'PMK 35/PMK.03/2019', year: 2019, title: 'Penentuan Bentuk Usaha Tetap', sub: '13 hal • 13 Pasal • dari OCR PDF, dicek Claude', ready: true },
+      { id: 'pmk-192-2018', level: 'pmk-kmk', num: 'PMK 192/PMK.03/2018', year: 2018, title: 'Pelaksanaan Pengkreditan Pajak atas Penghasilan dari Luar Negeri', sub: '26 hal • 14 Pasal • dengan lampiran contoh penghitungan (tabel) • konversi Python, teks asli PDF', ready: true },
       { id: 'pmk-94-2025', level: 'pmk-kmk', num: 'PMK 94/2025', year: 2025, title: 'Penjualan Surat Utang Negara dengan Cara Pengumpulan Pemesanan di Pasar Perdana Domestik', sub: '15 hal • 9 BAB • 26 Pasal • konversi Python, teks asli PDF elektronik', ready: true },
       { id: 'pmk-36-2017', level: 'pmk-kmk', num: 'PMK 36/PMK.08/2017', year: 2017, title: 'Transaksi Lindung Nilai dalam Pengelolaan Utang Pemerintah', sub: '14 hal • 11 BAB • 28 Pasal • konversi Python, OCR dibetulkan Claude', ready: true },
       { id: 'pmk-110-2025', level: 'pmk-kmk', num: 'PMK 110/2025', year: 2025, title: 'Dana Operasional Badan Penyelenggara Jaminan Sosial Kesehatan Tahun 2026', sub: '4 hal • 6 Pasal • konversi Python dari PDF elektronik', ready: true },
@@ -2248,7 +2251,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261224-554`;
+        s.src = `data/${folder}/${id}.js?v=20261224-557`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -2491,6 +2494,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261224-65"></script>
+  <script src="assets/topik.js?p=20261224-66"></script>
 </body>
 </html>
