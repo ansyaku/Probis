@@ -57,13 +57,11 @@ window.TOPIK = [
       { nama: 'Perencanaan dan penganggaran', items: ['uu-25-2004', 'pp-17-2017', 'permen-ppn-4-2026', 'pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026', 'pmk-73-2025', 'pmk-139-2024'] },
       { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024'] },
       { nama: 'Pembiayaan dan utang negara', items: ['uu-24-2002', 'uu-19-2008', 'pp-10-2011', 'pp-23-2003', 'pp-16-2023', 'pp-38-2025', 'pmk-88-2024', 'pmk-117-2022', 'pmk-69-2023', 'pmk-94-2025', 'pmk-36-2017'] },
-      { nama: 'Kerja sama pemerintah dan badan usaha (KPBU) dan penjaminan infrastruktur', items: ['perpres-38-2015', 'perpres-78-2010', 'satu-pp-35-2009', 'pp-35-2009', 'pp-50-2016', 'pp-55-2020', 'pmk-148-2022', 'pmk-68-2024', 'pmk-174-2016'] },
-      { nama: 'Kekayaan negara, piutang, dan lelang', items: ['satu-pp-27-2014', 'satu-uu-19-2003', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016', 'pp-63-2019', 'perpres-75-2017', 'perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'stb-189-1908', 'pmk-122-2023', 'pmk-86-2024', 'pmk-140-2020', 'pmk-207-2022', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021'] },
-      { nama: 'Investasi pemerintah dan dana abadi pendidikan (LPDP)', items: ['pmk-53-2020', 'perpres-111-2021', 'pmk-238-2010', 'pmk-47-2020'] },
+      { nama: 'Kerja sama pemerintah dan badan usaha (KPBU)', items: ['perpres-38-2015', 'pmk-68-2024'] },
+      { nama: 'Kekayaan negara, piutang, dan lelang', items: ['satu-pp-27-2014', 'perpres-75-2017', 'perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'stb-189-1908', 'pmk-122-2023', 'pmk-86-2024', 'pmk-140-2020', 'pmk-207-2022', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021'] },
       { nama: 'Penilaian kekayaan negara dan SDA', items: ['pmk-99-2024', 'perdirjen-kn-5-2021', 'perpres-75-2017'] },
       { nama: 'Subsidi, kompensasi, dan kewajiban pelayanan publik (PSO)', items: ['pmk-20-2025', 'pmk-166-2023', 'pmk-73-2025', 'pmk-2-2024', 'pmk-97-2022', 'pmk-84-2016', 'pmk-173-2013'] },
       { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-1-2024', 'pmk-2-2024'] },
-      { nama: 'BLU khusus Kemenkeu (BPDP, BPDLH)', items: ['pp-24-2015', 'perpres-132-2024', 'pp-46-2017', 'perpres-77-2018'] },
       { nama: 'Organisasi, proses bisnis, dan SOP Kementerian Keuangan', items: ['satu-pmk-131-2015', 'pmk-131-2015', 'pmk-128-2020', 'kmk-158-2020', 'kmk-269-2021'] }
     ] },
   { key: 'perpajakan', nama: 'Perpajakan', ikon: '🧾', warna: '#6b3d8a', ket: 'Ketentuan umum perpajakan, PPh, PPN dan PPnBM, bea meterai, pajak daerah, fasilitas, dan pajak minimum global',
@@ -114,12 +112,15 @@ window.TOPIK = [
       { nama: 'Penyertaan modal negara dan holding', items: ['satu-pp-18-1973', 'satu-pp-35-2009', 'pp-16-2025', 'pp-15-2025', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016', 'pp-33-2005', 'pp-59-2009', 'satu-pp-66-2007', 'pp-66-2007', 'pp-75-2008', 'pp-53-2020', 'pp-18-1973', 'pp-15-2020', 'pp-20-2020', 'pp-67-2020', 'pp-72-2020', 'pp-102-2021', 'pp-60-2023', 'pp-16-2024', 'pp-43-2022', 'pp-51-2022', 'pp-63-2022', 'satu-pp-41-1970', 'pp-41-1970', 'pp-44-2023'] },
       { nama: 'Lembaga Pengelola Investasi (INA)', items: ['pp-74-2020', 'pp-73-2020', 'pp-49-2021'] }
     ] },
-  { key: 'smv', nama: 'SMV', ikon: '🏗️', warna: '#4a5d73', ket: 'Special Mission Vehicle Kemenkeu: PT SMI, PT SMF, PT PII, dan LPEI',
+  { key: 'smv', nama: 'SMV', ikon: '🏗️', warna: '#4a5d73', ket: 'Special Mission Vehicle dan investasi pemerintah Kemenkeu: PT SMI, PT SMF, PT PII, LPEI, LPDP, BPDP, dan BPDLH',
     sub: [
       { nama: 'PT Sarana Multi Infrastruktur (SMI)', items: ['satu-pp-66-2007', 'pp-66-2007', 'pp-75-2008', 'pp-53-2020', 'pmk-232-2015', 'pmk-174-2016', 'pmk-80-2022'] },
       { nama: 'PT Sarana Multigriya Finansial (SMF) dan pembiayaan sekunder perumahan', items: ['satu-perpres-19-2005', 'perpres-19-2005', 'perpres-1-2008', 'perpres-101-2016', 'perpres-100-2020', 'pmk-111-2021'] },
       { nama: 'PT Penjaminan Infrastruktur Indonesia (PII)', items: ['satu-pp-35-2009', 'pp-35-2009', 'pp-50-2016', 'pp-55-2020', 'perpres-78-2010', 'pmk-148-2022'] },
-      { nama: 'Lembaga Pembiayaan Ekspor Indonesia (LPEI)', items: ['uu-2-2009', 'pp-43-2019', 'pmk-58-2020', 'pmk-144-2021', 'pmk-183-2021', 'pmk-208-2021', 'pmk-198-2018'] }
+      { nama: 'Lembaga Pembiayaan Ekspor Indonesia (LPEI)', items: ['uu-2-2009', 'pp-43-2019', 'pmk-58-2020', 'pmk-144-2021', 'pmk-183-2021', 'pmk-208-2021', 'pmk-198-2018'] },
+      { nama: 'Investasi pemerintah', items: ['pp-63-2019', 'pmk-53-2020'] },
+      { nama: 'LPDP dan dana abadi pendidikan', items: ['perpres-111-2021', 'pmk-238-2010', 'pmk-47-2020'] },
+      { nama: 'BLU pengelola dana (BPDP dan BPDLH)', items: ['pp-24-2015', 'perpres-132-2024', 'pp-46-2017', 'perpres-77-2018'] }
     ] },
   { key: 'spasial', nama: 'Spasial', ikon: '🗺️', warna: '#8a4b2a', ket: 'Agraria, tata ruang, kawasan, dan perkotaan',
     sub: [
