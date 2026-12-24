@@ -1204,6 +1204,7 @@
     ];
     // Contoh: { id: 'contoh-2026', level: 'lainnya', num: 'SOP-1/IJ/2026', year: 2026, title: '...', sub: '12 hal • ...', ready: true }
     const catalogRows = [
+      { id: 'satu-pojk-1-2016', level: 'satu-naskah', num: 'POJK 1/POJK.05/2016 jo. 36/POJK.05/2016', year: 2016, title: 'Susunan Dalam Satu Naskah - Peraturan Otoritas Jasa Keuangan Nomor 1/POJK.05/2016 tentang Investasi Surat Berharga Negara bagi Lembaga Jasa Keuangan Non-Bank', sub: 'POJK 1/2016 jo. POJK 36/2016 • disisipkan 1 • konsolidasi tidak resmi', ready: true },
       { id: 'satu-perpres-191-2014', level: 'satu-naskah', num: 'Perpres 191/2014 jo. 43/2018 jo. 69/2021 jo. 117/2021', year: 2014, title: 'Susunan Dalam Satu Naskah - Peraturan Presiden Nomor 191 Tahun 2014 tentang Penyediaan, Pendistribusian dan Harga Jual Eceran Bahan Bakar Minyak', sub: 'Perpres 191/2014 jo. Perpres 43/2018 jo. Perpres 69/2021 jo. Perpres 117/2021 • diubah 5, disisipkan 6 • konsolidasi tidak resmi', ready: true },
       { id: 'satu-perpres-104-2007', level: 'satu-naskah', num: 'Perpres 104/2007 jo. 70/2021', year: 2007, title: 'Susunan Dalam Satu Naskah - Peraturan Presiden Nomor 104 Tahun 2007 tentang Penyediaan, Pendistribusian, dan Penetapan Harga LPG Tabung 3 Kilogram', sub: 'Perpres 104/2007 jo. Perpres 70/2021 • diubah 2, disisipkan 3 • konsolidasi tidak resmi', ready: true },
       { id: 'satu-pp-18-1973', level: 'satu-naskah', num: 'PP 18/1973 jo. 15/2020', year: 1973, title: 'Susunan Dalam Satu Naskah - Peraturan Pemerintah Nomor 18 Tahun 1973 tentang Penyertaan Modal Negara untuk Pendirian Perusahaan Perseroan dalam Bidang Pengembangan Usaha Swasta Nasional', sub: 'PP 18/1973 jo. PP 15/2020 • diubah 1 • konsolidasi tidak resmi', ready: true },
@@ -1320,6 +1321,12 @@
       { id: 'permenhub-30-2021', level: 'lainnya', num: 'Permenhub PM 30/2021', year: 2021, title: 'Standar Pelayanan Minimal Penumpang Angkutan Udara', sub: '61 hal • 9 BAB • 27 Pasal • disusun ulang dari pindaian (OCR ulang), dirapikan Claude • lampiran format SOP tidak disalin', ready: true },
       { id: 'permenhub-77-2011', level: 'lainnya', num: 'Permenhub PM 77/2011', year: 2011, title: 'Tanggung Jawab Pengangkut Angkutan Udara', sub: '17 hal • 10 BAB • 29 Pasal • disusun ulang dari pindaian (OCR ulang), dirapikan Claude', ready: true },
       { id: 'inpres-6-2016', level: 'lainnya', num: 'Inpres 6/2016', year: 2016, title: 'Percepatan Pengembangan Industri Farmasi dan Alat Kesehatan', sub: '7 hal • 14 diktum (PERTAMA s.d. KEEMPATBELAS) • disusun ulang dari pindaian (OCR ulang), dirapikan Claude', ready: true },
+      { id: 'pojk-30-2024', level: 'lainnya', num: 'POJK 30/2024', year: 2024, title: 'Konglomerasi Keuangan dan Perusahaan Induk Konglomerasi Keuangan', sub: '64 hal • 20 BAB • 100 Pasal • dengan penjelasan • dari teks PDF, dirapikan Claude', ready: true },
+      { id: 'plps-1-2024', level: 'lainnya', num: 'PLPS 1/2024', year: 2024, title: 'Premi Program Restrukturisasi Perbankan', sub: '23 hal • 8 BAB • 28 Pasal • dengan penjelasan • disusun ulang dari pindaian (OCR ulang), dirapikan Claude • lampiran tabel persentase premi menyusul', ready: true },
+      { id: 'pojk-1-2016', level: 'lainnya', num: 'POJK 1/POJK.05/2016', year: 2016, title: 'Investasi Surat Berharga Negara bagi Lembaga Jasa Keuangan Non-Bank', sub: '10 hal • 7 Pasal • dengan penjelasan • dari teks PDF, dirapikan Claude', ready: true },
+      { id: 'pojk-36-2016', level: 'lainnya', num: 'POJK 36/POJK.05/2016', year: 2016, title: 'Perubahan atas POJK Nomor 1 Tahun 2016 tentang Investasi Surat Berharga Negara bagi Lembaga Jasa Keuangan Non-Bank', sub: '4 hal • Pasal I dan II • dari teks PDF, dirapikan Claude', ready: true },
+      { id: 'pojk-17-2023', level: 'lainnya', num: 'POJK 17/2023', year: 2023, title: 'Penerapan Tata Kelola bagi Bank Umum', sub: '96 hal • 23 BAB • 143 Pasal • dengan penjelasan • disusun ulang dengan OCR (lapisan teks PDF rusak), dirapikan Claude', ready: true },
+      { id: 'pojk-26-2025', level: 'lainnya', num: 'POJK 26/2025', year: 2025, title: 'Pengelolaan Aset dan Liabilitas Perusahaan Asuransi dan Perusahaan Reasuransi', sub: '77 hal • 12 BAB • 87 Pasal • dengan penjelasan • dari teks PDF, dirapikan Claude', ready: true },
       { id: 'stb-189-1908', level: 'lainnya', num: 'Stb. 1908-189', year: 1908, title: 'Peraturan Lelang (Vendu Reglement)', sub: '12 hal • 44 Pasal • terjemahan tidak resmi • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'kmk-158-2020', level: 'lainnya', num: 'KMK 158/KMK.01/2020', year: 2020, title: 'Peta Proses Bisnis Kementerian Keuangan', sub: '11 hal • Kode proses Level 0–2: manajemen (M), utama (I), dan pendukung (P)', ready: true },
       { id: 'kmk-1-km9-2025', level: 'pmk-kmk', num: 'KMK 1/KM.9/2025', year: 2025, title: 'Petunjuk Pelaksanaan Sistem Pengendalian Intern Terintegrasi di Lingkungan Kementerian Keuangan', sub: '89 hal • Penerapan SPI, RCM, pengawasan tiga lini, pelaporan, dan pembinaan UKI', ready: true },
@@ -1439,6 +1446,7 @@
       { id: 'pmk-47-2020', level: 'pmk-kmk', num: 'PMK 47/PMK.01/2020', year: 2020, title: 'Organisasi dan Tata Kerja Lembaga Pengelola Dana Pendidikan', sub: '28 hal • 9 BAB • 89 Pasal • bagan organisasi sebagai gambar • disusun ulang dari pindaian (OCR ulang), dikoreksi Claude', ready: true },
       { id: 'pmk-15-2017', level: 'pmk-kmk', num: 'PMK 15/PMK.010/2017', year: 2017, title: 'Besar Santunan dan Iuran Wajib Dana Pertanggungan Wajib Kecelakaan Penumpang', sub: '8 hal • 12 Pasal • disusun ulang dari pindaian (OCR ulang), dirapikan Claude', ready: true },
       { id: 'pmk-16-2017', level: 'pmk-kmk', num: 'PMK 16/PMK.010/2017', year: 2017, title: 'Besar Santunan dan Sumbangan Wajib Dana Kecelakaan Lalu Lintas Jalan', sub: '8 hal • 9 Pasal • disusun ulang dari pindaian (OCR ulang), dirapikan Claude', ready: true },
+      { id: 'pmk-33-2020', level: 'pmk-kmk', num: 'PMK 33/PMK.010/2020', year: 2020, title: 'Tata Cara Pemberian Pinjaman dari Pemerintah kepada Lembaga Penjamin Simpanan', sub: '34 hal • 9 BAB • 52 Pasal • dari teks PDF (OCR bawaan), dirapikan Claude • lampiran formulir tidak disalin', ready: true },
       { id: 'pmk-10-2015', level: 'pmk-kmk', num: 'PMK 10/PMK.09/2015', year: 2015, title: 'Standar Reviu atas Laporan Keuangan Bendahara Umum Negara', sub: '198 hal • 5 Pasal • Standar Reviu, Juknis Reviu, Format 1–18', ready: true },
       { id: 'pmk-255-2015', level: 'pmk-kmk', num: 'PMK 255/PMK.09/2015', year: 2015, title: 'Standar Reviu atas Laporan Keuangan Kementerian Negara/Lembaga', sub: '166 hal • 5 Pasal • Standar Reviu, Juknis Reviu, Format 1–14', ready: true },
       { id: 'pmk-239-2016', level: 'pmk-kmk', num: 'PMK 239/PMK.09/2016', year: 2016, title: 'Evaluasi atas Implementasi Sistem Akuntabilitas Kinerja Instansi Pemerintah di Lingkungan Kementerian Keuangan', sub: '9 hal • 5 BAB • 12 Pasal', ready: true },
@@ -2067,7 +2075,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261224-332`;
+        s.src = `data/${folder}/${id}.js?v=20261224-349`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -2310,6 +2318,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261224-38"></script>
+  <script src="assets/topik.js?p=20261224-39"></script>
 </body>
 </html>
