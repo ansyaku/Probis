@@ -1204,6 +1204,11 @@
     ];
     // Contoh: { id: 'contoh-2026', level: 'lainnya', num: 'SOP-1/IJ/2026', year: 2026, title: '...', sub: '12 hal • ...', ready: true }
     const catalogRows = [
+      { id: 'satu-perpres-191-2014', level: 'satu-naskah', num: 'Perpres 191/2014 jo. 43/2018 jo. 69/2021 jo. 117/2021', year: 2014, title: 'Susunan Dalam Satu Naskah - Peraturan Presiden Nomor 191 Tahun 2014 tentang Penyediaan, Pendistribusian dan Harga Jual Eceran Bahan Bakar Minyak', sub: 'Perpres 191/2014 jo. Perpres 43/2018 jo. Perpres 69/2021 jo. Perpres 117/2021 • diubah 5, disisipkan 6 • konsolidasi tidak resmi', ready: true },
+      { id: 'satu-perpres-104-2007', level: 'satu-naskah', num: 'Perpres 104/2007 jo. 70/2021', year: 2007, title: 'Susunan Dalam Satu Naskah - Peraturan Presiden Nomor 104 Tahun 2007 tentang Penyediaan, Pendistribusian, dan Penetapan Harga LPG Tabung 3 Kilogram', sub: 'Perpres 104/2007 jo. Perpres 70/2021 • diubah 2, disisipkan 3 • konsolidasi tidak resmi', ready: true },
+      { id: 'satu-pp-18-1973', level: 'satu-naskah', num: 'PP 18/1973 jo. 15/2020', year: 1973, title: 'Susunan Dalam Satu Naskah - Peraturan Pemerintah Nomor 18 Tahun 1973 tentang Penyertaan Modal Negara untuk Pendirian Perusahaan Perseroan dalam Bidang Pengembangan Usaha Swasta Nasional', sub: 'PP 18/1973 jo. PP 15/2020 • diubah 1 • konsolidasi tidak resmi', ready: true },
+      { id: 'satu-permenhub-118-2018', level: 'satu-naskah', num: 'Permenhub PM 118/2018 jo. PM 17/2019', year: 2018, title: 'Susunan Dalam Satu Naskah - Peraturan Menteri Perhubungan Nomor PM 118 Tahun 2018 tentang Penyelenggaraan Angkutan Sewa Khusus', sub: 'PM 118/2018 jo. PM 17/2019 • diubah 1 • konsolidasi tidak resmi', ready: true },
+      { id: 'satu-permenhub-77-2011', level: 'satu-naskah', num: 'Permenhub PM 77/2011 jo. PM 92/2011', year: 2011, title: 'Susunan Dalam Satu Naskah - Peraturan Menteri Perhubungan Nomor PM 77 Tahun 2011 tentang Tanggung Jawab Pengangkut Angkutan Udara', sub: 'PM 77/2011 jo. PM 92/2011 • diubah 3 • konsolidasi tidak resmi', ready: true },
       { id: 'satu-uu-23-2007', level: 'satu-naskah', num: 'UU 23/2007 jo. UU 6/2023', year: 2023, title: 'Susunan Dalam Satu Naskah - Perkeretaapian', sub: 'Satu naskah • Pasal 56 UU 11/2020 lalu Perpu 2/2022 distabilo, dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-22-2009', level: 'satu-naskah', num: 'UU 22/2009 jo. UU 6/2023', year: 2023, title: 'Susunan Dalam Satu Naskah - Lalu Lintas dan Angkutan Jalan', sub: 'Satu naskah • Pasal 55 UU 11/2020 lalu Perpu 2/2022 distabilo, dengan penjelasan Perpu', ready: true },
       { id: 'satu-uu-17-2019', level: 'satu-naskah', num: 'UU 17/2019 jo. UU 6/2023', year: 2023, title: 'Susunan Dalam Satu Naskah - Sumber Daya Air', sub: 'Satu naskah • Pasal 53 UU 11/2020 lalu Perpu 2/2022 distabilo, dengan penjelasan Perpu', ready: true },
@@ -2059,7 +2064,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261224-291`;
+        s.src = `data/${folder}/${id}.js?v=20261224-326`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -2302,6 +2307,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261224-37"></script>
+  <script src="assets/topik.js?p=20261224-38"></script>
 </body>
 </html>

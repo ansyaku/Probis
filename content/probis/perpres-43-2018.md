@@ -16,11 +16,7 @@ halaman: 6
 
 **TENTANG**
 
-**PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 191 TAHUN 2014**
-
-**TENTANG PENYEDIAAN, PENDISTRIBUSIAN DAN HARGA JUAL ECERAN**
-
-**BAHAN BAKAR MINYAK**
+**PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 191 TAHUN 2014 TENTANG PENYEDIAAN, PENDISTRIBUSIAN DAN HARGA JUAL ECERAN BAHAN BAKAR MINYAK**
 
 **DENGAN RAHMAT TUHAN YANG MAHA ESA**
 
@@ -64,7 +60,7 @@ Beberapa ketentuan dalam Peraturan Presiden Nomor 191 Tahun 2014 tentang Penyedi
 
 (5) Jenis BBM Umum sebagaimana dimaksud dalam Pasal 2 huruf c terdiri atas seluruh jenis BBM di luar Jenis BBM Tertentu dan Jenis BBM Khusus Penugasan sebagaimana dimaksud dalam Pasal 2 huruf a dan huruf b.
 
-. Ketentuan Pasal 14 diubah sehingga berbunyi sebagai berikut:
+2. Ketentuan Pasal 14 diubah sehingga berbunyi sebagai berikut:
 
 **Pasal 14**
 
