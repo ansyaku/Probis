@@ -192,7 +192,8 @@ window.SN_MENCAKUP = {'satu-permen-esdm-25-2018': ['permen-esdm-25-2018', 'perme
   // Hitungan: naskah tayang di katalog vs yang sudah masuk salah satu topik.
   // Terpetakan = id ada di items, tercakup Satu Naskah yang terpetakan, atau Satu Naskah yang mencakup naskah terpetakan.
   function hitung() {
-    const semua = (typeof catalogRows !== 'undefined' ? catalogRows : []).filter(r => r.ready && !r.revoked);
+    const katalog = (typeof catalogRows !== 'undefined' ? catalogRows : []).filter(r => r.ready);
+    const semua = katalog.filter(r => !r.revoked);
     const ids = new Set(window.TOPIK.flatMap(t => t.sub.flatMap(s => s.items)));
     const cakup = window.SN_MENCAKUP || {};
     for (const [sn, isi] of Object.entries(cakup)) {
@@ -200,14 +201,16 @@ window.SN_MENCAKUP = {'satu-permen-esdm-25-2018': ['permen-esdm-25-2018', 'perme
       else if (isi.some(i => ids.has(i))) { ids.add(sn); isi.forEach(i => ids.add(i)); }
     }
     const belum = semua.filter(r => !ids.has(r.id)).sort((x, y) => (x.level + x.num).localeCompare(y.level + y.num, 'id', { numeric: true }));
-    return { total: semua.length, petakan: semua.length - belum.length, belum };
+    return { katalog: katalog.length, dicabut: katalog.length - semua.length, total: semua.length, petakan: semua.length - belum.length, belum };
   }
 
   function bilah() {
     const h = hitung();
     const pct = h.total ? Math.round(h.petakan / h.total * 100) : 0;
     return `<div class="topik-hitung">
-      <span class="th-chip">📚 <b>${h.total}</b> naskah di katalog</span>
+      <span class="th-chip">📚 <b>${h.katalog}</b> naskah di katalog</span>
+      ${h.dicabut ? `<span class="th-chip">🚫 <b>${h.dicabut}</b> dicabut, tidak dihitung</span>` : ''}
+      <span class="th-chip">📖 <b>${h.total}</b> berlaku</span>
       <span class="th-chip ok">✓ <b>${h.petakan}</b> terpetakan (${pct}%)</span>
       ${h.belum.length ? `<button class="th-chip belum" onclick="this.parentNode.nextElementSibling.hidden=!this.parentNode.nextElementSibling.hidden">⚠ <b>${h.belum.length}</b> belum terpetakan ▾</button>` : '<span class="th-chip ok">Semua naskah sudah terpetakan</span>'}
     </div>
