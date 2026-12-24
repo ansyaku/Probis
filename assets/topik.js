@@ -178,9 +178,36 @@ window.SN_MENCAKUP = {'satu-permen-esdm-25-2018': ['permen-esdm-25-2018', 'perme
   const jumlah = t => new Set(t.sub.flatMap(s => isiSub(s).map(r => r.id))).size;
   const SN = 'Susunan Dalam Satu Naskah - ';
 
+  // Hitungan: naskah tayang di katalog vs yang sudah masuk salah satu topik.
+  // Terpetakan = id ada di items, tercakup Satu Naskah yang terpetakan, atau Satu Naskah yang mencakup naskah terpetakan.
+  function hitung() {
+    const semua = (typeof catalogRows !== 'undefined' ? catalogRows : []).filter(r => r.ready && !r.revoked);
+    const ids = new Set(window.TOPIK.flatMap(t => t.sub.flatMap(s => s.items)));
+    const cakup = window.SN_MENCAKUP || {};
+    for (const [sn, isi] of Object.entries(cakup)) {
+      if (ids.has(sn)) isi.forEach(i => ids.add(i));
+      else if (isi.some(i => ids.has(i))) { ids.add(sn); isi.forEach(i => ids.add(i)); }
+    }
+    const belum = semua.filter(r => !ids.has(r.id)).sort((x, y) => (x.level + x.num).localeCompare(y.level + y.num, 'id', { numeric: true }));
+    return { total: semua.length, petakan: semua.length - belum.length, belum };
+  }
+
+  function bilah() {
+    const h = hitung();
+    const pct = h.total ? Math.round(h.petakan / h.total * 100) : 0;
+    return `<div class="topik-hitung">
+      <span class="th-chip">📚 <b>${h.total}</b> naskah di katalog</span>
+      <span class="th-chip ok">✓ <b>${h.petakan}</b> terpetakan (${pct}%)</span>
+      ${h.belum.length ? `<button class="th-chip belum" onclick="this.parentNode.nextElementSibling.hidden=!this.parentNode.nextElementSibling.hidden">⚠ <b>${h.belum.length}</b> belum terpetakan ▾</button>` : '<span class="th-chip ok">Semua naskah sudah terpetakan</span>'}
+    </div>
+    <div class="topik-belum" hidden>${h.belum.map(r => `<button class="topik-naskah" onclick="bukaDariTopik('${r.id}')">
+      <span class="topik-naskah-ikon">${r.level === 'satu-naskah' ? '📚' : '📘'}</span>
+      <span><span class="topik-naskah-no">${esc(r.num)}</span><span class="topik-naskah-judul">${esc(r.title.replace(SN, ''))}</span></span></button>`).join('')}</div>`;
+  }
+
   function rak() {
     const el = document.getElementById('topik-isi');
-    el.innerHTML = `<div class="rak">${window.TOPIK.map(t => `
+    el.innerHTML = bilah() + `<div class="rak">${window.TOPIK.map(t => `
       <button class="buku" style="--warna:${t.warna}" onclick="bukaTopik('${t.key}')">
         <span class="buku-punggung"></span>
         <span class="buku-sampul">
