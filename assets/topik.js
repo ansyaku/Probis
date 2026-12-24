@@ -50,8 +50,9 @@ window.TOPIK = [
       { nama: 'Kepabeanan dan cukai', items: ['satu-uu-10-1995', 'satu-uu-11-1995', 'pmk-158-2017', 'pmk-97-2020', 'satu-pmk-158-2017', 'pp-34-2011'] },
       { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024'] },
       { nama: 'Pembiayaan dan utang negara', items: ['uu-24-2002', 'uu-19-2008', 'pp-10-2011', 'pp-23-2003', 'pp-16-2023', 'pp-38-2025', 'pmk-88-2024', 'pmk-117-2022', 'pmk-69-2023', 'pmk-94-2025', 'pmk-36-2017'] },
-      { nama: 'Kerja sama pemerintah dan badan usaha (KPBU) dan penjaminan infrastruktur', items: ['perpres-38-2015', 'perpres-78-2010', 'satu-pp-35-2009', 'pp-35-2009', 'pp-50-2016', 'pp-55-2020'] },
+      { nama: 'Kerja sama pemerintah dan badan usaha (KPBU) dan penjaminan infrastruktur', items: ['perpres-38-2015', 'perpres-78-2010', 'satu-pp-35-2009', 'pp-35-2009', 'pp-50-2016', 'pp-55-2020', 'pmk-148-2022'] },
       { nama: 'Kekayaan negara, piutang, dan lelang', items: ['satu-pp-27-2014', 'satu-uu-19-2003', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016', 'pp-63-2019', 'perpres-75-2017', 'perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'stb-189-1908', 'pmk-122-2023', 'pmk-86-2024', 'pmk-140-2020', 'pmk-207-2022', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021'] },
+      { nama: 'Investasi pemerintah dan dana abadi pendidikan (LPDP)', items: ['pmk-53-2020', 'perpres-111-2021', 'pmk-238-2010', 'pmk-47-2020'] },
       { nama: 'Penilaian kekayaan negara dan SDA', items: ['pmk-99-2024', 'perdirjen-kn-5-2021', 'perpres-75-2017'] },
       { nama: 'Subsidi, kompensasi, dan kewajiban pelayanan publik (PSO)', items: ['pmk-20-2025', 'pmk-166-2023', 'pmk-73-2025', 'pmk-2-2024', 'pmk-97-2022', 'pmk-84-2016', 'pmk-173-2013'] },
       { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-35-2023', 'pp-1-2024', 'pmk-2-2024'] },
@@ -62,7 +63,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Ketentuan umum dan tata cara perpajakan', items: ['satu-uu-6-1983', 'uu-7-2021', 'satu-pmk-81-2024', 'pmk-81-2024', 'pmk-54-2025', 'pmk-1-2026'] },
       { nama: 'Penagihan pajak', items: ['satu-uu-19-1997', 'uu-19-1997', 'uu-19-2000'] },
-      { nama: 'Pajak penghasilan', items: ['satu-uu-7-1983', 'satu-pp-55-2022', 'pp-55-2022', 'pp-20-2026', 'pp-58-2023', 'pmk-96-2009', 'pmk-168-2023', 'pmk-66-2023', 'pmk-72-2023', 'pmk-51-2025', 'pp-34-2016', 'pp-34-2017'] },
+      { nama: 'Pajak penghasilan', items: ['satu-uu-7-1983', 'satu-pp-55-2022', 'pp-55-2022', 'pp-20-2026', 'pp-58-2023', 'pmk-96-2009', 'pmk-168-2023', 'pmk-66-2023', 'pmk-72-2023', 'pmk-51-2025', 'pp-34-2016', 'pp-34-2017', 'pp-49-2021'] },
       { nama: 'Pajak minimum global', items: ['pmk-136-2024'] },
       { nama: 'Bea meterai', items: ['uu-10-2020'] },
       { nama: 'Pajak pertambahan nilai dan PPnBM', items: ['satu-pmk-48-2023', 'pmk-48-2023', 'pmk-52-2025', 'satu-uu-8-1983', 'satu-pmk-11-2025', 'pmk-11-2025', 'pmk-53-2025', 'pp-49-2022', 'satu-pp-73-2019', 'pp-73-2019', 'pp-74-2021', 'pp-61-2020', 'pmk-59-2024', 'pp-47-2020'] },
@@ -88,9 +89,9 @@ window.TOPIK = [
     ] },
   { key: 'sektor-keuangan', nama: 'Sektor Keuangan', ikon: '🏦', warna: '#1d5c7a', ket: 'Perbankan, OJK, LPS, pasar modal, asuransi, dan stabilitas sistem keuangan',
     sub: [
-      { nama: 'Pengembangan dan penguatan sektor keuangan', items: ['uu-4-2023'] },
+      { nama: 'Pengembangan dan penguatan sektor keuangan', items: ['uu-4-2023', 'pp-43-2025', 'pp-49-2024', 'perpres-114-2020'] },
       { nama: 'Perbankan', items: ['satu-uu-7-1992', 'uu-7-1992', 'uu-10-1998', 'pp-21-2018', 'pp-34-2023'] },
-      { nama: 'Pengawasan jasa keuangan dan penjaminan simpanan', items: ['satu-uu-21-2011', 'satu-uu-24-2004', 'uu-7-2009', 'pp-66-2008', 'pp-33-2020'] },
+      { nama: 'Pengawasan jasa keuangan dan penjaminan simpanan', items: ['satu-uu-21-2011', 'satu-uu-24-2004', 'uu-7-2009', 'pp-66-2008', 'pp-33-2020', 'pmk-27-2026'] },
       { nama: 'Pasar modal dan perdagangan berjangka', items: ['satu-uu-8-1995', 'satu-uu-32-1997', 'uu-10-2011'] },
       { nama: 'Perasuransian dan jaminan', items: ['satu-uu-40-2014', 'uu-42-1999'] },
       { nama: 'Stabilitas sistem keuangan', items: ['satu-uu-9-2016', 'pmk-64-2025', 'perpu-1-2020', 'kmk-872-2018'] },
@@ -103,8 +104,9 @@ window.TOPIK = [
   { key: 'danantara', nama: 'Danantara', ikon: '🏢', warna: '#7a4a1d', ket: 'BUMN, Badan Pengelola Investasi Daya Anagata Nusantara, holding, dan penyertaan modal negara',
     sub: [
       { nama: 'Undang-Undang BUMN', items: ['satu-uu-19-2003', 'uu-19-2003', 'uu-1-2025', 'uu-16-2025'] },
-      { nama: 'Organisasi dan tata kelola Danantara', items: ['satu-pp-10-2025', 'pp-10-2025', 'pp-19-2026'] },
-      { nama: 'Penyertaan modal negara dan holding', items: ['satu-pp-35-2009', 'pp-16-2025', 'pp-15-2025', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016', 'pp-33-2005', 'pp-59-2009', 'satu-pp-66-2007', 'pp-66-2007', 'pp-75-2008', 'pp-53-2020'] }
+      { nama: 'Organisasi dan tata kelola Danantara', items: ['satu-pp-10-2025', 'pp-10-2025', 'pp-19-2026', 'pp-34-2025'] },
+      { nama: 'Penyertaan modal negara dan holding', items: ['satu-pp-35-2009', 'pp-16-2025', 'pp-15-2025', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016', 'pp-33-2005', 'pp-59-2009', 'satu-pp-66-2007', 'pp-66-2007', 'pp-75-2008', 'pp-53-2020'] },
+      { nama: 'Lembaga Pengelola Investasi (INA)', items: ['pp-74-2020', 'pp-73-2020', 'pp-49-2021'] }
     ] },
   { key: 'spasial', nama: 'Spasial', ikon: '🗺️', warna: '#8a4b2a', ket: 'Agraria, tata ruang, kawasan, dan perkotaan',
     sub: [
