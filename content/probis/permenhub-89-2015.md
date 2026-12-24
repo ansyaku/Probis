@@ -144,7 +144,7 @@ a. bandar udara untuk keberangkatan dan tujuan tidak dapat digunakan operasional
 
 b. lingkungan menuju bandar udara atau landasan terganggu fungsinya misalnya retak, banjir, atau kebakaran;
 
-c. terjadinya antrian pesawat udara lepas landas (take off, mendarat (landing), atau alokasi waktu keberangkatan (departure alat time) di bandar udara; atau
+c. terjadinya antrian pesawat udara lepas landas (take off, mendarat (landing), atau alokasi waktu keberangkatan (departure slot time) di bandar udara; atau
 
 d. keterlambatan pengisian bahan bakar (refuelling).
 
