@@ -1324,6 +1324,8 @@
       { id: 'permen-esdm-50-2018', level: 'lainnya', num: 'Permen ESDM 50/2018', year: 2018, title: 'Perubahan atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 25 Tahun 2018 tentang Pengusahaan Pertambangan Mineral dan Batubara', sub: '6 hal • Pasal I dan II (2 angka) • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'permen-esdm-17-2020', level: 'lainnya', num: 'Permen ESDM 17/2020', year: 2020, title: 'Perubahan Ketiga atas Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 25 Tahun 2018 tentang Pengusahaan Pertambangan Mineral dan Batubara', sub: '10 hal • Pasal I dan II (8 angka) • hal 1 dibaca dari gambar • Lampiran I–II tidak ada di PDF sumber • belum dikoreksi agy', ready: true },
       { id: 'keppres-1-2025', level: 'lainnya', num: 'Keppres 1/2025', year: 2025, title: 'Satuan Tugas Percepatan Hilirisasi dan Ketahanan Energi Nasional', sub: '6 hal • 14 Pasal • dibaca dari gambar halaman, belum dikoreksi agy', ready: true },
+      { id: 'pbi-11-2024', level: 'lainnya', num: 'PBI 11/2024', year: 2024, title: 'Pengendalian Moneter', sub: '42 hal • 10 BAB • 91 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
+      { id: 'pojk-2-2018', level: 'lainnya', num: 'POJK 2/POJK.03/2018', year: 2018, title: 'Penetapan Bank Sistemik dan Capital Surcharge', sub: '17 hal • 6 BAB • 18 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'pbi-13-2024', level: 'lainnya', num: 'PBI 13/2024', year: 2024, title: 'Kebijakan Makroprudensial', sub: '24 hal • 9 BAB • 45 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'pbi-9-2025', level: 'lainnya', num: 'PBI 9/2025', year: 2025, title: 'Kebijakan Insentif Likuiditas Makroprudensial', sub: '12 hal • 10 BAB • 20 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'pbi-9-2024', level: 'lainnya', num: 'PBI 9/2024', year: 2024, title: 'Pengelolaan Lalu Lintas Devisa', sub: '20 hal • 7 BAB • 33 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
@@ -2232,7 +2234,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261224-532`;
+        s.src = `data/${folder}/${id}.js?v=20261224-534`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -2475,6 +2477,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261224-58"></script>
+  <script src="assets/topik.js?p=20261224-59"></script>
 </body>
 </html>

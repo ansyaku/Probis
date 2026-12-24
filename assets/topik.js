@@ -90,7 +90,7 @@ window.TOPIK = [
   { key: 'moneter', nama: 'Moneter', ikon: '💱', warna: '#5a3d8a', ket: 'Bank sentral dan kebijakan moneter',
     sub: [
       { nama: 'Devisa hasil ekspor', items: ['satu-pp-36-2023', 'pp-36-2023', 'pp-8-2025', 'pp-2-2026', 'pp-21-2026', 'pp-22-2024'] },
-      { nama: 'Bank Indonesia dan kebijakan moneter', items: ['satu-uu-23-1999', 'uu-23-1999', 'uu-3-2004', 'uu-6-2009', 'pbi-13-2024', 'pbi-9-2025', 'keppres-23-2017', 'pbi-9-2024'] },
+      { nama: 'Bank Indonesia dan kebijakan moneter', items: ['satu-uu-23-1999', 'uu-23-1999', 'uu-3-2004', 'uu-6-2009', 'pbi-13-2024', 'pbi-9-2025', 'keppres-23-2017', 'pbi-9-2024', 'pbi-11-2024'] },
       { nama: 'Koordinasi stabilitas dan penanganan krisis', items: ['satu-uu-9-2016', 'perpu-1-2020', 'uu-2-2020', 'kmk-872-2018', 'pp-33-2020'] }
     ] },
   { key: 'sektor-keuangan', nama: 'Sektor Keuangan', ikon: '🏦', warna: '#1d5c7a', ket: 'Perbankan, OJK, LPS, pasar modal, asuransi, dan stabilitas sistem keuangan',
@@ -100,7 +100,7 @@ window.TOPIK = [
       { nama: 'Pengawasan jasa keuangan dan penjaminan simpanan', items: ['satu-uu-21-2011', 'satu-uu-24-2004', 'uu-7-2009', 'pp-66-2008', 'pp-33-2020', 'pmk-27-2026', 'pmk-33-2020', 'plps-1-2024'] },
       { nama: 'Pasar modal dan perdagangan berjangka', items: ['satu-uu-8-1995', 'satu-uu-32-1997', 'uu-10-2011', 'pojk-31-2015', 'pojk-32-2024', 'pojk-18-2024', 'pojk-13-2025', 'pojk-31-2025', 'pp-31-2022', 'satu-uu-9-2006', 'uu-9-2006', 'uu-9-2011', 'satu-pp-36-2007', 'pp-36-2007', 'pp-70-2013'] },
       { nama: 'Perasuransian dan jaminan', items: ['satu-uu-40-2014', 'uu-42-1999', 'uu-1-2016', 'uu-34-1964', 'pp-17-1965', 'pp-18-1965', 'pmk-15-2017', 'pmk-16-2017', 'satu-pojk-1-2016', 'pojk-1-2016', 'pojk-36-2016', 'pojk-26-2025'] },
-      { nama: 'Stabilitas sistem keuangan', items: ['satu-uu-9-2016', 'pmk-64-2025', 'perpu-1-2020', 'kmk-872-2018', 'pmk-33-2020', 'plps-1-2024'] },
+      { nama: 'Stabilitas sistem keuangan', items: ['satu-uu-9-2016', 'pmk-64-2025', 'perpu-1-2020', 'kmk-872-2018', 'pmk-33-2020', 'plps-1-2024', 'pojk-2-2018'] },
       { nama: 'Profesi keuangan: akuntan, penilai, aktuaris, konsultan pajak', items: ['uu-34-1954', 'uu-5-2011', 'pp-20-2015', 'pmk-216-2017', 'satu-pmk-101-2014', 'pmk-101-2014', 'pmk-56-2017', 'pmk-228-2019', 'pmk-227-2020', 'pmk-55-2026', 'pmk-44-2026', 'pojk-5-2025'] },
       { nama: 'Dana pensiun', items: ['pojk-27-2023'] },
       { nama: 'Anti pencucian uang', items: ['uu-8-2010'] }
