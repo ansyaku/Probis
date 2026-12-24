@@ -5,7 +5,7 @@ nomor: "Perpres Nomor 77 Tahun 2018"
 tahun: 2018
 judul: "Pengelolaan Dana Lingkungan Hidup"
 status: "Berlaku"
-catatan: "Disusun dari teks PDF pindaian (OCR dibetulkan), belum dikoreksi agy"
+catatan: "Dikonversi dari PDF pindaian, dikoreksi Claude dengan mencocokkan gambar halaman asli"
 sumber_pdf: "Perpres Nomor 77 Tahun 2018 - Pengelolaan Dana Lingkungan Hidup.pdf"
 halaman: 7
 ---
@@ -156,7 +156,7 @@ f. jenis instrumen investasi yang disepakati.
 
 ### Pasal 9
 
-(1) Dalam mengelola dana lingkungan hidup sebagaimana dimaksud dalam Pasal 3, unit organisasi non eselon dapat menunjuk dan menetapkan Bank Kustodian sebagai trustee.
+(1) Dalam mengelola dana lingkungan hidup sebagaimana dimaksud dalam Pasal 3, unit organisasi non eselon dapat menunjuk dan menetapkan Bank Kustodian sebagai *trustee*.
 
 (2) Fungsi Bank Kustodian sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
 
@@ -182,11 +182,11 @@ c. melakukan evaluasi atas pelaksanaan kebijakan sebagaimana dimaksud pada huruf
 
 (4) Komite Pengarah dalam melaksanakan tugasnya sebagaimana dimaksud pada ayat (2) dapat melibatkan kementerian/lembaga pemerintah nonkementerian, pemerintah daerah, dan pihak lain yang terkait.
 
-(5) Dalam melaksanakan tugas sebagaimana dimaksud pada ayat (2), Komite Pengarah dibantu oleh sekretariat yang keanggotaannya merupakan ex-officio pada Kementerian Lingkungan Hidup dan Kehutanan.
+(5) Dalam melaksanakan tugas sebagaimana dimaksud pada ayat (2), Komite Pengarah dibantu oleh sekretariat yang keanggotaannya merupakan *ex-officio* pada Kementerian Lingkungan Hidup dan Kehutanan.
 
 ### Pasal 11
 
-Pembiayaan yang timbul dari pelaksanaan tugas Komite Pengarah dan sekretariat dibebankan kepada anggaran unit organisasi non eselon sebagaimana dimaksud dalam Pasal 8.
+Pembiayaan yang timbul dari pelaksanaan tugas Komite Pengarah dan Sekretariat dibebankan kepada anggaran unit organisasi non eselon sebagaimana dimaksud dalam Pasal 8.
 
 ### Pasal 12
 
@@ -195,6 +195,7 @@ Peraturan Presiden ini mulai berlaku pada tanggal diundangkan.
 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
 
 Ditetapkan di Jakarta
+
 pada tanggal 17 September 2018
 
 PRESIDEN REPUBLIK INDONESIA,
@@ -204,6 +205,7 @@ ttd.
 JOKO WIDODO
 
 Diundangkan di Jakarta
+
 pada tanggal 18 September 2018
 
 MENTERI HUKUM DAN HAK ASASI MANUSIA
