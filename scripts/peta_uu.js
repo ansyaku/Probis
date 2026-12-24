@@ -96,12 +96,52 @@ const umum = (r, teks) => UMUM_ID.has(r.id) || UMUM_JUDUL.test(r.tentang || '') 
 // Basis rujukan: id di katalog, atau Satu Naskah diarahkan ke naskah aslinya.
 const satuKe = id => id.replace(/^satu-/, '');
 
+// ---------- pencabutan ----------
+// Dibaca dari ketentuan penutup tiap naskah: "... dicabut dan dinyatakan tidak berlaku".
+// Hanya pencabutan utuh; pencabutan pasal/lampiran tertentu ("Pasal 114 ...", "ketentuan mengenai ...") diabaikan.
+// Rujukan kedua dst. dalam satu butir ikut dicabut hanya bila judulnya "Perubahan ..." (mis. PP 49/2011 atas PP 1/2008).
+const cabut = new Map(); // id dicabut -> { oleh, label }
+const tahunId = id => +((id.match(/(\d{4})$/) || [])[1] || 0);
+for (const r of rows) {
+  if (r.id.startsWith('satu-')) continue;
+  const f = path.join(ROOT, 'content/probis', r.id + '.md');
+  if (!fs.existsSync(f)) continue;
+  let b = fs.readFileSync(f, 'utf8');
+  const pj = b.search(/\n#+\s*PENJELASAN/i); if (pj > 0) b = b.slice(0, pj);
+  const paras = b.split(/\n\s*\n/);
+  for (let i = 0; i < paras.length; i++) {
+    if (!/dicabut/i.test(paras[i]) || !/tidak\s+berlaku/i.test(paras[i])) continue;
+    const blokPar = [paras[i]];
+    for (let j = i - 1; j >= 0 && j >= i - 30 && /^\s*(\d{1,2}\.|[a-z]\.|\d{1,2}\))\s/.test(paras[j]); j--) blokPar.unshift(paras[j]);
+    for (const seg of blokPar) for (const it of seg.split(/;\s*(?:dan\s+)?(?=\S)/)) {
+      const rs = rujukan(it).filter(x => x.id !== r.id);
+      // Butir lanjutan yang hanya menulis "Nomor 120/PMK.04/2013 tentang ..." (jenisnya disebut di butir sebelumnya)
+      const pendek = it.match(/^\s*(?:\d{1,2}\.|[a-z]\.)?\s*Nomor\s+(\d+)\s*\/\s*(PMK|KMK)[.\w]*\s*\/\s*(\d{4})/);
+      if (pendek) rs.unshift({ pos: 0, id: `${pendek[2].toLowerCase()}-${pendek[1]}-${pendek[3]}`, jenis: pendek[2].toLowerCase(), label: `${pendek[2]} ${pendek[1]}/${pendek[3]}`, tentang: '' });
+      if (!rs.length) continue;
+      if (/(Pasal\s+\d|ketentuan|Lampiran|Matriks|Angka\s+[IVX])/i.test(it.slice(0, rs[0].pos))) continue;
+      const kena = [rs[0], ...rs.slice(1).filter(y => y.jenis === rs[0].jenis && /^Perubahan/i.test(y.tentang || '') && !/Pasal\s+\d/i.test(it.slice(rs[0].pos, y.pos)))];
+      for (const y of kena) {
+        if (tahunId(y.id) > (tahunId(r.id) || r.year)) continue;
+        if (!cabut.has(y.id)) cabut.set(y.id, { oleh: r.id, label: y.label });
+      }
+    }
+  }
+}
+for (const id of revoked) if (!cabut.has(id)) cabut.set(id, { oleh: null });
+// Pengganti terakhir yang ada di katalog (rantai: A dicabut B, B dicabut C -> C).
+function pengganti(id) {
+  const jejak = new Set();
+  while (cabut.has(id) && cabut.get(id).oleh && !jejak.has(id)) { jejak.add(id); id = cabut.get(id).oleh; }
+  return katalog.has(id) ? id : null;
+}
+
 // ---------- olah tiap naskah ----------
 const nodes = [];
 const luar = new Map(); // rujukan yang belum ada di katalog
 function catatLuar(r) {
   if (katalog.has(r.id)) return;
-  const o = luar.get(r.id) || { id: r.id, jenis: r.jenis, label: r.label, tentang: '', ada: false, dicabut: revoked.has(r.id) };
+  const o = luar.get(r.id) || { id: r.id, jenis: r.jenis, label: r.label, tentang: '', ada: false, dicabut: cabut.has(r.id), ...(pengganti(r.id) ? { diganti: pengganti(r.id) } : {}) };
   if (!o.tentang && r.tentang) o.tentang = r.tentang;
   luar.set(r.id, o);
 }
@@ -168,6 +208,12 @@ for (const r of rows) {
       if (x.id === sendiri || umum(x, kal)) continue;
       const ps = kal.slice(Math.max(0, kal.lastIndexOf('Pasal', x.pos)), x.pos).match(/Pasal[\s\S]*?(?=\s+(?:Undang|Peraturan|Keputusan)|$)/);
       x.pasal = ps && ps[0].length < 160 ? ps[0].replace(/\s+/g, ' ').replace(/\s*(dan|serta)?\s*$/, '').trim() : '';
+      if (cabut.has(x.id)) { // dasar mandat sudah dicabut: pindah ke penggantinya (kalau ada di pustaka)
+        catatLuar(x);
+        const g = pengganti(x.id);
+        if (!g || g === sendiri) continue;
+        x.asal = x.id; x.id = g; x.label = katalog.get(g).num; x.jenis = jenisDariId(g);
+      }
       if (!mandat.some(y => y.id === x.id)) mandat.push(x);
     }
   }
@@ -175,22 +221,23 @@ for (const r of rows) {
   // Naskah perubahan / penetapan Perpu: induknya UU/PP yang diubah.
   const ubahan = /^(Perubahan|Penetapan)/i.test(r.title) ? (rujukan(r.title)[0] || null) : null;
 
-  node.refs = ingat.map(x => ({ id: x.id, label: x.label, tentang: x.tentang, umum: !!x.umum }));
+  node.refs = ingat.map(x => ({ id: x.id, label: x.label, tentang: x.tentang, umum: !!x.umum, ...(cabut.has(x.id) ? { dicabut: true } : {}) }));
   [...ingat, ...mandat].forEach(catatLuar);
   if (ubahan) { catatLuar(ubahan); node.induk = ubahan.id; node.relasi = 'mengubah'; }
   else if (mandat.length) {
     // Mandat dari peraturan setingkat di atasnya yang paling dekat.
     const m = [...mandat].sort((p, q) => PERINGKAT[q.jenis] - PERINGKAT[p.jenis])[0];
     node.induk = m.id; node.relasi = 'mandat'; node.pasal = m.pasal;
-    node.mandat = mandat.map(x => ({ id: x.id, label: x.label, pasal: x.pasal }));
+    node.mandat = mandat.map(x => ({ id: x.id, label: x.label, pasal: x.pasal, ...(x.asal ? { asal: x.asal } : {}) }));
   } else {
-    const subst = ingat.filter(x => !x.umum && (PERINGKAT[x.jenis] ?? 5) < (PERINGKAT[node.jenis] ?? 5));
+    const subst = ingat.filter(x => !x.umum && (PERINGKAT[x.jenis] ?? 5) < (PERINGKAT[node.jenis] ?? 5))
+      .map(x => cabut.has(x.id) ? (pengganti(x.id) && pengganti(x.id) !== sendiri ? { ...x, id: pengganti(x.id), jenis: jenisDariId(pengganti(x.id)) } : null) : x).filter(Boolean);
     // Tanpa mandat tegas: pakai rujukan Mengingat yang paling dekat tingkatnya.
     const p = subst.sort((p, q) => PERINGKAT[q.jenis] - PERINGKAT[p.jenis])[0];
     if (p) { node.induk = p.id; node.relasi = 'mengingat'; }
   }
   // UU asal langsung dari rujukan sendiri (cadangan bila rantai induk putus di luar katalog)
-  const uuSendiri = [...mandat, ...ingat].find(x => (x.jenis === 'uu' || x.jenis === 'perpu') && !x.umum);
+  const uuSendiri = [...mandat, ...ingat].find(x => (x.jenis === 'uu' || x.jenis === 'perpu') && !x.umum && !cabut.has(x.id));
   node.uuLangsung = uuSendiri ? uuSendiri.id : null;
 }
 
@@ -202,6 +249,7 @@ function akarDari(id, jejak = new Set()) {
   jejak.add(id);
   const n = byId.get(id);
   if (!n) { // di luar katalog
+    if (cabut.has(id) && pengganti(id)) return akarDari(pengganti(id), jejak);
     const j = (luar.get(id) || {}).jenis || jenisDariId(id);
     return j === 'uu' || j === 'perpu' ? id : null;
   }
@@ -247,6 +295,7 @@ fs.writeFileSync(path.join(ROOT, 'data/peta-uu.js'),
 // Ringkasan
 const akarHitung = {};
 nodes.forEach(n => { const k = n.akar || '(tanpa UU)'; akarHitung[k] = (akarHitung[k] || 0) + 1; });
+console.log('dicabut terbaca', cabut.size, '| rujukan luar yang dicabut', luarList.filter(o => o.dicabut).length);
 console.log('naskah', nodes.length, '| rujukan luar', luarList.length, '| kelompok UU', Object.keys(akarHitung).length);
 console.log('relasi', JSON.stringify(nodes.reduce((a, n) => (a[n.relasi || (n.jenis === 'satu' ? 'satu' : 'tanpa')] = (a[n.relasi || (n.jenis === 'satu' ? 'satu' : 'tanpa')] || 0) + 1, a), {})));
 console.log(Object.entries(akarHitung).sort((a, b) => b[1] - a[1]).slice(0, 25).map(([k, v]) => k + ':' + v).join('  '));

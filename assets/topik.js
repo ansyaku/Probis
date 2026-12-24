@@ -113,7 +113,7 @@ window.TOPIK = [
       { nama: 'Tata ruang', items: ['uu-26-2007', 'pp-34-2026'] },
       { nama: 'Kawasan khusus', items: ['satu-uu-39-2009', 'uu-39-2009'] },
       { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011'] },
-      { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-5-2021'] }
+      { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021'] }
     ] },
   { key: 'regional', nama: 'Regional', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
     sub: [
