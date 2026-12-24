@@ -35,7 +35,16 @@ aside{border-right:1px solid var(--border);display:flex;flex-direction:column}
 #daftar .luar .no::after{content:" · belum di pustaka";font-weight:400;font-size:11px;color:#8a9b99}
 #daftar .on.luar .no::after{color:#cfe9e5}
 #daftar h4{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--sub);margin:14px 9px 4px}
-main{overflow:auto;position:relative}
+main{overflow:hidden;position:relative;display:flex;flex-direction:column;min-width:0}
+.gulir{overflow:auto;flex:1;min-height:0}
+.alat{display:flex;align-items:center;gap:6px;padding:7px 14px;border-bottom:1px solid var(--border);background:var(--surface);font-size:12.5px;color:var(--sub)}
+.alat button{font:inherit;font-size:13px;font-weight:700;min-width:32px;height:30px;padding:0 10px;border:1px solid var(--border);background:#fff;color:var(--tosca);border-radius:8px;cursor:pointer}
+.alat button:hover{border-color:var(--tosca)}
+.alat #zPersen{min-width:56px;font-weight:600;color:var(--text)}
+.alat .sela{flex:1}
+.alat .petunjuk{font-size:12px}
+.app.tutup{grid-template-columns:310px minmax(0,1fr)}
+.app.tutup #detail{display:none}
 .judul{padding:18px 24px 6px}
 .judul h1{font-size:21px;line-height:1.3}.judul p{color:var(--sub);font-size:13.5px;margin-top:3px}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;padding:4px 24px 10px;font-size:12px;color:var(--sub)}
@@ -78,7 +87,7 @@ path.e.mengubah,path.e.ditetapkan{stroke:#d08a3a;stroke-dasharray:2 3;stroke-wid
 .btn:hover{background:var(--tosca2)}
 .btn.alt{background:#fff;color:var(--tosca);border:1px solid var(--border);margin-left:6px}
 .catatan{font-size:12px;color:var(--sub);background:var(--muted);border-radius:8px;padding:10px 12px;margin-top:18px}
-@media(max-width:1100px){.app{grid-template-columns:270px minmax(0,1fr)}#detail{grid-column:1/-1;border-left:0;border-top:1px solid var(--border)}.app{height:auto}aside{max-height:60vh}}
+@media(max-width:1100px){.app,.app.tutup{grid-template-columns:270px minmax(0,1fr)}.alat .petunjuk{display:none}#detail{grid-column:1/-1;border-left:0;border-top:1px solid var(--border)}.app{height:auto}aside{max-height:60vh}}
 @media(max-width:700px){.app{grid-template-columns:1fr}header small{display:none}}
 </style>
 </head>
@@ -94,9 +103,20 @@ path.e.mengubah,path.e.ditetapkan{stroke:#d08a3a;stroke-dasharray:2 3;stroke-wid
     <ul id="daftar"></ul>
   </aside>
   <main>
-    <div class="judul"><h1 id="jdl"></h1><p id="sjdl"></p></div>
-    <div class="legend" id="legend"></div>
-    <div id="kanvas"></div>
+    <div class="alat">
+      <button id="zKecil" title="Perkecil (⌘/Ctrl + scroll)">−</button>
+      <button id="zPersen" title="Kembali ke 100%">100%</button>
+      <button id="zBesar" title="Perbesar (⌘/Ctrl + scroll)">+</button>
+      <button id="zPas" title="Muat seluruh diagram di layar">⤢ Pas layar</button>
+      <span class="petunjuk">⌘/Ctrl + scroll atau cubit trackpad untuk zoom</span>
+      <span class="sela"></span>
+      <button id="tPanel" title="Sembunyikan/tampilkan panel dasar hukum">Sembunyikan panel ▶</button>
+    </div>
+    <div class="gulir">
+      <div class="judul"><h1 id="jdl"></h1><p id="sjdl"></p></div>
+      <div class="legend" id="legend"></div>
+      <div id="kanvas"></div>
+    </div>
   </main>
   <section id="detail"><p class="ket">Klik kotak naskah di diagram untuk melihat dasar hukumnya.</p></section>
 </div>
@@ -131,6 +151,8 @@ path.e.mengubah,path.e.ditetapkan{stroke:#d08a3a;stroke-dasharray:2 3;stroke-wid
   for (const [id, ks] of Object.entries(P.topikNaskah)) ks.forEach(k => (topikSet[k] = topikSet[k] || new Set()).add(id.replace(/^satu-/, '')));
 
   let pilihGrup = null, pilihNode = null, topik = null, kata = '';
+  let zoom = 1, ukuran = { w: 0, h: 0 };
+  try { zoom = Math.min(2, Math.max(0.15, +localStorage.getItem('peta_uu_zoom') || 1)); } catch {}
   const cocokKata = n => kata && (`${n.num} ${n.judul} ${n.id}`.toLowerCase().includes(kata));
 
   // ---------- sidebar ----------
@@ -150,7 +172,7 @@ path.e.mengubah,path.e.ditetapkan{stroke:#d08a3a;stroke-dasharray:2 3;stroke-wid
     const el = document.getElementById('daftar');
     const item = k => `<li><button data-k="${k}" class="${k === pilihGrup ? 'on' : ''} ${byId.has(k) ? '' : 'luar'}"><span class="no">${esc(k === TANPA ? 'Tanpa UU terlacak' : label(k))}</span><span class="n">${grup.get(k).length}</span><span class="jd">${esc(k === TANPA ? 'Dasar hukumnya hanya organisasi kementerian atau belum terbaca' : judulOf(k))}</span></button></li>`;
     el.innerHTML = `<h4>${ks.length} UU asal</h4>` + ks.map(item).join('') + (grup.has(TANPA) && grupLolos(TANPA) ? `<h4>Lainnya</h4>` + item(TANPA) : '');
-    el.onclick = e => { const b = e.target.closest('button[data-k]'); if (b) { pilihGrup = b.dataset.k; pilihNode = null; daftar(); gambar(); detail(); document.querySelector('main').scrollTo(0, 0); } };
+    el.onclick = e => { const b = e.target.closest('button[data-k]'); if (b) { pilihGrup = b.dataset.k; pilihNode = null; daftar(); gambar(); detail(); document.querySelector('.gulir').scrollTo(0, 0); } };
     if (!pilihGrup || !grupLolos(pilihGrup)) { pilihGrup = ks[0] || null; }
     el.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.k === pilihGrup));
     const nLuar = [...grup.keys()].filter(k => k !== TANPA && !byId.has(k)).length;
@@ -226,11 +248,13 @@ path.e.mengubah,path.e.ditetapkan{stroke:#d08a3a;stroke-dasharray:2 3;stroke-wid
         <text class="t2" x="14" y="37">${esc(potong(judulOf(id), 44))}</text>
         ${sn ? `<g data-sn="${sn}"><rect x="${W - 34}" y="6" width="28" height="15" rx="7" fill="#17a398"/><text class="sn" x="${W - 20}" y="17" text-anchor="middle">SN</text><title>Ada Satu Naskah (versi gabungan terbaru)</title></g>` : ''}</g>`;
     }
-    kv.innerHTML = `<svg width="${lebar}" height="${tinggi}" viewBox="0 -2 ${lebar} ${tinggi + 2}">${s}</svg>`;
+    ukuran = { w: lebar, h: tinggi };
+    kv.innerHTML = `<svg width="${lebar * zoom}" height="${(tinggi + 2) * zoom}" viewBox="0 -2 ${lebar} ${tinggi + 2}">${s}</svg>`;
     kv.querySelectorAll('.node').forEach(g => g.onclick = e => {
       const sn = e.target.closest('[data-sn]');
       pilihNode = sn ? sn.dataset.sn : g.dataset.id;
       kv.querySelectorAll('.node').forEach(x => x.classList.toggle('pilih', x === g));
+      if (app.classList.contains('tutup')) panel(true);
       detail();
     });
     const sel = kv.querySelector('.node.pilih') || kv.querySelector('.node.cocok');
@@ -286,7 +310,45 @@ path.e.mengubah,path.e.ditetapkan{stroke:#d08a3a;stroke-dasharray:2 3;stroke-wid
     if (b) buka(b.dataset.buka);
   });
 
+  // ---------- zoom dan panel ----------
+  const app = document.querySelector('.app'), gulir = document.querySelector('.gulir');
+  function terapZoom(z, cx, cy) {
+    z = Math.min(2, Math.max(0.15, Math.round(z * 100) / 100));
+    const svg = document.querySelector('#kanvas svg');
+    if (cx == null) { cx = gulir.clientWidth / 2; cy = gulir.clientHeight / 2; }
+    const ax = (gulir.scrollLeft + cx) / zoom, ay = (gulir.scrollTop + cy) / zoom;
+    zoom = z;
+    try { localStorage.setItem('peta_uu_zoom', z); } catch {}
+    document.getElementById('zPersen').textContent = Math.round(z * 100) + '%';
+    if (!svg) return;
+    svg.setAttribute('width', ukuran.w * z); svg.setAttribute('height', (ukuran.h + 2) * z);
+    gulir.scrollLeft = ax * z - cx; gulir.scrollTop = ay * z - cy;
+  }
+  document.getElementById('zKecil').onclick = () => terapZoom(zoom / 1.25);
+  document.getElementById('zBesar').onclick = () => terapZoom(zoom * 1.25);
+  document.getElementById('zPersen').onclick = () => terapZoom(1);
+  document.getElementById('zPas').onclick = () => {
+    const kv = document.getElementById('kanvas');
+    const lw = gulir.clientWidth - 48, lh = gulir.clientHeight - kv.offsetTop - 46;
+    terapZoom(Math.min(1, lw / ukuran.w, Math.max(lh, 120) / ukuran.h));
+    gulir.scrollTo(0, 0);
+  };
+  gulir.addEventListener('wheel', e => {
+    if (!e.ctrlKey && !e.metaKey) return;
+    e.preventDefault();
+    const r = gulir.getBoundingClientRect();
+    terapZoom(zoom * Math.exp(-e.deltaY * 0.01), e.clientX - r.left, e.clientY - r.top);
+  }, { passive: false });
+  function panel(buka) {
+    app.classList.toggle('tutup', !buka);
+    document.getElementById('tPanel').textContent = buka ? 'Sembunyikan panel ▶' : '◀ Tampilkan panel';
+    try { localStorage.setItem('peta_uu_panel', buka ? '1' : '0'); } catch {}
+  }
+  document.getElementById('tPanel').onclick = () => panel(app.classList.contains('tutup'));
+  try { if (localStorage.getItem('peta_uu_panel') === '0') panel(false); } catch {}
+
   daftar(); gambar(); detail();
+  document.getElementById('zPersen').textContent = Math.round(zoom * 100) + '%';
 })();
 </script>
 <script src="assets/tombol-home.js"></script>
