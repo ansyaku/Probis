@@ -6,18 +6,18 @@ window.TOPIK = [
     sub: [
       { nama: 'Energi dan kebijakan energi nasional', items: ['uu-30-2007', 'pp-40-2025', 'pp-33-2023', 'pp-25-2021', 'pp-19-2025'] },
       { nama: 'Ketenaganukliran', items: ['uu-10-1997', 'pp-2-2014', 'pp-54-2012', 'pp-61-2013', 'pp-45-2023'] },
-      { nama: 'Minyak dan gas bumi', items: ['satu-uu-22-2001', 'uu-22-2001', 'perpres-95-2012', 'satu-pp-35-2004', 'pp-35-2004', 'pp-34-2005', 'pp-55-2009', 'satu-pp-36-2004', 'pp-36-2004', 'pp-30-2009', 'satu-pp-67-2002', 'pp-67-2002', 'pp-49-2012', 'satu-pp-79-2010', 'pp-79-2010', 'satu-perpres-9-2013', 'perpres-9-2013', 'perpres-36-2018', 'pp-27-2017', 'pp-53-2017', 'pp-93-2021', 'pmk-212-2021', 'pmk-51-2023', 'pmk-139-2024', 'pmk-140-2020', 'pmk-207-2022', 'pmk-64-2026', 'pmk-67-2020', 'satu-pmk-118-2019', 'pmk-118-2019'] },
+      { nama: 'Minyak dan gas bumi', items: ['satu-uu-22-2001', 'uu-22-2001', 'perpres-95-2012', 'satu-pp-35-2004', 'pp-35-2004', 'pp-34-2005', 'pp-55-2009', 'satu-pp-36-2004', 'pp-36-2004', 'pp-30-2009', 'satu-pp-67-2002', 'pp-67-2002', 'pp-49-2012', 'satu-pp-79-2010', 'pp-79-2010', 'satu-perpres-9-2013', 'perpres-9-2013', 'perpres-36-2018', 'pp-27-2017', 'pp-53-2017', 'pp-93-2021', 'pmk-212-2021', 'pmk-51-2023', 'pmk-139-2024', 'pmk-140-2020', 'pmk-207-2022', 'pmk-64-2026', 'pmk-67-2020', 'satu-pmk-118-2019', 'pmk-118-2019', 'perpres-191-2014', 'perpres-43-2018', 'perpres-69-2021', 'perpres-117-2021', 'perpres-104-2007', 'perpres-70-2021'] },
       { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025'] },
       { nama: 'Ketenagalistrikan', items: ['satu-uu-30-2009', 'uu-30-2009', 'satu-pp-14-2012', 'pp-14-2012', 'pp-23-2014', 'pp-62-2012', 'perpres-112-2022'] },
       { nama: 'Panas bumi dan energi terbarukan', items: ['uu-21-2014', 'pp-7-2017', 'pmk-5-2025', 'perpres-112-2022'] }
     ] },
   { key: 'transportation', nama: 'Transportation', ikon: '🚆', warna: '#0c6f8a', ket: 'Jalan, kereta api, laut, udara, dan multimoda',
     sub: [
-      { nama: 'Transportasi jalan', items: ['satu-uu-22-2009', 'uu-22-2009', 'satu-uu-38-2004', 'uu-38-2004', 'uu-2-2022', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023', 'satu-perpres-64-2012', 'perpres-64-2012', 'perpres-125-2015', 'permen-esdm-25-2017', 'permen-esdm-19-2010', 'pp-23-2024'] },
+      { nama: 'Transportasi jalan', items: ['satu-uu-22-2009', 'uu-22-2009', 'satu-uu-38-2004', 'uu-38-2004', 'uu-2-2022', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023', 'satu-perpres-64-2012', 'perpres-64-2012', 'perpres-125-2015', 'permen-esdm-25-2017', 'permen-esdm-19-2010', 'pp-23-2024', 'pp-30-2021', 'pp-32-2011', 'pp-55-2012', 'pp-79-2013', 'permenhub-118-2018', 'permenhub-17-2019', 'permenhub-12-2019'] },
       { nama: 'Transportasi perkeretaapian', items: ['satu-uu-23-2007', 'uu-23-2007', 'pp-72-2009', 'pp-61-2016', 'pp-33-2021'] },
       { nama: 'Transportasi laut dan pelabuhan', items: ['satu-uu-17-2008', 'uu-17-2008', 'uu-66-2024', 'satu-uu-32-2014', 'uu-32-2014', 'pp-61-2009', 'pp-64-2015', 'pp-31-2021', 'pp-20-2010', 'pp-22-2011'] },
-      { nama: 'Transportasi udara dan bandar udara', items: ['satu-uu-1-2009', 'uu-1-2009', 'uu-21-2025', 'pp-32-2021', 'pp-70-2001'] },
-      { nama: 'Transportasi multimoda', items: [] }
+      { nama: 'Transportasi udara dan bandar udara', items: ['satu-uu-1-2009', 'uu-1-2009', 'uu-21-2025', 'pp-32-2021', 'pp-70-2001', 'pp-77-2012', 'permenhub-89-2015', 'permenhub-77-2011', 'permenhub-92-2011', 'permenhub-30-2021', 'permenhub-8-2026'] },
+      { nama: 'Transportasi multimoda', items: ['perpres-26-2012'] }
     ] },
   { key: 'mineral', nama: 'Mineral', ikon: '⛏️', warna: '#7a5c1e', ket: 'Usaha pertambangan, pengawasan, reklamasi, dan penerimaan negara',
     sub: [
@@ -29,16 +29,16 @@ window.TOPIK = [
     ] },
   { key: 'health', nama: 'Health', ikon: '🩺', warna: '#a33b4f', ket: 'Kesehatan dan jaminan sosial kesehatan',
     sub: [
-      { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024'] },
-      { nama: 'Jaminan sosial kesehatan', items: ['satu-uu-40-2004', 'uu-40-2004', 'satu-uu-24-2011', 'uu-24-2011', 'satu-perpres-82-2018', 'perpres-82-2018', 'perpres-75-2019', 'perpres-64-2020', 'perpres-59-2024', 'satu-pp-87-2013', 'pp-87-2013', 'pp-84-2015', 'pp-53-2018', 'satu-pmk-78-2020', 'pmk-78-2020', 'pmk-51-2024', 'satu-pmk-10-2018', 'pmk-10-2018', 'pmk-33-2019', 'pmk-160-2019', 'pmk-8-2022', 'pmk-206-2013', 'pmk-39-2015', 'pmk-110-2025', 'permenkes-3-2023'] },
+      { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016'] },
+      { nama: 'Jaminan sosial kesehatan', items: ['satu-uu-40-2004', 'uu-40-2004', 'satu-uu-24-2011', 'uu-24-2011', 'satu-perpres-82-2018', 'perpres-82-2018', 'perpres-75-2019', 'perpres-64-2020', 'perpres-59-2024', 'satu-pp-87-2013', 'pp-87-2013', 'pp-84-2015', 'pp-53-2018', 'satu-pmk-78-2020', 'pmk-78-2020', 'pmk-51-2024', 'satu-pmk-10-2018', 'pmk-10-2018', 'pmk-33-2019', 'pmk-160-2019', 'pmk-8-2022', 'pmk-206-2013', 'pmk-39-2015', 'pmk-110-2025', 'permenkes-3-2023', 'permenkes-16-2019'] },
       { nama: 'Tarif layanan dan PNBP kesehatan', items: ['pmk-45-2024', 'pmk-54-2024', 'permenkes-3-2023'] }
     ] },
   { key: 'lingkungan', nama: 'Lingkungan', ikon: '🌿', warna: '#2f6b3a', ket: 'Lingkungan hidup, kehutanan, konservasi, air, kelautan, dan bencana',
     sub: [
-      { nama: 'Perlindungan dan pengelolaan lingkungan hidup', items: ['satu-uu-32-2009', 'uu-32-2009', 'uu-16-2016', 'pp-22-2021'] },
+      { nama: 'Perlindungan dan pengelolaan lingkungan hidup', items: ['satu-uu-32-2009', 'uu-32-2009', 'uu-16-2016', 'pp-22-2021', 'uu-18-2008', 'pp-81-2012'] },
       { nama: 'Nilai ekonomi karbon dan perdagangan karbon', items: ['perpres-110-2025', 'permen-lhk-21-2022', 'permenhut-6-2026', 'pojk-14-2023'] },
       { nama: 'Kehutanan dan konservasi', items: ['satu-uu-41-1999', 'uu-41-1999', 'uu-19-2004', 'satu-uu-5-1990', 'uu-5-1990', 'uu-32-2024', 'satu-pp-23-2021', 'pp-23-2021', 'pp-8-2026'] },
-      { nama: 'Sumber daya air, kelautan, dan perikanan', items: ['satu-uu-17-2019', 'uu-17-2019', 'satu-uu-32-2014', 'uu-32-2014', 'satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009'] },
+      { nama: 'Sumber daya air, kelautan, dan perikanan', items: ['satu-uu-17-2019', 'uu-17-2019', 'satu-uu-32-2014', 'uu-32-2014', 'satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009', 'perpres-16-2017'] },
       { nama: 'Pendanaan lingkungan hidup (BPDLH)', items: ['pmk-176-2023', 'pp-46-2017', 'perpres-77-2018', 'pmk-124-2020'] },
       { nama: 'Kebencanaan', items: ['uu-24-2007', 'perka-bnpb-2-2012'] }
     ] },
@@ -93,19 +93,19 @@ window.TOPIK = [
       { nama: 'Perbankan', items: ['satu-uu-7-1992', 'uu-7-1992', 'uu-10-1998', 'pp-21-2018', 'pp-34-2023'] },
       { nama: 'Pengawasan jasa keuangan dan penjaminan simpanan', items: ['satu-uu-21-2011', 'satu-uu-24-2004', 'uu-7-2009', 'pp-66-2008', 'pp-33-2020', 'pmk-27-2026'] },
       { nama: 'Pasar modal dan perdagangan berjangka', items: ['satu-uu-8-1995', 'satu-uu-32-1997', 'uu-10-2011'] },
-      { nama: 'Perasuransian dan jaminan', items: ['satu-uu-40-2014', 'uu-42-1999'] },
+      { nama: 'Perasuransian dan jaminan', items: ['satu-uu-40-2014', 'uu-42-1999', 'uu-1-2016', 'pp-17-1965', 'pp-18-1965', 'pmk-15-2017', 'pmk-16-2017'] },
       { nama: 'Stabilitas sistem keuangan', items: ['satu-uu-9-2016', 'pmk-64-2025', 'perpu-1-2020', 'kmk-872-2018'] },
       { nama: 'Pembiayaan sekunder perumahan dan infrastruktur (SMF, SMI)', items: ['satu-perpres-19-2005', 'perpres-19-2005', 'perpres-1-2008', 'perpres-101-2016', 'perpres-100-2020', 'pp-66-2007'] },
       { nama: 'Profesi keuangan: akuntan, penilai, aktuaris, konsultan pajak', items: ['uu-34-1954', 'uu-5-2011', 'pp-20-2015', 'pmk-216-2017', 'satu-pmk-101-2014', 'pmk-101-2014', 'pmk-56-2017', 'pmk-228-2019', 'pmk-227-2020', 'pmk-55-2026', 'pmk-44-2026', 'pojk-5-2025'] },
       { nama: 'Dana pensiun, jaminan pensiun, dan jaminan hari tua', items: ['pojk-27-2023', 'pp-45-2015', 'satu-pp-46-2015', 'pp-46-2015', 'pp-60-2015'] },
-      { nama: 'Pensiun ASN, TNI, dan Polri (Taspen dan Asabri)', items: ['pmk-82-2015', 'pmk-39-2021', 'satu-pmk-70-2018', 'pmk-70-2018', 'pmk-229-2020'] },
+      { nama: 'Pensiun ASN, TNI, dan Polri (Taspen dan Asabri)', items: ['pmk-82-2015', 'pmk-39-2021', 'satu-pmk-70-2018', 'pmk-70-2018', 'pmk-229-2020', 'pp-8-2024'] },
       { nama: 'Anti pencucian uang', items: ['uu-8-2010'] }
     ] },
   { key: 'danantara', nama: 'Danantara', ikon: '🏢', warna: '#7a4a1d', ket: 'BUMN, Badan Pengelola Investasi Daya Anagata Nusantara, holding, dan penyertaan modal negara',
     sub: [
       { nama: 'Undang-Undang BUMN', items: ['satu-uu-19-2003', 'uu-19-2003', 'uu-1-2025', 'uu-16-2025'] },
       { nama: 'Organisasi dan tata kelola Danantara', items: ['satu-pp-10-2025', 'pp-10-2025', 'pp-19-2026', 'pp-34-2025'] },
-      { nama: 'Penyertaan modal negara dan holding', items: ['satu-pp-35-2009', 'pp-16-2025', 'pp-15-2025', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016', 'pp-33-2005', 'pp-59-2009', 'satu-pp-66-2007', 'pp-66-2007', 'pp-75-2008', 'pp-53-2020'] },
+      { nama: 'Penyertaan modal negara dan holding', items: ['satu-pp-35-2009', 'pp-16-2025', 'pp-15-2025', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016', 'pp-33-2005', 'pp-59-2009', 'satu-pp-66-2007', 'pp-66-2007', 'pp-75-2008', 'pp-53-2020', 'pp-18-1973', 'pp-15-2020', 'pp-20-2020', 'pp-67-2020', 'pp-72-2020', 'pp-102-2021', 'pp-60-2023', 'pp-16-2024', 'pp-43-2022', 'pp-51-2022', 'pp-63-2022'] },
       { nama: 'Lembaga Pengelola Investasi (INA)', items: ['pp-74-2020', 'pp-73-2020', 'pp-49-2021'] }
     ] },
   { key: 'spasial', nama: 'Spasial', ikon: '🗺️', warna: '#8a4b2a', ket: 'Agraria, tata ruang, kawasan, dan perkotaan',
@@ -127,7 +127,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Cipta Kerja', items: ['satu-uu-11-2020', 'uu-11-2020', 'perpu-2-2022', 'uu-6-2023'] },
       { nama: 'Penanaman modal', items: ['satu-uu-25-2007', 'uu-25-2007'] },
-      { nama: 'Perindustrian, perdagangan, dan ekonomi kreatif', items: ['uu-3-2014', 'uu-7-2014', 'uu-24-2019'] },
+      { nama: 'Perindustrian, perdagangan, dan ekonomi kreatif', items: ['uu-3-2014', 'uu-7-2014', 'uu-24-2019', 'pp-80-2019'] },
       { nama: 'Persaingan usaha dan perlindungan konsumen', items: ['satu-uu-5-1999', 'uu-5-1999', 'uu-8-1999'] },
       { nama: 'Ketenagakerjaan dan kesejahteraan sosial', items: ['uu-27-2026', 'uu-11-2009', 'uu-14-2019'] }
     ] },
@@ -135,7 +135,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Hukum pidana dan acara pidana', items: ['uu-1-2023', 'uu-1-2026', 'uu-20-2025'] },
       { nama: 'Pemberantasan korupsi', items: ['uu-31-1999', 'uu-28-1999', 'satu-uu-30-2002', 'uu-30-2002', 'uu-10-2015', 'uu-19-2019'] },
-      { nama: 'Administrasi pemerintahan', items: ['uu-30-2014'] },
+      { nama: 'Administrasi pemerintahan', items: ['uu-30-2014', 'pp-71-2019'] },
       { nama: 'Pengadaan barang/jasa pemerintah', items: ['satu-perpres-16-2018', 'perpres-16-2018', 'perpres-12-2021', 'perpres-46-2025'] },
       { nama: 'Akuntabilitas kinerja instansi pemerintah', items: ['perpres-29-2014', 'permenpanrb-88-2021', 'pmk-239-2016'] },
       { nama: 'Pertahanan negara', items: ['uu-23-2019'] }
