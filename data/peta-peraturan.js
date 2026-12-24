@@ -1042,6 +1042,30 @@ window.PETA_PERATURAN = {
    "nomor": "PMK 64/2025",
    "judul": "Organisasi dan Tata Kerja Sekretariat Komite Stabilitas Sistem Keuangan",
    "ubah": ""
+  },
+  {
+   "id": 128,
+   "urut": 1690,
+   "jenis": "PMK",
+   "nomor": "PMK 83/2024",
+   "judul": "Sistem Pengendalian Intern Terintegrasi di Lingkungan Kementerian Keuangan",
+   "ubah": ""
+  },
+  {
+   "id": 129,
+   "urut": 1691,
+   "jenis": "KMK",
+   "nomor": "KMK Nomor 1/KM.9/2025",
+   "judul": "Petunjuk Pelaksanaan Sistem Pengendalian Intern Terintegrasi di Lingkungan Kementerian Keuangan",
+   "ubah": ""
+  },
+  {
+   "id": 130,
+   "urut": 2660,
+   "jenis": "KEP-IJ",
+   "nomor": "KEP-93/IJ/2026",
+   "judul": "Pedoman Pemeriksaan dan Pengelolaan Forensik Digital di Lingkungan Inspektorat Jenderal",
+   "ubah": ""
   }
  ],
  "edges": [
@@ -2014,6 +2038,24 @@ window.PETA_PERATURAN = {
   {
    "s": 124,
    "t": 127,
+   "pasal": "",
+   "utama": true
+  },
+  {
+   "s": 45,
+   "t": 128,
+   "pasal": "",
+   "utama": true
+  },
+  {
+   "s": 128,
+   "t": 129,
+   "pasal": "",
+   "utama": true
+  },
+  {
+   "s": 128,
+   "t": 130,
    "pasal": "",
    "utama": true
   }
