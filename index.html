@@ -1409,6 +1409,7 @@
       { id: 'pmk-17-2025', level: 'pmk-kmk', num: 'PMK 17/2025', year: 2025, title: 'Penyidikan Tindak Pidana di Bidang Perpajakan', sub: '50 hal • 10 BAB • 37 Pasal • lampiran A–H (hal 28–50) belum dimuat • konversi Python, teks asli PDF', ready: true },
       { id: 'pmk-118-2024', level: 'pmk-kmk', num: 'PMK 118/2024', year: 2024, title: 'Tata Cara Pembetulan, Keberatan, Pengurangan, Penghapusan, dan Pembatalan di Bidang Perpajakan', sub: '473 hal • 9 BAB • 64 Pasal • lampiran (hal 67–473) belum dimuat • konversi Python, teks asli PDF', ready: true },
       { id: 'pmk-71-2026', level: 'pmk-kmk', num: 'PMK 71/2026', year: 2026, title: 'Perubahan atas PMK Nomor 118 Tahun 2024 tentang Tata Cara Pembetulan, Keberatan, Pengurangan, Penghapusan, dan Pembatalan di Bidang Perpajakan', sub: '265 hal • Pasal I dan II • lampiran (hal 16–265) belum dimuat • konversi Python, teks asli PDF', ready: true },
+      { id: 'pmk-177-2022', level: 'pmk-kmk', num: 'PMK 177/PMK.03/2022', year: 2022, title: 'Tata Cara Pemeriksaan Bukti Permulaan Tindak Pidana di Bidang Perpajakan', sub: '67 hal • 11 BAB • 32 Pasal • lampiran A–K (hal 28–67) belum dimuat • OCR dirapikan Claude', ready: true },
       { id: 'pmk-94-2025', level: 'pmk-kmk', num: 'PMK 94/2025', year: 2025, title: 'Penjualan Surat Utang Negara dengan Cara Pengumpulan Pemesanan di Pasar Perdana Domestik', sub: '15 hal • 9 BAB • 26 Pasal • konversi Python, teks asli PDF elektronik', ready: true },
       { id: 'pmk-36-2017', level: 'pmk-kmk', num: 'PMK 36/PMK.08/2017', year: 2017, title: 'Transaksi Lindung Nilai dalam Pengelolaan Utang Pemerintah', sub: '14 hal • 11 BAB • 28 Pasal • konversi Python, OCR dibetulkan Claude', ready: true },
       { id: 'pmk-110-2025', level: 'pmk-kmk', num: 'PMK 110/2025', year: 2025, title: 'Dana Operasional Badan Penyelenggara Jaminan Sosial Kesehatan Tahun 2026', sub: '4 hal • 6 Pasal • konversi Python dari PDF elektronik', ready: true },
@@ -1953,6 +1954,7 @@
       { id: 'perpres-95-2018', level: 'perpres', num: 'Perpres 95/2018', year: 2018, title: 'Sistem Pemerintahan Berbasis Elektronik', sub: '110 hal • 9 BAB • 77 Pasal • disusun ulang dari pindaian (OCR ulang), dirapikan Claude • lampiran menyusul', ready: true },
       { id: 'perpres-163-2024', level: 'perpres', num: 'Perpres 163/2024', year: 2024, title: 'Badan Percepatan Pengentasan Kemiskinan', sub: '13 hal • 10 BAB • 43 Pasal • disusun ulang dari pindaian (OCR ulang), dirapikan Claude', ready: true },
       { id: 'perpres-63-2017', level: 'perpres', num: 'Perpres 63/2017', year: 2017, title: 'Penyaluran Bantuan Sosial secara Non Tunai', sub: '22 hal • 7 BAB • 19 Pasal • dari teks PDF, dirapikan Claude • lampiran bagan menyusul', ready: true },
+      { id: 'perpres-77-2019', level: 'perpres', num: 'Perpres 77/2019', year: 2019, title: 'Pengesahan Multilateral Convention to Implement Tax Treaty Related Measures to Prevent BEPS (Konvensi Multilateral/MLI)', sub: '110 hal • 2 Pasal • dengan terjemahan naskah Konvensi (39 Pasal) • daftar pensyaratan belum dimuat', ready: true },
       { id: 'perpres-110-2025', level: 'perpres', num: 'Perpres 110/2025', year: 2025, title: 'Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional', sub: '68 hal • 9 BAB • 103 Pasal • dikonversi agy, dicek Claude', ready: true },
       { id: 'perpres-40-2018', level: 'perpres', num: 'Perpres 40/2018', year: 2018, title: 'Pembaruan Sistem Administrasi Perpajakan', sub: '18 hal • 6 BAB • 22 Pasal • dari OCR PDF pindaian, dicek Claude', ready: true },
       { id: 'perpres-29-2014', level: 'perpres', num: 'Perpres 29/2014', year: 2014, title: 'Sistem Akuntabilitas Kinerja Instansi Pemerintah', sub: '18 hal • 4 BAB • 36 Pasal', ready: true },
@@ -2246,7 +2248,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261224-548`;
+        s.src = `data/${folder}/${id}.js?v=20261224-554`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -2489,6 +2491,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261224-64"></script>
+  <script src="assets/topik.js?p=20261224-65"></script>
 </body>
 </html>

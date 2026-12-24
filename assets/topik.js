@@ -66,10 +66,10 @@ window.TOPIK = [
     ] },
   { key: 'perpajakan', nama: 'Perpajakan', ikon: '🧾', warna: '#6b3d8a', ket: 'Ketentuan umum perpajakan, PPh, PPN dan PPnBM, bea meterai, pajak daerah, fasilitas, dan pajak minimum global',
     sub: [
-      { nama: 'Ketentuan umum dan tata cara perpajakan', items: ['satu-uu-6-1983', 'uu-7-2021', 'satu-pmk-81-2024', 'pmk-81-2024', 'pmk-54-2025', 'pmk-1-2026', 'pmk-15-2025', 'pmk-111-2025', 'pmk-172-2023', 'pmk-58-2022', 'pmk-129-2023', 'pmk-18-2021', 'pp-50-2022', 'perpres-40-2018', 'pmk-108-2025', 'uu-14-2002', 'pmk-28-2026', 'pmk-17-2025', 'satu-pmk-118-2024', 'pmk-118-2024', 'pmk-71-2026'] },
+      { nama: 'Ketentuan umum dan tata cara perpajakan', items: ['satu-uu-6-1983', 'uu-7-2021', 'satu-pmk-81-2024', 'pmk-81-2024', 'pmk-54-2025', 'pmk-1-2026', 'pmk-15-2025', 'pmk-111-2025', 'pmk-172-2023', 'pmk-58-2022', 'pmk-129-2023', 'pmk-18-2021', 'pp-50-2022', 'perpres-40-2018', 'pmk-108-2025', 'uu-14-2002', 'pmk-28-2026', 'pmk-17-2025', 'satu-pmk-118-2024', 'pmk-118-2024', 'pmk-71-2026', 'pmk-177-2022'] },
       { nama: 'Penagihan pajak', items: ['satu-uu-19-1997', 'uu-19-1997', 'uu-19-2000', 'pmk-61-2023'] },
       { nama: 'Pajak penghasilan', items: ['satu-pp-41-1994', 'satu-pp-51-2008', 'pp-41-1994', 'pp-14-1997', 'pp-51-2008', 'pp-40-2009', 'pp-9-2022', 'pp-131-2000', 'pp-132-2000', 'pp-19-2009', 'pp-68-2009', 'pp-91-2021', 'satu-uu-7-1983', 'satu-pp-55-2022', 'pp-55-2022', 'pp-20-2026', 'pp-58-2023', 'pmk-96-2009', 'pmk-168-2023', 'pmk-66-2023', 'pmk-72-2023', 'pmk-51-2025', 'pp-34-2016', 'pp-34-2017', 'pp-49-2021', 'pmk-37-2025', 'pmk-141-2015', 'pmk-169-2015', 'pmk-74-2024'] },
-      { nama: 'Pajak minimum global', items: ['pmk-136-2024'] },
+      { nama: 'Perpajakan internasional dan pajak minimum global', items: ['pmk-136-2024', 'perpres-77-2019'] },
       { nama: 'Bea meterai', items: ['uu-10-2020', 'pmk-78-2024', 'pp-86-2021'] },
       { nama: 'Pajak pertambahan nilai dan PPnBM', items: ['satu-pmk-48-2023', 'pmk-48-2023', 'pmk-52-2025', 'satu-uu-8-1983', 'satu-pmk-11-2025', 'pmk-11-2025', 'pmk-53-2025', 'pp-49-2022', 'satu-pp-73-2019', 'pp-73-2019', 'pp-74-2021', 'pp-61-2020', 'pmk-59-2024', 'pp-47-2020', 'pmk-60-2022', 'pmk-131-2024'] },
       { nama: 'Pajak daerah dan retribusi daerah', items: ['uu-1-2022', 'pp-35-2023'] },
