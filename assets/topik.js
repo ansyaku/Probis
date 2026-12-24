@@ -8,14 +8,14 @@ window.TOPIK = [
       { nama: 'Ketenaganukliran', items: ['uu-10-1997', 'pp-2-2014', 'pp-54-2012', 'pp-61-2013', 'pp-45-2023'] },
       { nama: 'Minyak dan gas bumi', items: ['satu-uu-22-2001', 'uu-22-2001', 'satu-pp-35-2004', 'pp-35-2004', 'pp-34-2005', 'pp-55-2009', 'satu-pp-36-2004', 'pp-36-2004', 'pp-30-2009', 'satu-pp-67-2002', 'pp-67-2002', 'pp-49-2012', 'satu-pp-79-2010', 'pp-79-2010', 'satu-perpres-9-2013', 'perpres-9-2013', 'perpres-36-2018', 'pp-27-2017', 'pp-53-2017', 'pp-93-2021', 'pmk-212-2021', 'pmk-51-2023', 'pmk-139-2024', 'pmk-140-2020', 'pmk-207-2022', 'pmk-64-2026', 'pmk-67-2020', 'satu-pmk-118-2019', 'pmk-118-2019'] },
       { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025'] },
-      { nama: 'Ketenagalistrikan', items: ['satu-uu-30-2009', 'uu-30-2009', 'satu-pp-14-2012', 'pp-14-2012', 'pp-23-2014', 'pp-62-2012'] },
-      { nama: 'Panas bumi dan energi terbarukan', items: ['uu-21-2014', 'pp-7-2017', 'pmk-5-2025'] }
+      { nama: 'Ketenagalistrikan', items: ['satu-uu-30-2009', 'uu-30-2009', 'satu-pp-14-2012', 'pp-14-2012', 'pp-23-2014', 'pp-62-2012', 'perpres-112-2022'] },
+      { nama: 'Panas bumi dan energi terbarukan', items: ['uu-21-2014', 'pp-7-2017', 'pmk-5-2025', 'perpres-112-2022'] }
     ] },
   { key: 'transportation', nama: 'Transportation', ikon: '🚆', warna: '#0c6f8a', ket: 'Jalan, kereta api, laut, udara, dan multimoda',
     sub: [
-      { nama: 'Transportasi jalan', items: ['satu-uu-22-2009', 'uu-22-2009', 'satu-uu-38-2004', 'uu-38-2004', 'uu-2-2022', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023', 'satu-perpres-64-2012', 'perpres-64-2012', 'perpres-125-2015', 'permen-esdm-25-2017', 'permen-esdm-19-2010'] },
-      { nama: 'Transportasi perkeretaapian', items: ['satu-uu-23-2007', 'uu-23-2007'] },
-      { nama: 'Transportasi laut dan pelabuhan', items: ['satu-uu-17-2008', 'uu-17-2008', 'uu-66-2024', 'satu-uu-32-2014', 'uu-32-2014'] },
+      { nama: 'Transportasi jalan', items: ['satu-uu-22-2009', 'uu-22-2009', 'satu-uu-38-2004', 'uu-38-2004', 'uu-2-2022', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023', 'satu-perpres-64-2012', 'perpres-64-2012', 'perpres-125-2015', 'permen-esdm-25-2017', 'permen-esdm-19-2010', 'pp-23-2024'] },
+      { nama: 'Transportasi perkeretaapian', items: ['satu-uu-23-2007', 'uu-23-2007', 'pp-72-2009', 'pp-61-2016', 'pp-33-2021'] },
+      { nama: 'Transportasi laut dan pelabuhan', items: ['satu-uu-17-2008', 'uu-17-2008', 'uu-66-2024', 'satu-uu-32-2014', 'uu-32-2014', 'pp-61-2009', 'pp-64-2015', 'pp-31-2021'] },
       { nama: 'Transportasi udara dan bandar udara', items: ['satu-uu-1-2009', 'uu-1-2009', 'uu-21-2025', 'pp-32-2021', 'pp-70-2001'] },
       { nama: 'Transportasi multimoda', items: [] }
     ] },
@@ -30,26 +30,27 @@ window.TOPIK = [
   { key: 'health', nama: 'Health', ikon: '🩺', warna: '#a33b4f', ket: 'Kesehatan dan jaminan sosial kesehatan',
     sub: [
       { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024'] },
-      { nama: 'Jaminan sosial kesehatan', items: ['satu-uu-40-2004', 'uu-40-2004', 'satu-uu-24-2011', 'uu-24-2011', 'satu-perpres-82-2018', 'perpres-82-2018', 'perpres-75-2019', 'perpres-64-2020', 'perpres-59-2024', 'satu-pp-87-2013', 'pp-87-2013', 'pp-84-2015', 'pp-53-2018', 'satu-pmk-78-2020', 'pmk-78-2020', 'pmk-51-2024', 'satu-pmk-10-2018', 'pmk-10-2018', 'pmk-33-2019', 'pmk-160-2019', 'pmk-8-2022', 'pmk-206-2013', 'pmk-39-2015', 'pmk-110-2025'] },
-      { nama: 'Tarif layanan dan PNBP kesehatan', items: ['pmk-45-2024', 'pmk-54-2024'] }
+      { nama: 'Jaminan sosial kesehatan', items: ['satu-uu-40-2004', 'uu-40-2004', 'satu-uu-24-2011', 'uu-24-2011', 'satu-perpres-82-2018', 'perpres-82-2018', 'perpres-75-2019', 'perpres-64-2020', 'perpres-59-2024', 'satu-pp-87-2013', 'pp-87-2013', 'pp-84-2015', 'pp-53-2018', 'satu-pmk-78-2020', 'pmk-78-2020', 'pmk-51-2024', 'satu-pmk-10-2018', 'pmk-10-2018', 'pmk-33-2019', 'pmk-160-2019', 'pmk-8-2022', 'pmk-206-2013', 'pmk-39-2015', 'pmk-110-2025', 'permenkes-3-2023'] },
+      { nama: 'Tarif layanan dan PNBP kesehatan', items: ['pmk-45-2024', 'pmk-54-2024', 'permenkes-3-2023'] }
     ] },
   { key: 'lingkungan', nama: 'Lingkungan', ikon: '🌿', warna: '#2f6b3a', ket: 'Lingkungan hidup, kehutanan, konservasi, air, kelautan, dan bencana',
     sub: [
       { nama: 'Perlindungan dan pengelolaan lingkungan hidup', items: ['satu-uu-32-2009', 'uu-32-2009', 'uu-16-2016', 'pp-22-2021'] },
       { nama: 'Nilai ekonomi karbon dan perdagangan karbon', items: ['perpres-110-2025', 'permen-lhk-21-2022', 'permenhut-6-2026', 'pojk-14-2023'] },
-      { nama: 'Kehutanan dan konservasi', items: ['uu-41-1999', 'uu-19-2004', 'satu-uu-5-1990', 'uu-5-1990', 'uu-32-2024'] },
+      { nama: 'Kehutanan dan konservasi', items: ['uu-41-1999', 'uu-19-2004', 'satu-uu-5-1990', 'uu-5-1990', 'uu-32-2024', 'pp-23-2021', 'pp-8-2026'] },
       { nama: 'Sumber daya air, kelautan, dan perikanan', items: ['satu-uu-17-2019', 'uu-17-2019', 'satu-uu-32-2014', 'uu-32-2014', 'satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009'] },
       { nama: 'Pendanaan lingkungan hidup (BPDLH)', items: ['pmk-176-2023', 'pp-46-2017', 'perpres-77-2018', 'pmk-124-2020'] },
       { nama: 'Kebencanaan', items: ['uu-24-2007', 'perka-bnpb-2-2012'] }
     ] },
   { key: 'fiskal', nama: 'Fiskal', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara, anggaran, pajak, bea cukai, PNBP, utang, dan kekayaan negara',
     sub: [
-      { nama: 'Keuangan negara dan perbendaharaan', items: ['uu-17-2003', 'uu-1-2004', 'uu-15-2004', 'pp-39-2007', 'pp-23-2005', 'pp-74-2012', 'pp-71-2010', 'pp-8-2006', 'pp-50-2018', 'perpres-75-2021', 'pmk-67-2026', 'pmk-147-2021', 'pp-60-2008', 'pmk-222-2021', 'kmk-105-2022', 'pmk-10-2015', 'pmk-255-2015', 'pmk-100-2025'] },
+      { nama: 'Keuangan negara dan perbendaharaan', items: ['uu-17-2003', 'uu-1-2004', 'uu-15-2004', 'pp-39-2007', 'pp-23-2005', 'pp-74-2012', 'pp-71-2010', 'pp-8-2006', 'pp-50-2018', 'perpres-75-2021', 'pmk-67-2026', 'pmk-147-2021', 'pp-60-2008', 'pmk-222-2021', 'kmk-105-2022', 'pmk-10-2015', 'pmk-255-2015', 'pmk-100-2025', 'pp-45-2013'] },
       { nama: 'Perencanaan dan penganggaran', items: ['uu-25-2004', 'pp-17-2017', 'permen-ppn-4-2026', 'pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026', 'pmk-73-2025', 'pmk-139-2024'] },
       { nama: 'Perpajakan', items: ['satu-uu-6-1983', 'satu-uu-7-1983', 'satu-uu-8-1983', 'uu-7-2021', 'satu-uu-19-1997', 'uu-19-1997', 'uu-19-2000', 'pmk-168-2023', 'pmk-67-2020'] },
       { nama: 'Kepabeanan dan cukai', items: ['satu-uu-10-1995', 'satu-uu-11-1995', 'pmk-158-2017', 'pmk-97-2020', 'satu-pmk-158-2017', 'pp-34-2011'] },
       { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024'] },
       { nama: 'Pembiayaan dan utang negara', items: ['uu-24-2002', 'uu-19-2008', 'pp-10-2011', 'pp-23-2003', 'pp-16-2023', 'pp-38-2025', 'pmk-88-2024', 'pmk-117-2022', 'pmk-69-2023', 'pmk-94-2025', 'pmk-36-2017'] },
+      { nama: 'Kerja sama pemerintah dan badan usaha (KPBU) dan penjaminan infrastruktur', items: ['perpres-38-2015', 'perpres-78-2010'] },
       { nama: 'Kekayaan negara, piutang, dan lelang', items: ['satu-pp-27-2014', 'satu-uu-19-2003', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016', 'pp-63-2019', 'perpres-75-2017', 'perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'stb-189-1908', 'pmk-122-2023', 'pmk-86-2024', 'pmk-140-2020', 'pmk-207-2022', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021'] },
       { nama: 'Penilaian kekayaan negara dan SDA', items: ['pmk-99-2024', 'perdirjen-kn-5-2021', 'perpres-75-2017'] },
       { nama: 'Subsidi, kompensasi, dan kewajiban pelayanan publik (PSO)', items: ['pmk-20-2025', 'pmk-166-2023', 'pmk-73-2025', 'pmk-2-2024', 'pmk-97-2022', 'pmk-84-2016', 'pmk-173-2013'] },
@@ -62,6 +63,7 @@ window.TOPIK = [
       { nama: 'Penagihan pajak', items: ['satu-uu-19-1997', 'uu-19-1997', 'uu-19-2000'] },
       { nama: 'Pajak penghasilan', items: ['pp-55-2022', 'pp-20-2026', 'satu-uu-7-1983', 'pp-58-2023', 'pmk-96-2009', 'pmk-168-2023', 'pmk-66-2023', 'pmk-72-2023', 'pmk-51-2025', 'pp-34-2016', 'pp-34-2017'] },
       { nama: 'Pajak minimum global', items: ['pmk-136-2024'] },
+      { nama: 'Bea meterai', items: ['uu-10-2020'] },
       { nama: 'Pajak pertambahan nilai dan PPnBM', items: ['satu-pmk-48-2023', 'pmk-48-2023', 'pmk-52-2025', 'satu-uu-8-1983', 'satu-pmk-11-2025', 'pmk-11-2025', 'pmk-53-2025', 'pp-49-2022', 'satu-pp-73-2019', 'pp-73-2019', 'pp-74-2021', 'pp-61-2020', 'pmk-59-2024'] },
       { nama: 'Fasilitas perpajakan di kawasan', items: ['pp-41-2021'] },
       { nama: 'Perpajakan sektor migas dan minerba', items: ['pmk-67-2020', 'satu-pp-79-2010', 'pp-37-2018', 'pp-15-2022'] }
@@ -101,15 +103,16 @@ window.TOPIK = [
     sub: [
       { nama: 'Undang-Undang BUMN', items: ['satu-uu-19-2003', 'uu-19-2003', 'uu-1-2025', 'uu-16-2025'] },
       { nama: 'Organisasi dan tata kelola Danantara', items: ['satu-pp-10-2025', 'pp-10-2025', 'pp-19-2026'] },
-      { nama: 'Penyertaan modal negara dan holding', items: ['pp-16-2025', 'pp-15-2025', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016'] }
+      { nama: 'Penyertaan modal negara dan holding', items: ['pp-16-2025', 'pp-15-2025', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016', 'pp-33-2005', 'pp-59-2009'] }
     ] },
   { key: 'spasial', nama: 'Spasial', ikon: '🗺️', warna: '#8a4b2a', ket: 'Agraria, tata ruang, kawasan, dan perkotaan',
     sub: [
       { nama: 'Pertanian, perkebunan, dan lahan pertanian pangan', items: ['uu-39-2014', 'uu-22-2019', 'uu-41-2009'] },
-      { nama: 'Agraria dan pertanahan', items: ['uu-5-1960', 'uu-2-2012'] },
-      { nama: 'Tata ruang', items: ['uu-26-2007'] },
+      { nama: 'Agraria dan pertanahan', items: ['uu-5-1960', 'uu-2-2012', 'pp-18-2021', 'pp-19-2021', 'pp-39-2023', 'pp-64-2021'] },
+      { nama: 'Tata ruang', items: ['uu-26-2007', 'pp-34-2026'] },
       { nama: 'Kawasan khusus', items: ['satu-uu-39-2009', 'uu-39-2009'] },
-      { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011'] }
+      { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011'] },
+      { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-5-2021'] }
     ] },
   { key: 'regional', nama: 'Regional', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
     sub: [
