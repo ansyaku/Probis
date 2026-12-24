@@ -1210,6 +1210,12 @@
     ];
     // Contoh: { id: 'contoh-2026', level: 'lainnya', num: 'SOP-1/IJ/2026', year: 2026, title: '...', sub: '12 hal • ...', ready: true }
     const catalogRows = [
+      { id: 'satu-pmk-200-2011', level: 'satu-naskah', num: 'PMK 200/PMK.04/2011 jo. PMK 258/PMK.04/2016', year: 2016, title: 'Susunan Dalam Satu Naskah - PMK Audit Kepabeanan dan Audit Cukai', sub: 'Satu naskah • perubahan PMK 258/PMK.04/2016 distabilo (4 pasal) • lampiran tidak dimuat', ready: true },
+      { id: 'satu-pmk-51-2017', level: 'satu-naskah', num: 'PMK 51/PMK.04/2017 jo. PMK 136/PMK.04/2022', year: 2022, title: 'Susunan Dalam Satu Naskah - PMK Keberatan di Bidang Kepabeanan dan Cukai', sub: 'Satu naskah • perubahan PMK 136/PMK.04/2022 distabilo • lampiran tidak dimuat', ready: true },
+      { id: 'satu-pmk-145-2021', level: 'satu-naskah', num: 'PMK 145/PMK.06/2021 jo. PMK 162/2023', year: 2023, title: 'Susunan Dalam Satu Naskah - PMK Pengelolaan Barang Milik Negara yang Berasal dari Barang Rampasan Negara dan Barang Gratifikasi', sub: 'Satu naskah • perubahan PMK 162/2023 distabilo (3 pasal) • lampiran tidak dimuat', ready: true },
+      { id: 'satu-pmk-129-2020', level: 'satu-naskah', num: 'PMK 129/PMK.05/2020 jo. PMK 202/PMK.05/2022 jo. PMK 76/2025', year: 2025, title: 'Susunan Dalam Satu Naskah - PMK Pedoman Pengelolaan Badan Layanan Umum', sub: 'Satu naskah • perubahan PMK 202/PMK.05/2022 dan PMK 76/2025 distabilo • lampiran tidak dimuat', ready: true },
+      { id: 'satu-pp-14-2005', level: 'satu-naskah', num: 'PP 14/2005 jo. PP 33/2006 jo. PP 35/2017', year: 2017, title: 'Susunan Dalam Satu Naskah - PP Tata Cara Penghapusan Piutang Negara/Daerah', sub: 'Satu naskah • perubahan PP 33/2006 dan PP 35/2017 distabilo • dengan penjelasan • lampiran tidak dimuat', ready: true },
+      { id: 'satu-uu-17-2014', level: 'satu-naskah', num: 'UU 17/2014 jo. UU 42/2014 jo. UU 2/2018 jo. UU 13/2019', year: 2019, title: 'Susunan Dalam Satu Naskah - UU MPR, DPR, DPD, dan DPRD (MD3)', sub: 'Satu naskah • perubahan UU 42/2014, UU 2/2018, dan UU 13/2019 distabilo • dengan penjelasan • lampiran tidak dimuat', ready: true },
       { id: 'satu-pp-41-1994', level: 'satu-naskah', num: 'PP 41/1994 jo. 14/1997', year: 1994, title: 'Susunan Dalam Satu Naskah - Pajak Penghasilan atas Penghasilan dari Transaksi Penjualan Saham di Bursa Efek', sub: 'jo. PP 14/1997 • konsolidasi tidak resmi', ready: true },
       { id: 'satu-pp-51-2008', level: 'satu-naskah', num: 'PP 51/2008 jo. 40/2009 jo. 9/2022', year: 2008, title: 'Susunan Dalam Satu Naskah - Pajak Penghasilan atas Penghasilan dari Usaha Jasa Konstruksi', sub: 'jo. PP 40/2009 jo. PP 9/2022 • konsolidasi tidak resmi', ready: true },
       { id: 'satu-pp-70-2015', level: 'satu-naskah', num: 'PP 70/2015 jo. 66/2017', year: 2015, title: 'Susunan Dalam Satu Naskah - Peraturan Pemerintah Nomor 70 Tahun 2015 tentang Jaminan Kecelakaan Kerja dan Jaminan Kematian bagi Pegawai Aparatur Sipil Negara', sub: 'PP 70/2015 jo. PP 66/2017 • 5 pasal berubah • konsolidasi tidak resmi', ready: true },
@@ -2285,7 +2291,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261224-602`;
+        s.src = `data/${folder}/${id}.js?v=20261224-612`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -2528,6 +2534,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261224-68"></script>
+  <script src="assets/topik.js?p=20261224-69"></script>
 </body>
 </html>
