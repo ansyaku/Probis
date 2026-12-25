@@ -13,7 +13,7 @@ window.TOPIK = [
     ] },
   { key: 'transportation', nama: 'Transportasi', ikon: '🚆', warna: '#0c6f8a', ket: 'Jalan, kereta api, laut, udara, dan multimoda',
     sub: [
-      { nama: 'Transportasi jalan', items: ['satu-permenhub-118-2018', 'satu-uu-22-2009', 'uu-22-2009', 'satu-uu-38-2004', 'uu-38-2004', 'uu-2-2022', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023', 'satu-perpres-64-2012', 'perpres-64-2012', 'perpres-125-2015', 'permen-esdm-25-2017', 'permen-esdm-19-2010', 'pp-23-2024', 'pp-30-2021', 'pp-32-2011', 'pp-55-2012', 'pp-79-2013', 'permenhub-118-2018', 'permenhub-17-2019', 'permenhub-12-2019', 'permenhub-73-2019'] },
+      { nama: 'Transportasi jalan', items: ['satu-permenhub-118-2018', 'satu-uu-22-2009', 'uu-22-2009', 'satu-uu-38-2004', 'uu-38-2004', 'uu-2-2022', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023', 'satu-perpres-64-2012', 'perpres-64-2012', 'perpres-125-2015', 'permen-esdm-25-2017', 'permen-esdm-19-2010', 'pp-23-2024', 'pp-30-2021', 'pp-32-2011', 'pp-55-2012', 'pp-79-2013', 'permenhub-118-2018', 'permenhub-17-2019', 'permenhub-12-2019', 'permenhub-73-2019', 'perpol-5-2021', 'perpol-2-2023'] },
       { nama: 'Transportasi perkeretaapian', items: ['satu-uu-23-2007', 'uu-23-2007', 'pp-72-2009', 'pp-61-2016', 'pp-33-2021'] },
       { nama: 'Transportasi laut dan pelabuhan', items: ['satu-uu-17-2008', 'uu-17-2008', 'uu-66-2024', 'satu-uu-32-2014', 'uu-32-2014', 'pp-61-2009', 'pp-64-2015', 'pp-31-2021', 'pp-20-2010', 'pp-22-2011', 'permenhub-55-2019', 'pp-21-2010'] },
       { nama: 'Transportasi udara dan bandar udara', items: ['satu-permenhub-77-2011', 'satu-uu-1-2009', 'uu-1-2009', 'uu-21-2025', 'pp-32-2021', 'pp-70-2001', 'pp-77-2012', 'permenhub-89-2015', 'permenhub-77-2011', 'permenhub-92-2011', 'permenhub-30-2021', 'permenhub-8-2026', 'pp-3-2001', 'pp-40-2012'] },
@@ -79,7 +79,7 @@ window.TOPIK = [
       { nama: 'Perencanaan pembangunan nasional', items: ['uu-25-2004', 'pp-17-2017', 'pp-20-2004', 'pp-39-2006', 'pp-40-2006', 'perpres-12-2025', 'permen-ppn-4-2026', 'perpres-3-2016'] },
       { nama: 'Penganggaran dan pelaksanaan anggaran', items: ['pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-73-2025', 'pmk-139-2024'] },
       { nama: 'Standar biaya', items: ['pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026'] },
-      { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024', 'pmk-27-2024', 'pmk-94-2024', 'pmk-17-2022'] }
+      { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024', 'pmk-27-2024', 'pmk-94-2024', 'pmk-17-2022', 'pp-76-2020'] }
     ] },
   { key: 'kekayaan-negara', nama: 'Kekayaan Negara', ikon: '🏷️', warna: '#6b4a2f', ket: 'Barang milik negara/daerah, piutang negara, lelang, dan penilaian kekayaan negara',
     sub: [
@@ -162,7 +162,7 @@ window.TOPIK = [
   { key: 'spasial', nama: 'Spasial', ikon: '🗺️', warna: '#8a4b2a', ket: 'Agraria, tata ruang, kawasan, dan perkotaan',
     sub: [
       { nama: 'Pertanian, perkebunan, dan lahan pertanian pangan', items: ['uu-39-2014', 'uu-22-2019', 'uu-41-2009', 'satu-pp-26-2021', 'pp-26-2021', 'pp-52-2023', 'perpres-40-2023', 'perpres-16-2025', 'satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026', 'pmk-10-2026'] },
-      { nama: 'Agraria dan pertanahan', items: ['uu-5-1960', 'uu-2-2012', 'pp-18-2021', 'pp-19-2021', 'pp-39-2023', 'pp-64-2021', 'pp-24-1997', 'perber-186-2009', 'uu-4-1996', 'permen-atr-5-2020', 'permen-atr-25-2016', 'pmk-180-2021', 'pp-48-2025', 'perpres-100-2026', 'perpres-113-2021', 'pp-124-2021', 'pp-61-2022'] },
+      { nama: 'Agraria dan pertanahan', items: ['uu-5-1960', 'uu-2-2012', 'pp-18-2021', 'pp-19-2021', 'pp-39-2023', 'pp-64-2021', 'pp-24-1997', 'perber-186-2009', 'uu-4-1996', 'permen-atr-5-2020', 'permen-atr-25-2016', 'pmk-180-2021', 'pp-48-2025', 'perpres-100-2026', 'perpres-113-2021', 'pp-124-2021', 'pp-61-2022', 'permen-atr-16-2022', 'permen-atr-9-2025', 'pp-9-1987'] },
       { nama: 'Pengadaan tanah untuk kepentingan umum dan pendanaannya', items: ['perpres-66-2020', 'satu-pmk-139-2020', 'pmk-139-2020', 'pmk-95-2023', 'satu-pmk-13-2013', 'pmk-13-2013', 'pmk-10-2016'] },
       { nama: 'Tata ruang', items: ['uu-26-2007', 'pp-34-2026'] },
       { nama: 'Informasi geospasial dan Kebijakan Satu Peta', items: ['satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perpres-27-2014', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025'] },
@@ -181,6 +181,7 @@ window.TOPIK = [
       { nama: 'Dana alokasi khusus (DAK)', items: ['pmk-25-2026', 'pmk-119-2025', 'permenkes-18-2024'] },
       { nama: 'Dana insentif daerah / insentif fiskal (DID)', items: ['pmk-91-2024'] },
       { nama: 'Dana otonomi khusus dan dana keistimewaan', items: ['pmk-33-2024', 'satu-pmk-163-2023', 'pmk-163-2023', 'pmk-88-2025', 'satu-uu-21-2001', 'uu-21-2001', 'perpu-1-2008', 'uu-35-2008', 'uu-2-2021', 'pp-107-2021', 'uu-11-2006'] },
+      { nama: 'Administrasi kependudukan dan pencatatan sipil', items: ['uu-24-2013', 'pp-40-2019', 'perpres-96-2018', 'permendagri-108-2019', 'permendagri-7-2019', 'permendagri-2-2023', 'pp-9-1975'] },
       { nama: 'Pengelolaan keuangan daerah', items: ['pp-12-2019', 'permendagri-77-2020', 'permendagri-52-2012', 'satu-permendagri-19-2016', 'permendagri-19-2016', 'permendagri-7-2024'] },
       { nama: 'Badan usaha milik daerah (BUMD)', items: ['pp-54-2017', 'permendagri-118-2018', 'permendagri-37-2018', 'permendagri-23-2024', 'pp-122-2015', 'satu-permendagri-71-2016', 'permendagri-71-2016', 'permendagri-21-2020', 'permendagri-70-2016'] }
     ] },
