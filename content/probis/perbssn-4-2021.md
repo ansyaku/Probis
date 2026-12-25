@@ -84,11 +84,7 @@ Manajemen keamanan informasi SPBE dilaksanakan oleh setiap Instansi Pusat dan Pe
 
 ### Pasal 3
 
-(1) Pedoman manajemen keamanan informasi
-
-**SPBE**
-
-sebagaimana dimaksud dalam Pasal 2 merupakan acuan dalam melaksanakan serangkaian proses manajemen keamanan informasi yang meliputi:
+(1) Pedoman manajemen keamanan informasi SPBE sebagaimana dimaksud dalam Pasal 2 merupakan acuan dalam melaksanakan serangkaian proses manajemen keamanan informasi yang meliputi:
 
 a. penetapan ruang lingkup;
 
@@ -142,15 +138,7 @@ d. kebijakan keamanan informasi SPBE yang telah dimiliki.
 
 ### Pasal 6
 
-(1) Dalam melaksanakan tugas sebagai penanggung jawab Keamanan
-
-**SPBE,**
-
-koordinator
-
-**SPBE**
-
-sebagaimana dimaksud dalam Pasal 5 ayat (3) menetapkan pelaksana teknis Keamanan SPBE.
+(1) Dalam melaksanakan tugas sebagai penanggung jawab Keamanan SPBE, koordinator SPBE sebagaimana dimaksud dalam Pasal 5 ayat (3) menetapkan pelaksana teknis Keamanan SPBE.
 
 (2) Pelaksana teknis Keamanan SPBE sebagaimana dimaksud pada ayat (1) terdiri atas:
 
@@ -184,9 +172,7 @@ d. berkoordinasi dengan pejabat pimpinan tinggi pratama yang melaksanakan tugas 
 
 (1) Perencanaan sebagaimana dimaksud dalam Pasal 3 ayat
 
-(1) huruf c dilakukan oleh pelaksana teknis Keamanan
-
-**SPBE.**
+(1) huruf c dilakukan oleh pelaksana teknis Keamanan SPBE.
 
 (2) Perencanaan sebagaimana dimaksud pada ayat (1) dilakukan dengan merumuskan:
 
@@ -208,11 +194,7 @@ e. audit Keamanan SPBE.
 
 (4) Kategori risiko Keamanan SPBE sebagaimana dimaksud pada ayat (2) huruf a ditentukan sesuai dengan ketentuan peraturan perundang-undangan.
 
-(5) Target realisasi program kerja Keamanan
-
-**SPBE**
-
-sebagaimana dimaksud pada ayat (2) huruf b ditetapkan berdasarkan kebutuhan setiap Instansi Pusat dan Pemerintah Daerah.
+(5) Target realisasi program kerja Keamanan SPBE sebagaimana dimaksud pada ayat (2) huruf b ditetapkan berdasarkan kebutuhan setiap Instansi Pusat dan Pemerintah Daerah.
 
 ### Pasal 9
 
@@ -234,11 +216,7 @@ c. mengukur tingkat risiko Keamanan SPBE.
 
 ### Pasal 11
 
-(1) Peningkatan Keamanan SPBE sebagaimana dimaksud dalam Pasal 8 ayat (3) huruf c dilaksanakan berdasarkan hasil dari penilaian kerentanan Keamanan
-
-**SPBE**
-
-sebagaimana dimaksud dalam Pasal 10.
+(1) Peningkatan Keamanan SPBE sebagaimana dimaksud dalam Pasal 8 ayat (3) huruf c dilaksanakan berdasarkan hasil dari penilaian kerentanan Keamanan SPBE sebagaimana dimaksud dalam Pasal 10.
 
 (2) Peningkatan Keamanan SPBE dilaksanakan paling sedikit melalui:
 
@@ -258,9 +236,7 @@ c. memprioritaskan penanganan insiden berdasarkan tingkat dampak yang terjadi;
 
 d. mendokumentasi bukti insiden yang terjadi; dan
 
-e. memitigasi atau mengurangi dampak risiko Keamanan
-
-**SPBE.**
+e. memitigasi atau mengurangi dampak risiko Keamanan SPBE.
 
 ### Pasal 13
 
@@ -300,9 +276,7 @@ b. bimbingan teknis mengenai standar Keamanan SPBE.
 
 (3) Evaluasi kinerja sebagaimana dimaksud pada ayat (2) dilaksanakan dengan:
 
-a. mengidentifikasi area proses yang memiliki risiko tinggi terhadap keberhasilan pelaksanaan Keamanan
-
-**SPBE;**
+a. mengidentifikasi area proses yang memiliki risiko tinggi terhadap keberhasilan pelaksanaan Keamanan SPBE;
 
 b. menetapkan indikator kinerja pada setiap area proses;
 

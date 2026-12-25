@@ -478,11 +478,7 @@ f. permasalahan terkait pelaksanaan Satu Data Bidang Kesehatan.
 
 ### Pasal 19
 
-(1) Dalam penyelenggaraan Satu Data Bidang Kesehatan, Walidata Kesehatan dan/atau Produsen Data Kesehatan mendapatkan dukungan data dari
-
-**K/L/D/I**
-
-yang meliputi:
+(1) Dalam penyelenggaraan Satu Data Bidang Kesehatan, Walidata Kesehatan dan/atau Produsen Data Kesehatan mendapatkan dukungan data dari K/L/D/I yang meliputi:
 
 a. Walidata;
 

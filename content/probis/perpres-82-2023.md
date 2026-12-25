@@ -68,8 +68,6 @@ Dalam Peraturan Presiden ini yang dimaksud dengan:
 
 10. Perusahaan . . .
 
-**REPUBLIK INDONESIA**
-
 10. Perusahaan Umum Percetakan Uang Republik Indonesia yang selanjutnya disebut Perum Peruri adalah badan usaha milik negara yang seluruh modalnya dimiliki negara berupa kekayaan negara yang dipisahkan dan tidak terbagi atas saham, yang menyelenggarakan usaha pencetakan uang, pembuatan dokumen sekuriti untuk negara dan dokumen sekuriti lainnya, jasa digital sekuriti, serta usaha lainnya yang dapat menunjang tercapainya maksud dan tujuan perusahaan.
 
 ## BAB II — APLIKASI SISTEM PEMERINTAHAN BERBASIS ELEKTRONIK PRIORITAS
@@ -93,8 +91,6 @@ c. layanan bantuan sosial terintegrasi, dengan penanggung jawab menteri yang men
 d. layanan administrasi kependudukan yang terintegrasi dengan layanan identitas kependudukan digitat, dengan penanggung jawab menteri yang urusan pemerintahan dalam negeru
 
 e. layanan . . .
-
-**REPUBLIK INDONESIA**
 
 -4
 
@@ -188,8 +184,6 @@ c. kepala lembaga yang urusan pemerintahan di bidang pengawasan keuangan negara 
 
 a. bekerja sama . . .
 
-**REPUBLIK INDONESIA**
-
 a. bekerja sama dengan badan usaha milik negara, anak perusahaan badan usaha milik negara, dan badan usaha lainnya sesuai dengan kaidah bisnis dan tata kelola perusahaan yang baik; dan
 
 b. jasa dan/atau sumber daya manusia sektor teknologi yang mumpuni dan sumber daya manusia sektor lainnya sebagai pendukung, sesuai dengan referensi harga yang ditetapkan oleh kementerian yang urusan pemerintahan di bidang komunikasi dan informatika. (21 Kerja sama sebagaimana dimaksud pada ayat (1) huruf a dilakukan dengan tqiuan meningkatkan kemanfaatan dan efisiensi penyelenggaraan Aplikasi SPBE Prioritas.
@@ -211,8 +205,6 @@ Pasa77
 (1) Pendanaan untuk penugasan Perum Peruri sebagaimana dimaksud dalam Pasal 3 ayat (1) bersumber dari:
 
 a. anggaran . . .
-
-**REPIIBLIK INDONESIA**
 
 a. anggaran pendapatan dan belanja negara; dan/ atau
 
@@ -252,8 +244,6 @@ i. keadaan kahar.
 
 Pasal 1O. . .
 
-**REPUBLIK INDONESIA**
-
 ### Pasal 10
 
 (1) Kementerian/lembaga penanggung jawab Aplikasi SPBE Prioritas merupakan pemegang hak kekayaan intelektual atas Aplikasi SPBE Prioritas yang dibangun dan dikembangkan dalam rangka pelaksanaan penugasan sebagaimana dimaksud dalam Pasal 3 ayat (1). (21 Aplikasi SPBE Prioritas merupakan barang milik negara pada kementerian/lembaga penanggung jawab Aplikasi SPBE Prioritas dan dikelola berdasarkan ketentuan peraturan perundang-undangan.
@@ -277,8 +267,6 @@ d. e.
 Aplikasi SPBE anggaran yang diperlukan, dalam penugasan Perum Peruri sebagaimana diatur dalam Peraturan Presiden ini.
 
 f. Pasal 12.. .
-
-**REPUBLIK INDONESIA**
 
 _10_
 
@@ -321,8 +309,6 @@ Menteri yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangu
 a. memanfaatkan Forum Satu Data Indonesia untuk mendukung penyelenggaraan pertukaran data dan tata kelola data pada Aplikasi SPBE Prioritas; dan
 
 b. melakukan . . .
-
-**REPUELIK INDONESIA**
 
 b. melakukan pembinaan dan pengawasan terkait dengan pertukaran data sejalan dengan kebijakan Satu Data Indonesia.
 
@@ -367,8 +353,6 @@ Menteri yang menyelenggarakan urusErn pemerintahan di bidang aparatur negara sel
 Pasal22 Peraturan Presiden ini mulai berlaku pada tanegal diundangkan.
 
 Agar
-
-**REPUBL]K INDONESIA**
 
 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
 

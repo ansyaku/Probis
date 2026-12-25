@@ -48,11 +48,7 @@ PERATURAN BADAN SIBER DAN SANDI NEGARA TENTANG PEMBERLAKUAN STANDAR KOMPETENSI K
 
 Dalam Peraturan Badan ini yang dimaksud dengan:
 
-1. Standar Kompetensi Kerja Nasional Indonesia yang selanjutnya disingkat
-
-**SKKNI**
-
-adalah rumusan kemampuan kerja yang mencakup aspek pengetahuan, keterampilan, dan/atau keahlian serta sikap kerja yang relevan dengan pelaksanaan tugas dan syarat jabatan yang ditetapkan sesuai dengan ketentuan peraturan perundang-undangan.
+1. Standar Kompetensi Kerja Nasional Indonesia yang selanjutnya disingkat SKKNI adalah rumusan kemampuan kerja yang mencakup aspek pengetahuan, keterampilan, dan/atau keahlian serta sikap kerja yang relevan dengan pelaksanaan tugas dan syarat jabatan yang ditetapkan sesuai dengan ketentuan peraturan perundang-undangan.
 
 2. Tenaga Kerja adalah setiap orang yang mampu melakukan pekerjaan guna menghasilkan barang dan/atau jasa baik untuk memenuhi kebutuhan sendiri maupun untuk masyarakat.
 

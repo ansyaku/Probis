@@ -294,31 +294,13 @@ Penyelenggara Sistem Elektronik di sektor administrasi pemerintahan yang memilik
 
 3. Peraturan Nomor 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik Peraturan Presiden Nomor 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik ditetapkan untuk mewujudkan tata kelola pemerintahan yang bersih, efektif, transparan, dan akuntabel serta pelayanan publik yang berkualitas dan tepercaya dalam penyelenggaraan layanan berbasis digital yang dilaksanakan oleh penyelenggara Sistem Elektronik pada sektor administrasi pemerintahan serta untuk meningkatkan keterpaduan dan efisiensi Sistem Pemerintahan Berbasis Elektronik (SPBE). Penyelenggaraan SPBE mengacu pada arsitektur SPBE yang terdiri atas domain layanan, proses bisnis, data dan informasi, aplikasi, infrastruktur, dan keamanan.
 
-Dalam rangka menyelenggarakan layanan melalui
-
-**SPBE,**
-
-penyelenggara Sistem Elektronik pada sektor administrasi pemerintahan harus menerapkan Keamanan
-
-**SPBE**
-
-melalui pemenuhan standar teknis dan prosedur keamanan
-
-**SPBE.**
+Dalam rangka menyelenggarakan layanan melalui SPBE, penyelenggara Sistem Elektronik pada sektor administrasi pemerintahan harus menerapkan Keamanan SPBE melalui pemenuhan standar teknis dan prosedur keamanan SPBE.
 
 Pemenuhan keamanan SPBE tersebut harus diterapkan pada aplikasi dan infrastruktur baik yang dikelola secara nasional maupun oleh masing-masing penyelenggara Sistem Elektronik di sektor administrasi pemerintahan.
 
-4. Peraturan Presiden Nomor 132 Tahun 2022 tentang Arsitektur Sistem Pemerintahan Berbasis Elektronik Nasional Peraturan Presiden Nomor 132 Tahun 2022 mengatur mengenai arsitektur SPBE yang diterapkan secara nasional. Peraturan tersebut merupakan langkah strategis yang dilakukan oleh pemerintah Indonesia untuk memperkuat digitalisasi pada sektor administrasi pemerintahan. Tujuan disusunnya arsitektur SPBE nasional ini adalah untuk memberikan panduan dalam pelaksanaan integrasi proses bisnis, data dan informasi, aplikasi SPBE, infrastruktur SPBE, dan keamanan SPBE untuk menghasilkan operasional layanan pemerintah yang terpadu secara nasional. Selain itu, juga untuk mendeskripsikan integrasi proses bisnis, data dan informasi, aplikasi
+4. Peraturan Presiden Nomor 132 Tahun 2022 tentang Arsitektur Sistem Pemerintahan Berbasis Elektronik Nasional Peraturan Presiden Nomor 132 Tahun 2022 mengatur mengenai arsitektur SPBE yang diterapkan secara nasional. Peraturan tersebut merupakan langkah strategis yang dilakukan oleh pemerintah Indonesia untuk memperkuat digitalisasi pada sektor administrasi pemerintahan. Tujuan disusunnya arsitektur SPBE nasional ini adalah untuk memberikan panduan dalam pelaksanaan integrasi proses bisnis, data dan informasi, aplikasi SPBE, infrastruktur SPBE, dan keamanan SPBE untuk menghasilkan operasional layanan pemerintah yang terpadu secara nasional. Selain itu, juga untuk mendeskripsikan integrasi proses bisnis, data dan informasi, aplikasi SPBE, infrastruktur SPBE, dan keamanan SPBE untuk menghasilkan layanan pemerintah yang terintegrasi. Melalui peraturan tersebut, Presiden telah menetapkan pula layanan yang termasuk dalam inisiatif strategis.
 
-**SPBE,**
-
-infrastruktur SPBE, dan keamanan SPBE untuk menghasilkan layanan pemerintah yang terintegrasi. Melalui peraturan tersebut, Presiden telah menetapkan pula layanan yang termasuk dalam inisiatif strategis.
-
-Arsitektur SPBE nasional yang diatur dalam Peraturan Presiden Nomor 132 Tahun 2022 mencakup arah kebijakan dan strategi dalam penyusunan arsitektur
-
-**SPBE**
-
-nasional yang memperhatikan keselarasan program pembangunan nasional yang didasarkan pada Rencana Pembangunan Jangka Menengah Nasional 2020-2024, pengarusutamaan transformasi digital, kebijakan satu data Indonesia, serta arah kebijakan dan strategi SPBE. Selain arah kebijakan dan strategi, peraturan tersebut mengatur juga kerangka kerja, referensi, domain, dan inisiatif strategis arsitektur SPBE nasional.
+Arsitektur SPBE nasional yang diatur dalam Peraturan Presiden Nomor 132 Tahun 2022 mencakup arah kebijakan dan strategi dalam penyusunan arsitektur SPBE nasional yang memperhatikan keselarasan program pembangunan nasional yang didasarkan pada Rencana Pembangunan Jangka Menengah Nasional 2020-2024, pengarusutamaan transformasi digital, kebijakan satu data Indonesia, serta arah kebijakan dan strategi SPBE. Selain arah kebijakan dan strategi, peraturan tersebut mengatur juga kerangka kerja, referensi, domain, dan inisiatif strategis arsitektur SPBE nasional.
 
 5. Peraturan Presiden Nomor 47 Tahun 2023 tentang Strategi Keamanan Siber Nasional dan Manajemen Krisis Siber Peraturan Presiden Nomor 47 Tahun 2023 tentang Strategi Keamanan Siber Nasional dan Manajemen Krisis Siber ini ditetapkan guna untuk melindungi segenap bangsa dan kepentingan nasional dari penyalahgunaan sumber daya siber dan untuk mempersiapkan secara dini dalam menghadapi krisis siber dan memulihkan situasi dari krisis siber. Strategi Keamanan Siber nasional dan manajemen krisis siber merupakan acuan bagi Instansi Penyelenggara Negara dan pemangku kepentingan untuk mewujudkan kekuatan dan kapabilitas siber dalam rangka mencapai stabilitas Keamanan Siber.
 
@@ -386,11 +368,7 @@ c. Verifikasi dan penetapan IIV sektor administrasi pemerintahan Pada tahun 2024
 
 4. Pelaksanaan kerja sama dalam negeri dan luar negeri dalam rangka penyelenggaraan pelindungan IIV Sektor administrasi pemerintahan telah menyelenggarakan kerja sama dengan instansi maupun praktisi untuk mendukung penyelenggaraan pelindungan IIV berupa pemberian masukkan terhadap peta jalan pelindungan IIV sektor administrasi pemerintahan serta kerangka kerja penerapan pelindungan IIV. Kerja sama luar negeri yang telah dilakukan adalah pertukaran praktik baik pelindungan IIV dan berbagi informasi Keamanan Siber dengan negara Amerika Serikat, Australia, Arab Saudi, Tiongkok, Inggris Raya, Korea Selatan, Persatuan Emirat Arab, Rusia, Slowakia, dan Belanda. Untuk mendukung keberlanjutan kerja sama tersebut, perencanaan dan konsep kegiatan kerja sama dalam dan luar negeri untuk penyelenggaraan pelindungan IIV sector administrasi pemerintahan telah dituangkan dalam bentuk rencana kerja dan Rencana Pembangunan Jangka Menengah (RPJM) Tahun 2025-2029.
 
-5. Pembentukan dan pelaksanaan fungsi Tim Tanggap Insiden Siber sektor administrasi pemerintahan Badan telah memiliki Tim Tanggap Insiden Siber Nasional atau Indonesia Security Incident Response Team on Internet Infrastructure/Coordination Center
-
-**(ID-SIRTII)**
-
-yang bertugas melakukan penanganan Insiden Siber pada tingkat nasional. Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan telah membentuk dan mengoperasionalkan Tim Tanggap Insiden Siber sektor administrasi pemerintahan yaitu Gov-CSIRT.
+5. Pembentukan dan pelaksanaan fungsi Tim Tanggap Insiden Siber sektor administrasi pemerintahan Badan telah memiliki Tim Tanggap Insiden Siber Nasional atau Indonesia Security Incident Response Team on Internet Infrastructure/Coordination Center (ID-SIRTII) yang bertugas melakukan penanganan Insiden Siber pada tingkat nasional. Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan telah membentuk dan mengoperasionalkan Tim Tanggap Insiden Siber sektor administrasi pemerintahan yaitu Gov-CSIRT.
 
 Dalam pelaksanaannya, Gov-CSIRT maupun ID-SIRTII telah melakukan kegiatan operasional seperti layanan monitoring anomali jaringan, insiden respon, forensik digital, cyber threat intelligent, analisis malware dan penerapan deception technology (honeynet), threat hunting serta bentuk operasi gabungan/kolaborasi lainnya baik skala nasional maupun internasional.
 
