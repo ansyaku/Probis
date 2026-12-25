@@ -1377,6 +1377,12 @@
       { id: 'permenkes-6-2026', level: 'lainnya', num: 'Permenkes 6/2026', year: 2026, title: 'Rumah Sakit', sub: '36 hal • 15 BAB • 85 Pasal • pelaksanaan PP 28/2024 • mencabut sejumlah peraturan rumah sakit lama • tanpa lampiran • teks asli PDF', ready: true },
             { id: 'permenkes-6-2022', level: 'lainnya', num: 'Permenkes 6/2022', year: 2022, title: 'Penggunaan Jasa Pelayanan Kesehatan dan Dukungan Biaya Operasional Pelayanan Kesehatan dalam Pemanfaatan Dana Kapitasi JKN pada FKTP Milik Pemerintah Daerah', sub: '29 hal • VII BAB • 18 Pasal • lampiran dimuat • mencabut Permenkes 21/2016', ready: true },
             { id: 'permendagri-79-2018', level: 'lainnya', num: 'Permendagri 79/2018', year: 2018, title: 'Badan Layanan Umum Daerah', sub: '53 hal • XVIII BAB • 108 Pasal • mencabut Permendagri 61/2007 • PDF tanpa lampiran format • OCR ulang, dikoreksi Claude', ready: true },
+            { id: 'pmk-186-2019', level: 'pmk-kmk', num: 'PMK 186/PMK.03/2019', year: 2019, title: 'Klasifikasi Objek Pajak dan Tata Cara Penetapan Nilai Jual Objek Pajak Pajak Bumi dan Bangunan', sub: '52 hal • 5 BAB • 44 Pasal • diubah PMK 234/PMK.03/2022 • mencabut PMK 139/PMK.03/2014 • pindaian, OCR ulang dicocokkan dengan gambar', ready: true },
+            { id: 'pmk-234-2022', level: 'pmk-kmk', num: 'PMK 234/PMK.03/2022', year: 2022, title: 'Perubahan atas PMK 186/PMK.03/2019 tentang Klasifikasi Objek Pajak dan Tata Cara Penetapan NJOP PBB', sub: '19 hal • 2 Pasal (11 angka perubahan) • lampiran contoh format SPPT dimuat sebagai tabel • pindaian, OCR ulang dicocokkan dengan gambar', ready: true },
+            { id: 'satu-pmk-186-2019', level: 'satu-naskah', num: 'PMK 186/PMK.03/2019 jo. 234/PMK.03/2022', year: 2022, title: 'Susunan Dalam Satu Naskah - PMK Klasifikasi Objek Pajak dan Tata Cara Penetapan NJOP PBB', sub: 'diubah 11 pasal, lampiran SPPT ditambahkan • konsolidasi tidak resmi', ready: true },
+            { id: 'pmk-85-2024', level: 'pmk-kmk', num: 'PMK 85/2024', year: 2024, title: 'Penilaian Pajak Bumi dan Bangunan Perdesaan dan Perkotaan', sub: '41 hal • 18 Pasal • lampiran pedoman penilaian (hal 12–41) dimuat: tabel, rumus, diagram Mermaid • mencabut PMK 208/PMK.07/2018 • teks asli PDF', ready: true },
+            { id: 'permenkominfo-1-2023', level: 'lainnya', num: 'Permenkominfo 1/2023', year: 2023, title: 'Interoperabilitas Data dalam Penyelenggaraan Sistem Pemerintahan Berbasis Elektronik dan Satu Data Indonesia', sub: '30 hal • 4 BAB • 14 Pasal • Lampiran I–IV dimuat (standar sebagai tabel, 8 bagan sebagai gambar) • teks asli PDF', ready: true },
+            { id: 'pp-13-2024', level: 'pp', num: 'PP 13/2024', year: 2024, title: 'Jenis dan Tarif atas Jenis PNBP yang Berlaku pada Badan Pusat Statistik', sub: '13 hal • 9 Pasal • penjelasan • lampiran tarif sebagai tabel • mencabut PP 7/2015 • pindaian, diketik ulang dan dicocokkan dengan gambar', ready: true },
             { id: 'perbig-18-2021', level: 'lainnya', num: 'Peraturan BIG 18/2021', year: 2021, title: 'Tata Cara Penyelenggaraan Informasi Geospasial', sub: '189 hal • IV BAB • 106 Pasal • mencabut Peraturan BIG 1/2020 • batang tubuh saja, lampiran standar pengumpulan DG Dasar (142 hal pindaian) ditunda • teks asli PDF, dirapikan Claude', ready: true },
             { id: 'perbig-3-2023', level: 'lainnya', num: 'Peraturan BIG 3/2023', year: 2023, title: 'Pemberlakuan Standar Nasional Indonesia Metadata Geospasial secara Wajib', sub: '5 hal • 7 Pasal • teks asli PDF, dirapikan Claude', ready: true },
             { id: 'perbig-3-2024', level: 'lainnya', num: 'Peraturan BIG 3/2024', year: 2024, title: 'Mekanisme dan Tata Kerja Berbagi Pakai Data dan Informasi Geospasial Kebijakan Satu Peta', sub: '10 hal • III BAB • 17 Pasal • teks asli PDF, dirapikan Claude', ready: true },
@@ -2502,7 +2508,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261225-284`;
+        s.src = `data/${folder}/${id}.js?v=20261225-290`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
