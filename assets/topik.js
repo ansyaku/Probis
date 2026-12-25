@@ -61,7 +61,7 @@ window.TOPIK = [
       { nama: 'Kekayaan negara, piutang, dan lelang', items: ['satu-pp-27-2014', 'perpres-75-2017', 'perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'stb-189-1908', 'pmk-122-2023', 'pmk-86-2024', 'pmk-140-2020', 'pmk-207-2022', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021', 'pmk-115-2020', 'pmk-153-2021', 'pmk-207-2021', 'pmk-181-2016', 'pmk-83-2016', 'pmk-40-2024', 'pmk-145-2021', 'pmk-162-2023', 'pp-14-2005', 'pp-33-2006', 'pp-35-2017', 'satu-pmk-145-2021', 'satu-pp-14-2005', 'perber-186-2009'] },
       { nama: 'Penilaian kekayaan negara dan SDA', items: ['pmk-99-2024', 'perdirjen-kn-5-2021', 'perpres-75-2017'] },
       { nama: 'Subsidi, kompensasi, dan kewajiban pelayanan publik (PSO)', items: ['pmk-20-2025', 'pmk-166-2023', 'pmk-73-2025', 'pmk-2-2024', 'pmk-97-2022', 'pmk-84-2016', 'pmk-173-2013', 'permenhub-55-2019', 'permenhub-73-2019'] },
-      { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-1-2024', 'pmk-2-2024', 'pmk-22-2026', 'pmk-163-2023', 'pmk-88-2025', 'pmk-14-2024', 'pmk-29-2024', 'pmk-91-2024', 'pmk-33-2024', 'pmk-119-2025', 'pmk-10-2026', 'pmk-15-2026', 'pmk-16-2026', 'pmk-25-2026', 'pmk-35-2026', 'pmk-142-2023', 'satu-pmk-163-2023', 'pmk-87-2024'] },
+      { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-1-2024', 'pmk-2-2024', 'pmk-163-2023', 'pmk-88-2025', 'pmk-14-2024', 'pmk-29-2024', 'pmk-91-2024', 'pmk-33-2024', 'pmk-119-2025', 'pmk-25-2026', 'pmk-142-2023', 'satu-pmk-163-2023', 'pmk-87-2024'] },
       { nama: 'Organisasi, proses bisnis, dan SOP Kementerian Keuangan', items: ['satu-pmk-131-2015', 'pmk-131-2015', 'pmk-128-2020', 'kmk-158-2020', 'kmk-269-2021'] }
     ] },
   { key: 'perpajakan', nama: 'Perpajakan', ikon: '🧾', warna: '#6b3d8a', ket: 'Ketentuan umum perpajakan, PPh, PPN dan PPnBM, bea meterai, pajak daerah, fasilitas, dan pajak minimum global',
@@ -144,7 +144,8 @@ window.TOPIK = [
       { nama: 'Pemerintahan daerah', items: ['satu-uu-23-2014', 'uu-23-2014', 'uu-2-2015', 'uu-9-2015', 'pp-12-2017'] },
       { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024', 'pmk-15-2026'] },
       { nama: 'Ibu Kota Nusantara', items: ['satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
-      { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-35-2023', 'pmk-163-2023', 'pmk-88-2025', 'pmk-14-2024', 'pmk-29-2024', 'pmk-91-2024', 'pmk-33-2024', 'pmk-119-2025', 'pmk-10-2026', 'pmk-15-2026', 'pmk-16-2026', 'pmk-25-2026', 'pmk-35-2026', 'pmk-142-2023', 'satu-pmk-163-2023', 'pmk-87-2024'] }
+      { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-35-2023', 'pmk-163-2023', 'pmk-88-2025', 'pmk-14-2024', 'pmk-29-2024', 'pmk-91-2024', 'pmk-33-2024', 'pmk-119-2025', 'pmk-25-2026', 'pmk-142-2023', 'satu-pmk-163-2023', 'pmk-87-2024'] },
+      { nama: 'Dana bagi hasil (DBH)', items: ['pmk-35-2026', 'pmk-15-2026', 'pmk-10-2026', 'pmk-16-2026', 'pmk-22-2026'] }
     ] },
   { key: 'usaha', nama: 'Ekonomi & Usaha', ikon: '🏭', warna: '#8a6a1d', ket: 'Cipta Kerja, penanaman modal, industri, perdagangan, persaingan usaha, dan ketenagakerjaan',
     sub: [
