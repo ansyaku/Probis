@@ -313,6 +313,10 @@
     }
     .catalog-table tbody tr.clickable { cursor: pointer; transition: background 0.14s; }
     .catalog-table tbody tr.clickable:hover { background: #eaf7f5; }
+    .catalog-table tbody tr.sn-row { background: #fff9db; }
+    .catalog-table tbody tr.sn-row:hover { background: #fff0b3; }
+    .catalog-table tbody tr.sn-row td:first-child { box-shadow: inset 4px 0 0 #f59e0b; }
+    .catalog-table tbody tr.sn-row .col-num { color: #b45309; }
     .catalog-table tbody tr.pending-row { opacity: 0.62; }
     .catalog-table tbody tr:last-child td { border-bottom: none; }
     .col-num { font-size: 12px; font-weight: 700; color: var(--tosca); }
@@ -1069,8 +1073,7 @@
             <thead>
               <tr>
                 <th style="width: 44px;">No</th>
-                <th style="width: 145px;">Kategori</th>
-                <th style="width: 150px;">Nomor &amp; Tahun</th>
+                <th style="width: 195px;">Nomor &amp; Tahun</th>
                 <th>Tentang (Judul)</th>
                 <th style="width: 140px;">Status Naskah</th>
                 <th style="width: 105px; text-align: right;">Aksi</th>
@@ -2378,7 +2381,7 @@
 
       const tbody = document.getElementById('catalog-tbody');
       if (!rows.length) {
-        tbody.innerHTML = `<tr><td colspan="6" style="text-align:center; padding:28px; color:var(--text-muted);">${catalogRows.length ? 'Tidak ada naskah yang cocok.' : 'Belum ada naskah. Taruh PDF probis di folder Probis, lalu minta diproses.'}</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; padding:28px; color:var(--text-muted);">${catalogRows.length ? 'Tidak ada naskah yang cocok.' : 'Belum ada naskah. Taruh PDF probis di folder Probis, lalu minta diproses.'}</td></tr>`;
         return;
       }
 
@@ -2386,10 +2389,10 @@
     }
 
     function catalogRowHtml(r, i) {
+      const cls = [r.ready ? 'clickable' : 'pending-row', r.level === 'satu-naskah' ? 'sn-row' : ''].filter(Boolean).join(' ');
       return `
-        <tr class="${r.ready ? 'clickable' : 'pending-row'}" ${r.ready ? `onclick="openRegulation('${r.id}')"` : ''}>
+        <tr class="${cls}" ${r.ready ? `onclick="openRegulation('${r.id}')"` : ''}>
           <td style="color: var(--text-muted); font-weight: 600;">${i + 1}</td>
-          <td><span class="tag-level">${r.catLabel}</span></td>
           <td class="col-num">${r.num}</td>
           <td class="col-title">
             ${r.title}
