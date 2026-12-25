@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Penyertaan Modal Negara</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<style>
+:root{--bg:#f2f9f8;--surface:#fff;--muted:#e9f4f2;--border:#d3e6e3;--text:#12302e;--sub:#506b68;--tosca:#0a6b66;--tosca2:#0c827b;--aksen:#17a398;--kuning:#8a6a1d;--kuningbg:#fdf8ec;--kuningbd:#ecdcb4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+header{position:sticky;top:0;z-index:50;background:var(--tosca);color:#fff}
+header .in{max-width:1280px;margin:auto;padding:11px 20px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+header b{font-size:15.5px}header small{opacity:.85;font-size:12.5px;margin-left:10px}
+header a{color:#fff;font-size:13.5px;border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:6px 12px;text-decoration:none;white-space:nowrap}
+main{max-width:1280px;margin:auto;padding:24px 20px 70px}
+h1{font-size:25px;line-height:1.25}
+h2{font-size:18px;margin:30px 0 10px}
+.sub{color:var(--sub);margin-top:6px;max-width:95ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-top:18px}
+.ent{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 15px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.ent:hover,.ent.on{border-color:var(--tosca);box-shadow:0 0 0 1px var(--tosca)}
+.ent .nm{font-weight:700;font-size:15px}
+.ent .jn{font-size:12.5px;color:var(--sub)}
+.ent .nl{font-size:21px;font-weight:700;color:var(--tosca);margin-top:8px}
+.ent .ct{font-size:12.5px;color:var(--sub)}
+.ent .bl{display:inline-block;margin-top:6px;font-size:11.5px;font-weight:700;color:var(--kuning);background:var(--kuningbg);border:1px solid var(--kuningbd);border-radius:6px;padding:0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font:inherit;font-size:13px;border:1px solid var(--border);background:#fff;color:var(--sub);border-radius:999px;padding:3px 11px;cursor:pointer}
+.chip.on{background:var(--tosca);border-color:var(--tosca);color:#fff}
+.kartu{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:var(--muted);font-size:13px;color:var(--sub)}
+td.rp{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700}
+th.rp{text-align:right}
+tr:last-child td{border-bottom:0}
+tr.bolong td{background:var(--kuningbg)}
+.tag{font-size:12px;border-radius:6px;padding:0 6px;white-space:nowrap;border:1px solid var(--border);background:var(--muted);color:var(--tosca2)}
+.tag.b{color:var(--kuning);background:#fff;border-color:var(--kuningbd)}
+button.go{font:inherit;background:none;border:0;padding:0;color:var(--tosca);font-weight:700;cursor:pointer;text-align:left}
+button.go:hover{text-decoration:underline}
+.ket{color:var(--sub);font-size:13.5px}
+.catatan{font-size:13px;color:var(--sub);margin-top:18px;max-width:100ch}
+.catatan li{margin:4px 0 0 18px}
+@media(max-width:760px){
+  h1{font-size:21px}
+  header small{display:none}
+  .grid{grid-template-columns:1fr 1fr}
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tr{border-bottom:1px solid var(--border);padding:8px 0}
+  td{border:0;padding:3px 12px}
+  td.rp{text-align:left}
+  td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;color:var(--sub);text-transform:uppercase;letter-spacing:.03em}
+}
+</style>
+</head>
+<body>
+<header><div class="in"><div><b>Penyertaan Modal Negara</b><small>Knowledge • dari PP PMN di pustaka</small></div><a href="index.html">← Portal Probis</a></div></header>
+<main>
+  <h1>Penyertaan Modal Negara (PMN)</h1>
+  <p class="sub">PMN untuk Garuda Indonesia, Geo Dipa Energi, SMF, SMI, LPEI, dan PII. Nilai dibaca dari PP PMN (dan UU pendirian) yang sudah ada di pustaka. Baris <span class="tag b">belum ada</span> menandai PMN yang dirujuk naskah lain atau diketahui ada, tetapi naskahnya belum masuk pustaka, jadi nilainya belum diisi.</p>
+
+  <div class="grid" id="ringkas"></div>
+
+  <h2>Rincian per PMN</h2>
+  <div class="chips" id="chips"></div>
+  <div class="kartu">
+    <table>
+      <thead><tr><th>Entitas</th><th>Dasar hukum</th><th>Sumber / TA</th><th class="rp">Nilai</th><th>Bentuk</th><th>Keterangan</th></tr></thead>
+      <tbody id="isi"></tbody>
+    </table>
+  </div>
+
+  <div class="catatan">
+    <b>Catatan baca</b>
+    <ul>
+      <li>Nilai bertanda "≤" adalah batas paling banyak menurut PP; nilai finalnya ditetapkan Menteri Keuangan (biasanya lewat KMK berdasarkan audit BPKP) dan bisa lebih kecil.</li>
+      <li>Total per entitas hanya menjumlahkan nilai yang sudah ada naskahnya di pustaka, jadi belum menggambarkan seluruh PMN yang pernah diterima.</li>
+      <li>Modal awal LPEI ditetapkan langsung dalam UU 2/2009 (bukan PP PMN) dan dimasukkan sebagai modal awal.</li>
+      <li>PP 63/2022 (Garuda) bukan PMN baru, melainkan perubahan struktur saham hasil pelaksanaan PMN PP 43/2022 dan konversi OWK PP 51/2022; nilainya tidak dijumlahkan lagi.</li>
+    </ul>
+  </div>
+</main>
+<script>
+(() => {
+  // Kunci portal: laman ini ikut layar kunci index.html.
+  if (sessionStorage.getItem('probis_unlocked') !== '1') { location.replace('index.html'); return; }
+  const T = 1e12;
+  const ENT = [
+    { k:'garuda', nm:'Garuda Indonesia', jn:'PT Garuda Indonesia (Persero) Tbk' },
+    { k:'geodipa', nm:'Geo Dipa Energi', jn:'PT Geo Dipa Energi (Persero)' },
+    { k:'smf', nm:'SMF', jn:'PT Sarana Multigriya Finansial (Persero)' },
+    { k:'smi', nm:'SMI', jn:'PT Sarana Multi Infrastruktur (Persero)' },
+    { k:'lpei', nm:'LPEI', jn:'Lembaga Pembiayaan Ekspor Indonesia' },
+    { k:'pii', nm:'PII', jn:'PT Penjaminan Infrastruktur Indonesia (Persero)' },
+  ];
+  // nilai dalam rupiah; maks:true = "paling banyak"; ada:false = naskah belum di pustaka
+  const ROWS = [
+    { e:'garuda', th:2022, dasar:'PP 43/2022', id:'pp-43-2022', sumber:'APBN TA 2022', nilai:7.5*T, maks:true, bentuk:'Tunai', ket:'Memperbaiki struktur permodalan dalam rangka restrukturisasi dan penyelamatan Garuda; dieksekusi lewat penambahan modal dengan HMETD (PP 63/2022: Rp7,798 T diambil bagian oleh Negara).', ada:true },
+    { e:'garuda', th:2022, dasar:'PP 51/2022', id:'pp-51-2022', sumber:'APBN TA 2020 (PEN)', nilai:1*T, bentuk:'Non-tunai: konversi obligasi wajib konversi', ket:'Konversi Investasi Pemerintah PEN berupa OWK menjadi saham, sesuai Perjanjian Perdamaian PKPU.', ada:true },
+    { e:'garuda', th:2022, dasar:'PP 63/2022', id:'pp-63-2022', sumber:'—', nilai:null, bentuk:'Perubahan struktur saham', ket:'Penerbitan saham baru: HMETD Rp7,798 T (Negara, tunai APBN 2022), konversi OWK Rp1 T, dan konversi utang kreditur Rp4,058 T. Tidak dijumlahkan.', ada:true, info:true },
+    { e:'garuda', th:null, dasar:'PMN Garuda lainnya', sumber:'—', nilai:null, bentuk:'—', ket:'PMN Garuda sebelum 2022 belum ada di pustaka.', ada:false },
+    { e:'geodipa', th:2011, dasar:'PP 62/2011', sumber:'—', nilai:null, bentuk:'—', ket:'Penetapan PT Geo Dipa Energi sebagai Persero; dirujuk PMK 176/2023, naskahnya belum di pustaka.', ada:false },
+    { e:'geodipa', th:null, dasar:'PP PMN Geo Dipa', sumber:'—', nilai:null, bentuk:'—', ket:'Belum ada satu pun PP PMN Geo Dipa di pustaka.', ada:false },
+    { e:'smf', th:2005, dasar:'PP 5/2005', sumber:'—', nilai:null, bentuk:'—', ket:'PMN pendirian Persero di bidang pembiayaan sekunder perumahan; dirujuk naskah lain, belum di pustaka.', ada:false },
+    { e:'smf', th:2011, dasar:'Perubahan PP 5/2005 (LN 2011 No. 163)', sumber:'—', nilai:null, bentuk:'—', ket:'Dirujuk naskah lain, belum di pustaka.', ada:false },
+    { e:'smf', th:null, dasar:'PP penambahan PMN SMF', sumber:'—', nilai:null, bentuk:'—', ket:'Belum ada di pustaka.', ada:false },
+    { e:'smi', th:2008, dasar:'PP 66/2007 jo. PP 75/2008', id:'pp-66-2007', id2:'pp-75-2008', sumber:'APBN TA 2008 (semula TA 2007)', nilai:1*T, bentuk:'Tunai', ket:'PMN pendirian Persero di bidang pembiayaan infrastruktur. PP 75/2008 memindahkan sumbernya dari APBN 2007 ke APBN 2008.', ada:true },
+    { e:'smi', th:2015, dasar:'PP 95/2015', id:'pp-95-2015', sumber:'Investasi Pemerintah di PIP, APBN TA 2006–2013', nilai:18.3566*T, maks:true, bentuk:'Non-tunai: pengalihan investasi PIP', ket:'Seluruh investasi Pemerintah di Pusat Investasi Pemerintah dialihkan menjadi PMN di SMI; nilai final ditetapkan Menkeu berdasarkan audit BPKP. Pelaksanaan: PMK 232/2015 (termasuk Rp3,1295 T dana geothermal).', ada:true },
+    { e:'smi', th:null, dasar:'PP penambahan PMN SMI lainnya', sumber:'—', nilai:null, bentuk:'—', ket:'PMN tunai SMI selain dua di atas belum ada di pustaka.', ada:false },
+    { e:'lpei', th:2009, dasar:'UU 2/2009 Pasal 19', id:'uu-2-2009', sumber:'Kekayaan negara dipisahkan', nilai:4*T, min:true, bentuk:'Modal awal', ket:'Modal awal LPEI paling sedikit Rp4 T; bila modal turun di bawahnya, Pemerintah menutup kekurangan dari APBN.', ada:true },
+    { e:'lpei', th:null, dasar:'PP penambahan PMN LPEI', sumber:'—', nilai:null, bentuk:'—', ket:'Belum ada di pustaka. Tata cara pelaporan dan pemantauan tambahan PMN LPEI diatur PMK 198/2018 (tanpa angka).', ada:false, id:'pmk-198-2018', idKet:true },
+    { e:'pii', th:2009, dasar:'PP 35/2009', id:'pp-35-2009', sumber:'APBN TA 2009', nilai:1*T, bentuk:'Tunai', ket:'PMN pendirian Persero di bidang penjaminan infrastruktur. PP 50/2016 dan PP 55/2020 hanya mengubah maksud-tujuan, tidak menambah modal.', ada:true },
+    { e:'pii', th:null, dasar:'PP penambahan PMN PII', sumber:'—', nilai:null, bentuk:'—', ket:'Belum ada di pustaka.', ada:false },
+  ];
+  const rp = v => 'Rp' + (v/T).toLocaleString('id-ID', { maximumFractionDigits: 4 }) + ' T';
+  const go = (id, t) => `<button class="go" data-go="${id}">${t}</button>`;
+  let pilih = 'semua';
+
+  function ringkas() {
+    document.getElementById('ringkas').innerHTML = ENT.map(e => {
+      const r = ROWS.filter(x => x.e === e.k);
+      const isi = r.filter(x => x.ada && x.nilai && !x.info);
+      const tot = isi.reduce((a, x) => a + x.nilai, 0);
+      const bl = r.filter(x => !x.ada).length;
+      return `<button class="ent${pilih===e.k?' on':''}" data-e="${e.k}"><div class="nm">${e.nm}</div><div class="jn">${e.jn}</div>
+        <div class="nl">${tot ? rp(tot) : '—'}</div><div class="ct">${isi.length ? isi.length + ' PMN tercatat' : 'belum ada data'}</div>
+        ${bl ? `<span class="bl">${bl} belum ada</span>` : ''}</button>`;
+    }).join('');
+  }
+  function chips() {
+    document.getElementById('chips').innerHTML = [['semua','Semua'], ...ENT.map(e => [e.k, e.nm])]
+      .map(([k, n]) => `<button class="chip${pilih===k?' on':''}" data-c="${k}">${n}</button>`).join('');
+  }
+  function tabel() {
+    const nm = Object.fromEntries(ENT.map(e => [e.k, e.nm]));
+    const r = ROWS.filter(x => pilih === 'semua' || x.e === pilih);
+    document.getElementById('isi').innerHTML = r.map(x => {
+      const dasar = x.ada && x.id && !x.idKet
+        ? go(x.id, x.dasar.split(' jo. ')[0]) + (x.id2 ? ' jo. ' + go(x.id2, x.dasar.split(' jo. ')[1]) : '')
+        : `${x.dasar} <span class="tag b">belum ada</span>`;
+      const nilai = x.nilai ? (x.maks ? '≤ ' : x.min ? '≥ ' : '') + rp(x.nilai) : '—';
+      const ket = x.idKet ? x.ket.replace('PMK 198/2018', go(x.id, 'PMK 198/2018')) : x.ket;
+      return `<tr class="${x.ada ? '' : 'bolong'}"><td data-l="Entitas"><b>${nm[x.e]}</b>${x.th ? `<div class="ket">${x.th}</div>` : ''}</td>
+        <td data-l="Dasar hukum">${dasar}</td><td data-l="Sumber / TA" class="ket">${x.sumber}</td>
+        <td data-l="Nilai" class="rp">${nilai}</td><td data-l="Bentuk" class="ket">${x.bentuk}</td><td data-l="Keterangan" class="ket">${ket}</td></tr>`;
+    }).join('');
+  }
+  function semua() { ringkas(); chips(); tabel(); }
+  document.addEventListener('click', e => {
+    const g = e.target.closest('[data-go]');
+    if (g) { try { sessionStorage.setItem('probis_tab', 'sdsn'); sessionStorage.setItem('probis_open_doc', g.dataset.go); } catch {} location.href = 'index.html'; return; }
+    const c = e.target.closest('[data-c],[data-e]');
+    if (c) { const k = c.dataset.c || c.dataset.e; pilih = (pilih === k && c.dataset.e) ? 'semua' : k; semua(); }
+  });
+  semua();
+})();
+</script>
+<script src="assets/tombol-home.js"></script>
+</body>
+</html>
