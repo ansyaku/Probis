@@ -1399,6 +1399,10 @@
       { id: 'permenkes-6-2026', level: 'lainnya', num: 'Permenkes 6/2026', year: 2026, title: 'Rumah Sakit', sub: '36 hal • 15 BAB • 85 Pasal • pelaksanaan PP 28/2024 • mencabut sejumlah peraturan rumah sakit lama • tanpa lampiran • teks asli PDF', ready: true },
             { id: 'permenkes-6-2022', level: 'lainnya', num: 'Permenkes 6/2022', year: 2022, title: 'Penggunaan Jasa Pelayanan Kesehatan dan Dukungan Biaya Operasional Pelayanan Kesehatan dalam Pemanfaatan Dana Kapitasi JKN pada FKTP Milik Pemerintah Daerah', sub: '29 hal • VII BAB • 18 Pasal • lampiran dimuat • mencabut Permenkes 21/2016', ready: true },
             { id: 'permendagri-79-2018', level: 'lainnya', num: 'Permendagri 79/2018', year: 2018, title: 'Badan Layanan Umum Daerah', sub: '53 hal • XVIII BAB • 108 Pasal • mencabut Permendagri 61/2007 • PDF tanpa lampiran format • OCR ulang, dikoreksi Claude', ready: true },
+            { id: 'kepmenkes-1419-2023', level: 'lainnya', num: 'Kepmenkes HK.01.07/MENKES/1419/2023', year: 2023, title: 'Pedoman Nasional Pelayanan Kedokteran Tata Laksana Angina Pektoris Stabil', sub: '79 hal • 8 diktum • lampiran PNPK (75 hal) belum disalin karena tidak kurang dari 75 halaman • batang tubuh disalin Claude dari teks PDF', ready: true },
+            { id: 'kepmenkes-302-2026', level: 'lainnya', num: 'Kepmenkes HK.01.07/MENKES/302/2026', year: 2026, title: 'Pedoman Nasional Pelayanan Klinis Tatalaksana Diabetes Melitus Tipe 2 Dewasa', sub: '169 hal • 8 diktum • lampiran PNPK (166 hal) belum disalin karena lebih dari 75 halaman • mencabut Kepmenkes 603/2020 • batang tubuh disalin Claude dari teks PDF', ready: true },
+            { id: 'kepmenkes-876-2026', level: 'lainnya', num: 'Kepmenkes HK.01.07/MENKES/876/2026', year: 2026, title: 'Pedoman Nasional Pelayanan Klinis Tata Laksana Sindrom Koroner Akut', sub: '95 hal • 8 diktum • lampiran PNPK (92 hal) belum disalin karena lebih dari 75 halaman • mencabut Kepmenkes 675/2019 • batang tubuh disalin Claude dari teks PDF', ready: true },
+            { id: 'kepmenkes-304-2026', level: 'lainnya', num: 'Kepmenkes HK.01.07/MENKES/304/2026', year: 2026, title: 'Pedoman Nasional Pelayanan Klinis Tata Laksana Stroke', sub: '86 hal • 8 diktum • lampiran PNPK (83 hal) belum disalin karena lebih dari 75 halaman • mencabut Kepmenkes 394/2019 • batang tubuh disalin Claude dari teks PDF', ready: true },
             { id: 'permen-esdm-26-2018', level: 'lainnya', num: 'Permen ESDM 26/2018', year: 2018, title: 'Pelaksanaan Kaidah Pertambangan yang Baik dan Pengawasan Pertambangan Mineral dan Batubara', sub: '46 hal • IX BAB • 61 Pasal • mencabut Permen ESDM 2/2013, 7/2014, 38/2014 dan 3 Kepmen • konversi Python dari teks asli PDF, dirapikan Claude', ready: true },
             { id: 'permenpanrb-15-2014', level: 'lainnya', num: 'Permenpan RB 15/2014', year: 2014, title: 'Pedoman Standar Pelayanan', sub: '14 hal • 5 Pasal • lampiran pedoman (12 hal) • mencabut Permenpan RB 36/2012 • konversi Python dari teks asli PDF, dirapikan Claude', ready: true },
             { id: 'permenpanrb-35-2012', level: 'lainnya', num: 'Permenpan RB 35/2012', year: 2012, title: 'Pedoman Penyusunan Standar Operasional Prosedur Administrasi Pemerintahan', sub: '63 hal • 5 Pasal • lampiran pedoman SOP AP (58 hal, 8 tabel, 9 gambar) • mencabut Per/21/M.PAN/11/2008 • konversi Python dari teks asli PDF, dirapikan Claude', ready: true },
@@ -2596,7 +2600,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261225-334`;
+        s.src = `data/${folder}/${id}.js?v=20261225-338`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -2840,6 +2844,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261225-117"></script>
+  <script src="assets/topik.js?p=20261225-118"></script>
 </body>
 </html>

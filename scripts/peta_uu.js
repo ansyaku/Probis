@@ -174,7 +174,11 @@ for (const r of rows) {
 }
 // Pencabutan yang bunyi resminya salah sebut jenis, jadi tidak terbaca otomatis.
 // PP 40/2025 Pasal 92 menulis "Peraturan Presiden Nomor 79 Tahun 2014", maksudnya PP 79/2014 (KEN).
-const CABUT_MANUAL = { 'pp-79-2014': { oleh: 'pp-40-2025', label: 'PP 79/2014' } };
+const CABUT_MANUAL = { 'pp-79-2014': { oleh: 'pp-40-2025', label: 'PP 79/2014' },
+  // Kepmenkes bernomor HK.01.07/MENKES/... belum dikenali pola rujukan; dicatat dari Diktum KETUJUH PNPK baru.
+  'kepmenkes-603-2020': { oleh: 'kepmenkes-302-2026', label: 'Kepmenkes HK.01.07/MENKES/603/2020', tentang: 'PNPK Tata Laksana Diabetes Melitus Tipe 2 Dewasa', jenis: 'permen' },
+  'kepmenkes-675-2019': { oleh: 'kepmenkes-876-2026', label: 'Kepmenkes HK.01.07/MENKES/675/2019', tentang: 'PNPK Tata Laksana Sindrom Koroner Akut', jenis: 'permen' },
+  'kepmenkes-394-2019': { oleh: 'kepmenkes-304-2026', label: 'Kepmenkes HK.01.07/MENKES/394/2019', tentang: 'PNPK Tata Laksana Stroke', jenis: 'permen' } };
 for (const [id, v] of Object.entries(CABUT_MANUAL)) if (!cabut.has(id) && katalog.has(v.oleh)) cabut.set(id, v);
 // Pencabutan oleh peraturan yang belum ada di pustaka (dicatat dari status JDIH yang dikirim pemilik).
 const CABUT_LUAR = {
