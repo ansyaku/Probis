@@ -49,20 +49,38 @@ window.TOPIK = [
       { nama: 'Pendanaan lingkungan hidup (BPDLH)', items: ['pmk-176-2023', 'pp-46-2017', 'perpres-77-2018', 'pmk-124-2020', 'pmk-28-2025'] },
       { nama: 'Kebencanaan', items: ['uu-24-2007', 'perka-bnpb-2-2012', 'pp-21-2008', 'pmk-29-2024', 'pmk-28-2025'] }
     ] },
-  { key: 'fiskal', nama: 'Fiskal', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara, anggaran, PNBP, belanja dan subsidi, utang, dan kekayaan negara',
+  { key: 'fiskal', nama: 'Fiskal', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara dan perbendaharaan, PNBP, belanja, subsidi dan PSO, perlindungan sosial, dan KPBU',
     sub: [
       { nama: 'Perlindungan sosial, bantuan sosial, dan data tunggal (DTSEN)', items: ['inpres-4-2025', 'permensos-3-2025', 'inpres-8-2025', 'perpres-163-2024', 'perpres-63-2017', 'satu-pmk-254-2015', 'pmk-254-2015', 'pmk-228-2016', 'pp-63-2013', 'pp-16-2015'] },
       { nama: 'Subsidi pupuk', items: ['satu-pmk-68-2016', 'pmk-68-2016', 'pmk-47-2025', 'pmk-19-2026', 'satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026'] },
       { nama: 'Keuangan negara dan perbendaharaan', items: ['uu-17-2003', 'uu-1-2004', 'uu-15-2004', 'pp-39-2007', 'pp-23-2005', 'pp-74-2012', 'pp-71-2010', 'pp-8-2006', 'pp-50-2018', 'perpres-75-2021', 'pmk-67-2026', 'pmk-147-2021', 'pp-60-2008', 'pmk-222-2021', 'kmk-105-2022', 'pmk-10-2015', 'pmk-255-2015', 'pmk-100-2025', 'pp-45-2013', 'pmk-129-2020', 'pmk-202-2022', 'pmk-76-2025', 'satu-pmk-129-2020'] },
-      { nama: 'Perencanaan dan penganggaran', items: ['uu-25-2004', 'pp-17-2017', 'permen-ppn-4-2026', 'pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026', 'pmk-73-2025', 'pmk-139-2024', 'pp-20-2004', 'pp-39-2006', 'pp-40-2006', 'perpres-12-2025', 'perpres-3-2016'] },
       { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024'] },
-      { nama: 'Pembiayaan dan utang negara', items: ['uu-24-2002', 'uu-19-2008', 'pp-10-2011', 'pp-23-2003', 'pp-16-2023', 'pp-38-2025', 'pmk-88-2024', 'pmk-117-2022', 'pmk-69-2023', 'pmk-94-2025', 'pmk-36-2017', 'pmk-111-2024', 'pmk-114-2023', 'perpres-82-2015', 'pmk-87-2024', 'perpres-103-2020', 'pp-76-2005'] },
       { nama: 'Kerja sama pemerintah dan badan usaha (KPBU)', items: ['perpres-38-2015', 'pmk-68-2024', 'perpres-3-2016', 'perpres-82-2015', 'satu-pmk-223-2012', 'pmk-223-2012', 'pmk-170-2018', 'pmk-260-2016'] },
-      { nama: 'Kekayaan negara, piutang, dan lelang', items: ['satu-pp-27-2014', 'perpres-75-2017', 'perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'stb-189-1908', 'pmk-122-2023', 'pmk-86-2024', 'pmk-140-2020', 'pmk-207-2022', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021', 'pmk-115-2020', 'pmk-153-2021', 'pmk-207-2021', 'pmk-181-2016', 'pmk-83-2016', 'pmk-40-2024', 'pmk-145-2021', 'pmk-162-2023', 'pp-14-2005', 'pp-33-2006', 'pp-35-2017', 'satu-pmk-145-2021', 'satu-pp-14-2005', 'perber-186-2009', 'pmk-138-2024'] },
-      { nama: 'Penilaian kekayaan negara dan SDA', items: ['pmk-99-2024', 'perdirjen-kn-5-2021', 'perpres-75-2017'] },
       { nama: 'Subsidi, kompensasi, dan kewajiban pelayanan publik (PSO)', items: ['pmk-20-2025', 'pmk-166-2023', 'pmk-73-2025', 'pmk-2-2024', 'pmk-97-2022', 'pmk-84-2016', 'pmk-173-2013', 'permenhub-55-2019', 'permenhub-73-2019'] },
       { nama: 'Organisasi, proses bisnis, dan SOP Kementerian Keuangan', items: ['satu-pmk-131-2015', 'pmk-131-2015', 'pmk-128-2020', 'kmk-158-2020', 'kmk-269-2021'] }
     ] },
+  { key: 'pembiayaan', nama: 'Pembiayaan & Utang Negara', ikon: '💹', warna: '#2f5d8a', ket: 'Surat utang negara, SBSN, pinjaman dan hibah, defisit, lindung nilai, dan penjaminan pemerintah',
+    sub: [
+      { nama: 'Surat Utang Negara (SUN)', items: ['uu-24-2002', 'pp-76-2005', 'pmk-111-2024', 'pmk-94-2025', 'pmk-114-2023'] },
+      { nama: 'Surat Berharga Syariah Negara (SBSN)', items: ['uu-19-2008', 'pp-16-2023'] },
+      { nama: 'Pinjaman dan hibah', items: ['pp-10-2011', 'pmk-117-2022', 'pp-38-2025', 'pmk-88-2024'] },
+      { nama: 'Defisit, risiko, dan lindung nilai', items: ['pp-23-2003', 'pmk-36-2017'] },
+      { nama: 'Penjaminan pemerintah', items: ['perpres-82-2015', 'perpres-103-2020', 'pmk-69-2023'] },
+      { nama: 'Obligasi dan sukuk daerah', items: ['pmk-87-2024'] }
+    ] },
+  { key: 'perencanaan', nama: 'Perencanaan & Penganggaran', ikon: '📊', warna: '#4a6b2f', ket: 'Perencanaan pembangunan nasional, RPJMN dan RKP, penganggaran, dan standar biaya',
+    sub: [
+      { nama: 'Perencanaan pembangunan nasional', items: ['uu-25-2004', 'pp-17-2017', 'pp-20-2004', 'pp-39-2006', 'pp-40-2006', 'perpres-12-2025', 'permen-ppn-4-2026', 'perpres-3-2016'] },
+      { nama: 'Penganggaran dan pelaksanaan anggaran', items: ['pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-73-2025', 'pmk-139-2024'] },
+      { nama: 'Standar biaya', items: ['pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026'] }
+    ] },
+  { key: 'kekayaan-negara', nama: 'Kekayaan Negara', ikon: '🏷️', warna: '#6b4a2f', ket: 'Barang milik negara/daerah, piutang negara, lelang, dan penilaian kekayaan negara',
+    sub: [
+      { nama: 'Barang milik negara/daerah (BMN/BMD)', items: ['satu-pp-27-2014', 'pmk-153-2021', 'pmk-40-2024', 'pmk-115-2020', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021', 'pmk-181-2016', 'pmk-207-2021', 'pmk-83-2016', 'satu-pmk-145-2021', 'pmk-145-2021', 'pmk-162-2023', 'perber-186-2009', 'pmk-138-2024', 'pmk-140-2020', 'pmk-207-2022'] },
+      { nama: 'Piutang negara', items: ['perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'satu-pp-14-2005', 'pp-14-2005', 'pp-33-2006', 'pp-35-2017'] },
+      { nama: 'Lelang', items: ['stb-189-1908', 'pmk-122-2023', 'pmk-86-2024'] },
+      { nama: 'Penilaian kekayaan negara dan SDA', items: ['pmk-99-2024', 'perdirjen-kn-5-2021', 'perpres-75-2017'] }
+    ] },,
   { key: 'perpajakan', nama: 'Perpajakan', ikon: '🧾', warna: '#6b3d8a', ket: 'Ketentuan umum perpajakan, PPh, PPN dan PPnBM, bea meterai, pajak daerah, fasilitas, dan pajak minimum global',
     sub: [
       { nama: 'Ketentuan umum dan tata cara perpajakan', items: ['satu-uu-6-1983', 'uu-7-2021', 'satu-pmk-81-2024', 'pmk-81-2024', 'pmk-54-2025', 'pmk-1-2026', 'pmk-15-2025', 'pmk-111-2025', 'pmk-172-2023', 'pmk-58-2022', 'pmk-129-2023', 'pmk-18-2021', 'pp-50-2022', 'perpres-40-2018', 'pmk-108-2025', 'uu-14-2002', 'pmk-28-2026', 'pmk-17-2025', 'satu-pmk-118-2024', 'pmk-118-2024', 'pmk-71-2026', 'pmk-177-2022', 'pmk-142-2023', 'pp-9-2021'] },
