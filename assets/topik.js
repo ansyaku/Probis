@@ -82,7 +82,7 @@ window.TOPIK = [
       { nama: 'Piutang negara', items: ['perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'satu-pp-14-2005', 'pp-14-2005', 'pp-33-2006', 'pp-35-2017'] },
       { nama: 'Lelang', items: ['stb-189-1908', 'pmk-122-2023', 'pmk-86-2024'] },
       { nama: 'Penilaian kekayaan negara dan SDA', items: ['pmk-99-2024', 'perdirjen-kn-5-2021', 'perpres-75-2017'] }
-    ] },,
+    ] },
   { key: 'perpajakan', nama: 'Perpajakan', ikon: '🧾', warna: '#6b3d8a', ket: 'Ketentuan umum perpajakan, PPh, PPN dan PPnBM, bea meterai, pajak daerah, fasilitas, dan pajak minimum global',
     sub: [
       { nama: 'Ketentuan umum dan tata cara perpajakan', items: ['satu-uu-6-1983', 'uu-7-2021', 'satu-pmk-81-2024', 'pmk-81-2024', 'pmk-54-2025', 'pmk-1-2026', 'pmk-15-2025', 'pmk-111-2025', 'pmk-172-2023', 'pmk-58-2022', 'pmk-129-2023', 'pmk-18-2021', 'pp-50-2022', 'perpres-40-2018', 'pmk-108-2025', 'uu-14-2002', 'pmk-28-2026', 'pmk-17-2025', 'satu-pmk-118-2024', 'pmk-118-2024', 'pmk-71-2026', 'pmk-177-2022', 'pmk-142-2023', 'pp-9-2021'] },
