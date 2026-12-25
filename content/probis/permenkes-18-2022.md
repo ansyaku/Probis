@@ -5,7 +5,7 @@ nomor: "Permenkes Nomor 18 Tahun 2022"
 tahun: 2022
 judul: "Penyelenggaraan Satu Data Bidang Kesehatan melalui Sistem Informasi Kesehatan"
 status: "Berlaku"
-catatan: "Konversi Python dari teks PDF asli, tabel diekstrak dengan PyMuPDF."
+catatan: "Konversi Python dari teks PDF asli; format dirapikan (25 Des 2026)."
 sumber_pdf: "Permenkes Nomor 18 Tahun 2022 - Penyelenggaraan Satu Data Bidang Kesehatan melalui Sistem Informasi Kesehatan.pdf"
 halaman: 27
 ---
@@ -264,9 +264,7 @@ g. informasi pemberdayaan masyarakat; dan
 
 h. Informasi Kesehatan lainnya.
 
-(2) Informasi Kesehatan sebagaimana dimaksud pada ayat
-
-(1) paling sedikit memuat informasi tempat, orang, dan waktu.
+(2) Informasi Kesehatan sebagaimana dimaksud pada ayat (1) paling sedikit memuat informasi tempat, orang, dan waktu.
 
 (3) Informasi Upaya Kesehatan sebagaimana dimaksud pada ayat (1) huruf a paling sedikit memuat informasi mengenai:
 
@@ -422,9 +420,7 @@ g. memfasilitasi kebutuhan Data Kesehatan dari Pengguna Data dan merekomendasika
 
 ### Pasal 17
 
-(1) Produsen Data Kesehatan sebagaimana dimaksud dalam
-
-Pasal 15 huruf b bertugas:
+(1) Produsen Data Kesehatan sebagaimana dimaksud dalam Pasal 15 huruf b bertugas:
 
 a. memberikan masukan kepada Pembina Data Tingkat Pusat dan Menteri mengenai Standar Data, Metadata, dan Interoperabilitas Data melalui Walidata Kesehatan;
 
@@ -548,9 +544,7 @@ a. penentuan daftar Data Kesehatan yang akan dikumpulkan di tahun selanjutnya; d
 
 b. penentuan daftar Data Kesehatan yang akan dijadikan Data Kesehatan Prioritas.
 
-(3) Daftar Data Kesehatan sebagaimana dimaksud pada ayat
-
-(1) paling sedikit memuat:
+(3) Daftar Data Kesehatan sebagaimana dimaksud pada ayat (1) paling sedikit memuat:
 
 a. Data Kesehatan dan Data Kesehatan Prioritas;
 
@@ -682,9 +676,7 @@ b. terjaga kerahasiaannya untuk Data Kesehatan dan Informasi Kesehatan yang bers
 
 (2) Pengamanan Data Kesehatan dan Informasi Kesehatan harus dilakukan sesuai standar keamanan.
 
-(3) Kerahasiaan Data Kesehatan dan Informasi Kesehatan dan standar keamanan sebagaimana dimaksud pada ayat
-
-(1) dan ayat (2) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
+(3) Kerahasiaan Data Kesehatan dan Informasi Kesehatan dan standar keamanan sebagaimana dimaksud pada ayat (1) dan ayat (2) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
 
 ### Pasal 31
 
@@ -704,9 +696,7 @@ b. membuat sistem pencegahan kerusakan Data Kesehatan dan Informasi Kesehatan.
 
 (2) Penyebarluasan Data dan Informasi Kesehatan dilakukan melalui kegiatan pemberian akses, pendistribusian, dan/atau pertukaran data.
 
-(3) Penyebarluasan Data Kesehatan dan Informasi Kesehatan sebagaimana dimaksud pada ayat
-
-(2) dilakukan melalui:
+(3) Penyebarluasan Data Kesehatan dan Informasi Kesehatan sebagaimana dimaksud pada ayat (2) dilakukan melalui:
 
 a. portal Satu Data Bidang Kesehatan;
 
@@ -744,18 +734,6 @@ Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.
 
 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
-Ditetapkan di Jakarta pada tanggal 25 Juli 2022
+Ditetapkan di Jakarta<br>pada tanggal 25 Juli 2022<br><br>**MENTERI KESEHATAN REPUBLIK INDONESIA,**<br><br>ttd.<br><br>**BUDI G. SADIKIN**
 
-**MENTERI KESEHATAN REPUBLIK INDONESIA,**
-
-ttd
-
-**BUDI G. SADIKIN**
-
-Diundangkan di Jakarta pada tanggal 20 September 2022
-
-**MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,**
-
-ttd
-
-**YASONNA H. LAOLY**
+Diundangkan di Jakarta<br>pada tanggal 20 September 2022<br><br>**MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,**<br><br>ttd.<br><br>**YASONNA H. LAOLY**

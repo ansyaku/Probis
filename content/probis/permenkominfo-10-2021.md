@@ -5,7 +5,7 @@ nomor: "Permenkominfo Nomor 10 Tahun 2021"
 tahun: 2021
 judul: "Perubahan atas Peraturan Menteri Komunikasi dan Informatika Nomor 5 Tahun 2020 tentang Penyelenggara Sistem Elektronik Lingkup Privat"
 status: "Berlaku"
-catatan: "Konversi Python dari teks PDF asli, tabel diekstrak dengan PyMuPDF."
+catatan: "Konversi Python dari teks PDF asli; format dirapikan (25 Des 2026)."
 sumber_pdf: "Permenkominfo Nomor 10 Tahun 2021 - Perubahan atas Peraturan Menteri Komunikasi dan Informatika Nomor 5 Tahun 2020 tentang Penyelenggara Sistem Elektronik Lingkup Privat.pdf"
 halaman: 4
 ---
@@ -62,22 +62,6 @@ Pasal II Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.
 
 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
-Ditetapkan di Jakarta pada tanggal 21 Mei 2021
+Ditetapkan di Jakarta<br>pada tanggal 21 Mei 2021<br><br>**MENTERI KOMUNIKASI DAN INFORMATIKA REPUBLIK INDONESIA,**<br><br>ttd.<br><br>**JOHNNY G. PLATE**
 
-**MENTERI KOMUNIKASI**
-
-DAN
-
-**INFORMATIKA REPUBLIK INDONESIA,**
-
-ttd.
-
-**JOHNNY G. PLATE**
-
-Diundangkan di Jakarta pada tanggal 21 Mei 2021
-
-**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,**
-
-ttd
-
-**WIDODO EKATJAHJANA**
+Diundangkan di Jakarta<br>pada tanggal 21 Mei 2021<br><br>**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,**<br><br>ttd.<br><br>**WIDODO EKATJAHJANA**

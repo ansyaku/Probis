@@ -5,7 +5,7 @@ nomor: "Peraturan BSSN Nomor 4 Tahun 2021"
 tahun: 2021
 judul: "Pedoman Manajemen Keamanan Informasi Sistem Pemerintahan Berbasis Elektronik dan Standar Teknis dan Prosedur Keamanan Sistem Pemerintahan Berbasis Elektronik"
 status: "Berlaku"
-catatan: "Konversi Python dari teks PDF asli, tabel diekstrak dengan PyMuPDF."
+catatan: "Konversi Python dari teks PDF asli; format dirapikan (25 Des 2026)."
 sumber_pdf: "Peraturan BSSN Nomor 4 Tahun 2021 - Pedoman Manajemen Keamanan Informasi Sistem Pemerintahan Berbasis Elektronik dan Standar Teknis dan Prosedur Keamanan Sistem Pemerintahan Berbasis Elektronik.pdf"
 halaman: 30
 ---
@@ -24,9 +24,7 @@ halaman: 30
 
 **Menimbang:**
 
-bahwa untuk melaksanakan ketentuan Pasal 41 ayat (4) dan
-
-Pasal 48 ayat (5) Peraturan Presiden Nomor 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik, perlu menetapkan Peraturan Badan Siber dan Sandi Negara tentang Pedoman Manajemen Keamanan Informasi Sistem Pemerintahan Berbasis Elektronik dan Standar Teknis dan Prosedur Keamanan Sistem Pemerintahan Berbasis Elektronik;
+bahwa untuk melaksanakan ketentuan Pasal 41 ayat (4) dan Pasal 48 ayat (5) Peraturan Presiden Nomor 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik, perlu menetapkan Peraturan Badan Siber dan Sandi Negara tentang Pedoman Manajemen Keamanan Informasi Sistem Pemerintahan Berbasis Elektronik dan Standar Teknis dan Prosedur Keamanan Sistem Pemerintahan Berbasis Elektronik;
 
 **Mengingat:**
 
@@ -104,9 +102,7 @@ f. perbaikan berkelanjutan.
 
 ### Pasal 4
 
-(1) Penetapan ruang lingkup sebagaimana dimaksud dalam
-
-Pasal 3 huruf a dilakukan oleh setiap pimpinan Instansi Pusat dan kepala daerah.
+(1) Penetapan ruang lingkup sebagaimana dimaksud dalam Pasal 3 huruf a dilakukan oleh setiap pimpinan Instansi Pusat dan kepala daerah.
 
 (2) Penetapan ruang lingkup sebagaimana dimaksud pada ayat (1) dilakukan dengan mendefinisikan:
 
@@ -148,9 +144,7 @@ b. pejabat pimpinan tinggi atau pejabat administrator yang membawahi, membangun,
 
 ### Pasal 7
 
-(1) Pejabat pimpinan tinggi pratama yang melaksanakan tugas dan fungsi di bidang keamanan teknologi, informasi dan komunikasi pada Instansi Pusat dan Pemerintah Daerah masing-masing sebagaimana dimaksud dalam
-
-Pasal 6 ayat (2) huruf a mempunyai tugas:
+(1) Pejabat pimpinan tinggi pratama yang melaksanakan tugas dan fungsi di bidang keamanan teknologi, informasi dan komunikasi pada Instansi Pusat dan Pemerintah Daerah masing-masing sebagaimana dimaksud dalam Pasal 6 ayat (2) huruf a mempunyai tugas:
 
 a. memastikan penerapan standar teknis dan prosedur Keamanan SPBE;
 
@@ -170,9 +164,7 @@ d. berkoordinasi dengan pejabat pimpinan tinggi pratama yang melaksanakan tugas 
 
 ### Pasal 8
 
-(1) Perencanaan sebagaimana dimaksud dalam Pasal 3 ayat
-
-(1) huruf c dilakukan oleh pelaksana teknis Keamanan SPBE.
+(1) Perencanaan sebagaimana dimaksud dalam Pasal 3 ayat (1) huruf c dilakukan oleh pelaksana teknis Keamanan SPBE.
 
 (2) Perencanaan sebagaimana dimaksud pada ayat (1) dilakukan dengan merumuskan:
 
@@ -244,9 +236,7 @@ Audit Keamanan SPBE sebagaimana dimaksud dalam Pasal 8 ayat (3) huruf e dilakuka
 
 ### Pasal 14
 
-(1) Dukungan pengoperasian sebagaimana dimaksud dalam
-
-Pasal 3 ayat (1) huruf d dilakukan oleh koordinator SPBE.
+(1) Dukungan pengoperasian sebagaimana dimaksud dalam Pasal 3 ayat (1) huruf d dilakukan oleh koordinator SPBE.
 
 (2) Dukungan pengoperasian sebagaimana dimaksud pada ayat (1) dilakukan dengan meningkatkan kapasitas terhadap:
 
@@ -290,9 +280,7 @@ e. mendukung dan merealisasikan program audit Keamanan SPBE.
 
 ### Pasal 16
 
-(1) Perbaikan berkelanjutan sebagaimana dimaksud dalam
-
-Pasal 3 ayat (1) huruf f dilakukan oleh pelaksana teknis Keamanan SPBE.
+(1) Perbaikan berkelanjutan sebagaimana dimaksud dalam Pasal 3 ayat (1) huruf f dilakukan oleh pelaksana teknis Keamanan SPBE.
 
 (2) Perbaikan berkelanjutan sebagaimana dimaksud pada ayat (1) merupakan tindak lanjut dari hasil evaluasi kinerja.
 
@@ -354,9 +342,7 @@ c. menerapkan pembatasan akses terhadap data dan informasi sesuai dengan kewenan
 
 ### Pasal 21
 
-Terpenuhinya aspek keaslian sebagaimana dimaksud dalam
-
-Pasal 19 huruf b dilakukan dengan prosedur:
+Terpenuhinya aspek keaslian sebagaimana dimaksud dalam Pasal 19 huruf b dilakukan dengan prosedur:
 
 a. menyediakan mekanisme verifikasi;
 
@@ -366,9 +352,7 @@ c. menerapkan sistem hash function.
 
 ### Pasal 22
 
-Terpenuhinya aspek keutuhan sebagaimana dimaksud dalam
-
-Pasal 19 huruf c dilakukan dengan prosedur:
+Terpenuhinya aspek keutuhan sebagaimana dimaksud dalam Pasal 19 huruf c dilakukan dengan prosedur:
 
 a. menerapkan pendeteksian modifikasi; dan
 
@@ -402,13 +386,9 @@ a. aplikasi berbasis web; dan
 
 b. aplikasi berbasis mobile.
 
-(2) Aplikasi berbasis web sebagaimana dimaksud pada ayat
+(2) Aplikasi berbasis web sebagaimana dimaksud pada ayat (1) huruf a merupakan aplikasi yang diakses melalui peramban saat terhubung dengan koneksi internet atau intranet.
 
-(1) huruf a merupakan aplikasi yang diakses melalui peramban saat terhubung dengan koneksi internet atau intranet.
-
-(3) Aplikasi berbasis mobile sebagaimana dimaksud pada ayat
-
-(1) huruf b merupakan aplikasi yang dalam pengoperasiannya dapat berjalan diperangkat bergerak, dan memiliki sistem operasi yang mendukung perangkat lunak secara standalone.
+(3) Aplikasi berbasis mobile sebagaimana dimaksud pada ayat (1) huruf b merupakan aplikasi yang dalam pengoperasiannya dapat berjalan diperangkat bergerak, dan memiliki sistem operasi yang mendukung perangkat lunak secara standalone.
 
 (4) Aplikasi SPBE sebagaimana dimaksud pada ayat (1) harus dilakukan pengujian keamanan setiap periode tertentu yang dilakukan dengan:
 
@@ -590,9 +570,7 @@ d. membantu dalam kontrol antiotomatisasi; dan
 
 e. memberikan peringatan ketika terjadi serangan otomatis atau aktivitas yang tidak biasa.
 
-(11) Terpenuhinya fungsi file sebagaimana dimaksud dalam
-
-Pasal 26 huruf k dilakukan dengan prosedur:
+(11) Terpenuhinya fungsi file sebagaimana dimaksud dalam Pasal 26 huruf k dilakukan dengan prosedur:
 
 a. mengatur jumlah file untuk setiap pengguna dan kuota ukuran file yang diunggah;
 
@@ -914,9 +892,7 @@ k. menerapkan secure socket layer atau transport layer security versi terkini pa
 
 l. menerapkan server perantara saat client mengakses server database dalam rangka pemeliharaan.
 
-(3) Terpenuhinya persyaratan perangkat dan aplikasi keamanan Jaringan Intra sebagaimana dimaksud dalam
-
-Pasal 32 ayat (2) huruf c dilakukan dengan prosedur:
+(3) Terpenuhinya persyaratan perangkat dan aplikasi keamanan Jaringan Intra sebagaimana dimaksud dalam Pasal 32 ayat (2) huruf c dilakukan dengan prosedur:
 
 a. menggunakan perangkat security information and event management untuk network logging dan monitoring;
 
@@ -1026,18 +1002,8 @@ Peraturan Badan ini mulai berlaku pada tanggal diundangkan.
 
 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Badan ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
-Ditetapkan di Jakarta pada tanggal 19 Mei 2021
+Ditetapkan di Jakarta<br>pada tanggal 19 Mei 2021<br><br>**KEPALA BADAN SIBER DAN SANDI NEGARA,**<br><br>ttd.<br><br>**HINSA SIBURIAN**
 
-**KEPALA BADAN SIBER DAN SANDI NEGARA,**
+Diundangkan di Jakarta<br>pada tanggal 21 Mei 2021<br><br>**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,**<br><br>ttd.<br><br>**WIDODO EKATJAHJANA**
 
-ttd.
-
-**HINSA SIBURIAN**
-
-Diundangkan di Jakarta pada tanggal 21 Mei 2021
-
-**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,**
-
-ttd.
-
-**WIDODO EKATJAHJANA BERITA NEGARA REPUBLIK INDONESIA TAHUN 2021 NOMOR 541**
+**BERITA NEGARA REPUBLIK INDONESIA TAHUN 2021 NOMOR** 541

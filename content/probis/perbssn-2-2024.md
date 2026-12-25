@@ -5,7 +5,7 @@ nomor: "Peraturan BSSN Nomor 2 Tahun 2024"
 tahun: 2024
 judul: "Manajemen Krisis Siber"
 status: "Berlaku"
-catatan: "Konversi Python dari teks PDF asli, tabel diekstrak dengan PyMuPDF."
+catatan: "Konversi Python dari teks PDF asli; format dirapikan (25 Des 2026)."
 sumber_pdf: "Peraturan BSSN Nomor 2 Tahun 2024 - Manajemen Krisis Siber.pdf"
 halaman: 10
 ---
@@ -136,9 +136,7 @@ b. pemeranan.
 
 (2) Latihan sebagaimana dimaksud pada ayat (1) huruf a dilaksanakan untuk menguji prosedur rencana kontingensi Krisis Siber yang bersifat teknis.
 
-(3) Latihan sebagaimana dimaksud pada ayat
-
-(2) dilaksanakan melalui penyelenggaraan:
+(3) Latihan sebagaimana dimaksud pada ayat (2) dilaksanakan melalui penyelenggaraan:
 
 a. latihan teknis sektor tertentu;
 
@@ -150,9 +148,7 @@ d. latihan teknis lainnya.
 
 (4) Pemeranan sebagaimana dimaksud pada ayat (1) huruf b dilaksanakan untuk memberikan pengetahuan, pemahaman serta pengujian prosedur rencana kontingensi Krisis Siber dalam pengambilan keputusan yang bersifat manajerial.
 
-(5) Pemeranan sebagaimana dimaksud pada ayat
-
-(4) dilaksanakan melalui penyelenggaraan:
+(5) Pemeranan sebagaimana dimaksud pada ayat (4) dilaksanakan melalui penyelenggaraan:
 
 a. seminar Krisis Siber;
 
@@ -200,9 +196,7 @@ c. penetapan status Krisis Siber.
 
 ### Pasal 10
 
-(1) Tanggap Insiden Siber sebagaimana dimaksud dalam
-
-Pasal 9 huruf a merupakan tindakan untuk merespons Insiden Siber yang terus meningkat dan berpotensi menjadi Krisis Siber.
+(1) Tanggap Insiden Siber sebagaimana dimaksud dalam Pasal 9 huruf a merupakan tindakan untuk merespons Insiden Siber yang terus meningkat dan berpotensi menjadi Krisis Siber.
 
 (2) Pelaksanaan tanggap Insiden Siber sebagaimana dimaksud pada ayat (1) dilakukan secara bertahap oleh Tim Tanggap Insiden Siber organisasi, Tim Tanggap Insiden Siber sektor, dan Tim Tanggap Insiden Siber nasional.
 
@@ -210,9 +204,7 @@ Pasal 9 huruf a merupakan tindakan untuk merespons Insiden Siber yang terus meni
 
 ### Pasal 11
 
-(1) Peringatan dini Krisis Siber sebagaimana dimaksud dalam
-
-Pasal 9 huruf b merupakan penyampaian peringatan oleh Tim Tanggap Insiden Siber nasional kepada PSE mengenai terjadinya eskalasi Insiden Siber yang mengarah menjadi Krisis Siber.
+(1) Peringatan dini Krisis Siber sebagaimana dimaksud dalam Pasal 9 huruf b merupakan penyampaian peringatan oleh Tim Tanggap Insiden Siber nasional kepada PSE mengenai terjadinya eskalasi Insiden Siber yang mengarah menjadi Krisis Siber.
 
 (2) Bentuk peringatan dini Krisis Siber sebagaimana dimaksud pada ayat (1) dapat berupa:
 
@@ -222,17 +214,13 @@ b. dokumen imbauan keamanan; dan/atau
 
 c. informasi yang disampaikan melalui media berbagi informasi.
 
-(3) PSE sebagaimana dimaksud pada ayat
-
-(1) wajib menindaklanjuti peringatan dini Krisis Siber.
+(3) PSE sebagaimana dimaksud pada ayat (1) wajib menindaklanjuti peringatan dini Krisis Siber.
 
 (4) PSE melaporkan hasil tindak lanjut peringatan dini Krisis Siber kepada Tim Tanggap Insiden Siber nasional secara berkala setiap 2 (dua) jam atau sewaktu-waktu jika diperlukan setelah peringatan dini diterima oleh PSE.
 
 ### Pasal 12
 
-(1) Peringatan dini Krisis Siber sebagaimana dimaksud dalam
-
-Pasal 11 ayat (1) dilakukan berdasarkan hasil penilaian potensi Krisis Siber.
+(1) Peringatan dini Krisis Siber sebagaimana dimaksud dalam Pasal 11 ayat (1) dilakukan berdasarkan hasil penilaian potensi Krisis Siber.
 
 (2) Penilaian potensi Krisis Siber sebagaimana dimaksud pada ayat (1) dilakukan oleh Tim Tanggap Insiden Siber nasional terhadap:
 
@@ -304,9 +292,7 @@ f. koordinasi dengan Pemangku Kepentingan dalam rangka penerapan protokol komuni
 
 (5) Pengumpulan dan preservasi bukti sebagaimana dimaksud pada ayat (1) huruf c dilaksanakan dengan kehati-hatian agar tidak merusak bukti.
 
-(6) Protokol komunikasi Krisis Siber dan pengendalian informasi kepada publik sebagaimana dimaksud pada ayat
-
-(1) huruf f dilaksanakan dengan mempertimbangkan paling sedikit:
+(6) Protokol komunikasi Krisis Siber dan pengendalian informasi kepada publik sebagaimana dimaksud pada ayat (1) huruf f dilaksanakan dengan mempertimbangkan paling sedikit:
 
 a. peran, tanggung jawab, dan kewenangan pihak yang terlibat dalam komunikasi;
 
@@ -316,9 +302,7 @@ c. media utama dan/atau alternatif yang digunakan.
 
 ### Pasal 16
 
-(1) Pemulihan Krisis Siber sebagaimana dimaksud dalam
-
-Pasal 14 ayat (1) huruf b merupakan upaya pemulihan sistem elektronik terdampak.
+(1) Pemulihan Krisis Siber sebagaimana dimaksud dalam Pasal 14 ayat (1) huruf b merupakan upaya pemulihan sistem elektronik terdampak.
 
 (2) Pemulihan sistem elektronik terdampak sebagaimana dimaksud pada ayat (1) dilaksanakan oleh PSE.
 
@@ -364,9 +348,7 @@ b. rekomendasi tindak lanjut penanganan Krisis Siber.
 
 ### Pasal 18
 
-Pengakhiran status Krisis Siber sebagaimana dimaksud dalam
-
-Pasal 14 ayat (1) huruf d merupakan penetapan pengakhiran status Krisis Siber oleh Presiden berdasarkan laporan gugus tugas Krisis Siber.
+Pengakhiran status Krisis Siber sebagaimana dimaksud dalam Pasal 14 ayat (1) huruf d merupakan penetapan pengakhiran status Krisis Siber oleh Presiden berdasarkan laporan gugus tugas Krisis Siber.
 
 ### Pasal 19
 
@@ -424,18 +406,8 @@ Peraturan Badan ini mulai berlaku pada tanggal diundangkan.
 
 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Badan ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
-Ditetapkan di Jakarta pada tanggal 10 Januari 2024
+Ditetapkan di Jakarta<br>pada tanggal 10 Januari 2024<br><br>**KEPALA BADAN SIBER DAN SANDI NEGARA,**<br><br>ttd.<br><br>**HINSA SIBURIAN**
 
-**KEPALA BADAN SIBER DAN SANDI NEGARA,**
+Diundangkan di Jakarta<br>pada tanggal 18 Januari 2024<br><br>**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,**<br><br>ttd.<br><br>**ASEP N. MULYANA**
 
-ttd.
-
-**HINSA SIBURIAN**
-
-Diundangkan di Jakarta pada tanggal 18 Januari 2024
-
-**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,**
-
-ttd.
-
-**ASEP N. MULYANA BERITA NEGARA REPUBLIK INDONESIA TAHUN 2024 NOMOR 44**
+**BERITA NEGARA REPUBLIK INDONESIA TAHUN 2024 NOMOR** 44
