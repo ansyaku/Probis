@@ -56,6 +56,7 @@ button.go:hover{text-decoration:underline}
   <p class="sub" id="ringkas"></p>
   <div class="ctl">
     <input id="cari" type="search" placeholder="Cari nomor, judul, atau peraturan pencabutnya…" autocomplete="off" />
+    <div class="chips" id="cakupan"><button class="chip on" data-c="pustaka" id="cPustaka"></button><button class="chip" data-c="semua" id="cSemua"></button></div>
     <div class="chips" id="chips"></div>
     <div class="stat" id="stat"></div>
   </div>
@@ -63,9 +64,9 @@ button.go:hover{text-decoration:underline}
     <thead><tr><th style="width:42%">Peraturan yang dicabut</th><th style="width:30%">Dicabut oleh</th><th>Yang berlaku sekarang</th></tr></thead>
     <tbody id="isi"></tbody>
   </table></div>
-  <p class="catatan">Daftar ini dibuat otomatis oleh <code>scripts/peta_uu.js</code> dari ketentuan penutup naskah di pustaka ("… dicabut dan dinyatakan tidak berlaku"), ditambah naskah di katalog yang bertanda dicabut. Hanya pencabutan utuh yang dihitung; pencabutan pasal atau lampiran tertentu tidak masuk. Peraturan yang dicabut oleh aturan di luar pustaka belum tercatat di sini. Kolom "Yang berlaku sekarang" mengikuti rantai pencabutan (A dicabut B, B dicabut C → C). Naskah hasil OCR bisa salah baca, jadi cek naskahnya bila janggal.</p>
+  <p class="catatan">Daftar ini dibuat otomatis oleh <code>scripts/peta_uu.js</code> dari ketentuan penutup naskah di pustaka ("… dicabut dan dinyatakan tidak berlaku"), ditambah naskah di katalog yang bertanda dicabut. Angka "Naskah di pustaka" sama dengan hitungan 🚫 di Topics. Hanya pencabutan utuh yang dihitung; pencabutan pasal atau lampiran tertentu tidak masuk. Peraturan yang dicabut oleh aturan di luar pustaka belum tercatat di sini. Kolom "Yang berlaku sekarang" mengikuti rantai pencabutan (A dicabut B, B dicabut C → C). Naskah hasil OCR bisa salah baca, jadi cek naskahnya bila janggal.</p>
 </main>
-<script src="data/dicabut.js?p=20261225-1"></script>
+<script src="data/dicabut.js?p=20261225-2"></script>
 <script>
 (() => {
   // Kunci portal: laman ini ikut layar kunci index.html.
@@ -74,17 +75,25 @@ button.go:hover{text-decoration:underline}
   const JENIS = { uu: 'UU / Perpu', pp: 'PP', perpres: 'Perpres', keppres: 'Keppres', permen: 'Peraturan Menteri/Lembaga', pmk: 'PMK', kmk: 'KMK', lain: 'Lainnya' };
   const kunciJenis = j => j === 'perpu' ? 'uu' : (JENIS[j] ? j : 'lain');
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  let pilih = 'all';
-  const hitung = {}; ITEMS.forEach(i => { const k = kunciJenis(i.jenis); hitung[k] = (hitung[k] || 0) + 1; });
+  let pilih = 'all', cakupan = 'pustaka';
+  const diPustaka = ITEMS.filter(i => i.ada), luar = ITEMS.length - diPustaka.length;
   document.getElementById('ringkas').textContent =
-    `${ITEMS.length} peraturan tercatat dicabut, ${ITEMS.filter(i => i.oleh).length} di antaranya dengan peraturan pencabutnya ada di pustaka. Data per ${D.dibuat}.`;
+    `${diPustaka.length} naskah di pustaka sudah dicabut (sama dengan angka 🚫 di Topics; naskahnya tetap bisa dibaca, tapi tidak dihitung). Selain itu ada ${luar} peraturan di luar pustaka yang tercatat dicabut oleh naskah di pustaka. Data per ${D.dibuat}.`;
+  document.getElementById('cPustaka').textContent = `🚫 Naskah di pustaka (${diPustaka.length})`;
+  document.getElementById('cSemua').textContent = `Semua, termasuk di luar pustaka (${ITEMS.length})`;
+  document.getElementById('cakupan').onclick = e => { const b = e.target.closest('.chip'); if (!b) return; cakupan = b.dataset.c; document.querySelectorAll('#cakupan .chip').forEach(x => x.classList.toggle('on', x === b)); pilih = 'all'; isiChip(); tampil(); };
   const chips = document.getElementById('chips');
-  const daftarChip = [['all', 'Semua', ITEMS.length], ...Object.keys(JENIS).filter(k => hitung[k]).map(k => [k, JENIS[k], hitung[k]])];
-  chips.innerHTML = daftarChip.map(([k, n, c]) => `<button class="chip${k === pilih ? ' on' : ''}" data-k="${k}">${esc(n)} (${c})</button>`).join('');
+  function isiChip() {
+    const sumber = cakupan === 'pustaka' ? diPustaka : ITEMS;
+    const hitung = {}; sumber.forEach(i => { const k = kunciJenis(i.jenis); hitung[k] = (hitung[k] || 0) + 1; });
+    const daftarChip = [['all', 'Semua jenis', sumber.length], ...Object.keys(JENIS).filter(k => hitung[k]).map(k => [k, JENIS[k], hitung[k]])];
+    chips.innerHTML = daftarChip.map(([k, n, c]) => `<button class="chip${k === pilih ? ' on' : ''}" data-k="${k}">${esc(n)} (${c})</button>`).join('');
+  }
   chips.onclick = e => { const b = e.target.closest('.chip'); if (!b) return; pilih = b.dataset.k; chips.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); tampil(); };
+  isiChip();
   const tombol = (id, teks) => `<button class="go" data-go="${esc(id)}">${esc(teks)}</button>`;
   function baris(i) {
-    const nama = i.ada ? tombol(i.id, i.label) + '<span class="ada">naskah lama ada</span>' : `<span class="no">${esc(i.label)}</span>`;
+    const nama = i.ada ? tombol(i.id, i.label) + '<span class="ada">ada di pustaka</span>' : `<span class="no">${esc(i.label)}</span>`;
     const kiri = `${nama}<span class="tt">${esc(i.tentang || '')}</span>`;
     const oleh = i.oleh ? `${tombol(i.oleh, i.olehNum)}<span class="tt">${esc(i.olehJudul || '')}</span>` : `<span class="tt">${esc(i.ket || 'Pencabutnya belum ada di pustaka')}</span>`;
     const kini = i.akhir ? tombol(i.akhir, i.akhirNum) + '<span class="tt">pencabutnya juga sudah dicabut</span>' : (i.oleh ? `<span class="tt">${esc(i.olehNum)}</span>` : '<span class="tt">–</span>');
@@ -93,7 +102,7 @@ button.go:hover{text-decoration:underline}
   function tampil() {
     const q = document.getElementById('cari').value.trim().toLowerCase();
     const kata = q.split(/\s+/).filter(Boolean);
-    const hasil = ITEMS.filter(i => (pilih === 'all' || kunciJenis(i.jenis) === pilih) &&
+    const hasil = ITEMS.filter(i => (cakupan === 'semua' || i.ada) && (pilih === 'all' || kunciJenis(i.jenis) === pilih) &&
       kata.every(k => [i.label, i.tentang, i.olehNum, i.olehJudul, i.akhirNum, i.ket].join(' ').toLowerCase().includes(k)));
     let h = '', grup = '';
     for (const i of hasil) {
@@ -102,7 +111,7 @@ button.go:hover{text-decoration:underline}
       h += baris(i);
     }
     document.getElementById('isi').innerHTML = h || '<tr><td colspan="3" class="kosong">Tidak ada yang cocok.</td></tr>';
-    document.getElementById('stat').textContent = `${hasil.length} dari ${ITEMS.length} peraturan`;
+    document.getElementById('stat').textContent = `${hasil.length} dari ${cakupan === 'pustaka' ? diPustaka.length : ITEMS.length} peraturan`;
   }
   document.getElementById('cari').oninput = tampil;
   document.getElementById('isi').addEventListener('click', e => {

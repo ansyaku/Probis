@@ -43,10 +43,15 @@ const PERINGKAT = { uu: 0, perpu: 0, pp: 1, perpres: 2, keppres: 2, permen: 3, p
 function cariPermen(teksLembaga, n, y) {
   const akhir = `-${n}-${y}`;
   const calon = rows.filter(r => r.id.endsWith(akhir) && !r.id.startsWith('satu-') && !/^(uu|pp|perpres|perpu|pmk|kmk|keppres)-/.test(r.id));
-  if (calon.length === 1) return calon[0].id;
   const t = teksLembaga.toLowerCase();
-  const kunci = [['energi', 'esdm'], ['otoritas', 'pojk'], ['bank indonesia', 'pbi'], ['kesehatan', 'permenkes'], ['lingkungan', 'lhk'], ['kehutanan', 'permenhut'], ['perencanaan', 'ppn'], ['aparatur', 'panrb']];
-  for (const [k, p] of kunci) if (t.includes(k)) { const c = calon.find(r => r.id.includes(p)); if (c) return c.id; }
+  // Lembaga harus cocok: "Peraturan Menteri Kesehatan Nomor 19 Tahun 2016" bukan Permendagri 19/2016.
+  const kunci = [['energi', 'esdm'], ['otoritas', 'pojk'], ['bank indonesia', 'pbi'], ['kesehatan', 'permenkes'], ['lingkungan', 'lhk'], ['kehutanan', 'permenhut'],
+    ['perencanaan', 'ppn'], ['aparatur', 'panrb'], ['dalam negeri', 'permendagri'], ['perhubungan', 'permenhub'], ['pertanian', 'permentan'], ['perdagangan', 'permendag'],
+    ['komunikasi', 'permenkominfo'], ['badan usaha milik negara', 'bumn'], ['statistik', 'perbps'], ['informasi geospasial', 'perbig'], ['agraria', 'atr'],
+    ['sosial', 'permensos'], ['perindustrian', 'permenperin'], ['ketenagakerjaan', 'permenaker'], ['tenaga kerja', 'permenaker'], ['pekerjaan umum', 'permenpupr'],
+    ['badan pengaturan bumn', 'perbpbumn'], ['lembaga penjamin', 'plps'], ['investasi', 'bkpm']];
+  for (const [k, p] of kunci) if (t.includes(k)) { const c = calon.find(r => r.id.includes(p)); return c ? c.id : null; }
+  if (calon.length === 1 && !/^(inpres|kep|se|nd|perma)/.test(calon[0].id)) return calon[0].id;
   return null;
 }
 
@@ -72,7 +77,7 @@ function rujukan(teks) {
         }
         n = angka(m[2]); y = angka(m[3]);
         if (!tahunOk(y)) continue;
-        id = cariPermen(m[1], n, y);
+        id = cariPermen(m[0].replace(/\s*Nomor[\s\S]*$/, ""), n, y);
         label = `${m[0].replace(/\s+Nomor[\s\S]*$/, '').replace(/\s+/g, ' ').trim()} ${n}/${y}`;
         if (!id) id = 'luar:' + label.toLowerCase().replace(/[^a-z0-9]+/g, '-');
       } else {
@@ -335,6 +340,10 @@ const dicabutList = [...cabut.entries()].map(([id, v]) => {
 fs.writeFileSync(path.join(ROOT, 'data/dicabut.js'),
   '// Dibuat otomatis oleh scripts/peta_uu.js dari ketentuan pencabutan di naskah pustaka. Jangan diedit manual.\n' +
   'window.DICABUT = ' + JSON.stringify({ dibuat: new Date().toISOString().slice(0, 10), items: dicabutList }) + ';\n');
+
+// Penjaga: naskah di pustaka yang terbaca dicabut tetapi belum bertanda revoked di katalog (angka 🚫 Topics jadi beda).
+const belumTanda = dicabutList.filter(i => i.ada && !revoked.has(i.id));
+if (belumTanda.length) console.log('PERHATIAN: dicabut tapi belum revoked di katalog:', belumTanda.map(i => `${i.id} (oleh ${i.olehNum || '?'})`).join(', '));
 
 // Ringkasan
 const akarHitung = {};

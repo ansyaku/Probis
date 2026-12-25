@@ -248,7 +248,7 @@ window.SN_MENCAKUP = {'satu-padg-27-2025': ['padg-27-2025', 'padg-22-2026', 'pad
     const pct = h.total ? Math.round(h.petakan / h.total * 100) : 0;
     return `<div class="topik-hitung">
       <span class="th-chip">📚 <b>${h.katalog}</b> naskah di katalog</span>
-      ${h.dicabut ? `<span class="th-chip">🚫 <b>${h.dicabut}</b> dicabut, tidak dihitung</span>` : ''}
+      ${h.dicabut ? `<a class="th-chip" href="dicabut.html" style="text-decoration:none;color:inherit" title="Lihat daftar peraturan yang dicabut">🚫 <b>${h.dicabut}</b> dicabut, tidak dihitung</a>` : ''}
       <span class="th-chip">📖 <b>${h.total}</b> berlaku</span>
       <span class="th-chip ok">✓ <b>${h.petakan}</b> terpetakan (${pct}%)</span>
       ${h.belum.length ? `<button class="th-chip belum" onclick="this.parentNode.nextElementSibling.hidden=!this.parentNode.nextElementSibling.hidden">⚠ <b>${h.belum.length}</b> belum terpetakan ▾</button>` : '<span class="th-chip ok">Semua naskah sudah terpetakan</span>'}
