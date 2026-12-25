@@ -157,7 +157,7 @@ for (const r of rows) {
     // Pencabutan sebagian: pembuka daftar berbunyi "ketentuan mengenai:" / "Pasal ..." dan paragraf pencabutan
     // langsung menyebut peraturannya (UU 4/2023 Pasal 327 atas UU 37/2004). Bukan pencabutan utuh.
     if (blokPar.length > 1 && /(ketentuan\s+(?:mengenai|dalam|sebagaimana)|Pasal\s+\d)[^.]*:\s*$/i.test(intro) && /^\s*(?:Undang|Peraturan|Keputusan)/.test(paras[i])) continue;
-    for (const seg of blokPar) for (const it of seg.split(/;\s*(?:dan\s+)?(?=\S)/)) {
+    for (const seg of blokPar) for (const it of seg.split(/;\s*(?:dan\s+)?(?=\S)|,\s+dan\s+(?=(?:Peraturan|Undang|Keputusan)\s)/)) {
       const rs = rujukan(it).filter(x => x.id !== r.id);
       // Butir lanjutan yang hanya menulis "Nomor 120/PMK.04/2013 tentang ..." (jenisnya disebut di butir sebelumnya)
       const pendek = it.match(/^\s*(?:\d{1,2}\.|[a-z]\.)?\s*Nomor\s+(\d+)\s*[\/j]\s*(PMK|KMK)[.\w]*?\s*[\/j]\s*(\d{4})/);
