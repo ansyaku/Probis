@@ -160,31 +160,23 @@ Peraturan Badan ini mulai berlaku pada tanggal diundangkan.
 
 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Badan ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
-Ditetapkan di Jakarta
-pada tanggal 17 Februari 2025
+Ditetapkan di Jakarta<br>pada tanggal 17 Februari 2025<br><br>**KEPALA BADAN SIBER DAN SANDI NEGARA,**<br><br>ttd.<br><br>**HINSA SIBURIAN**
 
-**KEPALA BADAN SIBER DAN SANDI NEGARA,**
+Diundangkan di Jakarta<br>pada tanggal …<br><br>**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM REPUBLIK INDONESIA,**<br><br>ttd.<br><br>**DHAHANA PUTRA**
 
-ttd.
-
-**HINSA SIBURIAN**
-
-Diundangkan di Jakarta
-pada tanggal …
-
-**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM REPUBLIK INDONESIA,**
-
-ttd.
-
-**DHAHANA PUTRA**
-
-**BERITA NEGARA REPUBLIK INDONESIA TAHUN 2025 NOMOR …**
+**BERITA NEGARA REPUBLIK INDONESIA TAHUN 2025 NOMOR** …
 
 ---
 
-## LAMPIRAN
+**LAMPIRAN**
 
-PERATURAN BADAN SIBER DAN SANDI NEGARA<br>NOMOR 5 TAHUN 2025<br>TENTANG<br>PETA JALAN PELINDUNGAN INFRASTRUKTUR INFORMASI VITAL SEKTOR ADMINISTRASI PEMERINTAHAN TAHUN 2025-2029
+**PERATURAN BADAN SIBER DAN SANDI NEGARA**
+
+**NOMOR 5 TAHUN 2025**
+
+**TENTANG**
+
+**PETA JALAN PELINDUNGAN INFRASTRUKTUR INFORMASI VITAL SEKTOR ADMINISTRASI PEMERINTAHAN TAHUN 2025-2029**
 
 **PETA JALAN PELINDUNGAN INFRASTRUKTUR INFORMASI VITAL SEKTOR ADMINISTRASI PEMERINTAHAN TAHUN 2025-2029**
 
@@ -618,8 +610,4 @@ Rencana kerja pada matriks peta jalan pelindungan IIV sektor administrasi pemeri
 
 Pelindungan IIV sektor administrasi pemerintahan dilakukan dalam upaya melindungi kepentingan umum dari segala jenis gangguan terhadap IIV sebagai akibat penyalahgunaan informasi elektronik dan transaksi elektronik yang mengganggu ketertiban umum. Gangguan terhadap IIV dapat menimbulkan kerugian dan dampak yang serius terhadap kepentingan umum, pelayanan publik, pertahanan dan keamanan, serta perekonomian nasional. Untuk memberikan arah, landasan, dan acuan bagi Penyelenggara IIV sektor administrasi pemerintahan, maka perlu disusun peta jalan pelindungan IIV sektor administrasi pemerintahan tahun 2025-2029. Terlaksananya peta jalan pelindungan IIV sektor administrasi pemerintahan ini dapat diwujudkan melalui sinergi dan kolaborasi antara Badan selaku Kementerian atau Lembaga dan Instansi Penyelenggara Negara sebagai Penyelenggara IIV sektor administrasi pemerintahan.
 
-**KEPALA BADAN SIBER DAN SANDI NEGARA,**
-
-ttd.
-
-**HINSA SIBURIAN**
+**KEPALA BADAN SIBER DAN SANDI NEGARA,**<br><br>ttd.<br><br>**HINSA SIBURIAN**
