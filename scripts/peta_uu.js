@@ -62,6 +62,14 @@ function rujukan(teks) {
       if (terpakai.some(([x, y]) => a < y && b > x)) continue; // perpu sudah tertangkap, jangan dihitung UU lagi
       let id, label, n, y;
       if (jenis === 'permen') {
+        // "Peraturan Menteri ini mulai berlaku, Peraturan Menteri Kesehatan Nomor ...": pakai sebutan terakhir.
+        const dalam = [...m[1].matchAll(/Peraturan\s+(?:Menteri|Badan|Otoritas\s+Jasa\s+Keuangan|Bank\s+Indonesia)\s+/gi)];
+        if (dalam.length) {
+          const ak = dalam[dalam.length - 1];
+          const geser = m[0].indexOf(m[1]) + ak.index;
+          const sisa = m[0].slice(geser);
+          m = Object.assign([sisa, sisa.slice(ak[0].length).replace(/\s*Nomor[\s\S]*$/, ''), m[2], m[3]], { index: m.index + geser });
+        }
         n = angka(m[2]); y = angka(m[3]);
         if (!tahunOk(y)) continue;
         id = cariPermen(m[1], n, y);
