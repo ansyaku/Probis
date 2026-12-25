@@ -6482,7 +6482,7 @@ yang Diterima atau Diperoleh Wajib Pajak Luar Negeri selain Bentuk Usaha Tetap a
 
 (1) Atas penghasilan dari penjualan saham Perseroan yang diperoleh Wajib Pajak luar negeri selain bentuk usaha tetap dipotong pajak sebesar 20% (dua puluh persen) dari perkiraan penghasilan neto.
 
-(2) Terhadap Wajib Pajak luar negeri berkedudukan di negara-negara yang telah mempunyai Persetujuan Penghindaran Pajak Berganda dengan Indonesia, pemotongan pajak sebagaimana dimaksud pada ayat (1) hanya dilakukan jika berdasarkan Persetujuan Penghindaran Pajak Berganda yang berlaku, hak pemajakan nya ada pada pihak Indonesia.
+(2) Terhadap Wajib Pajak luar negeri berkedudukan di negara-negara yang telah mempunyai Persetujuan Penghindaran Pajak Berganda dengan Indonesia, pemotongan pajak sebagaimana dimaksud pada ayat (1) hanya dilakukan jika berdasarkan Persetujuan Penghindaran Pajak Berganda yang berlaku, hak pemajakannya ada pada pihak Indonesia.
 
 (3) Besarnya perkiraan penghasilan neto sebagaimana dimaksud pada ayat (1) yaitu 25% (dua puluh lima persen) dari harga jual, sehingga besarnya Pajak Penghasilan Pasal 26 yaitu 20% x 25% atau 5% (lima persen) dari harga jual.
 

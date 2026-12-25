@@ -1808,7 +1808,7 @@ e. alasan pengaduan atau kronologis peristiwa yang diadukan;
 
 f. keterangan yang memuat fakta, data, atau petunjuk terjadinya pelanggaran; dan
 
-g. nama saksi-saksi dan keterlibatan nya.
+g. nama saksi-saksi dan keterlibatannya.
 
 (5) Laporan berdasarkan hasil pengawasan sebagaimana dimaksud pada ayat (1) huruf b dapat dilakukan oleh kementerian/lembaga terkait dan/atau Pemerintah Daerah.
 

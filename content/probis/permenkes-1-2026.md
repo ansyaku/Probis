@@ -2972,7 +2972,7 @@ c. perbuatan yang diduga melanggar ketentuan pada Situasi KLB dan Wabah;
 
 d. keterangan yang memuat fakta, data, atau petunjuk terjadinya dugaan pelanggaran; dan
 
-e. nama saksi dan keterlibatan nya.
+e. nama saksi dan keterlibatannya.
 
 (4) Menteri, gubernur, dan bupati/wali kota atau pejabat yang ditunjuk setelah menerima laporan pengaduan dapat membentuk tim untuk melakukan verifikasi, klarifikasi, dan kajian terhadap pelanggaran yang dilaporkan.
 

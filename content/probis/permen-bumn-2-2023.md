@@ -3316,7 +3316,7 @@ b. musnah;
 
 c. rusak yang tidak dapat dipindahtangankan (total last);
 
-d. biaya Pemindahtanganan nya lebih besar daripada nilai ekonomis yang diperoleh dari Pemindahtanganan;
+d. biaya Pemindahtanganannya lebih besar daripada nilai ekonomis yang diperoleh dari Pemindahtanganan;
 
 e. dibongkar untuk dibangun kembali atau dibangun menjadi Aktiva Tetap yang lain, yang anggarannya telah ditetapkan oleh RUPS/Menteri melalui pengesahan RKAP;
 
@@ -3510,7 +3510,7 @@ b. lebih dari 1 (satu) tahun sesuai penetapan Dewan Komisaris/Dewan Pengawas ata
 
 a. Direksi mengajukan permohonan tertulis kepada Dewan Komisaris/Dewan Pengawas disertai dengan:
 
-1. kajian hukum atas Aktiva Tetap yang dimohonkan Penghapusbukuan nya;
+1. kajian hukum atas Aktiva Tetap yang dimohonkan Penghapusbukuannya;
 
 2. kajian ekonomis (termasuk manfaat, potensi dan nilai tambah yang akan diperoleh BUMN);
 
@@ -3540,7 +3540,7 @@ b. belum diatur dalam anggaran dasar perusahaan, maka tata cara sebagaimana dima
 
 a. Direksi mengajukan permohonan tanggapan tertulis kepada Dewan Komisaris/Dewan Pengawas disertai dengan:
 
-1. kajian hukum atas Aktiva Tetap yang dimohonkan Penghapusbukuan nya;
+1. kajian hukum atas Aktiva Tetap yang dimohonkan Penghapusbukuannya;
 
 2. kajian ekonomis (termasuk manfaat, potensi dan nilai tambah yang akan diperoleh perusahaan);
 
@@ -3562,7 +3562,7 @@ f. setelah memperoleh tanggapan tertulis Dewan Komisaris/Dewan Pengawas atau apa
 
 1. tanggapan tertulis Dewan Komisaris/Dewan Pengawas atau penjelasan mengenai tidak adanya tanggapan tertulis Dewan Komisaris/Dewan Pengawas;
 
-2. kajian hukum atas Aktiva Tetap yang dimohonkan Penghapusbukuan nya;
+2. kajian hukum atas Aktiva Tetap yang dimohonkan Penghapusbukuannya;
 
 3. kajian ekonomis (termasuk manfaat, potensi dan nilai tambah yang akan diperoleh BUMN);
 

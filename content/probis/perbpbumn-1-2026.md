@@ -466,7 +466,7 @@ b. musnah;
 
 c. rusak yang tidak dapat dipindahtangankan (total last);
 
-d. biaya pemindahtanganan nya lebih besar daripada nilai ekonomis yang diperoleh dari Pemindahtanganan;
+d. biaya pemindahtanganannya lebih besar daripada nilai ekonomis yang diperoleh dari Pemindahtanganan;
 
 e. dibongkar untuk dibangun kembali atau dibangun menjadi aset lain yang anggarannya telah direncanakan dalam RKAP;
 
@@ -508,7 +508,7 @@ c. rusak yang tidak dapat dipindahtangankan (total last);
 
 d. persediaan barang mati, termasuk persediaan yang sudah kedaluwarsa;
 
-e. biaya pemindahtanganan nya lebih besar daripada nilai ekonomis yang diperoleh dari Pemindahtanganan;
+e. biaya pemindahtanganannya lebih besar daripada nilai ekonomis yang diperoleh dari Pemindahtanganan;
 
 f. dibongkar untuk dibangun kembali atau dibangun menjadi Aset yang lain yang anggarannya telah direncanakan dalam RKAP;
 

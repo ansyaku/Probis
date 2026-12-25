@@ -2066,7 +2066,7 @@ b. mempunyai usaha inti (core business) yang sejenis, atau tidak sejenis tetapi 
 
 c. diketahui data kinerjanya, terutama yang berkaitan dengan indikator strategis, dan data biaya tahunan direktur utama atau Direksi dan Dewan Komisaris/Dewan Pengawas BUMN, sehingga dapat dijadikan sebagai acuan bagi BUMN yang bersangkutan.
 
-(6) Dalam hal badan usaha yang menjadi acuan (benchmark) adalah BUMN lainnya maka pembandingan nya menggunakan total biaya tahunan sebagaimana dimaksud pada ayat (3) huruf b.
+(6) Dalam hal badan usaha yang menjadi acuan (benchmark) adalah BUMN lainnya maka pembandingannya menggunakan total biaya tahunan sebagaimana dimaksud pada ayat (3) huruf b.
 
 ### Pasal 112
 
@@ -2276,7 +2276,7 @@ d. sebagai penghubung (liaison officer) Dewan Komisaris/Dewan Pengawas BUMN deng
 
 ### Pasal 126
 
-Masa jabatan sekretaris Dewan Komisaris/Dewan Pengawas BUMN dan staf Sekretariat Dewan Komisaris/Dewan Pengawas BUMN ditetapkan oleh Dewan Komisaris/Dewan Pengawas BUMN 3 (tiga) tahun dan dapat diangkat kembali untuk 2 (dua) tahun pada BUMN yang sama, dengan tidak mengurangi hak Dewan Komisaris/Dewan Pengawas BUMN untuk memberhentikan nya sewaktu-waktu.
+Masa jabatan sekretaris Dewan Komisaris/Dewan Pengawas BUMN dan staf Sekretariat Dewan Komisaris/Dewan Pengawas BUMN ditetapkan oleh Dewan Komisaris/Dewan Pengawas BUMN 3 (tiga) tahun dan dapat diangkat kembali untuk 2 (dua) tahun pada BUMN yang sama, dengan tidak mengurangi hak Dewan Komisaris/Dewan Pengawas BUMN untuk memberhentikannya sewaktu-waktu.
 
 **Paragraf 4 — Syarat Sekretaris Dewan Komisaris/Dewan Pengawas Badan Usaha Milik Negara**
 
@@ -2382,7 +2382,7 @@ f. melakukan tugas terkait pengelolaan risiko sebagaimana diatur dalam peraturan
 
 ### Pasal 135
 
-Masa jabatan anggota Komite Audit yang bukan merupakan anggota Dewan Komisaris/Dewan Pengawas BUMN paling lama 3 (tiga) tahun dan dapat diangkat kembali untuk paling lama 2 (dua) tahun, dengan tidak mengurangi hak Dewan Komisaris/Dewan Pengawas BUMN untuk memberhentikan nya sewaktu-waktu.
+Masa jabatan anggota Komite Audit yang bukan merupakan anggota Dewan Komisaris/Dewan Pengawas BUMN paling lama 3 (tiga) tahun dan dapat diangkat kembali untuk paling lama 2 (dua) tahun, dengan tidak mengurangi hak Dewan Komisaris/Dewan Pengawas BUMN untuk memberhentikannya sewaktu-waktu.
 
 ### Pasal 136
 
@@ -2476,7 +2476,7 @@ i. melakukan evaluasi atas usulan Direksi BUMN mengenai struktur organisasi BUMN
 
 ### Pasal 141
 
-Masa jabatan anggota Komite Nominasi dan Remunerasi atau nomenklatur lain dengan fungsi yang sama yang bukan merupakan anggota Dewan Komisaris/Dewan Pengawas BUMN paling lama 3 (tiga) tahun dan dapat diangkat kembali untuk paling lama 2 (dua) tahun, dengan tidak mengurangi hak Dewan Komisaris/Dewan Pengawas BUMN untuk memberhentikan nya sewaktu-waktu.
+Masa jabatan anggota Komite Nominasi dan Remunerasi atau nomenklatur lain dengan fungsi yang sama yang bukan merupakan anggota Dewan Komisaris/Dewan Pengawas BUMN paling lama 3 (tiga) tahun dan dapat diangkat kembali untuk paling lama 2 (dua) tahun, dengan tidak mengurangi hak Dewan Komisaris/Dewan Pengawas BUMN untuk memberhentikannya sewaktu-waktu.
 
 ### Pasal 142
 
@@ -2540,7 +2540,7 @@ Tugas komite lain ditetapkan oleh Dewan Komisaris/Dewan Pengawas BUMN dalam piag
 
 ### Pasal 147
 
-Masa jabatan anggota komite lain yang bukan merupakan anggota Dewan Komisaris/Dewan Pengawas BUMN paling lama 3 (tiga) tahun dan dapat diangkat kembali untuk paling lama 2 (dua) tahun masa jabatan, dengan tidak mengurangi hak Dewan Komisaris/Dewan Pengawas BUMN untuk memberhentikan nya sewaktu-waktu.
+Masa jabatan anggota komite lain yang bukan merupakan anggota Dewan Komisaris/Dewan Pengawas BUMN paling lama 3 (tiga) tahun dan dapat diangkat kembali untuk paling lama 2 (dua) tahun masa jabatan, dengan tidak mengurangi hak Dewan Komisaris/Dewan Pengawas BUMN untuk memberhentikannya sewaktu-waktu.
 
 ### Pasal 148
 
