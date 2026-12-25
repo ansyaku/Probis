@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dana Kelolaan BLU</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<style>
+:root{--bg:#f2f9f8;--surface:#fff;--muted:#e9f4f2;--border:#d3e6e3;--text:#12302e;--sub:#506b68;--tosca:#0a6b66;--tosca2:#0c827b;--aksen:#17a398;--kuning:#8a6a1d;--kuningbg:#fdf8ec;--kuningbd:#ecdcb4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+header{position:sticky;top:0;z-index:50;background:var(--tosca);color:#fff}
+header .in{max-width:1280px;margin:auto;padding:11px 20px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+header b{font-size:15.5px}header small{opacity:.85;font-size:12.5px;margin-left:10px}
+header a{color:#fff;font-size:13.5px;border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:6px 12px;text-decoration:none;white-space:nowrap}
+main{max-width:1280px;margin:auto;padding:24px 20px 70px}
+h1{font-size:25px;line-height:1.25}
+h2{font-size:18px;margin:30px 0 10px}
+.sub{color:var(--sub);margin-top:6px;max-width:95ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-top:18px}
+.ent{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:14px 15px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.ent:hover,.ent.on{border-color:var(--tosca);box-shadow:0 0 0 1px var(--tosca)}
+.ent .nm{font-weight:700;font-size:15px}
+.ent .jn{font-size:12.5px;color:var(--sub)}
+.ent .nl{font-size:21px;font-weight:700;color:var(--tosca);margin-top:8px}
+.ent .ct{font-size:12.5px;color:var(--sub)}
+.ent .bl{display:inline-block;margin-top:6px;font-size:11.5px;font-weight:700;color:var(--kuning);background:var(--kuningbg);border:1px solid var(--kuningbd);border-radius:6px;padding:0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font:inherit;font-size:13px;border:1px solid var(--border);background:#fff;color:var(--sub);border-radius:999px;padding:3px 11px;cursor:pointer}
+.chip.on{background:var(--tosca);border-color:var(--tosca);color:#fff}
+.kartu{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:var(--muted);font-size:13px;color:var(--sub)}
+td.rp{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700}
+th.rp{text-align:right}
+tr:last-child td{border-bottom:0}
+tr.bolong td{background:var(--kuningbg)}
+.tag{font-size:12px;border-radius:6px;padding:0 6px;white-space:nowrap;border:1px solid var(--border);background:var(--muted);color:var(--tosca2)}
+.tag.b{color:var(--kuning);background:#fff;border-color:var(--kuningbd)}
+button.go{font:inherit;background:none;border:0;padding:0;color:var(--tosca);font-weight:700;cursor:pointer;text-align:left;white-space:nowrap}
+button.go:hover{text-decoration:underline}
+.ket{color:var(--sub);font-size:13.5px}
+a.unduh{font-size:12.5px;color:var(--tosca);font-weight:700;text-decoration:none}a.unduh:hover{text-decoration:underline}
+.kira{color:var(--kuning);font-weight:600}
+.g{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px 10px;margin:0 0 14px}
+.g figcaption{font-weight:700;color:var(--tosca);font-size:15px;margin-bottom:6px}
+.g-wrap{position:relative}.g svg{display:block;overflow:visible}
+.g-grid{stroke:#e3eeec;stroke-width:1;vector-effect:non-scaling-stroke}
+.g-ax{fill:var(--sub);font-size:12px}
+.g-line{fill:none;stroke:var(--tosca);stroke-width:2;vector-effect:non-scaling-stroke}
+.g-area{fill:var(--tosca);opacity:.08}
+.g-dot{fill:var(--tosca);stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke}
+.g-dot.g-kira{fill:#fff;stroke:var(--kuning)}
+.g-lbl{fill:var(--text);font-size:13px;font-weight:700}
+.g-cross{stroke:var(--sub);stroke-width:1;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}
+.g-hit{fill:transparent;cursor:crosshair}
+.g-tip{position:absolute;z-index:5;background:#fff;border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.08);padding:8px 10px;font-size:12.5px;max-width:300px;pointer-events:none}
+.g-tk{margin-top:4px;border-top:1px solid var(--border);padding-top:4px}
+.g-leg{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--sub);margin-top:6px}
+.g-sw{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--tosca);margin-right:5px;vertical-align:-1px}
+.g-sw.g-kira{background:#fff;border:2px solid var(--kuning);width:10px;height:10px;box-sizing:border-box}
+.pt{margin-top:30px}.pt h3{font-size:17px;color:var(--tosca)}.no-t{color:var(--text)}.pt-sum{font-size:13px;color:var(--sub);margin-top:2px}
+.catatan{font-size:13px;color:var(--sub);margin-top:18px;max-width:100ch}
+.catatan li{margin:4px 0 0 18px}
+@media(max-width:760px){
+  h1{font-size:21px}
+  header small{display:none}
+  .grid{grid-template-columns:1fr 1fr}
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tr{border-bottom:1px solid var(--border);padding:8px 0}
+  td{border:0;padding:3px 12px}
+  td.rp{text-align:left}
+  td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;color:var(--sub);text-transform:uppercase;letter-spacing:.03em}
+}
+.sub a,.catatan a{color:var(--tosca);font-weight:600}
+</style>
+</head>
+<body>
+<header><div class="in"><div><b>Dana Kelolaan BLU</b><small>Knowledge • LPDP, BPDLH, BPDPKS</small></div><a href="index.html">← Portal Probis</a></div></header>
+<main>
+  <h1>Dana Kelolaan BLU: LPDP, BPDLH, BPDPKS</h1>
+  <p class="sub">Ketiganya Badan Layanan Umum di bawah Kementerian Keuangan, bukan BUMN. Uangnya bukan PMN: dana abadi LPDP masuk APBN sebagai pembiayaan investasi, dana BPDLH berasal dari dana reboisasi, hibah dan pembayaran berbasis hasil, sedangkan dana BPDPKS berasal dari pungutan ekspor sawit. Karena itu angkanya dipisah dari Knowledge <a href="modal-negara.html">Penyertaan Modal Negara</a>. Semua nilai di bagian ini <span class="kira">berwarna kuning</span>: diambil dari berita/pencarian web (25 Des 2026) dan belum dicek ke dokumen resmi (UU APBN, LKPP, laporan keuangan BLU).</p>
+
+  <div id="tabel-blu"></div>
+
+  <div class="catatan">
+    <b>Catatan baca</b>
+    <ul>
+      <li>LPDP: jumlah alokasi 2010–2024 dari berita (Rp153,61 T) hampir sama dengan akumulasi pokok resmi Rp154,11 T per Jun 2025; selisih Rp0,5 T belum direkonsiliasi. Angka 2020 ke atas sudah mencakup dana abadi penelitian, perguruan tinggi, dan kebudayaan. BPDPKS: angka pungutan antarsumber belum konsisten, jadi tidak dibuat grafik akumulasi (pungutan juga habis dipakai untuk insentif biodiesel, bukan modal).</li>
+      <li>Lihat juga Knowledge <a href="modal-negara.html">Penyertaan Modal Negara</a> untuk PMN ke BUMN dan LPEI.</li>
+    </ul>
+  </div>
+</main>
+<script>
+(() => {
+  // Kunci portal: laman ini ikut layar kunci index.html.
+  if (sessionStorage.getItem('probis_unlocked') !== '1') { location.replace('index.html'); return; }
+  const T = 1e12;
+  const ENT = [
+    // BLU: dana kelolaan, bukan PMN; tidak ikut ringkasan dan total PMN
+    { k:'lpdp', blu:true, grafik:true, nm:'LPDP', jn:'Lembaga Pengelola Dana Pendidikan (BLU)', ukur:'Dana abadi pendidikan dari APBN', dasar:[['perpres-111-2021','Perpres 111/2021'],['pmk-238-2010','PMK 238/2010'],['pmk-47-2020','PMK 47/2020']] },
+    { k:'bpdlh', blu:true, nm:'BPDLH', jn:'Badan Pengelola Dana Lingkungan Hidup (BLU)', ukur:'Dana lingkungan hidup yang dihimpun dan dikelola', dasar:[['perpres-77-2018','Perpres 77/2018'],['pp-46-2017','PP 46/2017'],['pmk-124-2020','PMK 124/2020']] },
+    { k:'bpdpks', blu:true, nm:'BPDPKS', jn:'Badan Pengelola Dana Perkebunan (BLU; dulu BPDPKS)', ukur:'Pungutan ekspor sawit yang diterima (bukan APBN)', dasar:[['pp-24-2015','PP 24/2015'],['perpres-132-2024','Perpres 132/2024'],['pmk-10-2026','PMK 10/2026']] },
+  ];
+  const PMN = ENT.filter(e => !e.blu), BLU = ENT.filter(e => e.blu);
+  // nilai dalam rupiah; maks:true = "paling banyak"; ada:false = naskah belum di pustaka
+  const ROWS = [
+    // ---- BLU (semua nilai dari berita, belum dicek ke dokumen resmi) ----
+    { e:"lpdp", th:2010, dasar:"UU APBN TA 2010", ket:"Dana pengembangan pendidikan nasional (endowment fund) pertama", nt:"Rp1 T", ada:false },
+    { e:"lpdp", th:2011, dasar:"UU APBN TA 2011", ket:"Alokasi dana abadi pendidikan", nt:"Rp2,62 T", ada:false },
+    { e:"lpdp", th:2012, dasar:"UU APBN TA 2012", ket:"LPDP dibentuk sebagai BLU (2011) dan mulai mengelola", nt:"Rp7 T", ada:false },
+    { e:"lpdp", th:2013, dasar:"UU APBN TA 2013", ket:"Alokasi dana abadi pendidikan", nt:"Rp5 T", ada:false },
+    { e:"lpdp", th:2016, dasar:"UU APBN TA 2016", ket:"Tidak ada alokasi 2014\u20132015", nt:"Rp5 T", ada:false },
+    { e:"lpdp", th:2018, dasar:"UU APBN TA 2018", ket:"Alokasi dana abadi pendidikan", nt:"Rp15 T", ada:false },
+    { e:"lpdp", th:2019, dasar:"UU APBN TA 2019", ket:"Alokasi dana abadi pendidikan", nt:"Rp5 T", ada:false },
+    { e:"lpdp", th:2020, dasar:"UU APBN TA 2020", ket:"Termasuk dana abadi penelitian", nt:"Rp18,99 T", ada:false },
+    { e:"lpdp", th:2021, dasar:"UU APBN TA 2021", ket:"Dana abadi pendidikan, penelitian, perguruan tinggi, kebudayaan", nt:"Rp29 T", ada:false },
+    { e:"lpdp", th:2022, dasar:"UU APBN TA 2022", ket:"Alokasi dana abadi di bidang pendidikan", nt:"Rp20 T", ada:false },
+    { e:"lpdp", th:2023, dasar:"UU APBN TA 2023", ket:"Alokasi dana abadi di bidang pendidikan", nt:"Rp20 T", ada:false },
+    { e:"lpdp", th:2024, dasar:"UU APBN TA 2024", ket:"Seluruh dana abadi Rp25 T (dana abadi pendidikan saja Rp15 T)", nt:"Rp25 T", ada:false },
+    { e:"lpdp", th:2025, dasar:"Saldo 31 Des 2025", info:true, ket:"Dana kelolaan LPDP (pokok + hasil investasi). Akumulasi pokok resmi Rp154,11 T per Jun 2025", nt:"Rp180,8 T", ada:false },
+    { e:"lpdp", th:2026, dasar:"UU APBN TA 2026", ket:"Alokasi APBN 2026, belum masuk grafik", nt:"Rp25 T", ada:false },
+    { e:"bpdlh", th:2022, dasar:"RBP REDD+ GCF", info:true, ket:"Result-based payment periode 2014\u20132016 US$103,8 juta dikelola BPDLH; Rp507 M disalurkan ke 24 provinsi", nt:"US$103,8 jt", ada:false },
+    { e:"bpdlh", th:2022, dasar:"PMK 125/PMK.05/2022", info:true, ket:"Dana reboisasi disalurkan ke rekening BPDLH dan dikelola lewat investasi serta dana bergulir", nt:"", ada:false },
+    { e:"bpdlh", th:2024, dasar:"Posisi Sep 2024", info:true, ket:"Dana dikelola \u00b1US$1,6 miliar (SWA); dana dihimpun sejak 2021 Rp24,96 T (Medcom)", nt:"Rp24,3 T", ada:false },
+    { e:"bpdlh", th:2026, dasar:"RBP REDD+ GCF (Agu 2026)", info:true, ket:"Pembayaran berbasis hasil berikutnya dari GCF", nt:"Rp1,8 T", ada:false },
+    { e:"bpdlh", th:2026, dasar:"Dana abadi kebencanaan (Okt 2026)", info:true, ket:"Dana abadi kebencanaan yang dikelola BPDLH; hasil investasi untuk asuransi BMN", nt:"Rp8,3 T", ada:false },
+    { e:"bpdpks", th:2018, dasar:"Pungutan ekspor 2018", info:true, ket:"Penerimaan pungutan ekspor sawit", nt:"Rp14 T", ada:false },
+    { e:"bpdpks", th:2019, dasar:"Pungutan ekspor 2019", info:true, ket:"Disebut rekor sebelum 2021 (Kontan). Tidak cocok dengan angka kumulatif 2015\u2013Jun 2020 Rp47,28 T dari sumber lain", nt:"Rp40,77 T", ada:false },
+    { e:"bpdpks", th:2021, dasar:"Pungutan ekspor 2021", info:true, ket:"Rekor tertinggi, harga CPO puncak (Rp69,72 T per 17 Des)", nt:"Rp71,64 T", ada:false },
+    { e:"bpdpks", th:2022, dasar:"Pungutan ekspor 2022", info:true, ket:"Turun \u00b151,8% karena larangan ekspor Apr\u2013Mei 2022 (Katadata: Rp30,8 T)", nt:"Rp34,5 T", ada:false },
+    { e:"bpdpks", th:2023, dasar:"Pungutan ekspor 2023", info:true, ket:"Penerimaan pungutan ekspor sawit", nt:"Rp32,4 T", ada:false },
+    { e:"bpdpks", th:2024, dasar:"Pungutan ekspor 2024", info:true, ket:"Target diturunkan dari Rp27 T menjadi Rp24 T; perkiraan lain Rp28 T", nt:"Rp24 T", ada:false },
+    { e:"bpdpks", th:2026, dasar:"Pungutan ekspor S1 2026", info:true, ket:"Realisasi semester I 2026", nt:"Rp21 T", ada:false },
+  ];
+  ROWS.sort((a,b)=>ENT.findIndex(e=>e.k===a.e)-ENT.findIndex(e=>e.k===b.e)||(a.th??9999)-(b.th??9999));
+  const rp = v => { const a = Math.abs(v), s = v < 0 ? '\u2212' : ''; return s + 'Rp' + (a >= T ? (a/T).toLocaleString('id-ID', { maximumFractionDigits: 4 }) + ' T' : (a/1e9).toLocaleString('id-ID', { maximumFractionDigits: 1 }) + ' M'); };
+  const go = (id, t) => `<button class="go" data-go="${id}">${t}</button>`;
+  let pilih = 'semua';
+
+  function ringkas() {
+    document.getElementById('ringkas').innerHTML = PMN.map(e => {
+      const r = ROWS.filter(x => x.e === e.k);
+      const isi = r.filter(x => x.ada && x.nilai && !x.info && !x.pendahulu);
+      const tot = isi.reduce((a, x) => a + x.nilai, 0);
+      const bl = r.filter(x => !x.ada).length;
+      return `<button class="ent${pilih===e.k?' on':''}" data-e="${e.k}"><div class="nm">${e.nm}</div><div class="jn">${e.jn}</div>
+        <div class="nl">${tot ? rp(tot) : '—'}</div><div class="ct">${isi.length ? isi.length + ' PMN tercatat' : 'belum ada data'}</div>
+        ${bl ? `<span class="bl">${bl} belum ada</span>` : ''}</button>`;
+    }).join('');
+  }
+  function chips() {
+    document.getElementById('chips').innerHTML = [['semua','Semua'], ...PMN.map(e => [e.k, e.nm])]
+      .map(([k, n]) => `<button class="chip${pilih===k?' on':''}" data-c="${k}">${n}</button>`).join('');
+  }
+  const nilaiKira = t => { if (!t) return 0; const m = t.replace('−','-').match(/(-?)Rp([\d.,]+)\s*(T|M|rb)/); if (!m) return 0;
+    const v = parseFloat(m[2].replace(/\./g,'').replace(',','.')) * ({T:1e12, M:1e9, rb:1e3})[m[3]]; return m[1] ? -v : v; };
+  // ---------- grafik akumulasi ----------
+  const rpS = v => { const a = Math.abs(v); const t = a >= 1e12 ? (a/1e12).toLocaleString('id-ID',{maximumFractionDigits:2}) + ' T' : (a/1e9).toLocaleString('id-ID',{maximumFractionDigits:1}) + ' M'; return (v < 0 ? '\u2212' : '') + 'Rp' + t; };
+  function titikPT(k) {
+    const r = ROWS.filter(x => x.e === k && x.th && !x.info && !x.pendahulu && !/TA 2026/.test(x.dasar));
+    const per = {};
+    r.forEach(x => { const v = x.nilai || nilaiKira(x.nt); (per[x.th] ||= { th:x.th, v:0, pp:[], cek:true, kosong:false });
+      const o = per[x.th]; o.v += v; o.pp.push({ d:x.dasar, v, ada:x.ada, kosong:!v }); if (!x.ada) o.cek = false; if (!v) o.kosong = true; });
+    let kum = 0; return Object.values(per).sort((a,b) => a.th - b.th).map(o => (kum += o.v, { ...o, kum }));
+  }
+  function niceMax(v) { const p = Math.pow(10, Math.floor(Math.log10(v))); for (const m of [1,2,2.5,5,10]) if (m*p >= v) return m*p; return 10*p; }
+  function svgPT(e, W) {
+    const d = titikPT(e.k);
+    const H = 230, R = 18, T = 14, B = 30;
+    const x0 = Math.min(d[0].th, 2005) - 1, L = W < 500 ? 56 : 70, x1 = 2026;
+    const ym = niceMax(Math.max(...d.map(o => o.kum)) * 1.08);
+    const X = t => L + (t - x0) / (x1 - x0) * (W - L - R), Y = v => T + (1 - v / ym) * (H - T - B);
+    let path = `M${X(x0)},${Y(0)}`; let prev = 0;
+    d.forEach(o => { path += ` H${X(o.th)} V${Y(o.kum)}`; prev = o.kum; }); path += ` H${X(x1)}`;
+    const area = path + ` V${Y(0)} Z`;
+    const ys = [0, .25, .5, .75, 1].map(f => f * ym);
+    const span = x1 - x0, stepT = span > 40 ? 10 : 5;
+    const xs = []; for (let t = Math.ceil(x0 / stepT) * stepT; t <= x1; t += stepT) xs.push(t);
+    const grid = ys.map(v => `<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" class="g-grid"/><text x="${L-8}" y="${Y(v)+4}" class="g-ax" text-anchor="end">${v ? rpS(v) : '0'}</text>`).join('')
+      + xs.map(t => `<text x="${X(t)}" y="${H-8}" class="g-ax" text-anchor="middle">${t}</text>`).join('');
+    const dots = d.map(o => `<circle cx="${X(o.th)}" cy="${Y(o.kum)}" r="5" class="${o.cek ? 'g-dot' : 'g-dot g-kira'}"/>`).join('');
+    const akhir = d[d.length - 1];
+    const lbl = `<text x="${Math.min(X(akhir.th) + 8, W - R - 4)}" y="${Y(akhir.kum) - 9}" class="g-lbl" text-anchor="${X(akhir.th) > W - 160 ? 'end' : 'start'}">${rpS(akhir.kum)}</text>`;
+    const hits = d.map((o, i) => { const a = i ? (X(d[i-1].th) + X(o.th)) / 2 : L, b = i < d.length - 1 ? (X(o.th) + X(d[i+1].th)) / 2 : W - R;
+      return `<rect x="${a}" y="${T}" width="${Math.max(b - a, 1)}" height="${H-T-B}" class="g-hit" data-i="${i}"/>`; }).join('');
+    GDATA[e.k] = d.map(o => ({ ...o, px: X(o.th), py: Y(o.kum) }));
+    return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Akumulasi dana ${e.nm}, ${rpS(akhir.kum)} per ${akhir.th}">
+      ${grid}<path d="${area}" class="g-area"/><path d="${path}" class="g-line"/><line class="g-cross" x1="0" x2="0" y1="${T}" y2="${H-B}" style="display:none"/>${dots}${lbl}${hits}</svg><div class="g-tip" hidden></div>`;
+  }
+  function grafik(e) {
+    const d = titikPT(e.k); if (!d.length) return '';
+    return `<figure class="g" data-k="${e.k}"><figcaption><span class="no-t">Grafik ${ENT.indexOf(e) + 1}.</span> Akumulasi PMN pada ${e.jn}</figcaption>
+      <div class="g-wrap"></div>
+      <div class="g-leg"><span><i class="g-sw"></i>naskah di pustaka</span><span><i class="g-sw g-kira"></i>nilai dari pencarian, belum dicek</span>${d.some(o => o.kosong) ? '<span>• ada PMN yang nilainya belum diketahui (dihitung 0)</span>' : ''}</div></figure>`;
+  }
+  function gambar() {
+    document.querySelectorAll('.g').forEach(f => { const w = f.querySelector('.g-wrap'); const e = ENT.find(x => x.k === f.dataset.k); w.innerHTML = svgPT(e, Math.max(300, w.clientWidth)); });
+  }
+  let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(gambar, 150); });
+  const GDATA = {};
+  document.addEventListener('mousemove', ev => {
+    const h = ev.target.closest('.g-hit'); document.querySelectorAll('.g-tip').forEach(t => { if (!h || !t.closest('.g').contains(h)) t.hidden = true; });
+    document.querySelectorAll('.g-cross').forEach(c => { if (!h || !c.closest('.g').contains(h)) c.style.display = 'none'; });
+    if (!h) return;
+    const fig = h.closest('.g'), o = GDATA[fig.dataset.k][+h.dataset.i], tip = fig.querySelector('.g-tip'), wrap = fig.querySelector('.g-wrap');
+    const cr = fig.querySelector('.g-cross'); cr.setAttribute('x1', o.px); cr.setAttribute('x2', o.px); cr.style.display = '';
+    tip.innerHTML = `<b>${o.th}</b>${o.pp.map(p => `<div>${p.d}: ${p.kosong ? 'nilai belum diketahui' : (p.v < 0 ? '−' : '+') + rpS(Math.abs(p.v))}${p.ada ? '' : ' <span class="kira">(belum dicek)</span>'}</div>`).join('')}<div class="g-tk">Akumulasi: <b>${rpS(o.kum)}</b></div>`;
+    tip.hidden = false; const w = wrap.clientWidth, px = o.px;
+    tip.style.left = (px > w * 0.6 ? px - tip.offsetWidth - 12 : px + 12) + 'px'; tip.style.top = Math.max(0, o.py - tip.offsetHeight / 2) + 'px';
+  });
+  function tabel() {
+    const ents = PMN.filter(e => pilih === 'semua' || e.k === pilih);
+    document.getElementById('tabel').innerHTML = ents.map(e => {
+      const r = ROWS.filter(x => x.e === e.k);
+      const tot = r.filter(x => x.ada && x.nilai && !x.info && !x.pendahulu).reduce((a, x) => a + x.nilai, 0);
+      const kira = r.filter(x => !x.info && !x.pendahulu && !/TA 2026/.test(x.dasar)).reduce((a, x) => a + (x.nilai || nilaiKira(x.nt)), 0);
+      const baris = r.map(x => {
+        const dasar = x.ada && x.id && !x.idKet
+          ? go(x.id, x.dasar.split(' jo. ')[0]) + (x.id2 ? ' jo. ' + go(x.id2, x.dasar.split(' jo. ')[1]) : '')
+          : `${x.dasar} <span class="tag b">belum ada</span>${x.url ? `<div><a class="unduh" href="${x.url}" target="_blank" rel="noopener">${x.cari ? 'Cari di Google ↗' : 'Unduh ↗'}</a></div>` : ''}`;
+        const nilai = x.nilai ? (x.maks ? '≤ ' : x.min ? '≥ ' : '') + rp(x.nilai) : x.nt ? `<span class="kira">${x.nt}</span>` : '—';
+        const ket = x.idKet ? x.ket.replace('PMK 198/2018', go(x.id, 'PMK 198/2018')) : x.ket;
+        return `<tr class="${x.ada ? '' : 'bolong'}"><td data-l="Tahun"><b>${x.th || '—'}</b></td>
+          <td data-l="Dasar hukum">${dasar}</td><td data-l="Sumber / TA" class="ket">${x.sumber || '—'}</td>
+          <td data-l="Nilai" class="rp">${nilai}</td><td data-l="Bentuk" class="ket">${x.bentuk || '—'}</td><td data-l="Keterangan" class="ket">${ket}</td></tr>`;
+      }).join('');
+      return `<section class="pt">${grafik(e)}<h3><span class="no-t">Tabel ${ENT.indexOf(e) + 1}.</span> PMN pada ${e.jn}</h3>
+        <div class="pt-sum">Tercatat di pustaka: <b>${tot ? rp(tot) : '—'}</b> • Perkiraan seluruh PMN (termasuk nilai kuning): <b class="kira">${kira ? rp(kira) : '—'}</b> • ${r.length} baris</div>
+        <div class="kartu"><table><thead><tr><th>Tahun</th><th>Dasar hukum</th><th>Sumber / TA</th><th class="rp">Nilai</th><th>Bentuk</th><th>Keterangan</th></tr></thead>
+        <tbody>${baris}</tbody></table></div></section>`;
+    }).join('');
+  }
+  function tabelBLU() {
+    document.getElementById('tabel-blu').innerHTML = BLU.map(e => {
+      const r = ROWS.filter(x => x.e === e.k);
+      const kum = e.grafik ? r.filter(x => !x.info && !/TA 2026/.test(x.dasar)).reduce((a, x) => a + nilaiKira(x.nt), 0) : 0;
+      const baris = r.map(x => `<tr class="bolong"><td data-l="Tahun"><b>${x.th || '—'}</b></td><td data-l="Dasar / posisi">${x.dasar}</td>
+          <td data-l="Nilai" class="rp">${x.nt ? `<span class="kira">${x.nt}</span>` : '—'}</td><td data-l="Keterangan" class="ket">${x.ket}</td></tr>`).join('');
+      return `<section class="pt">${e.grafik ? grafik(e).replace('Akumulasi PMN pada', 'Akumulasi dana abadi pada') : ''}<h3><span class="no-t">Tabel ${ENT.indexOf(e) + 1}.</span> ${e.ukur}: ${e.jn}</h3>
+        <div class="pt-sum">Dasar di pustaka: ${e.dasar.map(([id, t]) => go(id, t)).join(' • ')}${kum ? ` • Jumlah alokasi 2010–2024 (berita): <b class="kira">${rp(kum)}</b>` : ''}</div>
+        <div class="kartu"><table><thead><tr><th>Tahun</th><th>Dasar / posisi</th><th class="rp">Nilai</th><th>Keterangan</th></tr></thead>
+        <tbody>${baris}</tbody></table></div></section>`;
+    }).join('');
+  }
+  function semua() { tabelBLU(); gambar(); }
+  document.addEventListener('click', e => {
+    const g = e.target.closest('[data-go]');
+    if (g) { try { sessionStorage.setItem('probis_tab', 'sdsn'); sessionStorage.setItem('probis_open_doc', g.dataset.go); } catch {} location.href = 'index.html'; return; }
+    const c = e.target.closest('[data-c],[data-e]');
+    if (c) { const k = c.dataset.c || c.dataset.e; pilih = (pilih === k && c.dataset.e) ? 'semua' : k; semua(); }
+  });
+  semua();
+})();
+</script>
+<script src="assets/tombol-home.js"></script>
+</body>
+</html>
