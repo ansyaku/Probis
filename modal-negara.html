@@ -37,7 +37,7 @@ tr:last-child td{border-bottom:0}
 tr.bolong td{background:var(--kuningbg)}
 .tag{font-size:12px;border-radius:6px;padding:0 6px;white-space:nowrap;border:1px solid var(--border);background:var(--muted);color:var(--tosca2)}
 .tag.b{color:var(--kuning);background:#fff;border-color:var(--kuningbd)}
-button.go{font:inherit;background:none;border:0;padding:0;color:var(--tosca);font-weight:700;cursor:pointer;text-align:left}
+button.go{font:inherit;background:none;border:0;padding:0;color:var(--tosca);font-weight:700;cursor:pointer;text-align:left;white-space:nowrap}
 button.go:hover{text-decoration:underline}
 .ket{color:var(--sub);font-size:13.5px}
 a.unduh{font-size:12.5px;color:var(--tosca);font-weight:700;text-decoration:none}a.unduh:hover{text-decoration:underline}
@@ -124,7 +124,7 @@ a.unduh{font-size:12.5px;color:var(--tosca);font-weight:700;text-decoration:none
     { e:"garuda", th:2007, dasar:"PP 69/2007", ket:"Penambahan PMN ke dalam modal saham PT Garuda Indonesia, dari APBN TA 2007", nt:"Rp500 M", url:"https://peraturan.go.id/files/pp69-2007.pdf", ada:false },
     { e:"garuda", th:2012, dasar:"PP 114/2012", ket:"Pengurangan PMN pada PT Garuda Indonesia Tbk melalui penurunan nilai nominal saham (bukan tambahan)", nt:"\u2212Rp641,8 M", url:"https://jdih.kemenkeu.go.id/api/download/fulltext/2012/114TAHUN2012PP.htm", ada:false },
     { e:"garuda", th:2016, dasar:"PP 36/2016", ket:"Penambahan PMN ke dalam modal saham PT Garuda Indonesia Tbk dari pengalihan BMN Kementerian Perhubungan", nt:"Rp8,4 M", url:"https://peraturan.go.id/files/pp36-2016.pdf", ada:false },
-    { e:"geodipa", th:2011, dasar:"PP 62/2011", ket:"Penetapan PT Geo Dipa Energi sebagai Persero (hibah saham Pertamina 66,67% kepada negara)", nt:"Rp443,5 M", url:"https://peraturan.go.id/files/pp62-2011.pdf", ada:false },
+    { e:"geodipa", th:2011, dasar:"PP 62/2011", id:"pp-62-2011", sumber:"Hibah saham Pertamina (non-APBN)", nilai:443525600000, bentuk:"Penetapan Persero", ket:"Penetapan PT Geo Dipa Energi sebagai Persero (hibah saham Pertamina 66,67% kepada negara)", ada:true },
     { e:"geodipa", th:2015, dasar:"PP 1/2015", ket:"Penambahan PMN ke dalam modal saham PT Geo Dipa Energi berupa aset lapangan panas bumi Dieng (non-tunai)", nt:"Rp2,006 T", url:"https://peraturan.go.id/files/pp1-2015.pdf", ada:false },
     { e:"geodipa", th:2015, dasar:"PP 63/2015", ket:"Penambahan PMN ke dalam modal saham PT Geo Dipa Energi, tunai APBN 2015", nt:"Rp607,3 M", url:"https://peraturan.go.id/files/pp63-2015.pdf", ada:false },
     { e:"geodipa", th:2020, dasar:"PP 52/2020", ket:"Penambahan PMN ke dalam modal saham PT Geo Dipa Energi untuk struktur permodalan dan kapasitas usaha", nt:"Rp700 M", url:"https://peraturan.bpk.go.id/Details/147330/pp-no-52-tahun-2020", ada:false },
@@ -154,13 +154,13 @@ a.unduh{font-size:12.5px;color:var(--tosca);font-weight:700;text-decoration:none
     { e:"lpei", th:2019, dasar:"PP 44/2019", ket:"Penambahan PMN ke LPEI, APBN 2019", nt:"Rp2,5 T", url:"https://peraturan.go.id/files/pp44-2019.pdf", ada:false },
     { e:"lpei", th:2021, dasar:"PP 117/2021", ket:"Penambahan PMN ke LPEI, APBN 2021, termasuk penugasan khusus ekspor", nt:"Rp5 T", url:"https://peraturan.go.id/files/Salinan+PP+Nomor+117+Tahun+2021.pdf", ada:false },
     { e:"lpei", th:2024, dasar:"PP 50/2024", ket:"Penambahan PMN ke LPEI untuk penugasan khusus, APBN 2024", nt:"Rp5 T", url:"https://www.peraturan.go.id/files/pp-no-50-tahun-2024.pdf", ada:false },
-    { e:"pii", th:2010, dasar:"PP 88/2010", ket:"Penambahan PMN ke dalam modal saham PT PII", nt:"Rp1 T", url:"https://peraturan.go.id/files/pp88-2010.pdf", ada:false },
-    { e:"pii", th:2011, dasar:"PP 55/2011", ket:"Penambahan PMN ke dalam modal saham PT PII", nt:"Rp1,5 T", url:"https://peraturan.go.id/files/pp55-2011.pdf", ada:false },
-    { e:"pii", th:2012, dasar:"PP 68/2012", ket:"Penambahan PMN ke dalam modal saham PT PII, APBN 2012", nt:"Rp1 T", url:"https://peraturan.go.id/files/pp68-2012.pdf", ada:false },
-    { e:"pii", th:2015, dasar:"PP 94/2015", ket:"Penambahan PMN ke dalam modal saham PT PII", nt:"Rp1,5 T", url:"https://peraturan.go.id/files/PP_Nomor_94_Tahun_2015.pdf", ada:false },
-    { e:"pii", th:2016, dasar:"PP 79/2016", ket:"Penambahan PMN ke dalam modal saham PT PII", nt:"Rp1 T", url:"https://peraturan.go.id/files/pp79-2016.pdf", ada:false },
-    { e:"pii", th:2020, dasar:"PP 79/2020", ket:"Penambahan PMN ke dalam modal saham PT PII dalam rangka PEN (penjaminan modal kerja)", nt:"Rp1,57 T", url:"https://peraturan.bpk.go.id/Details/156780/pp-no-79-tahun-2020", ada:false },
-    { e:"pii", th:2022, dasar:"PP 53/2022", ket:"Penambahan PMN ke dalam modal saham PT PII, APBN 2022, percepatan proyek infrastruktur", nt:"Rp1,085 T", url:"https://peraturan.go.id/files/Salinan+PP+Nomor+53+Tahun+2022.pdf", ada:false },
+    { e:"pii", th:2010, dasar:"PP 88/2010", id:"pp-88-2010", sumber:"APBN TA 2010", nilai:1000000000000, bentuk:"Tunai", ket:"Penambahan PMN ke dalam modal saham PT PII", ada:true },
+    { e:"pii", th:2011, dasar:"PP 55/2011", id:"pp-55-2011", sumber:"APBN TA 2011", nilai:1500000000000.0, bentuk:"Tunai", ket:"Penambahan PMN ke dalam modal saham PT PII", ada:true },
+    { e:"pii", th:2012, dasar:"PP 68/2012", id:"pp-68-2012", sumber:"APBN TA 2012", nilai:1000000000000, bentuk:"Tunai", ket:"Penambahan PMN ke dalam modal saham PT PII, APBN 2012", ada:true },
+    { e:"pii", th:2015, dasar:"PP 94/2015", id:"pp-94-2015", sumber:"APBN-P TA 2015", nilai:1500000000000.0, bentuk:"Tunai", ket:"Penambahan PMN ke dalam modal saham PT PII", ada:true },
+    { e:"pii", th:2016, dasar:"PP 79/2016", id:"pp-79-2016", sumber:"APBN TA 2016", nilai:1000000000000, bentuk:"Tunai", ket:"Penambahan PMN ke dalam modal saham PT PII", ada:true },
+    { e:"pii", th:2020, dasar:"PP 79/2020", id:"pp-79-2020", sumber:"APBN TA 2020 (PEN)", nilai:1570000000000.0, bentuk:"Tunai", ket:"Penambahan PMN ke dalam modal saham PT PII dalam rangka PEN (penjaminan modal kerja)", ada:true },
+    { e:"pii", th:2022, dasar:"PP 53/2022", id:"pp-53-2022", sumber:"APBN TA 2022", nilai:1085000000000.0, bentuk:"Tunai", ket:"Penambahan PMN ke dalam modal saham PT PII, APBN 2022, percepatan proyek infrastruktur", ada:true },
     { e:"garuda", th:1961, dasar:"PP 102/1961", ket:"Pendirian Perusahaan Negara Perhubungan Udara \"Garuda Indonesian Airways\" (pemisahan kekayaan negara eks NV GIA)", nt:"Rp610 rb", url:"https://www.google.com/search?q=PP+Nomor+102+Tahun+1961+Garuda+Indonesian+Airways", cari:true, ada:false },
     { e:"garuda", th:1971, dasar:"PP 67/1971", ket:"Pengalihan bentuk PN Garuda Indonesian Airways menjadi Persero; nilai modal ditetapkan Menkeu (KMK KEP-2/MK/IV/1/1975)", nt:"", url:"https://www.google.com/search?q=PP+Nomor+67+Tahun+1971+Garuda+Indonesian+Airways+Persero", cari:true, ada:false },
     { e:"garuda", th:1991, dasar:"PP 14/1991", ket:"Penambahan PMN ke dalam modal Persero PT Garuda Indonesia (pembayaran utang, pesawat F-27, gedung, revaluasi aktiva)", nt:"", url:"https://www.google.com/search?q=PP+Nomor+14+Tahun+1991+penyertaan+modal+Garuda+Indonesia", cari:true, ada:false },
@@ -172,7 +172,7 @@ a.unduh{font-size:12.5px;color:var(--tosca);font-weight:700;text-decoration:none
     { e:"lpei", th:1999, dasar:"PP 37/1999", pendahulu:true, ket:"PMN untuk pendirian Persero di bidang perbankan (PT Bank Ekspor Indonesia, pendahulu LPEI)", nt:"Rp3 T", url:"https://www.google.com/search?q=PP+Nomor+37+Tahun+1999+Bank+Ekspor+Indonesia+penyertaan+modal", cari:true, ada:false },
     { e:"lpei", th:2020, dasar:"PP 40/2020", ket:"Penambahan PMN ke dalam modal LPEI, APBN 2020 (Rp4 T usaha + Rp1 T penugasan khusus)", nt:"Rp5 T", url:"https://www.google.com/search?q=PP+Nomor+40+Tahun+2020+penyertaan+modal+LPEI", cari:true, ada:false },
     { e:"lpei", th:2020, dasar:"PP 78/2020", ket:"Penambahan PMN ke dalam modal LPEI dalam rangka PEN, APBN 2020", nt:"Rp5 T", url:"https://www.google.com/search?q=PP+Nomor+78+Tahun+2020+penyertaan+modal+LPEI", cari:true, ada:false },
-    { e:"pii", th:2017, dasar:"PP 57/2017", ket:"Penambahan PMN ke dalam modal saham PT PII, APBN 2017", nt:"Rp1 T", url:"https://www.google.com/search?q=PP+Nomor+57+Tahun+2017+penyertaan+modal+Penjaminan+Infrastruktur+Indonesia", cari:true, ada:false },
+    { e:"pii", th:2017, dasar:"PP 57/2017", id:"pp-57-2017", sumber:"APBN TA 2017", nilai:1000000000000, bentuk:"Tunai", ket:"Penambahan PMN ke dalam modal saham PT PII, APBN 2017", ada:true },
   ];
   ROWS.sort((a,b)=>ENT.findIndex(e=>e.k===a.e)-ENT.findIndex(e=>e.k===b.e)||(a.th??9999)-(b.th??9999));
   const rp = v => 'Rp' + (v/T).toLocaleString('id-ID', { maximumFractionDigits: 4 }) + ' T';
