@@ -2,7 +2,7 @@
    id yang belum ada di katalog (belum dikonversi) otomatis disembunyikan, jadi boleh dicantumkan lebih dulu.
    Satu Naskah selalu tampil paling atas di tiap subtopik. */
 window.TOPIK = [
-  { key: 'energy', nama: 'Energy', ikon: '⚡', warna: '#0a6b66', ket: 'Energi, migas, minerba, listrik, nuklir, dan energi terbarukan',
+  { key: 'energy', nama: 'Energi', ikon: '⚡', warna: '#0a6b66', ket: 'Energi, migas, minerba, listrik, nuklir, dan energi terbarukan',
     sub: [
       { nama: 'Energi dan kebijakan energi nasional', items: ['uu-30-2007', 'pp-40-2025', 'pp-33-2023', 'pp-25-2021', 'pp-19-2025'] },
       { nama: 'Ketenaganukliran', items: ['uu-10-1997', 'pp-2-2014', 'pp-54-2012', 'pp-61-2013', 'pp-45-2023'] },
@@ -11,7 +11,7 @@ window.TOPIK = [
       { nama: 'Ketenagalistrikan', items: ['satu-uu-30-2009', 'uu-30-2009', 'satu-pp-14-2012', 'pp-14-2012', 'pp-23-2014', 'pp-62-2012', 'perpres-112-2022'] },
       { nama: 'Panas bumi dan energi terbarukan', items: ['uu-21-2014', 'pp-7-2017', 'pmk-5-2025', 'perpres-112-2022', 'pmk-80-2022'] }
     ] },
-  { key: 'transportation', nama: 'Transportation', ikon: '🚆', warna: '#0c6f8a', ket: 'Jalan, kereta api, laut, udara, dan multimoda',
+  { key: 'transportation', nama: 'Transportasi', ikon: '🚆', warna: '#0c6f8a', ket: 'Jalan, kereta api, laut, udara, dan multimoda',
     sub: [
       { nama: 'Transportasi jalan', items: ['satu-permenhub-118-2018', 'satu-uu-22-2009', 'uu-22-2009', 'satu-uu-38-2004', 'uu-38-2004', 'uu-2-2022', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023', 'satu-perpres-64-2012', 'perpres-64-2012', 'perpres-125-2015', 'permen-esdm-25-2017', 'permen-esdm-19-2010', 'pp-23-2024', 'pp-30-2021', 'pp-32-2011', 'pp-55-2012', 'pp-79-2013', 'permenhub-118-2018', 'permenhub-17-2019', 'permenhub-12-2019', 'permenhub-73-2019'] },
       { nama: 'Transportasi perkeretaapian', items: ['satu-uu-23-2007', 'uu-23-2007', 'pp-72-2009', 'pp-61-2016', 'pp-33-2021'] },
@@ -27,7 +27,7 @@ window.TOPIK = [
       { nama: 'Reklamasi dan pascatambang', items: ['pp-78-2010', 'kepmen-esdm-442k-2026'] },
       { nama: 'Perpajakan dan PNBP pertambangan', items: ['pp-37-2018', 'pp-15-2022', 'pp-19-2025', 'permen-esdm-9-2025', 'pmk-17-2022'] }
     ] },
-  { key: 'health', nama: 'Health', ikon: '🩺', warna: '#a33b4f', ket: 'Kesehatan, layanan kesehatan, dan tarif PNBP kesehatan',
+  { key: 'health', nama: 'Kesehatan', ikon: '🩺', warna: '#a33b4f', ket: 'Kesehatan, layanan kesehatan, dan tarif PNBP kesehatan',
     sub: [
       { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024', 'permenkes-1-2026', 'permenkes-5-2026', 'perbpom-27-2022', 'perbpom-28-2022', 'perpres-72-2021', 'permenkes-6-2026', 'pp-2-2018', 'satu-kepmenkes-1098-2024', 'kepmenkes-1098-2024', 'kepmenkes-35-2025', 'kepmenkes-1450-2026', 'permenkes-3-2026', 'inpres-1-2017', 'kepmenkes-1645-2024', 'permenkes-11-2017', 'permenkes-24-2022', 'permendagri-13-2024', 'permenkes-18-2024'] },
       { nama: 'Puskesmas dan mutu fasilitas pelayanan kesehatan', items: ['permenkes-19-2024', 'permenkes-34-2022', 'permenkes-30-2022', 'permenkes-11-2017', 'permenkes-24-2022'] },
@@ -167,7 +167,7 @@ window.TOPIK = [
       { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011', 'uu-4-2016', 'satu-pp-25-2020', 'pp-25-2020', 'pp-21-2024', 'pmk-111-2021'] },
       { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021'] }
     ] },
-  { key: 'regional', nama: 'Regional', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
+  { key: 'regional', nama: 'Pemerintahan Daerah', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
     sub: [
       { nama: 'Pemerintahan daerah', items: ['satu-uu-23-2014', 'uu-23-2014', 'uu-2-2015', 'uu-9-2015', 'pp-12-2017', 'uu-11-2006', 'pp-2-2018', 'perpres-55-2022'] },
       { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024', 'pmk-15-2026', 'permendagri-13-2024'] },
@@ -190,7 +190,7 @@ window.TOPIK = [
       { nama: 'Persaingan usaha dan perlindungan konsumen', items: ['satu-uu-5-1999', 'uu-5-1999', 'uu-8-1999'] },
       { nama: 'Ketenagakerjaan', items: ['uu-27-2026'] }
     ] },
-  { key: 'hukum', nama: 'Hukum & Tata Kelola', ikon: '⚖️', warna: '#5c4a3d', ket: 'Hukum pidana, pemberantasan korupsi, administrasi pemerintahan, pengadaan, dan pertahanan',
+  { key: 'hukum', nama: 'Hukum, Tata Kelola & Pengawasan Intern', ikon: '⚖️', warna: '#5c4a3d', ket: 'Hukum pidana, pemberantasan korupsi, administrasi pemerintahan, pengadaan, pertahanan, dan pengawasan intern Kemenkeu',
     sub: [
       { nama: 'Hukum pidana dan acara pidana', items: ['uu-1-2023', 'uu-1-2026', 'uu-20-2025', 'uu-44-2008'] },
       { nama: 'Kekuasaan kehakiman, peradilan, dan penyelesaian sengketa', items: ['uu-48-2009', 'uu-2-1986', 'uu-8-2004', 'uu-49-2009', 'uu-30-1999', 'uu-37-2004', 'perma-1-2016', 'perma-2-2015', 'perma-4-2019', 'perma-7-2022', 'satu-uu-2-1986', 'satu-perma-2-2015'] },
@@ -199,7 +199,14 @@ window.TOPIK = [
       { nama: 'Pengadaan barang/jasa pemerintah', items: ['satu-perpres-16-2018', 'perpres-16-2018', 'perpres-12-2021', 'perpres-46-2025'] },
       { nama: 'Akuntabilitas kinerja instansi pemerintah', items: ['perpres-29-2014', 'permenpanrb-88-2021', 'pmk-239-2016'] },
       { nama: 'Standar pelayanan dan SOP administrasi pemerintahan', items: ['permenpanrb-15-2014', 'permenpanrb-35-2012'] },
-      { nama: 'Pertahanan negara', items: ['uu-23-2019'] }
+      { nama: 'Pertahanan negara', items: ['uu-23-2019'] },
+      { nama: 'Tata kelola pengawasan intern dan SPIP', items: ['pmk-109-2021', 'kmk-1-km9-2025', 'kmk-296-2010'] },
+      { nama: 'Perencanaan, pelaksanaan, dan tindak lanjut pengawasan', items: ['kep-275-ij-2017', 'kep-53-ij-2018', 'kep-175-ij-2018', 'kep-176-ij-2018', 'per-6-ij-2020', 'per-6-ij-2021', 'per-5-ij-2021', 'per-11-ij-2022'] },
+      { nama: 'Audit', items: ['per-8-ij-2015', 'per-1-ij-2021', 'per-14-ij-2022', 'per-5-ij-2017', 'per-9-ij-2014', 'kep-131-ij-2021', 'per-10-ij-2014', 'kep-201-ij-2021'] },
+      { nama: 'Pemeriksaan dan forensik', items: ['per-1-ij-2022', 'per-1-ij-2016', 'kep-93-ij-2026'] },
+      { nama: 'Reviu, asistensi, dan konsultansi', items: ['per-3-ij-2013', 'kep-29-ij-2020', 'kep-30-ij-2020', 'se-1-mk9-2019', 'kep-146-ij-2013', 'per-6-ij-2015', 'per-10-ij-2015'] },
+      { nama: 'Integritas, kepatuhan, dan kode etik', items: ['kep-152-ij-2021', 'kep-34-ij-2020', 'per-1-ij-2018', 'per-6-ij-2016', 'per-5-ij-2019', 'per-2-ij-2017', 'per-8-ij-2022', 'perkpk-2-2014'] },
+      { nama: 'Penjaminan mutu dan survei persepsi', items: ['kep-148-1-ij-2017', 'per-5-ij-2015', 'per-10-ij-2016'] }
     ] },
   { key: 'digital', nama: 'Digital & Data', ikon: '💻', warna: '#2d5f8a', ket: 'Informasi dan transaksi elektronik, SPBE, keamanan siber, data pribadi, statistik, arsip, dan geospasial',
     sub: [
@@ -209,16 +216,6 @@ window.TOPIK = [
       { nama: 'Pos, telekomunikasi, dan penyiaran', items: ['pp-46-2021', 'pp-52-2000', 'satu-per-13-bc-2021', 'permenkominfo-1-2020'] },
       { nama: 'Keterbukaan informasi publik dan kearsipan', items: ['uu-14-2008', 'pp-61-2010', 'uu-43-2009', 'pp-28-2012'] },
       { nama: 'Statistik, satu data, dan informasi geospasial', items: ['uu-28-2026', 'uu-16-1997', 'pp-51-1999', 'uu-4-2011', 'pp-45-2021', 'perbps-5-2020', 'perbps-10-2023', 'inpres-4-2025', 'perpres-27-2014', 'satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025', 'kepka-bps-846-2024', 'perbps-4-2020', 'perbps-4-2019', 'perbps-2-2019', 'pp-13-2024', 'permenkominfo-1-2023'] }
-    ] },
-  { key: 'pengawasan', nama: 'Pengawasan Intern', ikon: '🔍', warna: '#2b5d6e', ket: 'Tata kelola pengawasan intern Kemenkeu dan pedoman Inspektorat Jenderal',
-    sub: [
-      { nama: 'Tata kelola pengawasan intern dan SPIP', items: ['pmk-109-2021', 'kmk-1-km9-2025', 'kmk-296-2010'] },
-      { nama: 'Perencanaan, pelaksanaan, dan tindak lanjut pengawasan', items: ['kep-275-ij-2017', 'kep-53-ij-2018', 'kep-175-ij-2018', 'kep-176-ij-2018', 'per-6-ij-2020', 'per-6-ij-2021', 'per-5-ij-2021', 'per-11-ij-2022'] },
-      { nama: 'Audit', items: ['per-8-ij-2015', 'per-1-ij-2021', 'per-14-ij-2022', 'per-5-ij-2017', 'per-9-ij-2014', 'kep-131-ij-2021', 'per-10-ij-2014', 'kep-201-ij-2021'] },
-      { nama: 'Pemeriksaan dan forensik', items: ['per-1-ij-2022', 'per-1-ij-2016', 'kep-93-ij-2026'] },
-      { nama: 'Reviu, asistensi, dan konsultansi', items: ['per-3-ij-2013', 'kep-29-ij-2020', 'kep-30-ij-2020', 'se-1-mk9-2019', 'kep-146-ij-2013', 'per-6-ij-2015', 'per-10-ij-2015'] },
-      { nama: 'Integritas, kepatuhan, dan kode etik', items: ['kep-152-ij-2021', 'kep-34-ij-2020', 'per-1-ij-2018', 'per-6-ij-2016', 'per-5-ij-2019', 'per-2-ij-2017', 'per-8-ij-2022', 'perkpk-2-2014'] },
-      { nama: 'Penjaminan mutu dan survei persepsi', items: ['kep-148-1-ij-2017', 'per-5-ij-2015', 'per-10-ij-2016'] }
     ] }
 ];
 
