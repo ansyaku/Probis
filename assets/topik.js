@@ -32,13 +32,14 @@ window.TOPIK = [
       { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024'] },
       { nama: 'Tarif layanan dan PNBP kesehatan', items: ['pmk-45-2024', 'pmk-54-2024', 'permenkes-3-2023'] }
     ] },
-  { key: 'jamsos', nama: 'Jaminan Sosial', ikon: '🛡️', warna: '#7a2d5c', ket: 'SJSN dan BPJS, jaminan kesehatan nasional, jaminan sosial ketenagakerjaan, jaminan ASN/TNI/Polri, dan kesejahteraan sosial',
+  { key: 'jamsos', nama: 'Jaminan Sosial', ikon: '🛡️', warna: '#7a2d5c', ket: 'SJSN dan BPJS, jaminan kesehatan nasional, jaminan sosial ketenagakerjaan, jaminan ASN/TNI/Polri, kesejahteraan sosial, serta perlindungan sosial, bansos, dan DTSEN',
     sub: [
       { nama: 'SJSN dan BPJS', items: ['satu-uu-40-2004', 'uu-40-2004', 'satu-uu-24-2011', 'uu-24-2011'] },
       { nama: 'Jaminan kesehatan nasional', items: ['satu-perpres-82-2018', 'perpres-82-2018', 'perpres-75-2019', 'perpres-64-2020', 'perpres-59-2024', 'satu-pp-87-2013', 'pp-87-2013', 'pp-84-2015', 'pp-53-2018', 'satu-pmk-78-2020', 'pmk-78-2020', 'pmk-51-2024', 'satu-pmk-10-2018', 'pmk-10-2018', 'pmk-33-2019', 'pmk-160-2019', 'pmk-8-2022', 'pmk-206-2013', 'pmk-39-2015', 'pmk-110-2025', 'pmk-73-2026', 'pmk-156-2019', 'permenkes-3-2023', 'permenkes-16-2019'] },
       { nama: 'Jaminan sosial ketenagakerjaan (JKK, JKM, JHT, JP, JKP)', items: ['satu-pp-44-2015', 'pp-44-2015', 'pp-82-2019', 'pp-49-2023', 'pp-45-2015', 'satu-pp-46-2015', 'pp-46-2015', 'pp-60-2015', 'satu-pp-37-2021', 'pp-37-2021', 'pp-6-2025', 'satu-pp-99-2013', 'pp-99-2013', 'pp-55-2015', 'pp-27-2026'] },
       { nama: 'Jaminan sosial dan pensiun ASN, TNI, Polri (Taspen dan Asabri)', items: ['satu-pp-70-2015', 'pp-70-2015', 'pp-66-2017', 'pp-8-2024', 'pmk-82-2015', 'pmk-39-2021', 'satu-pmk-70-2018', 'pmk-70-2018', 'pmk-229-2020', 'pp-25-1981', 'uu-11-1969'] },
-      { nama: 'Kesejahteraan sosial dan penanganan fakir miskin', items: ['uu-11-2009', 'uu-13-2011', 'uu-14-2019', 'pp-39-2012', 'pp-63-2013', 'pp-16-2015'] }
+      { nama: 'Kesejahteraan sosial dan penanganan fakir miskin', items: ['uu-11-2009', 'uu-13-2011', 'uu-14-2019', 'pp-39-2012', 'pp-63-2013', 'pp-16-2015'] },
+      { nama: 'Perlindungan sosial, bantuan sosial, dan data tunggal (DTSEN)', items: ['inpres-4-2025', 'permensos-3-2025', 'inpres-8-2025', 'perpres-163-2024', 'perpres-63-2017', 'satu-pmk-254-2015', 'pmk-254-2015', 'pmk-228-2016', 'pp-63-2013', 'pp-16-2015'] }
     ] },
   { key: 'lingkungan', nama: 'Lingkungan', ikon: '🌿', warna: '#2f6b3a', ket: 'Lingkungan hidup, kehutanan, konservasi, air, kelautan, dan bencana',
     sub: [
@@ -49,9 +50,8 @@ window.TOPIK = [
       { nama: 'Pendanaan lingkungan hidup (BPDLH)', items: ['pmk-176-2023', 'pp-46-2017', 'perpres-77-2018', 'pmk-124-2020', 'pmk-28-2025'] },
       { nama: 'Kebencanaan', items: ['uu-24-2007', 'perka-bnpb-2-2012', 'pp-21-2008', 'pmk-29-2024', 'pmk-28-2025'] }
     ] },
-  { key: 'fiskal', nama: 'Fiskal', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara dan perbendaharaan, belanja, subsidi dan PSO, dan perlindungan sosial',
+  { key: 'fiskal', nama: 'Fiskal', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara dan perbendaharaan, belanja, subsidi dan PSO, dan SOP Kementerian Keuangan',
     sub: [
-      { nama: 'Perlindungan sosial, bantuan sosial, dan data tunggal (DTSEN)', items: ['inpres-4-2025', 'permensos-3-2025', 'inpres-8-2025', 'perpres-163-2024', 'perpres-63-2017', 'satu-pmk-254-2015', 'pmk-254-2015', 'pmk-228-2016', 'pp-63-2013', 'pp-16-2015'] },
       { nama: 'Subsidi pupuk', items: ['satu-pmk-68-2016', 'pmk-68-2016', 'pmk-47-2025', 'pmk-19-2026', 'satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026'] },
       { nama: 'Keuangan negara dan perbendaharaan', items: ['uu-17-2003', 'uu-1-2004', 'uu-15-2004', 'pp-39-2007', 'pp-23-2005', 'pp-74-2012', 'pp-71-2010', 'pp-8-2006', 'pp-50-2018', 'perpres-75-2021', 'pmk-67-2026', 'pmk-147-2021', 'pp-60-2008', 'pmk-222-2021', 'kmk-105-2022', 'pmk-10-2015', 'pmk-255-2015', 'pmk-100-2025', 'pp-45-2013', 'pmk-129-2020', 'pmk-202-2022', 'pmk-76-2025', 'satu-pmk-129-2020'] },
       { nama: 'Subsidi, kompensasi, dan kewajiban pelayanan publik (PSO)', items: ['pmk-20-2025', 'pmk-166-2023', 'pmk-73-2025', 'pmk-2-2024', 'pmk-97-2022', 'pmk-84-2016', 'pmk-173-2013', 'permenhub-55-2019', 'permenhub-73-2019'] },
