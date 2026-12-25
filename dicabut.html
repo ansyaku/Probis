@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Daftar Peraturan yang Dicabut</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<style>
+:root{--bg:#f2f9f8;--surface:#fff;--muted:#e9f4f2;--border:#d3e6e3;--text:#12302e;--sub:#506b68;--tosca:#0a6b66;--tosca2:#0c827b;--aksen:#17a398;--merah:#a61b1b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+header{position:sticky;top:0;z-index:50;background:var(--tosca);color:#fff}
+header .in{max-width:1180px;margin:auto;padding:11px 20px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+header b{font-size:15.5px}header small{opacity:.85;font-size:12.5px;margin-left:10px}
+header a{color:#fff;font-size:13.5px;border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:6px 12px;text-decoration:none;white-space:nowrap}
+main{max-width:1180px;margin:auto;padding:24px 20px 70px}
+h1{font-size:25px;line-height:1.25}
+.sub{color:var(--sub);margin-top:6px;max-width:85ch}
+.ctl{position:sticky;top:52px;z-index:5;background:var(--bg);padding:14px 0 10px;margin-top:10px}
+.ctl input{width:100%;font:inherit;font-size:15px;border:1px solid var(--border);border-radius:10px;padding:10px 12px;color:var(--text);background:#fff}
+.ctl input:focus{outline:2px solid var(--aksen);border-color:transparent}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{font:inherit;font-size:13px;border:1px solid var(--border);background:#fff;color:var(--sub);border-radius:999px;padding:3px 11px;cursor:pointer}
+.chip.on{background:var(--tosca);border-color:var(--tosca);color:#fff}
+.stat{font-size:13px;color:var(--sub);margin-top:9px}
+.kartu{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-top:6px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:var(--muted);font-size:13px;color:var(--sub);position:sticky;top:0}
+tr:last-child td{border-bottom:0}
+td .no{font-weight:700;white-space:nowrap}
+td .tt{color:var(--sub);font-size:13.5px;display:block;margin-top:1px}
+.x{color:var(--merah);font-size:12px;font-weight:700;border:1px solid #e8c4c4;background:#fdf3f3;border-radius:6px;padding:0 6px;margin-left:6px;white-space:nowrap}
+button.go{font:inherit;background:none;border:0;padding:0;color:var(--tosca);font-weight:700;cursor:pointer;text-align:left}
+button.go:hover{text-decoration:underline}
+.ada{font-size:12px;color:var(--tosca2);border:1px solid var(--border);border-radius:6px;padding:0 6px;margin-left:6px;white-space:nowrap;background:var(--muted)}
+.kosong{padding:30px;text-align:center;color:var(--sub)}
+.catatan{font-size:13px;color:var(--sub);margin-top:18px;max-width:95ch}
+.grup td{background:#f7fbfa;font-weight:700;color:var(--tosca);font-size:13.5px;padding:8px 12px}
+@media(max-width:760px){
+  h1{font-size:21px}
+  header small{display:none}
+  .ctl{position:static}
+  thead{display:none}
+  table,tbody,tr,td{display:block;width:100%}
+  tr{border-bottom:1px solid var(--border);padding:8px 0}
+  td{border:0;padding:4px 12px}
+  td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;color:var(--sub);text-transform:uppercase;letter-spacing:.03em}
+  .grup td{padding:8px 12px}
+}
+</style>
+</head>
+<body>
+<header><div class="in"><div><b>Daftar Peraturan yang Dicabut</b><small>Dibaca dari ketentuan pencabutan di naskah pustaka</small></div><a href="index.html">← Portal Probis</a></div></header>
+<main>
+  <h1>Peraturan yang sudah dicabut</h1>
+  <p class="sub" id="ringkas"></p>
+  <div class="ctl">
+    <input id="cari" type="search" placeholder="Cari nomor, judul, atau peraturan pencabutnya…" autocomplete="off" />
+    <div class="chips" id="chips"></div>
+    <div class="stat" id="stat"></div>
+  </div>
+  <div class="kartu"><table>
+    <thead><tr><th style="width:42%">Peraturan yang dicabut</th><th style="width:30%">Dicabut oleh</th><th>Yang berlaku sekarang</th></tr></thead>
+    <tbody id="isi"></tbody>
+  </table></div>
+  <p class="catatan">Daftar ini dibuat otomatis oleh <code>scripts/peta_uu.js</code> dari ketentuan penutup naskah di pustaka ("… dicabut dan dinyatakan tidak berlaku"), ditambah naskah di katalog yang bertanda dicabut. Hanya pencabutan utuh yang dihitung; pencabutan pasal atau lampiran tertentu tidak masuk. Peraturan yang dicabut oleh aturan di luar pustaka belum tercatat di sini. Kolom "Yang berlaku sekarang" mengikuti rantai pencabutan (A dicabut B, B dicabut C → C). Naskah hasil OCR bisa salah baca, jadi cek naskahnya bila janggal.</p>
+</main>
+<script src="data/dicabut.js?p=20261225-1"></script>
+<script>
+(() => {
+  // Kunci portal: laman ini ikut layar kunci index.html.
+  if (sessionStorage.getItem('probis_unlocked') !== '1') { location.replace('index.html'); return; }
+  const D = window.DICABUT, ITEMS = D.items;
+  const JENIS = { uu: 'UU / Perpu', pp: 'PP', perpres: 'Perpres', keppres: 'Keppres', permen: 'Peraturan Menteri/Lembaga', pmk: 'PMK', kmk: 'KMK', lain: 'Lainnya' };
+  const kunciJenis = j => j === 'perpu' ? 'uu' : (JENIS[j] ? j : 'lain');
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  let pilih = 'all';
+  const hitung = {}; ITEMS.forEach(i => { const k = kunciJenis(i.jenis); hitung[k] = (hitung[k] || 0) + 1; });
+  document.getElementById('ringkas').textContent =
+    `${ITEMS.length} peraturan tercatat dicabut, ${ITEMS.filter(i => i.oleh).length} di antaranya dengan peraturan pencabutnya ada di pustaka. Data per ${D.dibuat}.`;
+  const chips = document.getElementById('chips');
+  const daftarChip = [['all', 'Semua', ITEMS.length], ...Object.keys(JENIS).filter(k => hitung[k]).map(k => [k, JENIS[k], hitung[k]])];
+  chips.innerHTML = daftarChip.map(([k, n, c]) => `<button class="chip${k === pilih ? ' on' : ''}" data-k="${k}">${esc(n)} (${c})</button>`).join('');
+  chips.onclick = e => { const b = e.target.closest('.chip'); if (!b) return; pilih = b.dataset.k; chips.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); tampil(); };
+  const tombol = (id, teks) => `<button class="go" data-go="${esc(id)}">${esc(teks)}</button>`;
+  function baris(i) {
+    const nama = i.ada ? tombol(i.id, i.label) + '<span class="ada">naskah lama ada</span>' : `<span class="no">${esc(i.label)}</span>`;
+    const kiri = `${nama}<span class="tt">${esc(i.tentang || '')}</span>`;
+    const oleh = i.oleh ? `${tombol(i.oleh, i.olehNum)}<span class="tt">${esc(i.olehJudul || '')}</span>` : `<span class="tt">${esc(i.ket || 'Pencabutnya belum ada di pustaka')}</span>`;
+    const kini = i.akhir ? tombol(i.akhir, i.akhirNum) + '<span class="tt">pencabutnya juga sudah dicabut</span>' : (i.oleh ? `<span class="tt">${esc(i.olehNum)}</span>` : '<span class="tt">–</span>');
+    return `<tr><td data-l="Dicabut">${kiri}</td><td data-l="Dicabut oleh">${oleh}</td><td data-l="Berlaku sekarang">${kini}</td></tr>`;
+  }
+  function tampil() {
+    const q = document.getElementById('cari').value.trim().toLowerCase();
+    const kata = q.split(/\s+/).filter(Boolean);
+    const hasil = ITEMS.filter(i => (pilih === 'all' || kunciJenis(i.jenis) === pilih) &&
+      kata.every(k => [i.label, i.tentang, i.olehNum, i.olehJudul, i.akhirNum, i.ket].join(' ').toLowerCase().includes(k)));
+    let h = '', grup = '';
+    for (const i of hasil) {
+      const g = JENIS[kunciJenis(i.jenis)];
+      if (g !== grup && pilih === 'all') { grup = g; h += `<tr class="grup"><td colspan="3">${esc(g)}</td></tr>`; }
+      h += baris(i);
+    }
+    document.getElementById('isi').innerHTML = h || '<tr><td colspan="3" class="kosong">Tidak ada yang cocok.</td></tr>';
+    document.getElementById('stat').textContent = `${hasil.length} dari ${ITEMS.length} peraturan`;
+  }
+  document.getElementById('cari').oninput = tampil;
+  document.getElementById('isi').addEventListener('click', e => {
+    const b = e.target.closest('[data-go]'); if (!b) return;
+    try { sessionStorage.setItem('probis_tab', 'sdsn'); sessionStorage.setItem('probis_open_doc', b.dataset.go); } catch {}
+    location.href = 'index.html';
+  });
+  tampil();
+})();
+</script>
+<script src="assets/tombol-home.js"></script>
+</body>
+</html>

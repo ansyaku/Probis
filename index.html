@@ -977,6 +977,7 @@
         <button class="mode-tab" id="tab-topik" onclick="switchMode('topik')">📚 Topics</button>
         <button class="mode-tab" id="tab-visual" onclick="switchMode('visual')">🗺️ Laman Visual per Topik</button>
         <a class="mode-tab" href="peta-uu.html" style="text-decoration:none">🌳 Peta UU Asal</a>
+        <a class="mode-tab" href="dicabut.html" style="text-decoration:none">🚫 Dicabut</a>
       </div>
 
       <div class="nav-actions">
@@ -1377,6 +1378,8 @@
       { id: 'permenkes-6-2026', level: 'lainnya', num: 'Permenkes 6/2026', year: 2026, title: 'Rumah Sakit', sub: '36 hal • 15 BAB • 85 Pasal • pelaksanaan PP 28/2024 • mencabut sejumlah peraturan rumah sakit lama • tanpa lampiran • teks asli PDF', ready: true },
             { id: 'permenkes-6-2022', level: 'lainnya', num: 'Permenkes 6/2022', year: 2022, title: 'Penggunaan Jasa Pelayanan Kesehatan dan Dukungan Biaya Operasional Pelayanan Kesehatan dalam Pemanfaatan Dana Kapitasi JKN pada FKTP Milik Pemerintah Daerah', sub: '29 hal • VII BAB • 18 Pasal • lampiran dimuat • mencabut Permenkes 21/2016', ready: true },
             { id: 'permendagri-79-2018', level: 'lainnya', num: 'Permendagri 79/2018', year: 2018, title: 'Badan Layanan Umum Daerah', sub: '53 hal • XVIII BAB • 108 Pasal • mencabut Permendagri 61/2007 • PDF tanpa lampiran format • OCR ulang, dikoreksi Claude', ready: true },
+            { id: 'uu-33-1964', level: 'uu-pp', num: 'UU 33/1964', year: 1964, title: 'Dana Pertanggungan Wajib Kecelakaan Penumpang', sub: '9 hal • 10 Pasal • dengan penjelasan • disalin Claude dari teks PDF', ready: true },
+            { id: 'pp-41-2003', level: 'pp', num: 'PP 41/2003', year: 2003, title: 'Pelimpahan Kedudukan, Tugas dan Kewenangan Menteri Keuangan pada Persero, Perum dan Perjan kepada Menteri Negara BUMN', sub: '5 hal • 6 Pasal • dengan penjelasan • mencabut PP 64/2001 • disalin Claude dari teks PDF', ready: true },
             { id: 'pmk-139-2020', level: 'pmk-kmk', num: 'PMK 139/PMK.06/2020', year: 2020, title: 'Tata Cara Pendanaan Pengadaan Tanah bagi Proyek Strategis Nasional oleh Lembaga Manajemen Aset Negara', sub: '111 hal • XIII BAB • 113 Pasal • diubah PMK 95/2023 • mencabut PMK 21/PMK.06/2017 • lampiran format A–F (17 hal) diketik ulang dari gambar • OCR, disusun ulang per baris dan dikoreksi Claude', ready: true },
             { id: 'pmk-95-2023', level: 'pmk-kmk', num: 'PMK 95/2023', year: 2023, title: 'Perubahan atas PMK 139/PMK.06/2020 tentang Tata Cara Pendanaan Pengadaan Tanah bagi Proyek Strategis Nasional oleh LMAN', sub: '69 hal • Pasal I (44 angka perubahan) dan Pasal II • lampiran format A–I (14 hal) diketik ulang dari gambar • OCR, disusun ulang per baris dan dikoreksi Claude', ready: true },
             { id: 'satu-pmk-139-2020', level: 'satu-naskah', num: 'PMK 139/PMK.06/2020 jo. PMK 95/2023', year: 2023, title: 'Susunan Dalam Satu Naskah - PMK Tata Cara Pendanaan Pengadaan Tanah bagi Proyek Strategis Nasional oleh Lembaga Manajemen Aset Negara', sub: 'Satu naskah • perubahan PMK 95/2023 distabilo (36 pasal diubah, 6 disisipkan, lampiran D dihapus, G–I ditambahkan) • konsolidasi tidak resmi', ready: true },
@@ -2532,7 +2535,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261225-318`;
+        s.src = `data/${folder}/${id}.js?v=20261225-320`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -2775,6 +2778,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261225-113"></script>
+  <script src="assets/topik.js?p=20261225-114"></script>
 </body>
 </html>

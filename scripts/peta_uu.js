@@ -120,12 +120,15 @@ for (const r of rows) {
   for (let i = 0; i < paras.length; i++) {
     // "dicabut dan dinyatakan tidak berlaku", atau gaya lama "Dengan berlakunya ... dinyatakan tidak berlaku".
     if (!(/dicabut/i.test(paras[i]) && /tidak\s+berlaku/i.test(paras[i])) && !/^\s*Dengan\s+(?:berlakunya|ditetapkannya|diundangkannya)[\s\S]*dinyatakan\s+tidak\s+berlaku/i.test(paras[i])) continue;
-    const blokPar = [paras[i]];
+    const blokPar = [paras[i]]; let intro = '';
     for (let j = i - 1; j >= 0 && j >= i - 80; j--) {
       if (/^\s*\d{1,4}\)\s*;?\s*$/.test(paras[j])) continue; // sisa potongan seperti "29);" di tengah daftar
-      if (!/^\s*(\d{1,2}\.|[a-z]\.|\d{1,2}\))\s/.test(paras[j])) break;
+      if (!/^\s*(\d{1,2}\.|[a-z]\.|\d{1,2}\))\s/.test(paras[j])) { intro = paras[j]; break; }
       blokPar.unshift(paras[j]);
     }
+    // Pencabutan sebagian: pembuka daftar berbunyi "ketentuan mengenai:" / "Pasal ..." dan paragraf pencabutan
+    // langsung menyebut peraturannya (UU 4/2023 Pasal 327 atas UU 37/2004). Bukan pencabutan utuh.
+    if (blokPar.length > 1 && /(ketentuan\s+(?:mengenai|dalam|sebagaimana)|Pasal\s+\d)[^.]*:\s*$/i.test(intro) && /^\s*(?:Undang|Peraturan|Keputusan)/.test(paras[i])) continue;
     for (const seg of blokPar) for (const it of seg.split(/;\s*(?:dan\s+)?(?=\S)/)) {
       const rs = rujukan(it).filter(x => x.id !== r.id);
       // Butir lanjutan yang hanya menulis "Nomor 120/PMK.04/2013 tentang ..." (jenisnya disebut di butir sebelumnya)
@@ -136,7 +139,7 @@ for (const r of rows) {
       const kena = [rs[0], ...rs.slice(1).filter(y => y.jenis === rs[0].jenis && /^Perubahan/i.test(y.tentang || '') && !/Pasal\s+\d/i.test(it.slice(rs[0].pos, y.pos)))];
       for (const y of kena) {
         if (tahunId(y.id) > (tahunId(r.id) || r.year)) continue;
-        if (!cabut.has(y.id)) cabut.set(y.id, { oleh: r.id, label: y.label });
+        if (!cabut.has(y.id)) cabut.set(y.id, { oleh: r.id, label: y.label, tentang: y.tentang || '' });
       }
     }
   }
@@ -310,6 +313,28 @@ const out = {
 fs.writeFileSync(path.join(ROOT, 'data/peta-uu.js'),
   '// Dibuat otomatis oleh scripts/peta_uu.js dari Menimbang/Mengingat tiap naskah. Jangan diedit manual; jalankan ulang skripnya.\n' +
   'window.PETA_UU = ' + JSON.stringify(out) + ';\n');
+
+// ---------- daftar peraturan yang dicabut (laman dicabut.html) ----------
+const semuaRows = new Map(ambilArray(html, 'const catalogRows = [').map(r => [r.id, r]));
+const luarSemua = new Map([...luar.values()].map(o => [o.id, o]));
+const dicabutList = [...cabut.entries()].map(([id, v]) => {
+  const row = semuaRows.get(id), lr = luarSemua.get(id), ol = v.oleh ? semuaRows.get(v.oleh) : null;
+  const akhir = pengganti(id);
+  const o = {
+    id, label: (row && row.num) || v.label || (lr && lr.label) || id,
+    tentang: (row && row.title) || v.tentang || (lr && lr.tentang) || '',
+    jenis: id.startsWith('luar:') ? ((lr && lr.jenis) || 'permen') : jenisDariId(id),
+    tahun: tahunId(id) || (row && row.year) || 0,
+    ada: !!row
+  };
+  if (ol) { o.oleh = v.oleh; o.olehNum = ol.num; o.olehJudul = ol.title; }
+  else if (row && row.sub) { const m = row.sub.match(/(?:dicabut|diganti)[^•]*/i); if (m) o.ket = m[0].trim(); }
+  if (akhir && akhir !== v.oleh) { o.akhir = akhir; o.akhirNum = katalog.get(akhir).num; }
+  return o;
+}).sort((a, b) => (PERINGKAT[a.jenis] ?? 5) - (PERINGKAT[b.jenis] ?? 5) || b.tahun - a.tahun || a.label.localeCompare(b.label, 'id', { numeric: true }));
+fs.writeFileSync(path.join(ROOT, 'data/dicabut.js'),
+  '// Dibuat otomatis oleh scripts/peta_uu.js dari ketentuan pencabutan di naskah pustaka. Jangan diedit manual.\n' +
+  'window.DICABUT = ' + JSON.stringify({ dibuat: new Date().toISOString().slice(0, 10), items: dicabutList }) + ';\n');
 
 // Ringkasan
 const akarHitung = {};
