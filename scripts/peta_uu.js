@@ -124,13 +124,16 @@ for (const r of rows) {
   const paras = b.split(/\n\s*\n/);
   for (let i = 0; i < paras.length; i++) {
     // "dicabut dan dinyatakan tidak berlaku", atau gaya lama "Dengan berlakunya ... dinyatakan tidak berlaku".
-    if (!(/dicabut/i.test(paras[i]) && /tidak\s+berlaku/i.test(paras[i])) && !/^\s*Dengan\s+(?:berlakunya|ditetapkannya|diundangkannya)[\s\S]*dinyatakan\s+tidak\s+berlaku/i.test(paras[i])) continue;
+    const gayaA = (/dicabut/i.test(paras[i]) && /tidak\s+berlaku/i.test(paras[i])) || /^\s*Dengan\s+(?:berlakunya|ditetapkannya|diundangkannya)[\s\S]*dinyatakan\s+tidak\s+berlaku/i.test(paras[i]);
+    // Gaya lama berbutir: "Dengan berlakunya Undang-undang ini maka : a. ...; c. UU 14/1967 ..., dinyatakan tidak berlaku lagi." (UU 7/1992 Pasal 60)
+    if (!gayaA && !/dinyatakan\s+tidak\s+berlaku/i.test(paras[i])) continue;
     const blokPar = [paras[i]]; let intro = '';
     for (let j = i - 1; j >= 0 && j >= i - 80; j--) {
       if (/^\s*\d{1,4}\)\s*;?\s*$/.test(paras[j])) continue; // sisa potongan seperti "29);" di tengah daftar
       if (!/^\s*(\d{1,2}\.|[a-z]\.|\d{1,2}\))\s/.test(paras[j])) { intro = paras[j]; break; }
       blokPar.unshift(paras[j]);
     }
+    if (!gayaA && !/^\s*Dengan\s+(?:mulai\s+)?(?:berlakunya|ditetapkannya|diundangkannya)/i.test(intro)) continue;
     // Pencabutan sebagian: pembuka daftar berbunyi "ketentuan mengenai:" / "Pasal ..." dan paragraf pencabutan
     // langsung menyebut peraturannya (UU 4/2023 Pasal 327 atas UU 37/2004). Bukan pencabutan utuh.
     if (blokPar.length > 1 && /(ketentuan\s+(?:mengenai|dalam|sebagaimana)|Pasal\s+\d)[^.]*:\s*$/i.test(intro) && /^\s*(?:Undang|Peraturan|Keputusan)/.test(paras[i])) continue;
