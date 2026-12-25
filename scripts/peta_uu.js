@@ -137,6 +137,7 @@ for (const r of rows) {
         for (const it of paras[j].split(/;\s*(?:dan\s+)?(?=\S)/)) {
           const rs = rujukan(it).filter(x => x.id !== r.id);
           if (!rs.length || /(Pasal\s+\d|ketentuan|Lampiran)/i.test(it.slice(0, rs[0].pos))) continue;
+          if (/sepanjang\s+(?:mengatur|mengenai|berkaitan|terkait|yang\s+mengatur)/i.test(it)) continue;
           const y = rs[0];
           if (tahunId(y.id) > (tahunId(r.id) || r.year)) continue;
           if (!cabut.has(y.id)) cabut.set(y.id, { oleh: r.id, label: y.label, tentang: y.tentang || '' });
@@ -164,6 +165,7 @@ for (const r of rows) {
       if (pendek) rs.unshift({ pos: 0, id: `${pendek[2].toLowerCase()}-${pendek[1]}-${pendek[3]}`, jenis: pendek[2].toLowerCase(), label: `${pendek[2]} ${pendek[1]}/${pendek[3]}`, tentang: '' });
       if (!rs.length) continue;
       if (/(Pasal\s+\d|ketentuan|Lampiran|Matriks|Angka\s+[IVX])/i.test(it.slice(0, rs[0].pos))) continue;
+      if (/sepanjang\s+(?:mengatur|mengenai|berkaitan|terkait|yang\s+mengatur)/i.test(it)) continue; // dicabut sebagian (Permenkes 19/2024 atas Permenkes 14/2021)
       const kena = [rs[0], ...rs.slice(1).filter(y => y.jenis === rs[0].jenis && /^Perubahan/i.test(y.tentang || '') && !/Pasal\s+\d/i.test(it.slice(rs[0].pos, y.pos)))];
       for (const y of kena) {
         if (tahunId(y.id) > (tahunId(r.id) || r.year)) continue;
