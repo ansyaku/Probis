@@ -2282,8 +2282,7 @@
 
     function updateCategoryCounts() {
       const item = (key, label, n) => `<button class="jenis-item ${key === activeCatalogLevel ? 'active' : ''}" onclick="filterLevel(this, '${key.replace(/'/g, "\\'")}')"><span>${label}</span><span class="n">${n}</span></button>`;
-      let h = item('all', 'Semua', catalogRows.length) + item('satu-naskah', 'Satu Naskah', catalogRows.filter(r => r.level === 'satu-naskah').length)
-        + item('revoked', '🚫 Dicabut', catalogRows.filter(r => r.revoked).length);
+      let h = item('all', 'Semua', catalogRows.length) + item('satu-naskah', 'Satu Naskah', catalogRows.filter(r => r.level === 'satu-naskah').length);
       const grup = [...new Set(JENIS_RINCI.map(j => j[0])), 'Lainnya'].filter((g, i, a) => a.indexOf(g) === i);
       for (const g of grup) {
         const jenis = [...new Set(JENIS_RINCI.filter(j => j[0] === g).map(j => j[1]))].concat(g === 'Lainnya' ? ['Lainnya'] : [])
@@ -2292,6 +2291,7 @@
         if (!jenis.length) continue;
         h += `<div class="jenis-grup">${g}</div>` + jenis.map(([l, n]) => item('j:' + l, l, n)).join('');
       }
+      h += `<div class="jenis-grup">Status</div>` + item('revoked', '🚫 Dicabut', catalogRows.filter(r => r.revoked).length);
       document.getElementById('catalog-chips').innerHTML = h;
       document.getElementById('ready-summary').textContent = `${catalogRows.filter(r => r.ready).length} / ${catalogRows.length} Naskah Siap Baca`;
     }
