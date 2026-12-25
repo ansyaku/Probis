@@ -1385,7 +1385,7 @@
             { id: 'pp-54-2017', level: 'pp', num: 'PP 54/2017', year: 2017, title: 'Badan Usaha Milik Daerah', sub: '109 hal • XVII BAB • 141 Pasal • dengan penjelasan • PDF pindaian, OCR ulang, dikoreksi Claude', ready: true },
             { id: 'permendagri-23-2024', level: 'lainnya', num: 'Permendagri 23/2024', year: 2024, title: 'Organ dan Kepegawaian Badan Usaha Milik Daerah Air Minum', sub: '41 hal • XII BAB • 108 Pasal • mencabut Permendagri 2/2007 • konversi Python, teks asli PDF, dicek Claude', ready: true },
             { id: 'permendagri-118-2018', level: 'lainnya', num: 'Permendagri 118/2018', year: 2018, title: 'Rencana Bisnis, Rencana Kerja dan Anggaran, Kerja Sama, Pelaporan dan Evaluasi Badan Usaha Milik Daerah', sub: '27 hal • X BAB • 40 Pasal • lampiran kerangka Rencana Bisnis dan RKA dimuat (pindaian, diketik Claude) • teks asli PDF', ready: true },
-            { id: 'permendagri-37-2018', level: 'lainnya', num: 'Permendagri 37/2018', year: 2018, title: 'Pengangkatan dan Pemberhentian Anggota Dewan Pengawas atau Anggota Komisaris dan Anggota Direksi Badan Usaha Milik Daerah', sub: '37 hal • IX BAB • 60 Pasal • lampiran tabel nilai akhir UKK dimuat • PDF pindaian, OCR ulang, dikoreksi Claude', ready: true },
+            { id: 'permendagri-37-2018', level: 'lainnya', num: 'Permendagri 37/2018', year: 2018, title: 'Pengangkatan dan Pemberhentian Anggota Dewan Pengawas atau Anggota Komisaris dan Anggota Direksi Badan Usaha Milik Daerah', sub: '37 hal • IX BAB • 60 Pasal • lampiran tabel nilai akhir UKK dimuat • PDF pindaian, OCR ulang, dicek Claude per halaman dengan gambar asli', ready: true },
             { id: 'satu-permendagri-71-2016', level: 'satu-naskah', num: 'Permendagri 71/2016 jo. 21/2020', year: 2016, title: 'Susunan Dalam Satu Naskah - Permendagri Perhitungan dan Penetapan Tarif Air Minum', sub: 'Permendagri 71/2016 jo. 21/2020 • 9 pasal diubah, 7 pasal disisipkan, lampiran diganti • konsolidasi tidak resmi', ready: true },
             { id: 'permendagri-71-2016', level: 'lainnya', num: 'Permendagri 71/2016', year: 2016, title: 'Perhitungan dan Penetapan Tarif Air Minum', sub: '21 hal • VI BAB • 32 Pasal • diubah Permendagri 21/2020 • lampiran formula tarif dimuat sebagai tabel • teks asli PDF', ready: true },
             { id: 'permendagri-21-2020', level: 'lainnya', num: 'Permendagri 21/2020', year: 2020, title: 'Perubahan atas Permendagri Nomor 71 Tahun 2016 tentang Perhitungan dan Penetapan Tarif Air Minum', sub: '15 hal • 2 Pasal (14 angka perubahan) • lampiran pengganti dimuat sebagai tabel • teks asli PDF', ready: true },
@@ -2476,7 +2476,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261225-254`;
+        s.src = `data/${folder}/${id}.js?v=20261225-257`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));

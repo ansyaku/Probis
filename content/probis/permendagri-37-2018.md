@@ -5,7 +5,7 @@ nomor: "Permendagri Nomor 37 Tahun 2018"
 tahun: 2018
 judul: "Pengangkatan dan Pemberhentian Anggota Dewan Pengawas atau Anggota Komisaris dan Anggota Direksi Badan Usaha Milik Daerah"
 status: "Berlaku"
-catatan: "Pelaksanaan PP 54/2017. Disusun dari PDF pindaian: OCR ulang (tesseract) digabung dengan lapisan teks asli, lalu dikoreksi Claude dengan mencocokkan gambar halaman; lampiran tabel nilai akhir UKK (hal 35–37) dimuat sebagai tabel."
+catatan: "Pelaksanaan PP 54/2017. Disusun dari PDF pindaian: OCR ulang (tesseract) digabung dengan lapisan teks asli, lalu seluruh halaman batang tubuh dan lampiran dicocokkan Claude dengan gambar halaman asli (25 Des 2026); lampiran tabel nilai akhir UKK (hal 35–37) dimuat sebagai tabel."
 sumber_pdf: "Permendagri Nomor 37 Tahun 2018 - Pengangkatan dan Pemberhentian Anggota Dewan Pengawas atau Anggota Komisaris dan Anggota Direksi Badan Usaha Milik Daerah.pdf"
 halaman: 37
 ---
