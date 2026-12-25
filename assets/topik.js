@@ -31,10 +31,10 @@ window.TOPIK = [
     sub: [
       { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024', 'permenkes-1-2026', 'permenkes-5-2026', 'perbpom-27-2022', 'perbpom-28-2022', 'perpres-72-2021', 'permenkes-6-2026', 'pp-2-2018', 'satu-kepmenkes-1098-2024', 'kepmenkes-1098-2024', 'kepmenkes-35-2025', 'kepmenkes-1450-2026', 'permenkes-3-2026', 'inpres-1-2017', 'kepmenkes-1645-2024', 'permenkes-11-2017', 'permenkes-24-2022', 'permendagri-13-2024', 'permenkes-18-2024'] },
       { nama: 'Puskesmas dan mutu fasilitas pelayanan kesehatan', items: ['permenkes-19-2024', 'permenkes-34-2022', 'permenkes-30-2022', 'permenkes-11-2017', 'permenkes-24-2022'] },
-      { nama: 'Standar pendidikan dan kompetensi dokter dan dokter gigi', items: [] },
-      { nama: 'Standar pendidikan dan kompetensi dokter gigi spesialis dan subspesialis', items: ['kepkki-1517-2026'] },
-      { nama: 'Standar pendidikan dan kompetensi dokter spesialis', items: ['kepkki-1295-2026', 'kepkki-1297-2026', 'kepkki-1299-2026', 'kepkki-1303-2026', 'kepkki-1320-2026', 'kepkki-1326-2026'] },
-      { nama: 'Standar pendidikan dan kompetensi dokter subspesialis', items: ['kepkki-1295-2026', 'kepkki-1297-2026', 'kepkki-1299-2026', 'kepkki-1303-2026', 'kepkki-1320-2026', 'kepkki-1326-2026'] },
+      { nama: 'Standar pendidikan dan kompetensi dokter dan dokter gigi', items: ['kepkki-2183-2026', 'kepkki-1516-2026'] },
+      { nama: 'Standar pendidikan dan kompetensi dokter gigi spesialis dan subspesialis', items: ['kepkki-1517-2026', 'kepkki-1519-2026', 'kepkki-1520-2026', 'kepkki-1522-2026', 'kepkki-1523-2026'] },
+      { nama: 'Standar pendidikan dan kompetensi dokter spesialis', items: ['kepkki-1295-2026', 'kepkki-1297-2026', 'kepkki-1299-2026', 'kepkki-1303-2026', 'kepkki-1320-2026', 'kepkki-1326-2026', 'kepkki-1292-2026', 'kepkki-1293-2026', 'kepkki-1294-2026', 'kepkki-1300-2026', 'kepkki-1302-2026', 'kepkki-1304-2026', 'kepkki-1305-2026', 'kepkki-1309-2026', 'kepkki-1317-2026', 'kepkki-1318-2026', 'kepkki-1319-2026', 'kepkki-1322-2026', 'kepkki-1323-2026', 'kepkki-1327-2026', 'kepkki-1328-2026'] },
+      { nama: 'Standar pendidikan dan kompetensi dokter subspesialis', items: ['kepkki-1295-2026', 'kepkki-1297-2026', 'kepkki-1299-2026', 'kepkki-1303-2026', 'kepkki-1320-2026', 'kepkki-1326-2026', 'kepkki-1292-2026', 'kepkki-1293-2026', 'kepkki-1294-2026', 'kepkki-1300-2026', 'kepkki-1302-2026', 'kepkki-1304-2026', 'kepkki-1305-2026', 'kepkki-1309-2026', 'kepkki-1317-2026', 'kepkki-1318-2026', 'kepkki-1319-2026', 'kepkki-1322-2026', 'kepkki-1323-2026', 'kepkki-1327-2026', 'kepkki-1328-2026'] },
       { nama: 'Pedoman nasional pelayanan klinis (PNPK)', items: ['kepmenkes-1419-2023', 'kepmenkes-876-2026', 'kepmenkes-302-2026', 'kepmenkes-304-2026'] },
       { nama: 'Tarif layanan dan PNBP kesehatan', items: ['pmk-45-2024', 'pmk-54-2024', 'permenkes-3-2023', 'pmk-94-2024'] }
     ] },
