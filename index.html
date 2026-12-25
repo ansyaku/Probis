@@ -273,6 +273,22 @@
     }
     .filter-chip.active { background: var(--tosca); color: #fff; border-color: var(--tosca); }
 
+    .catalog-layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 18px; align-items: start; }
+    .jenis-panel { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow: auto; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm); padding: 10px 8px 14px; }
+    .jenis-panel > summary { display: none; }
+    .jenis-grup { font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--text-muted); padding: 12px 10px 4px; }
+    .jenis-item { display: flex; justify-content: space-between; gap: 8px; width: 100%; text-align: left; background: none; border: 0; border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 13px; color: var(--text); cursor: pointer; }
+    .jenis-item:hover { background: var(--tosca-light, #f2f9f8); }
+    .jenis-item .n { color: var(--text-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+    .jenis-item.active { background: var(--tosca); color: #fff; font-weight: 600; }
+    .jenis-item.active .n { color: #fff; }
+    @media (max-width: 820px) {
+      .catalog-layout { grid-template-columns: 1fr; }
+      .jenis-panel { position: static; max-height: none; padding: 0; }
+      .jenis-panel > summary { display: block; cursor: pointer; padding: 11px 14px; font-weight: 600; font-size: 14px; color: var(--tosca); }
+      .jenis-panel[open] > summary { border-bottom: 1px solid var(--border); }
+      .jenis-panel #catalog-chips { padding: 4px 8px 12px; max-height: 60vh; overflow: auto; }
+    }
     .catalog-table-wrap {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -1042,7 +1058,11 @@
           </select>
         </div>
 
-        <div class="filter-chips" id="catalog-chips"></div>
+        <div class="catalog-layout">
+        <details class="jenis-panel" id="jenis-panel" open>
+          <summary>Filter jenis peraturan</summary>
+          <div id="catalog-chips"></div>
+        </details>
 
         <div class="catalog-table-wrap">
           <table class="catalog-table">
@@ -1058,6 +1078,7 @@
             </thead>
             <tbody id="catalog-tbody"></tbody>
           </table>
+        </div>
         </div>
       </div>
 
@@ -2235,21 +2256,51 @@
       r.catLabel = kategori[r.rank]?.label || r.level;
     });
 
+    // Jenis rinci dari nomor naskah, untuk panel filter kiri. Satu Naskah ikut dihitung di jenis asalnya.
+    const JENIS_RINCI = [
+      ['Pusat', 'UU', /^UU\b/], ['Pusat', 'Perpu', /^Perpu\b/], ['Pusat', 'PP', /^(Satu Naskah )?PP\b/], ['Pusat', 'Perpres', /^Perpres\b/], ['Pusat', 'Keppres / Inpres', /^(Keppres|Inpres)\b/],
+      ['Kementerian Keuangan', 'PMK / KMK', /^(PMK|KMK|Perber Menkeu)/], ['Kementerian Keuangan', 'Perirjen / Kepirjen', /^(PER|KEP)-[^/]*\/IJ\//], ['Kementerian Keuangan', 'Perdirjen (BC, KN)', /^(PER-[^/]*\/BC\/|Perdirjen)/],
+      ['Kementerian Keuangan', 'SE / Nota Dinas', /^(SE-|ND-)/], ['Kementerian Keuangan', 'SOP', /^SOP-/],
+      ['Kementerian / Lembaga', 'Permen / Kepmen ESDM', /ESDM/], ['Kementerian / Lembaga', 'Permendagri', /^Permendagri/], ['Kementerian / Lembaga', 'Permendag / Kepmendag', /^(Permendag|Kepmendag)\b/],
+      ['Kementerian / Lembaga', 'Permenhub', /^Permenhub/], ['Kementerian / Lembaga', 'Permenkes', /^Permenkes/], ['Kementerian / Lembaga', 'Permen LHK / Kehutanan', /^(Permen LHK|Permenhut)/],
+      ['Kementerian / Lembaga', 'Permen / Peraturan BP BUMN', /BUMN/], ['Kementerian / Lembaga', 'Permen ATR/BPN', /^Permen ATR/], ['Kementerian / Lembaga', 'Permentan', /^Permentan/],
+      ['Kementerian / Lembaga', 'Permenkominfo', /^Permenkominfo/], ['Kementerian / Lembaga', 'Permenpan RB', /^Permen ?pan ?RB|^Permen PANRB/i], ['Kementerian / Lembaga', 'Permen PPN / Bappenas', /^Permen PPN/],
+      ['Kementerian / Lembaga', 'Permenlu', /^Permenlu/], ['Kementerian / Lembaga', 'Permensos', /^Permensos/], ['Kementerian / Lembaga', 'BPS (Peraturan / Kepka)', /BPS\b/],
+      ['Kementerian / Lembaga', 'Peraturan BIG', /BIG\b/], ['Kementerian / Lembaga', 'Peraturan Barantin', /Barantin/], ['Kementerian / Lembaga', 'Peraturan BPOM', /BPOM/],
+      ['Kementerian / Lembaga', 'Peraturan KPK', /KPK/], ['Kementerian / Lembaga', 'Perka BNPB', /BNPB/],
+      ['Otoritas & Bank Sentral', 'OJK (POJK / SEOJK)', /^(POJK|SEOJK)/], ['Otoritas & Bank Sentral', 'BI (PBI / PADG)', /^(PBI|PADG)\b/], ['Otoritas & Bank Sentral', 'LPS (PLPS)', /^PLPS/],
+      ['Lainnya', 'Perma (Mahkamah Agung)', /^Perma\b/], ['Lainnya', 'Staatsblad', /^Stb\./]
+    ];
+    catalogRows.forEach(r => {
+      const j = JENIS_RINCI.find(([, , re]) => re.test(r.num));
+      r.jenisRinci = j ? j[1] : 'Lainnya';
+      r.jenisGrup = j ? j[0] : 'Lainnya';
+    });
     let activeCatalogLevel = 'all';
     let currentDocId = null;
     let currentRawHtml = '';
 
     function updateCategoryCounts() {
-      const jumlah = k => catalogRows.filter(r => k === 'all' || r.level === k).length;
-      document.getElementById('catalog-chips').innerHTML = [{ key: 'all', label: 'Semua' }, ...kategori].map(k =>
-        `<button class="filter-chip ${k.key === activeCatalogLevel ? 'active' : ''}" onclick="filterLevel(this, '${k.key}')">${k.label} (${jumlah(k.key)})</button>`).join('');
+      const item = (key, label, n) => `<button class="jenis-item ${key === activeCatalogLevel ? 'active' : ''}" onclick="filterLevel(this, '${key.replace(/'/g, "\\'")}')"><span>${label}</span><span class="n">${n}</span></button>`;
+      let h = item('all', 'Semua', catalogRows.length) + item('satu-naskah', 'Satu Naskah', catalogRows.filter(r => r.level === 'satu-naskah').length)
+        + item('revoked', '🚫 Dicabut', catalogRows.filter(r => r.revoked).length);
+      const grup = [...new Set(JENIS_RINCI.map(j => j[0])), 'Lainnya'].filter((g, i, a) => a.indexOf(g) === i);
+      for (const g of grup) {
+        const jenis = [...new Set(JENIS_RINCI.filter(j => j[0] === g).map(j => j[1]))].concat(g === 'Lainnya' ? ['Lainnya'] : [])
+          .map(l => [l, catalogRows.filter(r => r.jenisRinci === l).length]).filter(([, n]) => n);
+        if (g === 'Kementerian / Lembaga') jenis.sort((a, b) => b[1] - a[1]);
+        if (!jenis.length) continue;
+        h += `<div class="jenis-grup">${g}</div>` + jenis.map(([l, n]) => item('j:' + l, l, n)).join('');
+      }
+      document.getElementById('catalog-chips').innerHTML = h;
       document.getElementById('ready-summary').textContent = `${catalogRows.filter(r => r.ready).length} / ${catalogRows.length} Naskah Siap Baca`;
     }
 
     function filterLevel(btn, level) {
-      document.querySelectorAll('#view-sdsn .filter-chip').forEach(c => c.classList.remove('active'));
+      document.querySelectorAll('#catalog-chips .jenis-item').forEach(c => c.classList.remove('active'));
       btn.classList.add('active');
       activeCatalogLevel = level;
+      if (innerWidth <= 820) document.getElementById('jenis-panel').open = false;
       renderCatalogTable();
     }
 
@@ -2257,7 +2308,9 @@
       const q = (document.getElementById('catalog-search-input')?.value || '').toLowerCase().trim();
       const sortBy = document.getElementById('catalog-sort-select')?.value || 'hierarchy';
       let rows = catalogRows.filter(r => {
-        const matchLevel = activeCatalogLevel === 'all' || r.level === activeCatalogLevel;
+        const matchLevel = activeCatalogLevel === 'all' || r.level === activeCatalogLevel
+          || (activeCatalogLevel === 'revoked' && r.revoked)
+          || (activeCatalogLevel.startsWith('j:') && r.jenisRinci === activeCatalogLevel.slice(2));
         const matchText = !q || `${r.catLabel} ${r.num} ${r.title} ${r.sub}`.toLowerCase().includes(q);
         return matchLevel && matchText;
       });
@@ -2752,6 +2805,7 @@
     setFontSize(savedFont >= 1 && savedFont <= 4 ? savedFont : 2);
 
     updateCategoryCounts();
+    if (innerWidth <= 820) document.getElementById('jenis-panel').open = false;
     renderCatalogTable();
 
     // ==================== MUAT ULANG: TETAP DI NASKAH YANG DIBUKA ====================

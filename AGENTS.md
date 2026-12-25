@@ -34,7 +34,7 @@ Web statis ini punya empat tab: **Peta Peraturan** (peta hubungan UU sampai pedo
 
 - 1 file `.md` per naskah dengan **YAML frontmatter**: `id`, `kategori`, `nomor`, `tahun`, `judul`, `status`, `catatan`, `sumber_pdf`, `halaman`. Beberapa PDF dalam satu naskah dipisah `; ` di `sumber_pdf`. Dokumen tanpa nomor: `nomor` diisi sebutan singkatnya.
 - `kategori`: `satu-naskah`, `uu-pp` (UU), `perpu`, `pp`, `perpres`, `pmk-kmk`, `perirjen`, `se-nd`, `lainnya` (termasuk SOP dan peta proses bisnis). Daftarnya ada di `kategori` pada `index.html`.
-- Baris katalog ditambahkan di `catalogRows` pada `index.html`. `level` diisi kunci kategori; label dan urutannya otomatis.
+- Baris katalog ditambahkan di `catalogRows` pada `index.html`. `level` diisi kunci kategori; label dan urutannya otomatis. Panel filter di kiri katalog mengelompokkan naskah per jenis rinci (PMK/KMK, Permen/Kepmen ESDM, Permendag/Kepmendag, POJK, dst.) dari awalan `num` lewat `JENIS_RINCI` di `index.html`; jenis baru yang belum tercakup masuk "Lainnya", jadi tambahkan regexnya di sana.
 - Heading yang konsisten (`##` lalu `###`) membentuk daftar isi di panel kanan.
 - Bagan disimpan sebagai `assets/images/<id>-bagan-<hal>.png` dan dipanggil dengan `![keterangan](assets/images/...)` pada baris tersendiri.
 - Kotak format/formulir ditulis dengan `> ` di tiap baris (baris kosongnya `>`), kotak di dalam kotak `>> `; web menampilkannya sebagai satu kotak. Blok kode memakai tiga backtick.
