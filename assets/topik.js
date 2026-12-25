@@ -29,7 +29,7 @@ window.TOPIK = [
     ] },
   { key: 'health', nama: 'Health', ikon: '🩺', warna: '#a33b4f', ket: 'Kesehatan, layanan kesehatan, dan tarif PNBP kesehatan',
     sub: [
-      { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024'] },
+      { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024', 'permenkes-1-2026', 'permenkes-5-2026', 'perbpom-27-2022', 'perbpom-28-2022'] },
       { nama: 'Tarif layanan dan PNBP kesehatan', items: ['pmk-45-2024', 'pmk-54-2024', 'permenkes-3-2023'] }
     ] },
   { key: 'jamsos', nama: 'Jaminan Sosial', ikon: '🛡️', warna: '#7a2d5c', ket: 'SJSN dan BPJS, jaminan kesehatan nasional, jaminan sosial ketenagakerjaan, jaminan ASN/TNI/Polri, kesejahteraan sosial, serta perlindungan sosial, bansos, dan DTSEN',
@@ -73,7 +73,7 @@ window.TOPIK = [
       { nama: 'Perencanaan pembangunan nasional', items: ['uu-25-2004', 'pp-17-2017', 'pp-20-2004', 'pp-39-2006', 'pp-40-2006', 'perpres-12-2025', 'permen-ppn-4-2026', 'perpres-3-2016'] },
       { nama: 'Penganggaran dan pelaksanaan anggaran', items: ['pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-73-2025', 'pmk-139-2024'] },
       { nama: 'Standar biaya', items: ['pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026'] },
-      { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024'] }
+      { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024', 'pmk-27-2024'] }
     ] },
   { key: 'kekayaan-negara', nama: 'Kekayaan Negara', ikon: '🏷️', warna: '#6b4a2f', ket: 'Barang milik negara/daerah, piutang negara, lelang, dan penilaian kekayaan negara',
     sub: [
@@ -104,8 +104,8 @@ window.TOPIK = [
   { key: 'pabean-cukai', nama: 'Pabean & Cukai', ikon: '🛃', warna: '#1f5f7a', ket: 'Kepabeanan impor dan ekspor, bea keluar, tempat penimbunan berikat, barang kiriman, dan cukai',
     sub: [
       { nama: 'Undang-Undang Kepabeanan dan Cukai', items: ['satu-uu-10-1995', 'uu-10-1995', 'uu-17-2006', 'satu-uu-11-1995', 'uu-11-1995', 'uu-39-2007'] },
-      { nama: 'Impor, nilai pabean, dan sanksi', items: ['pmk-46-2022', 'pmk-26-2017', 'pmk-144-2022', 'satu-pp-28-2008', 'pp-28-2008', 'pp-39-2019', 'satu-pmk-158-2017', 'pmk-158-2017', 'pmk-97-2020', 'pp-34-2011', 'pmk-145-2022', 'pmk-149-2022', 'pmk-51-2017', 'pmk-136-2022', 'pmk-200-2011', 'pmk-258-2016', 'pp-21-1996', 'pp-55-1996', 'pp-54-2023', 'satu-pmk-200-2011', 'satu-pmk-51-2017', 'permendag-16-2025', 'perpres-44-2018', 'satu-per-13-bc-2021', 'per-13-bc-2021', 'per-7-bc-2023'] },
-      { nama: 'Karantina hewan, ikan, dan tumbuhan', items: ['uu-21-2019', 'pp-29-2023', 'perbarantin-1-2024', 'perbarantin-14-2024', 'perbarantin-2-2025'] },
+      { nama: 'Impor, nilai pabean, dan sanksi', items: ['pmk-46-2022', 'pmk-26-2017', 'pmk-144-2022', 'satu-pp-28-2008', 'pp-28-2008', 'pp-39-2019', 'satu-pmk-158-2017', 'pmk-158-2017', 'pmk-97-2020', 'pp-34-2011', 'pmk-145-2022', 'pmk-149-2022', 'pmk-51-2017', 'pmk-136-2022', 'pmk-200-2011', 'pmk-258-2016', 'pp-21-1996', 'pp-55-1996', 'pp-54-2023', 'satu-pmk-200-2011', 'satu-pmk-51-2017', 'permendag-16-2025', 'perpres-44-2018', 'satu-per-13-bc-2021', 'per-13-bc-2021', 'per-7-bc-2023', 'inpres-5-2020'] },
+      { nama: 'Karantina hewan, ikan, dan tumbuhan', items: ['uu-21-2019', 'pp-29-2023', 'perbarantin-1-2024', 'perbarantin-14-2024', 'perbarantin-2-2025', 'pmk-27-2024'] },
       { nama: 'Barang kiriman', items: ['satu-pmk-96-2023', 'pmk-96-2023', 'pmk-111-2023', 'pmk-4-2025'] },
       { nama: 'Ekspor dan bea keluar', items: ['pp-55-2008', 'pmk-155-2022', 'pmk-106-2022', 'satu-pmk-38-2024', 'pmk-38-2024', 'pmk-68-2025', 'uu-2-2009', 'pp-43-2019'] },
       { nama: 'Tempat penimbunan berikat dan kawasan', items: ['satu-pp-32-2009', 'pp-32-2009', 'pp-85-2015', 'satu-pmk-131-2018', 'pmk-131-2018', 'pmk-65-2021', 'pmk-120-2013', 'satu-pmk-272-2015', 'pmk-272-2015', 'pmk-28-2018', 'pp-41-2021'] },
