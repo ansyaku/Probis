@@ -211,7 +211,7 @@ window.TOPIK = [
   { key: 'digital', nama: 'Digital & Data', ikon: '💻', warna: '#2d5f8a', ket: 'Informasi dan transaksi elektronik, SPBE, keamanan siber, data pribadi, statistik, arsip, dan geospasial',
     sub: [
       { nama: 'Informasi dan transaksi elektronik', items: ['satu-uu-11-2008', 'uu-11-2008', 'uu-19-2016', 'uu-1-2024', 'perpres-32-2024', 'permenkominfo-5-2020', 'permenkominfo-10-2021'] },
-      { nama: 'Pelindungan data pribadi dan keamanan siber', items: ['uu-27-2022', 'perpres-82-2022', 'perpres-47-2023', 'perbssn-1-2024', 'perbssn-2-2024', 'perbssn-5-2024', 'perbssn-14-2024', 'perbssn-5-2025', 'pbi-2-2024', 'padg-24-2024', 'seojk-29-2022'] },
+      { nama: 'Pelindungan data pribadi dan keamanan siber', items: ['uu-27-2022', 'perpres-82-2022', 'perpres-47-2023', 'perbssn-7-2023', 'perbssn-8-2023', 'perbssn-9-2023', 'perbssn-10-2023', 'perbssn-1-2024', 'perbssn-2-2024', 'perbssn-5-2024', 'perbssn-14-2024', 'perbssn-5-2025', 'pbi-2-2024', 'padg-24-2024', 'seojk-29-2022'] },
       { nama: 'Sistem Pemerintahan Berbasis Elektronik', items: ['perpres-95-2018', 'perpres-132-2022', 'pmk-110-2024', 'perbssn-4-2021', 'perpres-82-2023'] },
       { nama: 'Pos, telekomunikasi, dan penyiaran', items: ['pp-46-2021', 'pp-52-2000', 'satu-per-13-bc-2021', 'permenkominfo-1-2020'] },
       { nama: 'Keterbukaan informasi publik dan kearsipan', items: ['uu-14-2008', 'pp-61-2010', 'uu-43-2009', 'pp-28-2012'] },
