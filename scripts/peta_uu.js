@@ -124,6 +124,19 @@ for (const r of rows) {
   const paras = b.split(/\n\s*\n/);
   for (let i = 0; i < paras.length; i++) {
     // "dicabut dan dinyatakan tidak berlaku", atau gaya lama "Dengan berlakunya ... dinyatakan tidak berlaku".
+    // Pembuka di atas daftar: "(1) Dengan berlakunya Undang-undang ini, dinyatakan tidak berlaku:" lalu a., b., c. (UU 22/2001 Pasal 66).
+    if (/(?:dinyatakan\s+tidak\s+berlaku|dicabut\s+dan\s+dinyatakan\s+tidak\s+berlaku)\s*(?:lagi)?\s*:\s*$/i.test(paras[i]) && !/Pasal|ketentuan|Lampiran|masih\s+tetap|apabila/i.test(paras[i])) {
+      for (let j = i + 1; j < paras.length && /^\s*(\d{1,2}\.|[a-z]\.|\d{1,2}\))\s/.test(paras[j]); j++) {
+        for (const it of paras[j].split(/;\s*(?:dan\s+)?(?=\S)/)) {
+          const rs = rujukan(it).filter(x => x.id !== r.id);
+          if (!rs.length || /(Pasal\s+\d|ketentuan|Lampiran)/i.test(it.slice(0, rs[0].pos))) continue;
+          const y = rs[0];
+          if (tahunId(y.id) > (tahunId(r.id) || r.year)) continue;
+          if (!cabut.has(y.id)) cabut.set(y.id, { oleh: r.id, label: y.label, tentang: y.tentang || '' });
+        }
+      }
+      continue;
+    }
     const gayaA = (/dicabut/i.test(paras[i]) && /tidak\s+berlaku/i.test(paras[i])) || /^\s*Dengan\s+(?:berlakunya|ditetapkannya|diundangkannya)[\s\S]*dinyatakan\s+tidak\s+berlaku/i.test(paras[i]);
     // Gaya lama berbutir: "Dengan berlakunya Undang-undang ini maka : a. ...; c. UU 14/1967 ..., dinyatakan tidak berlaku lagi." (UU 7/1992 Pasal 60)
     if (!gayaA && !/dinyatakan\s+tidak\s+berlaku/i.test(paras[i])) continue;
