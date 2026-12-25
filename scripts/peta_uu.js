@@ -153,6 +153,11 @@ for (const r of rows) {
 // PP 40/2025 Pasal 92 menulis "Peraturan Presiden Nomor 79 Tahun 2014", maksudnya PP 79/2014 (KEN).
 const CABUT_MANUAL = { 'pp-79-2014': { oleh: 'pp-40-2025', label: 'PP 79/2014' } };
 for (const [id, v] of Object.entries(CABUT_MANUAL)) if (!cabut.has(id) && katalog.has(v.oleh)) cabut.set(id, v);
+// Pencabutan oleh peraturan yang belum ada di pustaka (dicatat dari status JDIH yang dikirim pemilik).
+const CABUT_LUAR = {
+  'pp-8-2013': { label: 'PP 8/2013', tentang: 'Ketelitian Peta Rencana Tata Ruang', olehLuar: 'PP 21/2021', olehLuarJudul: 'Penyelenggaraan Penataan Ruang' }
+};
+for (const [id, v] of Object.entries(CABUT_LUAR)) if (!cabut.has(id)) cabut.set(id, { oleh: null, ...v });
 for (const id of revoked) if (!cabut.has(id)) cabut.set(id, { oleh: null });
 // Pengganti terakhir yang ada di katalog (rantai: A dicabut B, B dicabut C -> C).
 function pengganti(id) {
@@ -333,6 +338,7 @@ const dicabutList = [...cabut.entries()].map(([id, v]) => {
     ada: !!row
   };
   if (ol) { o.oleh = v.oleh; o.olehNum = ol.num; o.olehJudul = ol.title; }
+  else if (v.olehLuar) { o.olehNum = v.olehLuar; o.olehJudul = v.olehLuarJudul; o.olehLuar = true; }
   else if (row && row.sub) { const m = row.sub.match(/(?:dicabut|diganti)[^•]*/i); if (m) o.ket = m[0].trim(); }
   if (akhir && akhir !== v.oleh) { o.akhir = akhir; o.akhirNum = katalog.get(akhir).num; }
   return o;

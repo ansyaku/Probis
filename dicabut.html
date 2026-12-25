@@ -66,7 +66,7 @@ button.go:hover{text-decoration:underline}
   </table></div>
   <p class="catatan">Daftar ini dibuat otomatis oleh <code>scripts/peta_uu.js</code> dari ketentuan penutup naskah di pustaka ("… dicabut dan dinyatakan tidak berlaku"), ditambah naskah di katalog yang bertanda dicabut. Angka "Naskah di pustaka" sama dengan hitungan 🚫 di Topics. Hanya pencabutan utuh yang dihitung; pencabutan pasal atau lampiran tertentu tidak masuk. Peraturan yang dicabut oleh aturan di luar pustaka belum tercatat di sini. Kolom "Yang berlaku sekarang" mengikuti rantai pencabutan (A dicabut B, B dicabut C → C). Naskah hasil OCR bisa salah baca, jadi cek naskahnya bila janggal.</p>
 </main>
-<script src="data/dicabut.js?p=20261225-2"></script>
+<script src="data/dicabut.js?p=20261225-3"></script>
 <script>
 (() => {
   // Kunci portal: laman ini ikut layar kunci index.html.
@@ -95,8 +95,8 @@ button.go:hover{text-decoration:underline}
   function baris(i) {
     const nama = i.ada ? tombol(i.id, i.label) + '<span class="ada">ada di pustaka</span>' : `<span class="no">${esc(i.label)}</span>`;
     const kiri = `${nama}<span class="tt">${esc(i.tentang || '')}</span>`;
-    const oleh = i.oleh ? `${tombol(i.oleh, i.olehNum)}<span class="tt">${esc(i.olehJudul || '')}</span>` : `<span class="tt">${esc(i.ket || 'Pencabutnya belum ada di pustaka')}</span>`;
-    const kini = i.akhir ? tombol(i.akhir, i.akhirNum) + '<span class="tt">pencabutnya juga sudah dicabut</span>' : (i.oleh ? `<span class="tt">${esc(i.olehNum)}</span>` : '<span class="tt">–</span>');
+    const oleh = i.oleh ? `${tombol(i.oleh, i.olehNum)}<span class="tt">${esc(i.olehJudul || '')}</span>` : i.olehLuar ? `<span class="no">${esc(i.olehNum)}</span><span class="tt">${esc(i.olehJudul || '')} (belum ada di pustaka)</span>` : `<span class="tt">${esc(i.ket || 'Pencabutnya belum ada di pustaka')}</span>`;
+    const kini = i.akhir ? tombol(i.akhir, i.akhirNum) + '<span class="tt">pencabutnya juga sudah dicabut</span>' : (i.oleh || i.olehLuar ? `<span class="tt">${esc(i.olehNum)}</span>` : '<span class="tt">–</span>');
     return `<tr><td data-l="Dicabut">${kiri}</td><td data-l="Dicabut oleh">${oleh}</td><td data-l="Berlaku sekarang">${kini}</td></tr>`;
   }
   function tampil() {
