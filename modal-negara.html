@@ -42,7 +42,24 @@ button.go:hover{text-decoration:underline}
 .ket{color:var(--sub);font-size:13.5px}
 a.unduh{font-size:12.5px;color:var(--tosca);font-weight:700;text-decoration:none}a.unduh:hover{text-decoration:underline}
 .kira{color:var(--kuning);font-weight:600}
-.pt{margin-top:26px}.pt h3{font-size:17px;color:var(--tosca)}.no-t{color:var(--text)}.pt-sum{font-size:13px;color:var(--sub);margin-top:2px}
+.g{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px 10px;margin:0 0 14px}
+.g figcaption{font-weight:700;color:var(--tosca);font-size:15px;margin-bottom:6px}
+.g-wrap{position:relative}.g svg{display:block;overflow:visible}
+.g-grid{stroke:#e3eeec;stroke-width:1;vector-effect:non-scaling-stroke}
+.g-ax{fill:var(--sub);font-size:12px}
+.g-line{fill:none;stroke:var(--tosca);stroke-width:2;vector-effect:non-scaling-stroke}
+.g-area{fill:var(--tosca);opacity:.08}
+.g-dot{fill:var(--tosca);stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke}
+.g-dot.g-kira{fill:#fff;stroke:var(--kuning)}
+.g-lbl{fill:var(--text);font-size:13px;font-weight:700}
+.g-cross{stroke:var(--sub);stroke-width:1;stroke-dasharray:3 3;vector-effect:non-scaling-stroke}
+.g-hit{fill:transparent;cursor:crosshair}
+.g-tip{position:absolute;z-index:5;background:#fff;border:1px solid var(--border);border-radius:8px;box-shadow:0 4px 14px rgba(0,0,0,.08);padding:8px 10px;font-size:12.5px;max-width:300px;pointer-events:none}
+.g-tk{margin-top:4px;border-top:1px solid var(--border);padding-top:4px}
+.g-leg{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--sub);margin-top:6px}
+.g-sw{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--tosca);margin-right:5px;vertical-align:-1px}
+.g-sw.g-kira{background:#fff;border:2px solid var(--kuning);width:10px;height:10px;box-sizing:border-box}
+.pt{margin-top:30px}.pt h3{font-size:17px;color:var(--tosca)}.no-t{color:var(--text)}.pt-sum{font-size:13px;color:var(--sub);margin-top:2px}
 .catatan{font-size:13px;color:var(--sub);margin-top:18px;max-width:100ch}
 .catatan li{margin:4px 0 0 18px}
 @media(max-width:760px){
@@ -152,7 +169,7 @@ a.unduh{font-size:12.5px;color:var(--tosca);font-weight:700;text-decoration:none
     { e:"garuda", th:2006, dasar:"PP 46/2006", ket:"Penambahan PMN ke dalam modal saham PT Garuda Indonesia, tunai APBN-P 2006", nt:"Rp500 M", url:"https://www.google.com/search?q=PP+Nomor+46+Tahun+2006+penyertaan+modal+Garuda+Indonesia", cari:true, ada:false },
     { e:"smf", th:2023, dasar:"PP 56/2023", ket:"Penambahan PMN ke dalam modal saham PT SMF, APBN 2023", nt:"Rp1,53 T", url:"https://www.google.com/search?q=PP+Nomor+56+Tahun+2023+penyertaan+modal+Sarana+Multigriya+Finansial", cari:true, ada:false },
     { e:"smf", th:2026, dasar:"PMN SMF TA 2026", ket:"Alokasi PMN di UU APBN 2026 (UU 17/2025); PP pelaksananya belum ditemukan", nt:"Rp3,6 T", url:"https://www.google.com/search?q=PMN+Sarana+Multigriya+Finansial+2026+Peraturan+Pemerintah", cari:true, ada:false },
-    { e:"lpei", th:1999, dasar:"PP 37/1999", ket:"PMN untuk pendirian Persero di bidang perbankan (PT Bank Ekspor Indonesia, pendahulu LPEI)", nt:"Rp3 T", url:"https://www.google.com/search?q=PP+Nomor+37+Tahun+1999+Bank+Ekspor+Indonesia+penyertaan+modal", cari:true, ada:false },
+    { e:"lpei", th:1999, dasar:"PP 37/1999", pendahulu:true, ket:"PMN untuk pendirian Persero di bidang perbankan (PT Bank Ekspor Indonesia, pendahulu LPEI)", nt:"Rp3 T", url:"https://www.google.com/search?q=PP+Nomor+37+Tahun+1999+Bank+Ekspor+Indonesia+penyertaan+modal", cari:true, ada:false },
     { e:"lpei", th:2020, dasar:"PP 40/2020", ket:"Penambahan PMN ke dalam modal LPEI, APBN 2020 (Rp4 T usaha + Rp1 T penugasan khusus)", nt:"Rp5 T", url:"https://www.google.com/search?q=PP+Nomor+40+Tahun+2020+penyertaan+modal+LPEI", cari:true, ada:false },
     { e:"lpei", th:2020, dasar:"PP 78/2020", ket:"Penambahan PMN ke dalam modal LPEI dalam rangka PEN, APBN 2020", nt:"Rp5 T", url:"https://www.google.com/search?q=PP+Nomor+78+Tahun+2020+penyertaan+modal+LPEI", cari:true, ada:false },
     { e:"pii", th:2017, dasar:"PP 57/2017", ket:"Penambahan PMN ke dalam modal saham PT PII, APBN 2017", nt:"Rp1 T", url:"https://www.google.com/search?q=PP+Nomor+57+Tahun+2017+penyertaan+modal+Penjaminan+Infrastruktur+Indonesia", cari:true, ada:false },
@@ -179,12 +196,66 @@ a.unduh{font-size:12.5px;color:var(--tosca);font-weight:700;text-decoration:none
   }
   const nilaiKira = t => { if (!t) return 0; const m = t.replace('−','-').match(/(-?)Rp([\d.,]+)\s*(T|M|rb)/); if (!m) return 0;
     const v = parseFloat(m[2].replace(/\./g,'').replace(',','.')) * ({T:1e12, M:1e9, rb:1e3})[m[3]]; return m[1] ? -v : v; };
+  // ---------- grafik akumulasi ----------
+  const rpS = v => { const a = Math.abs(v); const t = a >= 1e12 ? (v/1e12).toLocaleString('id-ID',{maximumFractionDigits:2}) + ' T' : (v/1e9).toLocaleString('id-ID',{maximumFractionDigits:1}) + ' M'; return 'Rp' + t; };
+  function titikPT(k) {
+    const r = ROWS.filter(x => x.e === k && x.th && !x.info && !x.pendahulu && !/TA 2026/.test(x.dasar));
+    const per = {};
+    r.forEach(x => { const v = x.nilai || nilaiKira(x.nt); (per[x.th] ||= { th:x.th, v:0, pp:[], cek:true, kosong:false });
+      const o = per[x.th]; o.v += v; o.pp.push({ d:x.dasar, v, ada:x.ada, kosong:!v }); if (!x.ada) o.cek = false; if (!v) o.kosong = true; });
+    let kum = 0; return Object.values(per).sort((a,b) => a.th - b.th).map(o => (kum += o.v, { ...o, kum }));
+  }
+  function niceMax(v) { const p = Math.pow(10, Math.floor(Math.log10(v))); for (const m of [1,2,2.5,5,10]) if (m*p >= v) return m*p; return 10*p; }
+  function svgPT(e, W) {
+    const d = titikPT(e.k);
+    const H = 230, R = 18, T = 14, B = 30;
+    const x0 = Math.min(d[0].th, 2005) - 1, L = W < 500 ? 56 : 70, x1 = 2026;
+    const ym = niceMax(Math.max(...d.map(o => o.kum)) * 1.08);
+    const X = t => L + (t - x0) / (x1 - x0) * (W - L - R), Y = v => T + (1 - v / ym) * (H - T - B);
+    let path = `M${X(x0)},${Y(0)}`; let prev = 0;
+    d.forEach(o => { path += ` H${X(o.th)} V${Y(o.kum)}`; prev = o.kum; }); path += ` H${X(x1)}`;
+    const area = path + ` V${Y(0)} Z`;
+    const ys = [0, .25, .5, .75, 1].map(f => f * ym);
+    const span = x1 - x0, stepT = span > 40 ? 10 : 5;
+    const xs = []; for (let t = Math.ceil(x0 / stepT) * stepT; t <= x1; t += stepT) xs.push(t);
+    const grid = ys.map(v => `<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" class="g-grid"/><text x="${L-8}" y="${Y(v)+4}" class="g-ax" text-anchor="end">${v ? rpS(v) : '0'}</text>`).join('')
+      + xs.map(t => `<text x="${X(t)}" y="${H-8}" class="g-ax" text-anchor="middle">${t}</text>`).join('');
+    const dots = d.map(o => `<circle cx="${X(o.th)}" cy="${Y(o.kum)}" r="5" class="${o.cek ? 'g-dot' : 'g-dot g-kira'}"/>`).join('');
+    const akhir = d[d.length - 1];
+    const lbl = `<text x="${Math.min(X(akhir.th) + 8, W - R - 4)}" y="${Y(akhir.kum) - 9}" class="g-lbl" text-anchor="${X(akhir.th) > W - 160 ? 'end' : 'start'}">${rpS(akhir.kum)}</text>`;
+    const hits = d.map((o, i) => { const a = i ? (X(d[i-1].th) + X(o.th)) / 2 : L, b = i < d.length - 1 ? (X(o.th) + X(d[i+1].th)) / 2 : W - R;
+      return `<rect x="${a}" y="${T}" width="${Math.max(b - a, 1)}" height="${H-T-B}" class="g-hit" data-i="${i}"/>`; }).join('');
+    GDATA[e.k] = d.map(o => ({ ...o, px: X(o.th), py: Y(o.kum) }));
+    return `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Akumulasi PMN ${e.nm}, ${rpS(akhir.kum)} per ${akhir.th}">
+      ${grid}<path d="${area}" class="g-area"/><path d="${path}" class="g-line"/><line class="g-cross" x1="0" x2="0" y1="${T}" y2="${H-B}" style="display:none"/>${dots}${lbl}${hits}</svg><div class="g-tip" hidden></div>`;
+  }
+  function grafik(e) {
+    const d = titikPT(e.k); if (!d.length) return '';
+    return `<figure class="g" data-k="${e.k}"><figcaption><span class="no-t">Grafik ${ENT.indexOf(e) + 1}.</span> Akumulasi PMN pada ${e.jn}</figcaption>
+      <div class="g-wrap"></div>
+      <div class="g-leg"><span><i class="g-sw"></i>naskah di pustaka</span><span><i class="g-sw g-kira"></i>nilai dari pencarian, belum dicek</span>${d.some(o => o.kosong) ? '<span>• ada PMN yang nilainya belum diketahui (dihitung 0)</span>' : ''}</div></figure>`;
+  }
+  function gambar() {
+    document.querySelectorAll('.g').forEach(f => { const w = f.querySelector('.g-wrap'); const e = ENT.find(x => x.k === f.dataset.k); w.innerHTML = svgPT(e, Math.max(300, w.clientWidth)); });
+  }
+  let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(gambar, 150); });
+  const GDATA = {};
+  document.addEventListener('mousemove', ev => {
+    const h = ev.target.closest('.g-hit'); document.querySelectorAll('.g-tip').forEach(t => { if (!h || !t.closest('.g').contains(h)) t.hidden = true; });
+    document.querySelectorAll('.g-cross').forEach(c => { if (!h || !c.closest('.g').contains(h)) c.style.display = 'none'; });
+    if (!h) return;
+    const fig = h.closest('.g'), o = GDATA[fig.dataset.k][+h.dataset.i], tip = fig.querySelector('.g-tip'), wrap = fig.querySelector('.g-wrap');
+    const cr = fig.querySelector('.g-cross'); cr.setAttribute('x1', o.px); cr.setAttribute('x2', o.px); cr.style.display = '';
+    tip.innerHTML = `<b>${o.th}</b>${o.pp.map(p => `<div>${p.d}: ${p.kosong ? 'nilai belum diketahui' : (p.v < 0 ? '−' : '+') + rpS(Math.abs(p.v))}${p.ada ? '' : ' <span class="kira">(belum dicek)</span>'}</div>`).join('')}<div class="g-tk">Akumulasi: <b>${rpS(o.kum)}</b></div>`;
+    tip.hidden = false; const w = wrap.clientWidth, px = o.px;
+    tip.style.left = (px > w * 0.6 ? px - tip.offsetWidth - 12 : px + 12) + 'px'; tip.style.top = Math.max(0, o.py - tip.offsetHeight / 2) + 'px';
+  });
   function tabel() {
     const ents = ENT.filter(e => pilih === 'semua' || e.k === pilih);
     document.getElementById('tabel').innerHTML = ents.map(e => {
       const r = ROWS.filter(x => x.e === e.k);
       const tot = r.filter(x => x.ada && x.nilai && !x.info).reduce((a, x) => a + x.nilai, 0);
-      const kira = r.filter(x => !x.info && !/TA 2026/.test(x.dasar)).reduce((a, x) => a + (x.nilai || nilaiKira(x.nt)), 0);
+      const kira = r.filter(x => !x.info && !x.pendahulu && !/TA 2026/.test(x.dasar)).reduce((a, x) => a + (x.nilai || nilaiKira(x.nt)), 0);
       const baris = r.map(x => {
         const dasar = x.ada && x.id && !x.idKet
           ? go(x.id, x.dasar.split(' jo. ')[0]) + (x.id2 ? ' jo. ' + go(x.id2, x.dasar.split(' jo. ')[1]) : '')
@@ -195,13 +266,13 @@ a.unduh{font-size:12.5px;color:var(--tosca);font-weight:700;text-decoration:none
           <td data-l="Dasar hukum">${dasar}</td><td data-l="Sumber / TA" class="ket">${x.sumber || '—'}</td>
           <td data-l="Nilai" class="rp">${nilai}</td><td data-l="Bentuk" class="ket">${x.bentuk || '—'}</td><td data-l="Keterangan" class="ket">${ket}</td></tr>`;
       }).join('');
-      return `<section class="pt"><h3><span class="no-t">Tabel ${ENT.indexOf(e) + 1}.</span> PMN pada ${e.jn}</h3>
+      return `<section class="pt">${grafik(e)}<h3><span class="no-t">Tabel ${ENT.indexOf(e) + 1}.</span> PMN pada ${e.jn}</h3>
         <div class="pt-sum">Tercatat di pustaka: <b>${tot ? rp(tot) : '—'}</b> • Perkiraan seluruh PMN (termasuk nilai kuning): <b class="kira">${kira ? rp(kira) : '—'}</b> • ${r.length} baris</div>
         <div class="kartu"><table><thead><tr><th>Tahun</th><th>Dasar hukum</th><th>Sumber / TA</th><th class="rp">Nilai</th><th>Bentuk</th><th>Keterangan</th></tr></thead>
         <tbody>${baris}</tbody></table></div></section>`;
     }).join('');
   }
-  function semua() { ringkas(); chips(); tabel(); }
+  function semua() { ringkas(); chips(); tabel(); gambar(); }
   document.addEventListener('click', e => {
     const g = e.target.closest('[data-go]');
     if (g) { try { sessionStorage.setItem('probis_tab', 'sdsn'); sessionStorage.setItem('probis_open_doc', g.dataset.go); } catch {} location.href = 'index.html'; return; }
