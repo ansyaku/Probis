@@ -50,13 +50,14 @@ window.TOPIK = [
       { nama: 'Pendanaan lingkungan hidup (BPDLH)', items: ['pmk-176-2023', 'pp-46-2017', 'perpres-77-2018', 'pmk-124-2020', 'pmk-28-2025'] },
       { nama: 'Kebencanaan', items: ['uu-24-2007', 'perka-bnpb-2-2012', 'pp-21-2008', 'pmk-29-2024', 'pmk-28-2025'] }
     ] },
-  { key: 'fiskal', nama: 'Fiskal', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara dan perbendaharaan, belanja, subsidi dan PSO, dan SOP Kementerian Keuangan',
+  { key: 'fiskal', nama: 'Fiskal', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara dan perbendaharaan, belanja, subsidi dan PSO, Badan Layanan Umum, dan SOP Kementerian Keuangan',
     sub: [
       { nama: 'Subsidi pupuk', items: ['satu-pmk-68-2016', 'pmk-68-2016', 'pmk-47-2025', 'pmk-19-2026', 'satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026'] },
       { nama: 'Keuangan negara dan perbendaharaan', items: ['uu-17-2003', 'uu-1-2004', 'uu-15-2004', 'pp-39-2007', 'pp-23-2005', 'pp-74-2012', 'pp-71-2010', 'pp-8-2006', 'pp-50-2018', 'perpres-75-2021', 'pmk-67-2026', 'pmk-147-2021', 'pp-60-2008', 'pmk-222-2021', 'kmk-105-2022', 'pmk-10-2015', 'pmk-255-2015', 'pmk-100-2025', 'pp-45-2013', 'pmk-129-2020', 'pmk-202-2022', 'pmk-76-2025', 'satu-pmk-129-2020'] },
       { nama: 'Subsidi, kompensasi, dan kewajiban pelayanan publik (PSO)', items: ['pmk-20-2025', 'pmk-166-2023', 'pmk-73-2025', 'pmk-2-2024', 'pmk-97-2022', 'pmk-84-2016', 'pmk-173-2013', 'permenhub-55-2019', 'permenhub-73-2019'] },
       { nama: 'Organisasi, proses bisnis, dan SOP Kementerian Keuangan', items: ['satu-pmk-131-2015', 'pmk-131-2015', 'pmk-128-2020', 'kmk-158-2020', 'kmk-269-2021'] },
-      { nama: 'Keanggotaan dan kontribusi pada organisasi internasional', items: ['perpres-30-2019', 'keppres-13-2023', 'permenlu-8-2023'] }
+      { nama: 'Keanggotaan dan kontribusi pada organisasi internasional', items: ['perpres-30-2019', 'keppres-13-2023', 'permenlu-8-2023'] },
+      { nama: 'Badan Layanan Umum (BLU)', items: ['pp-23-2005', 'pp-74-2012', 'satu-pmk-129-2020', 'pmk-129-2020', 'pmk-202-2022', 'pmk-76-2025', 'pmk-54-2024'] }
     ] },
   { key: 'pembiayaan', nama: 'Pembiayaan & Utang Negara', ikon: '💹', warna: '#2f5d8a', ket: 'Surat utang negara, SBSN, pinjaman dan hibah, defisit, lindung nilai, penjaminan pemerintah, dan KPBU',
     sub: [
