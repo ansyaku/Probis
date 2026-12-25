@@ -1447,6 +1447,7 @@
       { id: 'permenkes-6-2026', level: 'lainnya', num: 'Permenkes 6/2026', year: 2026, title: 'Rumah Sakit', sub: '36 hal • 15 BAB • 85 Pasal • pelaksanaan PP 28/2024 • mencabut sejumlah peraturan rumah sakit lama • tanpa lampiran • teks asli PDF', ready: true },
             { id: 'permenkes-6-2022', level: 'lainnya', num: 'Permenkes 6/2022', year: 2022, title: 'Penggunaan Jasa Pelayanan Kesehatan dan Dukungan Biaya Operasional Pelayanan Kesehatan dalam Pemanfaatan Dana Kapitasi JKN pada FKTP Milik Pemerintah Daerah', sub: '29 hal • VII BAB • 18 Pasal • lampiran dimuat • mencabut Permenkes 21/2016', ready: true },
             { id: 'permendagri-79-2018', level: 'lainnya', num: 'Permendagri 79/2018', year: 2018, title: 'Badan Layanan Umum Daerah', sub: '53 hal • XVIII BAB • 108 Pasal • mencabut Permendagri 61/2007 • PDF tanpa lampiran format • OCR ulang, dikoreksi Claude', ready: true },
+            { id: 'per-11-pj-2025', level: 'lainnya', num: 'PER-11/PJ/2025', year: 2025, title: 'Ketentuan Pelaporan Pajak Penghasilan, Pajak Pertambahan Nilai, Pajak Penjualan atas Barang Mewah, dan Bea Meterai dalam Rangka Pelaksanaan Sistem Inti Administrasi Perpajakan', sub: '119 hal • 147 Pasal • teks asli PDF, dirapikan Claude', ready: true },
             { id: 'pmk-174-2023', level: 'pmk-kmk', num: 'PMK 174/2023', year: 2023, title: 'Sistem Akuntansi dan Pelaporan Keuangan Investasi Pemerintah', sub: '274 hal • 14 Pasal • lampiran • dikonversi agy dari pindaian, dirapikan Claude', ready: true },
             { id: 'pmk-175-2023', level: 'pmk-kmk', num: 'PMK 175/2023', year: 2023, title: 'Sistem Akuntansi dan Pelaporan Keuangan Transaksi Khusus', sub: '363 hal • 24 Pasal • lampiran • dikonversi agy dari pindaian, dirapikan Claude', ready: true },
             { id: 'pmk-97-2025', level: 'pmk-kmk', num: 'PMK 97/2025', year: 2025, title: 'Peta Kapasitas Fiskal Daerah', sub: '26 hal • 6 Pasal • lampiran 546 daerah • teks dan tabel PDF, dirapikan Claude', ready: true },
@@ -2463,7 +2464,7 @@
     // Jenis rinci dari nomor naskah, untuk panel filter kiri. Satu Naskah ikut dihitung di jenis asalnya.
     const JENIS_RINCI = [
       ['Pusat', 'UU', /^UU\b/], ['Pusat', 'Perpu', /^Perpu\b/], ['Pusat', 'PP', /^(Satu Naskah )?PP\b/], ['Pusat', 'Perpres', /^Perpres\b/], ['Pusat', 'Keppres / Inpres', /^(Keppres|Inpres)\b/],
-      ['Kementerian Keuangan', 'PMK / KMK', /^(PMK|KMK|Perber Menkeu)/], ['Kementerian Keuangan', 'Perirjen / Kepirjen', /^(PER|KEP)-[^/]*\/IJ\//], ['Kementerian Keuangan', 'Perdirjen (BC, KN)', /^(PER-[^/]*\/BC\/|Perdirjen)/],
+      ['Kementerian Keuangan', 'PMK / KMK', /^(PMK|KMK|Perber Menkeu)/], ['Kementerian Keuangan', 'Perirjen / Kepirjen', /^(PER|KEP)-[^/]*\/IJ\//], ['Kementerian Keuangan', 'Perdirjen (BC, PJ, KN)', /^(PER-[^/]*\/(BC|PJ)\/|Perdirjen)/],
       ['Kementerian Keuangan', 'SE / Nota Dinas', /^(SE-|ND-)/], ['Kementerian Keuangan', 'SOP', /^SOP-/],
       ['Kementerian / Lembaga', 'Permen / Kepmen ESDM', /ESDM/], ['Kementerian / Lembaga', 'Permendagri', /^Permendagri/], ['Kementerian / Lembaga', 'Permendag / Kepmendag', /^(Permendag|Kepmendag)\b/],
       ['Kementerian / Lembaga', 'Permenhub', /^Permenhub/], ['Kementerian / Lembaga', 'Permenkes / Kepmenkes', /^(Permenkes|Kepmenkes)\b/], ['Kementerian / Lembaga', 'Perkonsil / Kep KKI', /^(Perkonsil|Kep (Ketua )?KKI)\b/], ['Kementerian / Lembaga', 'Permen LHK / Kehutanan', /^(Permen LHK|Permenhut)/],
@@ -2843,7 +2844,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261226-3`;
+        s.src = `data/${folder}/${id}.js?v=20261226-4`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3087,6 +3088,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261226-1"></script>
+  <script src="assets/topik.js?p=20261226-2"></script>
 </body>
 </html>

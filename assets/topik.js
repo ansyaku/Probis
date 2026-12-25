@@ -90,7 +90,7 @@ window.TOPIK = [
     ] },
   { key: 'perpajakan', nama: 'Perpajakan', ikon: '🧾', warna: '#6b3d8a', ket: 'Ketentuan umum perpajakan, PPh, PPN dan PPnBM, bea meterai, pajak daerah, fasilitas, dan pajak minimum global',
     sub: [
-      { nama: 'Ketentuan umum dan tata cara perpajakan', items: ['satu-uu-6-1983', 'uu-7-2021', 'satu-pmk-81-2024', 'pmk-81-2024', 'pmk-54-2025', 'pmk-1-2026', 'pmk-15-2025', 'pmk-111-2025', 'pmk-172-2023', 'pmk-58-2022', 'pmk-129-2023', 'pmk-18-2021', 'pp-50-2022', 'perpres-40-2018', 'pmk-108-2025', 'uu-14-2002', 'pmk-28-2026', 'pmk-17-2025', 'satu-pmk-118-2024', 'pmk-118-2024', 'pmk-71-2026', 'pmk-177-2022', 'pmk-142-2023', 'pp-9-2021', 'pmk-79-2023', 'pmk-2-2023'] },
+      { nama: 'Ketentuan umum dan tata cara perpajakan', items: ['satu-uu-6-1983', 'uu-7-2021', 'satu-pmk-81-2024', 'pmk-81-2024', 'pmk-54-2025', 'pmk-1-2026', 'pmk-15-2025', 'pmk-111-2025', 'pmk-172-2023', 'pmk-58-2022', 'pmk-129-2023', 'pmk-18-2021', 'pp-50-2022', 'perpres-40-2018', 'pmk-108-2025', 'uu-14-2002', 'pmk-28-2026', 'pmk-17-2025', 'satu-pmk-118-2024', 'pmk-118-2024', 'pmk-71-2026', 'pmk-177-2022', 'pmk-142-2023', 'pp-9-2021', 'pmk-79-2023', 'pmk-2-2023', 'per-11-pj-2025'] },
       { nama: 'Penagihan pajak', items: ['satu-uu-19-1997', 'uu-19-1997', 'uu-19-2000', 'pmk-61-2023', 'pp-137-2000'] },
       { nama: 'PPh (umum)', items: ['satu-uu-7-1983', 'satu-pp-55-2022', 'pp-55-2022', 'pp-20-2026', 'pmk-66-2023', 'pmk-72-2023', 'pmk-96-2009', 'pmk-169-2015', 'pmk-74-2024', 'pp-19-2009', 'pp-49-2021', 'pmk-82-2009', 'pmk-14-2011', 'pp-9-2021'] },
       { nama: 'PPh 15', items: ['kmk-416-1996', 'kmk-417-1996', 'kmk-475-1996', 'kmk-634-1994', 'kmk-543-2002'] },
