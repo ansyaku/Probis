@@ -99,6 +99,7 @@ window.TOPIK = [
       { nama: 'Bea meterai', items: ['uu-10-2020', 'pmk-78-2024', 'pp-86-2021'] },
       { nama: 'Pajak pertambahan nilai dan PPnBM', items: ['satu-pmk-48-2023', 'pmk-48-2023', 'pmk-52-2025', 'satu-uu-8-1983', 'satu-pmk-11-2025', 'pmk-11-2025', 'pmk-53-2025', 'pp-49-2022', 'satu-pp-73-2019', 'pp-73-2019', 'pp-74-2021', 'pp-61-2020', 'pmk-59-2024', 'pp-47-2020', 'pmk-60-2022', 'pmk-131-2024', 'pp-44-2022', 'pmk-50-2025', 'pmk-69-2022'] },
       { nama: 'Pajak daerah dan retribusi daerah', items: ['uu-1-2022', 'pp-35-2023'] },
+      { nama: 'Pajak Bumi dan Bangunan (PBB)', items: ['satu-pmk-186-2019', 'pmk-186-2019', 'pmk-234-2022', 'pmk-85-2024'] },
       { nama: 'Fasilitas perpajakan di kawasan', items: ['pp-41-2021'] },
       { nama: 'Perpajakan sektor migas dan minerba', items: ['pmk-67-2020', 'satu-pp-79-2010', 'pp-37-2018', 'pp-15-2022', 'pp-41-1982'] }
     ] },
@@ -153,8 +154,10 @@ window.TOPIK = [
   { key: 'spasial', nama: 'Spasial', ikon: '🗺️', warna: '#8a4b2a', ket: 'Agraria, tata ruang, kawasan, dan perkotaan',
     sub: [
       { nama: 'Pertanian, perkebunan, dan lahan pertanian pangan', items: ['uu-39-2014', 'uu-22-2019', 'uu-41-2009', 'satu-pp-26-2021', 'pp-26-2021', 'pp-52-2023', 'perpres-40-2023', 'perpres-16-2025', 'satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026', 'pmk-10-2026'] },
-      { nama: 'Agraria dan pertanahan', items: ['uu-5-1960', 'uu-2-2012', 'pp-18-2021', 'pp-19-2021', 'pp-39-2023', 'pp-64-2021', 'pp-24-1997', 'perber-186-2009'] },
+      { nama: 'Agraria dan pertanahan', items: ['uu-5-1960', 'uu-2-2012', 'pp-18-2021', 'pp-19-2021', 'pp-39-2023', 'pp-64-2021', 'pp-24-1997', 'perber-186-2009', 'uu-4-1996', 'permen-atr-5-2020', 'permen-atr-25-2016', 'pmk-180-2021', 'pp-48-2025', 'perpres-100-2026', 'perpres-113-2021', 'pp-124-2021', 'pp-61-2022'] },
+      { nama: 'Pengadaan tanah untuk kepentingan umum dan pendanaannya', items: ['perpres-66-2020', 'satu-pmk-139-2020', 'pmk-139-2020', 'pmk-95-2023', 'satu-pmk-13-2013', 'pmk-13-2013', 'pmk-10-2016'] },
       { nama: 'Tata ruang', items: ['uu-26-2007', 'pp-34-2026'] },
+      { nama: 'Informasi geospasial dan Kebijakan Satu Peta', items: ['satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perpres-27-2014', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025'] },
       { nama: 'Kawasan khusus', items: ['satu-uu-39-2009', 'uu-39-2009', 'satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
       { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011', 'uu-4-2016', 'satu-pp-25-2020', 'pp-25-2020', 'pp-21-2024', 'pmk-111-2021'] },
       { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021'] }
@@ -199,7 +202,7 @@ window.TOPIK = [
       { nama: 'Sistem Pemerintahan Berbasis Elektronik', items: ['perpres-95-2018', 'perpres-132-2022', 'pmk-110-2024'] },
       { nama: 'Pos, telekomunikasi, dan penyiaran', items: ['pp-46-2021', 'pp-52-2000', 'satu-per-13-bc-2021', 'permenkominfo-1-2020'] },
       { nama: 'Keterbukaan informasi publik dan kearsipan', items: ['uu-14-2008', 'pp-61-2010', 'uu-43-2009', 'pp-28-2012'] },
-      { nama: 'Statistik, satu data, dan informasi geospasial', items: ['uu-28-2026', 'uu-16-1997', 'pp-51-1999', 'uu-4-2011', 'pp-45-2021', 'perbps-5-2020', 'perbps-10-2023', 'inpres-4-2025'] }
+      { nama: 'Statistik, satu data, dan informasi geospasial', items: ['uu-28-2026', 'uu-16-1997', 'pp-51-1999', 'uu-4-2011', 'pp-45-2021', 'perbps-5-2020', 'perbps-10-2023', 'inpres-4-2025', 'perpres-27-2014', 'satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025', 'kepka-bps-846-2024', 'perbps-4-2020', 'perbps-4-2019', 'perbps-2-2019', 'pp-13-2024', 'permenkominfo-1-2023'] }
     ] },
   { key: 'pengawasan', nama: 'Pengawasan Intern', ikon: '🔍', warna: '#2b5d6e', ket: 'Tata kelola pengawasan intern Kemenkeu dan pedoman Inspektorat Jenderal',
     sub: [
