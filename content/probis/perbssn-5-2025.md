@@ -5,7 +5,7 @@ nomor: "Peraturan BSSN Nomor 5 Tahun 2025"
 tahun: 2025
 judul: "Peta Jalan Pelindungan Infrastruktur Informasi Vital Sektor Administrasi Pemerintahan Tahun 2025-2029"
 status: "Berlaku"
-catatan: "Konversi Python dari teks PDF asli, tabel diekstrak dengan PyMuPDF."
+catatan: "Konversi Python dari teks PDF asli; format dirapikan dan tabel disusun ulang dari PDF (25 Des 2026)."
 sumber_pdf: "Peraturan BSSN Nomor 5 Tahun 2025 - Peta Jalan Pelindungan Infrastruktur Informasi Vital Sektor Administrasi Pemerintahan Tahun 2025-2029.pdf"
 halaman: 30
 ---
@@ -46,11 +46,11 @@ d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, d
 
 **Menetapkan:**
 
-PERATURAN BADAN SIBER DAN SANDI NEGARA TENTANG
+PERATURAN BADAN SIBER DAN SANDI NEGARA TENTANG PETA JALAN PELINDUNGAN INFRASTRUKTUR INFORMASI VITAL SEKTOR ADMINISTRASI PEMERINTAHAN TAHUN 2025-2029.
 
-**PETA JALAN PELINDUNGAN INFRASTRUKTUR INFORMASI VITAL SEKTOR ADMINISTRASI PEMERINTAHAN TAHUN 2025-**
+### Pasal 1
 
-2029. Pasal 1 Dalam Peraturan Badan ini yang dimaksud dengan:
+Dalam Peraturan Badan ini yang dimaksud dengan:
 
 1. Infrastruktur Informasi Vital yang selanjutnya disingkat IIV adalah sistem elektronik yang memanfaatkan teknologi informasi dan/atau teknologi operasional, baik berdiri sendiri maupun saling bergantung dengan sistem elektronik lainnya dalam menunjang sektor strategis, yang jika terjadi gangguan, kerusakan, dan/atau kehancuran pada infrastruktur dimaksud berdampak serius terhadap kepentingan umum, pelayanan publik, pertahanan dan keamanan, atau perekonomian nasional.
 
@@ -68,7 +68,7 @@ PERATURAN BADAN SIBER DAN SANDI NEGARA TENTANG
 
 8. Tim Tanggap Insiden Siber adalah sekelompok orang yang bertanggung jawab menangani Insiden Siber dalam ruang lingkup yang ditentukan terhadapnya.
 
-9. Instansi Penyelenggara Negara adalah institusi legislatif, eksekutif, dan yudikatif di tingkat pusat dan daerah dan instansi lain yang dibentuk dengan peraturan perundangundangan.
+9. Instansi Penyelenggara Negara adalah institusi legislatif, eksekutif, dan yudikatif di tingkat pusat dan daerah dan instansi lain yang dibentuk dengan peraturan perundang-undangan.
 
 10. Kementerian atau Lembaga adalah Instansi Penyelenggara Negara yang bertugas mengawasi dan mengeluarkan pengaturan terhadap sektornya.
 
@@ -84,7 +84,7 @@ b. analisis lingkungan strategis;
 
 c. matriks peta jalan; dan
 
-d. penutup
+d. penutup.
 
 (2) Matriks peta jalan sebagaimana dimaksud pada ayat (1) huruf c terdiri atas:
 
@@ -96,19 +96,17 @@ c. target penerapan Kontrol Keamanan;
 
 d. rencana kerja; dan
 
-e. target dan tahun pencapaian
+e. target dan tahun pencapaian.
 
 (3) Peta jalan pelindungan IIV sektor administrasi pemerintahan sebagaimana dimaksud pada ayat (1) tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Badan ini.
 
-(4) Peta jalan pelindungan IIV sektor administrasi pemerintahan sebagaimana dimaksud pada ayat (3) berlaku dari tahun 2025 sampai dengan tahun 2029
+(4) Peta jalan pelindungan IIV sektor administrasi pemerintahan sebagaimana dimaksud pada ayat (3) berlaku dari tahun 2025 sampai dengan tahun 2029.
 
 ### Pasal 3
 
 (1) Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan melakukan reviu terhadap peta jalan pelindungan IIV sektor administrasi pemerintahan sebagaimana dimaksud dalam Pasal 2 setiap tahun.
 
-(2) Dalam hal berdasarkan hasil reviu sebagaimana dimaksud pada ayat
-
-(1) diperlukan perubahan peta jalan pelindungan IIV sektor administrasi pemerintahan, Kepala Badan menetapkan perubahan peta jalan pelindungan IIV sektor administrasi pemerintahan.
+(2) Dalam hal berdasarkan hasil reviu sebagaimana dimaksud pada ayat (1) diperlukan perubahan peta jalan pelindungan IIV sektor administrasi pemerintahan, Kepala Badan menetapkan perubahan peta jalan pelindungan IIV sektor administrasi pemerintahan.
 
 ### Pasal 4
 
@@ -162,25 +160,39 @@ Peraturan Badan ini mulai berlaku pada tanggal diundangkan.
 
 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Badan ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
-Ditetapkan di Jakarta pada tanggal 17 Februari 2025
+Ditetapkan di Jakarta
+pada tanggal 17 Februari 2025
 
 **KEPALA BADAN SIBER DAN SANDI NEGARA,**
 
-Œ
+ttd.
 
 **HINSA SIBURIAN**
 
-Diundangkan di Jakarta pada tanggal
+Diundangkan di Jakarta
+pada tanggal …
 
-**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM REPUBLIK INDONESIA, DHAHANA PUTRA BERITA NEGARA REPUBLIK INDONESIA TAHUN 2025 NOMOR**
+**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM REPUBLIK INDONESIA,**
+
+ttd.
+
+**DHAHANA PUTRA**
+
+**BERITA NEGARA REPUBLIK INDONESIA TAHUN 2025 NOMOR …**
 
 ---
 
 ## LAMPIRAN
 
-**PERATURAN BADAN SIBER DAN SANDI NEGARA NOMOR 5 TAHUN 2025 TENTANG PETA JALAN PELINDUNGAN INFRASTRUKTUR INFORMASI VITAL SEKTOR ADMINISTRASI PEMERINTAHAN TAHUN 2025-2029 PETA JALAN PELINDUNGAN INFRASTRUKTUR INFORMASI VITAL SEKTOR ADMINISTRASI PEMERINTAHAN TAHUN 2025-2029 I. GAMBARAN UMUM**
+PERATURAN BADAN SIBER DAN SANDI NEGARA<br>NOMOR 5 TAHUN 2025<br>TENTANG<br>PETA JALAN PELINDUNGAN INFRASTRUKTUR INFORMASI VITAL SEKTOR ADMINISTRASI PEMERINTAHAN TAHUN 2025-2029
 
-A. Pendahuluan Presiden telah menetapkan Peraturan Presiden Nomor 82 Tahun 2022 tentang Pelindungan Infrastruktur Informasi Vital sebagai kebijakan nasional yang bertujuan untuk:
+**PETA JALAN PELINDUNGAN INFRASTRUKTUR INFORMASI VITAL SEKTOR ADMINISTRASI PEMERINTAHAN TAHUN 2025-2029**
+
+## I. GAMBARAN UMUM
+
+### A. Pendahuluan
+
+Presiden telah menetapkan Peraturan Presiden Nomor 82 Tahun 2022 tentang Pelindungan Infrastruktur Informasi Vital sebagai kebijakan nasional yang bertujuan untuk:
 
 1. melindungi keberlangsungan penyelenggaraan IIV secara aman, andal, dan tepercaya;
 
@@ -200,13 +212,15 @@ Untuk mengimplementasikan Peraturan Presiden Nomor 82 Tahun 2022 dimaksud dan se
 
 5. Peraturan Badan Siber dan Sandi Negara Nomor 1 Tahun 2024 tentang Pengelolaan Insiden Siber.
 
-Berdasarkan ketentuan peraturan perundang-undangan sebagaimana tersebut diatas, Badan sebagai Kementerian atau Lembaga sektor administrasi pemerintahan bertugas untuk menyusun dan menetapkan peta jalan pelindungan IIV sektor administrasi pemerintahan untuk memberi arah dan langkah perencanaan serta pelaksanaan bagi Penyelenggara IIV sektor administrasi pemerintahan. Adapun peta jalan pelindungan IIV sektor administrasi pemerintahan tersebut disusun dengan mengacu pada Peraturan Badan Siber dan Sandi Negara Nomor 8 Tahun 2023 tentang Kerangka Kerja Pelindungan Infrastruktur Informasi Vital yang ruang lingkupnya mengatur mengenai penyelenggaraan pelindungan IIV, pembinaan dan pengawasan, dan teknologi pelindungan
+Berdasarkan ketentuan peraturan perundang-undangan sebagaimana tersebut diatas, Badan sebagai Kementerian atau Lembaga sektor administrasi pemerintahan bertugas untuk menyusun dan menetapkan peta jalan pelindungan IIV sektor administrasi pemerintahan untuk memberi arah dan langkah perencanaan serta pelaksanaan bagi Penyelenggara IIV sektor administrasi pemerintahan. Adapun peta jalan pelindungan IIV sektor administrasi pemerintahan tersebut disusun dengan mengacu pada Peraturan Badan Siber dan Sandi Negara Nomor 8 Tahun 2023 tentang Kerangka Kerja Pelindungan Infrastruktur Informasi Vital yang ruang lingkupnya mengatur mengenai penyelenggaraan pelindungan IIV, pembinaan dan pengawasan, dan teknologi pelindungan IIV.
 
-**IIV. B.**
+### B. Tujuan
 
-Tujuan Peta jalan pelindungan IIV sektor administrasi pemerintahan bertujuan untuk menjadi acuan bagi Penyelenggara IIV dalam penyelenggaraan pelindungan IIV sektor administrasi pemerintahan tahun 2025-2029.
+Peta jalan pelindungan IIV sektor administrasi pemerintahan bertujuan untuk menjadi acuan bagi Penyelenggara IIV dalam penyelenggaraan pelindungan IIV sektor administrasi pemerintahan tahun 2025-2029.
 
-C. Ruang Lingkup Peta jalan pelindungan IIV sektor administrasi pemerintahan memuat:
+### C. Ruang Lingkup
+
+Peta jalan pelindungan IIV sektor administrasi pemerintahan memuat:
 
 1. gambaran umum;
 
@@ -222,11 +236,13 @@ C. Ruang Lingkup Peta jalan pelindungan IIV sektor administrasi pemerintahan mem
 
 7. penutup.
 
-**II. ANALISIS LINGKUNGAN STRATEGIS PENYELENGGARAAN PELINDUNGAN IIV SEKTOR ADMINISTRASI PEMERINTAHAN**
+## II. ANALISIS LINGKUNGAN STRATEGIS PENYELENGGARAAN PELINDUNGAN IIV SEKTOR ADMINISTRASI PEMERINTAHAN
 
 Analisis lingkungan strategis penyelenggaraan pelindungan IIV sektor administrasi pemerintahan dimaksudkan untuk memberi gambaran kondisi penerapan Kontrol Keamanan saat ini di sektor administrasi pemerintahan. Analisis lingkungan strategis penyelenggaraan pelindungan IIV dilaksanakan dengan kegiatan:
 
-A. Karakteristik Layanan Vital di Sektor Administrasi Pemerintahan dan Sistem Elektronik yang Menunjang Layanan Tersebut Layanan vital di sektor administrasi pemerintahan merupakan layanan yang secara proses bisnis diselenggarakan oleh Instansi Penyelenggara Negara. Adapun penentuan layanan vital dimaksud dilakukan dengan mempertimbangkan karakteristik sebagai berikut:
+### A. Karakteristik Layanan Vital di Sektor Administrasi Pemerintahan dan Sistem Elektronik yang Menunjang Layanan Tersebut
+
+Layanan vital di sektor administrasi pemerintahan merupakan layanan yang secara proses bisnis diselenggarakan oleh Instansi Penyelenggara Negara. Adapun penentuan layanan vital dimaksud dilakukan dengan mempertimbangkan karakteristik sebagai berikut:
 
 1. layanan administrasi pemerintahan melalui Sistem Elektronik yang diselenggarakan secara berbagi pakai oleh Instansi Penyelenggara Negara;
 
@@ -234,7 +250,7 @@ A. Karakteristik Layanan Vital di Sektor Administrasi Pemerintahan dan Sistem El
 
 3. layanan yang diselenggarakan untuk menyimpan dan/atau mengelola data dan informasi yang harus terjaga kerahasiaannya, integritasnya, dan/atau terjamin ketersediaannya;
 
-4. layanan yang diselenggarakan melalui Sistem Elektronik untuk menyimpan data kependudukan sesuai ketentuan perundangundangan;
+4. layanan yang diselenggarakan melalui Sistem Elektronik untuk menyimpan data kependudukan sesuai ketentuan perundang-undangan;
 
 5. penyelenggaraan layanan yang bersifat penyedia tunggal atau posisi dominan;
 
@@ -254,7 +270,9 @@ Selain itu, penyelenggaraan layanan vital juga dapat melibatkan penyelenggara Si
 
 Karena itu, aspek penyelenggaraan pelindungan IIV juga harus diterapkan pada infrastruktur milik atau yang dikelola penyelenggara Sistem Elektronik lingkup privat tersebut.
 
-B. Analisis Dampak yang Mungkin Timbul dari Gangguan Terhadap Layanan Vital dan Sistem Elektronik yang Menunjang Layanan Tersebut Penyelenggaraan layanan vital di sektor administrasi pemerintahan menghadapi ancaman Keamanan Siber yang berdampak pada kerahasiaan, keutuhan, dan ketersediaan informasi elektronik dan/atau dokumen elektronik. Sumber ancaman tersebut dapat berasal dari internal dan/atau eksternal organisasi yang dapat menimbulkan risiko keamanan dan mengganggu pencapaian tujuan dalam menyelenggarakan layanan bagi masyarakat.
+### B. Analisis Dampak yang Mungkin Timbul dari Gangguan Terhadap Layanan Vital dan Sistem Elektronik yang Menunjang Layanan Tersebut
+
+Penyelenggaraan layanan vital di sektor administrasi pemerintahan menghadapi ancaman Keamanan Siber yang berdampak pada kerahasiaan, keutuhan, dan ketersediaan informasi elektronik dan/atau dokumen elektronik. Sumber ancaman tersebut dapat berasal dari internal dan/atau eksternal organisasi yang dapat menimbulkan risiko keamanan dan mengganggu pencapaian tujuan dalam menyelenggarakan layanan bagi masyarakat.
 
 Merujuk pada laporan tahunan Hasil Monitoring Keamanan Siber Badan Siber dan Sandi Negara tahun 2024, bahwa terdapat 330.527.636 (tiga ratus tiga puluh juta lima ratus dua puluh tujuh ribu enam ratus tiga puluh enam) anomali serangan siber di Indonesia selama kurun waktu tahun 2024. Total anomali tersebut secara garis besar didominasi di sektor administrasi pemerintahan yang terindikasi sebanyak 30.442.122 (tiga puluh juta empat ratus empat puluh dua ribu seratus dua puluh dua) temuan data/informasi kredensial akun dari sistem informasi milik pemerintahan yang dipublikasi di darknet.
 
@@ -282,71 +300,101 @@ Dampak terjadinya gangguan atau kegagalan penyelenggaraan IIV sektor administras
 
 Pendekatan manajemen risiko keamanan dalam penyelenggaraan IIV harus memperhatikan dampak yang dapat terjadi, baik jangka pendek, maupun jangka menengah-panjang untuk memastikan upaya mitigasi dapat diterapkan secara efektif dan efisien.
 
-C. Identifikasi Kegiatan Regulasi Nasional dan/atau Internasional yang Terkait Dalam Operasional Layanan Vital Tersebut Terdapat beberapa Peraturan Perundang-undangan yang mengatur hal ihwal terkait penyelenggaraan pelindungan IIV sektor administrasi pemerintahan, antara lain:
+### C. Identifikasi Kegiatan Regulasi Nasional dan/atau Internasional yang Terkait Dalam Operasional Layanan Vital Tersebut
 
-1. Undang-undang Nomor 9 Tahun 2015 tentang Perubahan Kedua Atas Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (UU Pemda) UU Pemda mengatur mengenai pembagian urusan pemerintahan antara pemerintah pusat, pemerintah daerah provinsi, dan pemerintah daerah kabupaten/kota. Penyelenggaraan layanan di pemerintah daerah diarahkan untuk mempercepat terwujudnya kesejahteraan masyarakat melalui peningkatan pelayanan, pemberdayaan, dan peran serta masyarakat, serta peningkatan daya saing daerah. Dalam rangka mendukung kelancaran fungsi pemerintahan dan pelayanan publik, pemerintah daerah menggunakan Sistem Elektronik dengan memanfaatkan teknologi informasi dan/atau teknologi operasional yang berperan sangat penting dalam proses bisnis penyelenggaraan pemerintahan daerah.
+Terdapat beberapa Peraturan Perundang-undangan yang mengatur hal ihwal terkait penyelenggaraan pelindungan IIV sektor administrasi pemerintahan, antara lain:
+
+1. Undang-undang Nomor 9 Tahun 2015 tentang Perubahan Kedua Atas Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (UU Pemda)
+
+UU Pemda mengatur mengenai pembagian urusan pemerintahan antara pemerintah pusat, pemerintah daerah provinsi, dan pemerintah daerah kabupaten/kota. Penyelenggaraan layanan di pemerintah daerah diarahkan untuk mempercepat terwujudnya kesejahteraan masyarakat melalui peningkatan pelayanan, pemberdayaan, dan peran serta masyarakat, serta peningkatan daya saing daerah. Dalam rangka mendukung kelancaran fungsi pemerintahan dan pelayanan publik, pemerintah daerah menggunakan Sistem Elektronik dengan memanfaatkan teknologi informasi dan/atau teknologi operasional yang berperan sangat penting dalam proses bisnis penyelenggaraan pemerintahan daerah.
 
 Pada konteks pelindungan IIV sektor administrasi pemerintahan pada pemerintah daerah, dapat dikaitkan dengan wewenang pemerintah daerah baik pengaturan urusan pemerintahan absolut maupun urusan pemerintahan konkuren. Urusan pemerintahan absolut merupakan wewenang pemerintah pusat dalam rangka penetapan, pembinaan, dan pengawasan pelaksanaan kebijakan pelindungan IIV secara nasional, sementara untuk implementasi kebijakan pelindungan IIV di daerah kiranya dapat menjadi urusan pemerintahan konkuren.
 
-2. Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik Peraturan Pemerintah Nomor 71 Tahun 2019 ditetapkan untuk mengatur secara menyeluruh pemanfaatan teknologi informasi dan transaksi elektronik di wilayah Indonesia. Dalam peraturan tersebut telah menetapkan bahwa Instansi Penyelenggara Negara dan institusi yang ditunjuk oleh Instansi Penyelenggara Negara merupakan penyelenggara Sistem Elektronik lingkup publik yang wajib menyelenggarakan Sistem Elektronik secara andal dan aman serta bertanggung jawab terhadap beroperasinya Sistem Elektronik sebagaimana mestinya. Sektor administrasi pemerintahan merupakan salah satu sektor dalam penyelenggara Sistem Elektronik lingkup publik yang diwajibkan untuk melindungi data elektronik strategis atau yang mempunyai IIV.
+2. Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik
 
-Penyelenggara Sistem Elektronik di sektor administrasi pemerintahan yang memiliki data elektronik strategis selanjutnya diharuskan membuat dokumen elektronik dan rekam cadang elektroniknya serta menghubungkannya ke pusat data tertentu untuk kepentingan pengamanan data. Ketentuan mengenai kewajiban membuat dokumen elektronik dan rekam cadang elektroniknya serta menghubungkannya ke pusat data tertentu tersebut dilaksanakan sesuai dengan peraturan perundang- undangan.
+Peraturan Pemerintah Nomor 71 Tahun 2019 ditetapkan untuk mengatur secara menyeluruh pemanfaatan teknologi informasi dan transaksi elektronik di wilayah Indonesia. Dalam peraturan tersebut telah menetapkan bahwa Instansi Penyelenggara Negara dan institusi yang ditunjuk oleh Instansi Penyelenggara Negara merupakan penyelenggara Sistem Elektronik lingkup publik yang wajib menyelenggarakan Sistem Elektronik secara andal dan aman serta bertanggung jawab terhadap beroperasinya Sistem Elektronik sebagaimana mestinya. Sektor administrasi pemerintahan merupakan salah satu sektor dalam penyelenggara Sistem Elektronik lingkup publik yang diwajibkan untuk melindungi data elektronik strategis atau yang mempunyai IIV.
 
-3. Peraturan Nomor 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik Peraturan Presiden Nomor 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik ditetapkan untuk mewujudkan tata kelola pemerintahan yang bersih, efektif, transparan, dan akuntabel serta pelayanan publik yang berkualitas dan tepercaya dalam penyelenggaraan layanan berbasis digital yang dilaksanakan oleh penyelenggara Sistem Elektronik pada sektor administrasi pemerintahan serta untuk meningkatkan keterpaduan dan efisiensi Sistem Pemerintahan Berbasis Elektronik (SPBE). Penyelenggaraan SPBE mengacu pada arsitektur SPBE yang terdiri atas domain layanan, proses bisnis, data dan informasi, aplikasi, infrastruktur, dan keamanan.
+Penyelenggara Sistem Elektronik di sektor administrasi pemerintahan yang memiliki data elektronik strategis selanjutnya diharuskan membuat dokumen elektronik dan rekam cadang elektroniknya serta menghubungkannya ke pusat data tertentu untuk kepentingan pengamanan data. Ketentuan mengenai kewajiban membuat dokumen elektronik dan rekam cadang elektroniknya serta menghubungkannya ke pusat data tertentu tersebut dilaksanakan sesuai dengan peraturan perundang-undangan.
+
+3. Peraturan Nomor 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik
+
+Peraturan Presiden Nomor 95 Tahun 2018 tentang Sistem Pemerintahan Berbasis Elektronik ditetapkan untuk mewujudkan tata kelola pemerintahan yang bersih, efektif, transparan, dan akuntabel serta pelayanan publik yang berkualitas dan tepercaya dalam penyelenggaraan layanan berbasis digital yang dilaksanakan oleh penyelenggara Sistem Elektronik pada sektor administrasi pemerintahan serta untuk meningkatkan keterpaduan dan efisiensi Sistem Pemerintahan Berbasis Elektronik (SPBE). Penyelenggaraan SPBE mengacu pada arsitektur SPBE yang terdiri atas domain layanan, proses bisnis, data dan informasi, aplikasi, infrastruktur, dan keamanan.
 
 Dalam rangka menyelenggarakan layanan melalui SPBE, penyelenggara Sistem Elektronik pada sektor administrasi pemerintahan harus menerapkan Keamanan SPBE melalui pemenuhan standar teknis dan prosedur keamanan SPBE.
 
 Pemenuhan keamanan SPBE tersebut harus diterapkan pada aplikasi dan infrastruktur baik yang dikelola secara nasional maupun oleh masing-masing penyelenggara Sistem Elektronik di sektor administrasi pemerintahan.
 
-4. Peraturan Presiden Nomor 132 Tahun 2022 tentang Arsitektur Sistem Pemerintahan Berbasis Elektronik Nasional Peraturan Presiden Nomor 132 Tahun 2022 mengatur mengenai arsitektur SPBE yang diterapkan secara nasional. Peraturan tersebut merupakan langkah strategis yang dilakukan oleh pemerintah Indonesia untuk memperkuat digitalisasi pada sektor administrasi pemerintahan. Tujuan disusunnya arsitektur SPBE nasional ini adalah untuk memberikan panduan dalam pelaksanaan integrasi proses bisnis, data dan informasi, aplikasi SPBE, infrastruktur SPBE, dan keamanan SPBE untuk menghasilkan operasional layanan pemerintah yang terpadu secara nasional. Selain itu, juga untuk mendeskripsikan integrasi proses bisnis, data dan informasi, aplikasi SPBE, infrastruktur SPBE, dan keamanan SPBE untuk menghasilkan layanan pemerintah yang terintegrasi. Melalui peraturan tersebut, Presiden telah menetapkan pula layanan yang termasuk dalam inisiatif strategis.
+4. Peraturan Presiden Nomor 132 Tahun 2022 tentang Arsitektur Sistem Pemerintahan Berbasis Elektronik Nasional
+
+Peraturan Presiden Nomor 132 Tahun 2022 mengatur mengenai arsitektur SPBE yang diterapkan secara nasional. Peraturan tersebut merupakan langkah strategis yang dilakukan oleh pemerintah Indonesia untuk memperkuat digitalisasi pada sektor administrasi pemerintahan. Tujuan disusunnya arsitektur SPBE nasional ini adalah untuk memberikan panduan dalam pelaksanaan integrasi proses bisnis, data dan informasi, aplikasi SPBE, infrastruktur SPBE, dan keamanan SPBE untuk menghasilkan operasional layanan pemerintah yang terpadu secara nasional. Selain itu, juga untuk mendeskripsikan integrasi proses bisnis, data dan informasi, aplikasi SPBE, infrastruktur SPBE, dan keamanan SPBE untuk menghasilkan layanan pemerintah yang terintegrasi. Melalui peraturan tersebut, Presiden telah menetapkan pula layanan yang termasuk dalam inisiatif strategis.
 
 Arsitektur SPBE nasional yang diatur dalam Peraturan Presiden Nomor 132 Tahun 2022 mencakup arah kebijakan dan strategi dalam penyusunan arsitektur SPBE nasional yang memperhatikan keselarasan program pembangunan nasional yang didasarkan pada Rencana Pembangunan Jangka Menengah Nasional 2020-2024, pengarusutamaan transformasi digital, kebijakan satu data Indonesia, serta arah kebijakan dan strategi SPBE. Selain arah kebijakan dan strategi, peraturan tersebut mengatur juga kerangka kerja, referensi, domain, dan inisiatif strategis arsitektur SPBE nasional.
 
-5. Peraturan Presiden Nomor 47 Tahun 2023 tentang Strategi Keamanan Siber Nasional dan Manajemen Krisis Siber Peraturan Presiden Nomor 47 Tahun 2023 tentang Strategi Keamanan Siber Nasional dan Manajemen Krisis Siber ini ditetapkan guna untuk melindungi segenap bangsa dan kepentingan nasional dari penyalahgunaan sumber daya siber dan untuk mempersiapkan secara dini dalam menghadapi krisis siber dan memulihkan situasi dari krisis siber. Strategi Keamanan Siber nasional dan manajemen krisis siber merupakan acuan bagi Instansi Penyelenggara Negara dan pemangku kepentingan untuk mewujudkan kekuatan dan kapabilitas siber dalam rangka mencapai stabilitas Keamanan Siber.
+5. Peraturan Presiden Nomor 47 Tahun 2023 tentang Strategi Keamanan Siber Nasional dan Manajemen Krisis Siber
+
+Peraturan Presiden Nomor 47 Tahun 2023 tentang Strategi Keamanan Siber Nasional dan Manajemen Krisis Siber ini ditetapkan guna untuk melindungi segenap bangsa dan kepentingan nasional dari penyalahgunaan sumber daya siber dan untuk mempersiapkan secara dini dalam menghadapi krisis siber dan memulihkan situasi dari krisis siber. Strategi Keamanan Siber nasional dan manajemen krisis siber merupakan acuan bagi Instansi Penyelenggara Negara dan pemangku kepentingan untuk mewujudkan kekuatan dan kapabilitas siber dalam rangka mencapai stabilitas Keamanan Siber.
 
 Penguatan pelindungan IIV merupakan salah satu fokus area strategi Keamanan Siber nasional yang diatur dalam Peraturan Presiden tersebut, yaitu meliputi penyelenggaraan pelindungan IIV dan peningkatan pembinaan dan pengawasan penyelenggaraan pelindungan IIV. Sektor administrasi pemerintahan memiliki peranan penting dalam pelindungan IIV karena mendukung terselenggaranya strategi Keamanan Siber secara nasional.
 
-6. Peraturan Presiden Nomor 82 Tahun 2023 tentang Percepatan Transformasi Digital dan Keterpaduan Layanan Digital Nasional Peraturan Presiden Nomor 82 Tahun 2023 tentang Percepatan Transformasi Digital dan Keterpaduan Layanan Digital Nasional bertujuan untuk mewujudkan pelayanan publik yang berkualitas dan tepercaya, SPBE dan satu data Indonesia yang terpadu dan menyeluruh, birokrasi dan pelayanan publik yang berkinerja tinggi, penguatan pencegahan korupsi, dan penguatan aspek Keamanan Siber dan keamanan informasi. Guna mewujudkan tujuan tersebut pemerintah melakukan percepatan transformasi digital melalui penyelenggaraan aplikasi SPBE prioritas dengan mengutamakan integrasi dan interoperabilitas.
+6. Peraturan Presiden Nomor 82 Tahun 2023 tentang Percepatan Transformasi Digital dan Keterpaduan Layanan Digital Nasional
+
+Peraturan Presiden Nomor 82 Tahun 2023 tentang Percepatan Transformasi Digital dan Keterpaduan Layanan Digital Nasional bertujuan untuk mewujudkan pelayanan publik yang berkualitas dan tepercaya, SPBE dan satu data Indonesia yang terpadu dan menyeluruh, birokrasi dan pelayanan publik yang berkinerja tinggi, penguatan pencegahan korupsi, dan penguatan aspek Keamanan Siber dan keamanan informasi. Guna mewujudkan tujuan tersebut pemerintah melakukan percepatan transformasi digital melalui penyelenggaraan aplikasi SPBE prioritas dengan mengutamakan integrasi dan interoperabilitas.
 
 Aplikasi SPBE prioritas diselenggarakan untuk mendukung layanan pendidikan terintegrasi, kesehatan terintegrasi, bantuan sosial terintegrasi, administrasi kependudukan yang terintegrasi dengan layanan identitas kependudukan digital, layanan pembayaran terpadu yang terintegrasi, administrasi pemerintahan di bidang aparatur negara yang terintegrasi, portal pelayanan publik, satu data Indonesia, dan layanan kepolisian yang terintegrasi.
 
-7. Peraturan Badan Siber dan Sandi Negara Nomor 8 Tahun 2020 tentang Sistem Pengamanan dalam Penyelenggaraan Sistem Elektronik Peraturan Badan Siber dan Sandi Negara Nomor 8 Tahun 2020 tentang Sistem Pengamanan dalam Penyelenggaraan Sistem Elektronik tersebut menjadi acuan dalam tahap pelaksanaan identifikasi IIV dan operasional layanan vital sektor administrasi pemerintahan. Sistem pengamanan dalam penyelengaraan Sistem Elektronik dilaksanakan melalui sistem manajemen pengamanan informasi yang dalam penerapannya berdasarkan pada asas risiko. Penyelenggara Sistem Elektronik sektor administrasi pemerintahan harus melakukan identifikasi IIV terhadap Sistem Elektronik yang dimiliki dan/atau dikelola dengan langkah awal menentukan kategori Sistem Elektronik sesuai ketentuan pada peraturan ini. Kategori Sistem Elektronik terdiri atas Sistem Elektronik dengan kategori strategis, tinggi, dan rendah. Sistem Elektronik dengan kategori strategis menjadi prioritas untuk dilakukan pengukuran tingkat vitalitas dari Sistem Elektronik yang dikelola.
+7. Peraturan Badan Siber dan Sandi Negara Nomor 8 Tahun 2020 tentang Sistem Pengamanan dalam Penyelenggaraan Sistem Elektronik
 
-8. Peraturan Badan Siber dan Sandi Negara Nomor 4 Tahun 2021 tentang Pedoman Manajemen Keamanan Informasi Sistem Pemerintahan Berbasis Elektronik dan Standar Teknis dan Prosedur Keamanan Sistem Pemerintahan Berbasis Elektronik Pedoman manajemen keamanan informasi merupakan acuan Instansi Penyelenggara Negara dalam melaksanakan serangkaian proses manajemen keamanan informasi yang meliputi penetapan ruang lingkup, penetapan penanggung jawab, perencanaan program kerja keamanan SPBE, dukungan pengoperasian, evaluasi kinerja, dan perbaikan berkelanjutan. Serangkaian proses manajemen keamanan informasi tersebut harus ditetapkan oleh setiap pimpinan Instansi Penyelenggara Negara untuk selanjutnya digunakan sebagai pedoman pelaksanaan keamanan informasi dengan ruang lingkup organisasi. Oleh sebab itu, diharapkan penerapan keamanan tidak hanya sebatas pada ruang lingkup unit kerja atau layanan tertentu.
+Peraturan Badan Siber dan Sandi Negara Nomor 8 Tahun 2020 tentang Sistem Pengamanan dalam Penyelenggaraan Sistem Elektronik tersebut menjadi acuan dalam tahap pelaksanaan identifikasi IIV dan operasional layanan vital sektor administrasi pemerintahan. Sistem pengamanan dalam penyelengaraan Sistem Elektronik dilaksanakan melalui sistem manajemen pengamanan informasi yang dalam penerapannya berdasarkan pada asas risiko. Penyelenggara Sistem Elektronik sektor administrasi pemerintahan harus melakukan identifikasi IIV terhadap Sistem Elektronik yang dimiliki dan/atau dikelola dengan langkah awal menentukan kategori Sistem Elektronik sesuai ketentuan pada peraturan ini. Kategori Sistem Elektronik terdiri atas Sistem Elektronik dengan kategori strategis, tinggi, dan rendah. Sistem Elektronik dengan kategori strategis menjadi prioritas untuk dilakukan pengukuran tingkat vitalitas dari Sistem Elektronik yang dikelola.
+
+8. Peraturan Badan Siber dan Sandi Negara Nomor 4 Tahun 2021 tentang Pedoman Manajemen Keamanan Informasi Sistem Pemerintahan Berbasis Elektronik dan Standar Teknis dan Prosedur Keamanan Sistem Pemerintahan Berbasis Elektronik
+
+Pedoman manajemen keamanan informasi merupakan acuan Instansi Penyelenggara Negara dalam melaksanakan serangkaian proses manajemen keamanan informasi yang meliputi penetapan ruang lingkup, penetapan penanggung jawab, perencanaan program kerja keamanan SPBE, dukungan pengoperasian, evaluasi kinerja, dan perbaikan berkelanjutan. Serangkaian proses manajemen keamanan informasi tersebut harus ditetapkan oleh setiap pimpinan Instansi Penyelenggara Negara untuk selanjutnya digunakan sebagai pedoman pelaksanaan keamanan informasi dengan ruang lingkup organisasi. Oleh sebab itu, diharapkan penerapan keamanan tidak hanya sebatas pada ruang lingkup unit kerja atau layanan tertentu.
 
 Peraturan tersebut juga mengamanatkan agar seluruh Instansi Penyelenggara Negara menerapkan keamanan sesuai standar teknis dan prosedur keamanan yang terdiri atas keamanan data dan informasi, aplikasi baik yang berbasis web maupun mobile, sistem penghubung layanan, jaringan intra dan pusat data nasional.
 
-9. Peraturan Badan Siber dan Sandi Negara Nomor 7 Tahun 2023 tentang Identifikasi Infrastruktur Informasi Vital Penyelenggara Sistem Elektronik memiliki kewajiban untuk melakukan identifikasi IIV secara berkala paling sedikit 1 (satu) kali dalam 1 (satu) tahun. Proses identifikasi IIV ini dilakukan untuk menilai sistem elektronik yang dikelola berdasarkan penentuan kategorisasi Sistem Elektronik dan pengukuran tingkat vitalitas Sistem Elektronik yang dikelola. Mekanisme dalam melakukan identifikasi IIV melibatkan dua pihak, yaitu penyelenggara Sistem Elektronik sebagai pelaksana penilaian mandiri pada Sistem Elektronik yang berpotensi menjadi IIV dan Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan sebagai verifikator atas laporan hasil penilaian mandiri.
+9. Peraturan Badan Siber dan Sandi Negara Nomor 7 Tahun 2023 tentang Identifikasi Infrastruktur Informasi Vital
 
-Identifikasi IIV ini merupakan prosedur yang mengikat dan menjadi tahap awal bagi penyelenggara Sistem Elektronik dalam mengimplementasikan penyelenggaraan
+Penyelenggara Sistem Elektronik memiliki kewajiban untuk melakukan identifikasi IIV secara berkala paling sedikit 1 (satu) kali dalam 1 (satu) tahun. Proses identifikasi IIV ini dilakukan untuk menilai sistem elektronik yang dikelola berdasarkan penentuan kategorisasi Sistem Elektronik dan pengukuran tingkat vitalitas Sistem Elektronik yang dikelola. Mekanisme dalam melakukan identifikasi IIV melibatkan dua pihak, yaitu penyelenggara Sistem Elektronik sebagai pelaksana penilaian mandiri pada Sistem Elektronik yang berpotensi menjadi IIV dan Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan sebagai verifikator atas laporan hasil penilaian mandiri.
 
-IIV. Berdasarkan hasil verifikasi tersebut, maka Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan akan melakukan penetapan IIV dan Penyelenggara IIV bagi penyelenggara Sistem Elektronik yang telah terverifikasi mengoperasikan IIV.
+Identifikasi IIV ini merupakan prosedur yang mengikat dan menjadi tahap awal bagi penyelenggara Sistem Elektronik dalam mengimplementasikan penyelenggaraan IIV. Berdasarkan hasil verifikasi tersebut, maka Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan akan melakukan penetapan IIV dan Penyelenggara IIV bagi penyelenggara Sistem Elektronik yang telah terverifikasi mengoperasikan IIV.
 
-10. Peraturan Badan Siber dan Sandi Negara Nomor 8 Tahun 2023 tentang Kerangka Kerja Pelindungan Infrastruktur Informasi Vital Peraturan ini ditetapkan untuk memberikan pedoman bagi Penyelenggara IIV dalam penyelenggaraan pelindungan IIV di organisasi masing-masing, termasuk sektor administrasi pemerintahan. Pengaturan kerangka kerja dijadikan acuan bagi Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan dalam menyusun serta menetapkan peta jalan pelindungan IIV di sektor administrasi pemerintahan.
+10. Peraturan Badan Siber dan Sandi Negara Nomor 8 Tahun 2023 tentang Kerangka Kerja Pelindungan Infrastruktur Informasi Vital
+
+Peraturan ini ditetapkan untuk memberikan pedoman bagi Penyelenggara IIV dalam penyelenggaraan pelindungan IIV di organisasi masing-masing, termasuk sektor administrasi pemerintahan. Pengaturan kerangka kerja dijadikan acuan bagi Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan dalam menyusun serta menetapkan peta jalan pelindungan IIV di sektor administrasi pemerintahan.
 
 Dalam penyelenggaraan pelindungan IIV, Penyelenggara IIV melaksanakan serangkaian upaya untuk mengendalikan keamanan melalui penerapan Kontrol Keamanan pada IIV sesuai dengan domain identifikasi, proteksi, deteksi, serta penanggulangan dan pemulihan. Pembinaan dan pengawasan penyelenggaraan pelindungan IIV dilakukan untuk memastikan berjalan sesuai dengan peta jalan pelindungan IIV di sektor administrasi pemerintahan. Penyelenggara IIV juga wajib memastikan keamanan perangkat teknologi pelindungan IIV yang digunakan dibuktikan dengan tanda sertifikasi. Tanda sertifikasi dilakukan verifikasi dan/atau rekognisi oleh Badan sesuai dengan ketentuan peraturan perundang-undangan.
 
-11. Peraturan Badan Siber dan Sandi Negara Nomor 9 Tahun 2023 tentang Peningkatan Kapasitas Sumber Daya Manusia di Bidang Keamanan Siber dan Sandi Peningkatan kapasitas sumber daya manusia yang diatur dalam Peraturan ini meliputi penyediaan sumber daya manusia bidang Keamanan Siber dan sandi, peningkatan kompetensi, sertifikasi kompetensi, alih teknologi dan alih keahlian, dan peningkatan budaya kesadaran keamanan informasi.
+11. Peraturan Badan Siber dan Sandi Negara Nomor 9 Tahun 2023 tentang Peningkatan Kapasitas Sumber Daya Manusia di Bidang Keamanan Siber dan Sandi
+
+Peningkatan kapasitas sumber daya manusia yang diatur dalam Peraturan ini meliputi penyediaan sumber daya manusia bidang Keamanan Siber dan sandi, peningkatan kompetensi, sertifikasi kompetensi, alih teknologi dan alih keahlian, dan peningkatan budaya kesadaran keamanan informasi.
 
 Penyelenggara IIV wajib melaksanakan peningkatan kapasitas sumber daya manusia paling sedikit melalui peningkatan kompetensi dan/atau sertifikasi kompetensi, alih teknologi dan alih keahlian, dan peningkatan budaya kesadaran keamanan informasi.
 
 Peningkatan kompetensi dilaksanakan dengan mengacu pada standar kompetensi bidang Keamanan Siber dan sandi yaitu Standar Kompetensi Kerja Nasional Indonesia (SKKNI) bidang Keamanan Siber, standar kompetensi jabatan bidang Keamanan Siber dan sandi, atau standar kompetensi bidang Keamanan Siber dan sandi lainnya.
 
-Sedangkan, untuk sertifikasi kompetensi diperoleh berdasarkan hasil uji kompetensi yang dilaksanakan oleh lembaga sertifikasi profesi yang telah teregister di Badan atau instansi pembina bagi sumber daya manusia bidang Keamanan Siber dan sandi untuk Aparatur Sipil Negara. Dalam hal alih teknologi dan alih keahlian, Penyelenggara IIV harus melaksanakannya sesuai dengan peraturan perundangundangan yang berlaku.
+Sedangkan, untuk sertifikasi kompetensi diperoleh berdasarkan hasil uji kompetensi yang dilaksanakan oleh lembaga sertifikasi profesi yang telah teregister di Badan atau instansi pembina bagi sumber daya manusia bidang Keamanan Siber dan sandi untuk Aparatur Sipil Negara. Dalam hal alih teknologi dan alih keahlian, Penyelenggara IIV harus melaksanakannya sesuai dengan peraturan perundang-undangan yang berlaku.
 
-12. Peraturan Badan Siber dan Sandi Negara Nomor 10 Tahun 2023 tentang Pengukuran Tingkat Kematangan Keamanan Siber Peraturan Badan Siber dan Sandi Negara Nomor 10 Tahun 2023 tentang Pengukuran Tingkat Kematangan Keamanan Siber mengatur mengenai pelaksanaan, pelaporan, dan verifikasi pengukuran tingkat kematangan Keamanan Siber. Penyelenggara IIV paling sedikit melakukan pengukuran tingkat kematangan Keamanan Siber 1 (satu) kali dan 1 (satu) tahun secara mandiri berdasarkan domain pada kerangka kerja pelindungan IIV dan melaporkannya sesuai peraturan perundang-undangan.
+12. Peraturan Badan Siber dan Sandi Negara Nomor 10 Tahun 2023 tentang Pengukuran Tingkat Kematangan Keamanan Siber
+
+Peraturan Badan Siber dan Sandi Negara Nomor 10 Tahun 2023 tentang Pengukuran Tingkat Kematangan Keamanan Siber mengatur mengenai pelaksanaan, pelaporan, dan verifikasi pengukuran tingkat kematangan Keamanan Siber. Penyelenggara IIV paling sedikit melakukan pengukuran tingkat kematangan Keamanan Siber 1 (satu) kali dan 1 (satu) tahun secara mandiri berdasarkan domain pada kerangka kerja pelindungan IIV dan melaporkannya sesuai peraturan perundang-undangan.
 
 Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan melakukan verifikasi atas laporan hasil pengukuran tingkat kematangan Keamanan Siber dari Penyelenggara IIV. Hasil dari verifikasi tersebut selanjutnya dilaporkan kepada Badan dan Penyelenggara IIV untuk diketahui level hasil penilaian atas kondisi yang menggambarkan kapabilitas dan kemajuan organisasi dalam menerapkan, meningkatkan, dan menjalankan Keamanan Siber secara efektif dan efisien. Hasil penilaian tersebut menjadi capaian target penerapan Kontrol Keamanan sesuai dengan peta jalan pelindungan IIV sektor administrasi pemerintahan.
 
-13. Peraturan Badan Siber dan Sandi Negara Nomor 1 Tahun 2024 tentang Pengelolaan Insiden Siber Peraturan Badan Siber dan Sandi Negara Nomor 1 Tahun 2024 mencakup berbagai aspek pengaturan mulai dari pembentukan Tim Tanggap Insiden Siber hingga prosedur pelaporan dan penanganan Insiden Siber. Peraturan tersebut mengamanatkan pembentukan Tim Tanggap Insiden Siber di berbagai tingkat, yaitu nasional, sektoral, dan organisasi. Setiap Tim Tanggap Insiden Siber memiliki tugas spesifik dalam penanganan Insiden Siber di tingkat masing-masing. Setiap Penyelenggara IIV diwajibkan membentuk Tim Tanggap Insiden Siber untuk mengelola dan merespon Insiden Siber yang terjadi di lingkup organisasi mereka. Tugas Tim Tanggap Insiden Siber adalah memberikan peringatan, panduan teknis, serta melakukan koordinasi penanganan Insiden Siber.
+13. Peraturan Badan Siber dan Sandi Negara Nomor 1 Tahun 2024 tentang Pengelolaan Insiden Siber
+
+Peraturan Badan Siber dan Sandi Negara Nomor 1 Tahun 2024 mencakup berbagai aspek pengaturan mulai dari pembentukan Tim Tanggap Insiden Siber hingga prosedur pelaporan dan penanganan Insiden Siber. Peraturan tersebut mengamanatkan pembentukan Tim Tanggap Insiden Siber di berbagai tingkat, yaitu nasional, sektoral, dan organisasi. Setiap Tim Tanggap Insiden Siber memiliki tugas spesifik dalam penanganan Insiden Siber di tingkat masing-masing. Setiap Penyelenggara IIV diwajibkan membentuk Tim Tanggap Insiden Siber untuk mengelola dan merespon Insiden Siber yang terjadi di lingkup organisasi mereka. Tugas Tim Tanggap Insiden Siber adalah memberikan peringatan, panduan teknis, serta melakukan koordinasi penanganan Insiden Siber.
 
 Penanganan Insiden Siber melibatkan langkah-langkah untuk menanggulangi, memulihkan, dan mendistribusikan informasi untuk mengurangi dampak dari insiden. Ini mencakup tindakan teknis dan administratif yang diperlukan untuk mengatasi ancaman siber.
 
 Dengan adanya Tim Tanggap Insiden Siber, diharapkan segala bentuk ancaman dan Insiden Siber dapat ditangani dengan cepat dan tepat, sehingga mengurangi risiko terhadap Keamanan Siber.
 
-D. Identifikasi Kegiatan Pelindungan yang Telah Diterapkan pada Layanan Vital dari Aspek Ketersediaan dan Kemampuan Sumber Daya Manusia, Tata Kelola, dan Teknologi Badan memiliki peran sebagai koordinator penyelenggaraan pelindungan IIV secara nasional sekaligus sebagai Kementerian atau Lembaga sektor administrasi pemerintahan dan juga sebagai penyelenggara Sistem Elektronik. Selaku Kementerian atau Lembaga sektor administrasi Badan telah melakukan pembinaan dan pengawasan dalam rangka penerapan pelindungan IIV sesuai dengan ketentuan dalam Peraturan Presiden Nomor 82 Tahun 2022 sebagai berikut:
+### D. Identifikasi Kegiatan Pelindungan yang Telah Diterapkan pada Layanan Vital dari Aspek Ketersediaan dan Kemampuan Sumber Daya Manusia, Tata Kelola, dan Teknologi
 
-1. Inventarisasi dan kategorisasi Sistem Elektronik pada sektor administrasi pemerintahan Badan sebagai Kementerian atau Lembaga sektor administrasi pemerintahan telah melakukan kegiatan inventarisasi dan kategorisasi Sistem Elektronik pada Instansi Penyelenggara Negara yang meliputi instansi pusat dan pemerintah daerah baik pemerintah provinsi maupun pemerintah kabupaten/kota. Berdasarkan kegiatan tersebut, diperoleh gambaran kondisi sektor administrasi pemerintahan sebagai berikut:
+Badan memiliki peran sebagai koordinator penyelenggaraan pelindungan IIV secara nasional sekaligus sebagai Kementerian atau Lembaga sektor administrasi pemerintahan dan juga sebagai penyelenggara Sistem Elektronik. Selaku Kementerian atau Lembaga sektor administrasi Badan telah melakukan pembinaan dan pengawasan dalam rangka penerapan pelindungan IIV sesuai dengan ketentuan dalam Peraturan Presiden Nomor 82 Tahun 2022 sebagai berikut:
+
+1. Inventarisasi dan kategorisasi Sistem Elektronik pada sektor administrasi pemerintahan
+
+Badan sebagai Kementerian atau Lembaga sektor administrasi pemerintahan telah melakukan kegiatan inventarisasi dan kategorisasi Sistem Elektronik pada Instansi Penyelenggara Negara yang meliputi instansi pusat dan pemerintah daerah baik pemerintah provinsi maupun pemerintah kabupaten/kota. Berdasarkan kegiatan tersebut, diperoleh gambaran kondisi sektor administrasi pemerintahan sebagai berikut:
 
 a. Instansi Penyelenggara Negara belum melakukan inventarisasi aset dan kategorisasi Sistem Elektronik;
 
@@ -354,80 +402,108 @@ b. Instansi Penyelenggara Negara sudah melakukan inventarisasi aset, tetapi belu
 
 c. Instansi Penyelenggara Negara sudah melakukan inventarisasi aset dan baru sebagian melakukan kategorisasi Sistem Elektronik.
 
-2. Identifikasi dan penetapan IIV sektor administrasi pemerintahan Dalam melakukan kegiatan identifikasi dan penetapan terhadap Sistem Elektronik menjadi IIV dan penyelenggara Sistem Elektronik sebagai Penyelenggara IIV, Badan sebagai Kementerian atau Lembaga sektor administrasi pemerintahan telah melakukan pengukuran tingkat vitalitas Sistem Elektronik sampai dengan melakukan penetapan IIV. Kondisi saat ini, sektor administrasi pemerintahan telah melakukan berbagai kegiatan untuk mendukung keperluan identifikasi IIV, yaitu:
+2. Identifikasi dan penetapan IIV sektor administrasi pemerintahan
 
-a. Focus Group Discussion (FGD) identifikasi IIV sektor administrasi pemerintahan FGD bertujuan untuk memberikan gambaran dan diseminasi pelaksanaan identifikasi IIV, dasar hukum pelaksanaan pelindungan IIV, termasuk peraturan perundang- undangannya.
+Dalam melakukan kegiatan identifikasi dan penetapan terhadap Sistem Elektronik menjadi IIV dan penyelenggara Sistem Elektronik sebagai Penyelenggara IIV, Badan sebagai Kementerian atau Lembaga sektor administrasi pemerintahan telah melakukan pengukuran tingkat vitalitas Sistem Elektronik sampai dengan melakukan penetapan IIV. Kondisi saat ini, sektor administrasi pemerintahan telah melakukan berbagai kegiatan untuk mendukung keperluan identifikasi IIV, yaitu:
+
+a. Focus Group Discussion (FGD) identifikasi IIV sektor administrasi pemerintahan
+
+FGD bertujuan untuk memberikan gambaran dan diseminasi pelaksanaan identifikasi IIV, dasar hukum pelaksanaan pelindungan IIV, termasuk peraturan perundang-undangannya.
 
 Pada tahun 2024, FGD diikuti oleh 32 (tiga puluh dua) Instansi Penyelenggara Negara yang terdiri atas 22 (dua puluh dua) instansi pusat dan 10 (sepuluh) pemerintah daerah.
 
-b. Workshop Identifikasi IIV sektor administrasi pemerintahan Workshop tahun 2024 diikuti oleh 40 (empat puluh) Instansi Penyelenggara Negara yang terdiri atas 30 (tiga puluh) instansi pusat dan 10 (sepuluh) pemerintah daerah yang bertujuan untuk memberikan gambaran, asistensi dan penjelasan tata cara pelaksanaan identifikasi IIV mulai dari melakukan inventarisasi aset, kategorisasi Sistem Elektronik, pengukuran vitalitas IIV, hingga penyusunan laporan identifikasi IIV.
+b. Workshop Identifikasi IIV sektor administrasi pemerintahan
 
-c. Verifikasi dan penetapan IIV sektor administrasi pemerintahan Pada tahun 2024 telah dilakukan verifikasi terhadap 81 (delapan puluh satu) penyelenggara Sistem Elektronik yang berasal dari 25 (dua puluh lima) instansi pusat dan 10 (sepuluh) pemerintah daerah dengan total 128 (seratus dua puluh delapan) Sistem Elektronik. Berdasarkan hasil verifikasi, telah ditetapkan 36 (tiga puluh enam) Sistem Elektronik menjadi IIV sektor administrasi pemerintahan dan 1 (satu) Sistem Elektronik ditetapkan menjadi IIV sektor kesehatan. Sejumlah 36 (tiga puluh enam) IIV sektor administrasi pemerintahan tersebut berasal dari 27 (dua puluh tujuh) Penyelenggara IIV pada 19 (sembilan belas) instansi pusat.
+Workshop tahun 2024 diikuti oleh 40 (empat puluh) Instansi Penyelenggara Negara yang terdiri atas 30 (tiga puluh) instansi pusat dan 10 (sepuluh) pemerintah daerah yang bertujuan untuk memberikan gambaran, asistensi dan penjelasan tata cara pelaksanaan identifikasi IIV mulai dari melakukan inventarisasi aset, kategorisasi Sistem Elektronik, pengukuran vitalitas IIV, hingga penyusunan laporan identifikasi IIV.
 
-3. Pengukuran tingkat kematangan Keamanan Siber di sektor administrasi pemerintahan Badan telah melakukan pengukuran tingkat kematangan Keamanan Siber dengan menggunakan instrumen Cyber Security Maturity (CSM) kepada Instansi Penyelenggara Negara, terakhir dilakukan pada tahun 2024. Hasil pengukuran instrumen CSM yang terdiri atas 5 (lima) domain yaitu tata kelola, identifikasi, proteksi, deteksi, dan respon akan diselaraskan dengan instrumen pengukuran tingkat kematangan Keamanan Siber yang diatur dalam Peraturan Badan Siber dan Sandi Negara Nomor 10 Tahun 2023 tentang Pengukuran Tingkat Kematangan Keamanan Siber.
+c. Verifikasi dan penetapan IIV sektor administrasi pemerintahan
 
-4. Pelaksanaan kerja sama dalam negeri dan luar negeri dalam rangka penyelenggaraan pelindungan IIV Sektor administrasi pemerintahan telah menyelenggarakan kerja sama dengan instansi maupun praktisi untuk mendukung penyelenggaraan pelindungan IIV berupa pemberian masukkan terhadap peta jalan pelindungan IIV sektor administrasi pemerintahan serta kerangka kerja penerapan pelindungan IIV. Kerja sama luar negeri yang telah dilakukan adalah pertukaran praktik baik pelindungan IIV dan berbagi informasi Keamanan Siber dengan negara Amerika Serikat, Australia, Arab Saudi, Tiongkok, Inggris Raya, Korea Selatan, Persatuan Emirat Arab, Rusia, Slowakia, dan Belanda. Untuk mendukung keberlanjutan kerja sama tersebut, perencanaan dan konsep kegiatan kerja sama dalam dan luar negeri untuk penyelenggaraan pelindungan IIV sector administrasi pemerintahan telah dituangkan dalam bentuk rencana kerja dan Rencana Pembangunan Jangka Menengah (RPJM) Tahun 2025-2029.
+Pada tahun 2024 telah dilakukan verifikasi terhadap 81 (delapan puluh satu) penyelenggara Sistem Elektronik yang berasal dari 25 (dua puluh lima) instansi pusat dan 10 (sepuluh) pemerintah daerah dengan total 128 (seratus dua puluh delapan) Sistem Elektronik. Berdasarkan hasil verifikasi, telah ditetapkan 36 (tiga puluh enam) Sistem Elektronik menjadi IIV sektor administrasi pemerintahan dan 1 (satu) Sistem Elektronik ditetapkan menjadi IIV sektor kesehatan. Sejumlah 36 (tiga puluh enam) IIV sektor administrasi pemerintahan tersebut berasal dari 27 (dua puluh tujuh) Penyelenggara IIV pada 19 (sembilan belas) instansi pusat.
 
-5. Pembentukan dan pelaksanaan fungsi Tim Tanggap Insiden Siber sektor administrasi pemerintahan Badan telah memiliki Tim Tanggap Insiden Siber Nasional atau Indonesia Security Incident Response Team on Internet Infrastructure/Coordination Center (ID-SIRTII) yang bertugas melakukan penanganan Insiden Siber pada tingkat nasional. Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan telah membentuk dan mengoperasionalkan Tim Tanggap Insiden Siber sektor administrasi pemerintahan yaitu Gov-CSIRT.
+3. Pengukuran tingkat kematangan Keamanan Siber di sektor administrasi pemerintahan
+
+Badan telah melakukan pengukuran tingkat kematangan Keamanan Siber dengan menggunakan instrumen Cyber Security Maturity (CSM) kepada Instansi Penyelenggara Negara, terakhir dilakukan pada tahun 2024. Hasil pengukuran instrumen CSM yang terdiri atas 5 (lima) domain yaitu tata kelola, identifikasi, proteksi, deteksi, dan respon akan diselaraskan dengan instrumen pengukuran tingkat kematangan Keamanan Siber yang diatur dalam Peraturan Badan Siber dan Sandi Negara Nomor 10 Tahun 2023 tentang Pengukuran Tingkat Kematangan Keamanan Siber.
+
+4. Pelaksanaan kerja sama dalam negeri dan luar negeri dalam rangka penyelenggaraan pelindungan IIV
+
+Sektor administrasi pemerintahan telah menyelenggarakan kerja sama dengan instansi maupun praktisi untuk mendukung penyelenggaraan pelindungan IIV berupa pemberian masukkan terhadap peta jalan pelindungan IIV sektor administrasi pemerintahan serta kerangka kerja penerapan pelindungan IIV. Kerja sama luar negeri yang telah dilakukan adalah pertukaran praktik baik pelindungan IIV dan berbagi informasi Keamanan Siber dengan negara Amerika Serikat, Australia, Arab Saudi, Tiongkok, Inggris Raya, Korea Selatan, Persatuan Emirat Arab, Rusia, Slowakia, dan Belanda. Untuk mendukung keberlanjutan kerja sama tersebut, perencanaan dan konsep kegiatan kerja sama dalam dan luar negeri untuk penyelenggaraan pelindungan IIV sector administrasi pemerintahan telah dituangkan dalam bentuk rencana kerja dan Rencana Pembangunan Jangka Menengah (RPJM) Tahun 2025-2029.
+
+5. Pembentukan dan pelaksanaan fungsi Tim Tanggap Insiden Siber sektor administrasi pemerintahan
+
+Badan telah memiliki Tim Tanggap Insiden Siber Nasional atau Indonesia Security Incident Response Team on Internet Infrastructure/Coordination Center (ID-SIRTII) yang bertugas melakukan penanganan Insiden Siber pada tingkat nasional. Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan telah membentuk dan mengoperasionalkan Tim Tanggap Insiden Siber sektor administrasi pemerintahan yaitu Gov-CSIRT.
 
 Dalam pelaksanaannya, Gov-CSIRT maupun ID-SIRTII telah melakukan kegiatan operasional seperti layanan monitoring anomali jaringan, insiden respon, forensik digital, cyber threat intelligent, analisis malware dan penerapan deception technology (honeynet), threat hunting serta bentuk operasi gabungan/kolaborasi lainnya baik skala nasional maupun internasional.
 
-6. Asistensi pembentukan Tim Tanggap Insiden Siber organisasi sektor administrasi pemerintahan Tim Tanggap Insiden Siber organisasi memiliki tugas dan fungsi penanganan Insiden Siber pada level organisasi. Penanganan Insiden Siber dilakukan dengan melalui penanggulangan dan pemulihan Insiden Siber, penyampaian informasi Insiden Siber kepada pihak terkait, dan diseminasi informasi untuk mencegah dan/atau mengurangi dampak dari Insiden Siber.
+6. Asistensi pembentukan Tim Tanggap Insiden Siber organisasi sektor administrasi pemerintahan
+
+Tim Tanggap Insiden Siber organisasi memiliki tugas dan fungsi penanganan Insiden Siber pada level organisasi. Penanganan Insiden Siber dilakukan dengan melalui penanggulangan dan pemulihan Insiden Siber, penyampaian informasi Insiden Siber kepada pihak terkait, dan diseminasi informasi untuk mencegah dan/atau mengurangi dampak dari Insiden Siber.
 
 Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan menyelenggarakan asistensi pembentukkan Tim Tanggap Insiden Siber organisasi pada Instansi Penyelenggara Negara baik instansi pusat maupun pemerintah daerah. Kegiatan asistensi dilakukan mulai dari persiapan, perencanaan, sampai dengan pendampingan peluncuran Tim Tanggap Insiden Siber organisasi.
 
 Dalam tahap perencanaan, instansi pusat maupun pemerintah daerah diberikan pemahaman dokumen kebutuhan pembentukkan serta pembekalan teknis kepada personel Tim Tanggap Insiden Siber dalam menjalankan tugas dan fungsinya.
 
-7. Penyelenggaraan kegiatan simulasi kesiapsiagaan terhadap Insiden Siber di sektor administrasi pemerintahan Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan telah menyelenggarakan kegiatan simulasi kesiapsiagaan terhadap insiden siber dengan sasaran peserta instansi pusat dan pemerintah daerah dalam bentuk workshop atau permohonan asistensi/narasumber. Adapun kegiatan ini merupakan simulasi dalam bentuk prosedural dan teknis melalui pemberian penjelasan dan studi kasus dalam menangani Insiden Siber atau proses eskalasinya hingga menekankan pentingnya dokumentasi dan keterlibatan manajemen/pimpinan. Kegiatan ini dimaksudkan agar instansi pusat dan pemerintah daerah dapat secara mandiri melakukan tanggap Insiden Siber.
+7. Penyelenggaraan kegiatan simulasi kesiapsiagaan terhadap Insiden Siber di sektor administrasi pemerintahan
 
-8. Penyelenggaraan forum analisis dan berbagi informasi Keamanan Siber sektor administrasi pemerintahan Forum analisis dan berbagi informasi Keamanan Siber yang telah diselenggarakan secara rutin oleh Gov-CSIRT adalah dalam bentuk kegiatan communication check dengan melibatkan peserta dari Tim Tanggap Insiden Siber instansi pusat dan pemerintah pemerintah daerah. Dalam kegiatan tersebut dilakukan berbagi informasi terkini mengenai kondisi Keamanan Siber di sektor administrasi pemerintahan, pelajaran yang dapat diambil dari Insiden Siber yang terjadi di sektor administrasi pemerintahan, simulasi prosedur penanganan Insiden Siber, serta upaya peningkatan Keamanan Siber sektor administrasi pemerintahan. Selain sebagai forum analisis dan berbagi informasi, kegiatan communication check bertujuan untuk memperbarui narahubung setiap Tim Tanggap Insiden Siber dan kunci publik yang digunakan untuk bertukar surat elektronik secara aman sesuai dengan RFC 2350.
+Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan telah menyelenggarakan kegiatan simulasi kesiapsiagaan terhadap insiden siber dengan sasaran peserta instansi pusat dan pemerintah daerah dalam bentuk workshop atau permohonan asistensi/narasumber. Adapun kegiatan ini merupakan simulasi dalam bentuk prosedural dan teknis melalui pemberian penjelasan dan studi kasus dalam menangani Insiden Siber atau proses eskalasinya hingga menekankan pentingnya dokumentasi dan keterlibatan manajemen/pimpinan. Kegiatan ini dimaksudkan agar instansi pusat dan pemerintah daerah dapat secara mandiri melakukan tanggap Insiden Siber.
 
-9. Asistensi tata kelola keamanan Sistem Elektronik Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan telah menyelenggarakan asistensi penyusunan dokumen kebijakan sistem manajemen keamanan informasi, manajemen risiko keamanan, serta audit keamanan kepada Instansi Penyelenggara Negara baik instansi pusat maupun pemerintah daerah. Selain dari sisi kebijakan, diselenggarakan pula asistensi implementasi keamanan pada Sistem Elektronik berdasarkan peraturan perundangan-undangan.
+8. Penyelenggaraan forum analisis dan berbagi informasi Keamanan Siber sektor administrasi pemerintahan
 
-Kegiatan tersebut bertujuan untuk meningkatkan profil Keamanan Siber di sektor administrasi pemerintahan dengan memperkuat tata kelola serta implementasinya. Hasil pembinaan dan pengawasan terhadap sektor administrasi pemerintahan yang telah dilakukan oleh Badan sampai dengan bulan Desember tahun 2024 menghasilkan kesimpulan mengenai kondisi dan profil penerapan pelindungan IIV di sektor administrasi pemerintahan sebagai berikut:
+Forum analisis dan berbagi informasi Keamanan Siber yang telah diselenggarakan secara rutin oleh Gov-CSIRT adalah dalam bentuk kegiatan communication check dengan melibatkan peserta dari Tim Tanggap Insiden Siber instansi pusat dan pemerintah pemerintah daerah. Dalam kegiatan tersebut dilakukan berbagi informasi terkini mengenai kondisi Keamanan Siber di sektor administrasi pemerintahan, pelajaran yang dapat diambil dari Insiden Siber yang terjadi di sektor administrasi pemerintahan, simulasi prosedur penanganan Insiden Siber, serta upaya peningkatan Keamanan Siber sektor administrasi pemerintahan. Selain sebagai forum analisis dan berbagi informasi, kegiatan communication check bertujuan untuk memperbarui narahubung setiap Tim Tanggap Insiden Siber dan kunci publik yang digunakan untuk bertukar surat elektronik secara aman sesuai dengan RFC 2350.
 
-Tabel II.1. Kondisi dan Profil Saat Ini Penerapan Pelindungan IIV di
+9. Asistensi tata kelola keamanan Sistem Elektronik
 
-| Domain | Tingkat Kematangan Keamanan Siber | Keterangan |
-| --- | --- | --- |
-| Identifikasi | level 2 | • penerapan Keamanan Siber dalam tahap implementasi yang berulang; • penerapan Keamanan Siber sudah memiliki prosedur yang terorganisir; • penerapan Keamanan Siber bersifat informal; • Keamanan Siber dilakukan secara berulang namun belum konsisten dan belum berkelanjutan; dan • dokumen manajemen risiko dan dokumen kontrol sudah disusun namun belum ditetapkan. |
-| Proteksi | level 1 | • penerapan Keamanan Siber dalam tahap implementasi awal; • penerapan Keamanan Siber belum memiliki prosedur yang terorganisir; • penerapan Keamanan Siber |
+Badan selaku Kementerian atau Lembaga sektor administrasi pemerintahan telah menyelenggarakan asistensi penyusunan dokumen kebijakan sistem manajemen keamanan informasi, manajemen risiko keamanan, serta audit keamanan kepada Instansi Penyelenggara Negara baik instansi pusat maupun pemerintah daerah. Selain dari sisi kebijakan, diselenggarakan pula asistensi implementasi keamanan pada Sistem Elektronik berdasarkan peraturan perundangan-undangan.
 
-|  |  | bersifat informal; • Keamanan Siber tidak dilakukan secara konsisten dan berkelanjutan; dan • dokumen manajemen risiko dan dokumen kontrol belum disusun. |
-| --- | --- | --- |
-| Deteksi | level 2 | • penerapan Keamanan Siber dalam tahap implementasi yang berulang; • penerapan Keamanan Siber sudah memiliki prosedur yang terorganisir; • penerapan Keamanan Siber bersifat informal; • Keamanan Siber dilakukan secara berulang namun belum konsisten dan belum berkelanjutan; dan • dokumen manajemen risiko dan dokumen kontrol sudah disusun namun belum ditetapkan. |
-| Penanggulangan dan Pemulihan | level 1 | • penerapan Keamanan Siber dalam tahap implementasi awal; • penerapan Keamanan Siber belum memiliki prosedur yang terorganisir; • penerapan Keamanan Siber bersifat informal; • Keamanan Siber tidak dilakukan secara konsisten dan berkelanjutan; dan • dokumen manajemen risiko dan dokumen kontrol belum disusun. |
+Kegiatan tersebut bertujuan untuk meningkatkan profil Keamanan Siber di sektor administrasi pemerintahan dengan memperkuat tata kelola serta implementasinya.
 
-E. Analisis Kesenjangan Antara Kondisi Penerapan Kontrol Keamanan Saat Ini dan Kondisi Penerapan yang Ingin Dicapai Tabel II.2. Analisis Kesenjangan Kondisi Penerapan Kontrol Keamanan IIV di Sektor Administrasi Pemerintahan
+Hasil pembinaan dan pengawasan terhadap sektor administrasi pemerintahan yang telah dilakukan oleh Badan sampai dengan bulan Desember tahun 2024 menghasilkan kesimpulan mengenai kondisi dan profil penerapan pelindungan IIV di sektor administrasi pemerintahan sebagai berikut:
 
-| Domain | Kategori |  | Kondisi saat ini Penyelenggara IIV | Kondisi yang diharapkan bagi Penyelenggara IIV | Prioritas peta jalan pelindungan IIV sektor administrasi pemerintahan 2025 - 2029 |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 2 |  | 3 | 4 | 5 |
-| Identifikasi | 1.1 | Mengidentifikasi peran dan tanggung jawab organisasi | level 3 | level 4 | - |
-|  | 1.2 | Menyusun strategi, kebijakan, dan prosedur pelindungan IIV | level 2 | level 4 |  |
-|  | 1.3 | Mengelola aset informasi | level 3 | level 4 | - |
-|  | 1.4 | Menilai dan mengelola risiko Keamanan Siber | level 3 | level 4 |  |
-|  | 1.5 | Mengelola risiko rantai pasok | level 3 | level 4 |  |
-| Proteksi | 2.1 | Mengelola identitas, autentikasi, dan kendali akses | level 3 | level 4 | - |
-|  | 2.2 | Melindungi aset fisik | level 1 | level 3 |  |
-|  | 2.3 | Melindungi data | level 3 | level 4 | - |
-|  | 2.4 | Melindungi aplikasi | level 2 | level 3 |  |
-|  | 2.5 | Melindungi jaringan | level 3 | level 4 | - |
-|  | 2.6 | Melindungi sumber daya manusia | level 1 | level 3 |  |
-| Deteksi | 3.1 | Mengelola deteksi Peristiwa Siber | level 3 | level 4 | - |
-|  | 3.2 | Menganalisis anomali dan Peristiwa Siber | level 2 | level 3 |  |
-|  | 3.3 | Memantau Peristiwa Siber berkelanjutan | level 3 | level 4 |  |
+**Tabel II.1. Kondisi dan Profil Saat Ini Penerapan Pelindungan IIV di Sektor Administrasi Pemerintahan**
 
-| Domain | Kategori |  | Kondisi saat ini Penyelenggara IIV | Kondisi yang diharapkan bagi Penyelenggara IIV | Prioritas peta jalan pelindungan IIV sektor administrasi pemerintahan 2025 - 2029 |
-| --- | --- | --- | --- | --- | --- |
-| Penanggulangan dan Pemulihan | 4.1 | Menyusun perencanaan penanggulangan dan pemulihan Insiden Siber | level 3 | level 4 |  |
-|  | 4.2 | Menganalisis dan melaporkan Insiden Siber | level 2 | level 3 |  |
-|  | 4.3 | Melaksanakan penanggulangan dan pemulihan Insiden Siber | level 3 | level 4 | − |
-|  | 4.4 | Meningkatkan keamanan setelah terjadinya Insiden Siber | level 1 | level 3 |  |
+<table>
+<thead><tr><th>Domain</th><th>Tingkat Kematangan Keamanan Siber</th><th>Keterangan</th></tr></thead>
+<tbody>
+<tr><td>Identifikasi</td><td align="center">level 2</td><td>• penerapan Keamanan Siber dalam tahap implementasi yang berulang;<br>• penerapan Keamanan Siber sudah memiliki prosedur yang terorganisir;<br>• penerapan Keamanan Siber bersifat informal;<br>• Keamanan Siber dilakukan secara berulang namun belum konsisten dan belum berkelanjutan; dan<br>• dokumen manajemen risiko dan dokumen kontrol sudah disusun namun belum ditetapkan.</td></tr>
+<tr><td>Proteksi</td><td align="center">level 1</td><td>• penerapan Keamanan Siber dalam tahap implementasi awal;<br>• penerapan Keamanan Siber belum memiliki prosedur yang terorganisir;<br>• penerapan Keamanan Siber bersifat informal;<br>• Keamanan Siber tidak dilakukan secara konsisten dan berkelanjutan; dan<br>• dokumen manajemen risiko dan dokumen kontrol belum disusun.</td></tr>
+<tr><td>Deteksi</td><td align="center">level 2</td><td>• penerapan Keamanan Siber dalam tahap implementasi yang berulang;<br>• penerapan Keamanan Siber sudah memiliki prosedur yang terorganisir;<br>• penerapan Keamanan Siber bersifat informal;<br>• Keamanan Siber dilakukan secara berulang namun belum konsisten dan belum berkelanjutan; dan<br>• dokumen manajemen risiko dan dokumen kontrol sudah disusun namun belum ditetapkan.</td></tr>
+<tr><td>Penanggulangan dan Pemulihan</td><td align="center">level 1</td><td>• penerapan Keamanan Siber dalam tahap implementasi awal;<br>• penerapan Keamanan Siber belum memiliki prosedur yang terorganisir;<br>• penerapan Keamanan Siber bersifat informal;<br>• Keamanan Siber tidak dilakukan secara konsisten dan berkelanjutan; dan<br>• dokumen manajemen risiko dan dokumen kontrol belum disusun.</td></tr>
+</tbody>
+</table>
 
-**III. MATRIKS PETA JALAN PELINDUNGAN INFRASTRUKTUR INFORMASI VITAL SEKTOR ADMINISTRASI PEMERINTAHAN TAHUN 2025-2029**
+### E. Analisis Kesenjangan Antara Kondisi Penerapan Kontrol Keamanan Saat Ini dan Kondisi Penerapan yang Ingin Dicapai
 
-A. Arah Kebijakan Pelindungan Infrastruktur Informasi Vital Arah kebijakan pelindungan IIV strategi ditetapkan menjadi 4 (empat) area dengan fokus penerapan pelindungan tertentu, yang meliputi:
+**Tabel II.2. Analisis Kesenjangan Kondisi Penerapan Kontrol Keamanan IIV di Sektor Administrasi Pemerintahan**
+
+<table>
+<thead><tr><th>Domain</th><th colspan="2">Kategori</th><th>Kondisi saat ini Penyelenggara IIV</th><th>Kondisi yang diharapkan bagi Penyelenggara IIV</th><th>Prioritas peta jalan pelindungan IIV sektor administrasi pemerintahan 2025-2029</th></tr>
+<tr><th>1</th><th colspan="2">2</th><th>3</th><th>4</th><th>5</th></tr></thead>
+<tbody>
+<tr><td rowspan="5">Identifikasi</td><td>1.1</td><td>Mengidentifikasi peran dan tanggung jawab organisasi</td><td align="center">level 3</td><td align="center">level 4</td><td align="center">-</td></tr>
+<tr><td>1.2</td><td>Menyusun strategi, kebijakan, dan prosedur pelindungan IIV</td><td align="center">level 2</td><td align="center">level 4</td><td align="center">√</td></tr>
+<tr><td>1.3</td><td>Mengelola aset informasi</td><td align="center">level 3</td><td align="center">level 4</td><td align="center">-</td></tr>
+<tr><td>1.4</td><td>Menilai dan mengelola risiko Keamanan Siber</td><td align="center">level 3</td><td align="center">level 4</td><td align="center">√</td></tr>
+<tr><td>1.5</td><td>Mengelola risiko rantai pasok</td><td align="center">level 3</td><td align="center">level 4</td><td align="center">√</td></tr>
+<tr><td rowspan="6">Proteksi</td><td>2.1</td><td>Mengelola identitas, autentikasi, dan kendali akses</td><td align="center">level 3</td><td align="center">level 4</td><td align="center">-</td></tr>
+<tr><td>2.2</td><td>Melindungi aset fisik</td><td align="center">level 1</td><td align="center">level 3</td><td align="center">√</td></tr>
+<tr><td>2.3</td><td>Melindungi data</td><td align="center">level 3</td><td align="center">level 4</td><td align="center">-</td></tr>
+<tr><td>2.4</td><td>Melindungi aplikasi</td><td align="center">level 2</td><td align="center">level 3</td><td align="center">√</td></tr>
+<tr><td>2.5</td><td>Melindungi jaringan</td><td align="center">level 3</td><td align="center">level 4</td><td align="center">-</td></tr>
+<tr><td>2.6</td><td>Melindungi sumber daya manusia</td><td align="center">level 1</td><td align="center">level 3</td><td align="center">√</td></tr>
+<tr><td rowspan="3">Deteksi</td><td>3.1</td><td>Mengelola deteksi Peristiwa Siber</td><td align="center">level 3</td><td align="center">level 4</td><td align="center">-</td></tr>
+<tr><td>3.2</td><td>Menganalisis anomali dan Peristiwa Siber</td><td align="center">level 2</td><td align="center">level 3</td><td align="center">√</td></tr>
+<tr><td>3.3</td><td>Memantau Peristiwa Siber berkelanjutan</td><td align="center">level 3</td><td align="center">level 4</td><td align="center">√</td></tr>
+<tr><td rowspan="4">Penanggulangan dan Pemulihan</td><td>4.1</td><td>Menyusun perencanaan penanggulangan dan pemulihan Insiden Siber</td><td align="center">level 3</td><td align="center">level 4</td><td align="center">√</td></tr>
+<tr><td>4.2</td><td>Menganalisis dan melaporkan Insiden Siber</td><td align="center">level 2</td><td align="center">level 3</td><td align="center">√</td></tr>
+<tr><td>4.3</td><td>Melaksanakan penanggulangan dan pemulihan Insiden Siber</td><td align="center">level 3</td><td align="center">level 4</td><td align="center">-</td></tr>
+<tr><td>4.4</td><td>Meningkatkan keamanan setelah terjadinya Insiden Siber</td><td align="center">level 1</td><td align="center">level 3</td><td align="center">√</td></tr>
+</tbody>
+</table>
+
+## III. MATRIKS PETA JALAN PELINDUNGAN INFRASTRUKTUR INFORMASI VITAL SEKTOR ADMINISTRASI PEMERINTAHAN TAHUN 2025-2029
+
+### A. Arah Kebijakan Pelindungan Infrastruktur Informasi Vital
+
+Arah kebijakan pelindungan IIV strategi ditetapkan menjadi 4 (empat) area dengan fokus penerapan pelindungan tertentu, yang meliputi:
 
 1. pemenuhan atau peningkatan kemampuan sektor dalam pengidentifikasian konteks bisnis, sumber daya, dan risiko yang mendukung penyelenggaraan IIV di sektor administrasi pemerintahan. Sasaran penyelenggaraan dalam arah kebijakan ini meliputi kemampuan Penyelenggara IIV untuk:
 
@@ -459,7 +535,9 @@ b. menganalisis dan melaporkan Insiden Siber; dan
 
 c. meningkatkan keamanan setelah terjadinya Insiden Siber.
 
-B. Target Penerapan Kontrol Keamanan Target penerapan Kontrol Keamanan merupakan nilai capaian yang bertujuan untuk memberikan gambaran kondisi penerapan Keamanan Siber pada Penyelenggara IIV terhadap sasaran penyelenggaraan pelindungan IIV dan domain Kerangka Kerja. Target penerapan Kontrol Keamanan ditentukan berdasarkan hasil pengukuran tingkat kematangan Keamanan Siber yang dibagi menjadi:
+### B. Target Penerapan Kontrol Keamanan
+
+Target penerapan Kontrol Keamanan merupakan nilai capaian yang bertujuan untuk memberikan gambaran kondisi penerapan Keamanan Siber pada Penyelenggara IIV terhadap sasaran penyelenggaraan pelindungan IIV dan domain Kerangka Kerja. Target penerapan Kontrol Keamanan ditentukan berdasarkan hasil pengukuran tingkat kematangan Keamanan Siber yang dibagi menjadi:
 
 1. level 1 (satu), dinamakan level awal;
 
@@ -471,94 +549,74 @@ B. Target Penerapan Kontrol Keamanan Target penerapan Kontrol Keamanan merupakan
 
 5. level 5 (lima), dinamakan level inovatif.
 
-C. Rencana Kerja Penyelenggaraan Pelindungan IIV Sektor Administrasi Pemerintahan Tahun 2025-2029 Rencana kerja pada matriks peta jalan pelindungan IIV sektor administrasi pemerintahan merupakan arah penyelenggaraan IIV berupa kegiatan yang harus dilakukan oleh Penyelenggara IIV. Dalam melaksanakan peta jalan pelindungan IIV sektor administrasi pemerintahan tersebut, Penyelenggara IIV dapat melibatkan pihak lain di luar ekosistem IIV seperti Instansi Penyelenggara Negara yang bukan Penyelenggara IIV, aparat penegak hukum, akademisi, praktisi, masyarakat umum, maupun pihak lain yang terkait. Rencana kerja penyelenggaraan pelindungan IIV sektor administrasi pemerintahan tersebut dituangkan dalam bentuk matriks peta jalan sebagaimana tercantum pada tabel 3.1.
+### C. Rencana Kerja Penyelenggaraan Pelindungan IIV Sektor Administrasi Pemerintahan Tahun 2025-2029
 
-| Arah Kebijakan | Sasaran Penyelenggaraan | Target Penerapan Kontrol Keamanan | Rencana Kerja | Target dan Tahun Pencapaian (*) |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | 2025 | 2026 | 2027 | 2028 | 2029 |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-| Pemenuhan/ peningkatan kemampuan sektor administrasi pemerintahan dalam mengidentifikasi konteks bisnis, sumber daya, dan risiko yang mendukung Penyelenggaraan IIV | Penyelenggara IIV sektor administrasi pemerintahan mampu menyusun strategi, kebijakan, dan prosedur pelindungan IIV | Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah melaksanakan pengukuran tingkat kematangan Keamanan Siber | Melaksanakan pengukuran tingkat kematangan Keamanan Siber secara berkala paling sedikit 1 (satu) kali dalam 1 (satu) tahun | 1 program | 1 program | 1 program | 1 program | 1 program |
-|  |  | Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 4 | Menetapkan dan mengomunikasikan kebijakan Keamanan Siber di lingkungan penyelenggara IIV | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) | level 4 (3,51 - 3.75) |
-|  |  |  | Mengembangkan strategi untuk meningkatkan pelindungan terhadap IIV | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) | level 4 (3,51 - 3.75) |
-|  |  |  | Menetapkan persyaratan yang dibutuhkan untuk mendukung operasional IIV pada semua keadaan | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | ( level 3 (3,26 – 3,50) | level 4 (3,51 - 3.75) |
-|  |  |  | Menetapkan kebijakan penggunaan aset informasi bagi pegawai dan pihak ketiga | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) | level 4 (3,51 - 3.75) |
-|  | Penyelenggara IIV pada sektor administrasi pemerintahan mampu menilai dan mengelola risiko Keamanan Siber | Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 4 | Mengidentifikasi dan mendokumentasikan kerentanan terhadap aset informasi. | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) | level 4 (3,51 - 3.75) | level 4 (3.76 – 4,00) |
-|  |  |  | Mengidentifikasi dan mendokumentasikan informasi terkait ancaman dan kerentanan yang diperoleh dari internal maupun eksternal | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) | level 4 (3,51 - 3.75) | level 4 (3.76 – 4,00) |
-|  |  |  | Mengidentifikasi potensi dampak terhadap layanan IIV dan kemungkinan terjadinya dampak tersebut | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) | level 4 (3,51 - 3.75) | level 4 (3.76 – 4,00) |
-|  |  |  | Menganalisis nilai risiko terhadap IIV | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) | level 4 (3,51 - 3.75) | level 4 (3.76 – 4,00) |
+Rencana kerja pada matriks peta jalan pelindungan IIV sektor administrasi pemerintahan merupakan arah penyelenggaraan IIV berupa kegiatan yang harus dilakukan oleh Penyelenggara IIV. Dalam melaksanakan peta jalan pelindungan IIV sektor administrasi pemerintahan tersebut, Penyelenggara IIV dapat melibatkan pihak lain di luar ekosistem IIV seperti Instansi Penyelenggara Negara yang bukan Penyelenggara IIV, aparat penegak hukum, akademisi, praktisi, masyarakat umum, maupun pihak lain yang terkait. Rencana kerja penyelenggaraan pelindungan IIV sektor administrasi pemerintahan tersebut dituangkan dalam bentuk matriks peta jalan sebagaimana tercantum pada tabel 3.1.
 
-| Arah Kebijakan | Sasaran Penyelenggaraan | Target Penerapan Kontrol Keamanan | Rencana Kerja | Target dan Tahun Pencapaian (*) |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | 2025 | 2026 | 2027 | 2028 | 2029 |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-|  |  |  | Mengidentifikasi dan menyusun prioritas mitigasi terhadap risiko | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) | level 4 (3,51 - 3.75) | level 4 (3.76 – 4,00) |
-|  |  |  | Menentukan dan mengomunikasikan toleransi risiko organisasi | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) | level 4 (3,51 - 3.75) | level 4 (3.76 – 4,00) |
-|  |  |  | Mengelola hasil penerapan manajemen risiko yang telah ditetapkan | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) | level 4 (3,51 - 3.75) | level 4 (3.76 – 4,00) |
-|  |  |  | Melakukan reviu terhadap hasil penerapan manajemen risiko | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 –3,50) | level 4 (3,51 - 3.75) | level 4 (3.76 – 4,00) |
-|  | Penyelenggara IIV pada sektor administrasi pemerintahan mampu mengelola risiko rantai pasok | Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 4 | Mengidentifikasi dan menetapkan proses manajemen risiko rantai pasok | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 –3,50) | level 4 (3,51 - 3.75) | level 4 (3.76 – 4,00) |
-|  |  |  | Mengidentifikasi pemasok dan mitra pihak ketiga dari setiap aset informasi di IIV | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 –3,50) | level 4 (3,51 - 3.75) | level 4 (3.76 – 4,00) |
-|  |  |  | Memastikan poin-poin perjanjian kerja sama yang digunakan untuk pemasok dan mitra pihak ketiga telah sesuai dengan kebijakan Keamanan Siber pada Penyelenggara IIV | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 –3,50) | level 4 (3,51 - 3.75) | level 4 (3.76 – 4,00) |
-|  |  |  | Melakukan pemeriksaan secara periodik terhadap pemasok dan mitra pihak ketiga terkait pemenuhan kewajiban kerja sama dan keamanannya | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 –3,50) | level 4 (3,51 - 3.75) | level 4 (3.76 – 4,00) |
-|  |  |  | Menyiapkan rencana penanggulangan dan pemulihan pada layanan IIV dengan pihak ketiga yang mendukung layanan tersebut | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 –3,50) | level 4 (3,51 - 3.75) | level 4 (3.76 – 4,00) |
-| Pemenuhan/ Peningkatan kemampuan sektor administrasi | Penyelenggara IIV pada sektor administrasi pemerintahan mampu | Seluruh Penyelenggara IIV sektor administrasi pemerintahan | Menyediakan prosedur operasional pelindungan terhadap aset fisik yang mendukung layanan IIV | level 2 (1,76 – 2,00) | level 2 (2,01 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) |
+**Tabel III.1. Matriks Peta Jalan Pelindungan IIV Sektor Administrasi Pemerintahan Tahun 2025-2029**
 
-| Arah Kebijakan | Sasaran Penyelenggaraan | Target Penerapan Kontrol Keamanan | Rencana Kerja | Target dan Tahun Pencapaian (*) |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | 2025 | 2026 | 2027 | 2028 | 2029 |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-| pemerintahan dalam mencegah, membatasi, atau menahan dampak dari ancaman dan/atau insiden siber. | melindungi aset fisik | telah mencapai minimal level 3 | Memastikan proses perbaikan dan pemeliharaan aset informasi pada layanan IIV dilakukan, dicatat, dan dikendalikan sesuai prosedur | level 2 (2,26 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) |
-|  |  |  | Memastikan proses pemeliharaan jarak jauh terhadap aset informasi pada layanan IIV dilakukan dengan persetujuan penanggung jawab layanan IIV dan didokumentasikan sesuai prosedur | level 2 (2,26 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) |
-|  |  |  | Memastikan lingkungan fisik aset informasi pada layanan IIV dipantau secara berkala untuk mendeteksi potensi ancaman | level 2 (2,26 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) |
-|  |  |  | Memastikan prosedur dan penerapannya senantiasa ditinjau dan ditingkatkan sesuai perkembangan ancaman | level 2 (2,26 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 –3,00) | level 3 (3,01 – 3,25) | level 3 (3,26 – 3,50) |
-|  | Penyelenggara IIV pada sektor administrasi pemerintahan mampu melindungi aplikasi | Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 3 | Menyediakan prosedur konfigurasi dasar sistem dan kendali perubahan konfigurasi | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  |  |  | Mengembangkan dan mengimplementasikan rencana manajemen kerentanan | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  |  |  | Memastikan bahwa lingkungan pengembangan dan pengujian sistem dibedakan dari lingkungan produksi atau operasional | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  |  |  | Mengimplementasikan prosedur pengembangan sistem yang aman | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  | Penyelenggara IIV pada sektor administrasi pemerintahan | Seluruh Penyelenggara IIV sektor administrasi pemerintahan | Menerapkan prosedur pengelolaan keamanan terhadap personel | level 2 (1,76 – 2,00) | level 2 (2,01 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) |
+<table>
+<thead><tr><th rowspan="2">Arah Kebijakan</th><th rowspan="2">Sasaran Penyelenggaraan</th><th rowspan="2">Target Penerapan Kontrol Keamanan</th><th rowspan="2">Rencana Kerja</th><th colspan="5">Target dan Tahun Pencapaian (*)</th></tr>
+<tr><th>2025</th><th>2026</th><th>2027</th><th>2028</th><th>2029</th></tr>
+<tr><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr></thead>
+<tbody>
+<tr><td rowspan="18">Pemenuhan/ peningkatan kemampuan sektor administrasi pemerintahan dalam mengidentifikasi konteks bisnis, sumber daya, dan risiko yang mendukung Penyelenggaraan IIV</td><td rowspan="5">Penyelenggara IIV sektor administrasi pemerintahan mampu menyusun strategi, kebijakan, dan prosedur pelindungan IIV</td><td>Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah melaksanakan pengukuran tingkat kematangan Keamanan Siber</td><td>Melaksanakan pengukuran tingkat kematangan Keamanan Siber secara berkala paling sedikit 1 (satu) kali dalam 1 (satu) tahun</td><td align="center">1 program</td><td align="center">1 program</td><td align="center">1 program</td><td align="center">1 program</td><td align="center">1 program</td></tr>
+<tr><td rowspan="4">Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 4</td><td>Menetapkan dan mengomunikasikan kebijakan Keamanan Siber di lingkungan penyelenggara IIV</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td></tr>
+<tr><td>Mengembangkan strategi untuk meningkatkan pelindungan terhadap IIV</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td></tr>
+<tr><td>Menetapkan persyaratan yang dibutuhkan untuk mendukung operasional IIV pada semua keadaan</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td></tr>
+<tr><td>Menetapkan kebijakan penggunaan aset informasi bagi pegawai dan pihak ketiga</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td></tr>
+<tr><td rowspan="8">Penyelenggara IIV pada sektor administrasi pemerintahan mampu menilai dan mengelola risiko Keamanan Siber</td><td rowspan="8">Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 4</td><td>Mengidentifikasi dan mendokumentasikan kerentanan terhadap aset informasi.</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Mengidentifikasi dan mendokumentasikan informasi terkait ancaman dan kerentanan yang diperoleh dari internal maupun eksternal</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Mengidentifikasi potensi dampak terhadap layanan IIV dan kemungkinan terjadinya dampak tersebut</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Menganalisis nilai risiko terhadap IIV</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Mengidentifikasi dan menyusun prioritas mitigasi terhadap risiko</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Menentukan dan mengomunikasikan toleransi risiko organisasi</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Mengelola hasil penerapan manajemen risiko yang telah ditetapkan</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Melakukan reviu terhadap hasil penerapan manajemen risiko</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 –3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td rowspan="5">Penyelenggara IIV pada sektor administrasi pemerintahan mampu mengelola risiko rantai pasok</td><td rowspan="5">Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 4</td><td>Mengidentifikasi dan menetapkan proses manajemen risiko rantai pasok</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 –3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Mengidentifikasi pemasok dan mitra pihak ketiga dari setiap aset informasi di IIV</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 –3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Memastikan poin-poin perjanjian kerja sama yang digunakan untuk pemasok dan mitra pihak ketiga telah sesuai dengan kebijakan Keamanan Siber pada Penyelenggara IIV</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 –3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Melakukan pemeriksaan secara periodik terhadap pemasok dan mitra pihak ketiga terkait pemenuhan kewajiban kerja sama dan keamanannya</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 –3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Menyiapkan rencana penanggulangan dan pemulihan pada layanan IIV dengan pihak ketiga yang mendukung layanan tersebut</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 –3,50)</td><td align="center">level 4<br>(3,51 - 3.75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td rowspan="12">Pemenuhan/ Peningkatan kemampuan sektor administrasi pemerintahan dalam mencegah, membatasi, atau menahan dampak dari ancaman dan/atau insiden siber.</td><td rowspan="5">Penyelenggara IIV pada sektor administrasi pemerintahan mampu melindungi aset fisik</td><td rowspan="5">Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 3</td><td>Menyediakan prosedur operasional pelindungan terhadap aset fisik yang mendukung layanan IIV</td><td align="center">level 2<br>(1,76 – 2,00)</td><td align="center">level 2<br>(2,01 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td></tr>
+<tr><td>Memastikan proses perbaikan dan pemeliharaan aset informasi pada layanan IIV dilakukan, dicatat, dan dikendalikan sesuai prosedur</td><td align="center">level 2<br>(2,26 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td></tr>
+<tr><td>Memastikan proses pemeliharaan jarak jauh terhadap aset informasi pada layanan IIV dilakukan dengan persetujuan penanggung jawab layanan IIV dan didokumentasikan sesuai prosedur</td><td align="center">level 2<br>(2,26 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td></tr>
+<tr><td>Memastikan lingkungan fisik aset informasi pada layanan IIV dipantau secara berkala untuk mendeteksi potensi ancaman</td><td align="center">level 2<br>(2,26 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td></tr>
+<tr><td>Memastikan prosedur dan penerapannya senantiasa ditinjau dan ditingkatkan sesuai perkembangan ancaman</td><td align="center">level 2<br>(2,26 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 –3,00)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 – 3,50)</td></tr>
+<tr><td rowspan="4">Penyelenggara IIV pada sektor administrasi pemerintahan mampu melindungi aplikasi</td><td rowspan="4">Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 3</td><td>Menyediakan prosedur konfigurasi dasar sistem dan kendali perubahan konfigurasi</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td>Mengembangkan dan mengimplementasikan rencana manajemen kerentanan</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td>Memastikan bahwa lingkungan pengembangan dan pengujian sistem dibedakan dari lingkungan produksi atau operasional</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td>Mengimplementasikan prosedur pengembangan sistem yang aman</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td rowspan="3">Penyelenggara IIV pada sektor administrasi pemerintahan mampu melindungi sumber daya manusia</td><td rowspan="3">Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 3</td><td>Menerapkan prosedur pengelolaan keamanan terhadap personel</td><td align="center">level 2<br>(1,76 – 2,00)</td><td align="center">level 2<br>(2,01 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td></tr>
+<tr><td>Menyelenggarakan pelatihan dan peningkatan kesadaran keamanan siber</td><td align="center">level 2<br>(1,76 – 2,00)</td><td align="center">level 2<br>(2,01 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td></tr>
+<tr><td>Menyusun dan menerapkan kebijakan terkait kompetensi dan keahlian sumber daya manusia Keamanan Siber yang ada di Penyelenggara IIV</td><td align="center">level 2<br>(1,76 – 2,00)</td><td align="center">level 2<br>(2,01 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td></tr>
+<tr><td rowspan="8">Pemenuhan/ Peningkatan kemampuan sektor Administrasi Pemerintahan dalam memantau secara tepat waktu terjadinya Peristiwa Siber</td><td rowspan="4">Penyelenggara IIV pada sektor administrasi pemerintahan mampu menganalisis anomali dan Peristiwa Siber</td><td rowspan="4">Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 3</td><td>Menetapkan dan mendokumentasikan ambang batas peringatan terhadap insiden operasional yang diharapkan organisasi terhadap jaringan komputer dan alur data.</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td>Melaksanakan analisis terhadap Peristiwa Siber yang terdeteksi</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td>Menentukan dampak dari Peristiwa Siber yang terdeteksi</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td>Mendokumentasikan hasil analisis terhadap Peristiwa Siber yang terdeteksi</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td rowspan="4">Penyelenggara IIV pada sektor administrasi pemerintahan mampu memantau Peristiwa Siber berkelanjutan</td><td rowspan="4">Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 4</td><td>Menerapkan prosedur pendeteksi kode berbahaya dan tak berizin</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td><td align="center">level 4<br>(3.51 – 3,75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Memonitor kegiatan personel yang berada di dalam lingkup sistem IIV</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td><td align="center">level 4<br>(3.51 – 3,75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Memonitor kegiatan pihak ketiga yang berada di dalam lingkup sistem IIV</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td><td align="center">level 4<br>(3.51 – 3,75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td>Menerapkan teknologi pemindaian kerentanan terhadap sistem IIV</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td><td align="center">level 4<br>(3.51 – 3,75)</td><td align="center">level 4<br>(3.76 – 4,00)</td></tr>
+<tr><td rowspan="13">Pemenuhan/ Peningkatan kemampuan sektor administrasi pemerintahan dalam tindakan terkait penanggulangan dan pemulihan insiden siber</td><td rowspan="5">Penyelenggara IIV pada sektor administrasi pemerintahan mampu menyusun perencanaan penanggulangan dan pemulihan insiden siber</td><td rowspan="5">Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 4</td><td>Menyusun dan menetapkan rencana tanggap insiden siber yang disetujui oleh pimpinan organisasi</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td><td align="center">level 4<br>(3.51 – 3,75)</td></tr>
+<tr><td>Menyusun dan menetapkan rencana keberlangsungan kegiatan yang disetujui oleh pimpinan organisasi</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td><td align="center">level 4<br>(3.51 – 3,75)</td></tr>
+<tr><td>Memastikan rencana tanggap insiden siber dan rencana keberlangsungan kegiatan dilaksanakan dan disimulasikan secara berkala</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td><td align="center">level 4<br>(3.51 – 3,75)</td></tr>
+<tr><td>Memastikan personel yang mengelola IIV mengetahui peran dan prosedur penanggulangan dan pemulihan sesuai rencana tanggap insiden siber dan rencana keberlangsungan kegiatan</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td><td align="center">level 4<br>(3.51 – 3,75)</td></tr>
+<tr><td>Memastikan personel yang mengelola IIV memahami prosedur penggunaan rekam cadang.</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td><td align="center">level 4<br>(3.51 – 3,75)</td></tr>
+<tr><td rowspan="4">Penyelenggara IIV pada sektor administrasi pemerintahan mampu menganalisis dan melaporkan Insiden Siber</td><td rowspan="4">Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 3</td><td>Mengumpulkan informasi kondisi IIV terkini baik dari hasil deteksi internal maupun sumber informasi eksternal</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td>Mengidentifikasi dan menganalisis potensi dampak dari Insiden Siber</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td>Memastikan insiden siber dikategorikan sesuai kriteria yang telah ditetapkan</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td>Memastikan bahwa Insiden Siber dilaporkan kepada pihak yang terkait</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td rowspan="4">Penyelenggara IIV pada sektor administrasi pemerintahan mampu meningkatkan keamanan setelah terjadinya Insiden Siber</td><td rowspan="4">Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 3</td><td>Meninjau kembali efektivitas Kontrol Keamanan yang telah diterapkan</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td>Mereviu dan/atau memperbarui dokumen rencana tanggap Insiden Siber dan rencana keberlangsungan kegiatan secara berkala</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td>Mengumpulkan dan memelihara hasil forensik digital</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+<tr><td>Meninjau efektivitas kinerja penanganan insiden yang dilakukan oleh Tim Tanggap Insiden Siber secara berkala</td><td align="center">level 2<br>(2,00 – 2,50)</td><td align="center">level 3<br>(2,51 – 2,75)</td><td align="center">level 3<br>(2,76 – 3,0)</td><td align="center">level 3<br>(3,01 – 3,25)</td><td align="center">level 3<br>(3,26 - 3.50)</td></tr>
+</tbody>
+</table>
 
-| Arah Kebijakan | Sasaran Penyelenggaraan | Target Penerapan Kontrol Keamanan | Rencana Kerja | Target dan Tahun Pencapaian (*) |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | 2025 | 2026 | 2027 | 2028 | 2029 |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-|  | mampu melindungi sumber daya manusia | telah mencapai minimal level 3 | Menyelenggarakan pelatihan dan peningkatan kesadaran keamanan siber | level 2 (1,76 – 2,00) | level 2 (2,01 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) |
-|  |  |  | Menyusun dan menerapkan kebijakan terkait kompetensi dan keahlian sumber daya manusia Keamanan Siber yang ada di Penyelenggara IIV | level 2 (1,76 – 2,00) | level 2 (2,01 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) |
-| Pemenuhan/ Peningkatan kemampuan sektor Administrasi Pemerintahan dalam memantau secara tepat waktu terjadinya Peristiwa Siber | Penyelenggara IIV pada sektor administrasi pemerintahan mampu menganalisis anomali dan Peristiwa Siber | Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 3 | Menetapkan dan mendokumentasikan ambang batas peringatan terhadap insiden operasional yang diharapkan organisasi terhadap jaringan komputer dan alur data. | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  |  |  | Melaksanakan analisis terhadap Peristiwa Siber yang terdeteksi | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  |  |  | Menentukan dampak dari Peristiwa Siber yang terdeteksi | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  |  |  | Mendokumentasikan hasil analisis terhadap Peristiwa Siber yang terdeteksi | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  | Penyelenggara IIV pada sektor administrasi pemerintahan mampu memantau Peristiwa Siber berkelanjutan | Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 4 | Menerapkan prosedur pendeteksi kode berbahaya dan tak berizin | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) | level 4 (3.51 – 3,75) | level 4 (3.76 – 4,00) |
-|  |  |  | Memonitor kegiatan personel yang berada di dalam lingkup sistem IIV | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) | level 4 (3.51 – 3,75) | level 4 (3.76 – 4,00) |
-|  |  |  | Memonitor kegiatan pihak ketiga yang berada di dalam lingkup sistem IIV | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) | level 4 (3.51 – 3,75) | level 4 (3.76 – 4,00) |
-|  |  |  | Menerapkan teknologi pemindaian kerentanan terhadap sistem IIV | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) | level 4 (3.51 – 3,75) | level 4 (3.76 – 4,00) |
+## IV. PENUTUP
 
-| Arah Kebijakan | Sasaran Penyelenggaraan | Target Penerapan Kontrol Keamanan | Rencana Kerja | Target dan Tahun Pencapaian (*) |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | 2025 | 2026 | 2027 | 2028 | 2029 |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-| Pemenuhan/ Peningkatan kemampuan sektor administrasi pemerintahan dalam tindakan terkait penanggulangan dan pemulihan insiden siber | Penyelenggara IIV pada sektor administrasi pemerintahan mampu menyusun perencanaan penanggulangan dan pemulihan insiden siber | Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 4 | Menyusun dan menetapkan rencana tanggap insiden siber yang disetujui oleh pimpinan organisasi | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) | level 4 (3.51 – 3,75) |
-|  |  |  | Menyusun dan menetapkan rencana keberlangsungan kegiatan yang disetujui oleh pimpinan organisasi | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) | level 4 (3.51 – 3,75) |
-|  |  |  | Memastikan rencana tanggap insiden siber dan rencana keberlangsungan kegiatan dilaksanakan dan disimulasikan secara berkala | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) | level 4 (3.51 – 3,75) |
-|  |  |  | Memastikan personel yang mengelola IIV mengetahui peran dan prosedur penanggulangan dan pemulihan sesuai rencana tanggap insiden siber dan rencana keberlangsungan kegiatan | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) | level 4 (3.51 – 3,75) |
-|  |  |  | Memastikan personel yang mengelola IIV memahami prosedur penggunaan rekam cadang. | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) | level 4 (3.51 – 3,75) |
-|  | Penyelenggara IIV pada sektor administrasi pemerintahan mampu menganalisis dan melaporkan Insiden Siber | Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 3 | Mengumpulkan informasi kondisi IIV terkini baik dari hasil deteksi internal maupun sumber informasi eksternal | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  |  |  | Mengidentifikasi dan menganalisis potensi dampak dari Insiden Siber | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  |  |  | Memastikan insiden siber dikategorikan sesuai kriteria yang telah ditetapkan | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  |  |  | Memastikan bahwa Insiden Siber dilaporkan kepada pihak yang terkait | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-
-| Arah Kebijakan | Sasaran Penyelenggaraan | Target Penerapan Kontrol Keamanan | Rencana Kerja | Target dan Tahun Pencapaian (*) |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | 2025 | 2026 | 2027 | 2028 | 2029 |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-|  | Penyelenggara IIV pada sektor administrasi pemerintahan mampu meningkatkan keamanan setelah terjadinya Insiden Siber | Seluruh Penyelenggara IIV sektor administrasi pemerintahan telah mencapai minimal level 3 | Meninjau kembali efektivitas Kontrol Keamanan yang telah diterapkan | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  |  |  | Mereviu dan/atau memperbarui dokumen rencana tanggap Insiden Siber dan rencana keberlangsungan kegiatan secara berkala | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  |  |  | Mengumpulkan dan memelihara hasil forensik digital | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-|  |  |  | Meninjau efektivitas kinerja penanganan insiden yang dilakukan oleh Tim Tanggap Insiden Siber secara berkala | level 2 (2,00 – 2,50) | level 3 (2,51 – 2,75) | level 3 (2,76 – 3,0) | level 3 (3,01 – 3,25) | level 3 (3,26 - 3.50) |
-
-**IV. PENUTUP**
-
-Pelindungan IIV sektor administrasi pemerintahan dilakukan dalam upaya melindungi kepentingan umum dari segala jenis gangguan terhadap IIV sebagai akibat penyalahgunaan informasi elektronik dan transaksi elektronik yang mengganggu ketertiban umum. Gangguan terhadap IIV dapat menimbulkan kerugian dan dampak yang serius terhadap kepentingan umum, pelayanan publik, pertahanan dan keamanan, serta perekonomian nasional. Untuk memberikan arah, landasan, dan acuan bagi Penyelenggara IIV sektor administrasi pemerintahan, maka perlu disusun peta jalan pelindungan IIV sektor administrasi pemerintahan tahun 2025-
-
-2029. Terlaksananya peta jalan pelindungan IIV sektor administrasi pemerintahan ini dapat diwujudkan melalui sinergi dan kolaborasi antara Badan selaku Kementerian atau Lembaga dan Instansi Penyelenggara Negara sebagai Penyelenggara IIV sektor administrasi pemerintahan.
+Pelindungan IIV sektor administrasi pemerintahan dilakukan dalam upaya melindungi kepentingan umum dari segala jenis gangguan terhadap IIV sebagai akibat penyalahgunaan informasi elektronik dan transaksi elektronik yang mengganggu ketertiban umum. Gangguan terhadap IIV dapat menimbulkan kerugian dan dampak yang serius terhadap kepentingan umum, pelayanan publik, pertahanan dan keamanan, serta perekonomian nasional. Untuk memberikan arah, landasan, dan acuan bagi Penyelenggara IIV sektor administrasi pemerintahan, maka perlu disusun peta jalan pelindungan IIV sektor administrasi pemerintahan tahun 2025-2029. Terlaksananya peta jalan pelindungan IIV sektor administrasi pemerintahan ini dapat diwujudkan melalui sinergi dan kolaborasi antara Badan selaku Kementerian atau Lembaga dan Instansi Penyelenggara Negara sebagai Penyelenggara IIV sektor administrasi pemerintahan.
 
 **KEPALA BADAN SIBER DAN SANDI NEGARA,**
 
