@@ -40,6 +40,8 @@ tr.bolong td{background:var(--kuningbg)}
 button.go{font:inherit;background:none;border:0;padding:0;color:var(--tosca);font-weight:700;cursor:pointer;text-align:left}
 button.go:hover{text-decoration:underline}
 .ket{color:var(--sub);font-size:13.5px}
+a.unduh{font-size:12.5px;color:var(--tosca);font-weight:700;text-decoration:none}a.unduh:hover{text-decoration:underline}
+.kira{color:var(--kuning);font-weight:600}
 .catatan{font-size:13px;color:var(--sub);margin-top:18px;max-width:100ch}
 .catatan li{margin:4px 0 0 18px}
 @media(max-width:760px){
@@ -59,7 +61,7 @@ button.go:hover{text-decoration:underline}
 <header><div class="in"><div><b>Penyertaan Modal Negara</b><small>Knowledge • dari PP PMN di pustaka</small></div><a href="index.html">← Portal Probis</a></div></header>
 <main>
   <h1>Penyertaan Modal Negara (PMN)</h1>
-  <p class="sub">PMN untuk Garuda Indonesia, Geo Dipa Energi, SMF, SMI, LPEI, dan PII. Nilai dibaca dari PP PMN (dan UU pendirian) yang sudah ada di pustaka. Baris <span class="tag b">belum ada</span> menandai PMN yang dirujuk naskah lain atau diketahui ada, tetapi naskahnya belum masuk pustaka, jadi nilainya belum diisi.</p>
+  <p class="sub">PMN untuk Garuda Indonesia, Geo Dipa Energi, SMF, SMI, LPEI, dan PII. Nilai dibaca dari PP PMN (dan UU pendirian) yang sudah ada di pustaka. Baris <span class="tag b">belum ada</span> adalah PP yang ditemukan lewat pencarian web (25 Des 2026) tetapi naskahnya belum masuk pustaka; tautan <b>Unduh ↗</b> mengarah ke PDF resminya. Nilai berwarna <span class="kira">kuning</span> dibaca dari cuplikan pencarian dan belum dicek ke PDF, jadi belum ikut dijumlahkan.</p>
 
   <div class="grid" id="ringkas"></div>
 
@@ -100,20 +102,54 @@ button.go:hover{text-decoration:underline}
     { e:'garuda', th:2022, dasar:'PP 43/2022', id:'pp-43-2022', sumber:'APBN TA 2022', nilai:7.5*T, maks:true, bentuk:'Tunai', ket:'Memperbaiki struktur permodalan dalam rangka restrukturisasi dan penyelamatan Garuda; dieksekusi lewat penambahan modal dengan HMETD (PP 63/2022: Rp7,798 T diambil bagian oleh Negara).', ada:true },
     { e:'garuda', th:2022, dasar:'PP 51/2022', id:'pp-51-2022', sumber:'APBN TA 2020 (PEN)', nilai:1*T, bentuk:'Non-tunai: konversi obligasi wajib konversi', ket:'Konversi Investasi Pemerintah PEN berupa OWK menjadi saham, sesuai Perjanjian Perdamaian PKPU.', ada:true },
     { e:'garuda', th:2022, dasar:'PP 63/2022', id:'pp-63-2022', sumber:'—', nilai:null, bentuk:'Perubahan struktur saham', ket:'Penerbitan saham baru: HMETD Rp7,798 T (Negara, tunai APBN 2022), konversi OWK Rp1 T, dan konversi utang kreditur Rp4,058 T. Tidak dijumlahkan.', ada:true, info:true },
-    { e:'garuda', th:null, dasar:'PMN Garuda lainnya', sumber:'—', nilai:null, bentuk:'—', ket:'PMN Garuda sebelum 2022 belum ada di pustaka.', ada:false },
-    { e:'geodipa', th:2011, dasar:'PP 62/2011', sumber:'—', nilai:null, bentuk:'—', ket:'Penetapan PT Geo Dipa Energi sebagai Persero; dirujuk PMK 176/2023, naskahnya belum di pustaka.', ada:false },
-    { e:'geodipa', th:null, dasar:'PP PMN Geo Dipa', sumber:'—', nilai:null, bentuk:'—', ket:'Belum ada satu pun PP PMN Geo Dipa di pustaka.', ada:false },
-    { e:'smf', th:2005, dasar:'PP 5/2005', sumber:'—', nilai:null, bentuk:'—', ket:'PMN pendirian Persero di bidang pembiayaan sekunder perumahan; dirujuk naskah lain, belum di pustaka.', ada:false },
-    { e:'smf', th:2011, dasar:'Perubahan PP 5/2005 (LN 2011 No. 163)', sumber:'—', nilai:null, bentuk:'—', ket:'Dirujuk naskah lain, belum di pustaka.', ada:false },
-    { e:'smf', th:null, dasar:'PP penambahan PMN SMF', sumber:'—', nilai:null, bentuk:'—', ket:'Belum ada di pustaka.', ada:false },
     { e:'smi', th:2008, dasar:'PP 66/2007 jo. PP 75/2008', id:'pp-66-2007', id2:'pp-75-2008', sumber:'APBN TA 2008 (semula TA 2007)', nilai:1*T, bentuk:'Tunai', ket:'PMN pendirian Persero di bidang pembiayaan infrastruktur. PP 75/2008 memindahkan sumbernya dari APBN 2007 ke APBN 2008.', ada:true },
     { e:'smi', th:2015, dasar:'PP 95/2015', id:'pp-95-2015', sumber:'Investasi Pemerintah di PIP, APBN TA 2006–2013', nilai:18.3566*T, maks:true, bentuk:'Non-tunai: pengalihan investasi PIP', ket:'Seluruh investasi Pemerintah di Pusat Investasi Pemerintah dialihkan menjadi PMN di SMI; nilai final ditetapkan Menkeu berdasarkan audit BPKP. Pelaksanaan: PMK 232/2015 (termasuk Rp3,1295 T dana geothermal).', ada:true },
-    { e:'smi', th:null, dasar:'PP penambahan PMN SMI lainnya', sumber:'—', nilai:null, bentuk:'—', ket:'PMN tunai SMI selain dua di atas belum ada di pustaka.', ada:false },
     { e:'lpei', th:2009, dasar:'UU 2/2009 Pasal 19', id:'uu-2-2009', sumber:'Kekayaan negara dipisahkan', nilai:4*T, min:true, bentuk:'Modal awal', ket:'Modal awal LPEI paling sedikit Rp4 T; bila modal turun di bawahnya, Pemerintah menutup kekurangan dari APBN.', ada:true },
-    { e:'lpei', th:null, dasar:'PP penambahan PMN LPEI', sumber:'—', nilai:null, bentuk:'—', ket:'Belum ada di pustaka. Tata cara pelaporan dan pemantauan tambahan PMN LPEI diatur PMK 198/2018 (tanpa angka).', ada:false, id:'pmk-198-2018', idKet:true },
     { e:'pii', th:2009, dasar:'PP 35/2009', id:'pp-35-2009', sumber:'APBN TA 2009', nilai:1*T, bentuk:'Tunai', ket:'PMN pendirian Persero di bidang penjaminan infrastruktur. PP 50/2016 dan PP 55/2020 hanya mengubah maksud-tujuan, tidak menambah modal.', ada:true },
-    { e:'pii', th:null, dasar:'PP penambahan PMN PII', sumber:'—', nilai:null, bentuk:'—', ket:'Belum ada di pustaka.', ada:false },
+    { e:"garuda", th:1992, dasar:"PP 37/1992", ket:"Penambahan PMN ke dalam modal saham PT Garuda Indonesia (fasilitas perawatan/aset pesawat)", nt:"", url:"https://peraturan.go.id/files/PP+NO+37+TH+1992.pdf", ada:false },
+    { e:"garuda", th:1993, dasar:"PP 28/1993", ket:"Penambahan PMN ke dalam modal saham PT Garuda Indonesia (aset)", nt:"", url:"https://peraturan.go.id/files/PP+No.+28+Th+1993.pdf", ada:false },
+    { e:"garuda", th:2007, dasar:"PP 69/2007", ket:"Penambahan PMN ke dalam modal saham PT Garuda Indonesia, dari APBN TA 2007", nt:"", url:"https://peraturan.go.id/files/pp69-2007.pdf", ada:false },
+    { e:"garuda", th:2012, dasar:"PP 114/2012", ket:"Pengurangan PMN pada PT Garuda Indonesia Tbk melalui penurunan nilai nominal saham (bukan tambahan)", nt:"", url:"https://jdih.kemenkeu.go.id/api/download/fulltext/2012/114TAHUN2012PP.htm", ada:false },
+    { e:"garuda", th:2016, dasar:"PP 36/2016", ket:"Penambahan PMN ke dalam modal saham PT Garuda Indonesia Tbk dari pengalihan BMN Kementerian Perhubungan", nt:"", url:"https://peraturan.go.id/files/pp36-2016.pdf", ada:false },
+    { e:"geodipa", th:2011, dasar:"PP 62/2011", ket:"Penetapan PT Geo Dipa Energi sebagai Persero (hibah saham Pertamina 66,67% kepada negara)", nt:"", url:"https://peraturan.go.id/files/pp62-2011.pdf", ada:false },
+    { e:"geodipa", th:2015, dasar:"PP 1/2015", ket:"Penambahan PMN ke dalam modal saham PT Geo Dipa Energi berupa aset lapangan panas bumi Dieng (non-tunai)", nt:"> Rp2 T", url:"https://peraturan.go.id/files/pp1-2015.pdf", ada:false },
+    { e:"geodipa", th:2015, dasar:"PP 63/2015", ket:"Penambahan PMN ke dalam modal saham PT Geo Dipa Energi, tunai APBN 2015", nt:"Rp607,3 M", url:"https://peraturan.go.id/files/pp63-2015.pdf", ada:false },
+    { e:"geodipa", th:2020, dasar:"PP 52/2020", ket:"Penambahan PMN ke dalam modal saham PT Geo Dipa Energi untuk struktur permodalan dan kapasitas usaha", nt:"Rp700 M", url:"https://peraturan.bpk.go.id/Details/147330/pp-no-52-tahun-2020", ada:false },
+    { e:"smf", th:2005, dasar:"PP 5/2005", ket:"PMN untuk pendirian Persero di bidang pembiayaan sekunder perumahan (pendirian SMF)", nt:"", url:"", ada:false },
+    { e:"smf", th:2011, dasar:"PP 71/2011", ket:"Penambahan PMN ke dalam modal saham PT SMF (juga mengubah PP 5/2005, LN 2011 No. 163)", nt:"", url:"https://jdih.kemenkeu.go.id/api/download/fulltext/2011/71TAHUN2011PP.htm", ada:false },
+    { e:"smf", th:2014, dasar:"PP 99/2014", ket:"Penambahan PMN ke dalam modal saham PT SMF", nt:"", url:"https://peraturan.go.id/files/pp99-2014.pdf", ada:false },
+    { e:"smf", th:2015, dasar:"PP 62/2015", ket:"Penambahan PMN ke dalam modal saham PT SMF, APBN 2015", nt:"Rp1 T", url:"https://peraturan.go.id/files/pp62-2015.pdf", ada:false },
+    { e:"smf", th:2016, dasar:"PP 78/2016", ket:"Penambahan PMN ke dalam modal saham PT SMF", nt:"", url:"https://peraturan.go.id/files/pp78-2016.pdf", ada:false },
+    { e:"smf", th:2017, dasar:"PP 56/2017", ket:"Penambahan PMN ke dalam modal saham PT SMF", nt:"", url:"https://peraturan.go.id/files/pp56-2017.pdf", ada:false },
+    { e:"smf", th:2019, dasar:"PP 58/2019", ket:"Penambahan PMN ke dalam modal saham PT SMF", nt:"Rp800 M", url:"https://peraturan.go.id/files/pp58-2019.pdf", ada:false },
+    { e:"smf", th:2020, dasar:"PP 45/2020", ket:"Penambahan PMN ke dalam modal saham PT SMF, APBN 2020", nt:"", url:"https://www.peraturan.go.id/files/pp45-2020.pdf", ada:false },
+    { e:"smf", th:2021, dasar:"PP 90/2021", ket:"Penambahan PMN ke dalam modal saham PT SMF untuk struktur permodalan dan kapasitas usaha", nt:"", url:"https://www.peraturan.go.id/files/pp90-2021.pdf", ada:false },
+    { e:"smf", th:2022, dasar:"PP 30/2022", ket:"Penambahan PMN ke dalam modal saham PT SMF", nt:"Rp2 T", url:"https://peraturan.go.id/files/Salinan+PP+Nomor+30+Tahun+2022.pdf", ada:false },
+    { e:"smf", th:2024, dasar:"PP 48/2024", ket:"Penambahan PMN ke dalam modal saham PT SMF, APBN 2024", nt:"", url:"https://www.peraturan.go.id/files/pp-no-48-tahun-2024.pdf", ada:false },
+    { e:"smf", th:2025, dasar:"PP 54/2025", ket:"Penambahan PMN ke dalam modal saham PT SMF untuk penugasan likuiditas pembiayaan perumahan (FLPP)", nt:"", url:"https://www.peraturan.go.id/files/pp-no-54-tahun-2025.pdf", ada:false },
+    { e:"smi", th:2010, dasar:"PP 85/2010", ket:"Penambahan PMN ke dalam modal saham PT SMI", nt:"Rp1 T", url:"https://peraturan.go.id/files/pp85-2010.pdf", ada:false },
+    { e:"smi", th:2012, dasar:"PP 104/2012", ket:"Penambahan PMN ke dalam modal saham PT SMI, APBN 2012", nt:"Rp2 T", url:"https://peraturan.go.id/files/pp104-2012.pdf", ada:false },
+    { e:"smi", th:2015, dasar:"PP 61/2015", ket:"Penambahan PMN ke dalam modal saham PT SMI, APBN 2015", nt:"Rp2 T", url:"https://peraturan.go.id/files/pp61-2015.pdf", ada:false },
+    { e:"smi", th:2016, dasar:"PP 80/2016", ket:"Penambahan PMN ke dalam modal saham PT SMI", nt:"Rp4,16 T", url:"https://peraturan.go.id/files/LN333-2016pp80-2016.pdf", ada:false },
+    { e:"smi", th:2017, dasar:"PP 58/2017", ket:"Penambahan PMN ke dalam modal saham PT SMI, APBN 2017", nt:"", url:"https://peraturan.go.id/files/pp58-2017.pdf", ada:false },
+    { e:"smi", th:null, dasar:"PMN SMI 2018 ke atas", ket:"Belum ketemu di pencarian; perlu dicari (APBN 2018\u20132025)", nt:"", url:"", ada:false },
+    { e:"lpei", th:2010, dasar:"PP 73/2010", ket:"Penambahan PMN ke LPEI, APBN 2010", nt:"", url:"https://peraturan.go.id/files/pp73-2010.pdf", ada:false },
+    { e:"lpei", th:2014, dasar:"PP 86/2014", ket:"Penambahan PMN ke LPEI", nt:"Rp1 T", url:"https://peraturan.go.id/files/pp86-2014.pdf", ada:false },
+    { e:"lpei", th:2015, dasar:"PP 67/2015", ket:"Penambahan PMN ke LPEI, APBN 2015", nt:"Rp1 T", url:"https://peraturan.go.id/files/pp67-2015.pdf", ada:false },
+    { e:"lpei", th:2016, dasar:"PP 81/2016", ket:"Penambahan PMN ke LPEI untuk kapasitas usaha dan penugasan khusus", nt:"\u2265 Rp2 T", url:"https://peraturan.go.id/files/PP+Nomor+81+Tahun+2016.pdf", ada:false },
+    { e:"lpei", th:2017, dasar:"PP 55/2017", ket:"Penambahan PMN ke LPEI, APBN 2017", nt:"Rp3,2 T", url:"https://peraturan.go.id/files/pp55-2017.pdf", ada:false },
+    { e:"lpei", th:2019, dasar:"PP 44/2019", ket:"Penambahan PMN ke LPEI, APBN 2019", nt:"Rp2,5 T", url:"https://peraturan.go.id/files/pp44-2019.pdf", ada:false },
+    { e:"lpei", th:2021, dasar:"PP 117/2021", ket:"Penambahan PMN ke LPEI, APBN 2021, termasuk penugasan khusus ekspor", nt:"", url:"https://peraturan.go.id/files/Salinan+PP+Nomor+117+Tahun+2021.pdf", ada:false },
+    { e:"lpei", th:2024, dasar:"PP 50/2024", ket:"Penambahan PMN ke LPEI untuk penugasan khusus, APBN 2024", nt:"Rp5 T", url:"https://www.peraturan.go.id/files/pp-no-50-tahun-2024.pdf", ada:false },
+    { e:"pii", th:2010, dasar:"PP 88/2010", ket:"Penambahan PMN ke dalam modal saham PT PII", nt:"Rp1 T", url:"https://peraturan.go.id/files/pp88-2010.pdf", ada:false },
+    { e:"pii", th:2011, dasar:"PP 55/2011", ket:"Penambahan PMN ke dalam modal saham PT PII", nt:"Rp1,5 T", url:"https://peraturan.go.id/files/pp55-2011.pdf", ada:false },
+    { e:"pii", th:2012, dasar:"PP 68/2012", ket:"Penambahan PMN ke dalam modal saham PT PII, APBN 2012", nt:"", url:"https://peraturan.go.id/files/pp68-2012.pdf", ada:false },
+    { e:"pii", th:2015, dasar:"PP 94/2015", ket:"Penambahan PMN ke dalam modal saham PT PII", nt:"", url:"https://peraturan.go.id/files/PP_Nomor_94_Tahun_2015.pdf", ada:false },
+    { e:"pii", th:2016, dasar:"PP 79/2016", ket:"Penambahan PMN ke dalam modal saham PT PII", nt:"", url:"https://peraturan.go.id/files/pp79-2016.pdf", ada:false },
+    { e:"pii", th:2020, dasar:"PP 79/2020", ket:"Penambahan PMN ke dalam modal saham PT PII dalam rangka PEN (penjaminan modal kerja)", nt:"Rp1,57 T", url:"https://peraturan.bpk.go.id/Details/156780/pp-no-79-tahun-2020", ada:false },
+    { e:"pii", th:2022, dasar:"PP 53/2022", ket:"Penambahan PMN ke dalam modal saham PT PII, APBN 2022, percepatan proyek infrastruktur", nt:"Rp1,085 T", url:"https://peraturan.go.id/files/Salinan+PP+Nomor+53+Tahun+2022.pdf", ada:false },
   ];
+  ROWS.sort((a,b)=>ENT.findIndex(e=>e.k===a.e)-ENT.findIndex(e=>e.k===b.e)||(a.th??9999)-(b.th??9999));
   const rp = v => 'Rp' + (v/T).toLocaleString('id-ID', { maximumFractionDigits: 4 }) + ' T';
   const go = (id, t) => `<button class="go" data-go="${id}">${t}</button>`;
   let pilih = 'semua';
@@ -139,12 +175,12 @@ button.go:hover{text-decoration:underline}
     document.getElementById('isi').innerHTML = r.map(x => {
       const dasar = x.ada && x.id && !x.idKet
         ? go(x.id, x.dasar.split(' jo. ')[0]) + (x.id2 ? ' jo. ' + go(x.id2, x.dasar.split(' jo. ')[1]) : '')
-        : `${x.dasar} <span class="tag b">belum ada</span>`;
-      const nilai = x.nilai ? (x.maks ? '≤ ' : x.min ? '≥ ' : '') + rp(x.nilai) : '—';
+        : `${x.dasar} <span class="tag b">belum ada</span>${x.url ? `<div><a class="unduh" href="${x.url}" target="_blank" rel="noopener">Unduh ↗</a></div>` : ''}`;
+      const nilai = x.nilai ? (x.maks ? '≤ ' : x.min ? '≥ ' : '') + rp(x.nilai) : x.nt ? `<span class="kira">${x.nt}</span>` : '—';
       const ket = x.idKet ? x.ket.replace('PMK 198/2018', go(x.id, 'PMK 198/2018')) : x.ket;
       return `<tr class="${x.ada ? '' : 'bolong'}"><td data-l="Entitas"><b>${nm[x.e]}</b>${x.th ? `<div class="ket">${x.th}</div>` : ''}</td>
-        <td data-l="Dasar hukum">${dasar}</td><td data-l="Sumber / TA" class="ket">${x.sumber}</td>
-        <td data-l="Nilai" class="rp">${nilai}</td><td data-l="Bentuk" class="ket">${x.bentuk}</td><td data-l="Keterangan" class="ket">${ket}</td></tr>`;
+        <td data-l="Dasar hukum">${dasar}</td><td data-l="Sumber / TA" class="ket">${x.sumber || '—'}</td>
+        <td data-l="Nilai" class="rp">${nilai}</td><td data-l="Bentuk" class="ket">${x.bentuk || '—'}</td><td data-l="Keterangan" class="ket">${ket}</td></tr>`;
     }).join('');
   }
   function semua() { ringkas(); chips(); tabel(); }
