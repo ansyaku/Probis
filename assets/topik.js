@@ -169,7 +169,9 @@ window.TOPIK = [
       { nama: 'Dana alokasi umum (DAU)', items: ['pmk-35-2026', 'pmk-15-2026'] },
       { nama: 'Dana alokasi khusus (DAK)', items: ['pmk-25-2026', 'pmk-119-2025'] },
       { nama: 'Dana insentif daerah / insentif fiskal (DID)', items: ['pmk-91-2024'] },
-      { nama: 'Dana otonomi khusus dan dana keistimewaan', items: ['pmk-33-2024', 'satu-pmk-163-2023', 'pmk-163-2023', 'pmk-88-2025', 'satu-uu-21-2001', 'uu-21-2001', 'perpu-1-2008', 'uu-35-2008', 'uu-2-2021', 'pp-107-2021', 'uu-11-2006'] }
+      { nama: 'Dana otonomi khusus dan dana keistimewaan', items: ['pmk-33-2024', 'satu-pmk-163-2023', 'pmk-163-2023', 'pmk-88-2025', 'satu-uu-21-2001', 'uu-21-2001', 'perpu-1-2008', 'uu-35-2008', 'uu-2-2021', 'pp-107-2021', 'uu-11-2006'] },
+      { nama: 'Pengelolaan keuangan daerah', items: [] },
+      { nama: 'Badan usaha milik daerah (BUMD)', items: [] }
     ] },
   { key: 'usaha', nama: 'Ekonomi & Usaha', ikon: '🏭', warna: '#8a6a1d', ket: 'Cipta Kerja, penanaman modal, industri, perdagangan, persaingan usaha, dan ketenagakerjaan',
     sub: [
