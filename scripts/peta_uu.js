@@ -16,6 +16,12 @@ function ambilArray(teks, penanda) {
 }
 const rows = ambilArray(html, 'const catalogRows = [').filter(r => r.ready && !r.revoked);
 const katalog = new Map(rows.map(r => [r.id, r]));
+// Perpu yang naskahnya ikut dimuat dalam UU penetapannya (mis. Perpu 1/2004 ada di UU 19/2004): rujukan ke Perpu diarahkan ke UU itu.
+const PERPU_DI_UU = new Map();
+for (const r of rows) {
+  const m = /^Penetapan\s+Peraturan\s+Pemerintah\s+Pengganti\s+Undang-Undang\s+Nomor\s+(\d+)\s+Tahun\s+(\d{4})/i.exec(r.title || '');
+  if (m && !katalog.has(`perpu-${m[1]}-${m[2]}`)) PERPU_DI_UU.set(`perpu-${m[1]}-${m[2]}`, r.id);
+}
 const revoked = new Set(ambilArray(html, 'const catalogRows = [').filter(r => r.revoked).map(r => r.id));
 
 // ---------- topik ----------
@@ -86,10 +92,11 @@ function rujukan(teks) {
         id = `${jenis}-${n}-${y}`;
         label = `${LABEL[jenis]} ${n}/${y}`;
       }
+      if (PERPU_DI_UU.has(id)) { const u = katalog.get(PERPU_DI_UU.get(id)); id = u.id; label = u.num; }
       terpakai.push([a, b]);
       const sesudah = teks.slice(b, b + 260);
       const tentang = (sesudah.match(/^\s*(?:\([^)]*\)\s*)?tentang\s+([^();]+?)(?=\s*\(|;|,\s*(?:perlu|sebagaimana|dan\s+Pasal)|\s+sebagaimana|$)/i) || [])[1];
-      hasil.push({ pos: a, id, jenis, label, tentang: tentang ? tentang.replace(/\s+/g, ' ').trim().slice(0, 140) : '' });
+      hasil.push({ pos: a, id, jenis: id.startsWith('uu-') ? 'uu' : jenis, label, tentang: tentang ? tentang.replace(/\s+/g, ' ').trim().slice(0, 140) : '' });
     }
   }
   const stb = /Staatsblad\s+(1[89]\d\d)\s*[:,]?\s*(?:Nomor\s+)?(\d+)/gi;
