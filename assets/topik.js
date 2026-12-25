@@ -29,7 +29,7 @@ window.TOPIK = [
     ] },
   { key: 'health', nama: 'Health', ikon: '🩺', warna: '#a33b4f', ket: 'Kesehatan, layanan kesehatan, dan tarif PNBP kesehatan',
     sub: [
-      { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024', 'permenkes-1-2026', 'permenkes-5-2026', 'perbpom-27-2022', 'perbpom-28-2022', 'perpres-72-2021', 'permenkes-6-2026', 'pp-2-2018', 'satu-kepmenkes-1098-2024', 'kepmenkes-1098-2024', 'kepmenkes-35-2025', 'kepmenkes-1450-2026', 'permenkes-3-2026', 'inpres-1-2017', 'kepmenkes-1645-2024'] },
+      { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024', 'permenkes-1-2026', 'permenkes-5-2026', 'perbpom-27-2022', 'perbpom-28-2022', 'perpres-72-2021', 'permenkes-6-2026', 'pp-2-2018', 'satu-kepmenkes-1098-2024', 'kepmenkes-1098-2024', 'kepmenkes-35-2025', 'kepmenkes-1450-2026', 'permenkes-3-2026', 'inpres-1-2017', 'kepmenkes-1645-2024', 'permenkes-11-2017', 'permenkes-24-2022', 'permendagri-13-2024'] },
       { nama: 'Pedoman nasional pelayanan klinis (PNPK)', items: ['kepmenkes-1419-2023', 'kepmenkes-876-2026', 'kepmenkes-302-2026', 'kepmenkes-304-2026'] },
       { nama: 'Tarif layanan dan PNBP kesehatan', items: ['pmk-45-2024', 'pmk-54-2024', 'permenkes-3-2023', 'pmk-94-2024'] }
     ] },
@@ -166,7 +166,7 @@ window.TOPIK = [
   { key: 'regional', nama: 'Regional', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
     sub: [
       { nama: 'Pemerintahan daerah', items: ['satu-uu-23-2014', 'uu-23-2014', 'uu-2-2015', 'uu-9-2015', 'pp-12-2017', 'uu-11-2006', 'pp-2-2018', 'perpres-55-2022'] },
-      { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024', 'pmk-15-2026'] },
+      { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024', 'pmk-15-2026', 'permendagri-13-2024'] },
       { nama: 'Ibu Kota Nusantara', items: ['satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
       { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-35-2023', 'pmk-14-2024', 'pmk-29-2024', 'pmk-142-2023', 'pmk-87-2024', 'pp-1-2024', 'pmk-2-2024', 'pp-37-2023'] },
       { nama: 'Dana bagi hasil (DBH)', items: ['pmk-35-2026', 'pmk-15-2026', 'pmk-10-2026', 'pmk-16-2026', 'pmk-22-2026'] },
