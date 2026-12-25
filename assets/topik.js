@@ -33,7 +33,7 @@ window.TOPIK = [
       { nama: 'Puskesmas dan mutu fasilitas pelayanan kesehatan', items: ['permenkes-19-2024', 'permenkes-34-2022', 'permenkes-30-2022', 'permenkes-11-2017', 'permenkes-24-2022'] },
       { nama: 'Standar pendidikan dan kompetensi dokter dan dokter gigi', items: [] },
       { nama: 'Standar pendidikan dan kompetensi dokter gigi spesialis dan subspesialis', items: [] },
-      { nama: 'Standar pendidikan dan kompetensi dokter spesialis', items: ['perkonsil-48-2017'] },
+      { nama: 'Standar pendidikan dan kompetensi dokter spesialis', items: ['perkonsil-48-2017', 'perkonsil-73-2020'] },
       { nama: 'Standar pendidikan dan kompetensi dokter subspesialis', items: [] },
       { nama: 'Pedoman nasional pelayanan klinis (PNPK)', items: ['kepmenkes-1419-2023', 'kepmenkes-876-2026', 'kepmenkes-302-2026', 'kepmenkes-304-2026'] },
       { nama: 'Tarif layanan dan PNBP kesehatan', items: ['pmk-45-2024', 'pmk-54-2024', 'permenkes-3-2023', 'pmk-94-2024'] }
