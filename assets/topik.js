@@ -29,7 +29,7 @@ window.TOPIK = [
     ] },
   { key: 'health', nama: 'Kesehatan', ikon: '🩺', warna: '#a33b4f', ket: 'Kesehatan, layanan kesehatan, dan tarif PNBP kesehatan',
     sub: [
-      { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024', 'permenkes-1-2026', 'permenkes-5-2026', 'perbpom-27-2022', 'perbpom-28-2022', 'perpres-72-2021', 'permenkes-6-2026', 'pp-2-2018', 'satu-kepmenkes-1098-2024', 'kepmenkes-1098-2024', 'kepmenkes-35-2025', 'kepmenkes-1450-2026', 'permenkes-3-2026', 'inpres-1-2017', 'kepmenkes-1645-2024', 'permenkes-11-2017', 'permenkes-24-2022', 'permendagri-13-2024', 'permenkes-18-2024'] },
+      { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024', 'permenkes-1-2026', 'permenkes-5-2026', 'perbpom-27-2022', 'perbpom-28-2022', 'perpres-72-2021', 'permenkes-6-2026', 'pp-2-2018', 'satu-kepmenkes-1098-2024', 'kepmenkes-1098-2024', 'kepmenkes-35-2025', 'kepmenkes-1450-2026', 'permenkes-3-2026', 'inpres-1-2017', 'kepmenkes-1645-2024', 'permenkes-11-2017', 'permenkes-24-2022', 'permendagri-13-2024', 'permenkes-18-2024', 'permenkes-18-2022'] },
       { nama: 'Puskesmas dan mutu fasilitas pelayanan kesehatan', items: ['permenkes-19-2024', 'permenkes-34-2022', 'permenkes-30-2022', 'permenkes-11-2017', 'permenkes-24-2022'] },
       { nama: 'Standar pendidikan dan kompetensi dokter dan dokter gigi', items: ['kepkki-2183-2026', 'kepkki-1516-2026'] },
       { nama: 'Standar pendidikan dan kompetensi dokter gigi spesialis dan subspesialis', items: ['kepkki-1517-2026', 'kepkki-1519-2026', 'kepkki-1520-2026', 'kepkki-1522-2026', 'kepkki-1523-2026'] },
@@ -210,12 +210,12 @@ window.TOPIK = [
     ] },
   { key: 'digital', nama: 'Digital & Data', ikon: '💻', warna: '#2d5f8a', ket: 'Informasi dan transaksi elektronik, SPBE, keamanan siber, data pribadi, statistik, arsip, dan geospasial',
     sub: [
-      { nama: 'Informasi dan transaksi elektronik', items: ['satu-uu-11-2008', 'uu-11-2008', 'uu-19-2016', 'uu-1-2024', 'perpres-32-2024'] },
-      { nama: 'Pelindungan data pribadi dan keamanan siber', items: ['uu-27-2022', 'perpres-82-2022', 'perpres-47-2023'] },
-      { nama: 'Sistem Pemerintahan Berbasis Elektronik', items: ['perpres-95-2018', 'perpres-132-2022', 'pmk-110-2024'] },
+      { nama: 'Informasi dan transaksi elektronik', items: ['satu-uu-11-2008', 'uu-11-2008', 'uu-19-2016', 'uu-1-2024', 'perpres-32-2024', 'permenkominfo-5-2020', 'permenkominfo-10-2021'] },
+      { nama: 'Pelindungan data pribadi dan keamanan siber', items: ['uu-27-2022', 'perpres-82-2022', 'perpres-47-2023', 'perbssn-1-2024', 'perbssn-2-2024', 'perbssn-5-2024', 'perbssn-14-2024', 'perbssn-5-2025', 'pbi-2-2024', 'padg-24-2024', 'seojk-29-2022'] },
+      { nama: 'Sistem Pemerintahan Berbasis Elektronik', items: ['perpres-95-2018', 'perpres-132-2022', 'pmk-110-2024', 'perbssn-4-2021', 'perpres-82-2023'] },
       { nama: 'Pos, telekomunikasi, dan penyiaran', items: ['pp-46-2021', 'pp-52-2000', 'satu-per-13-bc-2021', 'permenkominfo-1-2020'] },
       { nama: 'Keterbukaan informasi publik dan kearsipan', items: ['uu-14-2008', 'pp-61-2010', 'uu-43-2009', 'pp-28-2012'] },
-      { nama: 'Statistik, satu data, dan informasi geospasial', items: ['uu-28-2026', 'uu-16-1997', 'pp-51-1999', 'uu-4-2011', 'pp-45-2021', 'perbps-5-2020', 'perbps-10-2023', 'inpres-4-2025', 'perpres-27-2014', 'satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025', 'kepka-bps-846-2024', 'perbps-4-2020', 'perbps-4-2019', 'perbps-2-2019', 'pp-13-2024', 'permenkominfo-1-2023'] }
+      { nama: 'Statistik, satu data, dan informasi geospasial', items: ['uu-28-2026', 'uu-16-1997', 'pp-51-1999', 'uu-4-2011', 'pp-45-2021', 'perbps-5-2020', 'perbps-10-2023', 'inpres-4-2025', 'perpres-27-2014', 'satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025', 'kepka-bps-846-2024', 'perbps-4-2020', 'perbps-4-2019', 'perbps-2-2019', 'pp-13-2024', 'permenkominfo-1-2023', 'permenkes-18-2022'] }
     ] }
 ];
 
