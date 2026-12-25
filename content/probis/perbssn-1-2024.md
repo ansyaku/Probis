@@ -5,7 +5,7 @@ nomor: "Peraturan BSSN Nomor 1 Tahun 2024"
 tahun: 2024
 judul: "Pengelolaan Insiden Siber"
 status: "Berlaku"
-catatan: "Konversi Python dari teks PDF asli, tabel diekstrak dengan PyMuPDF."
+catatan: "Batang tubuh konversi Python (dirapikan), lampiran konversi agy dari PDF (25 Des 2026)."
 sumber_pdf: "Peraturan BSSN Nomor 1 Tahun 2024 - Pengelolaan Insiden Siber.pdf"
 halaman: 24
 ---
@@ -152,9 +152,7 @@ d. Penyelenggara Sistem Elektronik selain Penyelenggara IIV.
 
 (3) Selain perwakilan unsur sebagaimana dimaksud pada ayat (2), Tim Tanggap Insiden Siber nasional dapat mengikutsertakan komunitas, ahli hukum, dan akademisi dalam keanggotaan sesuai dengan kebutuhan.
 
-(4) Tim Tanggap Insiden Siber nasional sebagaimana dimaksud pada ayat (1) melaksanakan tugas dan menyelenggarakan fungsi sebagaimana dimaksud dalam
-
-Pasal 3 pada tingkat nasional.
+(4) Tim Tanggap Insiden Siber nasional sebagaimana dimaksud pada ayat (1) melaksanakan tugas dan menyelenggarakan fungsi sebagaimana dimaksud dalam Pasal 3 pada tingkat nasional.
 
 (5) Dalam melaksanakan tugas dan menyelenggarakan fungsi sebagaimana dimaksud pada ayat (4), Tim Tanggap Insiden Siber nasional melakukan kegiatan:
 
@@ -184,9 +182,7 @@ c. Penyelenggara Sistem Elektronik selain Penyelenggara IIV.
 
 (3) Selain perwakilan unsur sebagaimana dimaksud pada ayat (2), Tim Tanggap Insiden Siber sektoral dapat mengikutsertakan komunitas, ahli hukum, dan akademisi dalam keanggotaan sesuai dengan kebutuhan.
 
-(4) Tim Tanggap Insiden Siber sektoral sebagaimana dimaksud pada ayat (1) melaksanakan tugas dan menyelenggarakan fungsi sebagaimana dimaksud dalam
-
-Pasal 3 pada tingkat sektoral.
+(4) Tim Tanggap Insiden Siber sektoral sebagaimana dimaksud pada ayat (1) melaksanakan tugas dan menyelenggarakan fungsi sebagaimana dimaksud dalam Pasal 3 pada tingkat sektoral.
 
 (5) Dalam melaksanakan tugas dan menyelenggarakan fungsi sebagaimana dimaksud pada ayat (4), Tim Tanggap Insiden Siber sektoral melakukan kegiatan:
 
@@ -200,9 +196,7 @@ b. uji komunikasi dengan Tim Tanggap Insiden Siber organisasi yang ada di sektor
 
 (1) Penyelenggara IIV membentuk Tim Tanggap Insiden Siber organisasi sebagaimana dimaksud dalam Pasal 4 huruf c.
 
-(2) Tim Tanggap Insiden Siber organisasi sebagaimana dimaksud pada ayat (1) melaksanakan tugas dan menyelenggarakan fungsi sebagaimana dimaksud dalam
-
-Pasal 3 pada tingkat organisasi.
+(2) Tim Tanggap Insiden Siber organisasi sebagaimana dimaksud pada ayat (1) melaksanakan tugas dan menyelenggarakan fungsi sebagaimana dimaksud dalam Pasal 3 pada tingkat organisasi.
 
 (3) Dalam melaksanakan tugas dan menyelenggarakan fungsi sebagaimana dimaksud pada ayat (2), Tim Tanggap Insiden Siber organisasi dapat menyelenggarakan kegiatan forum analisis dan berbagi informasi Keamanan Siber lintas sektor.
 
@@ -238,9 +232,7 @@ c. penerbitan surat tanda register.
 
 (1) Pengajuan permohonan registrasi sebagaimana dimaksud dalam Pasal 10 huruf a disampaikan oleh Tim Tanggap Insiden Siber sektoral dan Tim Tanggap Insiden Siber organisasi kepada Tim Tanggap Insiden Siber nasional.
 
-(2) Permohonan registrasi sebagaimana dimaksud pada ayat
-
-(1) dilakukan dengan mengisi formulir registrasi dan melampirkan:
+(2) Permohonan registrasi sebagaimana dimaksud pada ayat (1) dilakukan dengan mengisi formulir registrasi dan melampirkan:
 
 a. dokumen yang memuat profil Tim Tanggap Insiden Siber sesuai format request for comment 2350;
 
@@ -330,9 +322,7 @@ c. pemberian peringatan dari Tim Tanggap Insiden Siber nasional setelah terkonfi
 
 (3) Insiden Siber yang dilaporkan sebagaimana dimaksud pada ayat (1) merupakan Insiden Siber yang paling sedikit mempunyai risiko tinggi.
 
-(4) Laporan Insiden Siber sebagaimana dimaksud pada ayat
-
-(1) paling sedikit memuat:
+(4) Laporan Insiden Siber sebagaimana dimaksud pada ayat (1) paling sedikit memuat:
 
 a. informasi kontak pelapor;
 
@@ -346,9 +336,7 @@ d. dampak serangan.
 
 (6) Dalam hal Tim Tanggap Insiden Siber sektoral sebagaimana dimaksud pada ayat (5) belum terbentuk, Tim Tanggap Insiden Siber organisasi wajib melaporkan Insiden Siber yang terjadi pada IIV lingkup organisasinya kepada Kementerian atau Lembaga sesuai sektornya dengan tembusan kepada Tim Tanggap Insiden Siber nasional paling lambat 1 x 24 (satu kali dua puluh empat) jam setelah ditemukan adanya Insiden Siber pada IIV.
 
-(7) Insiden Siber yang dilaporkan sebagaimana dimaksud pada ayat
-
-(1) mengacu kepada hasil penerapan manajemen risiko pada organisasinya.
+(7) Insiden Siber yang dilaporkan sebagaimana dimaksud pada ayat (1) mengacu kepada hasil penerapan manajemen risiko pada organisasinya.
 
 (8) Hasil penerapan manajemen risiko sebagaimana dimaksud pada ayat (7) berupa hasil analisis risiko berdasarkan dampak Insiden Siber yang ditimbulkan.
 
@@ -358,9 +346,7 @@ d. dampak serangan.
 
 ### Pasal 16
 
-(1) Penanganan Insiden Siber sebagaimana dimaksud dalam
-
-Pasal 3 oleh Tim Tanggap Insiden Siber organisasi Penyelenggara IIV dilakukan terhadap Insiden Siber yang mengakibatkan gangguan pada keberlangsungan layanan Sistem Elektronik Penyelenggara IIV.
+(1) Penanganan Insiden Siber sebagaimana dimaksud dalam Pasal 3 oleh Tim Tanggap Insiden Siber organisasi Penyelenggara IIV dilakukan terhadap Insiden Siber yang mengakibatkan gangguan pada keberlangsungan layanan Sistem Elektronik Penyelenggara IIV.
 
 (2) Dalam hal diperlukan, Tim Tanggap Insiden Siber sektoral dan/atau Tim Tanggap Insiden Siber nasional memberikan bantuan atau mengoordinasikan bantuan dalam rangka penanganan Insiden Siber pada IIV berdasarkan laporan sebagaimana dimaksud dalam Pasal 15 ayat (5).
 
@@ -370,9 +356,7 @@ Pasal 3 oleh Tim Tanggap Insiden Siber organisasi Penyelenggara IIV dilakukan te
 
 ### Pasal 17
 
-(1) Penanganan Insiden Siber sebagaimana dimaksud dalam
-
-Pasal 3 oleh Tim Tanggap Insiden Siber organisasi Penyelenggara Sistem Elektronik selain Penyelenggara IIV dilakukan terhadap Insiden Siber yang mengakibatkan gangguan pada keberlangsungan layanan Sistem Elektronik miliknya.
+(1) Penanganan Insiden Siber sebagaimana dimaksud dalam Pasal 3 oleh Tim Tanggap Insiden Siber organisasi Penyelenggara Sistem Elektronik selain Penyelenggara IIV dilakukan terhadap Insiden Siber yang mengakibatkan gangguan pada keberlangsungan layanan Sistem Elektronik miliknya.
 
 (2) Berdasarkan laporan sebagaimana dimaksud dalam Pasal 15 ayat (1), penanganan Insiden Siber dilakukan oleh Tim Tanggap Insiden Siber sektoral dalam hal Insiden Siber mengakibatkan gangguan pada keberlangsungan layanan Sistem Elektronik pada paling sedikit 2 (dua) organisasi atau paling banyak setengah jumlah organisasi dalam lingkup 1 (satu) sektor.
 
@@ -490,9 +474,7 @@ g. rencana tanggap Insiden Siber dan rencana keberlangsungan yang perlu diperbar
 
 (1) Tim Tanggap Insiden Siber melakukan penyampaian informasi Insiden Siber kepada pihak terdampak.
 
-(2) Informasi Insiden Siber sebagaimana dimaksud pada ayat
-
-(1) paling sedikit memuat:
+(2) Informasi Insiden Siber sebagaimana dimaksud pada ayat (1) paling sedikit memuat:
 
 a. jenis indikasi Insiden Siber;
 
@@ -590,29 +572,27 @@ Peraturan Badan ini mulai berlaku pada tanggal diundangkan.
 
 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Badan ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
-Ditetapkan di Jakarta pada tanggal 10 Januari 2024
+Ditetapkan di Jakarta<br>pada tanggal 10 Januari 2024<br><br>**KEPALA BADAN SIBER DAN SANDI NEGARA,**<br><br>ttd.<br><br>**HINSA SIBURIAN**
 
-**KEPALA BADAN SIBER DAN SANDI NEGARA,**
+Diundangkan di Jakarta<br>pada tanggal 18 Januari 2024<br><br>**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,**<br><br>ttd.<br><br>**ASEP N. MULYANA**
 
-ttd.
-
-**HINSA SIBURIAN**
-
-Diundangkan di Jakarta pada tanggal 18 Januari 2024
-
-**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,**
-
-ttd.
-
-**ASEP N. MULYANA BERITA NEGARA REPUBLIK INDONESIA TAHUN 2024 NOMOR 43**
+**BERITA NEGARA REPUBLIK INDONESIA TAHUN 2024 NOMOR** ** 43
 
 ---
 
-## LAMPIRAN
+**LAMPIRAN**
 
-**PERATURAN BADAN SIBER DAN SANDI NEGARA REPUBLIK INDONESIA NOMOR 1 TAHUN 2024 TENTANG PENGELOLAAN INSIDEN SIBER PANDUAN PENGELOLAAN INSIDEN SIBER**
+**PERATURAN BADAN SIBER DAN SANDI NEGARA REPUBLIK INDONESIA**
 
-A. Pelaksanaan Penanggulangan dan Pemulihan Insiden Siber
+**NOMOR 1 TAHUN 2024**
+
+**TENTANG**
+
+**PENGELOLAAN INSIDEN SIBER**
+
+**PANDUAN PENGELOLAAN INSIDEN SIBER**
+
+### A. Pelaksanaan Penanggulangan dan Pemulihan Insiden Siber
 
 1. Menyusun perencanaan penanggulangan dan pemulihan Insiden Siber.
 
@@ -676,19 +656,27 @@ Pada kegiatan ini dilakukan hal-hal sebagai berikut:
 
 b. mengidentifikasi dan menganalisis potensi dampak dari Insiden Siber.
 
-Pada kegiatan ini dilakukan identifikasi dan analisis terhadap potensi dampak Insiden Siber pada layanan IIV dan Sistem Elektronik selain IIV, termasuk organisasi dan pihak terkait seperti mitra ketiga berdasarkan laporan lengkap Insiden Siber. Aktivitas yang dilakukan dalam kegiatan ini yaitu:
+Pada kegiatan ini dilakukan identifikasi dan analisis terhadap potensi dampak Insiden Siber pada layanan IIV dan Sistem Elektronik selain IIV, termasuk organisasi dan pihak terkait seperti mitra ketiga berdasarkan laporan lengkap Insiden Siber.
+
+Aktivitas yang dilakukan dalam kegiatan ini yaitu:
 
 1) melakukan konfirmasi terhadap orang yang terlibat dalam Insiden Siber dan sistem yang digunakan.
 
 2) melakukan deteksi sumber Insiden Siber:
 
-a) identifikasi informasi, dapat dilakukan dengan melihat lokasi, nomor serial, nomor model, hostname, MAC address, IP address dari komputer yang digunakan, log pada sistem operasi dan aplikasi;
+a) identifikasi informasi, dapat dilakukan dengan melihat lokasi, nomor serial, nomor model, *hostname*, MAC *address*, *IP address* dari komputer yang digunakan, *log* pada sistem operasi dan aplikasi;
 
 b) identifikasi insiden, dapat dilihat melalui beberapa cara seperti:
 
-i. Lihat IPS/IDS/Firewall pada jaringan yang memberikan peringatan saat terjadi intrusi pada jaringan; ii. Antimalware memberi peringatan saat mendeteksi host / media yang terinfeksi malware; iii. Administrator melihat adanya file baru yang mempunyai nama yang tidak biasa digunakan (unusual character); iv. Log pada aplikasi mencatat adanya tindakan percobaan login yang banyak dari IP address yang tidak diketahui; dan
+i. Lihat IPS/IDS/Firewall pada jaringan yang memberikan peringatan saat terjadi intrusi pada jaringan;
 
-v. Administrator melihat surat elektronik yang tertolak oleh sistem (bounced email) yang banyak dengan konten yang anomali (suspicious content).
+ii. *Antimalware* memberi peringatan saat mendeteksi *host* / media yang terinfeksi malware;
+
+iii. Administrator melihat adanya *file* baru yang mempunyai nama yang tidak biasa digunakan (*unusual character*);
+
+iv. *Log* pada aplikasi mencatat adanya tindakan percobaan login yang banyak dari IP address yang tidak diketahui; dan
+
+v. Administrator melihat surat elektronik yang tertolak oleh sistem (*bounced email*) yang banyak dengan konten yang anomali (*suspicious content*).
 
 Analisis Insiden Siber dilakukan untuk mengetahui paling sedikit:
 
@@ -726,19 +714,17 @@ a. memastikan Insiden Siber diisolasi dan dimitigasi sesuai rencana tanggap Insi
 
 Tujuan dari isolasi adalah untuk membatasi jangkauan dan skala Insiden Siber agar Insiden Siber tidak semakin memburuk. Informasi yang dikumpulkan pada fase ini cukup untuk menentukan akar masalah dari Insiden Siber.
 
-Pada tahapan ini juga dilakukan penahanan containment. Tahap ini menyediakan waktu untuk mengembangkan strategi remediasi yang disesuaikan. Bagian penting dari penahanan (containment) adalah pengambilan keputusan (misalnya, mematikan sistem, memutusnya dari jaringan, menonaktifkan fungsi tertentu). Keputusan seperti itu lebih mudah dilakukan jika ada strategi dan prosedur yang telah ditentukan.
+Pada tahapan ini juga dilakukan penahanan *containment*. Tahap ini menyediakan waktu untuk mengembangkan strategi remediasi yang disesuaikan. Bagian penting dari penahanan (*containment*) adalah pengambilan keputusan (misalnya, mematikan sistem, memutusnya dari jaringan, menonaktifkan fungsi tertentu). Keputusan seperti itu lebih mudah dilakukan jika ada strategi dan prosedur yang telah ditentukan.
 
-Organisasi harus menetapkan risiko yang dapat diterima dalam menangani Insiden Siber dan mengembangkan strategi yang sesuai.
-
-Organisasi harus membuat strategi/prosedur penahanan terpisah untuk setiap jenis insiden utama, dengan kriteria yang didokumentasikan dengan jelas untuk memfasilitasi pengambilan keputusan. Prosedur containment dapat dilakukan dengan cara sebagai berikut:
+Organisasi harus menetapkan risiko yang dapat diterima dalam menangani Insiden Siber dan mengembangkan strategi yang sesuai. Organisasi harus membuat strategi/prosedur penahanan terpisah untuk setiap jenis insiden utama, dengan kriteria yang didokumentasikan dengan jelas untuk memfasilitasi pengambilan keputusan. Prosedur *containment* dapat dilakukan dengan cara sebagai berikut:
 
 1) isolasi sistem yang terkena insiden;
 
-2) backup data yang berkaitan dengan insiden (misalnya hasil pengumpulan bukti berbentuk log, screenshot, dan lainnya);
+2) *backup data* yang berkaitan dengan insiden (misalnya hasil pengumpulan bukti berbentuk *log*, *screenshot*, dan lainnya);
 
-3) identifikasi semua layanan (service) dan koneksi yang terhubung;
+3) identifikasi semua layanan (*service*) dan koneksi yang terhubung;
 
-4) identifikasi metode penyerang ketika masuk ke sistem pertama kali, dengan melihat log pada sistem;
+4) identifikasi metode penyerang ketika masuk ke sistem pertama kali, dengan melihat *log* pada sistem;
 
 5) periksa kode-kode berbahaya yang ada dalam sistem; dan
 
@@ -764,19 +750,19 @@ Penghapusan atau eradikasi Insiden Siber dilakukan untuk menghilangkan komponen 
 
 1) menentukan tanda dan sebab dari suatu Insiden Siber;
 
-2) melakukan restore backup untuk mendapatkan new fresh system;
+2) melakukan *restore backup* untuk mendapatkan *new fresh system*;
 
-3) menghapus penyebab Insiden Siber, seperti malware;
+3) menghapus penyebab Insiden Siber, seperti *malware*;
 
 4) menonaktifkan akun pengguna yang terkena Insiden Siber;
 
-5) melalui reset password jika diperlukan;
+5) melalui *reset password* jika diperlukan;
 
 6) melakukan mitigasi terhadap kerentanan yang tereksploitasi saat Insiden Siber;
 
-7) selama eradikasi, sangat penting untuk mengidentifikasi semua host yang terkena Insiden Siber; dan
+7) selama eradikasi, sangat penting untuk mengidentifikasi semua *host* yang terkena Insiden Siber; dan
 
-8) melakukan improvisasi pertahanan dan melakukan vulnerability analysis untuk melihat potensi ancaman yang dapat terjadi.
+8) melakukan improvisasi pertahanan dan melakukan *vulnerability analysis* untuk melihat potensi ancaman yang dapat terjadi.
 
 d. mengoordinasikan dengan pihak terkait dalam rangka eskalasi penanggulangan Insiden Siber.
 
@@ -802,7 +788,7 @@ Pihak yang dapat melakukan teknis dapat berupa:
 
 3) Pihak lain yang memiliki kemampuan teknis yang dibutuhkan.
 
-Kerjasama dengan pihak yang melakukan teknis dilakukan dengan memperhatikan kerahasiaan informasi, perlindungan data, dan sesuai dengan ketentuan peraturan perundanganundangan.
+Kerjasama dengan pihak yang melakukan teknis dilakukan dengan memperhatikan kerahasiaan informasi, perlindungan data, dan sesuai dengan ketentuan peraturan perundangan-undangan.
 
 e. memastikan setiap aset informasi diperiksa keamanannya setelah penanggulangan Insiden Siber.
 
@@ -816,7 +802,7 @@ Pada kegiatan ini dilakukan hal-hal sebagai berikut:
 
 2) melaksanakan simulasi secara periodik terhadap prosedur pemulihan sistem/data dari media penyimpanan rekam cadang;
 
-3) melakukan prosedur rekam cadang secara optimal dengan memanfaatkan perangkat-perangkat penyimpanan yang memiliki fitur job-schedulling;
+3) melakukan prosedur rekam cadang secara optimal dengan memanfaatkan perangkat-perangkat penyimpanan yang memiliki fitur *job-schedulling*;
 
 4) melakukan enkripsi terhadap data yang disimpan pada media penyimpanan rekam cadang;
 
@@ -888,11 +874,13 @@ Pada kegiatan ini dilakukan hal-hal sebagai berikut:
 
 2) Melakukan langkah-langkah perbaikan terhadap pelaksanaan penanganan Insiden Siber baik dari segi teknologi, tata Kelola, atau peningkatan kapasitas SDM.
 
-B. Ketentuan Kode Distribusi Informasi pada Tim Tanggap Insiden Siber (TTIS) Traffic Light Protocol (TLP) dibuat untuk memfasilitasi pembagian informasi sensitif untuk penerima informasi yang lebih luas dan kolaborasi yang lebih efektif. Berbagi informasi terjadi dari sumber informasi, kepada satu atau beberapa penerima. TLP adalah set yang terdiri atas empat label yang digunakan untuk menunjukkan batas pembagian yang akan diterapkan oleh penerima. Hanya label yang tercantum dalam standar ini yang dianggap valid oleh FIRST.
+### B. Ketentuan Kode Distribusi Informasi pada Tim Tanggap Insiden Siber (TTIS)
+
+Traffic Light Protocol (TLP) dibuat untuk memfasilitasi pembagian informasi sensitif untuk penerima informasi yang lebih luas dan kolaborasi yang lebih efektif. Berbagi informasi terjadi dari sumber informasi, kepada satu atau beberapa penerima. TLP adalah set yang terdiri atas empat label yang digunakan untuk menunjukkan batas pembagian yang akan diterapkan oleh penerima. Hanya label yang tercantum dalam standar ini yang dianggap valid oleh FIRST.
 
 Empat label TLP adalah: TLP:RED, TLP:AMBER, TLP:GREEN, dan TLP:CLEAR. Dalam bentuk tulisan, keempat label TLP tersebut HARUS tidak mengandung spasi dan HARUS dalam huruf kapital. Label TLP HARUS tetap dalam bentuk aslinya, meskipun digunakan dalam bahasa lain.
 
-Penggunaan:
+**Penggunaan:**
 
 1. Menggunakan TLP dalam sistem olah pesan.
 
@@ -908,9 +896,16 @@ Penggunaan TLP dalam pertukaran informasi otomatis tidak ditentukan: ini diserah
 
 Kode warna TLP dalam RGB, CMYK dan Hex:
 
+| | RGB: font R | RGB: font G | RGB: font B | RGB: background R | RGB: background G | RGB: background B | CMYK: font C | CMYK: font M | CMYK: font Y | CMYK: font K | CMYK: background C | CMYK: background M | CMYK: background Y | CMYK: background K | Hex: font | Hex: background |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| TLP:RED | 255 | 43 | 43 | 0 | 0 | 0 | 0 | 83 | 83 | 0 | 0 | 0 | 0 | 100 | #FF2B2B | #000000 |
+| TLP:AMBER | 255 | 192 | 0 | 0 | 0 | 0 | 0 | 25 | 100 | 0 | 0 | 0 | 0 | 100 | #FFC000 | #000000 |
+| TLP:GREEN | 51 | 255 | 0 | 0 | 0 | 0 | 79 | 0 | 100 | 0 | 0 | 0 | 0 | 100 | #33FF00 | #000000 |
+| TLP:CLEAR | 255 | 255 | 255 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 100 | #FFFFFF | #000000 |
+
 Catatan tentang pengkodean warna: ketika kontras warna antara teks dan latar belakang terlalu sedikit, mereka yang memiliki penglihatan rendah kesulitan membaca teks atau tidak dapat melihatnya sama sekali. TLP dirancang untuk mengakomodasi mereka yang memiliki penglihatan rendah. Sumber HARUS mematuhi kode warna TLP untuk memastikan kontras warna yang cukup untuk pembaca tersebut.
 
-Definisi TLP:
+**Definisi TLP:**
 
 a. Komunitas: Komunitas adalah grup yang memiliki tujuan, praktik, dan hubungan kepercayaan informal yang sama. Komunitas bisa jadi seluas semua praktisi keamanan siber di suatu negara (atau di suatu sektor atau wilayah).
 
@@ -922,22 +917,10 @@ d. Label TLP:
 
 1) TLP:RED = Untuk mata dan telinga penerima individu saja, tidak ada pengungkapan lebih lanjut. Sumber dapat menggunakan TLP:RED ketika informasi tidak dapat ditindaklanjuti secara efektif tanpa risiko signifikan terhadap privasi, reputasi, atau operasi organisasi yang terlibat. Oleh karena itu, penerima tidak boleh berbagi informasi TLP:RED dengan orang lain. Dalam konteks rapat, misalnya, informasi TLP:RED terbatas pada mereka yang hadir dalam rapat.
 
-2) TLP:AMBER = Pengungkapan terbatas, penerima hanya dapat menyebarkan ini berdasarkan kebutuhan untuk mengetahuinya dalam organisasi dan kliennya.
+2) TLP:AMBER = Pengungkapan terbatas, penerima hanya dapat menyebarkan ini berdasarkan kebutuhan untuk mengetahuinya dalam organisasi dan kliennya. Perhatikan bahwa TLP:AMBER+STRICT membatasi berbagi hanya untuk organisasi. Sumber dapat menggunakan TLP:AMBER ketika informasi memerlukan dukungan untuk ditindaklanjuti secara efektif, namun membawa risiko terhadap privasi, reputasi, atau operasi jika dibagikan di luar organisasi yang terlibat. Penerima dapat membagikan informasi TLP:AMBER dengan anggota organisasi mereka sendiri dan kliennya, tetapi hanya berdasarkan kebutuhan untuk mengetahui guna melindungi organisasi mereka dan kliennya serta mencegah kerugian lebih lanjut. Catatan: jika sumber ingin membatasi berbagi hanya untuk organisasi, mereka harus menentukan TLP:AMBER+STRICT.
 
-Perhatikan bahwa TLP:AMBER+STRICT membatasi berbagi hanya untuk organisasi. Sumber dapat menggunakan TLP:AMBER ketika informasi memerlukan dukungan untuk ditindaklanjuti secara efektif, namun membawa risiko terhadap privasi, reputasi, atau operasi jika dibagikan di luar organisasi yang terlibat. Penerima dapat membagikan informasi TLP:AMBER dengan anggota organisasi mereka sendiri dan kliennya, tetapi hanya berdasarkan kebutuhan untuk mengetahui guna melindungi organisasi mereka dan kliennya serta mencegah kerugian lebih lanjut. Catatan: jika sumber ingin membatasi berbagi hanya untuk organisasi, mereka harus menentukan
-
-**TLP:AMBER+STRICT. 3) TLP:GREEN**
-
-= Pengungkapan terbatas, penerima dapat menyebarkan ini dalam komunitasnya.
-
-Sumber dapat menggunakan TLP:GREEN ketika informasi berguna untuk meningkatkan kesadaran dalam komunitas mereka yang lebih luas. Penerima dapat berbagi informasi TLP:GREEN dengan rekan dan organisasi mitra dalam komunitas mereka, tetapi tidak melalui saluran yang dapat diakses publik. Informasi TLP:GREEN tidak boleh dibagikan di luar komunitas. Catatan:
-
-jika “komunitas” tidak ditentukan, asumsikan komunitas keamanan/pertahanan siber.
+3) TLP:GREEN = Pengungkapan terbatas, penerima dapat menyebarkan ini dalam komunitasnya. Sumber dapat menggunakan TLP:GREEN ketika informasi berguna untuk meningkatkan kesadaran dalam komunitas mereka yang lebih luas. Penerima dapat berbagi informasi TLP:GREEN dengan rekan dan organisasi mitra dalam komunitas mereka, tetapi tidak melalui saluran yang dapat diakses publik. Informasi TLP:GREEN tidak boleh dibagikan di luar komunitas. Catatan: jika “komunitas” tidak ditentukan, asumsikan komunitas keamanan/pertahanan siber.
 
 4) TLP:CLEAR = Penerima dapat menyebarkan ini ke seluruh dunia, tidak ada batasan pengungkapan. Sumber dapat menggunakan TLP:CLEAR ketika informasi membawa risiko penyalahgunaan minimal atau tidak dapat diperkirakan, sesuai dengan aturan dan prosedur yang berlaku untuk rilis publik. Tunduk pada aturan hak cipta standar, informasi TLP:CLEAR dapat dibagikan tanpa batasan.
 
-**KEPALA BADAN SIBER DAN SANDI NEGARA,**
-
-ttd.
-
-**HINSA SIBURIAN**
+**KEPALA BADAN SIBER DAN SANDI NEGARA,**<br><br>ttd.<br><br>**HINSA SIBURIAN**

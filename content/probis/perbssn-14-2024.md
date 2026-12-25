@@ -5,7 +5,7 @@ nomor: "Peraturan BSSN Nomor 14 Tahun 2024"
 tahun: 2024
 judul: "Pemberlakuan Standar Kompetensi Kerja Nasional Indonesia Bidang Keamanan Siber dan Sandi"
 status: "Berlaku"
-catatan: "Konversi Python dari teks PDF asli, tabel diekstrak dengan PyMuPDF."
+catatan: "Konversi agy dari PDF (25 Des 2026), menggantikan konversi Python."
 sumber_pdf: "Peraturan BSSN Nomor 14 Tahun 2024 - Pemberlakuan Standar Kompetensi Kerja Nasional Indonesia Bidang Keamanan Siber dan Sandi.pdf"
 halaman: 10
 ---
@@ -62,7 +62,7 @@ Dalam Peraturan Badan ini yang dimaksud dengan:
 
 (2) SKKNI bidang keamanan siber dan sandi sebagaimana dimaksud pada ayat (1) terdiri atas:
 
-a. kategori informasi dan komunikasi golongan pokok aktivitas pemrograman, konsultasi komputer dan kegiatan yang berhubungan dengan itu bidang security operations center sebagaimana ditetapkan dengan Keputusan Menteri Ketenagakerjaan Nomor 391 Tahun 2020;
+a. kategori informasi dan komunikasi golongan pokok aktivitas pemrograman, konsultasi komputer dan kegiatan yang berhubungan dengan itu bidang *security operations center* sebagaimana ditetapkan dengan Keputusan Menteri Ketenagakerjaan Nomor 391 Tahun 2020;
 
 b. kategori informasi dan komunikasi golongan pokok aktivitas pemrograman, konsultasi komputer, dan kegiatan yang berhubungan dengan itu bidang uji keamanan siber sebagaimana ditetapkan dengan Keputusan Menteri Ketenagakerjaan Nomor 23 Tahun 2022;
 
@@ -82,7 +82,9 @@ SKKNI bidang keamanan siber dan sandi sebagaimana dimaksud dalam Pasal 2 ayat (2
 
 a. pendidikan vokasi dan pelatihan vokasi; dan
 
-b. sertifikasi kompetensi, di bidang keamanan siber dan sandi.
+b. sertifikasi kompetensi,
+
+di bidang keamanan siber dan sandi.
 
 ### Pasal 4
 
@@ -102,28 +104,28 @@ Peraturan Badan ini mulai berlaku pada tanggal diundangkan.
 
 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Badan ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
-Ditetapkan di Jakarta pada tanggal 30 Desember 2024
+Ditetapkan di Jakarta<br>pada tanggal 30 Desember 2024<br><br>**KEPALA BADAN SIBER DAN SANDI NEGARA,**<br><br>**Ditandatangani secara elektronik**<br><br>**HINSA SIBURIAN**
 
-**KEPALA BADAN SIBER DAN SANDI NEGARA,**
+Diundangkan di Jakarta<br>pada tanggal 31 Desember 2024<br><br>**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM REPUBLIK INDONESIA,**<br><br>**Ditandatangani secara elektronik**<br><br>**DHAHANA PUTRA**
 
-Œ
+**BERITA NEGARA REPUBLIK INDONESIA TAHUN 2024 NOMOR** 1043
 
-**HINSA SIBURIAN**
+**LAMPIRAN**
 
-Diundangkan di Jakarta pada tanggal
+**PERATURAN BADAN SIBER DAN SANDI NEGARA**
 
-**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM REPUBLIK INDONESIA, DHAHANA PUTRA BERITA NEGARA REPUBLIK INDONESIA TAHUN 2024 NOMOR**
+**NOMOR 14 TAHUN 2024**
 
----
+**TENTANG**
 
-## LAMPIRAN
+**PEMBERLAKUAN STANDAR KOMPETENSI KERJA NASIONAL INDONESIA BIDANG KEAMANAN SIBER DAN SANDI**
 
-**PERATURAN BADAN SIBER DAN SANDI NEGARA NOMOR 14 TAHUN 2024 TENTANG PEMBERLAKUAN STANDAR KOMPETENSI KERJA NASIONAL INDONESIA BIDANG KEAMANAN SIBER DAN SANDI DAFTAR UNIT KOMPETENSI SKKNI BIDANG SECURITY OPERATIONS CENTER**
+### DAFTAR UNIT KOMPETENSI SKKNI BIDANG *SECURITY OPERATIONS CENTER*
 
 | No. | Kode Unit | Judul Unit Kompetensi |
 | --- | --- | --- |
-| 1. | J.62SOC00.001.1 | Membuat Model Operasi dan Strategi Security Operations Center (SOC) yang Diinginkan |
-| 2. | J.62SOC00.002.1 | Merancang Kapabilitas Security Operations Center (SOC) |
+| 1. | J.62SOC00.001.1 | Membuat Model Operasi dan Strategi *Security Operations Center* (SOC) yang Diinginkan |
+| 2. | J.62SOC00.002.1 | Merancang Kapabilitas *Security Operations Center* (SOC) |
 | 3. | J.62SOC00.003.1 | Menyusun Prosedur Penanganan Insiden Keamanan Siber |
 | 4. | J.62SOC00.004.1 | Mengelola Tim Penanganan Insiden Keamanan Siber |
 | 5. | J.62SOC00.005.1 | Melakukan Analisis Keamanan Siber terhadap Insiden Keamanan Siber untuk Menentukan Kendali |
@@ -132,8 +134,8 @@ Diundangkan di Jakarta pada tanggal
 | 8. | J.62SOC00.008.1 | Melakukan Pemantauan Aset Teknologi Informasi (TI) terhadap Aktivitas Ancaman Siber |
 | 9. | J.62SOC00.009.1 | Mengelompokkan Insiden Keamanan Siber yang Terjadi sesuai dengan Tingkat Kegentingan |
 | 10. | J.62SOC00.010.1 | Memberikan Tiket terhadap Insiden Keamanan Siber |
-| 11. | J.62SOC00.011.1 | Menganalisis Log pada Security Operations Center (SOC) |
-| 12. | J.62SOC00.012.1 | Melakukan Pencadangan Data Security Operations Center (SOC) |
+| 11. | J.62SOC00.011.1 | Menganalisis Log pada *Security Operations Center* (SOC) |
+| 12. | J.62SOC00.012.1 | Melakukan Pencadangan Data *Security Operations Center* (SOC) |
 | 13. | J.62SOC00.013.1 | Mengkomunikasikan Penanganan Insiden Keamanan Siber dan Manajemen Krisis |
 | 14. | J.62SOC00.014.1 | Melakukan Investigasi Modus Operandi Insiden Keamanan Siber |
 | 15. | J.62SOC00.015.1 | Mengidentifikasi Solusi Teknis terhadap Insiden Keamanan Siber yang Terjadi |
@@ -143,31 +145,7 @@ Diundangkan di Jakarta pada tanggal
 | 19. | J.62SOC00.019.1 | Mengakhiri Proses Respon terhadap Insiden Keamanan Siber |
 | 20. | J.62SOC00.020.1 | Membuat Rekomendasi Perbaikan setelah Insiden Keamanan Siber |
 
-**DAFTAR UNIT KOMPETENSI SKKNI BIDANG UJI KEAMANAN SIBER**
-
-No.
-
-Kode Unit Judul Unit Kompetensi
-
-1. J.62UKS00.001.1 Merencanakan Prosedur Uji Keamanan Siber
-
-2. J.62UKS00.002.1 Menentukan Metode Penilaian Kerentanan
-
-3. J.62UKS00.003.1 Menentukan Ruang Lingkup Pengujian Keamanan Siber
-
-4. J.62UKS00.004.1 Menentukan Tim Penguji Keamanan Siber
-
-5. J.62UKS00.005.1 Mengumpulkan Informasi yang diperlukan untuk Pengujian Keamanan Siber
-
-6. J.62UKS00.006.1 Mencari Kerentanan Sesuai Ruang Lingkup Pengujian Keamanan Siber
-
-7. J.62UKS00.007.1 Menguji Kerentanan pada Objek Pengujian
-
-8. J.62UKS00.008.1 Melakukan Kegiatan Setelah Eksploitasi Berdasarkan Ruang Lingkup Pengujian Keamanan Siber
-
-9. J.62UKS00.009.1 Melakukan Kompilasi Temuan Hasil Pengujian Keamanan Siber
-
-10. J.62UKS00.010.1 Menyusun Laporan Hasil Pengujian Keamanan Siber
+### DAFTAR UNIT KOMPETENSI SKKNI BIDANG UJI KEAMANAN SIBER
 
 | No. | Kode Unit | Judul Unit Kompetensi |
 | --- | --- | --- |
@@ -182,7 +160,7 @@ Kode Unit Judul Unit Kompetensi
 | 9. | J.62UKS00.009.1 | Melakukan Kompilasi Temuan Hasil Pengujian Keamanan Siber |
 | 10. | J.62UKS00.010.1 | Menyusun Laporan Hasil Pengujian Keamanan Siber |
 
-**DAFTAR UNIT KOMPETENSI SKKNI BIDANG AUDIT KEAMANAN INFORMASI**
+### DAFTAR UNIT KOMPETENSI SKKNI BIDANG AUDIT KEAMANAN INFORMASI
 
 | No. | Kode Unit | Judul Unit Kompetensi |
 | --- | --- | --- |
@@ -208,7 +186,7 @@ Kode Unit Judul Unit Kompetensi
 | 20. | J.62AKI00.020.1 | Mengumpulkan Bukti Pelaksanaan Tindak Lanjut Audit Keamanan Informasi (AKI) |
 | 21. | J.62AKI00.021.1 | Mengevaluasi Bukti Pelaksanaan Tindak Lanjut Rekomendasi Audit Keamanan Informasi (AKI) |
 
-**DAFTAR UNIT KOMPETENSI SKKNI BIDANG KRIPTOGRAFI**
+### DAFTAR UNIT KOMPETENSI SKKNI BIDANG KRIPTOGRAFI
 
 | No. | Kode Unit | Judul Unit Kompetensi |
 | --- | --- | --- |
@@ -228,7 +206,7 @@ Kode Unit Judul Unit Kompetensi
 | 14. | J.61KRP00.014.1 | Melakukan Pengujian Terhadap Produk Kriptografi |
 | 15. | J.61KRP00.015.1 | Menyusun Rekomendasi Berdasarkan Hasil Pengujian |
 
-**DAFTAR UNIT KOMPETENSI SKKNI BIDANG KEAMANAN INFORMASI**
+### DAFTAR UNIT KOMPETENSI SKKNI BIDANG KEAMANAN INFORMASI
 
 | No. | Kode Unit | Judul Unit Kompetensi |
 | --- | --- | --- |
@@ -252,7 +230,7 @@ Kode Unit Judul Unit Kompetensi
 | 18. | J.62KAM00.018.2 | Menyusun Rencana Penerapan Kebijakan Keamanan Informasi |
 | 19. | J.62KAM00.019.2 | Melaksanakan Pemantauan Penerapan Kebijakan Keamanan Informasi |
 
-**DAFTAR UNIT KOMPETENSI SKKNI BIDANG KESADARAN KEAMANAN INFORMASI**
+### DAFTAR UNIT KOMPETENSI SKKNI BIDANG KESADARAN KEAMANAN INFORMASI
 
 | No. | Kode Unit | Judul Unit Kompetensi |
 | --- | --- | --- |
@@ -269,8 +247,4 @@ Kode Unit Judul Unit Kompetensi
 | 11. | J.62KKI00.011.1 | Menyusun Rekomendasi Perbaikan Program Kesadaran Keamanan Informasi |
 | 12. | J.62KKI00.012.1 | Menyusun Laporan Kegiatan Program Kesadaran Keamanan Informasi |
 
-**KEPALA BADAN SIBER DAN SANDI NEGARA,**
-
-ttd.
-
-**HINSA SIBURIAN**
+**KEPALA BADAN SIBER DAN SANDI NEGARA,**<br><br>ttd.<br><br>**HINSA SIBURIAN**

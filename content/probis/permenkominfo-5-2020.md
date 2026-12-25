@@ -5,7 +5,7 @@ nomor: "Permenkominfo Nomor 5 Tahun 2020"
 tahun: 2020
 judul: "Penyelenggara Sistem Elektronik Lingkup Privat"
 status: "Berlaku"
-catatan: "Konversi Python dari teks PDF asli, tabel diekstrak dengan PyMuPDF."
+catatan: "Konversi agy dari PDF (25 Des 2026), menggantikan konversi Python."
 sumber_pdf: "Permenkominfo Nomor 5 Tahun 2020 - Penyelenggara Sistem Elektronik Lingkup Privat.pdf"
 halaman: 41
 ---
@@ -24,9 +24,7 @@ halaman: 41
 
 **Menimbang:**
 
-bahwa untuk memenuhi kebutuhan pengaturan dalam penyelenggaraan sistem elektronik lingkup privat, serta untuk melaksanakan ketentuan Pasal 5 ayat (3), Pasal 6 ayat (4),
-
-Pasal 97 ayat (5), Pasal 98 ayat (4), dan Pasal 101 Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik, perlu menetapkan Peraturan Menteri Komunikasi dan Informatika tentang Penyelenggara Sistem Elektronik Lingkup Privat;
+bahwa untuk memenuhi kebutuhan pengaturan dalam penyelenggaraan sistem elektronik lingkup privat, serta untuk melaksanakan ketentuan Pasal 5 ayat (3), Pasal 6 ayat (4), Pasal 97 ayat (5), Pasal 98 ayat (4), dan Pasal 101 Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik, perlu menetapkan Peraturan Menteri Komunikasi dan Informatika tentang Penyelenggara Sistem Elektronik Lingkup Privat;
 
 **Mengingat:**
 
@@ -94,7 +92,7 @@ Dalam Peraturan Menteri ini yang dimaksud dengan:
 
 20. Konten Komunikasi adalah Informasi Elektronik atau Dokumen Elektronik yang dikirimkan, ditransmisikan atau diterima oleh Pengguna Sistem Elektronik melalui jasa atau layanan PSE Lingkup Privat selain Data Lalu Lintas (Traffic Data) dan Informasi Pengguna Sistem Elektronik (Subscriber Information).
 
-21. Data Pribadi Spesifik adalah data dan informasi kesehatan, data biometrik, data genetika, kehidupan/orientasi seksual, pandangan politik, data anak, data keuangan pribadi, dan/atau data lainnya sesuai dengan ketentuan peraturan perundangundangan.
+21. Data Pribadi Spesifik adalah data dan informasi kesehatan, data biometrik, data genetika, kehidupan/orientasi seksual, pandangan politik, data anak, data keuangan pribadi, dan/atau data lainnya sesuai dengan ketentuan peraturan perundang-undangan.
 
 22. Aparat Penegak Hukum adalah pejabat dari Institusi Penegak Hukum yang bertanggung jawab atas suatu penyidikan, penuntutan, persidangan yang sedang berlangsung.
 
@@ -108,7 +106,7 @@ Dalam Peraturan Menteri ini yang dimaksud dengan:
 
 ## BAB II — PENDAFTARAN PENYELENGGARA SISTEM ELEKTRONIK LINGKUP PRIVAT
 
-### Bagian Kesatu — Pendaftaran Penyelenggara Sistem Elektronik Lingkup Privat
+**Bagian Kesatu — Pendaftaran Penyelenggara Sistem Elektronik Lingkup Privat**
 
 ### Pasal 2
 
@@ -116,7 +114,7 @@ Dalam Peraturan Menteri ini yang dimaksud dengan:
 
 (2) PSE Lingkup Privat sebagaimana dimaksud pada ayat (1) meliputi:
 
-a. Penyelenggara Sistem Elektronik yang diatur atau diawasi oleh Kementerian atau Lembaga berdasarkan ketentuan peraturan perundangundangan; dan/atau
+a. Penyelenggara Sistem Elektronik yang diatur atau diawasi oleh Kementerian atau Lembaga berdasarkan ketentuan peraturan perundang-undangan; dan/atau
 
 b. Penyelenggara Sistem Elektronik yang memiliki portal, situs, atau aplikasi dalam jaringan melalui internet yang dipergunakan untuk:
 
@@ -128,25 +126,15 @@ b. Penyelenggara Sistem Elektronik yang memiliki portal, situs, atau aplikasi da
 
 4. menyediakan, mengelola, dan/atau mengoperasikan layanan komunikasi meliputi namun tidak terbatas pada pesan singkat, panggilan suara, panggilan video, surat elektronik, dan percakapan dalam jaringan dalam bentuk platform digital, layanan jejaring dan media sosial;
 
-5. layanan mesin pencari, layanan penyediaan Informasi Elektronik yang berbentuk tulisan,
+5. layanan mesin pencari, layanan penyediaan Informasi Elektronik yang berbentuk tulisan, suara, gambar, animasi, musik, video, film, dan permainan atau kombinasi dari sebagian dan/atau seluruhnya; dan/atau
 
-|  | suara, gambar, animasi, musik, video, film, dan |
-| --- | --- |
-|  | permainan atau kombinasi dari sebagian dan/ |
-|  | atau seluruhnya; dan/atau |
-|  | 6. pemrosesan Data Pribadi untuk kegiatan |
-|  | operasional melayani masyarakat yang terkait |
-|  | dengan aktivitas Transaksi Elektronik. |
-| (3) Kewajiban melakukan pendaftaran bagi PSE Lingkup |  |
-| Privat dilakukan sebelum Sistem Elektronik mulai |  |
-| digunakan oleh Pengguna Sistem Elektronik. |  |
-| (4) Pendaftaran ISP sebagai PSE Lingkup Privat |  |
-| dilaksanakan melalui perizinan yang diselenggarakan |  |
-| oleh Kementerian sesuai dengan ketentuan peraturan |  |
-| perundang-undangan. |  |
-| (5) Masyarakat dapat memberikan pengaduan/informasi |  |
-| terhadap PSE Lingkup Privat yang tidak melakukan |  |
-| kewajiban pendaftaran. |  |
+6. pemrosesan Data Pribadi untuk kegiatan operasional melayani masyarakat yang terkait dengan aktivitas Transaksi Elektronik.
+
+(3) Kewajiban melakukan pendaftaran bagi PSE Lingkup Privat dilakukan sebelum Sistem Elektronik mulai digunakan oleh Pengguna Sistem Elektronik.
+
+(4) Pendaftaran ISP sebagai PSE Lingkup Privat dilaksanakan melalui perizinan yang diselenggarakan oleh Kementerian sesuai dengan ketentuan peraturan perundang-undangan.
+
+(5) Masyarakat dapat memberikan pengaduan/informasi terhadap PSE Lingkup Privat yang tidak melakukan kewajiban pendaftaran.
 
 ### Pasal 3
 
@@ -158,9 +146,9 @@ b. Penyelenggara Sistem Elektronik yang memiliki portal, situs, atau aplikasi da
 
 a. gambaran umum pengoperasian Sistem Elektronik;
 
-b. kewajiban untuk memastikan keamanan informasi sesuai dengan ketentuan peraturan perundangundangan;
+b. kewajiban untuk memastikan keamanan informasi sesuai dengan ketentuan peraturan perundang-undangan;
 
-c. kewajiban melakukan pelindungan Data Pribadi sesuai dengan ketentuan peraturan perundangundangan; dan
+c. kewajiban melakukan pelindungan Data Pribadi sesuai dengan ketentuan peraturan perundang-undangan; dan
 
 d. kewajiban untuk melakukan uji kelaikan Sistem Elektronik sesuai dengan ketentuan peraturan perundang-undangan.
 
@@ -182,41 +170,31 @@ g. keterangan Data Pribadi yang diproses;
 
 h. keterangan lokasi pengelolaan, pemrosesan, dan/atau penyimpanan Sistem Elektronik dan Data Elektronik; dan
 
-i. keterangan yang menyatakan bahwa PSE Lingkup Privat menjamin dan melaksanakan kewajiban pemberian akses terhadap Sistem Elektronik dan Data Elektronik dalam rangka memastikan efektivitas pengawasan dan penegakan hukum sesuai dengan ketentuan peraturan perundangundangan.
+i. keterangan yang menyatakan bahwa PSE Lingkup Privat menjamin dan melaksanakan kewajiban pemberian akses terhadap Sistem Elektronik dan Data Elektronik dalam rangka memastikan efektivitas pengawasan dan penegakan hukum sesuai dengan ketentuan peraturan perundang-undangan.
 
-| (5) Pendaftaran PSE Lingkup Privat yang dikecualikan untuk |  |
-| --- | --- |
-| melakukan pendaftaran melalui OSS sebagaimana |  |
-| dimaksud pada ayat (2) dilakukan dengan |  |
-| menyampaikan informasi sebagaimana dimaksud pada |  |
-| ayat (3) dan ayat (4) serta menyampaikan informasi yang |  |
-| benar mengenai: |  |
-|  | a. nama badan hukum, alamat badan hukum, bentuk |
-|  | badan hukum, akta perusahaan dan akta |
-|  | perubahan terakhir; |
-|  | b. nomor pokok wajib pajak; |
-|  | c. nama, nomor induk kependudukan, dan nomor |
-|  | telepon; dan |
+(5) Pendaftaran PSE Lingkup Privat yang dikecualikan untuk melakukan pendaftaran melalui OSS sebagaimana dimaksud pada ayat (2) dilakukan dengan menyampaikan informasi sebagaimana dimaksud pada ayat (3) dan ayat (4) serta menyampaikan informasi yang benar mengenai:
+
+a. nama badan hukum, alamat badan hukum, bentuk badan hukum, akta perusahaan dan akta perubahan terakhir;
+
+b. nomor pokok wajib pajak;
+
+c. nama, nomor induk kependudukan, dan nomor telepon; dan
 
 d. keterangan yang menyatakan bahwa PSE Lingkup Privat telah memiliki legalitas dalam menyelenggarakan kegiatan berusaha dari Kementerian atau Lembaga yang memiliki kewenangan sesuai dengan ketentuan peraturan perundang-undangan yang dibuktikan dengan dokumen terkait.
 
 ### Pasal 4
 
-| (1) Kewajiban PSE Lingkup Privat melakukan pendaftaran |  |
-| --- | --- |
-| sebagaimana dimaksud dalam Pasal 2 ayat (1) juga |  |
-| berlaku untuk PSE Lingkup Privat yang didirikan |  |
-| menurut hukum negara lain atau yang berdomisili tetap |  |
-| di negara lain tetapi: |  |
-|  | a. memberikan layanan di dalam wilayah Indonesia; |
-|  | b. melakukan usaha di Indonesia; dan/atau |
-|  | c. Sistem Elektroniknya dipergunakan dan/atau |
-|  | ditawarkan di wilayah Indonesia. |
-| (2) Pendaftaran PSE Lingkup Privat sebagaimana dimaksud |  |
-| pada ayat (1) dilakukan dengan mengisi formulir |  |
-| pendaftaran yang memuat informasi sebagaimana |  |
-| dimaksud dalam Pasal 3 ayat (3) dan Pasal 3 ayat (4) |  |
-| serta informasi yang benar yang meliputi: |  |
+(1) Kewajiban PSE Lingkup Privat melakukan pendaftaran sebagaimana dimaksud dalam Pasal 2 ayat (1) juga berlaku untuk PSE Lingkup Privat yang didirikan menurut hukum negara lain atau yang berdomisili tetap di negara lain tetapi:
+
+a. memberikan layanan di dalam wilayah Indonesia;
+
+b. melakukan usaha di Indonesia; dan/atau
+
+c. Sistem Elektroniknya dipergunakan dan/atau ditawarkan di wilayah Indonesia.
+
+(2) Pendaftaran PSE Lingkup Privat sebagaimana dimaksud pada ayat (1) dilakukan dengan mengisi formulir pendaftaran yang memuat informasi sebagaimana dimaksud dalam Pasal 3 ayat (3) dan Pasal 3 ayat (4) serta informasi yang benar yang meliputi:
+
+a. identitas PSE Lingkup Privat;
 
 b. identitas pimpinan perusahaan dan/atau identitas penanggung jawab;
 
@@ -232,7 +210,7 @@ e. nilai transaksi yang berasal dari Indonesia.
 
 Perubahan terhadap informasi pendaftaran sebagaimana dimaksud dalam Pasal 3 ayat (3), Pasal 3 ayat (5), dan Pasal 4 ayat (2) wajib dilaporkan kepada Menteri.
 
-### Bagian Kedua — Penerbitan Tanda Daftar
+**Bagian Kedua — Penerbitan Tanda Daftar**
 
 ### Pasal 6
 
@@ -240,7 +218,7 @@ Perubahan terhadap informasi pendaftaran sebagaimana dimaksud dalam Pasal 3 ayat
 
 (2) Daftar PSE Lingkup Privat sebagaimana dimaksud pada ayat (1) dimuat di laman website yang dikelola oleh Kementerian.
 
-### Bagian Ketiga — Penjatuhan Sanksi Administratif dan Normalisasi
+**Bagian Ketiga — Penjatuhan Sanksi Administratif dan Normalisasi**
 
 ### Pasal 7
 
@@ -254,9 +232,7 @@ c. tidak memberikan informasi pendaftaran sebagaimana dimaksud dalam Pasal 3 aya
 
 (2) Dalam hal PSE Lingkup Privat tidak melakukan pendaftaran sebagaimana dimaksud pada ayat (1) huruf a, Menteri memberikan sanksi administratif berupa Pemutusan Akses terhadap Sistem Elektronik (access blocking).
 
-(3) Dalam hal PSE Lingkup Privat telah mempunyai tanda daftar tetapi tidak melaporkan perubahan terhadap informasi pendaftaran sebagaimana dimaksud pada ayat
-
-(1) huruf b atau tidak memberikan informasi pendaftaran dengan benar sebagaimana dimaksud pada ayat (1) huruf c, Menteri memberikan sanksi administratif berupa:
+(3) Dalam hal PSE Lingkup Privat telah mempunyai tanda daftar tetapi tidak melaporkan perubahan terhadap informasi pendaftaran sebagaimana dimaksud pada ayat (1) huruf b atau tidak memberikan informasi pendaftaran dengan benar sebagaimana dimaksud pada ayat (1) huruf c, Menteri memberikan sanksi administratif berupa:
 
 a. teguran tertulis yang disampaikan melalui surat elektronik (electronic mail) dan/atau media elektronik lainnya;
 
@@ -266,9 +242,7 @@ c. Pemutusan Akses terhadap Sistem Elektronik (access blocking) dan pencabutan T
 
 (4) Dalam hal PSE Lingkup Privat telah memenuhi ketentuan pendaftaran sebagaimana dimaksud dalam Pasal 2 sampai dengan Pasal 5, Menteri melakukan Normalisasi terhadap Sistem Elektronik yang diputus aksesnya (access blocking) sebagaimana dimaksud pada ayat (2).
 
-(5) Dalam hal PSE Lingkup Privat telah melakukan pembaruan informasi pendaftaran dengan benar, Menteri melakukan Normalisasi terhadap Sistem Elektronik yang dihentikan sementara sebagaimana dimaksud pada ayat
-
-(3) huruf b.
+(5) Dalam hal PSE Lingkup Privat telah melakukan pembaruan informasi pendaftaran dengan benar, Menteri melakukan Normalisasi terhadap Sistem Elektronik yang dihentikan sementara sebagaimana dimaksud pada ayat (3) huruf b.
 
 (6) Dalam hal PSE Lingkup Privat telah melakukan pendaftaran ulang dengan memberikan informasi pendaftaran dengan benar, Menteri melakukan Normalisasi terhadap Sistem Elektronik yang diputus akses Sistem Elektroniknya dan dicabut tanda daftar Penyelenggara Sistem Elektroniknya sebagaimana dimaksud pada ayat (3) huruf c.
 
@@ -276,52 +250,37 @@ c. Pemutusan Akses terhadap Sistem Elektronik (access blocking) dan pencabutan T
 
 (1) Menteri dapat mengenakan sanksi administratif kepada PSE Lingkup Privat berdasarkan permohonan dari Kementerian atau Lembaga atas dasar pelanggaran peraturan perundang-undangan di bidang Kementerian atau Lembaga yang memiliki kewenangan sesuai dengan ketentuan peraturan perundang-undangan.
 
-(2) Dalam hal sanksi administratif yang diberikan kepada PSE Lingkup Privat sebagaimana dimaksud pada ayat (1) adalah Pemutusan Akses terhadap Sistem Elektronik (access blocking), Menteri melakukan Normalisasi berdasarkan pengajuan rekomendasi oleh Kementerian atau Lembaga atas dasar layanan PSE lingkup privat yang telah memenuhi ketentuan peraturan perundangundangan.
+(2) Dalam hal sanksi administratif yang diberikan kepada PSE Lingkup Privat sebagaimana dimaksud pada ayat (1) adalah Pemutusan Akses terhadap Sistem Elektronik (access blocking), Menteri melakukan Normalisasi berdasarkan pengajuan rekomendasi oleh Kementerian atau Lembaga atas dasar layanan PSE lingkup privat yang telah memenuhi ketentuan peraturan perundang-undangan.
 
 ## BAB III — TATA KELOLA DAN MODERASI INFORMASI ELEKTRONIK DAN/ATAU DOKUMEN ELEKTRONIK
 
-### Bagian Kesatu — Umum
+**Bagian Kesatu — Umum**
 
 ### Pasal 9
 
-| (1) PSE Lingkup Privat bertanggung jawab atas |  |
-| --- | --- |
-| penyelenggaraan Sistem Elektronik dan pengelolaan |  |
-| Informasi Elektronik dan/atau Dokumen Elektronik di |  |
-| dalam Sistem Elektronik secara andal, aman, dan |  |
-| bertanggung jawab. |  |
-| (2) PSE Lingkup Privat wajib menyediakan petunjuk |  |
-| penggunaan layanan dalam bahasa Indonesia sesuai |  |
-| dengan ketentuan perundang-undangan. |  |
-| (3) PSE Lingkup Privat wajib memastikan: |  |
-|  | a. Sistem Elektroniknya tidak memuat Informasi |
-|  | Elektronik dan/atau Dokumen Elektronik yang |
-|  | dilarang; dan |
+(1) PSE Lingkup Privat bertanggung jawab atas penyelenggaraan Sistem Elektronik dan pengelolaan Informasi Elektronik dan/atau Dokumen Elektronik di dalam Sistem Elektronik secara andal, aman, dan bertanggung jawab.
 
-|  | b. Sistem Elektroniknya tidak memfasilitasi |
-| --- | --- |
-|  | penyebarluasan Informasi Elektronik dan/atau |
-|  | Dokumen Elektronik yang dilarang. |
-| (4) Informasi Elektronik dan/atau Dokumen Elektronik yang |  |
-| dilarang sebagaimana dimaksud pada ayat (3) dengan |  |
-| klasifikasi: |  |
-|  | a. melanggar ketentuan peraturan perundang- |
-|  | undangan; |
-|  | b. meresahkan masyarakat dan mengganggu ketertiban |
-|  | umum; dan |
-|  | c. memberitahukan cara atau menyediakan akses |
-|  | terhadap Informasi Elektronik dan/atau Dokumen |
-|  | Elektronik yang dilarang. |
-| (5) Informasi Elektronik dan/atau Dokumen Elektronik yang |  |
-| dilarang sebagaimana dimaksud pada ayat (4) huruf b |  |
-| ditetapkan oleh Kementerian atau Lembaga sesuai |  |
-| dengan ketentuan peraturan perundang-undangan. |  |
-| (6) PSE Lingkup Privat yang tidak melakukan kewajiban |  |
-| sebagaimana dimaksud pada ayat (3) diputus akses |  |
-| terhadap Sistem Elektroniknya (access blocking) sesuai |  |
-| dengan ketentuan dalam Peraturan Menteri ini. |  |
+(2) PSE Lingkup Privat wajib menyediakan petunjuk penggunaan layanan dalam bahasa Indonesia sesuai dengan ketentuan perundang-undangan.
 
-### Bagian Kedua — Kewajiban Penyelenggara Sistem Elektronik Lingkup Privat User Generated Content
+(3) PSE Lingkup Privat wajib memastikan:
+
+a. Sistem Elektroniknya tidak memuat Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang; dan
+
+b. Sistem Elektroniknya tidak memfasilitasi penyebarluasan Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang.
+
+(4) Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang sebagaimana dimaksud pada ayat (3) dengan klasifikasi:
+
+a. melanggar ketentuan peraturan perundang-undangan;
+
+b. meresahkan masyarakat dan mengganggu ketertiban umum; dan
+
+c. memberitahukan cara atau menyediakan akses terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang.
+
+(5) Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang sebagaimana dimaksud pada ayat (4) huruf b ditetapkan oleh Kementerian atau Lembaga sesuai dengan ketentuan peraturan perundang-undangan.
+
+(6) PSE Lingkup Privat yang tidak melakukan kewajiban sebagaimana dimaksud pada ayat (3) diputus akses terhadap Sistem Elektroniknya (access blocking) sesuai dengan ketentuan dalam Peraturan Menteri ini.
+
+**Bagian Kedua — Kewajiban Penyelenggara Sistem Elektronik Lingkup Privat User Generated Content**
 
 ### Pasal 10
 
@@ -365,7 +324,7 @@ b. memberikan Informasi Pengguna Sistem Elektronik (Subscriber Information) yang
 
 c. melakukan Pemutusan Akses (take down) terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang.
 
-### Bagian Ketiga — Kewajiban Penyelenggara Komputasi Awan
+**Bagian Ketiga — Kewajiban Penyelenggara Komputasi Awan**
 
 ### Pasal 12
 
@@ -383,15 +342,13 @@ c. ketentuan mengenai pertanggungjawaban pengguna layanan Penyelenggara Komputas
 
 ## BAB IV — PERMOHONAN PEMUTUSAN AKSES INFORMASI ELEKTRONIK DAN/ATAU DOKUMEN ELEKTRONIK YANG DILARANG
 
-### Bagian Kesatu — Umum
+**Bagian Kesatu — Umum**
 
 ### Pasal 13
 
 (1) PSE Lingkup Privat wajib melakukan Pemutusan Akses (take down) terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang sebagaimana dimaksud dalam Pasal 9 ayat (4).
 
-(2) Kewajiban melakukan Pemutusan Akses (take down) sebagaimana dimaksud pada ayat
-
-(1) termasuk Pemutusan Akses terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang dapat memfasilitasi penyebarluasan Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang.
+(2) Kewajiban melakukan Pemutusan Akses (take down) sebagaimana dimaksud pada ayat (1) termasuk Pemutusan Akses terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang dapat memfasilitasi penyebarluasan Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang.
 
 ### Pasal 14
 
@@ -421,13 +378,11 @@ b. pornografi anak; atau
 
 c. konten yang meresahkan masyarakat dan mengganggu ketertiban umum.
 
-### Bagian Kedua — Permohonan Pemutusan Akses oleh Masyarakat
+**Bagian Kedua — Permohonan Pemutusan Akses oleh Masyarakat**
 
 ### Pasal 15
 
-(1) Permohonan Pemutusan Akses Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang oleh masyarakat sebagaimana dimaksud dalam Pasal 14 ayat
-
-(1) huruf a diajukan kepada:
+(1) Permohonan Pemutusan Akses Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang oleh masyarakat sebagaimana dimaksud dalam Pasal 14 ayat (1) huruf a diajukan kepada:
 
 a. Kementerian atau Lembaga yang berwenang untuk permohonan Pemutusan Akses terhadap:
 
@@ -465,17 +420,13 @@ d. alasan yang menjadi dasar permohonan.
 
 (9) Dalam hal PSE Lingkup Privat tidak melaksanakan Pemutusan Akses (take down) terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang bersifat mendesak dalam jangka waktu paling lambat 4 (empat) jam sebagaimana dimaksud pada ayat (8), Menteri dapat melakukan Pemutusan Akses dan/atau memerintahkan ISP untuk melakukan Pemutusan Akses terhadap Sistem Elektroniknya (access blocking) setelah mempertimbangkan alasan yang diajukan oleh PSE Lingkup Privat.
 
-(10) PSE Lingkup Privat User Generated Content yang tidak melaksanakan Pemutusan Akses (take down) terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang sebagaimana dimaksud pada ayat (6) dan ayat
+(10) PSE Lingkup Privat User Generated Content yang tidak melaksanakan Pemutusan Akses (take down) terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang sebagaimana dimaksud pada ayat (6) dan ayat (8) dikenakan sanksi administratif berupa denda yang besarannya sesuai dengan ketentuan peraturan perundang-undangan mengenai penerimaan negara bukan pajak.
 
-(8) dikenakan sanksi administratif berupa denda yang besarannya sesuai dengan ketentuan peraturan perundang-undangan mengenai penerimaan negara bukan pajak.
-
-(11) Sanksi sebagaimana dimaksud pada ayat
-
-(10) disampaikan melalui surat teguran yang diberikan kepada PSE Lingkup Privat untuk setiap 1 x 24 (satu kali dua puluh empat) jam untuk ketentuan sebagaimana dimaksud pada ayat (6) dan 1 x 4 (satu kali empat) jam untuk ketentuan sebagaimana dimaksud pada ayat (8) dengan maksimal surat teguran yang diberikan sebanyak 3 (tiga) kali.
+(11) Sanksi sebagaimana dimaksud pada ayat (10) disampaikan melalui surat teguran yang diberikan kepada PSE Lingkup Privat untuk setiap 1 x 24 (satu kali dua puluh empat) jam untuk ketentuan sebagaimana dimaksud pada ayat (6) dan 1 x 4 (satu kali empat) jam untuk ketentuan sebagaimana dimaksud pada ayat (8) dengan maksimal surat teguran yang diberikan sebanyak 3 (tiga) kali.
 
 (12) Dalam hal PSE Lingkup Privat User Generated Content tidak melakukan Pemutusan Akses (take down) dan/atau tidak membayar denda sebagaimana dimaksud pada ayat (10), Menteri dapat melakukan Pemutusan Akses dan/atau memerintahkan ISP untuk melakukan Pemutusan Akses terhadap Sistem Elektroniknya (access blocking) setelah mempertimbangkan alasan yang diajukan oleh PSE Lingkup Privat.
 
-### Bagian Ketiga — Pengajuan Pemutusan Akses oleh Kementerian atau Lembaga, Aparat Penegak Hukum dan Lembaga Peradilan
+**Bagian Ketiga — Pengajuan Pemutusan Akses oleh Kementerian atau Lembaga, Aparat Penegak Hukum dan Lembaga Peradilan**
 
 ### Pasal 16
 
@@ -483,9 +434,7 @@ d. alasan yang menjadi dasar permohonan.
 
 (2) Aparat penegak hukum dapat meminta Pemutusan Akses Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang sebagaimana dimaksud dalam Pasal 9 ayat (4) kepada Menteri.
 
-(3) Lembaga peradilan dapat memerintahkan Pemutusan Akses Informasi Elektronik dan/ atau Dokumen Elektronik yang dilarang sebagaimana dimaksud dalam
-
-Pasal 9 ayat (4) kepada Menteri.
+(3) Lembaga peradilan dapat memerintahkan Pemutusan Akses Informasi Elektronik dan/ atau Dokumen Elektronik yang dilarang sebagaimana dimaksud dalam Pasal 9 ayat (4) kepada Menteri.
 
 (4) Pemutusan Akses sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) diajukan oleh Kementerian atau Lembaga, Aparat Penegak Hukum atau Lembaga Peradilan dengan paling sedikit melampirkan:
 
@@ -509,13 +458,9 @@ d. tautan atau link (URL) yang spesifik mengarah ke Informasi Elektronik dan/ata
 
 (10) PSE Lingkup Privat yang tidak melaksanakan Pemutusan Akses (take down) sebagaimana dimaksud pada ayat (9), Menteri melakukan Pemutusan Akses dan/atau memerintahkan ISP untuk melakukan Pemutusan Akses terhadap Sistem Elektroniknya (access blocking).
 
-(11) PSE Lingkup Privat User Generated Content yang tidak melaksanakan Pemutusan Akses (take down) terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang sebagaimana dimaksud pada ayat (7) dan ayat
+(11) PSE Lingkup Privat User Generated Content yang tidak melaksanakan Pemutusan Akses (take down) terhadap Informasi Elektronik dan/atau Dokumen Elektronik yang dilarang sebagaimana dimaksud pada ayat (7) dan ayat (9) dikenakan sanksi administratif berupa denda yang besarannya sesuai dengan ketentuan peraturan perundang-undangan mengenai penerimaan negara bukan pajak.
 
-(9) dikenakan sanksi administratif berupa denda yang besarannya sesuai dengan ketentuan peraturan perundang-undangan mengenai penerimaan negara bukan pajak.
-
-(12) Sanksi sebagaimana dimaksud pada ayat
-
-(11) disampaikan melalui surat teguran yang diberikan kepada PSE Lingkup Privat untuk setiap 1 x 24 (satu kali dua puluh empat) jam untuk ketentuan sebagaimana dimaksud pada ayat (7) dan 1 x 4 (satu kali empat) jam untuk ketentuan sebagaimana dimaksud pada ayat (9) dengan maksimal surat teguran yang diberikan sebanyak 3 (tiga) kali.
+(12) Sanksi sebagaimana dimaksud pada ayat (11) disampaikan melalui surat teguran yang diberikan kepada PSE Lingkup Privat untuk setiap 1 x 24 (satu kali dua puluh empat) jam untuk ketentuan sebagaimana dimaksud pada ayat (7) dan 1 x 4 (satu kali empat) jam untuk ketentuan sebagaimana dimaksud pada ayat (9) dengan maksimal surat teguran yang diberikan sebanyak 3 (tiga) kali.
 
 (13) Dalam hal PSE Lingkup Privat tidak melakukan Pemutusan Akses (take down) sebagaimana dimaksud pada ayat (7) dan ayat (9) dan/atau tidak membayar denda sebagaimana dimaksud pada ayat (11), Menteri melakukan Pemutusan Akses dan/atau memerintahkan ISP untuk melakukan Pemutusan Akses terhadap Sistem Elektroniknya (access blocking).
 
@@ -525,7 +470,7 @@ d. tautan atau link (URL) yang spesifik mengarah ke Informasi Elektronik dan/ata
 
 (2) Ketentuan Pemutusan Akses sebagaimana dimaksud pada Pasal 15 dan Pasal 16 tidak berlaku bagi PSE Lingkup Privat Penyelenggara Komputasi Awan.
 
-### Bagian Keempat — Peran Penyelenggara Jasa Akses Internet (Internet Service Provider)
+**Bagian Keempat — Peran Penyelenggara Jasa Akses Internet (Internet Service Provider)**
 
 ### Pasal 18
 
@@ -545,7 +490,7 @@ d. tautan atau link (URL) yang spesifik mengarah ke Informasi Elektronik dan/ata
 
 (3) Laman labuh (landing page) sebagaimana dimaksud pada ayat (1) dan (2) mengacu pada format yang tercantum dalam Lampiran yang merupakan bagian yang tidak terpisahkan dari Peraturan Menteri ini.
 
-### Bagian Kelima — Normalisasi
+**Bagian Kelima — Normalisasi**
 
 ### Pasal 20
 
@@ -567,15 +512,13 @@ f. bukti lainnya yang mendukung legitimasi sebagai PSE Lingkup Privat.
 
 (3) Permohonan Normalisasi oleh Kementerian atau Lembaga sebagaimana dimaksud pada ayat (1) diajukan melalui surat permohonan tertulis.
 
-(4) Menteri menindaklanjuti permohonan Normalisasi yang memenuhi persyaratan sebagaimana dimaksud pada ayat
-
-(2) dan ayat (3) dalam waktu paling lama 2x24 (dua kali dua puluh empat) jam.
+(4) Menteri menindaklanjuti permohonan Normalisasi yang memenuhi persyaratan sebagaimana dimaksud pada ayat (2) dan ayat (3) dalam waktu paling lama 2x24 (dua kali dua puluh empat) jam.
 
 (5) Menteri berwenang menolak permohonan Normalisasi terhadap Sistem Elektronik yang telah diputus aksesnya (access blocking) lebih dari 3 (tiga) kali.
 
 ## BAB V — PEMBERIAN AKSES TERHADAP SISTEM ELEKTRONIK DAN/ATAU DATA ELEKTRONIK UNTUK KEPENTINGAN PENGAWASAN DAN PENEGAKAN HUKUM PIDANA
 
-### Bagian Kesatu — Umum
+**Bagian Kesatu — Umum**
 
 ### Pasal 21
 
@@ -585,7 +528,7 @@ f. bukti lainnya yang mendukung legitimasi sebagai PSE Lingkup Privat.
 
 (3) Tata cara pemberian akses terhadap Sistem Elektronik dan/atau Data Elektronik untuk Kepentingan Pengawasan dan Penegakan Hukum dilaksanakan sesuai dengan ketentuan dalam bagian kedua dan bagian ketiga dalam Peraturan Menteri ini.
 
-### Bagian Kedua — Tata Cara Pemberian Akses terhadap Sistem Elektronik dan/atau Data Elektronik untuk Kepentingan Pengawasan
+**Bagian Kedua — Tata Cara Pemberian Akses terhadap Sistem Elektronik dan/atau Data Elektronik untuk Kepentingan Pengawasan**
 
 ### Pasal 22
 
@@ -611,9 +554,7 @@ h. Narahubung dari Kementerian atau Lembaga yang dapat mengajukan permintaan aks
 
 ### Pasal 23
 
-(1) Permintaan akses sebagaimana dimaksud dalam Pasal 21 ayat (1) disampaikan kepada PSE Lingkup Privat secara tertulis berdasarkan pada penilaian (assessment) atas kepentingan pengawasan dan proporsionalitas serta legalitas dari aspek sebagaimana dimaksud dalam Pasal
-
-22.
+(1) Permintaan akses sebagaimana dimaksud dalam Pasal 21 ayat (1) disampaikan kepada PSE Lingkup Privat secara tertulis berdasarkan pada penilaian (assessment) atas kepentingan pengawasan dan proporsionalitas serta legalitas dari aspek sebagaimana dimaksud dalam Pasal 22.
 
 (2) Ruang lingkup atau jenis Sistem Elektronik dan/atau Data Elektronik atas permintaan akses sebagaimana dimaksud pada ayat (1) didasarkan pada ketentuan peraturan perundang-undangan yang menjadi dasar kewenangan Kementerian atau Lembaga yang dimaksud.
 
@@ -655,9 +596,7 @@ Permintaan sebagaimana dimaksud dalam Pasal 26 dipenuhi oleh PSE Lingkup Privat 
 
 (1) PSE Lingkup Privat memberikan akses terhadap Sistem Elektronik yang diminta oleh Kementerian atau Lembaga dalam hal permintaan tersebut disampaikan secara resmi kepada Narahubung PSE Lingkup Privat.
 
-(2) Permintaan akses terhadap Sistem Elektronik sebagaimana dimaksud pada ayat
-
-(1) harus melampirkan:
+(2) Permintaan akses terhadap Sistem Elektronik sebagaimana dimaksud pada ayat (1) harus melampirkan:
 
 a. dasar kewenangan Kementerian atau Lembaga;
 
@@ -689,7 +628,7 @@ c. Data Pribadi yang disimpan, ditransmisikan, atau diproses di dalam Sistem Ele
 
 Permintaan sebagaimana dimaksud dalam Pasal 29 dipenuhi oleh PSE Lingkup Privat dalam waktu paling lambat 5 (lima) hari kalender sejak permintaan tersebut disampaikan oleh Narahubung Kementerian atau Lembaga.
 
-### Bagian Ketiga — Pemberian Akses terhadap Sistem Elektronik dan/atau Data Elektronik untuk Kepentingan Penegakan Hukum Pidana
+**Bagian Ketiga — Pemberian Akses terhadap Sistem Elektronik dan/atau Data Elektronik untuk Kepentingan Penegakan Hukum Pidana**
 
 ### Pasal 32
 
@@ -735,9 +674,7 @@ d. tindak pidana yang sedang disidik, dituntut, atau disidangkan.
 
 (3) PSE Lingkup Privat memberikan akses terhadap Konten Komunikasi yang diminta oleh Aparat Penegak Hukum dalam hal permintaan tersebut disampaikan secara resmi kepada PSE Lingkup Privat.
 
-(4) Permintaan akses terhadap Konten Komunikasi sebagaimana dimaksud pada ayat
-
-(3) harus melampirkan:
+(4) Permintaan akses terhadap Konten Komunikasi sebagaimana dimaksud pada ayat (3) harus melampirkan:
 
 a. dasar kewenangan Aparat Penegak Hukum;
 
@@ -817,13 +754,13 @@ c. perdagangan orang (human trafficking);
 
 d. organized crime; dan/atau
 
-e. situasi darurat yang mengancam nyawa dan cedera fisik, sesuai dengan peraturan perundang-undangan.
+e. situasi darurat yang mengancam nyawa dan cedera fisik,
+
+sesuai dengan peraturan perundang-undangan.
 
 (3) Kewajiban pemberian Akses sebagaimana dimaksud pada ayat (1) dan ayat (2) dipenuhi paling lambat 5 (lima) hari kalender sejak tanggal permohonan dari Aparat Penegak Hukum diterima.
 
-### Bagian Keempat — Rekam Jejak Akses terhadap Sistem Elektronik dan/atau Data Elektronik untuk Kepentingan Pengawasan dan
-
-Penegakan Hukum Pidana
+**Bagian Keempat — Rekam Jejak Akses terhadap Sistem Elektronik dan/atau Data Elektronik untuk Kepentingan Pengawasan dan Penegakan Hukum Pidana**
 
 ### Pasal 43
 
@@ -853,15 +790,13 @@ c. pemenuhan kewajiban PSE Lingkup Privat yang diatur dalam peraturan perundang-
 
 (3) Penggunaan akses untuk kepentingan penegakan hukum dilakukan dalam jangka waktu wajar dan dapat dipertanggungjawabkan.
 
-### Bagian Kelima — Penjatuhan Sanksi Administratif
+**Bagian Kelima — Penjatuhan Sanksi Administratif**
 
 ### Pasal 45
 
 (1) Dalam hal PSE Lingkup Privat tidak memberikan Akses sebagaimana dimaksud dalam Pasal 21, Kementerian atau Lembaga serta Aparat Penegak Hukum dapat melaporkannya kepada Menteri.
 
-(2) Laporan sebagaimana dimaksud pada ayat
-
-(1) disampaikan secara tertulis atau elektronik dengan melampirkan informasi dan dokumen terkait sebagaimana dimaksud dalam Peraturan Menteri ini sesuai dengan kebutuhan pengawasan atau penegakan hukum yang dilakukan.
+(2) Laporan sebagaimana dimaksud pada ayat (1) disampaikan secara tertulis atau elektronik dengan melampirkan informasi dan dokumen terkait sebagaimana dimaksud dalam Peraturan Menteri ini sesuai dengan kebutuhan pengawasan atau penegakan hukum yang dilakukan.
 
 (3) Menteri mengenakan sanksi administratif kepada PSE Lingkup Privat yang tidak:
 
@@ -869,9 +804,7 @@ a. memberikan akses kepada Kementerian atau Lembaga atau Aparat Penegak Hukum se
 
 b. memiliki rekam jejak audit sebagaimana diatur dalam Pasal 43 ayat (1) dan Pasal 44 ayat (1).
 
-(4) Sanksi administratif sebagaimana dimaksud pada ayat
-
-(3) berupa:
+(4) Sanksi administratif sebagaimana dimaksud pada ayat (3) berupa:
 
 a. teguran tertulis;
 
@@ -881,37 +814,27 @@ c. Pemutusan Akses; dan/atau
 
 d. pencabutan Tanda Daftar Penyelenggara Sistem Elektronik.
 
-(5) Sanksi administratif sebagaimana dimaksud pada ayat
-
-(4) disampaikan melalui surat elektronik (electronic mail) dan/atau media elektronik lainnya.
+(5) Sanksi administratif sebagaimana dimaksud pada ayat (4) disampaikan melalui surat elektronik (electronic mail) dan/atau media elektronik lainnya.
 
 ### Pasal 46
 
 (1) Dalam hal Penyelenggara Komputasi Awan tidak memberikan Akses sebagaimana dimaksud dalam Pasal 12 ayat (3) dan Pasal 42, Aparat Penegak Hukum dapat melaporkannya kepada Menteri.
 
-(2) Laporan sebagaimana dimaksud pada ayat
-
-(1) disampaikan secara tertulis atau elektronik dengan melampirkan informasi dan dokumen terkait sebagaimana dimaksud dalam Peraturan Menteri ini sesuai dengan kebutuhan penegakan hukum yang dilakukan.
+(2) Laporan sebagaimana dimaksud pada ayat (1) disampaikan secara tertulis atau elektronik dengan melampirkan informasi dan dokumen terkait sebagaimana dimaksud dalam Peraturan Menteri ini sesuai dengan kebutuhan pengawasan atau penegakan hukum yang dilakukan.
 
 (3) Menteri mengenakan sanksi administratif kepada Penyelenggara Komputasi Awan yang tidak:
 
 a. memberikan akses kepada Aparat Penegak Hukum sebagaimana diatur dalam Pasal 42;
 
-b. memiliki rekam jejak audit sebagaimana diatur dalam
+b. memiliki rekam jejak audit sebagaimana diatur dalam Pasal 43 ayat (1) dan Pasal 44 ayat (1).
 
-Pasal 43 ayat (1) dan Pasal 44 ayat (1).
-
-(4) Sanksi administratif sebagaimana dimaksud pada ayat
-
-(3) berupa:
+(4) Sanksi administratif sebagaimana dimaksud pada ayat (3) berupa:
 
 a. teguran tertulis; dan/atau
 
 b. pencabutan Tanda Daftar Penyelenggara Sistem Elektronik.
 
-(5) Sanksi administratif sebagaimana dimaksud pada ayat
-
-(4) disampaikan melalui surat elektronik (electronic mail) dan/atau media elektronik lainnya.
+(5) Sanksi administratif sebagaimana dimaksud pada ayat (4) disampaikan melalui surat elektronik (electronic mail) dan/atau media elektronik lainnya.
 
 ## BAB VI — KETENTUAN PERALIHAN
 
@@ -927,24 +850,28 @@ Pada saat Peraturan Menteri ini mulai berlaku:
 
 a. Peraturan Menteri Komunikasi dan Informatika Nomor 19 Tahun 2014 tentang Penanganan Situs Internet Bermuatan Negatif (Berita Negara Republik Indonesia Tahun 2014 Nomor 1003); dan
 
-b. Peraturan Menteri Komunikasi dan Informatika Nomor 36 Tahun 2014 tentang Tata Cara Pendaftaran Penyelenggara Sistem Elektronik (Berita Negara Republik Indonesia Tahun 2014 Nomor 1432), dicabut dan dinyatakan tidak berlaku.
+b. Peraturan Menteri Komunikasi dan Informatika Nomor 36 Tahun 2014 tentang Tata Cara Pendaftaran Penyelenggara Sistem Elektronik (Berita Negara Republik Indonesia Tahun 2014 Nomor 1432),
+
+dicabut dan dinyatakan tidak berlaku.
 
 ### Pasal 49
 
-Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.` Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.
+Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.`
 
-Ditetapkan di Jakarta pada tanggal 16 November 2020
+Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
-**MENTERI KOMUNIKASI DAN INFORMATIKA REPUBLIK INDONESIA,**
+Ditetapkan di Jakarta<br>pada tanggal 16 November 2020<br><br>**MENTERI KOMUNIKASI DAN INFORMATIKA REPUBLIK INDONESIA,**<br><br>ttd.<br><br>**JOHNNY GERARD PLATE**
 
-ttd
+Diundangkan di Jakarta<br>pada tanggal 24 November 2020<br><br>**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,**<br><br>ttd.<br><br>**WIDODO EKATJAHJANA**
 
-**JOHNNY GERARD PLATE**
+**LAMPIRAN**
 
-Diundangkan di Jakarta pada tanggal 24 November 2020
+PERATURAN MENTERI KOMUNIKASI DAN INFORMATIKA REPUBLIK INDONESIA
 
-**DIREKTUR JENDERAL PERATURAN PERUNDANG-UNDANGAN KEMENTERIAN HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,**
+NOMOR 5 TAHUN 2020
 
-ttd
+TENTANG TATA KELOLA PENYELENGGARA SISTEM ELEKTRONIK LINGKUP PRIVAT
 
-**WIDODO EKATJAHJANA**
+**DESAIN LAMAN LABUH (LANDING PAGE)**
+
+![DESAIN LAMAN LABUH (LANDING PAGE)](assets/images/permenkominfo-5-2020-bagan-41.png)
