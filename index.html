@@ -2220,6 +2220,23 @@
       return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     }
 
+    function amanTabel(src) {
+      const boleh = /^(table|thead|tbody|tfoot|tr|td|th|caption|br|b|i|u|strong|em|sup|sub)$/;
+      const out = src.replace(/<(\/?)([a-zA-Z]+)([^<>]*)>|<|>|&(?![a-zA-Z]+;|#\d+;)/g, (m, tutup, tag, attr) => {
+        if (!tag) return m === '<' ? '&lt;' : m === '>' ? '&gt;' : '&amp;';
+        const t = tag.toLowerCase();
+        if (!boleh.test(t)) return escapeHtml(m);
+        if (tutup) return `</${t}>`;
+        if (t === 'br') return '<br />';
+        const a = [];
+        (attr || '').replace(/\b(colspan|rowspan|align)\s*=\s*["']?([\w-]+)["']?/gi, (_, k, v) => { a.push(` ${k.toLowerCase()}="${escapeHtml(v)}"`); return ''; });
+        return `<${t}${a.join('')}>`;
+      });
+      return out
+        .replace(/\{\{([1-7])\|(.+?)\}\}/g, '<mark class="stb stb$1">$2</mark>')
+        .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+    }
+
     function inlineFormat(s) {
       s = s.replace(/\\\*/g, '\u2217\u200b');
       s = s.replace(/\\([<>])/g, '$1');
@@ -2349,6 +2366,18 @@
             html.push(`<h${level} id="${hid}">${textHtml}</h${level}>`);
           }
           i++;
+          continue;
+        }
+
+        // Tabel HTML (untuk sel gabungan rowspan/colspan); hanya tag tabel & format ringan yang diloloskan
+        if (trimmed.startsWith('<table')) {
+          const buf = [];
+          while (i < lines.length) {
+            buf.push(lines[i]);
+            if (lines[i].includes('</table>')) { i++; break; }
+            i++;
+          }
+          html.push(`<div class="table-scroll">${amanTabel(buf.join('\n'))}</div>`);
           continue;
         }
 
