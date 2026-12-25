@@ -29,8 +29,8 @@ window.TOPIK = [
     ] },
   { key: 'health', nama: 'Health', ikon: '🩺', warna: '#a33b4f', ket: 'Kesehatan, layanan kesehatan, dan tarif PNBP kesehatan',
     sub: [
-      { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024', 'permenkes-1-2026', 'permenkes-5-2026', 'perbpom-27-2022', 'perbpom-28-2022'] },
-      { nama: 'Tarif layanan dan PNBP kesehatan', items: ['pmk-45-2024', 'pmk-54-2024', 'permenkes-3-2023'] }
+      { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024', 'permenkes-1-2026', 'permenkes-5-2026', 'perbpom-27-2022', 'perbpom-28-2022', 'perpres-72-2021', 'permenkes-6-2026'] },
+      { nama: 'Tarif layanan dan PNBP kesehatan', items: ['pmk-45-2024', 'pmk-54-2024', 'permenkes-3-2023', 'pmk-94-2024'] }
     ] },
   { key: 'jamsos', nama: 'Jaminan Sosial', ikon: '🛡️', warna: '#7a2d5c', ket: 'SJSN dan BPJS, jaminan kesehatan nasional, jaminan sosial ketenagakerjaan, jaminan ASN/TNI/Polri, kesejahteraan sosial, serta perlindungan sosial, bansos, dan DTSEN',
     sub: [
@@ -57,7 +57,7 @@ window.TOPIK = [
       { nama: 'Subsidi, kompensasi, dan kewajiban pelayanan publik (PSO)', items: ['pmk-20-2025', 'pmk-166-2023', 'pmk-73-2025', 'pmk-2-2024', 'pmk-97-2022', 'pmk-84-2016', 'pmk-173-2013', 'permenhub-55-2019', 'permenhub-73-2019'] },
       { nama: 'Organisasi, proses bisnis, dan SOP Kementerian Keuangan', items: ['satu-pmk-131-2015', 'pmk-131-2015', 'pmk-128-2020', 'kmk-158-2020', 'kmk-269-2021'] },
       { nama: 'Keanggotaan dan kontribusi pada organisasi internasional', items: ['perpres-30-2019', 'keppres-13-2023', 'permenlu-8-2023', 'satu-uu-9-1966', 'uu-26-1956', 'uu-8-1966', 'uu-9-1966', 'uu-2-1967', 'perpres-172-2015'] },
-      { nama: 'Badan Layanan Umum (BLU)', items: ['satu-pp-23-2005', 'pp-23-2005', 'pp-74-2012', 'satu-pmk-129-2020', 'pmk-129-2020', 'pmk-202-2022', 'pmk-76-2025', 'pmk-54-2024'] }
+      { nama: 'Badan Layanan Umum (BLU)', items: ['satu-pp-23-2005', 'pp-23-2005', 'pp-74-2012', 'satu-pmk-129-2020', 'pmk-129-2020', 'pmk-202-2022', 'pmk-76-2025', 'pmk-54-2024', 'pmk-94-2024'] }
     ] },
   { key: 'pembiayaan', nama: 'Pembiayaan & Utang Negara', ikon: '💹', warna: '#2f5d8a', ket: 'Surat utang negara, SBSN, pinjaman dan hibah, defisit, lindung nilai, penjaminan pemerintah, dan KPBU',
     sub: [
@@ -74,7 +74,7 @@ window.TOPIK = [
       { nama: 'Perencanaan pembangunan nasional', items: ['uu-25-2004', 'pp-17-2017', 'pp-20-2004', 'pp-39-2006', 'pp-40-2006', 'perpres-12-2025', 'permen-ppn-4-2026', 'perpres-3-2016'] },
       { nama: 'Penganggaran dan pelaksanaan anggaran', items: ['pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-73-2025', 'pmk-139-2024'] },
       { nama: 'Standar biaya', items: ['pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026'] },
-      { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024', 'pmk-27-2024'] }
+      { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024', 'pmk-27-2024', 'pmk-94-2024'] }
     ] },
   { key: 'kekayaan-negara', nama: 'Kekayaan Negara', ikon: '🏷️', warna: '#6b4a2f', ket: 'Barang milik negara/daerah, piutang negara, lelang, dan penilaian kekayaan negara',
     sub: [
