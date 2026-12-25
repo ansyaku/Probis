@@ -2366,6 +2366,21 @@
       `;
     }
 
+    // Pecah baris tabel Markdown jadi sel; '|' di dalam stabilo {{N|...}} dan '\|' bukan pemisah kolom.
+    function pecahSel(baris) {
+      const t = baris.trim().slice(1, -1), sel = [];
+      let cur = '', dalam = 0;
+      for (let k = 0; k < t.length; k++) {
+        if (t.startsWith('{{', k)) { dalam++; cur += '{{'; k++; continue; }
+        if (dalam && t.startsWith('}}', k)) { dalam--; cur += '}}'; k++; continue; }
+        if (t[k] === '\\' && t[k + 1] === '|') { cur += '|'; k++; continue; }
+        if (t[k] === '|' && !dalam) { sel.push(cur.trim()); cur = ''; continue; }
+        cur += t[k];
+      }
+      sel.push(cur.trim());
+      return sel;
+    }
+
     // ==================== LIGHTWEIGHT MARKDOWN -> HTML PARSER ====================
     function escapeHtml(s) {
       return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -2534,11 +2549,11 @@
 
         // Markdown Table
         if (trimmed.startsWith('|') && i + 1 < lines.length && lines[i + 1].trim().startsWith('|') && lines[i + 1].includes('---')) {
-          const headerCells = trimmed.slice(1, -1).split('|').map(c => c.trim());
+          const headerCells = pecahSel(trimmed);
           i += 2; // skip header & separator
           let bodyRows = [];
           while (i < lines.length && lines[i].trim().startsWith('|')) {
-            const cells = lines[i].trim().slice(1, -1).split('|').map(c => c.trim());
+            const cells = pecahSel(lines[i]);
             bodyRows.push(cells);
             i++;
           }
