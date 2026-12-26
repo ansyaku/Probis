@@ -1455,6 +1455,7 @@
       { id: 'permenkes-6-2026', level: 'lainnya', num: 'Permenkes 6/2026', year: 2026, title: 'Rumah Sakit', sub: '36 hal • 15 BAB • 85 Pasal • pelaksanaan PP 28/2024 • mencabut sejumlah peraturan rumah sakit lama • tanpa lampiran • teks asli PDF', ready: true },
             { id: 'permenkes-6-2022', level: 'lainnya', num: 'Permenkes 6/2022', year: 2022, title: 'Penggunaan Jasa Pelayanan Kesehatan dan Dukungan Biaya Operasional Pelayanan Kesehatan dalam Pemanfaatan Dana Kapitasi JKN pada FKTP Milik Pemerintah Daerah', sub: '29 hal • VII BAB • 18 Pasal • lampiran dimuat • mencabut Permenkes 21/2016', ready: true },
             { id: 'permendagri-79-2018', level: 'lainnya', num: 'Permendagri 79/2018', year: 2018, title: 'Badan Layanan Umum Daerah', sub: '53 hal • XVIII BAB • 108 Pasal • mencabut Permendagri 61/2007 • PDF tanpa lampiran format • OCR ulang, dikoreksi Claude', ready: true },
+            { id: 'pp-1-2022', level: 'pp', num: 'PP 1/2022', year: 2022, title: 'Register Nasional dan Pelestarian Cagar Budaya', sub: '120 hal • IX BAB • 162 Pasal • dengan penjelasan • pindaian, disalin agy dan Claude', ready: true },
             { id: 'pp-87-2021', level: 'pp', num: 'PP 87/2021', year: 2021, title: 'Peraturan Pelaksanaan Undang-Undang Nomor 5 Tahun 2017 tentang Pemajuan Kebudayaan', sub: '60 hal • X BAB • 101 Pasal • dengan penjelasan • pindaian, disalin AI Studio dan agy', ready: true },
             { id: 'uu-5-2017', level: 'uu-pp', num: 'UU 5/2017', year: 2017, title: 'Pemajuan Kebudayaan', sub: '57 hal • IX BAB • 61 Pasal • dengan penjelasan • pindaian, disalin AI Studio (Gemini)', ready: true },
             { id: 'perpres-17-2025', level: 'perpres', num: 'Perpres 17/2025', year: 2025, title: 'Percepatan Pembangunan Pergaraman Nasional', sub: '62 hal • 18 Pasal • pindaian, disalin agy', ready: true },
@@ -2960,7 +2961,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261226-131`;
+        s.src = `data/${folder}/${id}.js?v=20261226-132`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3209,6 +3210,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261226-21"></script>
+  <script src="assets/topik.js?p=20261226-22"></script>
 </body>
 </html>
