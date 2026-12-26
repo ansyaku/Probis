@@ -161,7 +161,6 @@ window.TOPIK = [
     ] },
   { key: 'spasial', nama: 'Spasial', ikon: '🗺️', warna: '#8a4b2a', ket: 'Agraria, tata ruang, kawasan, dan perkotaan',
     sub: [
-      { nama: 'Pertanian, perkebunan, dan lahan pertanian pangan', items: ['uu-39-2014', 'uu-22-2019', 'uu-41-2009', 'satu-pp-26-2021', 'pp-26-2021', 'pp-52-2023', 'perpres-40-2023', 'perpres-16-2025', 'satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026', 'pmk-10-2026'] },
       { nama: 'Agraria dan pertanahan', items: ['uu-5-1960', 'uu-2-2012', 'pp-18-2021', 'pp-19-2021', 'pp-39-2023', 'pp-64-2021', 'pp-24-1997', 'perber-186-2009', 'uu-4-1996', 'permen-atr-5-2020', 'permen-atr-25-2016', 'pmk-180-2021', 'pp-48-2025', 'perpres-100-2026', 'perpres-113-2021', 'pp-124-2021', 'pp-61-2022', 'permen-atr-16-2022', 'permen-atr-9-2025', 'pp-9-1987', 'satu-permen-atr-5-2025', 'permen-atr-5-2025', 'permen-atr-16-2021'] },
       { nama: 'Pengadaan tanah untuk kepentingan umum dan pendanaannya', items: ['perpres-66-2020', 'satu-pmk-139-2020', 'pmk-139-2020', 'pmk-95-2023', 'satu-pmk-13-2013', 'pmk-13-2013', 'pmk-10-2016'] },
       { nama: 'Tata ruang', items: ['uu-26-2007', 'pp-34-2026'] },
@@ -169,6 +168,13 @@ window.TOPIK = [
       { nama: 'Kawasan khusus', items: ['satu-uu-39-2009', 'uu-39-2009', 'satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
       { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011', 'uu-4-2016', 'satu-pp-25-2020', 'pp-25-2020', 'pp-21-2024', 'pmk-111-2021'] },
       { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021'] }
+    ] },
+  { key: 'pertanian', nama: 'Pertanian & Perkebunan', ikon: '🌾', warna: '#5a7a1e', ket: 'Budi daya pertanian, lahan pertanian pangan, perkebunan dan kelapa sawit, serta pupuk bersubsidi',
+    sub: [
+      { nama: 'Penyelenggaraan dan budi daya pertanian', items: ['uu-22-2019', 'satu-pp-26-2021', 'pp-26-2021', 'pp-52-2023'] },
+      { nama: 'Lahan pertanian pangan berkelanjutan', items: ['uu-41-2009'] },
+      { nama: 'Perkebunan dan kelapa sawit', items: ['uu-39-2014', 'perpres-16-2025', 'perpres-40-2023', 'pp-24-2015', 'perpres-132-2024', 'pmk-10-2026'] },
+      { nama: 'Pupuk bersubsidi', items: ['satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026'] }
     ] },
   { key: 'regional', nama: 'Pemerintahan Daerah', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
     sub: [
