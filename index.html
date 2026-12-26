@@ -1455,6 +1455,8 @@
       { id: 'permenkes-6-2026', level: 'lainnya', num: 'Permenkes 6/2026', year: 2026, title: 'Rumah Sakit', sub: '36 hal • 15 BAB • 85 Pasal • pelaksanaan PP 28/2024 • mencabut sejumlah peraturan rumah sakit lama • tanpa lampiran • teks asli PDF', ready: true },
             { id: 'permenkes-6-2022', level: 'lainnya', num: 'Permenkes 6/2022', year: 2022, title: 'Penggunaan Jasa Pelayanan Kesehatan dan Dukungan Biaya Operasional Pelayanan Kesehatan dalam Pemanfaatan Dana Kapitasi JKN pada FKTP Milik Pemerintah Daerah', sub: '29 hal • VII BAB • 18 Pasal • lampiran dimuat • mencabut Permenkes 21/2016', ready: true },
             { id: 'permendagri-79-2018', level: 'lainnya', num: 'Permendagri 79/2018', year: 2018, title: 'Badan Layanan Umum Daerah', sub: '53 hal • XVIII BAB • 108 Pasal • mencabut Permendagri 61/2007 • PDF tanpa lampiran format • OCR ulang, dikoreksi Claude', ready: true },
+            { id: 'uu-5-2017', level: 'uu-pp', num: 'UU 5/2017', year: 2017, title: 'Pemajuan Kebudayaan', sub: '57 hal • IX BAB • 61 Pasal • dengan penjelasan • pindaian, disalin AI Studio (Gemini)', ready: true },
+            { id: 'perpres-17-2025', level: 'perpres', num: 'Perpres 17/2025', year: 2025, title: 'Percepatan Pembangunan Pergaraman Nasional', sub: '62 hal • 18 Pasal • pindaian, disalin agy', ready: true },
             { id: 'kepdirjen-prl-55-2023', level: 'lainnya', num: 'Kepdirjen PRL 55/2023', year: 2023, title: 'Pedoman Teknis Penghitungan Daya Dukung Kegiatan Pemanfaatan Kawasan Konservasi', sub: '84 hal • 6 diktum • 1 lampiran dimuat • konversi Python, teks asli PDF', ready: true },
             { id: 'seojk-16-2021', level: 'lainnya', num: 'SEOJK 16/SEOJK.04/2021', year: 2021, title: 'Bentuk dan Isi Laporan Tahunan Emiten atau Perusahaan Publik', sub: '92 hal • IV bagian • konversi Python, teks asli PDF', ready: true },
             { id: 'permen-kp-7-2026', level: 'lainnya', num: 'Permen KP 7/2026', year: 2026, title: 'Kesyahbandaran di Pelabuhan Perikanan', sub: '106 hal • 82 Pasal • 15 lampiran dimuat • konversi Python, teks asli PDF', ready: true },
@@ -2957,7 +2959,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261226-128`;
+        s.src = `data/${folder}/${id}.js?v=20261226-130`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3206,6 +3208,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261226-19"></script>
+  <script src="assets/topik.js?p=20261226-20"></script>
 </body>
 </html>

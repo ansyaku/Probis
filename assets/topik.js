@@ -186,7 +186,8 @@ window.TOPIK = [
       { nama: 'Perikanan tangkap dan pelabuhan perikanan', items: ['kepmen-kp-47-2025', 'permen-kp-10-2019', 'permen-kp-7-2026'] },
       { nama: 'Perikanan budi daya', items: ['permen-kp-21-2024', 'permen-kp-22-2024', 'permen-kp-25-2022', 'permen-kp-22-2025', 'permen-kp-21-2025'] },
       { nama: 'Pengolahan, mutu, dan pemasaran hasil perikanan', items: ['permen-kp-6-2025', 'permen-kp-32-2024', 'permen-kp-9-2024', 'kepmen-kp-60-2026', 'kepmen-kp-29-2024'] },
-      { nama: 'Usaha, kemitraan, dan pemberdayaan', items: ['permen-kp-31-2023', 'permen-kp-2-2026', 'kepmen-kp-94-2026'] }
+      { nama: 'Usaha, kemitraan, dan pemberdayaan', items: ['permen-kp-31-2023', 'permen-kp-2-2026', 'kepmen-kp-94-2026'] },
+      { nama: 'Pergaraman', items: ['perpres-17-2025'] }
     ] },
   { key: 'regional', nama: 'Pemerintahan Daerah', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
     sub: [
