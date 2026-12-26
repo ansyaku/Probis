@@ -4,11 +4,11 @@
 window.TOPIK = [
   { key: 'energy', nama: 'Energi', ikon: '⚡', warna: '#0a6b66', ket: 'Energi, migas, minerba, listrik, nuklir, dan energi terbarukan',
     sub: [
-      { nama: 'Energi dan kebijakan energi nasional', items: ['uu-30-2007', 'pp-40-2025', 'pp-33-2023', 'pp-25-2021', 'pp-19-2025'] },
+      { nama: 'Energi dan kebijakan energi nasional', items: ['uu-30-2007', 'pp-40-2025', 'pp-33-2023', 'permen-esdm-3-2025', 'permen-esdm-8-2025', 'pp-25-2021', 'pp-19-2025'] },
       { nama: 'Ketenaganukliran', items: ['uu-10-1997', 'pp-2-2014', 'pp-54-2012', 'pp-61-2013', 'pp-45-2023'] },
-      { nama: 'Minyak dan gas bumi', items: ['satu-perpres-191-2014', 'satu-perpres-104-2007', 'satu-uu-22-2001', 'uu-22-2001', 'perpres-95-2012', 'satu-pp-35-2004', 'pp-35-2004', 'pp-34-2005', 'pp-55-2009', 'satu-pp-36-2004', 'pp-36-2004', 'pp-30-2009', 'satu-pp-67-2002', 'pp-67-2002', 'pp-49-2012', 'satu-pp-79-2010', 'pp-79-2010', 'satu-perpres-9-2013', 'perpres-9-2013', 'perpres-36-2018', 'pp-27-2017', 'pp-53-2017', 'pp-93-2021', 'pmk-212-2021', 'pmk-51-2023', 'pmk-139-2024', 'pmk-140-2020', 'pmk-207-2022', 'pmk-64-2026', 'pmk-67-2020', 'satu-pmk-118-2019', 'pmk-118-2019', 'perpres-191-2014', 'perpres-43-2018', 'perpres-69-2021', 'perpres-117-2021', 'perpres-104-2007', 'perpres-70-2021', 'satu-permen-esdm-37-2016', 'permen-esdm-37-2016', 'permen-esdm-1-2025'] },
-      { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025', 'pp-25-2023', 'permen-esdm-7-2020', 'satu-permen-esdm-17-2025', 'permen-esdm-17-2025', 'permen-esdm-6-2026', 'satu-permen-esdm-18-2025', 'permen-esdm-18-2025', 'permen-esdm-12-2026'] },
-      { nama: 'Ketenagalistrikan', items: ['satu-uu-30-2009', 'uu-30-2009', 'satu-pp-14-2012', 'pp-14-2012', 'pp-23-2014', 'pp-62-2012', 'perpres-112-2022'] },
+      { nama: 'Minyak dan gas bumi', items: ['satu-perpres-191-2014', 'satu-perpres-104-2007', 'satu-uu-22-2001', 'uu-22-2001', 'perpres-95-2012', 'satu-pp-35-2004', 'pp-35-2004', 'pp-34-2005', 'pp-55-2009', 'satu-pp-36-2004', 'pp-36-2004', 'pp-30-2009', 'satu-pp-67-2002', 'pp-67-2002', 'pp-49-2012', 'satu-pp-79-2010', 'pp-79-2010', 'satu-perpres-9-2013', 'perpres-9-2013', 'perpres-36-2018', 'pp-27-2017', 'pp-53-2017', 'pp-93-2021', 'pmk-212-2021', 'pmk-51-2023', 'pmk-139-2024', 'pmk-140-2020', 'pmk-207-2022', 'pmk-64-2026', 'pmk-67-2020', 'satu-pmk-118-2019', 'pmk-118-2019', 'perpres-191-2014', 'perpres-43-2018', 'perpres-69-2021', 'perpres-117-2021', 'permen-esdm-10-2024', 'perpres-104-2007', 'perpres-70-2021', 'satu-permen-esdm-37-2016', 'permen-esdm-37-2016', 'permen-esdm-1-2025', 'permen-esdm-13-2024', 'permen-esdm-14-2025'] },
+      { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025', 'pp-25-2023', 'permen-esdm-7-2020', 'satu-permen-esdm-17-2025', 'permen-esdm-17-2025', 'permen-esdm-6-2026', 'satu-permen-esdm-18-2025', 'permen-esdm-18-2025', 'permen-esdm-12-2026', 'perpres-80-2023', 'permen-esdm-11-2025'] },
+      { nama: 'Ketenagalistrikan', items: ['satu-uu-30-2009', 'uu-30-2009', 'satu-pp-14-2012', 'pp-14-2012', 'pp-23-2014', 'pp-62-2012', 'perpres-112-2022', 'permen-esdm-10-2025', 'permen-esdm-13-2025', 'permen-esdm-19-2025'] },
       { nama: 'Panas bumi dan energi terbarukan', items: ['uu-21-2014', 'pp-7-2017', 'pmk-5-2025', 'perpres-112-2022', 'pmk-80-2022'] }
     ] },
   { key: 'transportation', nama: 'Transportasi', ikon: '🚆', warna: '#0c6f8a', ket: 'Jalan, kereta api, laut, udara, dan multimoda',
@@ -21,7 +21,7 @@ window.TOPIK = [
     ] },
   { key: 'mineral', nama: 'Mineral', ikon: '⛏️', warna: '#7a5c1e', ket: 'Usaha pertambangan, pengawasan, reklamasi, dan penerimaan negara',
     sub: [
-      { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025', 'satu-pp-96-2021', 'pp-96-2021', 'pp-25-2024', 'pp-39-2025', 'satu-permen-esdm-17-2025', 'pp-25-2023', 'permen-esdm-7-2020', 'permen-esdm-17-2025', 'permen-esdm-6-2026', 'satu-permen-esdm-18-2025', 'permen-esdm-18-2025', 'permen-esdm-12-2026', 'perpres-55-2022'] },
+      { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025', 'satu-pp-96-2021', 'pp-96-2021', 'pp-25-2024', 'pp-39-2025', 'satu-permen-esdm-17-2025', 'pp-25-2023', 'permen-esdm-7-2020', 'permen-esdm-17-2025', 'permen-esdm-6-2026', 'satu-permen-esdm-18-2025', 'permen-esdm-18-2025', 'permen-esdm-12-2026', 'perpres-55-2022', 'perpres-80-2023', 'permen-esdm-11-2025'] },
       { nama: 'Hilirisasi dan peningkatan nilai tambah', items: ['perpres-99-2026', 'keppres-1-2025', 'satu-permen-esdm-25-2018', 'permen-esdm-25-2018', 'permen-esdm-50-2018', 'permen-esdm-11-2019', 'permen-esdm-17-2020', 'pp-28-2025', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023', 'satu-permen-esdm-6-2024', 'permen-esdm-6-2024', 'permen-esdm-6-2025', 'kepmen-esdm-296k-2023', 'kepmen-esdm-69k-2024'] },
       { nama: 'Pembinaan dan pengawasan', items: ['pp-55-2010', 'kepmen-esdm-1827k-2018', 'permen-esdm-26-2018'] },
       { nama: 'Reklamasi dan pascatambang', items: ['pp-78-2010', 'kepmen-esdm-442k-2026'] },
@@ -51,7 +51,7 @@ window.TOPIK = [
       { nama: 'Perlindungan dan pengelolaan lingkungan hidup', items: ['satu-uu-32-2009', 'uu-32-2009', 'uu-16-2016', 'pp-22-2021', 'uu-18-2008', 'pp-81-2012', 'perpres-109-2006', 'pp-27-2020', 'perpres-97-2017', 'perpres-83-2018', 'pp-26-2025', 'pp-4-2001', 'pp-74-2001', 'pp-21-2010', 'pp-40-2012'] },
       { nama: 'Nilai ekonomi karbon dan perdagangan karbon', items: ['perpres-110-2025', 'permen-lhk-21-2022', 'permenhut-6-2026', 'pojk-14-2023', 'perpres-98-2021'] },
       { nama: 'Kehutanan dan konservasi', items: ['satu-uu-41-1999', 'uu-41-1999', 'uu-19-2004', 'satu-uu-5-1990', 'uu-5-1990', 'uu-32-2024', 'satu-pp-23-2021', 'pp-23-2021', 'pp-8-2026', 'pmk-16-2026', 'satu-permen-lhk-7-2021', 'permen-lhk-7-2021', 'permenhut-20-2025', 'pp-26-2020', 'uu-37-2014'] },
-      { nama: 'Sumber daya air, kelautan, dan perikanan', items: ['satu-uu-17-2019', 'uu-17-2019', 'satu-uu-32-2014', 'uu-32-2014', 'satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009', 'perpres-16-2017', 'pp-27-2021', 'pp-37-2012', 'uu-37-2014'] },
+      { nama: 'Sumber daya air, kelautan, dan perikanan', items: ['satu-uu-17-2019', 'uu-17-2019', 'satu-uu-32-2014', 'uu-32-2014', 'satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009', 'perpres-16-2017', 'pp-27-2021', 'pp-37-2012', 'uu-37-2014', 'permen-esdm-5-2024'] },
       { nama: 'Pendanaan lingkungan hidup (BPDLH)', items: ['pmk-176-2023', 'pp-46-2017', 'perpres-77-2018', 'pmk-124-2020', 'pmk-28-2025'] },
       { nama: 'Kebencanaan', items: ['uu-24-2007', 'perka-bnpb-2-2012', 'pp-21-2008', 'pmk-29-2024', 'pmk-28-2025'] }
     ] },
@@ -103,7 +103,7 @@ window.TOPIK = [
       { nama: 'Perpajakan internasional dan pajak minimum global', items: ['pmk-136-2024', 'perpres-77-2019', 'pmk-35-2019', 'pmk-192-2018', 'kmk-417-1996', 'kmk-634-1994', 'pmk-82-2009', 'pmk-14-2011'] },
       { nama: 'Bea meterai', items: ['uu-10-2020', 'pmk-78-2024', 'pp-86-2021'] },
       { nama: 'Pajak pertambahan nilai dan PPnBM', items: ['satu-pmk-48-2023', 'pmk-48-2023', 'pmk-52-2025', 'satu-uu-8-1983', 'satu-pmk-11-2025', 'pmk-11-2025', 'pmk-53-2025', 'pp-49-2022', 'satu-pp-73-2019', 'pp-73-2019', 'pp-74-2021', 'pp-61-2020', 'pmk-59-2024', 'pp-47-2020', 'pmk-60-2022', 'pmk-131-2024', 'pp-44-2022', 'pmk-50-2025', 'pmk-69-2022'] },
-      { nama: 'Pajak daerah dan retribusi daerah', items: ['uu-1-2022', 'pp-35-2023'] },
+      { nama: 'Pajak daerah dan retribusi daerah', items: ['uu-1-2022', 'pp-35-2023', 'permen-esdm-5-2024'] },
       { nama: 'Pajak Bumi dan Bangunan (PBB)', items: ['satu-pmk-186-2019', 'pmk-186-2019', 'pmk-234-2022', 'pmk-85-2024'] },
       { nama: 'Fasilitas perpajakan di kawasan', items: ['pp-41-2021'] },
       { nama: 'Perpajakan sektor migas dan minerba', items: ['pmk-67-2020', 'satu-pp-79-2010', 'pp-37-2018', 'pp-15-2022', 'pp-41-1982'] }
