@@ -13,10 +13,10 @@ window.TOPIK = [
     ] },
   { key: 'transportation', nama: 'Transportasi', ikon: '🚆', warna: '#0c6f8a', ket: 'Jalan, kereta api, laut, udara, dan multimoda',
     sub: [
-      { nama: 'Transportasi jalan', items: ['satu-permenhub-118-2018', 'satu-uu-22-2009', 'uu-22-2009', 'satu-uu-38-2004', 'uu-38-2004', 'uu-2-2022', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023', 'satu-perpres-64-2012', 'perpres-64-2012', 'perpres-125-2015', 'permen-esdm-25-2017', 'permen-esdm-19-2010', 'pp-23-2024', 'pp-30-2021', 'pp-32-2011', 'pp-55-2012', 'pp-79-2013', 'permenhub-118-2018', 'permenhub-17-2019', 'permenhub-12-2019', 'permenhub-73-2019', 'satu-perpol-5-2021', 'perpol-5-2021', 'perpol-2-2023'] },
+      { nama: 'Transportasi jalan', items: ['satu-permenhub-118-2018', 'satu-uu-22-2009', 'uu-22-2009', 'satu-uu-38-2004', 'uu-38-2004', 'uu-2-2022', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023', 'satu-perpres-64-2012', 'perpres-64-2012', 'perpres-125-2015', 'permen-esdm-25-2017', 'permen-esdm-19-2010', 'pp-23-2024', 'pp-30-2021', 'pp-32-2011', 'pp-55-2012', 'pp-79-2013', 'permenhub-118-2018', 'permenhub-17-2019', 'permenhub-12-2019', 'permenhub-73-2019', 'satu-perpol-5-2021', 'perpol-5-2021', 'perpol-2-2023', 'permenhub-13-2024'] },
       { nama: 'Transportasi perkeretaapian', items: ['satu-uu-23-2007', 'uu-23-2007', 'pp-72-2009', 'pp-61-2016', 'pp-33-2021'] },
       { nama: 'Transportasi laut dan pelabuhan', items: ['satu-uu-17-2008', 'uu-17-2008', 'uu-66-2024', 'satu-uu-32-2014', 'uu-32-2014', 'pp-61-2009', 'pp-64-2015', 'pp-31-2021', 'pp-20-2010', 'pp-22-2011', 'permenhub-55-2019', 'pp-21-2010'] },
-      { nama: 'Transportasi udara dan bandar udara', items: ['satu-permenhub-77-2011', 'satu-uu-1-2009', 'uu-1-2009', 'uu-21-2025', 'pp-32-2021', 'pp-70-2001', 'pp-77-2012', 'permenhub-89-2015', 'permenhub-77-2011', 'permenhub-92-2011', 'permenhub-30-2021', 'permenhub-8-2026', 'pp-3-2001', 'pp-40-2012'] },
+      { nama: 'Transportasi udara dan bandar udara', items: ['satu-permenhub-77-2011', 'satu-uu-1-2009', 'uu-1-2009', 'uu-21-2025', 'pp-32-2021', 'pp-70-2001', 'pp-77-2012', 'permenhub-89-2015', 'permenhub-77-2011', 'permenhub-92-2011', 'permenhub-30-2021', 'permenhub-8-2026', 'pp-3-2001', 'pp-40-2012', 'kepmenhub-55-2025', 'kepmenhub-1041-2026'] },
       { nama: 'Transportasi multimoda', items: ['perpres-26-2012', 'permenhub-4-2026'] }
     ] },
   { key: 'mineral', nama: 'Mineral', ikon: '⛏️', warna: '#7a5c1e', ket: 'Usaha pertambangan, pengawasan, reklamasi, dan penerimaan negara',
@@ -44,7 +44,7 @@ window.TOPIK = [
       { nama: 'Jaminan sosial ketenagakerjaan (JKK, JKM, JHT, JP, JKP)', items: ['satu-pp-44-2015', 'pp-44-2015', 'pp-82-2019', 'pp-49-2023', 'pp-45-2015', 'satu-pp-46-2015', 'pp-46-2015', 'pp-60-2015', 'satu-pp-37-2021', 'pp-37-2021', 'pp-6-2025', 'satu-pp-99-2013', 'pp-99-2013', 'pp-55-2015', 'pp-27-2026'] },
       { nama: 'Jaminan sosial dan pensiun ASN, TNI, Polri (Taspen dan Asabri)', items: ['satu-pp-70-2015', 'pp-70-2015', 'pp-66-2017', 'pp-8-2024', 'pmk-82-2015', 'pmk-39-2021', 'satu-pmk-70-2018', 'pmk-70-2018', 'pmk-229-2020', 'pp-25-1981', 'uu-11-1969'] },
       { nama: 'Kesejahteraan sosial dan penanganan fakir miskin', items: ['uu-11-2009', 'uu-13-2011', 'uu-14-2019', 'pp-39-2012', 'pp-63-2013', 'pp-16-2015'] },
-      { nama: 'Perlindungan sosial, bantuan sosial, dan data tunggal (DTSEN)', items: ['inpres-4-2025', 'permensos-3-2025', 'inpres-8-2025', 'perpres-163-2024', 'perpres-63-2017', 'satu-pmk-254-2015', 'pmk-254-2015', 'pmk-228-2016', 'pp-63-2013', 'pp-16-2015'] }
+      { nama: 'Perlindungan sosial, bantuan sosial, dan data tunggal (DTSEN)', items: ['inpres-4-2025', 'permensos-3-2025', 'inpres-8-2025', 'perpres-163-2024', 'perpres-63-2017', 'satu-pmk-254-2015', 'pmk-254-2015', 'pmk-228-2016', 'pp-63-2013', 'pp-16-2015', 'permensos-2-2026'] }
     ] },
   { key: 'lingkungan', nama: 'Lingkungan', ikon: '🌿', warna: '#2f6b3a', ket: 'Lingkungan hidup, kehutanan, konservasi, air, kelautan, dan bencana',
     sub: [
@@ -244,7 +244,7 @@ window.TOPIK = [
       { nama: 'Sistem Pemerintahan Berbasis Elektronik', items: ['perpres-95-2018', 'perpres-132-2022', 'pmk-110-2024', 'perbssn-4-2021', 'perpres-82-2023'] },
       { nama: 'Pos, telekomunikasi, dan penyiaran', items: ['pp-46-2021', 'pp-52-2000', 'satu-per-13-bc-2021', 'permenkominfo-1-2020'] },
       { nama: 'Keterbukaan informasi publik dan kearsipan', items: ['uu-14-2008', 'pp-61-2010', 'uu-43-2009', 'pp-28-2012'] },
-      { nama: 'Statistik, satu data, dan informasi geospasial', items: ['uu-28-2026', 'uu-16-1997', 'pp-51-1999', 'uu-4-2011', 'pp-45-2021', 'perbps-5-2020', 'perbps-10-2023', 'inpres-4-2025', 'perpres-27-2014', 'satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025', 'kepka-bps-846-2024', 'perbps-4-2020', 'perbps-4-2019', 'perbps-2-2019', 'pp-13-2024', 'permenkominfo-1-2023', 'permenkes-18-2022'] }
+      { nama: 'Statistik, satu data, dan informasi geospasial', items: ['uu-28-2026', 'uu-16-1997', 'pp-51-1999', 'uu-4-2011', 'pp-45-2021', 'perbps-5-2020', 'perbps-10-2023', 'inpres-4-2025', 'perpres-27-2014', 'satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025', 'kepka-bps-846-2024', 'perbps-4-2020', 'perbps-4-2019', 'perbps-2-2019', 'pp-13-2024', 'permenkominfo-1-2023', 'permenkes-18-2022', 'kepka-bps-6-2000'] }
     ] }
 ];
 
