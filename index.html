@@ -1455,6 +1455,10 @@
       { id: 'permenkes-6-2026', level: 'lainnya', num: 'Permenkes 6/2026', year: 2026, title: 'Rumah Sakit', sub: '36 hal • 15 BAB • 85 Pasal • pelaksanaan PP 28/2024 • mencabut sejumlah peraturan rumah sakit lama • tanpa lampiran • teks asli PDF', ready: true },
             { id: 'permenkes-6-2022', level: 'lainnya', num: 'Permenkes 6/2022', year: 2022, title: 'Penggunaan Jasa Pelayanan Kesehatan dan Dukungan Biaya Operasional Pelayanan Kesehatan dalam Pemanfaatan Dana Kapitasi JKN pada FKTP Milik Pemerintah Daerah', sub: '29 hal • VII BAB • 18 Pasal • lampiran dimuat • mencabut Permenkes 21/2016', ready: true },
             { id: 'permendagri-79-2018', level: 'lainnya', num: 'Permendagri 79/2018', year: 2018, title: 'Badan Layanan Umum Daerah', sub: '53 hal • XVIII BAB • 108 Pasal • mencabut Permendagri 61/2007 • PDF tanpa lampiran format • OCR ulang, dikoreksi Claude', ready: true },
+            { id: 'satu-permen-kp-30-2021', level: 'satu-naskah', num: 'Permen KP 30/2021 jo. 5/2025', year: 2021, title: 'Susunan Dalam Satu Naskah - Peraturan Menteri Kelautan dan Perikanan Nomor 30 Tahun 2021 tentang Pengawasan Ruang Laut', sub: 'Permen KP 30/2021 jo. Permen KP 5/2025 • 9 pasal berubah • konsolidasi tidak resmi', ready: true },
+            { id: 'permen-atr-14-2024', level: 'lainnya', num: 'Permen ATR/BPN 14/2024', year: 2024, title: 'Penyelenggaraan Administrasi Pertanahan dan Pendaftaran Tanah Hak Ulayat Masyarakat Hukum Adat', sub: '44 hal • 34 Pasal • naskah pindaian, disalin agy', ready: true },
+            { id: 'permen-kp-30-2021', level: 'lainnya', num: 'Permen KP 30/2021', year: 2021, title: 'Pengawasan Ruang Laut', sub: '55 hal • 50 Pasal • 11 lampiran dimuat • diubah Permen KP 5/2025 • konversi Python, teks asli PDF', ready: true },
+            { id: 'uu-11-2010', level: 'uu-pp', num: 'UU 11/2010', year: 2010, title: 'Cagar Budaya', sub: '77 hal • XII BAB • 120 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
             { id: 'kepdirjen-prl-53-2023', level: 'lainnya', num: 'Kepdirjen PRL 53/2023', year: 2023, title: 'Penetapan Desa Wisata Bahari', sub: '9 hal • 7 diktum • pindaian, disalin agy', ready: true },
             { id: 'permen-kp-32-2024', level: 'lainnya', num: 'Permen KP 32/2024', year: 2024, title: 'Sistem Ketertelusuran dan Logistik Ikan Nasional', sub: '21 hal • 27 Pasal • 2 lampiran dimuat • konversi Python, teks asli PDF', ready: true },
             { id: 'permen-kp-2-2026', level: 'lainnya', num: 'Permen KP 2/2026', year: 2026, title: 'Pemberdayaan Usaha Mikro, Usaha Kecil, dan Usaha Menengah Sektor Kelautan dan Perikanan', sub: '21 hal • 18 Pasal • 1 lampiran dimuat • konversi Python, teks asli PDF', ready: true },
@@ -2946,7 +2950,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261226-115`;
+        s.src = `data/${folder}/${id}.js?v=20261226-120`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3195,6 +3199,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261226-17"></script>
+  <script src="assets/topik.js?p=20261226-18"></script>
 </body>
 </html>

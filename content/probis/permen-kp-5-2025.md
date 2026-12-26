@@ -290,9 +290,7 @@ b. laporan hasil inspeksi lapangan sebagaimana dimaksud pada ayat (4) tercantum 
 
 ## BAB IV — LAPORAN HASIL PENGAWASAN
 
-**Bagian Kesatu — Laporan Hasil Pengawasan Pemanfaatan Ruang Laut**
-
-yang dilakukan terhadap kepemilikan dan pemenuhan pelaksanaan dokumen persetujuan/konfirmasi KKPRL
+**Bagian Kesatu — Laporan Hasil Pengawasan Pemanfaatan Ruang Laut yang Dilakukan terhadap Kepemilikan dan Pemenuhan Pelaksanaan Dokumen Persetujuan/Konfirmasi KKPRL**
 
 11. Ketentuan Pasal 28 ayat (1) diubah sehingga Pasal 28 berbunyi sebagai berikut:
 
