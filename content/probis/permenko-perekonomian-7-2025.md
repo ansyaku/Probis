@@ -364,6 +364,8 @@ d. kuasa pengguna anggaran KUR.
 
 (11) Perusahaan yang telah diberhentikan sebagaimana dimaksud pada ayat (10) dapat mengajukan kembali sebagai Penjamin/Asuransi KUR dengan memenuhi ketentuan sebagaimana dimaksud pada ayat (1) huruf a. 11. Ketentuan Pasal 13 diubah sehingga berbunyi sebagai berikut:
 
+11. Ketentuan Pasal 13 diubah sehingga berbunyi sebagai berikut:
+
 ### Pasal 13
 
 (1) Penjamin/Asuransi KUR menjamin KUR berdasarkan perjanjian kerja sama dengan Penyalur KUR.
