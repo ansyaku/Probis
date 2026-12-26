@@ -23,7 +23,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025', 'satu-pp-96-2021', 'pp-96-2021', 'pp-25-2024', 'pp-39-2025', 'satu-permen-esdm-17-2025', 'pp-25-2023', 'permen-esdm-7-2020', 'permen-esdm-17-2025', 'permen-esdm-6-2026', 'satu-permen-esdm-18-2025', 'permen-esdm-18-2025', 'permen-esdm-12-2026', 'perpres-55-2022', 'perpres-80-2023', 'permen-esdm-11-2025'] },
       { nama: 'Hilirisasi dan peningkatan nilai tambah', items: ['perpres-99-2026', 'keppres-1-2025', 'satu-permen-esdm-25-2018', 'permen-esdm-25-2018', 'permen-esdm-50-2018', 'permen-esdm-11-2019', 'permen-esdm-17-2020', 'pp-28-2025', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023', 'satu-permen-esdm-6-2024', 'permen-esdm-6-2024', 'permen-esdm-6-2025', 'kepmen-esdm-296k-2023', 'kepmen-esdm-69k-2024'] },
-      { nama: 'Pembinaan dan pengawasan', items: ['pp-55-2010', 'kepmen-esdm-1827k-2018', 'permen-esdm-26-2018'] },
+      { nama: 'Pembinaan dan pengawasan', items: ['pp-55-2010', 'kepmen-esdm-1827k-2018', 'permen-esdm-26-2018', 'kepmen-esdm-1824k-2018'] },
       { nama: 'Reklamasi dan pascatambang', items: ['pp-78-2010', 'kepmen-esdm-442k-2026'] },
       { nama: 'Perpajakan dan PNBP pertambangan', items: ['pp-37-2018', 'pp-15-2022', 'pp-19-2025', 'permen-esdm-9-2025', 'pmk-17-2022'] }
     ] },
@@ -181,12 +181,12 @@ window.TOPIK = [
     sub: [
       { nama: 'Dasar hukum perikanan dan kelautan', items: ['satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009', 'satu-uu-32-2014', 'uu-32-2014', 'pp-27-2021'] },
       { nama: 'Ruang laut, pesisir, dan sedimentasi', items: ['permen-kp-5-2025', 'kepmen-kp-7-2024', 'kepmen-kp-47-2024'] },
-      { nama: 'Kawasan konservasi dan wisata bahari', items: ['permen-kp-7-2025'] },
+      { nama: 'Kawasan konservasi dan wisata bahari', items: ['permen-kp-7-2025', 'permen-kp-26-2024', 'kepdirjen-prl-53-2023'] },
       { nama: 'Iklim dan nilai ekonomi karbon kelautan', items: ['permen-kp-1-2025', 'kepmen-kp-52-2024'] },
-      { nama: 'Perikanan tangkap dan pelabuhan perikanan', items: ['kepmen-kp-47-2025'] },
-      { nama: 'Perikanan budi daya', items: ['permen-kp-21-2024', 'permen-kp-22-2024', 'permen-kp-25-2022', 'permen-kp-22-2025'] },
-      { nama: 'Pengolahan, mutu, dan pemasaran hasil perikanan', items: ['permen-kp-6-2025'] },
-      { nama: 'Usaha, kemitraan, dan pemberdayaan', items: ['permen-kp-31-2023'] }
+      { nama: 'Perikanan tangkap dan pelabuhan perikanan', items: ['kepmen-kp-47-2025', 'permen-kp-10-2019'] },
+      { nama: 'Perikanan budi daya', items: ['permen-kp-21-2024', 'permen-kp-22-2024', 'permen-kp-25-2022', 'permen-kp-22-2025', 'permen-kp-21-2025'] },
+      { nama: 'Pengolahan, mutu, dan pemasaran hasil perikanan', items: ['permen-kp-6-2025', 'permen-kp-32-2024', 'permen-kp-9-2024', 'kepmen-kp-60-2026'] },
+      { nama: 'Usaha, kemitraan, dan pemberdayaan', items: ['permen-kp-31-2023', 'permen-kp-2-2026', 'kepmen-kp-94-2026'] }
     ] },
   { key: 'regional', nama: 'Pemerintahan Daerah', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
     sub: [
@@ -216,7 +216,7 @@ window.TOPIK = [
       { nama: 'Perindustrian, perdagangan, dan ekonomi kreatif', items: ['uu-3-2014', 'uu-7-2014', 'uu-24-2019', 'pp-80-2019', 'pp-14-2015', 'permendag-16-2025', 'permendag-19-2026', 'pp-29-2021', 'pp-3-2026', 'satu-pp-29-2021', 'pp-20-2024', 'permendag-6-2026', 'pp-34-2018'] },
       { nama: 'Persaingan usaha dan perlindungan konsumen', items: ['satu-uu-5-1999', 'uu-5-1999', 'uu-8-1999'] },
       { nama: 'Ketenagakerjaan', items: ['uu-27-2026'] },
-      { nama: 'UMKM dan Kredit Usaha Rakyat (KUR)', items: ['satu-permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2023', 'permenko-perekonomian-7-2024', 'permenko-perekonomian-7-2025', 'permenko-perekonomian-12-2025', 'permenko-perekonomian-2-2021'] }
+      { nama: 'UMKM dan Kredit Usaha Rakyat (KUR)', items: ['satu-permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2023', 'permenko-perekonomian-7-2024', 'permenko-perekonomian-7-2025', 'permenko-perekonomian-12-2025', 'permenko-perekonomian-2-2021', 'permen-kp-2-2026'] }
     ] },
   { key: 'hukum', nama: 'Hukum, Tata Kelola & Pengawasan Intern', ikon: '⚖️', warna: '#5c4a3d', ket: 'Hukum pidana, pemberantasan korupsi, administrasi pemerintahan, pengadaan, pertahanan, dan pengawasan intern Kemenkeu',
     sub: [
