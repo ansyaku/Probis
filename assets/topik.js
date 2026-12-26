@@ -161,10 +161,10 @@ window.TOPIK = [
     ] },
   { key: 'spasial', nama: 'Spasial', ikon: '🗺️', warna: '#8a4b2a', ket: 'Agraria, tata ruang, kawasan, dan perkotaan',
     sub: [
-      { nama: 'Agraria dan pertanahan', items: ['uu-5-1960', 'uu-2-2012', 'pp-18-2021', 'pp-19-2021', 'pp-39-2023', 'pp-64-2021', 'pp-24-1997', 'perber-186-2009', 'uu-4-1996', 'permen-atr-5-2020', 'permen-atr-25-2016', 'pmk-180-2021', 'pp-48-2025', 'perpres-100-2026', 'perpres-113-2021', 'pp-124-2021', 'pp-61-2022', 'permen-atr-16-2022', 'permen-atr-9-2025', 'pp-9-1987', 'satu-permen-atr-5-2025', 'permen-atr-5-2025', 'permen-atr-16-2021'] },
-      { nama: 'Pengadaan tanah untuk kepentingan umum dan pendanaannya', items: ['perpres-66-2020', 'satu-pmk-139-2020', 'pmk-139-2020', 'pmk-95-2023', 'satu-pmk-13-2013', 'pmk-13-2013', 'pmk-10-2016'] },
-      { nama: 'Tata ruang', items: ['uu-26-2007', 'pp-34-2026'] },
-      { nama: 'Informasi geospasial dan Kebijakan Satu Peta', items: ['satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perpres-27-2014', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025'] },
+      { nama: 'Agraria dan pertanahan', items: ['uu-5-1960', 'uu-2-2012', 'pp-18-2021', 'pp-19-2021', 'pp-39-2023', 'pp-64-2021', 'pp-24-1997', 'perber-186-2009', 'uu-4-1996', 'permen-atr-5-2020', 'permen-atr-25-2016', 'pmk-180-2021', 'pp-48-2025', 'perpres-100-2026', 'perpres-113-2021', 'pp-124-2021', 'pp-61-2022', 'permen-atr-16-2022', 'permen-atr-9-2025', 'pp-9-1987', 'satu-permen-atr-5-2025', 'permen-atr-5-2025', 'permen-atr-16-2021', 'permen-atr-18-2021', 'permen-atr-3-2023', 'permen-atr-1-2021', 'permen-atr-17-2021', 'permen-atr-20-2021', 'permen-atr-33-2021', 'permen-atr-15-2024', 'permen-atr-18-2024', 'permen-atr-3-2026'] },
+      { nama: 'Pengadaan tanah untuk kepentingan umum dan pendanaannya', items: ['perpres-66-2020', 'satu-pmk-139-2020', 'pmk-139-2020', 'pmk-95-2023', 'satu-pmk-13-2013', 'pmk-13-2013', 'pmk-10-2016', 'permen-atr-6-2020'] },
+      { nama: 'Tata ruang', items: ['uu-26-2007', 'pp-34-2026', 'permen-atr-13-2021', 'permen-atr-15-2021', 'permen-atr-14-2022'] },
+      { nama: 'Informasi geospasial dan Kebijakan Satu Peta', items: ['satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perpres-27-2014', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025', 'permen-atr-1-2023'] },
       { nama: 'Kawasan khusus', items: ['satu-uu-39-2009', 'uu-39-2009', 'satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
       { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011', 'uu-4-2016', 'satu-pp-25-2020', 'pp-25-2020', 'pp-21-2024', 'pmk-111-2021'] },
       { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021'] }

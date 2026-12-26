@@ -41,7 +41,7 @@ const POLA = [
   { jenis: 'keppres', re: new RegExp(`Keputusan\\s+Presiden\\s+(?:Republik\\s+Indonesia\\s+)?Nomor\\s+(${D}+)\\s+Tahun\\s+(${D}{4})`, 'gi') },
   { jenis: 'pmk', re: new RegExp(`Peraturan\\s+Menteri\\s+Keuangan\\s+(?:Republik\\s+Indonesia\\s+)?Nomor\\s+(${D}+)(?:\\s*[\\/j]\\s*PMK\\.?\\s*[0-9O]*\\s*[\\/j]\\s*|\\s+Tahun\\s+)(${D}{4})`, 'gi') },
   { jenis: 'kmk', re: new RegExp(`Keputusan\\s+Menteri\\s+Keuangan\\s+(?:Republik\\s+Indonesia\\s+)?Nomor\\s+(${D}+)(?:\\s*[\\/j]\\s*KMK\\.?\\s*[0-9O]*\\s*[\\/j]\\s*|\\s+Tahun\\s+)(${D}{4})`, 'gi') },
-  { jenis: 'permen', re: new RegExp(`Peraturan\\s+(?:Menteri|Badan|Otoritas\\s+Jasa\\s+Keuangan|Bank\\s+Indonesia)\\s+([A-Za-z ,]{0,70}?)\\s*Nomor\\s+(${D}+)\\s+Tahun\\s+(${D}{4})`, 'gi') }
+  { jenis: 'permen', re: new RegExp(`Peraturan\\s+(?:Menteri|Badan|Otoritas\\s+Jasa\\s+Keuangan|Bank\\s+Indonesia)\\s+([A-Za-z ,\\/]{0,90}?)\\s*Nomor\\s+(${D}+)\\s+Tahun\\s+(${D}{4})`, 'gi') }
 ];
 const LABEL = { uu: 'UU', perpu: 'Perpu', pp: 'PP', perpres: 'Perpres', keppres: 'Keppres', pmk: 'PMK', kmk: 'KMK', permen: 'Peraturan' };
 const PERINGKAT = { uu: 0, perpu: 0, pp: 1, perpres: 2, keppres: 2, permen: 3, pmk: 3, kmk: 4, lain: 5 };
@@ -51,7 +51,7 @@ function cariPermen(teksLembaga, n, y) {
   const calon = rows.filter(r => r.id.endsWith(akhir) && !r.id.startsWith('satu-') && !/^(uu|pp|perpres|perpu|pmk|kmk|keppres)-/.test(r.id));
   const t = teksLembaga.toLowerCase();
   // Lembaga harus cocok: "Peraturan Menteri Kesehatan Nomor 19 Tahun 2016" bukan Permendagri 19/2016.
-  const kunci = [['koordinator bidang perekonomian', 'permenko-perekonomian'], ['energi', 'esdm'], ['otoritas', 'pojk'], ['bank indonesia', 'pbi'], ['kesehatan', 'permenkes'], ['lingkungan', 'lhk'], ['kehutanan', 'permenhut'],
+  const kunci = [['koordinator bidang perekonomian', 'permenko-perekonomian'], ['hukum dan hak asasi', 'permenkumham'], ['imigrasi dan pemasyarakatan', 'permen-imipas'], ['energi', 'esdm'], ['otoritas', 'pojk'], ['bank indonesia', 'pbi'], ['kesehatan', 'permenkes'], ['lingkungan', 'lhk'], ['kehutanan', 'permenhut'],
     ['perencanaan', 'ppn'], ['aparatur', 'panrb'], ['dalam negeri', 'permendagri'], ['perhubungan', 'permenhub'], ['pertanian', 'permentan'], ['perdagangan', 'permendag'],
     ['komunikasi', 'permenkominfo'], ['badan usaha milik negara', 'bumn'], ['statistik', 'perbps'], ['informasi geospasial', 'perbig'], ['agraria', 'atr'],
     ['sosial', 'permensos'], ['perindustrian', 'permenperin'], ['ketenagakerjaan', 'permenaker'], ['tenaga kerja', 'permenaker'], ['pekerjaan umum', 'permenpupr'],
