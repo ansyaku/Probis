@@ -57,7 +57,7 @@ window.TOPIK = [
     ] },
   { key: 'fiskal', nama: 'Keuangan Negara (Umum)', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara dan perbendaharaan, belanja, subsidi dan PSO, Badan Layanan Umum, dan SOP Kementerian Keuangan',
     sub: [
-      { nama: 'Subsidi pupuk', items: ['satu-pmk-68-2016', 'pmk-68-2016', 'pmk-47-2025', 'pmk-19-2026', 'satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026'] },
+      { nama: 'Subsidi pupuk', items: ['satu-pmk-68-2016', 'pmk-68-2016', 'pmk-47-2025', 'pmk-19-2026', 'satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026', 'permentan-10-2022', 'permentan-1-2024', 'permentan-4-2025'] },
       { nama: 'Keuangan negara dan perbendaharaan', items: ['uu-17-2003', 'uu-1-2004', 'uu-15-2004', 'pp-39-2007', 'pp-23-2005', 'pp-74-2012', 'pp-71-2010', 'pp-8-2006', 'pp-50-2018', 'perpres-75-2021', 'pmk-67-2026', 'pmk-147-2021', 'pp-60-2008', 'pmk-222-2021', 'kmk-105-2022', 'pmk-10-2015', 'pmk-255-2015', 'pmk-100-2025', 'pp-45-2013', 'pmk-129-2020', 'pmk-202-2022', 'pmk-76-2025', 'satu-pmk-129-2020', 'pmk-173-2023', 'pmk-174-2023', 'pmk-175-2023', 'pmk-155-2023'] },
       { nama: 'Subsidi, kompensasi, dan kewajiban pelayanan publik (PSO)', items: ['pmk-20-2025', 'pmk-166-2023', 'pmk-73-2025', 'pmk-2-2024', 'pmk-97-2022', 'pmk-84-2016', 'pmk-173-2013', 'permenhub-55-2019', 'permenhub-73-2019'] },
       { nama: 'Organisasi, proses bisnis, dan SOP Kementerian Keuangan', items: ['satu-pmk-131-2015', 'pmk-131-2015', 'pmk-128-2020', 'kmk-158-2020', 'kmk-269-2021'] },
@@ -174,7 +174,8 @@ window.TOPIK = [
       { nama: 'Penyelenggaraan dan budi daya pertanian', items: ['uu-22-2019', 'satu-pp-26-2021', 'pp-26-2021', 'pp-52-2023'] },
       { nama: 'Lahan pertanian pangan berkelanjutan', items: ['uu-41-2009'] },
       { nama: 'Perkebunan dan kelapa sawit', items: ['uu-39-2014', 'perpres-16-2025', 'perpres-40-2023', 'pp-24-2015', 'perpres-132-2024', 'pmk-10-2026'] },
-      { nama: 'Pupuk bersubsidi', items: ['satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026'] }
+      { nama: 'Bantuan pemerintah sektor pertanian', items: ['permentan-2-2026'] },
+      { nama: 'Pupuk bersubsidi', items: ['satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026', 'permentan-10-2022', 'permentan-1-2024', 'permentan-4-2025'] }
     ] },
   { key: 'regional', nama: 'Pemerintahan Daerah', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
     sub: [
@@ -203,7 +204,8 @@ window.TOPIK = [
       { nama: 'Perseroan terbatas', items: ['satu-uu-40-2007', 'uu-40-2007', 'uu-4-1971', 'uu-16-2001', 'uu-28-2004', 'satu-uu-16-2001'] },
       { nama: 'Perindustrian, perdagangan, dan ekonomi kreatif', items: ['uu-3-2014', 'uu-7-2014', 'uu-24-2019', 'pp-80-2019', 'pp-14-2015', 'permendag-16-2025', 'permendag-19-2026', 'pp-29-2021', 'pp-3-2026', 'satu-pp-29-2021', 'pp-20-2024', 'permendag-6-2026', 'pp-34-2018'] },
       { nama: 'Persaingan usaha dan perlindungan konsumen', items: ['satu-uu-5-1999', 'uu-5-1999', 'uu-8-1999'] },
-      { nama: 'Ketenagakerjaan', items: ['uu-27-2026'] }
+      { nama: 'Ketenagakerjaan', items: ['uu-27-2026'] },
+      { nama: 'UMKM dan Kredit Usaha Rakyat (KUR)', items: ['permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2023', 'permenko-perekonomian-7-2025', 'permenko-perekonomian-12-2025', 'permenko-perekonomian-2-2021'] }
     ] },
   { key: 'hukum', nama: 'Hukum, Tata Kelola & Pengawasan Intern', ikon: '⚖️', warna: '#5c4a3d', ket: 'Hukum pidana, pemberantasan korupsi, administrasi pemerintahan, pengadaan, pertahanan, dan pengawasan intern Kemenkeu',
     sub: [

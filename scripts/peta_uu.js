@@ -51,7 +51,7 @@ function cariPermen(teksLembaga, n, y) {
   const calon = rows.filter(r => r.id.endsWith(akhir) && !r.id.startsWith('satu-') && !/^(uu|pp|perpres|perpu|pmk|kmk|keppres)-/.test(r.id));
   const t = teksLembaga.toLowerCase();
   // Lembaga harus cocok: "Peraturan Menteri Kesehatan Nomor 19 Tahun 2016" bukan Permendagri 19/2016.
-  const kunci = [['energi', 'esdm'], ['otoritas', 'pojk'], ['bank indonesia', 'pbi'], ['kesehatan', 'permenkes'], ['lingkungan', 'lhk'], ['kehutanan', 'permenhut'],
+  const kunci = [['koordinator bidang perekonomian', 'permenko-perekonomian'], ['energi', 'esdm'], ['otoritas', 'pojk'], ['bank indonesia', 'pbi'], ['kesehatan', 'permenkes'], ['lingkungan', 'lhk'], ['kehutanan', 'permenhut'],
     ['perencanaan', 'ppn'], ['aparatur', 'panrb'], ['dalam negeri', 'permendagri'], ['perhubungan', 'permenhub'], ['pertanian', 'permentan'], ['perdagangan', 'permendag'],
     ['komunikasi', 'permenkominfo'], ['badan usaha milik negara', 'bumn'], ['statistik', 'perbps'], ['informasi geospasial', 'perbig'], ['agraria', 'atr'],
     ['sosial', 'permensos'], ['perindustrian', 'permenperin'], ['ketenagakerjaan', 'permenaker'], ['tenaga kerja', 'permenaker'], ['pekerjaan umum', 'permenpupr'],
