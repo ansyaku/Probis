@@ -48,11 +48,11 @@ window.TOPIK = [
     ] },
   { key: 'lingkungan', nama: 'Lingkungan', ikon: '🌿', warna: '#2f6b3a', ket: 'Lingkungan hidup, kehutanan, konservasi, air, kelautan, dan bencana',
     sub: [
-      { nama: 'Perlindungan dan pengelolaan lingkungan hidup', items: ['satu-uu-32-2009', 'uu-32-2009', 'uu-16-2016', 'pp-22-2021', 'uu-18-2008', 'pp-81-2012', 'perpres-109-2006', 'pp-27-2020', 'perpres-97-2017', 'perpres-83-2018', 'pp-26-2025', 'pp-4-2001', 'pp-74-2001', 'pp-21-2010', 'pp-40-2012', 'permen-lhk-4-2021'] },
-      { nama: 'Nilai ekonomi karbon dan perdagangan karbon', items: ['perpres-110-2025', 'permen-lhk-21-2022', 'permenhut-6-2026', 'pojk-14-2023', 'perpres-98-2021', 'permen-kp-1-2025'] },
+      { nama: 'Perlindungan dan pengelolaan lingkungan hidup', items: ['satu-uu-32-2009', 'uu-32-2009', 'uu-16-2016', 'pp-22-2021', 'uu-18-2008', 'pp-81-2012', 'perpres-109-2006', 'pp-27-2020', 'perpres-97-2017', 'perpres-83-2018', 'pp-26-2025', 'pp-4-2001', 'pp-74-2001', 'pp-21-2010', 'pp-40-2012', 'permen-lhk-4-2021', 'permen-lh-14-2025', 'perpres-109-2025', 'permen-lhk-10-2024', 'permen-lh-12-2026'] },
+      { nama: 'Nilai ekonomi karbon dan perdagangan karbon', items: ['perpres-110-2025', 'permen-lhk-21-2022', 'permenhut-6-2026', 'pojk-14-2023', 'perpres-98-2021', 'permen-kp-1-2025', 'permen-lh-23-2025', 'permen-lh-7-2026', 'permen-lh-11-2026', 'permen-lh-9-2026'] },
       { nama: 'Kehutanan dan konservasi', items: ['satu-uu-41-1999', 'uu-41-1999', 'uu-19-2004', 'satu-uu-5-1990', 'uu-5-1990', 'uu-32-2024', 'satu-pp-23-2021', 'pp-23-2021', 'pp-8-2026', 'pmk-16-2026', 'satu-permen-lhk-7-2021', 'permen-lhk-7-2021', 'permenhut-20-2025', 'pp-26-2020', 'uu-37-2014', 'putusan-mk-35-2012'] },
       { nama: 'Sumber daya air, kelautan, dan perikanan', items: ['satu-uu-17-2019', 'uu-17-2019', 'satu-uu-32-2014', 'uu-32-2014', 'satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009', 'perpres-16-2017', 'pp-27-2021', 'pp-37-2012', 'uu-37-2014', 'permen-esdm-5-2024'] },
-      { nama: 'Pendanaan lingkungan hidup (BPDLH)', items: ['pmk-176-2023', 'pp-46-2017', 'perpres-77-2018', 'pmk-124-2020', 'pmk-28-2025'] },
+      { nama: 'Pendanaan lingkungan hidup (BPDLH)', items: ['pmk-176-2023', 'pp-46-2017', 'perpres-77-2018', 'pmk-124-2020', 'pmk-28-2025', 'permen-lh-2-2025'] },
       { nama: 'Kebencanaan', items: ['uu-24-2007', 'perka-bnpb-2-2012', 'pp-21-2008', 'pmk-29-2024', 'pmk-28-2025'] }
     ] },
   { key: 'fiskal', nama: 'Keuangan Negara (Umum)', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara dan perbendaharaan, belanja, subsidi dan PSO, Badan Layanan Umum, dan SOP Kementerian Keuangan',
