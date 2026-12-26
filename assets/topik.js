@@ -240,6 +240,23 @@ window.SN_MENCAKUP = {'satu-kepmenkes-1098-2024': ['kepmenkes-1098-2024', 'kepme
   const jumlah = t => new Set(t.sub.flatMap(s => isiSub(s).map(r => r.id))).size;
   const SN = 'Susunan Dalam Satu Naskah - ';
 
+  // Tag topik per naskah: langsung (id ada di items) atau lewat Satu Naskah yang mencakup / dicakupnya.
+  window.topikUntuk = function (id) {
+    const cakup = window.SN_MENCAKUP || {};
+    const kerabat = new Set([id]);
+    for (const [sn, isi] of Object.entries(cakup)) {
+      if (isi.includes(id)) kerabat.add(sn);
+      if (sn === id) isi.forEach(i => kerabat.add(i));
+    }
+    const hasil = [];
+    for (const tp of window.TOPIK) for (const s of tp.sub) {
+      const langsung = s.items.includes(id);
+      if (langsung || s.items.some(i => kerabat.has(i)))
+        hasil.push({ key: tp.key, topik: tp.nama, ikon: tp.ikon, warna: tp.warna, sub: s.nama, langsung });
+    }
+    return hasil;
+  };
+
   // Hitungan: naskah tayang di katalog vs yang sudah masuk salah satu topik.
   // Terpetakan = id ada di items, tercakup Satu Naskah yang terpetakan, atau Satu Naskah yang mencakup naskah terpetakan.
   function hitung() {

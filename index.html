@@ -431,6 +431,13 @@
     .reader-title .sn-tentang { display: block; font-size: 14px; font-weight: 600; margin: 2px 0; }
     .reader-title .sn-label { display: block; font-family: var(--font-serif); font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: var(--text-muted); margin-bottom: 4px; }
     .reader-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12.5px; }
+    .reader-topik { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12px; margin-top: 10px; }
+    .reader-topik .rt-label { color: var(--text-muted, #5b6b6a); font-weight: 600; margin-right: 2px; }
+    .reader-topik .rt-tag { border: 1px solid var(--warna); color: var(--warna); background: #fff; border-radius: 999px; padding: 3px 10px; font: inherit; font-weight: 600; cursor: pointer; }
+    .reader-topik .rt-tag:hover { background: var(--warna); color: #fff; }
+    .reader-topik .rt-tag.lewat { border-style: dashed; font-weight: 500; }
+    .reader-topik .rt-kosong { color: var(--text-muted, #5b6b6a); font-style: italic; }
+    .reader-meta.sn-meta + .reader-topik { justify-content: center; }
     .meta-chip { background: var(--surface-muted); padding: 4px 10px; border-radius: 6px; font-weight: 600; color: var(--text); }
     .meta-chip.amended { background: var(--green-bg); color: var(--green-text); }
 
@@ -1114,6 +1121,7 @@
               <div class="breadcrumb"><span>Daftar Probis</span> › <span id="doc-category">-</span></div>
               <h1 class="reader-title" id="doc-title">Memuat naskah...</h1>
               <div class="reader-meta" id="doc-meta"></div>
+              <div class="reader-topik" id="doc-topik"></div>
             </div>
 
             <div class="reader-toolbar">
@@ -2905,6 +2913,7 @@
         document.getElementById('doc-title').textContent = `${row.num} — ${row.title}`;
       }
       document.getElementById('doc-meta').innerHTML = `<span class="meta-chip">${row.catLabel}</span><span class="meta-chip">Tahun ${row.year}</span>`;
+      document.getElementById('doc-topik').innerHTML = '';
       document.getElementById('reader-body').innerHTML = '<div class="loading-state">⏳ Memuat naskah lengkap...</div>';
       document.getElementById('outline-list').innerHTML = '';
       document.getElementById('in-doc-search').value = '';
@@ -2921,6 +2930,10 @@
         if (meta.halaman) chips.push(`<span class="meta-chip">${escapeHtml(meta.halaman)} halaman</span>`);
         if (meta.catatan) chips.push(`<span class="meta-chip">${escapeHtml(meta.catatan)}</span>`);
         document.getElementById('doc-meta').innerHTML = chips.join('');
+        const tg = window.topikUntuk ? window.topikUntuk(id) : [];
+        document.getElementById('doc-topik').innerHTML = '<span class="rt-label">🏷️ Topik:</span>' + (tg.length
+          ? tg.map(x => `<button class="rt-tag${x.langsung ? '' : ' lewat'}" style="--warna:${x.warna}" title="${escapeHtml(x.topik + ' › ' + x.sub + (x.langsung ? '' : ' (lewat Satu Naskah)'))}" onclick="switchMode('topik'); bukaTopik('${x.key}')">${x.ikon} ${escapeHtml(x.topik)} › ${escapeHtml(x.sub)}</button>`).join('')
+          : '<span class="rt-kosong">belum dialokasikan</span>');
 
         const parsed = parseMarkdownToHtml(body, id);
         currentRawHtml = parsed.html;
@@ -3119,6 +3132,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261226-9"></script>
+  <script src="assets/topik.js?p=20261226-10"></script>
 </body>
 </html>
