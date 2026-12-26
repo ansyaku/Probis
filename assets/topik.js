@@ -48,9 +48,9 @@ window.TOPIK = [
     ] },
   { key: 'lingkungan', nama: 'Lingkungan', ikon: '🌿', warna: '#2f6b3a', ket: 'Lingkungan hidup, kehutanan, konservasi, air, kelautan, dan bencana',
     sub: [
-      { nama: 'Perlindungan dan pengelolaan lingkungan hidup', items: ['satu-uu-32-2009', 'uu-32-2009', 'uu-16-2016', 'pp-22-2021', 'uu-18-2008', 'pp-81-2012', 'perpres-109-2006', 'pp-27-2020', 'perpres-97-2017', 'perpres-83-2018', 'pp-26-2025', 'pp-4-2001', 'pp-74-2001', 'pp-21-2010', 'pp-40-2012'] },
+      { nama: 'Perlindungan dan pengelolaan lingkungan hidup', items: ['satu-uu-32-2009', 'uu-32-2009', 'uu-16-2016', 'pp-22-2021', 'uu-18-2008', 'pp-81-2012', 'perpres-109-2006', 'pp-27-2020', 'perpres-97-2017', 'perpres-83-2018', 'pp-26-2025', 'pp-4-2001', 'pp-74-2001', 'pp-21-2010', 'pp-40-2012', 'permen-lhk-4-2021'] },
       { nama: 'Nilai ekonomi karbon dan perdagangan karbon', items: ['perpres-110-2025', 'permen-lhk-21-2022', 'permenhut-6-2026', 'pojk-14-2023', 'perpres-98-2021', 'permen-kp-1-2025'] },
-      { nama: 'Kehutanan dan konservasi', items: ['satu-uu-41-1999', 'uu-41-1999', 'uu-19-2004', 'satu-uu-5-1990', 'uu-5-1990', 'uu-32-2024', 'satu-pp-23-2021', 'pp-23-2021', 'pp-8-2026', 'pmk-16-2026', 'satu-permen-lhk-7-2021', 'permen-lhk-7-2021', 'permenhut-20-2025', 'pp-26-2020', 'uu-37-2014'] },
+      { nama: 'Kehutanan dan konservasi', items: ['satu-uu-41-1999', 'uu-41-1999', 'uu-19-2004', 'satu-uu-5-1990', 'uu-5-1990', 'uu-32-2024', 'satu-pp-23-2021', 'pp-23-2021', 'pp-8-2026', 'pmk-16-2026', 'satu-permen-lhk-7-2021', 'permen-lhk-7-2021', 'permenhut-20-2025', 'pp-26-2020', 'uu-37-2014', 'putusan-mk-35-2012'] },
       { nama: 'Sumber daya air, kelautan, dan perikanan', items: ['satu-uu-17-2019', 'uu-17-2019', 'satu-uu-32-2014', 'uu-32-2014', 'satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009', 'perpres-16-2017', 'pp-27-2021', 'pp-37-2012', 'uu-37-2014', 'permen-esdm-5-2024'] },
       { nama: 'Pendanaan lingkungan hidup (BPDLH)', items: ['pmk-176-2023', 'pp-46-2017', 'perpres-77-2018', 'pmk-124-2020', 'pmk-28-2025'] },
       { nama: 'Kebencanaan', items: ['uu-24-2007', 'perka-bnpb-2-2012', 'pp-21-2008', 'pmk-29-2024', 'pmk-28-2025'] }
@@ -134,7 +134,7 @@ window.TOPIK = [
       { nama: 'Pengembangan dan penguatan sektor keuangan', items: ['uu-4-2023', 'pp-43-2025', 'pp-49-2024', 'perpres-114-2020', 'pojk-30-2024', 'pojk-42-2024', 'pmk-69-2022'] },
       { nama: 'Perbankan', items: ['satu-uu-7-1992', 'uu-7-1992', 'uu-10-1998', 'pp-21-2018', 'pp-34-2023', 'pojk-17-2023', 'satu-pojk-5-2024', 'pojk-18-2016', 'seojk-34-2016'] },
       { nama: 'Pengawasan jasa keuangan dan penjaminan simpanan', items: ['satu-uu-21-2011', 'satu-uu-24-2004', 'uu-7-2009', 'pp-66-2008', 'pp-33-2020', 'pmk-27-2026', 'pmk-33-2020', 'plps-1-2024', 'plps-2-2024'] },
-      { nama: 'Pasar modal dan perdagangan berjangka', items: ['satu-uu-8-1995', 'satu-uu-32-1997', 'uu-10-2011', 'pojk-31-2015', 'pojk-32-2024', 'pojk-18-2024', 'pojk-13-2025', 'pojk-31-2025', 'pp-31-2022', 'satu-uu-9-2006', 'uu-9-2006', 'uu-9-2011', 'satu-pp-36-2007', 'pp-36-2007', 'pp-70-2013', 'pmk-50-2025'] },
+      { nama: 'Pasar modal dan perdagangan berjangka', items: ['satu-uu-8-1995', 'satu-uu-32-1997', 'uu-10-2011', 'pojk-31-2015', 'pojk-32-2024', 'pojk-18-2024', 'pojk-13-2025', 'pojk-31-2025', 'pp-31-2022', 'satu-uu-9-2006', 'uu-9-2006', 'uu-9-2011', 'satu-pp-36-2007', 'pp-36-2007', 'pp-70-2013', 'pmk-50-2025', 'seojk-16-2021'] },
       { nama: 'Perasuransian dan jaminan', items: ['satu-uu-40-2014', 'uu-42-1999', 'uu-1-2016', 'uu-34-1964', 'pp-17-1965', 'pp-18-1965', 'pmk-15-2017', 'pmk-16-2017', 'satu-pojk-1-2016', 'pojk-1-2016', 'pojk-36-2016', 'pojk-26-2025', 'pmk-36-2008', 'uu-33-1964'] },
       { nama: 'Stabilitas sistem keuangan', items: ['satu-uu-9-2016', 'pmk-64-2025', 'perpu-1-2020', 'kmk-872-2018', 'pmk-33-2020', 'plps-1-2024', 'pojk-2-2018', 'satu-pojk-5-2024', 'pojk-5-2024', 'pojk-22-2026', 'plps-2-2024', 'pbi-4-2024', 'satu-padg-27-2025', 'padg-27-2025', 'padg-22-2026', 'padg-26-2026', 'padg-39-2026'] },
       { nama: 'Profesi keuangan: akuntan, penilai, aktuaris, konsultan pajak', items: ['uu-34-1954', 'uu-5-2011', 'pp-20-2015', 'pmk-216-2017', 'satu-pmk-101-2014', 'pmk-101-2014', 'pmk-56-2017', 'pmk-228-2019', 'pmk-227-2020', 'pmk-55-2026', 'pmk-44-2026', 'pojk-5-2025'] },
@@ -180,12 +180,12 @@ window.TOPIK = [
   { key: 'kelautan', nama: 'Kelautan & Perikanan', ikon: '🐟', warna: '#1f6f8b', ket: 'Ruang laut dan pesisir, kawasan konservasi, perikanan tangkap, budi daya ikan, pengolahan dan pemasaran hasil perikanan, serta pergaraman',
     sub: [
       { nama: 'Dasar hukum perikanan dan kelautan', items: ['satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009', 'satu-uu-32-2014', 'uu-32-2014', 'pp-27-2021'] },
-      { nama: 'Ruang laut, pesisir, dan sedimentasi', items: ['satu-permen-kp-30-2021', 'permen-kp-5-2025', 'kepmen-kp-7-2024', 'kepmen-kp-47-2024', 'permen-kp-30-2021'] },
-      { nama: 'Kawasan konservasi dan wisata bahari', items: ['permen-kp-7-2025', 'permen-kp-26-2024', 'kepdirjen-prl-53-2023'] },
+      { nama: 'Ruang laut, pesisir, dan sedimentasi', items: ['satu-permen-kp-30-2021', 'permen-kp-5-2025', 'kepmen-kp-7-2024', 'kepmen-kp-47-2024', 'permen-kp-30-2021', 'kepmen-kp-13-2026'] },
+      { nama: 'Kawasan konservasi dan wisata bahari', items: ['permen-kp-7-2025', 'permen-kp-26-2024', 'kepdirjen-prl-53-2023', 'kepdirjen-prl-55-2023'] },
       { nama: 'Iklim dan nilai ekonomi karbon kelautan', items: ['permen-kp-1-2025', 'kepmen-kp-52-2024'] },
-      { nama: 'Perikanan tangkap dan pelabuhan perikanan', items: ['kepmen-kp-47-2025', 'permen-kp-10-2019'] },
+      { nama: 'Perikanan tangkap dan pelabuhan perikanan', items: ['kepmen-kp-47-2025', 'permen-kp-10-2019', 'permen-kp-7-2026'] },
       { nama: 'Perikanan budi daya', items: ['permen-kp-21-2024', 'permen-kp-22-2024', 'permen-kp-25-2022', 'permen-kp-22-2025', 'permen-kp-21-2025'] },
-      { nama: 'Pengolahan, mutu, dan pemasaran hasil perikanan', items: ['permen-kp-6-2025', 'permen-kp-32-2024', 'permen-kp-9-2024', 'kepmen-kp-60-2026'] },
+      { nama: 'Pengolahan, mutu, dan pemasaran hasil perikanan', items: ['permen-kp-6-2025', 'permen-kp-32-2024', 'permen-kp-9-2024', 'kepmen-kp-60-2026', 'kepmen-kp-29-2024'] },
       { nama: 'Usaha, kemitraan, dan pemberdayaan', items: ['permen-kp-31-2023', 'permen-kp-2-2026', 'kepmen-kp-94-2026'] }
     ] },
   { key: 'regional', nama: 'Pemerintahan Daerah', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
