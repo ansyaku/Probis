@@ -5,7 +5,7 @@ nomor: "Perpres Nomor 37 Tahun 2023"
 tahun: 2023
 judul: "Kebijakan Nasional Sumber Daya Air"
 status: "Berlaku"
-catatan: "Disusun ulang dari PDF pindaian (OCR ulang: Apple Vision + Tesseract), dirapikan Claude; belum dicocokkan per halaman"
+catatan: "Disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dicocokkan silang dengan salinan Codex; dirapikan Claude"
 sumber_pdf: "Perpres Nomor 37 Tahun 2023 - Kebijakan Nasional Sumber Daya Air.pdf"
 halaman: 44
 ---
@@ -24,23 +24,21 @@ halaman: 44
 
 **Menimbang:**
 
-a. bahwa untuk mencapai tujuan pengelolaan sumber daya air dan berdasarkan Pasal 10 huruf a dan Pasal 11 huruf a Undang-Undang Nomor 17 Tahun 2019 tentang Sumber Daya Air sebagaimana telah diubah dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang, perlu menyusun dan menetapkan kebijakan nasional sumber daya air,
+a. bahwa untuk mencapai tujuan pengelolaan sumber daya air dan berdasarkan Pasal 10 huruf a dan Pasal 11 huruf a Undang-Undang Nomor 17 Tahun 2019 tentang Sumber Daya Air sebagaimana telah diubah dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang, perlu menyusun dan menetapkan kebijakan nasional sumber daya air;
 
-b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Kebijakan Nasional Sumber Daya Air,
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Kebijakan Nasional Sumber Daya Air;
 
 **Mengingat:**
 
 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
 
-2. Undang-Undang Nomor 17 Tahun 2019 tentang Sumber Daya Air (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 190, Tambahan Lembaran Negara Republik Indonesia Nomor 6405) sebagaimana telah diubah dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 6856),
+2. Undang-Undang Nomor 17 Tahun 2019 tentang Sumber Daya Air (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 190, Tambahan Lembaran Negara Republik Indonesia Nomor 6405) sebagaimana telah diubah dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 6856);
 
 **MEMUTUSKAN:**
 
 **Menetapkan:**
 
 PERATURAN PRESIDEN TENTANG KEBIJAKAN NASIONAL SUMBER DAYA AIR.
-
-Pasi L
 
 ### Pasal 1
 
@@ -76,15 +74,13 @@ Dalam Peraturan Presiden ini yang dimaksud dengan:
 
 a. menteri dan kepala lembaga pemerintah nonkementerian dalam menetapkan program dan kegiatan yang terkait bidang sumber daya air sesuai dengan tugas dan kewenangan masing-masing;
 
-b. Gubernur dan bupati/wali kota dalam menetapkan kebijakan Pengelolaan Sumber Daya Air tingkat provinsi dan tingkat kabupaten/kota sesuai dengan kewenangannya, dan
+b. Gubernur dan bupati/wali kota dalam menetapkan kebijakan Pengelolaan Sumber Daya Air tingkat provinsi dan tingkat kabupaten/kota sesuai dengan kewenangannya; dan
 
-c. Menteri, Gubernur, dan bupati/wali kota dalam menetapkan Pola Pengelolaan Sumber Daya Air dan Rencana Pengelolaan Sumber Daya Air pada wilayah sungai sesuai dengan kewenangannya. (33 Jaknas SDA sebagaimana dimaksud pada ayat (1) digunakan sebagai arahan dalam Pengelolaan Sumber Daya Air sejak Peraturan Presiden ini berlaku sampai dengan tahun 2030.
+c. Menteri, Gubernur, dan bupati/wali kota dalam menetapkan Pola Pengelolaan Sumber Daya Air dan Rencana Pengelolaan Sumber Daya Air pada wilayah sungai sesuai dengan kewenangannya. (3) Jaknas SDA sebagaimana dimaksud pada ayat (1) digunakan sebagai arahan dalam Pengelolaan Sumber Daya Air sejak Peraturan Presiden ini berlaku sampai dengan tahun 2030.
 
 (4) Jaknas SDA sebagaimana dimaksud pada ayat (1) dapat ditinjau kembali setiap 5 (lima) tahun.
 
 (5) Peninjauan kembali sebagaimana dimaksud pada ayat (4), dapat dilakukan sebelum 5 (lima) tahun apabila terjadi perubahan kebijakan nasional yang bersifat strategis.
-
-Pasi
 
 ### Pasal 3
 
@@ -92,13 +88,13 @@ Pasi
 
 a. kebijakan umum;
 
-b. kebijakan peningkatan konservasi sumber daya air secara berkelanjutan,
+b. kebijakan peningkatan konservasi sumber daya air secara berkelanjutan;
 
-c. kebijakan peningkatan kinerja pendayagunaan sumber daya air untuk keadilan dan kesejahteraan masyarakat,
+c. kebijakan peningkatan kinerja pendayagunaan sumber daya air untuk keadilan dan kesejahteraan masyarakat;
 
 d. kebijakan peningkatan kinerja pengendalian daya rusak dan pengelolaan risiko yang terkait air;
 
-e. kebijakan peningkatan peran serta masyarakat dan dunia usaha dalam Pengelolaan Sumber Daya Air dan
+e. kebijakan peningkatan peran serta masyarakat dan dunia usaha dalam Pengelolaan Sumber Daya Air; dan
 
 f. kebijakan peningkatan kinerja pengelolaan sistem informasi sumber daya air.
 
@@ -110,11 +106,11 @@ f. kebijakan peningkatan kinerja pengelolaan sistem informasi sumber daya air.
 
 (2) Ketahanan Air nasional sebagaimana dimaksud pada ayat (1) paling sedikit diukur berdasarkan target Sustainable Development Goals (SDGs) dan Rencana Pembangunan Jangka Menengah Nasional sebagai berikut:
 
-a. akses terhadap air minum yang aman, merata, terjangkau, dan yang terlayani 100% (seratus persen),
+a. akses terhadap air minum yang aman, merata, terjangkau, dan yang terlayani 100% (seratus persen);
 
 b. akses terhadap sanitasi dan kebersihan yang memadai dan merata mencapai 100% (seratus persen) berdasarkan pada:
 
-1. tidak ada praktik buang air besar di tempat terbuka,
+1. tidak ada praktik buang air besar di tempat terbuka;
 
 2. ada perhatian khusus pada kebutuhan kaum perempuan dan kelompok masyarakat rentan; dan
 
@@ -126,11 +122,11 @@ c. peningkatan mutu air sesuai Baku Mutu Air yang ditetapkan dan berdasarkan pad
 
 2. upaya pengendalian pencemaran air, meliputi:
 
-a) pembangunan fasilitas pengolahan air limbah di daerah aliran sungai prioritas
+a) pembangunan fasilitas pengolahan air limbah di daerah aliran sungai prioritas;
 
 b) ketaatan usaha dan/atau kegiatan yang memenuhi baku mutu air limbah;
 
-Cc) pemantauan mutu air sungai dan danau secara manual;
+c) pemantauan mutu air sungai dan danau secara manual;
 
 d) pemantauan mutu air sungai secara otomatis dan terus-menerus; dan
 
@@ -158,13 +154,11 @@ a. indeks Ketahanan Air tingkat nasional;
 
 b. indeks Ketahanan Air tingkat provinsi; dan
 
-c. indeks Ketahanan Air tingkat wilayah sungai
+c. indeks Ketahanan Air tingkat wilayah sungai.
 
 (2) Dewan SDA Nasional mengoordinasikan penyusunan pedoman penghitungan indeks Ketahanan Air tingkat nasional.
 
-Pad L
-
-(3) Ketentuan lebih lanjut mengenai Pedoman penghitungan indeks Ketahanan Air tingkat nasional sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan Menteri yang mempunyai tugas menyelenggarakan koordinasi, sinkronisasi, dan pengendalian urusan · kementerian dalam penyelenggaraan pemerintahan di bidang kemaritiman dan investasi selaku Ketua Dewan SDA Nasional.
+(3) Ketentuan lebih lanjut mengenai Pedoman penghitungan indeks Ketahanan Air tingkat nasional sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan Menteri yang mempunyai tugas menyelenggarakan koordinasi, sinkronisasi, dan pengendalian urusan kementerian dalam penyelenggaraan pemerintahan di bidang kemaritiman dan investasi selaku Ketua Dewan SDA Nasional.
 
 ### Pasal 6
 
@@ -182,7 +176,7 @@ Pad L
 
 a. disosialisasikan kepada kementerian/lembaga dan kelompok masyarakat terkait;
 
-b. menjadi acuan dalam evaluasi pencapaian kinerja Pengelolaan Sumber Daya Air dan penyusunan program oleh kementerian/lembaga terkait; dan PRES:DEN C. menjadi masukan dalam penyusunan Rencana Pembangunan Jangka Menengah Nasional masa 5 (lima) tahun berikutnya.
+b. menjadi acuan dalam evaluasi pencapaian kinerja Pengelolaan Sumber Daya Air dan penyusunan program oleh kementerian/lembaga terkait; dan c. menjadi masukan dalam penyusunan Rencana Pembangunan Jangka Menengah Nasional masa 5 (lima) tahun berikutnya.
 
 ### Pasal 7
 
@@ -204,15 +198,13 @@ b. menjadi acuan dalam evaluasi pencapaian kinerja Pengelolaan Sumber Daya Air d
 
 a. disosialisasikan oleh Dewan Sumber Daya Air tingkat provinsi kepada organisasi perangkat daerah provinsi, kabupaten, dan kota di wilayah provinsi yang bersangkutan, serta kelompok masyarakat terkait;
 
-an (3
-
 b. menjadi acuan dalam evaluasi pencapaian kinerja Pengelolaan Sumber Daya Air dan penyusunan program oleh organisasi perangkat daerah provinsi, kabupaten, dan kota di wilayah provinsi yang bersangkutan; dan
 
 c. menjadi masukan dalam penyusunan Rencana Pembangunan Jangka Menengah Daerah Provinsi masa 5 (lima) tahun berikutnya.
 
 (9) Dalam hal Dewan Sumber Daya Air tingkat provinsi belum terbentuk:
 
-a. koordinasi penyusunan pedoman penghitungan indeks Ketahanan Air dilakukan oleh organisasi perangkat daerah yang membidangi Pengelolaan Sumber Daya Air, dan
+a. koordinasi penyusunan pedoman penghitungan indeks Ketahanan Air dilakukan oleh organisasi perangkat daerah yang membidangi Pengelolaan Sumber Daya Air; dan
 
 b. pedoman penghitungan indeks Ketahanan Air dan hasil penghitungan indeks Ketahanan Air tingkat provinsi ditetapkan oleh Gubernur.
 
@@ -248,11 +240,11 @@ b. pedoman penghitungan indeks Ketahanan Air dan hasil penghitungan indeks Ketah
 
 ### Pasal 9
 
-(1) Tindak lanjut pelaksanaan Jaknas SDA dirumuskan oleh kementerian/lembaga pemerintah nonkementerian sebagai anggota Dewan SDA nasional sesuai dengan tugas dan fungsinya.
+(1) Tindak lanjut pelaksanaan Jaknas SDA dirumuskan oleh kementerian/lembaga pemerintah nonkementerian sebagai anggota Dewan SDA Nasional sesuai dengan tugas dan fungsinya.
 
 (2) Tindak lanjut pelaksanaan Jaknas SDA sebagaimana dimaksud pada ayat (1) dikoordinasikan dengan seluruh anggota Dewan SDA Nasional dan difasilitasi oleh Sekretariat Dewan SDA Nasional.
 
-(3) Pelaksanaan koordinasi sebagaimana dimaksud pada ayat (2) bertujuan untuk menyelaraskan kebijakan strategi, program, dan kegiatan kementerian/lembaga pemerintah nonkementerian yang menjadi anggota Dewan SDA Nasional.
+(3) Pelaksanaan koordinasi sebagaimana dimaksud pada ayat (2) bertujuan untuk menyelaraskan kebijakan, strategi, program, dan kegiatan kementerian/lembaga pemerintah nonkementerian yang menjadi anggota Dewan SDA Nasional.
 
 (4) Hasil koordinasi tindak lanjut Jaknas SDA sebagaimana dimaksud pada ayat (2) ditetapkan oleh menteri/kepala lembaga pemerintah nonkementerian yang menjadi anggota Dewan SDA Nasional sesuai dengan kewenangannya paling lambat 1 (satu) tahun setelah Jaknas SDA ditetapkan.
 
@@ -260,11 +252,11 @@ b. pedoman penghitungan indeks Ketahanan Air dan hasil penghitungan indeks Ketah
 
 ### Pasal 10
 
-(l) Dewan SDA Nasional melaksanakan pemantauan dan evaluasi terhadap hasil koordinasi tindak lanjut pelaksanaan Jaknas SDA sebagaimana dimaksud dalam Pasal 9 ayat (5).
+(1) Dewan SDA Nasional melaksanakan pemantauan dan evaluasi terhadap hasil koordinasi tindak lanjut pelaksanaan Jaknas SDA sebagaimana dimaksud dalam Pasal 9 ayat (5).
 
 (2) Format laporan pemantauan dan evaluasi sebagaimana dimaksud pada ayat (1) disusun oleh Dewan SDA Nasional.
 
-(3) Hasil pemantauan dan evaluasi sebagaimana dimaksud pada ayat (1) ditetapkan oleh ketua Dewan SDA Nasional sebagai laporan tahunan pemantauan dan evaluasi pelaksanaan kebijakan nasional untuk dilaporkan kepada Presiden.
+(3) Hasil pemantauan dan evaluasi sebagaimana dimaksud pada ayat (1) ditetapkan oleh Ketua Dewan SDA Nasional sebagai laporan tahunan pemantauan dan evaluasi pelaksanaan kebijakan nasional untuk dilaporkan kepada Presiden.
 
 ### Pasal 11
 
@@ -278,7 +270,7 @@ Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden i
 
 Ditetapkan di Jakarta
 
-pada tanggal 16 Juni 2023
+Pada tanggal 16 Juni 2023
 
 PRESIDEN REPUBLIK INDONESIA,
 
@@ -288,7 +280,7 @@ JOKO WIDODO
 
 Diundangkan di Jakarta
 
-pada tanggal 16 Juni 2023
+Pada tanggal 16 Juni 2023
 
 MENTERI SEKRETARIS NEGARA
 REPUBLIK INDONESIA,
@@ -332,7 +324,7 @@ Oleh karena itu, diperlukan Jaknas SDA yang berfungsi sebagai pemandu arah bagi 
 
 **B. Visi dan Misi serta Tujuan Jaknas SDA**
 
-Jaknas SDA disusun berdasarkan visi: "Sumber Daya Air Nasional yang dikelola secara menyeluruh, terpadu, dan berwawasan lingkungan untuk Ketahanan Air yang berkeadilan bagi kesejahteraan masyarakat Indonesia". Untuk mewujudkan visi tersebut, Jaknas SDA sampai dengan tahun 2030 dilakukan melalui misi sebagai berikut:
+Jaknas SDA disusun berdasarkan visi: “Sumber Daya Air Nasional yang dikelola secara menyeluruh, terpadu, dan berwawasan lingkungan untuk Ketahanan Air yang berkeadilan bagi kesejahteraan masyarakat Indonesia”. Untuk mewujudkan visi tersebut, Jaknas SDA sampai dengan tahun 2030 dilakukan melalui misi sebagai berikut:
 
 1. meningkatkan konservasi sumber daya air secara terus menerus;
 
@@ -354,7 +346,7 @@ Jaknas SDA disusun berdasarkan nilai-nilai:
 
 3. efisiensi ekonomi, hal itu dimaksudkan agar efisien dalam penggunaan air untuk mengantisipasi terjadinya kelangkaan air akibat pertumbuhan jumlah penduduk beserta variasi kebutuhannya yang terus berkembang.
 
-Perumusan Jaknas SDA disusun dengan memperhatikan sebelas asas pengelolaan, yaitu: (i) kemanfaatan umum, (ii) keterjangkauan, (111) keadilan, (iv) keseimbangan, (v) kemandirian, (vi) kearifan lokal, (vii) wawasan lingkungan, (viii) kelestarian, (ix) keberlanjutan, (x) keterpaduan dan keserasian, serta (xi) transparansi dan akuntabilitas.
+Perumusan Jaknas SDA disusun dengan memperhatikan sebelas asas pengelolaan, yaitu: (i) kemanfaatan umum, (ii) keterjangkauan, (iii) keadilan, (iv) keseimbangan, (v) kemandirian, (vi) kearifan lokal, (vii) wawasan lingkungan, (viii) kelestarian, (ix) keberlanjutan, (x) keterpaduan dan keserasian, serta (xi) transparansi dan akuntabilitas.
 
 **C. Permasalahan dan Tantangan**
 
@@ -362,17 +354,11 @@ Perumusan Jaknas SDA disusun dengan memperhatikan sebelas asas pengelolaan, yait
 
 a. Degradasi Daerah Aliran Sungai
 
-Alih fungsi lahan yang tidak sesuai dengan peruntukan dan pengelolaan lahan yang tidak sesuai dengan kaidah konservasi tanah dan air dapat mengakibatkan peningkatan lahan kritis dan penurunan daya dukung daerah aliran sungai. Hal tersebut menyebabkan terjadinya penurunan kemampuan daerah aliran sungai dalam menampung dan menyimpan air sehingga dapat berdampak pada meningkatnya frekuensi banjir, erosi dan sedimentasi pada musim hujan, serta kekeringan dan penurunan kualitas air pada musim kemarau. Berdasarkan data dari Kementerian Lingkungan Hidup dan Kehutanan, Indonesia terbagi habis dalam ‡ 42.000 daerah aliran sungai, 4.489 diantaranya merupakan daerah aliran sungai yang dipulihkan daya dukungnya. Berdasarkan data dari Kementerian Lingkungan Hidup dan Kehutanan tahun 2018, tercatat lahan kritis Indonesia seluas 14,06 juta Ha, terdiri atas 8,55 juta Ha berada di dalam kawasan hutan dan 5,51 juta Ha berada di luar kawasan hutan.
+Alih fungsi lahan yang tidak sesuai dengan peruntukan dan pengelolaan lahan yang tidak sesuai dengan kaidah konservasi tanah dan air dapat mengakibatkan peningkatan lahan kritis dan penurunan daya dukung daerah aliran sungai. Hal tersebut menyebabkan terjadinya penurunan kemampuan daerah aliran sungai dalam menampung dan menyimpan air sehingga dapat berdampak pada meningkatnya frekuensi banjir, erosi dan sedimentasi pada musim hujan, serta kekeringan dan penurunan kualitas air pada musim kemarau. Berdasarkan data dari Kementerian Lingkungan Hidup dan Kehutanan, Indonesia terbagi habis dalam ± 42.000 daerah aliran sungai, 4.489 diantaranya merupakan daerah aliran sungai yang dipulihkan daya dukungnya. Berdasarkan data dari Kementerian Lingkungan Hidup dan Kehutanan tahun 2018, tercatat lahan kritis Indonesia seluas 14,06 juta Ha, terdiri atas 8,55 juta Ha berada di dalam kawasan hutan dan 5,51 juta Ha berada di luar kawasan hutan.
 
 b. Eksploitasi Air Tanah yang Tidak Terkendali
 
 Hingga kini air tanah masih menjadi andalan masyarakat di berbagai pelosok kota dan desa untuk memenuhi kebutuhan air bersih dalam setiap rumah tangga, bahkan penyedotan air tanah untuk menunjang berbagai kegiatan usaha komersial dan industri banyak dijumpai di wilayah perkotaan. Faktor penyebabnya terutama adalah kualitas dan kuantitas air permukaan yang tidak bagus. Faktor penyebab lainnya adalah jangkauan wilayah layanan badan usaha penyediaan air minum perpipaan di beberapa kota juga masih sangat rendah sehingga banyak pabrik dan kawasan perumahan yang melakukan penyedotan air tanah dalam.
-
-5)
-
-C
-
-“2
 
 Eksploitasi air tanah yang melebihi kapasitas pengisiannya akan dapat menjadi salah satu faktor penyebab terjadinya penurunan atau amblesan permukaan tanah yang menjadi salah satu faktor penyebab kerentanan kawasan terhadap banjir. Selain itu eksploitasi air tanah di sepanjang pesisir pantai mengakibatkan terjadinya intrusi air asin semakin memasuki wilayah daratan sungai dan air sumur penduduk di sekitar sungai dan danau pun ikut menjadi semakin asin.
 
@@ -380,19 +366,15 @@ c. Konversi Penggunaan Lahan
 
 Peningkatan jumlah penduduk dengan keanekaragaman kebutuhannya, serta peningkatan pembangunan infrastruktur dan pemekaran wilayah administrasi menjadi kontributor terjadinya konversi penggunaan lahan dan hutan di berbagai wilayah sungai. Alih fungsi lahan tidak hanya terjadi pada daerah aliran sungai bagian hulu tetapi berlangsung sampai hilir, baik di dalam Pulau Jawa maupun di luar Pulau Jawa. Pulau Jawa yang semula diandalkan fungsinya sebagai lumbung beras nasional, sekarang mulai mengkhawatirkan. Sawah beririgasi teknis yang luasnya semula 57% (lima puluh tujuh persen) yang terletak di Pulau Jawa, kini mengalami penyusutan karena terkonversi menjadi penggunaan lain. Hingga saat ini kecenderungan penyusutan lahan beririgasi teknis di Pulau Jawa dan Pulau Bali masih berjalan terus dengan intensitas yang wajib diwaspadai.
 
-Banyak sekali sawah beririgasi teknis dan lahan pertanian produktif lainnya di Pulau Jawa dan Pulau Bali yang beralih fungsi menjadi kawasan permukiman, perkotaan baru serta pengembangan kawasan pariwisata, kawasan industri, dan untuk tapak pembangunan infrastruktur, serta pengembangan kawasan untuk pendidikan tinggi termasuk dampak ikutannya. Begitu pula dengan perkembangan alih fungsi lahan yang terjadi di Pulau Kalimantan, Pulau Sulawesi, Kepulauan Nusa Tenggara Barat, Pulau Maluku, dan Pulau Papua akibat kegiatan pertambangan dan pembukaan lahan perkebunan kelapa sawit, alih fungsi tersebut berpotensi besar terhadap pencemaran sumber daya air, banjir, serta pendangkalan sungai dan danau. Pad g
-
-(33
+Banyak sekali sawah beririgasi teknis dan lahan pertanian produktif lainnya di Pulau Jawa dan Pulau Bali yang beralih fungsi menjadi kawasan permukiman, perkotaan baru serta pengembangan kawasan pariwisata, kawasan industri, dan untuk tapak pembangunan infrastruktur, serta pengembangan kawasan untuk pendidikan tinggi termasuk dampak ikutannya. Begitu pula dengan perkembangan alih fungsi lahan yang terjadi di Pulau Kalimantan, Pulau Sulawesi, Kepulauan Nusa Tenggara Barat, Pulau Maluku, dan Pulau Papua akibat kegiatan pertambangan dan pembukaan lahan perkebunan kelapa sawit, alih fungsi tersebut berpotensi besar terhadap pencemaran sumber daya air, banjir, serta pendangkalan sungai dan danau.
 
 Hal itu tentu akan menimbulkan dampak yang signifikan terhadap kemampuan pulau ini dalam menyimpan air yang berlimpah pada musim hujan serta agar tidak terjadi defisit air pada musim kemarau. Konsekuensi dari fenomena ini hendaknya memperoleh perhatian yang sungguh-sungguh di dalam pembuatan kebijakan baik oleh Pemerintah Pusat maupun Pemerintah Daerah.
 
 d. Ketersediaan Sarana dan Prasarana yang Belum Memadai
 
-Pengembangan prasarana penampung air, antara lain waduk, embung, danau, dan situ, masih belum memadai sehingga keandalan penyediaan air untuk memenuhi berbagai kebutuhan, baik pertanian, rumah tangga, perkotaan, maupun industri masih sangat rentan terhadap krisis air baku terutama pada musim kemarau. Dukungan prasarana irigasi yang lebih terjamin keandalan penyediaan airnya karena adanya waduk hingga tahun 2021 yaitu sekitar 13,82% (tiga belas koma delapan puluh dua persen) dari seluruh luas daerah irigasi dan sebagian daerah irigasi lainnya hanya mengandalkan ketersediaan aliran air sungai dan air yang ada di bawah permukaan tanah. Sementara itu prasarana irigasi di beberapa daerah irigasi yang tergolong premium, banyak yang mengalami penyusutan karena terkonversi untuk pengembangan kawasan permukiman baru, pengembangan sarana dan prasarana transportasi, serta pemekaran daerah administratif baru. Berdasarkan data yang tercantum di Badan Pusat Statistik, rumah tangga yang mendapatkan akses terhadap air minum layak meningkat dari 90,21% (sembilan puluh koma dua puluh satu persen) pada tahun 2020 menjadi 90,78% (sembilan puluh koma tujuh puluh delapan persen) pada tahun 2021. Kapasitas prasarana penyediaan air baku untuk melayani rumah tangga, perkotaan, dan industri baru mencapai 82,14 m3/dt pada tahun
+Pengembangan prasarana penampung air, antara lain waduk, embung, danau, dan situ, masih belum memadai sehingga keandalan penyediaan air untuk memenuhi berbagai kebutuhan, baik pertanian, rumah tangga, perkotaan, maupun industri masih sangat rentan terhadap krisis air baku terutama pada musim kemarau. Dukungan prasarana irigasi yang lebih terjamin keandalan penyediaan airnya karena adanya waduk hingga tahun 2021 yaitu sekitar 13,82% (tiga belas koma delapan puluh dua persen) dari seluruh luas daerah irigasi dan sebagian daerah irigasi lainnya hanya mengandalkan ketersediaan aliran air sungai dan air yang ada di bawah permukaan tanah. Sementara itu prasarana irigasi di beberapa daerah irigasi yang tergolong premium, banyak yang mengalami penyusutan karena terkonversi untuk pengembangan kawasan permukiman baru, pengembangan sarana dan prasarana transportasi, serta pemekaran daerah administratif baru. Berdasarkan data yang tercantum di Badan Pusat Statistik, rumah tangga yang mendapatkan akses terhadap air minum layak meningkat dari 90,21% (sembilan puluh koma dua puluh satu persen) pada tahun 2020 menjadi 90,78% (sembilan puluh koma tujuh puluh delapan persen) pada tahun 2021. Kapasitas prasarana penyediaan air baku untuk melayani rumah tangga, perkotaan, dan industri baru mencapai 82,14 m³/dt pada tahun
 
-2020. Disamping itu menurut Susenas Tahun 2021, prasarana sanitasi yang layak mencapai 80,29% (delapan puluh koma dua puluh sembilan persen) termasuk di dalamnya 7,25% (tujuh koma dua puluh lima persen) akses aman, sedangkan jumlah desa/kelurahan yang melaksanakan Sanitasi Total Berbasis Masyarakat (STBM) baru mencapai 67.303 pada Juli 2022. Ketersediaan prasarana pengelolaan kualitas air, baik waduk, situ, muara, pantai, sungai, maupun danau termasuk perbaikan sistem monitoring hidrologis dan kualitas air masih sangat terbatas. an
-
-Xx
+2020. Disamping itu menurut Susenas Tahun 2021, prasarana sanitasi yang layak mencapai 80,29% (delapan puluh koma dua puluh sembilan persen) termasuk di dalamnya 7,25% (tujuh koma dua puluh lima persen) akses aman, sedangkan jumlah desa/kelurahan yang melaksanakan Sanitasi Total Berbasis Masyarakat (STBM) baru mencapai 67.303 pada Juli 2022. Ketersediaan prasarana pengelolaan kualitas air, baik waduk, situ, muara, pantai, sungai, maupun danau termasuk perbaikan sistem monitoring hidrologis dan kualitas air masih sangat terbatas.
 
 e. Konflik dalam Penggunaan Air
 
@@ -400,9 +382,7 @@ Akibat ketidakseimbangan antara ketersediaan air dan kebutuhan, pada musim kemar
 
 f. Keterbatasan Pemahaman dan Kepedulian Masyarakat dan Dunia Usaha
 
-Keterbatasan pengetahuan dan pemahaman masyarakat dan dunia usaha dalam Pengelolaan Sumber Daya Air menjadi faktor penyebab kurangnya perhatian dan peran mereka terhadap upaya pelestarian sumber daya air dan pemeliharaan sarana dan prasarananya. Ketidaktahuan menjadi salah satu faktor penyebab utama terjadinya ketidakpedulian terhadap upaya pelestarian sumber air dan fungsi daerah aliran sungai. Kesadaran dan kepedulian terhadap lingkungan khususnya sungai saat ini sudah mulai tumbuh di berbagai tempat dalam berbagai bentuk gerakan masyarakat peduli Sumber Daya Air baik secara berkelompok maupun perseorangan. Mulai tumbuhnya kesadaran itu tidak hanya terjadi di Pulau Jawa, tetapi tersebar dihampir semua pulau hingga Papua. Demikian juga dari kalangan dunia usaha, mereka mulai banyak yang menyalurkan dana tanggung jawab sosial perusahaan (Corporate Social Responsibility) untuk membiayai pelaksanaan kegiatan konservasi sumber daya air. p n
-
-(3)
+Keterbatasan pengetahuan dan pemahaman masyarakat dan dunia usaha dalam Pengelolaan Sumber Daya Air menjadi faktor penyebab kurangnya perhatian dan peran mereka terhadap upaya pelestarian sumber daya air dan pemeliharaan sarana dan prasarananya. Ketidaktahuan menjadi salah satu faktor penyebab utama terjadinya ketidakpedulian terhadap upaya pelestarian sumber air dan fungsi daerah aliran sungai. Kesadaran dan kepedulian terhadap lingkungan khususnya sungai saat ini sudah mulai tumbuh di berbagai tempat dalam berbagai bentuk gerakan masyarakat peduli Sumber Daya Air baik secara berkelompok maupun perseorangan. Mulai tumbuhnya kesadaran itu tidak hanya terjadi di Pulau Jawa, tetapi tersebar dihampir semua pulau hingga Papua. Demikian juga dari kalangan dunia usaha, mereka mulai banyak yang menyalurkan dana tanggung jawab sosial perusahaan (Corporate Social Responsibility) untuk membiayai pelaksanaan kegiatan konservasi sumber daya air.
 
 Kesadaran dan kepedulian masyarakat dan dunia usaha memang harus terus ditumbuhkan dalam berbagai bentuk program sosialisasi dan edukasi oleh pemerintah. Selain itu kesadaran dan kepedulian masyarakat dan dunia usaha yang mulai tumbuh ini memerlukan pendampingan dari pemerintah berdasarkan kebijakan yang lebih jelas agar ekspresi peran masyarakat dan dunia usaha dapat tersalur sesuai dengan norma dan pedoman Pengelolaan Sumber Daya Air, serta tidak melanggar ketentuan peraturan perundang-undangan.
 
@@ -418,21 +398,21 @@ Data dan informasi sumber daya air yang benar, akurat, dan aktual (up to date) m
 
 a. Curah Hujan Musiman dan Indeks Ketersediaan Air yang Bervariasi pada Setiap Pulau
 
-Ketersediaan air di Indonesia menempati urutan terbesar kelima di dunia, dengan rata-rata ketersediaan air sebesar 2,7 triliun m3/tahun. Walaupun demikian ketersediaan air di negeri ini sangat bergantung pada faktor alam seperti kondisi iklim dan cuaca lokal dan global. Dinamika iklim dan cuaca berpengaruh terhadap distribusi temporal dan spasial curah hujan di setiap pulau.
+Ketersediaan air di Indonesia menempati urutan terbesar kelima di dunia, dengan rata-rata ketersediaan air sebesar 2,7 triliun m³/tahun. Walaupun demikian ketersediaan air di negeri ini sangat bergantung pada faktor alam seperti kondisi iklim dan cuaca lokal dan global. Dinamika iklim dan cuaca berpengaruh terhadap distribusi temporal dan spasial curah hujan di setiap pulau.
 
 Sebaran curah hujan tahunan tidak merata di setiap pulau. Pulau-pulau yang terletak di wilayah Indonesia bagian barat memiliki masa hujan lebih dari 5 bulan (November hingga Maret) dengan total curah hujan mencapai 2.000 mm hingga lebih dari 6.000 mm per tahun. Semakin ke timur, curah hujan tahunan semakin berkurang. Masa hujan pulau-pulau yang terletak di wilayah Indonesia bagian timur, kurang dari 5 bulan, bahkan ada yang tidak lebih dari 3 bulan per tahun, dengan total curah hujan kurang dari 800 mm per tahun, kecuali Papua. yang tergolong kaya curah hujan.
 
-Pulau Jawa sekalipun curah hujannya besar, pulau ini tergolong sebagai pulau yang mengalami tekanan penyediaan air yang paling berat. Ketersediaan air andalan di Pulau Jawa adalah sebesar 118.901,28 juta m3 per tahun, tetapi pulau ini dihuni sebanyak 143 juta orang pada tahun 2015, sehingga indeks ketersediaan air di pulau ini hanya sebesar 831 m3/kapita/tahun. Semakin kecil indeks ketersediaan air, semakin besar potensi konflik pemanfaatan air akan terjadi di suatu wilayah.
+Pulau Jawa sekalipun curah hujannya besar, pulau ini tergolong sebagai pulau yang mengalami tekanan penyediaan air yang paling berat. Ketersediaan air andalan di Pulau Jawa adalah sebesar 118.901,28 juta m³ per tahun, tetapi pulau ini dihuni sebanyak 143 juta orang pada tahun 2015, sehingga indeks ketersediaan air di pulau ini hanya sebesar 831 m³/kapita/tahun. Semakin kecil indeks ketersediaan air, semakin besar potensi konflik pemanfaatan air akan terjadi di suatu wilayah.
 
-Sementara itu di pulau lain seperti Sumatera, Kalimantan, dan Sulawesi, indeks ketersediaan air andalannya masih ada puluhan ribu m3 per kapita. Apalagi indeks ketersediaan air di Pulau Papua masih sangat berlimpah sekitar 149 ribu m3/kapita/tahun.
+Sementara itu di pulau lain seperti Sumatera, Kalimantan, dan Sulawesi, indeks ketersediaan air andalannya masih ada puluhan ribu m³ per kapita. Apalagi indeks ketersediaan air di Pulau Papua masih sangat berlimpah sekitar 149 ribu m³/kapita/tahun.
 
-Indeks ketersediaan air di Pulau Bali dan Nusa Tenggara lebih dari 1.482 m3/kapita/tahun. Periode hujan di pulau ini relatif singkat waktunya. Oleh karena itu penyediaan bangunan penampung air, seperti waduk dan embung, di pulau ini menjadi pilihan yang tepat untuk memperbesar kapasitas resapan air ke dalam tanah guna meningkatkan cadangan air tanah.
+Indeks ketersediaan air di Pulau Bali dan Nusa Tenggara lebih dari 1.482 m³/kapita/tahun. Periode hujan di pulau ini relatif singkat waktunya. Oleh karena itu penyediaan bangunan penampung air, seperti waduk dan embung, di pulau ini menjadi pilihan yang tepat untuk memperbesar kapasitas resapan air ke dalam tanah guna meningkatkan cadangan air tanah.
 
 b. Dinamika Kependudukan dan Implikasinya Terhadap Sumber Daya
 
-Publikasi Badan Pusat Statistik (BPS) mengungkapkan bahwa jumlah penduduk indonesia pada tahun 2021 mencapai 272,6 juta orang, dan pada tahun 2035 diprediksi mengalami peningkatan menjadi 305,6 juta orang. Dalam periode 2010-2015 dan periode 2030-2035 laju pertumbuhan penduduk turun dari 1,38% (satu koma tiga puluh delapan persen) menjadi 0,62% (nol koma enam puluh dua persen) per tahun. Laju pertumbuhan penduduk itu tidak tersebar merata, baik antarprovinsi maupun antarpulau. Sebagian besar penduduk Indonesia tinggal di Pulau Jawa, padahal luas pulau itu kurang dari 7% (tujuh persen) dari luas total wilayah daratan Indonesia. Namun, secara perlahan persentase penduduk Indonesia yang tinggal di Pulau Jawa terus menurun dari 56,3% (lima puluh enam koma tiga persen) pada tahun 2020 menjadi 54,7% (lima puluh empat koma tujuh persen) pada tahun 2035. Sebaliknya persentase penduduk yang tinggal di pulau-pulau lain meningkat, seperti Pulau Sumatera naik dari 22% (dua puluh dua persen) menjadi 22,4% (dua puluh dua koma empat persen), Pulau Kalimantan naik dari 6,1% (enam koma satu persen) menjadi 6,6% (enam koma enam persen) pada periode yang sama.
+Publikasi Badan Pusat Statistik (BPS) mengungkapkan bahwa jumlah penduduk Indonesia pada tahun 2021 mencapai 272,6 juta orang, dan pada tahun 2035 diprediksi mengalami peningkatan menjadi 305,6 juta orang. Dalam periode 2010-2015 dan periode 2030-2035 laju pertumbuhan penduduk turun dari 1,38% (satu koma tiga puluh delapan persen) menjadi 0,62% (nol koma enam puluh dua persen) per tahun. Laju pertumbuhan penduduk itu tidak tersebar merata, baik antarprovinsi maupun antarpulau. Sebagian besar penduduk Indonesia tinggal di Pulau Jawa, padahal luas pulau itu kurang dari 7% (tujuh persen) dari luas total wilayah daratan Indonesia. Namun, secara perlahan persentase penduduk Indonesia yang tinggal di Pulau Jawa terus menurun dari 56,3% (lima puluh enam koma tiga persen) pada tahun 2020 menjadi 54,7% (lima puluh empat koma tujuh persen) pada tahun 2035. Sebaliknya persentase penduduk yang tinggal di pulau-pulau lain meningkat, seperti Pulau Sumatera naik dari 22% (dua puluh dua persen) menjadi 22,4% (dua puluh dua koma empat persen), Pulau Kalimantan naik dari 6,1% (enam koma satu persen) menjadi 6,6% (enam koma enam persen) pada periode yang sama.
 
-Rata-rata tingkat kepadatan penduduk Indonesia memang masih sebesar 141 jiwa/km?, tetapi distribusi penduduk perprovinsi sangatlah kontras. Provinsi DKI Jakarta menempati urutan provinsi yang berpenduduk terpadat yaitu sebesar 15.978 jiwa/km2. Sementara itu kepadatan penduduk di Provinsi Papua Barat hanya sebesar 11 jiwa/km?. Tantangan internal yang penting lainnya adalah aktivitas perekonomian sangat teraglomerasi di Pulau Jawa yang melebihi daya dukung optimal lingkungan hidupnya. Pada masa yang akan datang, perekonomian juga dituntut untuk mampu berkembang secara lebih proporsional di seluruh wilayah tanah air dengan mendorong perkembangan ekonomi di luar Pulau Jawa, dalam rangka pemerataan pembangunan untuk mengurangi kesenjangan regional, serta akan bermanfaat untuk menjaga keseimbangan lingkungan, terutama di Pulau Jawa. L
+Rata-rata tingkat kepadatan penduduk Indonesia memang masih sebesar 141 jiwa/km², tetapi distribusi penduduk perprovinsi sangatlah kontras. Provinsi DKI Jakarta menempati urutan provinsi yang berpenduduk terpadat yaitu sebesar 15.978 jiwa/km². Sementara itu kepadatan penduduk di Provinsi Papua Barat hanya sebesar 11 jiwa/km². Tantangan internal yang penting lainnya adalah aktivitas perekonomian sangat teraglomerasi di Pulau Jawa yang melebihi daya dukung optimal lingkungan hidupnya. Pada masa yang akan datang, perekonomian juga dituntut untuk mampu berkembang secara lebih proporsional di seluruh wilayah tanah air dengan mendorong perkembangan ekonomi di luar Pulau Jawa, dalam rangka pemerataan pembangunan untuk mengurangi kesenjangan regional, serta akan bermanfaat untuk menjaga keseimbangan lingkungan, terutama di Pulau Jawa.
 
 c. Pencapaian Tujuan Pembangunan Berkelanjutan
 
@@ -446,7 +426,7 @@ d. Pengembangan Ilmu Pengetahuan dan Teknologi serta Budaya Terkait Air
 
 Ilmu pengetahuan dan teknologi Pengelolaan Sumber Daya Air yang terus berkembang di negara lain dan persaingan yang makin tinggi menuntut peningkatan kemampuan dalam penguasaan dan penerapan iptek dalam rangka menghadapi perkembangan global menuju ekonomi berbasis pengetahuan. Untuk itu, penelitian, pengembangan ilmu pengetahuan, dan penerapan teknologi, serta peningkatan sumber daya manusia di Indonesia sangat diperlukan agar Indonesia lebih mampu dan lebih mandiri dalam Pengelolaan Sumber Daya Air dan tidak mudah diintervensi oleh negara lain, terutama pada beberapa wilayah sungai yang berbatasan atau lintas batas dengan negara lain.
 
-Dalam rangka meningkatkan kemampuan iptek nasional, tantangan yang dihadapi adalah meningkatkan kontribusi iptek untuk meningkatkan kemampuan dalam memenuhi kebutuhan air untuk berbagai jenis penggunaan; menciptakan rasa aman; memenuhi kebutuhan kesehatan dasar energi, dan pangan, serta mengatasi degradasi fungsi lingkungan; dan mengantisipasi serta menanggulangi bencana alam.
+Dalam rangka meningkatkan kemampuan iptek nasional, tantangan yang dihadapi adalah meningkatkan kontribusi iptek untuk meningkatkan kemampuan dalam memenuhi kebutuhan air untuk berbagai jenis penggunaan; menciptakan rasa aman; memenuhi kebutuhan kesehatan dasar, energi, dan pangan; serta mengatasi degradasi fungsi lingkungan; dan mengantisipasi serta menanggulangi bencana alam.
 
 e. Ketahanan Air
 
@@ -466,11 +446,11 @@ Tingkat Ketahanan Air Indonesia menurut The Asian Water Development Outlook (AWD
 
 2) Tingkat 2: rentan;
 
-3) Tingkat 3: moderat
+3) Tingkat 3: moderat;
 
 4) Tingkat 4: handal; dan
 
-5) Tingkat 5: tangguh
+5) Tingkat 5: tangguh.
 
 Indonesia sudah menetapkan sasaran Ketahanan Air dalam agenda pembangunan Rencana Pembangunan Jangka Menengah Nasional (RPJMN) yang meliputi:
 
@@ -496,7 +476,7 @@ Diperlukan data dan informasi yang lebih kredibel, pengerahan sumber daya antari
 
 a. Luas Wilayah Negara dan Potensi Sumber Air
 
-Wilayah Negara Republik Indonesia terdiri atas beberapa pulau besar dan pulau kecil yang jumlahnya 16.771 pulau dengan panjang garis pantai 95.181 km. Di seluruh pulau itu terdapat lebih dari 5.590 sungai utama atau sungai induk yang berperan penting dalam pendistribusian air permukaan di sepanjang alirannya. Selain itu terdapat 42.948 daerah aliran sungai, yang berfungsi menampung, menyimpan, dan mengalirkan air yang berasal dari curah hujan ke laut atau danau secara alamiah. Selain itu terdapat pula 421 unit cekungan air tanah dengan potensi total kandungan air di dalam bumi sebesar lebih dari 300 miliar m3 yang sangat potensial sebagai sumber cadangan air ketika terjadi kelangkaan sumber air permukaan. Integrasi pengelolaan air permukaan dan air tanah akan memberikan prospek yang lebih optimal dalam menunjang perkembangan dan pertumbuhan wilayah.
+Wilayah Negara Republik Indonesia terdiri atas beberapa pulau besar dan pulau kecil yang jumlahnya 16.771 pulau dengan panjang garis pantai 95.181 km. Di seluruh pulau itu terdapat lebih dari 5.590 sungai utama atau sungai induk yang berperan penting dalam pendistribusian air permukaan di sepanjang alirannya. Selain itu terdapat 42.948 daerah aliran sungai, yang berfungsi menampung, menyimpan, dan mengalirkan air yang berasal dari curah hujan ke laut atau danau secara alamiah. Selain itu terdapat pula 421 unit cekungan air tanah dengan potensi total kandungan air di dalam bumi sebesar lebih dari 300 miliar m³ yang sangat potensial sebagai sumber cadangan air ketika terjadi kelangkaan sumber air permukaan. Integrasi pengelolaan air permukaan dan air tanah akan memberikan prospek yang lebih optimal dalam menunjang perkembangan dan pertumbuhan wilayah.
 
 Berdasarkan data dari Direktorat Jenderal Ketenagalistrikan Kementerian Energi dan Sumber Daya Mineral, hingga bulan Februari 2022, kapasitas listrik yang berasal dari pembangkit hidro baru mencapai 6,6 GW dari total potensi energi hidro yang diperkirakan sebesar 95 GW. PLN akan mengembangkan pembangkit listrik tenaga air (PLTA) dengan total kapasitas 10,4 GW hingga tahun
 
@@ -504,7 +484,7 @@ Berdasarkan data dari Direktorat Jenderal Ketenagalistrikan Kementerian Energi d
 
 b. Kelembagaan Pengelola Sumber Daya Air
 
-Tersedianya beberapa lembaga pemerintah yang terbentuk di berbagai kementerian dan lembaga merupakan modal dasar yang baik bagi pencapaian kinerja Pengelolaan Sumber Daya Air yang lebih baik. Begitu pula dengan kelembagaan yang telah terbentuk di Pemerintah Daerah provinsi dan kabupaten/kota, serta di tingkat wilayah sungai, baik yang merupakan Unit Pelaksana Teknis (UPT) kepanjangan tangan kementerian dan lembaga pusat maupun Unit Pelaksana Teknis (UPT) • yang merupakan kepanjangan tangan Pemerintah Daerah provinsi.
+Tersedianya beberapa lembaga pemerintah yang terbentuk di berbagai kementerian dan lembaga merupakan modal dasar yang baik bagi pencapaian kinerja Pengelolaan Sumber Daya Air yang lebih baik. Begitu pula dengan kelembagaan yang telah terbentuk di Pemerintah Daerah provinsi dan kabupaten/kota, serta di tingkat wilayah sungai, baik yang merupakan Unit Pelaksana Teknis (UPT) kepanjangan tangan kementerian dan lembaga pusat maupun Unit Pelaksana Teknis (UPT) yang merupakan kepanjangan tangan Pemerintah Daerah provinsi.
 
 Begitu pula dengan telah terbentuknya wadah koordinasi di tingkat nasional, provinsi, dan tingkat wilayah sungai, serta tingkat daerah aliran sungai. Kelembagaan yang telah tersedia tersebut sangatlah diharapkan dapat saling berkoordinasi guna membangun sinergi dalam pencapaian tujuan Pengelolaan Sumber Daya Air yang menyeluruh dan terpadu.
 
@@ -542,15 +522,13 @@ b. melaksanakan sosialisasi peraturan perundang-undangan yang baru kepada para p
 
 Strategi untuk mewujudkan kebijakan ini adalah sebagai berikut:
 
-a. menata ulang pelaksanaan tugas dan fungsi lembaga Pengelola Sumber Daya Air di tingkat wilayah sungai dan lembaga pengelola air tanah yang terkait dengan Pengelolaan Sumber Daya Air untuk meningkatkan efektivitas koordinasi dan keterpaduan • program lintas sektor, paling lambat 1 (satu) tahun setelah Jaknas SDA ditetapkan; x
-
-Ta
+a. menata ulang pelaksanaan tugas dan fungsi lembaga Pengelola Sumber Daya Air di tingkat wilayah sungai dan lembaga pengelola air tanah yang terkait dengan Pengelolaan Sumber Daya Air untuk meningkatkan efektivitas koordinasi dan keterpaduan program lintas sektor, paling lambat 1 (satu) tahun setelah Jaknas SDA ditetapkan;
 
 b. melakukan peninjauan (review) terhadap mekanisme penyusunan dan penetapan Pola Pengelolaan Sumber Daya
 
 Air dan Rencana Pengelolaan Sumber Daya Air dan peninjauan (review) terhadap Pola Pengelolaan Sumber Daya Air dan Rencana Pengelolaan Sumber Daya Air untuk meningkatkan kualitas substansinya sehingga mampu memberi arahan dalam penyusunan rencana tindak lanjut bagi semua sektor yang terkait, dan menjadi masukan bagi perencanaan tata ruang wilayah;
 
-c. mendorong penyelesaian dan penetapan Pola Pengelolaan Sumber Daya Air dan Rencana Pengelolaan Sumber Daya Air,
+c. mendorong penyelesaian dan penetapan Pola Pengelolaan Sumber Daya Air dan Rencana Pengelolaan Sumber Daya Air;
 
 d. mendorong pembentukan balai cekungan air tanah terutama pada cekungan air tanah yang diprioritaskan;
 
@@ -566,7 +544,7 @@ h. mencukupi kebutuhan sumber daya untuk memperkuat peran TKPSDA WS terhadap sin
 
 Strategi untuk mewujudkan kebijakan ini adalah sebagai berikut:
 
-a. membangkitkan dan membangun etika serta budaya masyarakat yang menjunjung tinggi nilai dan manfaat air melalui pendidikan formal dan nonformal oleh pemerintah masyarakat, dan dunia usaha;
+a. membangkitkan dan membangun etika serta budaya masyarakat yang menjunjung tinggi nilai dan manfaat air melalui pendidikan formal dan nonformal oleh pemerintah, masyarakat, dan dunia usaha;
 
 b. meningkatkan kualitas dan kuantitas penelitian dan pengembangan teknologi dalam bidang sumber daya air serta menerapkan hasilnya secara efektif dengan meningkatkan alokasi dana;
 
@@ -576,9 +554,7 @@ d. memfasilitasi pengurusan Hak Atas Kekayaan Intelektual bagi penemuan ilmu pen
 
 e. melakukan pemberdayaan terhadap masyarakat hukum adat untuk mencegah kerusakan lingkungan di daerah tangkapan air terutama mata air.
 
-4. Peningkatan Kemampuan Pembiayaan Pengelolaan Sumber Daya
-
-Air
+4. Peningkatan Kemampuan Pembiayaan Pengelolaan Sumber Daya Air
 
 Strategi untuk mewujudkan kebijakan ini adalah sebagai berikut:
 
@@ -596,7 +572,7 @@ e. menata kembali berbagai jenis pungutan yang terkait dengan Pengelolaan Sumber
 
 Strategi untuk mewujudkan kebijakan ini adalah sebagai berikut:
 
-a. memperjelas akuntabilitas pelaksanaan fungsi setiap lembaga yang terkait dengan Pengelolaan Sumber Daya Air di wilayah sungai, an uk
+a. memperjelas akuntabilitas pelaksanaan fungsi setiap lembaga yang terkait dengan Pengelolaan Sumber Daya Air di wilayah sungai;
 
 b. mencegah terjadinya tumpang tindih dan menciptakan keterpaduan dalam pelaksanaan fungsi antarlembaga yang terkait dengan pelaksanaan Pengelolaan Sumber Daya Air di setiap wilayah sungai melalui pembagian peran yang disepakati;
 
@@ -626,7 +602,7 @@ g. meningkatkan penegakan hukum terhadap pelanggar norma pemanfaatan air dan sum
 
 **E.2. Kebijakan Peningkatan Konservasi Sumber Daya Air secara Terus-Menerus**
 
-Kebijakan peningkatan konservasi sumber daya air secara terusmenerus terdiri atas hal berikut:
+Kebijakan peningkatan konservasi sumber daya air secara terus-menerus terdiri atas hal berikut:
 
 1. Peningkatan Upaya Perlindungan dan Pelestarian Sumber Air
 
@@ -640,7 +616,7 @@ a. meningkatkan kinerja semua instansi yang terkait dengan pengelolaan dan rehab
 
 3) menentukan zona imbuhan dan zona pengambilan air tanah, sebagai salah satu dasar penyusunan atau penyempurnaan rencana tata ruang wilayah;
 
-4) menjaga fungsi imbuhan air tanah pada zona imbuhan dan mengendalikan pengambilan air tanah pada zona pengambilan,
+4) menjaga fungsi imbuhan air tanah pada zona imbuhan dan mengendalikan pengambilan air tanah pada zona pengambilan;
 
 5) membuat rencana induk jaringan sumur pantau air tanah untuk setiap cekungan air tanah;
 
@@ -648,11 +624,7 @@ a. meningkatkan kinerja semua instansi yang terkait dengan pengelolaan dan rehab
 
 7) menyebarluaskan kepada masyarakat informasi mengenai zona imbuhan dan zona pengambilan air tanah yang sudah ditetapkan di dalam rencana tata ruang wilayah;
 
-2 A
-
-“0
-
-8) memulihkan dan meningkatkan kesehatan DAS melalui kegiatan rehabilitasi hutan dan lahan antara lain dengan meningkatkan dan memulihkan mata air pada 19 DAS yang memiliki nota kesepahaman (Memorandum of Understanding/MoU) lintas negara pada tahun 2019,
+8) memulihkan dan meningkatkan kesehatan DAS melalui kegiatan rehabilitasi hutan dan lahan antara lain dengan meningkatkan dan memulihkan mata air pada 19 DAS yang memiliki nota kesepahaman (Memorandum of Understanding /MoU) lintas negara pada tahun 2019;
 
 9) meningkatkan kerja sama pengelolaan daerah aliran sungai dan cekungan air tanah lintas negara;
 
@@ -662,21 +634,17 @@ a. meningkatkan kinerja semua instansi yang terkait dengan pengelolaan dan rehab
 
 b. Meningkatkan upaya pelindungan sumber air, pengaturan daerah sempadan sumber air, dan pengisian air pada sumber air, antara lain untuk meningkatkan ketersediaan air baku, terutama untuk mewujudkan penyediaan air minum aman dalam rangka mendukung pencapaian sasaran SDGs, dengan cara:
 
-1) meningkatkan kinerja perlindungan dan pelestarian seluruh sumber air melalui pencegahan, pengaturan, dan pengendalian terhadap pelaksanaan kegiatan pembangunan fisik pada sumber air serta eksploitasi sumber air dan lahan, terutama yang berada di kawasan hulu dan kawasan permukiman
+1) meningkatkan kinerja perlindungan dan pelestarian seluruh sumber air melalui pencegahan, pengaturan, dan pengendalian terhadap pelaksanaan kegiatan pembangunan fisik pada sumber air serta eksploitasi sumber air dan lahan, terutama yang berada di kawasan hulu dan kawasan permukiman;
 
-2) mengendalikan kegiatan penambangan pada badan air, serta melarang dan memastikan kegiatan penambangan pada kawasan lindung sumber air dan hutan lindung sesuai dengan ketentuan peraturan perundang-undangan,
+2) mengendalikan kegiatan penambangan pada badan air, serta melarang dan memastikan kegiatan penambangan pada kawasan lindung sumber air dan hutan lindung sesuai dengan ketentuan peraturan perundang-undangan;
 
-3) menetapkan dan menata ulang pemanfaatan daerah sempadan sumber air, terutama pada kawasan perkotaan dan mengatur pemanfaatannya guna mempertahankan fungsi dan keberadaan sumber air serta prasarana sumber daya air, n
-
-Tx
-
-(3
+3) menetapkan dan menata ulang pemanfaatan daerah sempadan sumber air, terutama pada kawasan perkotaan dan mengatur pemanfaatannya guna mempertahankan fungsi dan keberadaan sumber air serta prasarana sumber daya air;
 
 4) meningkatkan kapasitas resapan air melalui pengaturan pengembangan kawasan, berupa penerapan persyaratan pembuatan kolam penampungan, sumur resapan, atau berbagai teknologi resapan air; dan
 
 5) melaksanakan pengamanan fisik dan pengamanan administratif terhadap tampungan air yang ada baik yang bersifat alami maupun buatan, serta melindungi keberadaan cekungan air tanah khususnya pada kawasan karst.
 
-C. Meningkatkan upaya pengendalian pemanfaatan sumber air, dan pengaturan prasarana dan sarana sanitasi, dengan cara:
+c. Meningkatkan upaya pengendalian pemanfaatan sumber air, dan pengaturan prasarana dan sarana sanitasi, dengan cara:
 
 1) meningkatkan kinerja pengendalian pemanfaatan sumber air sesuai dengan ketentuan pemanfaatan zona sumber air yang bersangkutan;
 
@@ -696,7 +664,7 @@ a. Meningkatkan upaya penyimpanan air yang berlebih di musim hujan oleh para pem
 
 1) meningkatkan pembangunan prasarana tampungan air berupa waduk, embung, sumur resapan, serta menambah ruang terbuka hijau;
 
-2) meningkatkan pembangunan berbagai jenis prasarana pemanenan air hujan dan melaksanakan pemeliharaan prasarana penampung air hujan; an
+2) meningkatkan pembangunan berbagai jenis prasarana pemanenan air hujan dan melaksanakan pemeliharaan prasarana penampung air hujan;
 
 3) melaksanakan sosialisasi dan pendampingan mengenai pengawetan air kepada masyarakat dan dunia usaha;
 
@@ -710,7 +678,7 @@ b. Meningkatkan upaya penghematan air serta pengendalian penggunaan air tanah ol
 
 2) menciptakan sistem insentif dan disinsentif penggunaan air tanah untuk daerah-daerah yang telah memiliki sistem penyediaan air permukaan melalui pengaturan skema tarif progresif air tanah dan inovasi pembiayaan untuk mempermudah masyarakat dalam mengakses sistem penyediaan air permukaan;
 
-3) memfasilitasi pengembangan dan penerapan teknologi hemat air untuk pertanian, rumah tangga, perkotaan, dan industri melalui pengembangan sistem insentif fiskal dan nonfiskal,
+3) memfasilitasi pengembangan dan penerapan teknologi hemat air untuk pertanian, rumah tangga, perkotaan, dan industri melalui pengembangan sistem insentif fiskal dan nonfiskal;
 
 4) menyiapkan instrumen pengawasan, pengaturan, dan pencegahan yang bertujuan untuk membatasi eksploitasi air tanah; dan
 
@@ -722,7 +690,7 @@ Strategi untuk mewujudkan kebijakan ini adalah sebagai berikut:
 
 a. mengintensifkan penyebarluasan ketetapan mengenai kelas air pada sungai prioritas dan menetapkan status tropik pada danau, situ, waduk, dan embung;
 
-b. meningkatkan dan memulihkan kualitas air pada sumber air sesuai dengan ketentuan peraturan perundangundangan mengenai peruntukannya dengan melibatkan peran masyarakat dan dunia usaha untuk mencapai kelas air dan/atau status tropik yang telah ditetapkan; t
+b. meningkatkan dan memulihkan kualitas air pada sumber air sesuai dengan ketentuan peraturan perundang-undangan mengenai peruntukannya dengan melibatkan peran masyarakat dan dunia usaha untuk mencapai kelas air dan/atau status tropik yang telah ditetapkan;
 
 c. mengembangkan dan menerapkan teknologi ramah lingkungan dalam perbaikan kualitas air;
 
@@ -734,7 +702,7 @@ e. merencanakan, melaksanakan, memantau, dan mengevaluasi kegiatan konservasi su
 
 a. mengurangi polusi, menghilangkan pembuangan, dan meminimalkan pelepasan material dan bahan kimia berbahaya, mengurangi setengah proporsi air limbah yang tidak diolah, meningkatkan daur ulang secara signifikan, serta menggunakan kembali barang daur ulang yang aman secara global;
 
-b. meningkatkan efektivitas pengawasan dan pengendalian terhadap limbah yang boleh di buang ke sungai dan saluran dari setiap kawasan permukiman, industri, dan lain-lain, melalui pengembangan sistem pengawasan dan pelaporan waktu senyatanya (real time) dan mudah dengan keikutsertaan pemangku kepentingan yang lebih luas dengan menerapkan prinsip pencemar membayar
+b. meningkatkan efektivitas pengawasan dan pengendalian terhadap limbah yang boleh di buang ke sungai dan saluran dari setiap kawasan permukiman, industri, dan lain-lain, melalui pengembangan sistem pengawasan dan pelaporan waktu senyatanya (real time) dan mudah dengan keikutsertaan pemangku kepentingan yang lebih luas dengan menerapkan prinsip pencemar membayar;
 
 c. membangun dan mengoperasikan sistem pengelolaan limbah cair komunal atau terpusat di kawasan permukiman, serta kawasan industri dan industri di luar kawasan, dengan target yang ditetapkan dalam Rencana Pembangunan Jangka Menengah meliputi:
 
@@ -770,7 +738,7 @@ f. melibatkan seluruh pemilik kepentingan dalam penyusunan rencana tindak Pengel
 
 Strategi untuk mewujudkan kebijakan ini adalah sebagai berikut:
 
-a. mencegah terjadinya defisit air secara nasional dengan cara meningkatkan kapasitas penyediaan air baku sesuai dengan rencana penyediaan air yang telah ditetapkan di dalam .Rencana Pengelolaan Sumber Daya Air, dengan target yang ditetapkan dalam Rencana Pembangunan Jangka Menengah meliputi:
+a. mencegah terjadinya defisit air secara nasional dengan cara meningkatkan kapasitas penyediaan air baku sesuai dengan rencana penyediaan air yang telah ditetapkan di dalam.Rencana Pengelolaan Sumber Daya Air, dengan target yang ditetapkan dalam Rencana Pembangunan Jangka Menengah meliputi:
 
 1) peningkatan kapasitas penyediaan air baku nasional;
 
@@ -798,15 +766,15 @@ c. meningkatkan akses terhadap layanan air minum layak;
 
 d. menyediakan akses air baku untuk mendukung pencapaian sanitasi yang layak;
 
-e. meningkatkan indeks ketercapaian standar layanan minimal kebutuhan pokok air sehari-hari pada setiap kabupaten/kota; dan fl. melakukan evaluasi sistem penyediaan air minum untuk meningkatkan sinergi antarpelaksana sistem penyediaan air minum dan meningkatkan kapasitas pembiayaan, terutama untuk Pemerintah Daerah.
+e. meningkatkan indeks ketercapaian standar layanan minimal kebutuhan pokok air sehari-hari pada setiap kabupaten/kota; dan f. melakukan evaluasi sistem penyediaan air minum untuk meningkatkan sinergi antarpelaksana sistem penyediaan air minum dan meningkatkan kapasitas pembiayaan, terutama untuk Pemerintah Daerah.
 
 3. Peningkatan Upaya Efisiensi Penggunaan Sumber Daya Air
 
 Strategi untuk mewujudkan kebijakan ini adalah sebagai berikut:
 
-a. meningkatkan rasio produktivitas air terhadap hasil panen sehingga mencapai kurang dari 2.150 m3 air per ton gabah kering giling, melalui pengembangan teknologi efisiensi penggunaan air irigasi;
+a. meningkatkan rasio produktivitas air terhadap hasil panen sehingga mencapai kurang dari 2.150 m³ air per ton gabah kering giling, melalui pengembangan teknologi efisiensi penggunaan air irigasi;
 
-b. menerapkan • kebijakan industri hijau melalui produksi bersih dengan pendekatan mengurangi, menggunakan kembali, dan mendaur ulang (reduce-reuse-recycle,
+b. menerapkan kebijakan industri hijau melalui produksi bersih dengan pendekatan mengurangi, menggunakan kembali, dan mendaur ulang (reduce-reuse-recycle,
 
 c. mengembangkan dan menerapkan teknologi air bekas melalui pendekatan mengurangi, menggunakan kembali, dan mendaur ulang (reduce-reuse-recycle) secara bertahap di kawasan perkotaan, dengan target awal di 7 kawasan perkotaan metropolitan; dan
 
@@ -826,9 +794,9 @@ b. melakukan upaya pengembangan sistem penyediaan air minum dan prasarana sanita
 
 3) meningkatkan akses air bersih untuk sarana pelayanan kesehatan;
 
-c. menyusun rencana pengelolaan/perlindungan kesatuan hidrologis gambut untuk tujuan produksi, konservasi, perlindungan dan budi daya sesuai dengan karakteristik gambut,
+c. menyusun rencana pengelolaan/perlindungan kesatuan hidrologis gambut untuk tujuan produksi, konservasi, perlindungan dan budi daya sesuai dengan karakteristik gambut;
 
-d. meningkatkan pengembangan sumber daya air dengan membangun jaringan irigasi rawa untuk pertanian dan perikanan. Dalam hal ini termasuk pengembangan irigasi alternatif dalam skala kecil untuk pertanian, perkebunan, dan kehutanan sesuai dengan kondisi daerahnya; (3
+d. meningkatkan pengembangan sumber daya air dengan membangun jaringan irigasi rawa untuk pertanian dan perikanan. Dalam hal ini termasuk pengembangan irigasi alternatif dalam skala kecil untuk pertanian, perkebunan, dan kehutanan sesuai dengan kondisi daerahnya;
 
 e. meningkatkan upaya pengembangan sumber daya air dengan membangun jaringan irigasi rawa dimana pemanfaatan rawa dilakukan melalui pendekatan ekosistem dengan tetap memperhatikan fungsi tata air, menjaga ketinggian muka air tanah (ground water level), dan pembangunan sekat kanal (canal blocking);
 
@@ -843,8 +811,6 @@ i. membangkitkan motivasi perseorangan atau kelompok masyarakat dalam pengembang
 j. menerapkan teknologi modifikasi cuaca untuk mendukung peningkatan produksi dalam kegiatan pengelolaan air pembangkit listrik tenaga air, irigasi pertanian, pertambangan, untuk mengantisipasi dampak variasi hidrometeorologi dan penerapannya sesuai mekanisme dan ketentuan yang berlaku dengan mempertimbangkan rekomendasi dari wadah koordinasi sumber daya air wilayah sungai dan/atau Dewan Sumber Daya Air tingkat provinsi; dan
 
 k. mengembangkan dan mengelola saluran serba guna yang menghubungkan sungai besar untuk keperluan pengendalian banjir, navigasi, dan penyediaan air baku. Pad
-
-2.
 
 5. Pengendalian Pengusahaan Sumber Daya Air
 
@@ -874,11 +840,11 @@ a. memetakan dan menetapkan kawasan rawan bencana yang terkait air sebagai acuan
 
 b. menetapkan peta batas jaringan drainase di setiap wilayah perkotaan dengan jaringan sungai, guna mempertegas batas wewenang dan tanggung jawab pengelolaannya;
 
-c. mengintegrasikan perencanaan, pembangunan dan C. pengelolaan drainase kawasan produktif, drainase perkotaan, drainase jalan, sungai, dan danau ke dalam satu kesatuan sistem pengendalian banjir yang dituangkan dalam satu rencana dan peta pengelolaan banjir;
+c. mengintegrasikan perencanaan, pembangunan dan pengelolaan drainase kawasan produktif, drainase perkotaan, drainase jalan, sungai, dan danau ke dalam satu kesatuan sistem pengendalian banjir yang dituangkan dalam satu rencana dan peta pengelolaan banjir;
 
 d. mencegah dan melindungi lahan gambut dari subsiden yang dapat menyebabkan kekeringan sehingga rawan terhadap kebakaran gambut;
 
-e. meningkatkan ketersediaan prasarana pengendali banjir dan prasarana pengendali aliran permukaan pada kawasan perkotaan, jalur transportasi vital, dan pada kawasan produktif:
+e. meningkatkan ketersediaan prasarana pengendali banjir dan prasarana pengendali aliran permukaan pada kawasan perkotaan, jalur transportasi vital, dan pada kawasan produktif;
 
 f. meningkatkan ketahanan dan kemampuan adaptasi pada masyarakat yang tinggal di kawasan rawan banjir dan kekeringan;
 
@@ -906,7 +872,7 @@ j. meningkatkan kesadaran, kepedulian, dan kemampuan masyarakat dengan cara:
 
 Strategi untuk mewujudkan kebijakan ini adalah sebagai berikut:
 
-a. menetapkan mekanisme respons cepat penanggulangan kerusakan dan/atau bencana akibat daya rusak air
+a. menetapkan mekanisme respons cepat penanggulangan kerusakan dan/atau bencana akibat daya rusak air;
 
 b. melaksanakan sosialisasi mekanisme respons cepat penanggulangan kerusakan dan/atau bencana akibat daya rusak air;
 
@@ -922,9 +888,9 @@ f. menyusun sistem penganggaran yang sesuai dengan kondisi kedaruratan untuk pen
 
 Strategi untuk mewujudkan kebijakan ini adalah sebagai berikut:
 
-a. merehabilitasi dan merekonstruksi kerusakan prasarana sumber daya air dan memulihkan fungsi lingkungan hidup dengan mengalokasikan dana yang cukup dalam APBN atau APBD, dan/atau sumber lain yang sah,
+a. merehabilitasi dan merekonstruksi kerusakan prasarana sumber daya air dan memulihkan fungsi lingkungan hidup dengan mengalokasikan dana yang cukup dalam APBN atau APBD, dan/atau sumber lain yang sah;
 
-b. meningkatkan peran serta masyarakat dan dunia usaha dalam kegiatan yang terkoordinasi untuk pemulihan akibat bencana daya rusak air,
+b. meningkatkan peran serta masyarakat dan dunia usaha dalam kegiatan yang terkoordinasi untuk pemulihan akibat bencana daya rusak air;
 
 c. memulihkan dampak sosial dan psikologis akibat bencana terkait air oleh para pemilik kepentingan; dan
 
@@ -950,7 +916,7 @@ d. meningkatkan pendidikan dan pelatihan, serta pendampingan kepada masyarakat a
 
 Strategi untuk mewujudkan kebijakan itu adalah sebagai berikut:
 
-a. membuka kesempatan yang seluas-luasnya kepada masyarakat dan dunia usaha untuk : menyampaikan masukan dalam pelaksanaan Pengelolaan Sumber Daya Air;
+a. membuka kesempatan yang seluas-luasnya kepada masyarakat dan dunia usaha untuk menyampaikan masukan dalam pelaksanaan Pengelolaan Sumber Daya Air;
 
 b. memberi kesempatan kepada masyarakat dan dunia usaha untuk berperan dalam pelaksanaan yang mencakup pelaksanaan pembangunan serta operasi dan pemeliharaan;
 
@@ -958,11 +924,9 @@ c. meningkatkan kontribusi penerima manfaat jasa yang bersifat komersial guna me
 
 d. meningkatkan motivasi dan prakarsa masyarakat dan dunia usaha untuk berperan dalam konservasi sumber daya air dan pengendalian daya rusak air dan memberikan apresiasi kepada yang telah berprestasi;
 
-e. menyiapkan instrumen kebijakan dan/atau peraturan yang kondusif bagi masyarakat dan dunia usaha untuk berperan dalam pelaksanaan Pengelolaan Sumber Daya Air di setiap daerah,
+e. menyiapkan instrumen kebijakan dan/atau peraturan yang kondusif bagi masyarakat dan dunia usaha untuk berperan dalam pelaksanaan Pengelolaan Sumber Daya Air di setiap daerah;
 
-X
-
-f. meningkatkan keterpaduan pemberdayaan • serta peran masyarakat dan dunia usaha; dan
+f. meningkatkan keterpaduan pemberdayaan serta peran masyarakat dan dunia usaha; dan
 
 g. meningkatkan kemampuan masyarakat melalui pendidikan dan pelatihan, serta pendampingan.
 
@@ -988,7 +952,7 @@ Strategi untuk mewujudkan kebijakan ini adalah sebagai berikut.
 
 a. mengevaluasi penyelenggaraan untuk meningkatkan kinerja pengelolaan data dan informasi sumber daya air yang dilaksanakan oleh instansi terkait guna mencegah terjadinya tumpang tindih, kontradiksi dan ketidakkonsistenan data dan informasi sumber daya air untuk mendapatkan data yang akurat dan sahih;
 
-b. mengusahakan keberlanjutan dan kecukupan pendanaan untuk kebutuhan pengembangan dan pengelolaan SISDA terutama mengenai Sistem Informasi Hidrologi, Hidrometeorologi, dan Hidrogeologi (SIH3) dengan tetap memperhatikan efektivitas dan efisiensi; c memperjelas kedudukan serta memperjelas pelaksanaan wewenang dan tanggung jawab pengelolaan data dan informasi sumber daya air terpadu di tingkat nasional, provinsi, kabupaten/kota, dan wilayah sungai;
+b. mengusahakan keberlanjutan dan kecukupan pendanaan untuk kebutuhan pengembangan dan pengelolaan SISDA terutama mengenai Sistem Informasi Hidrologi, Hidrometeorologi, dan Hidrogeologi (SIH3) dengan tetap memperhatikan efektivitas dan efisiensi; c. memperjelas kedudukan serta memperjelas pelaksanaan wewenang dan tanggung jawab pengelolaan data dan informasi sumber daya air terpadu di tingkat nasional, provinsi, kabupaten/kota, dan wilayah sungai;
 
 d. menjamin kesiapan dan keandalan sumber daya manusia dalam setiap lembaga pengelola SISDA oleh para pemilik kepentingan; dan
 
@@ -1008,9 +972,7 @@ Strategi untuk mewujudkan kebijakan ini adalah sebagai berikut:
 
 a. membangun platform data sharing (berbagi data) antarwalidata yang dapat diakses secara mudah dan langsung oleh berbagai pemangku kepentingan;
 
-b. memfasilitasi pengembangan teknologi informasi dalam jaringan (daring) tentang sumber daya air yang mengutamakan hasil rancang bangun nasional; La
-
-(d
+b. memfasilitasi pengembangan teknologi informasi dalam jaringan (daring) tentang sumber daya air yang mengutamakan hasil rancang bangun nasional;
 
 c. meningkatkan ketersediaan perangkat keras, perangkat lunak dalam SISDA, serta memfasilitasi pengoperasiannya;
 
@@ -1019,7 +981,7 @@ d. memfasilitasi kemudahan para pemilik kepentingan dalam mengakses data dan inf
 e. mengurangi kesenjangan dalam pemutakhiran data dan informasi Sumber Daya Air.
 
 Ditetapkan di Jakarta
-pada tanggal 16 Juni 2023
+Pada tanggal 16 Juni 2023
 
 **PRESIDEN REPUBLIK INDONESIA,**
 
