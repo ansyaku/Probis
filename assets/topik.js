@@ -137,7 +137,7 @@ window.TOPIK = [
       { nama: 'Pengembangan dan penguatan sektor keuangan', items: ['uu-4-2023', 'pp-43-2025', 'pp-49-2024', 'perpres-114-2020', 'pojk-30-2024', 'pojk-42-2024', 'pmk-69-2022'] },
       { nama: 'Perbankan', items: ['satu-uu-7-1992', 'uu-7-1992', 'uu-10-1998', 'pp-21-2018', 'pp-34-2023', 'pojk-17-2023', 'satu-pojk-5-2024', 'pojk-18-2016', 'seojk-34-2016'] },
       { nama: 'Pengawasan jasa keuangan dan penjaminan simpanan', items: ['satu-uu-21-2011', 'satu-uu-24-2004', 'uu-7-2009', 'pp-66-2008', 'pp-33-2020', 'pmk-27-2026', 'pmk-33-2020', 'plps-1-2024', 'plps-2-2024'] },
-      { nama: 'Pelindungan konsumen dan penyelesaian sengketa sektor jasa keuangan', items: [] },
+      { nama: 'Pelindungan konsumen dan penyelesaian sengketa sektor jasa keuangan', items: [, 'pojk-61-2020'] },
       { nama: 'Pasar modal dan perdagangan berjangka', items: ['satu-uu-8-1995', 'satu-uu-32-1997', 'uu-10-2011', 'pojk-31-2015', 'pojk-32-2024', 'pojk-18-2024', 'pojk-13-2025', 'pojk-31-2025', 'pp-31-2022', 'satu-uu-9-2006', 'uu-9-2006', 'uu-9-2011', 'satu-pp-36-2007', 'pp-36-2007', 'pp-70-2013', 'pmk-50-2025', 'seojk-16-2021'] },
       { nama: 'Perasuransian dan jaminan', items: ['satu-uu-40-2014', 'uu-42-1999', 'uu-1-2016', 'uu-34-1964', 'pp-17-1965', 'pp-18-1965', 'pmk-15-2017', 'pmk-16-2017', 'satu-pojk-1-2016', 'pojk-1-2016', 'pojk-36-2016', 'pojk-26-2025', 'pmk-36-2008', 'uu-33-1964'] },
       { nama: 'Stabilitas sistem keuangan', items: ['satu-uu-9-2016', 'pmk-64-2025', 'perpu-1-2020', 'kmk-872-2018', 'pmk-33-2020', 'plps-1-2024', 'pojk-2-2018', 'satu-pojk-5-2024', 'pojk-5-2024', 'pojk-22-2026', 'plps-2-2024', 'pbi-4-2024', 'satu-padg-27-2025', 'padg-27-2025', 'padg-22-2026', 'padg-26-2026', 'padg-39-2026'] },
@@ -156,7 +156,7 @@ window.TOPIK = [
   { key: 'smv', nama: 'SMV', ikon: '🏗️', warna: '#4a5d73', ket: 'Special Mission Vehicle dan investasi pemerintah Kemenkeu: PT SMI, PT SMF, PT PII, LPEI, LPDP, BPDP, dan BPDLH',
     sub: [
       { nama: 'PT Sarana Multi Infrastruktur (SMI)', items: ['satu-pp-66-2007', 'pp-66-2007', 'pp-75-2008', 'pp-53-2020', 'pmk-232-2015', 'pmk-174-2016', 'pmk-80-2022', 'pp-95-2015'] },
-      { nama: 'PT Sarana Multigriya Finansial (SMF) dan pembiayaan sekunder perumahan', items: ['satu-perpres-19-2005', 'perpres-19-2005', 'perpres-1-2008', 'perpres-101-2016', 'perpres-100-2020', 'pmk-111-2021'] },
+      { nama: 'PT Sarana Multigriya Finansial (SMF) dan pembiayaan sekunder perumahan', items: ['satu-perpres-19-2005', 'perpres-19-2005', 'perpres-1-2008', 'perpres-101-2016', 'perpres-100-2020', 'pmk-111-2021', 'pojk-12-2026'] },
       { nama: 'PT Penjaminan Infrastruktur Indonesia (PII)', items: ['satu-pp-35-2009', 'pp-35-2009', 'pp-50-2016', 'pp-55-2020', 'perpres-78-2010', 'pmk-148-2022', 'perpres-103-2020'] },
       { nama: 'Lembaga Pembiayaan Ekspor Indonesia (LPEI)', items: ['uu-2-2009', 'pp-43-2019', 'pmk-58-2020', 'pmk-144-2021', 'pmk-183-2021', 'pmk-208-2021', 'pmk-198-2018'] },
       { nama: 'Investasi pemerintah', items: ['pp-63-2019', 'pmk-53-2020', 'satu-pmk-168-2018', 'pmk-168-2018', 'pmk-158-2021', 'pmk-193-2020'] },
