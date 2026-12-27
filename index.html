@@ -1808,6 +1808,7 @@
             { id: 'uu-4-1996', level: 'uu-pp', num: 'UU 4/1996', year: 1996, title: 'Hak Tanggungan atas Tanah beserta Benda-Benda yang Berkaitan dengan Tanah', sub: '43 hal • IX BAB • 31 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
             { id: 'permen-atr-5-2020', level: 'lainnya', num: 'Permen ATR/BPN 5/2020', year: 2020, title: 'Pelayanan Hak Tanggungan Terintegrasi secara Elektronik', sub: '23 hal • VII BAB • 38 Pasal • mencabut Permen ATR/BPN 9/2019 • lampiran format surat pernyataan dan sertipikat HT-el diketik ulang dari gambar • teks asli PDF, dirapikan Claude', ready: true },
             { id: 'permen-atr-25-2016', level: 'lainnya', num: 'Permen ATR/BPN 25/2016', year: 2016, title: 'Persyaratan dan Tata Cara Pengenaan Tarif PNBP terhadap Pihak Tertentu', sub: '12 hal • 12 Pasal • mencabut Permen ATR/BPN 14/2016 • lampiran format permohonan dan daftar tarif pihak tertentu sebagai tabel • teks asli PDF, dirapikan Claude', ready: true },
+      { id: 'permenpkp-9-2025', level: 'lainnya', num: 'Permen PKP 9/2025', year: 2025, title: 'Kemudahan dan Bantuan Pembiayaan Perumahan bagi Masyarakat Berpenghasilan Rendah', sub: '15 hal • 5 BAB • 36 Pasal • teks asli PDF (konversi Python), dirapikan Claude. Tanggal pengundangan dan nomor Berita Negara kosong pada naskah sumber', ready: true },
       { id: 'permenkumham-4-2021', level: 'lainnya', num: 'Permenkumham 4/2021', year: 2021, title: 'Standar Layanan Bantuan Hukum', sub: '12 hal • 13 Pasal • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
       { id: 'permenpkp-2-2026', level: 'lainnya', num: 'Permen PKP 2/2026', year: 2026, title: 'Perubahan atas Permen PKP Nomor 9 Tahun 2025 tentang Kemudahan dan Bantuan Pembiayaan Perumahan bagi MBR', sub: '7 hal • Pasal I–II • teks asli PDF (konversi Python), dirapikan Claude. Tanggal pengundangan dan nomor Berita Negara kosong pada naskah sumber', ready: true },
       { id: 'permenpkp-5-2025', level: 'lainnya', num: 'Permen PKP 5/2025', year: 2025, title: 'Besaran Penghasilan dan Kriteria Masyarakat Berpenghasilan Rendah serta Persyaratan Kemudahan Pembangunan dan Perolehan Rumah', sub: '7 hal • 6 BAB • 10 Pasal • dengan lampiran • teks asli PDF (konversi Python), dirapikan Claude. Tanggal pengundangan dan nomor Berita Negara kosong pada naskah sumber', ready: true },
@@ -2537,6 +2538,7 @@
       { id: 'uu-41-1999', level: 'uu-pp', num: 'UU 41/1999', year: 1999, title: 'Kehutanan', sub: '61 hal • XVII BAB • 84 Pasal • dengan penjelasan • dikoreksi Claude • diubah UU 19/2004 dan Perpu 2/2022 (Cipta Kerja, ditetapkan UU 6/2023); versi terbaru di Satu Naskah', ready: true },
       { id: 'uu-21-2014', level: 'uu-pp', num: 'UU 21/2014', year: 2014, title: 'Panas Bumi', sub: '61 hal • XII BAB • 88 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-41-2009', level: 'uu-pp', num: 'UU 41/2009', year: 2009, title: 'Perlindungan Lahan Pertanian Pangan Berkelanjutan', sub: '63 hal • XVIII BAB • 77 Pasal • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'uu-16-2011', level: 'uu-pp', num: 'UU 16/2011', year: 2011, title: 'Bantuan Hukum', sub: '17 hal • 11 BAB • 25 Pasal • dengan penjelasan • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
       { id: 'uu-2-2017', level: 'uu-pp', num: 'UU 2/2017', year: 2017, title: 'Jasa Konstruksi', sub: '96 hal • 13 BAB • 106 Pasal • dengan penjelasan • disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dirapikan Claude', ready: true },
       { id: 'uu-28-2002', level: 'uu-pp', num: 'UU 28/2002', year: 2002, title: 'Bangunan Gedung', sub: '50 hal • 10 BAB • 49 Pasal • dengan penjelasan • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
       { id: 'uu-41-2004', level: 'uu-pp', num: 'UU 41/2004', year: 2004, title: 'Wakaf', sub: '40 hal • 11 BAB • 71 Pasal • dengan penjelasan • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
@@ -3136,7 +3138,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261228-58`;
+        s.src = `data/${folder}/${id}.js?v=20261228-60`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3385,6 +3387,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261227-57"></script>
+  <script src="assets/topik.js?p=20261227-58"></script>
 </body>
 </html>

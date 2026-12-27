@@ -171,7 +171,7 @@ window.TOPIK = [
       { nama: 'Informasi geospasial dan Kebijakan Satu Peta', items: ['satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perpres-27-2014', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025', 'permen-atr-1-2023'] },
       { nama: 'Kawasan khusus', items: ['satu-uu-39-2009', 'uu-39-2009', 'satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
       { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011', 'uu-4-2016', 'satu-pp-25-2020', 'pp-25-2020', 'pp-21-2024', 'pmk-111-2021', 'permenpupr-16-2021', 'permenpupr-14-2021', 'pp-12-2021', 'pp-13-2021'] },
-      { nama: 'Perumahan MBR dan kemudahan pembiayaan perumahan', items: [, 'permenpkp-1-2026', 'permenpkp-5-2025', 'permenpkp-2-2026'] },
+      { nama: 'Perumahan MBR dan kemudahan pembiayaan perumahan', items: [, 'permenpkp-1-2026', 'permenpkp-5-2025', 'permenpkp-2-2026', 'permenpkp-9-2025'] },
       { nama: 'Bangunan gedung dan jasa konstruksi', items: ['permenpupr-14-2017', 'uu-28-2002', 'uu-2-2017', 'pp-22-2020', 'permenpu-24-2008', 'permenpu-26-2008', 'pp-16-2021', 'pp-14-2021'] },
       { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021'] }
     ] },
@@ -236,7 +236,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Hukum pidana dan acara pidana', items: ['uu-1-2023', 'uu-1-2026', 'uu-20-2025', 'uu-44-2008'] },
       { nama: 'Kekuasaan kehakiman, peradilan, dan penyelesaian sengketa', items: ['uu-48-2009', 'uu-2-1986', 'uu-8-2004', 'uu-49-2009', 'uu-30-1999', 'uu-37-2004', 'perma-1-2016', 'perma-2-2015', 'perma-4-2019', 'perma-7-2022', 'satu-uu-2-1986', 'satu-perma-2-2015', 'uu-9-2004', 'uu-51-2009', 'uu-5-1986', 'sema-6-1994'] },
-      { nama: 'Bantuan hukum dan advokat', items: [, 'pp-83-2008', 'permenkumham-4-2021'] },
+      { nama: 'Bantuan hukum dan advokat', items: [, 'pp-83-2008', 'permenkumham-4-2021', 'uu-16-2011'] },
       { nama: 'Pemberantasan korupsi', items: ['uu-31-1999', 'uu-28-1999', 'satu-uu-30-2002', 'uu-30-2002', 'uu-10-2015', 'uu-19-2019', 'perkpk-2-2014', 'perpres-54-2018'] },
       { nama: 'Administrasi pemerintahan', items: ['uu-30-2014', 'pp-71-2019', 'uu-25-2009', 'uu-17-2014', 'uu-42-2014', 'uu-2-2018', 'uu-13-2019', 'satu-uu-17-2014'] },
       { nama: 'Pengadaan barang/jasa pemerintah', items: ['satu-perpres-16-2018', 'perpres-16-2018', 'perpres-12-2021', 'perpres-46-2025'] },
