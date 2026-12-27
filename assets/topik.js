@@ -84,7 +84,7 @@ window.TOPIK = [
     ] },
   { key: 'kekayaan-negara', nama: 'Kekayaan Negara', ikon: '🏷️', warna: '#6b4a2f', ket: 'Barang milik negara/daerah, piutang negara, lelang, dan penilaian kekayaan negara',
     sub: [
-      { nama: 'Barang milik negara/daerah (BMN/BMD)', items: ['satu-pp-27-2014', 'pmk-153-2021', 'pmk-40-2024', 'pmk-115-2020', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021', 'pmk-181-2016', 'pmk-207-2021', 'pmk-83-2016', 'satu-pmk-145-2021', 'pmk-145-2021', 'pmk-162-2023', 'perber-186-2009', 'pmk-138-2024', 'pmk-140-2020', 'pmk-207-2022', 'pmk-120-2024'] },
+      { nama: 'Barang milik negara/daerah (BMN/BMD)', items: ['satu-pp-27-2014', 'pmk-153-2021', 'pmk-40-2024', 'pmk-115-2020', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021', 'pmk-181-2016', 'pmk-207-2021', 'pmk-83-2016', 'satu-pmk-145-2021', 'pmk-145-2021', 'pmk-162-2023', 'perber-186-2009', 'pmk-138-2024', 'pmk-140-2020', 'pmk-207-2022', 'pmk-120-2024', 'pmk-225-2021'] },
       { nama: 'Piutang negara', items: ['perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'satu-pp-14-2005', 'pp-14-2005', 'pp-33-2006', 'pp-35-2017'] },
       { nama: 'Lelang', items: ['stb-189-1908', 'pmk-122-2023', 'pmk-86-2024'] },
       { nama: 'Penilaian kekayaan negara dan SDA', items: ['pmk-99-2024', 'perdirjen-kn-5-2021', 'perpres-75-2017'] }
