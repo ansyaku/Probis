@@ -2304,6 +2304,7 @@
       { id: 'pp-23-2003', level: 'pp', num: 'PP 23/2003', year: 2003, title: 'Pengendalian Jumlah Kumulatif Defisit Anggaran Pendapatan dan Belanja Negara, dan Anggaran Pendapatan dan Belanja Daerah, serta Jumlah Kumulatif Pinjaman Pemerintah Pusat dan Pemerintah Daerah', sub: '10 hal • 5 BAB • 10 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'pp-66-2008', level: 'pp', num: 'PP 66/2008', year: 2008, title: 'Besaran Nilai Simpanan yang Dijamin Lembaga Penjamin Simpanan', sub: '5 hal • 3 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'pp-36-2023', level: 'pp', num: 'PP 36/2023', year: 2023, title: 'Devisa Hasil Ekspor dari Kegiatan Pengusahaan, Pengelolaan, dan/atau Pengolahan Sumber Daya Alam', sub: '22 hal • 9 BAB • 23 Pasal • dengan penjelasan • dikonversi agy dari gambar', ready: true },
+      { id: 'pp-224-1961', level: 'pp', num: 'PP 224/1961', year: 1961, title: 'Pelaksanaan Pembagian Tanah dan Pemberian Ganti Kerugian', sub: '17 hal • 9 BAB • 21 Pasal • dengan penjelasan • teks asli PDF (konversi Python dari tata letak), dirapikan Claude', ready: true },
       { id: 'pp-41-1964', level: 'pp', num: 'PP 41/1964', year: 1964, title: 'Perubahan dan Tambahan PP Nomor 224 Tahun 1961 tentang Pelaksanaan Pembagian Tanah dan Pemberian Ganti Kerugian', sub: '5 hal • Pasal I–II • dengan penjelasan • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
       { id: 'pp-30-2024', level: 'pp', num: 'PP 30/2024', year: 2024, title: 'Pengelolaan Sumber Daya Air', sub: '174 hal • 17 BAB • 151 Pasal • dengan penjelasan • disusun ulang dari PDF pindaian (OCR ulang: Apple Vision + Tesseract), dirapikan Claude; belum dicocokkan per halaman', ready: true },
       { id: 'pp-44-2010', level: 'pp', num: 'PP 44/2010', year: 2010, title: 'Prekursor', sub: '20 hal • 22 Pasal • dengan penjelasan • konversi Python dari teks PDF, belum dikoreksi', ready: true },
@@ -2618,6 +2619,7 @@
       { id: 'uu-42-2009', level: 'uu-pp', num: 'UU 42/2009', year: 2009, title: 'Perubahan Ketiga atas UU 8/1983 tentang PPN Barang dan Jasa dan PPnBM', sub: '73 hal • Perubahan ketiga UU PPN • konversi Python, belum diperiksa agy', ready: true },
       { id: 'uu-7-2021', level: 'uu-pp', num: 'UU 7/2021', year: 2021, title: 'Harmonisasi Peraturan Perpajakan (HPP)', sub: '236 hal • IX BAB • 19 Pasal • mengubah KUP, PPh, PPN, Cukai • konversi Python, belum diperiksa agy', ready: true },
       { id: 'perpu-49-1960', level: 'perpu', num: 'Perpu 49/1960', year: 1960, title: 'Panitya Urusan Piutang Negara', sub: '16 hal • 6 BAB • 15 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
+      { id: 'perpu-56-1960', level: 'perpu', num: 'Perpu 56/1960', year: 1960, title: 'Penetapan Luas Tanah Pertanian', sub: '20 hal • 12 Pasal • dengan penjelasan • teks asli PDF (konversi Python dari tata letak), dirapikan Claude. Sumber PDF tidak memuat Pasal 2 dan rincian luas maksimum Pasal 1 (teks melompat dari Pasal 1 ke Pasal 3); dibiarkan sesuai sumber.', ready: true },
       { id: 'perpu-51-1960', level: 'perpu', num: 'Perpu 51/1960', year: 1960, title: 'Larangan Pemakaian Tanah Tanpa Izin yang Berhak atau Kuasanya', sub: '12 hal • 7 Pasal • dengan penjelasan • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
       { id: 'perpu-1-2008', level: 'perpu', num: 'Perpu 1/2008', year: 2008, title: 'Perubahan atas UU 21/2001 tentang Otonomi Khusus bagi Provinsi Papua', sub: '12 hal • Pasal I–II • dengan penjelasan • ditetapkan menjadi UU 35/2008 • konversi Python, teks asli PDF', ready: true },
       { id: 'perpu-1-2020', level: 'perpu', num: 'Perpu 1/2020', year: 2020, title: 'Kebijakan Keuangan Negara dan Stabilitas Sistem Keuangan untuk Penanganan Pandemi COVID-19', sub: '46 hal • 5 BAB • 29 Pasal • ditetapkan menjadi UU 2/2020', ready: true },
@@ -3104,7 +3106,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261228-26`;
+        s.src = `data/${folder}/${id}.js?v=20261228-28`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3353,6 +3355,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261227-41"></script>
+  <script src="assets/topik.js?p=20261227-42"></script>
 </body>
 </html>
