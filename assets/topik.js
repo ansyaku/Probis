@@ -171,7 +171,7 @@ window.TOPIK = [
       { nama: 'Informasi geospasial dan Kebijakan Satu Peta', items: ['satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perpres-27-2014', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025', 'permen-atr-1-2023'] },
       { nama: 'Kawasan khusus', items: ['satu-uu-39-2009', 'uu-39-2009', 'satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
       { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011', 'uu-4-2016', 'satu-pp-25-2020', 'pp-25-2020', 'pp-21-2024', 'pmk-111-2021', 'permenpupr-16-2021', 'permenpupr-14-2021', 'pp-12-2021', 'pp-13-2021'] },
-      { nama: 'Perumahan MBR dan kemudahan pembiayaan perumahan', items: [, 'permenpkp-1-2026'] },
+      { nama: 'Perumahan MBR dan kemudahan pembiayaan perumahan', items: [, 'permenpkp-1-2026', 'permenpkp-5-2025', 'permenpkp-2-2026'] },
       { nama: 'Bangunan gedung dan jasa konstruksi', items: ['permenpupr-14-2017', 'uu-28-2002', 'uu-2-2017', 'pp-22-2020', 'permenpu-24-2008', 'permenpu-26-2008', 'pp-16-2021', 'pp-14-2021'] },
       { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021'] }
     ] },
