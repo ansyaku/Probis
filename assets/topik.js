@@ -21,7 +21,7 @@ window.TOPIK = [
     ] },
   { key: 'mineral', nama: 'Mineral', ikon: '⛏️', warna: '#7a5c1e', ket: 'Usaha pertambangan, pengawasan, reklamasi, dan penerimaan negara',
     sub: [
-      { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025', 'satu-pp-96-2021', 'pp-96-2021', 'pp-25-2024', 'pp-39-2025', 'satu-permen-esdm-17-2025', 'pp-25-2023', 'permen-esdm-7-2020', 'permen-esdm-17-2025', 'permen-esdm-6-2026', 'satu-permen-esdm-18-2025', 'permen-esdm-18-2025', 'permen-esdm-12-2026', 'perpres-55-2022', 'perpres-80-2023', 'permen-esdm-11-2025'] },
+      { nama: 'Pertambangan mineral dan batubara', items: ['satu-uu-4-2009', 'uu-4-2009', 'uu-3-2020', 'uu-2-2025', 'satu-pp-96-2021', 'pp-96-2021', 'pp-25-2024', 'pp-39-2025', 'satu-permen-esdm-17-2025', 'pp-25-2023', 'permen-esdm-7-2020', 'permen-esdm-17-2025', 'permen-esdm-6-2026', 'satu-permen-esdm-18-2025', 'permen-esdm-18-2025', 'permen-esdm-12-2026', 'perpres-55-2022', 'perpres-80-2023', 'permen-esdm-11-2025', 'kepmen-esdm-399k-2023', 'permendag-15-2026'] },
       { nama: 'Hilirisasi dan peningkatan nilai tambah', items: ['perpres-99-2026', 'keppres-1-2025', 'satu-permen-esdm-25-2018', 'permen-esdm-25-2018', 'permen-esdm-50-2018', 'permen-esdm-11-2019', 'permen-esdm-17-2020', 'pp-28-2025', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023', 'satu-permen-esdm-6-2024', 'permen-esdm-6-2024', 'permen-esdm-6-2025', 'kepmen-esdm-296k-2023', 'kepmen-esdm-69k-2024'] },
       { nama: 'Pembinaan dan pengawasan', items: ['pp-55-2010', 'kepmen-esdm-1827k-2018', 'permen-esdm-26-2018', 'kepmen-esdm-1824k-2018'] },
       { nama: 'Reklamasi dan pascatambang', items: ['pp-78-2010', 'kepmen-esdm-442k-2026'] },
@@ -30,6 +30,7 @@ window.TOPIK = [
   { key: 'health', nama: 'Kesehatan', ikon: '🩺', warna: '#a33b4f', ket: 'Kesehatan, layanan kesehatan, dan tarif PNBP kesehatan',
     sub: [
       { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024', 'permenkes-1-2026', 'permenkes-5-2026', 'perbpom-27-2022', 'perbpom-28-2022', 'perpres-72-2021', 'permenkes-6-2026', 'pp-2-2018', 'satu-kepmenkes-1098-2024', 'kepmenkes-1098-2024', 'kepmenkes-35-2025', 'kepmenkes-1450-2026', 'permenkes-3-2026', 'inpres-1-2017', 'kepmenkes-1645-2024', 'permenkes-11-2017', 'permenkes-24-2022', 'permendagri-13-2024', 'permenkes-18-2024', 'permenkes-18-2022'] },
+      { nama: 'Narkotika, psikotropika, dan prekursor', items: ['uu-35-2009', 'uu-5-1997', 'pp-40-2013', 'pp-44-2010'] },
       { nama: 'Puskesmas dan mutu fasilitas pelayanan kesehatan', items: ['permenkes-19-2024', 'permenkes-34-2022', 'permenkes-30-2022', 'permenkes-11-2017', 'permenkes-24-2022'] },
       { nama: 'Standar pendidikan dan kompetensi dokter dan dokter gigi', items: ['kepkki-2183-2026', 'kepkki-1516-2026'] },
       { nama: 'Standar pendidikan dan kompetensi dokter gigi spesialis dan subspesialis', items: ['kepkki-1517-2026', 'kepkki-1519-2026', 'kepkki-1520-2026', 'kepkki-1522-2026', 'kepkki-1523-2026'] },
@@ -111,12 +112,14 @@ window.TOPIK = [
   { key: 'pabean-cukai', nama: 'Pabean & Cukai', ikon: '🛃', warna: '#1f5f7a', ket: 'Kepabeanan impor dan ekspor, bea keluar, tempat penimbunan berikat, barang kiriman, dan cukai',
     sub: [
       { nama: 'Undang-Undang Kepabeanan dan Cukai', items: ['satu-uu-10-1995', 'uu-10-1995', 'uu-17-2006', 'satu-uu-11-1995', 'uu-11-1995', 'uu-39-2007'] },
-      { nama: 'Impor, nilai pabean, dan sanksi', items: ['pmk-46-2022', 'pmk-26-2017', 'pmk-144-2022', 'satu-pp-28-2008', 'pp-28-2008', 'pp-39-2019', 'satu-pmk-158-2017', 'pmk-158-2017', 'pmk-97-2020', 'pp-34-2011', 'pmk-145-2022', 'pmk-149-2022', 'pmk-51-2017', 'pmk-136-2022', 'pmk-200-2011', 'pmk-258-2016', 'pp-21-1996', 'pp-55-1996', 'pp-54-2023', 'satu-pmk-200-2011', 'satu-pmk-51-2017', 'permendag-16-2025', 'perpres-44-2018', 'satu-per-13-bc-2021', 'per-13-bc-2021', 'per-7-bc-2023', 'inpres-5-2020', 'pmk-78-2023'] },
+      { nama: 'Impor, nilai pabean, dan sanksi', items: ['pmk-46-2022', 'pmk-26-2017', 'pmk-144-2022', 'satu-pp-28-2008', 'pp-28-2008', 'pp-39-2019', 'satu-pmk-158-2017', 'pmk-158-2017', 'pmk-97-2020', 'pp-34-2011', 'pmk-145-2022', 'pmk-149-2022', 'pmk-51-2017', 'pmk-136-2022', 'pmk-200-2011', 'pmk-258-2016', 'pp-21-1996', 'pp-55-1996', 'pp-54-2023', 'satu-pmk-200-2011', 'satu-pmk-51-2017', 'permendag-16-2025', 'perpres-44-2018', 'satu-per-13-bc-2021', 'per-13-bc-2021', 'per-7-bc-2023', 'inpres-5-2020', 'pmk-78-2023', 'pmk-185-2022', 'per-1-bc-2023', 'per-11-bc-2024', 'pmk-178-2017', 'pmk-106-2019', 'pmk-175-2021', 'pmk-45-2026', 'pmk-102-2019', 'pmk-216-2019'] },
       { nama: 'Karantina hewan, ikan, dan tumbuhan', items: ['uu-21-2019', 'pp-29-2023', 'perbarantin-1-2024', 'perbarantin-14-2024', 'perbarantin-2-2025', 'pmk-27-2024'] },
       { nama: 'Barang kiriman', items: ['satu-pmk-96-2023', 'pmk-96-2023', 'pmk-111-2023', 'pmk-4-2025', 'pmk-141-2023'] },
       { nama: 'Ekspor dan bea keluar', items: ['pp-55-2008', 'pmk-155-2022', 'pmk-106-2022', 'satu-pmk-38-2024', 'pmk-38-2024', 'pmk-68-2025', 'uu-2-2009', 'pp-43-2019', 'permendag-6-2026'] },
+      { nama: 'Kawasan pabean, TPS, penimbunan, dan barang tidak dikuasai', items: ['pmk-109-2020', 'per-10-bc-2020', 'pmk-108-2020', 'pmk-92-2025'] },
+      { nama: 'Penindakan, patroli laut, dan pembukuan', items: ['pmk-81-2021', 'pmk-105-2023', 'pmk-179-2019', 'pmk-104-2024'] },
       { nama: 'Tempat penimbunan berikat dan kawasan', items: ['satu-pp-32-2009', 'pp-32-2009', 'pp-85-2015', 'satu-pmk-131-2018', 'pmk-131-2018', 'pmk-65-2021', 'pmk-120-2013', 'satu-pmk-272-2015', 'pmk-272-2015', 'pmk-28-2018', 'pp-41-2021', 'pmk-22-2023'] },
-      { nama: 'Mitra utama kepabeanan dan operator ekonomi bersertifikat (MITA, AEO)', items: ['pmk-128-2023', 'pmk-137-2023'] },
+      { nama: 'Mitra utama kepabeanan dan operator ekonomi bersertifikat (MITA, AEO)', items: ['pmk-128-2023', 'pmk-137-2023', 'kep-173-bc-2024', 'kep-37-bc-2025', 'kep-46-bc-2026', 'kep-146-bc-2026'] },
       { nama: 'Jaminan kepabeanan dan cukai', items: ['pmk-168-2022'] },
       { nama: 'Tarif cukai', items: ['satu-pmk-192-2021', 'pmk-192-2021', 'pmk-109-2022', 'pmk-191-2022', 'pmk-97-2024', 'satu-pmk-193-2021', 'pmk-193-2021', 'pmk-192-2022', 'pmk-96-2024', 'pmk-160-2023'] },
       { nama: 'Pembebasan cukai', items: ['satu-pmk-82-2024', 'pmk-82-2024', 'pmk-34-2026'] }
@@ -157,7 +160,7 @@ window.TOPIK = [
       { nama: 'Lembaga Pembiayaan Ekspor Indonesia (LPEI)', items: ['uu-2-2009', 'pp-43-2019', 'pmk-58-2020', 'pmk-144-2021', 'pmk-183-2021', 'pmk-208-2021', 'pmk-198-2018'] },
       { nama: 'Investasi pemerintah', items: ['pp-63-2019', 'pmk-53-2020', 'pmk-158-2021', 'pmk-193-2020'] },
       { nama: 'LPDP dan dana abadi pendidikan', items: ['perpres-111-2021', 'pmk-238-2010', 'pmk-47-2020'] },
-      { nama: 'BLU pengelola dana (BPDP dan BPDLH)', items: ['pp-24-2015', 'perpres-132-2024', 'pp-46-2017', 'perpres-77-2018'] }
+      { nama: 'BLU pengelola dana (BPDP dan BPDLH)', items: ['pp-24-2015', 'perpres-132-2024', 'pp-46-2017', 'perpres-77-2018', 'per-4-bpdp-2026'] }
     ] },
   { key: 'spasial', nama: 'Spasial', ikon: '🗺️', warna: '#8a4b2a', ket: 'Agraria, tata ruang, kawasan, dan perkotaan',
     sub: [
@@ -171,9 +174,9 @@ window.TOPIK = [
     ] },
   { key: 'pertanian', nama: 'Pertanian & Perkebunan', ikon: '🌾', warna: '#5a7a1e', ket: 'Budi daya pertanian, lahan pertanian pangan, perkebunan dan kelapa sawit, serta pupuk bersubsidi',
     sub: [
-      { nama: 'Penyelenggaraan dan budi daya pertanian', items: ['uu-22-2019', 'satu-pp-26-2021', 'pp-26-2021', 'pp-52-2023'] },
+      { nama: 'Penyelenggaraan dan budi daya pertanian', items: ['uu-22-2019', 'satu-pp-26-2021', 'pp-26-2021', 'pp-52-2023', 'permentan-11-2026', 'permentan-17-2026'] },
       { nama: 'Lahan pertanian pangan berkelanjutan', items: ['uu-41-2009'] },
-      { nama: 'Perkebunan dan kelapa sawit', items: ['uu-39-2014', 'perpres-16-2025', 'perpres-40-2023', 'pp-24-2015', 'perpres-132-2024', 'pmk-10-2026'] },
+      { nama: 'Perkebunan dan kelapa sawit', items: ['uu-39-2014', 'perpres-16-2025', 'perpres-40-2023', 'pp-24-2015', 'perpres-132-2024', 'pmk-10-2026', 'per-4-bpdp-2026', 'permendag-16-2026', 'permendag-37-2026'] },
       { nama: 'Bantuan pemerintah sektor pertanian', items: ['permentan-2-2026'] },
       { nama: 'Pupuk bersubsidi', items: ['satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026', 'satu-permentan-10-2022', 'permentan-10-2022', 'permentan-1-2024', 'permentan-4-2025'] }
     ] },
@@ -215,6 +218,8 @@ window.TOPIK = [
       { nama: 'Penanaman modal', items: ['satu-uu-25-2007', 'uu-25-2007'] },
       { nama: 'Perseroan terbatas', items: ['satu-uu-40-2007', 'uu-40-2007', 'uu-4-1971', 'uu-16-2001', 'uu-28-2004', 'satu-uu-16-2001'] },
       { nama: 'Perindustrian, perdagangan, dan ekonomi kreatif', items: ['uu-3-2014', 'uu-7-2014', 'uu-24-2019', 'pp-80-2019', 'pp-14-2015', 'permendag-16-2025', 'permendag-19-2026', 'pp-29-2021', 'pp-3-2026', 'satu-pp-29-2021', 'pp-20-2024', 'permendag-6-2026', 'pp-34-2018'] },
+      { nama: 'Impor, ekspor, dan neraca komoditas', items: ['perpres-61-2024', 'perpres-7-2025', 'permendag-18-2025', 'permendag-31-2025', 'permendag-11-2026', 'permendag-15-2026', 'permendag-16-2026', 'permendag-37-2026', 'permendag-17-2026'] },
+      { nama: 'Minyak goreng rakyat dan DMO', items: ['permendag-43-2025', 'permendag-20-2026', 'kepmendag-2397-2025', 'kepmendag-334-2026', 'kepdirjen-pdn-3-2026'] },
       { nama: 'Persaingan usaha dan perlindungan konsumen', items: ['satu-uu-5-1999', 'uu-5-1999', 'uu-8-1999'] },
       { nama: 'Ketenagakerjaan', items: ['uu-27-2026'] },
       { nama: 'UMKM dan Kredit Usaha Rakyat (KUR)', items: ['satu-permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2023', 'permenko-perekonomian-7-2024', 'permenko-perekonomian-7-2025', 'permenko-perekonomian-12-2025', 'permenko-perekonomian-2-2021', 'permen-kp-2-2026'] }
