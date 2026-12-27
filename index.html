@@ -1435,6 +1435,8 @@
       { id: 'perma-2-2015', level: 'lainnya', num: 'Perma 2/2015', year: 2015, title: 'Tata Cara Penyelesaian Gugatan Sederhana', sub: '15 hal • 9 BAB • 33 Pasal • diubah Perma 4/2019 • konversi Python, teks asli PDF', ready: true },
       { id: 'perma-4-2019', level: 'lainnya', num: 'Perma 4/2019', year: 2019, title: 'Perubahan atas Peraturan Mahkamah Agung Nomor 2 Tahun 2015 tentang Tata Cara Penyelesaian Gugatan Sederhana', sub: '8 hal • Pasal I dan II • mengubah Perma 2/2015 • konversi Python, teks asli PDF', ready: true },
       { id: 'perma-7-2022', level: 'lainnya', num: 'Perma 7/2022', year: 2022, title: 'Perubahan atas Peraturan Mahkamah Agung Nomor 1 Tahun 2019 tentang Administrasi Perkara dan Persidangan di Pengadilan secara Elektronik', sub: '13 hal • Pasal I dan II • mengubah Perma 1/2019 • OCR ulang dirapikan Claude', ready: true },
+      { id: 'perma-1-2019', level: 'lainnya', num: 'Perma 1/2019', year: 2019, title: 'Administrasi Perkara dan Persidangan di Pengadilan secara Elektronik', sub: '18 hal • 8 BAB • 39 Pasal • disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dirapikan Claude', ready: true },
+      { id: 'perma-3-2022', level: 'lainnya', num: 'Perma 3/2022', year: 2022, title: 'Mediasi di Pengadilan secara Elektronik', sub: '16 hal • 4 BAB • 26 Pasal • disusun ulang dari PDF pindaian (OCR Apple Vision), dirapikan Claude', ready: true },
       { id: 'perma-1-2014', level: 'lainnya', num: 'Perma 1/2014', year: 2014, title: 'Pedoman Pemberian Layanan Hukum bagi Masyarakat Tidak Mampu di Pengadilan', sub: '34 hal • 10 BAB • 46 Pasal • disusun ulang dari PDF pindaian (OCR Apple Vision), dirapikan Claude. Naskah sumber memuat dua Pasal 42 (di BAB VIII dan BAB IX)', ready: true },
       { id: 'perma-6-2018', level: 'lainnya', num: 'Perma 6/2018', year: 2018, title: 'Pedoman Penyelesaian Sengketa Administrasi Pemerintahan setelah Menempuh Upaya Administratif', sub: '6 hal • 6 BAB • 6 Pasal • disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dirapikan Claude', ready: true },
       { id: 'sema-6-1994', level: 'lainnya', num: 'SEMA 6/1994', year: 1994, title: 'Surat Kuasa Khusus', sub: '2 hal • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
@@ -3140,7 +3142,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261228-62`;
+        s.src = `data/${folder}/${id}.js?v=20261228-64`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3389,6 +3391,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261227-59"></script>
+  <script src="assets/topik.js?p=20261227-60"></script>
 </body>
 </html>
