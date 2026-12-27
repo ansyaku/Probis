@@ -32,7 +32,7 @@ bahwa untuk melaksanakan ketentuan Pasal 52 ayat (7) Peraturan Pemerintah Nomor 
 
 2. Peraturan Pemerintah Nomor 122 Tahun 2015 tentang Sistem Penyediaan Air Minum (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 345, Tambahan Lembaran Negara Republik Indonesia Nomor 5802);
 
-3. Peraturan Presiden Nomor 15 Tahun 2015 tentang Kementerian Pekerjaan Umum dan Perumahan Rakyat JDIH Kementerian PUPR (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 16);
+3. Peraturan Presiden Nomor 15 Tahun 2015 tentang Kementerian Pekerjaan Umum dan Perumahan Rakyat (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 16);
 
 4. Peraturan Menteri Pekerjaan Umum dan Perumahan Rakyat Nomor 15/PRT/M/2015 tentang Organisasi dan Tata Kerja Kementerian Pekerjaan Umum dan Perumahan Rakyat (Berita Negara Republik Indonesia Tahun 2015 Nomor 881);
 
@@ -70,7 +70,7 @@ Dalam Peraturan Menteri ini yang dimaksud dengan:
 
 11. Badan Usaha Untuk Memenuhi Kebutuhan Sendiri yang selanjutnya disebut Badan Usaha adalah Badan Usaha berbadan hukum atau tidak berbadan hukum yang bidang usaha pokoknya bukan merupakan usaha penyediaan Air Minum dan salah satu kegiatannya menyelenggarakan SPAM untuk kebutuhan sendiri di wilayah usahanya.
 
-12. Kebutuhan Sendiri adalah pemenuhan Kebutuhan Pokok Air Minum Sehari-Hari oleh Badan Usaha, tidak JDIH Kementerian PUPR dikerjasamakan dengan badan usaha lain, dan tidak melayani masyarakat umum diluar area pelayanannya.
+12. Kebutuhan Sendiri adalah pemenuhan Kebutuhan Pokok Air Minum Sehari-Hari oleh Badan Usaha, tidak dikerjasamakan dengan badan usaha lain, dan tidak melayani masyarakat umum diluar area pelayanannya.
 
 13. Badan Usaha Milik Negara Penyelenggara SPAM yang selanjutnya disingkat BUMN adalah badan usaha yang dibentuk khusus untuk melakukan kegiatan Penyelenggaraan SPAM yang seluruh atau sebagian besar modalnya dimiliki oleh Negara.
 
@@ -152,7 +152,7 @@ c. bentuk pelayanan penyediaan Air Minum.
 
 a. izin Penyelenggaraan SPAM untuk kebutuhan sendiri dimiliki oleh Badan Usaha;
 
-b. tarif ditetapkan oleh Pemerintah Pusat atau Pemerintah Daerah sesuai dengan kewenangannya dengan memperhatikan kemampuan daya beli masyarakat/pelanggan; dan JDIH Kementerian PUPR
+b. tarif ditetapkan oleh Pemerintah Pusat atau Pemerintah Daerah sesuai dengan kewenangannya dengan memperhatikan kemampuan daya beli masyarakat/pelanggan; dan
 
 c. pengawasan dilakukan oleh Pemerintah Pusat dan/atau Pemerintah Daerah dalam hal kualitas, kuantitas, dan kontinuitas sesuai dengan kewenangannya.
 
@@ -182,7 +182,7 @@ b. Badan Pengelola Kawasan Ekonomi Khusus; dan
 
 c. BUMDes yang bidang usaha intinya bukan air minum.
 
-(3) Badan Pengelola Kawasan Khusus sebagaimana dimaksud pada ayat (2) huruf a yaitu kawasan otorita JDIH Kementerian PUPR kecuali kawasan perbatasan dan kawasan pertahanan keamanan.
+(3) Badan Pengelola Kawasan Khusus sebagaimana dimaksud pada ayat (2) huruf a yaitu kawasan otorita kecuali kawasan perbatasan dan kawasan pertahanan keamanan.
 
 (4) Badan Usaha yang bergerak dibidang perumahan dan kawasan permukiman sebagaimana dimaksud pada ayat (1) huruf b terdiri dari:
 
@@ -268,7 +268,7 @@ d. Keterangan rekomendasi perbaikan atau persetujuan atas dokumen rencana yang d
 
 ### Pasal 10
 
-(1) Tarif ditetapkan oleh Pemerintah Pusat atau Pemerintah Daerah sesuai dengan kewenangannya dengan JDIH Kementerian PUPR memperhatikan kemampuan daya beli masyarakat/pelanggan.
+(1) Tarif ditetapkan oleh Pemerintah Pusat atau Pemerintah Daerah sesuai dengan kewenangannya dengan memperhatikan kemampuan daya beli masyarakat/pelanggan.
 
 (2) Dalam melakukan penetapan tarif Air Minum sebagaimana dimaksud pada ayat (1), disusun struktur tarif mengacu pada harga wajar sesuai ketentuan peraturan perundang-undangan mengenai tarif air minum BUMN atau tarif air minum BUMD.
 
@@ -328,7 +328,7 @@ g. penyelesaian perselisihan pelanggan.
 
 ### Pasal 14
 
-(1) Dalam hal memfasilitasi pelaporan dan/atau pengaduan masyarakat sebagaimana dimaksud dalam Pasal 13 ayat JDIH Kementerian PUPR (2), Badan usaha wajib menyediakan fasilitas informasi publik dan layanan pelanggan (customer service).
+(1) Dalam hal memfasilitasi pelaporan dan/atau pengaduan masyarakat sebagaimana dimaksud dalam Pasal 13 ayat (2), Badan usaha wajib menyediakan fasilitas informasi publik dan layanan pelanggan (customer service).
 
 (2) Fasilitas informasi publik sebagaimana dimaksud pada ayat (1) dapat diberikan dalam bentuk laman (website) dan/atau papan pengumuman.
 
@@ -348,7 +348,7 @@ Masyarakat berkewajiban untuk memelihara aset SPAM bersama Bagian ketiga Evaluas
 
 (1) Evaluasi Penyelenggaraan SPAM oleh Badan Usaha dilaksanakan oleh Pemerintah pusat atau Pemerintah daerah terhadap kinerja pemenuhan standar kualitas, kuantitas dan kontinuitas pelaksanaan penyelenggaraan SPAM untuk memenuhi kebutuhan sendiri oleh Badan Usaha.
 
-(2) Pelaksanaan penyelenggaraan SPAM untuk memenuhi kebutuhan sendiri oleh Badan Usaha yang kinerjanya JDIH Kementerian PUPR tidak memenuhi standar kualitas, kuantitas dan kontinuitas sebagaimana dimaksud pada ayat (1) berlaku ketentuan:
+(2) Pelaksanaan penyelenggaraan SPAM untuk memenuhi kebutuhan sendiri oleh Badan Usaha yang kinerjanya tidak memenuhi standar kualitas, kuantitas dan kontinuitas sebagaimana dimaksud pada ayat (1) berlaku ketentuan:
 
 a. Diberikan teguran tertulis pertama untuk melakukan upaya perbaikan;
 
