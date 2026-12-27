@@ -235,8 +235,8 @@ window.TOPIK = [
   { key: 'hukum', nama: 'Hukum, Tata Kelola & Pengawasan Intern', ikon: '⚖️', warna: '#5c4a3d', ket: 'Hukum pidana, pemberantasan korupsi, administrasi pemerintahan, pengadaan, pertahanan, dan pengawasan intern Kemenkeu',
     sub: [
       { nama: 'Hukum pidana dan acara pidana', items: ['uu-1-2023', 'uu-1-2026', 'uu-20-2025', 'uu-44-2008'] },
-      { nama: 'Kekuasaan kehakiman, peradilan, dan penyelesaian sengketa', items: ['uu-48-2009', 'uu-2-1986', 'uu-8-2004', 'uu-49-2009', 'uu-30-1999', 'uu-37-2004', 'perma-1-2016', 'perma-2-2015', 'perma-4-2019', 'perma-7-2022', 'satu-uu-2-1986', 'satu-perma-2-2015', 'uu-9-2004', 'uu-51-2009', 'uu-5-1986', 'sema-6-1994'] },
-      { nama: 'Bantuan hukum dan advokat', items: [, 'pp-83-2008', 'permenkumham-4-2021', 'uu-16-2011'] },
+      { nama: 'Kekuasaan kehakiman, peradilan, dan penyelesaian sengketa', items: ['uu-48-2009', 'uu-2-1986', 'uu-8-2004', 'uu-49-2009', 'uu-30-1999', 'uu-37-2004', 'perma-1-2016', 'perma-2-2015', 'perma-4-2019', 'perma-7-2022', 'satu-uu-2-1986', 'satu-perma-2-2015', 'uu-9-2004', 'uu-51-2009', 'uu-5-1986', 'sema-6-1994', 'perma-6-2018'] },
+      { nama: 'Bantuan hukum dan advokat', items: [, 'pp-83-2008', 'permenkumham-4-2021', 'uu-16-2011', 'perma-1-2014'] },
       { nama: 'Pemberantasan korupsi', items: ['uu-31-1999', 'uu-28-1999', 'satu-uu-30-2002', 'uu-30-2002', 'uu-10-2015', 'uu-19-2019', 'perkpk-2-2014', 'perpres-54-2018'] },
       { nama: 'Administrasi pemerintahan', items: ['uu-30-2014', 'pp-71-2019', 'uu-25-2009', 'uu-17-2014', 'uu-42-2014', 'uu-2-2018', 'uu-13-2019', 'satu-uu-17-2014'] },
       { nama: 'Pengadaan barang/jasa pemerintah', items: ['satu-perpres-16-2018', 'perpres-16-2018', 'perpres-12-2021', 'perpres-46-2025'] },
