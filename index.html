@@ -1805,6 +1805,7 @@
             { id: 'uu-4-1996', level: 'uu-pp', num: 'UU 4/1996', year: 1996, title: 'Hak Tanggungan atas Tanah beserta Benda-Benda yang Berkaitan dengan Tanah', sub: '43 hal • IX BAB • 31 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
             { id: 'permen-atr-5-2020', level: 'lainnya', num: 'Permen ATR/BPN 5/2020', year: 2020, title: 'Pelayanan Hak Tanggungan Terintegrasi secara Elektronik', sub: '23 hal • VII BAB • 38 Pasal • mencabut Permen ATR/BPN 9/2019 • lampiran format surat pernyataan dan sertipikat HT-el diketik ulang dari gambar • teks asli PDF, dirapikan Claude', ready: true },
             { id: 'permen-atr-25-2016', level: 'lainnya', num: 'Permen ATR/BPN 25/2016', year: 2016, title: 'Persyaratan dan Tata Cara Pengenaan Tarif PNBP terhadap Pihak Tertentu', sub: '12 hal • 12 Pasal • mencabut Permen ATR/BPN 14/2016 • lampiran format permohonan dan daftar tarif pihak tertentu sebagai tabel • teks asli PDF, dirapikan Claude', ready: true },
+      { id: 'permen-atr-21-2020', level: 'lainnya', num: 'Permen ATR/BPN 21/2020', year: 2020, title: 'Penanganan dan Penyelesaian Kasus Pertanahan', sub: '71 hal • 14 BAB • 58 Pasal • dengan lampiran • teks asli PDF (konversi Python), dirapikan Claude; lampiran berupa format dan register, tabelnya perlu dicek dengan PDF', ready: true },
       { id: 'permen-atr-6-2018', level: 'lainnya', num: 'Permen ATR/BPN 6/2018', year: 2018, title: 'Pendaftaran Tanah Sistematis Lengkap', sub: '39 hal • 9 BAB • 48 Pasal • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
       { id: 'permen-atr-13-2017', level: 'lainnya', num: 'Permen ATR/BPN 13/2017', year: 2017, title: 'Tata Cara Blokir dan Sita', sub: '24 hal • 5 BAB • 45 Pasal • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
       { id: 'permen-atr-2-2017', level: 'lainnya', num: 'Permen ATR/BPN 2/2017', year: 2017, title: 'Tata Cara Pendaftaran Tanah Wakaf di Kementerian Agraria dan Tata Ruang-Badan Pertanahan Nasional', sub: '18 hal • 4 BAB • 16 Pasal • dengan lampiran • teks asli PDF (konversi Python), dirapikan Claude; lampiran berupa format keputusan', ready: true },
@@ -2308,6 +2309,7 @@
       { id: 'pp-23-2003', level: 'pp', num: 'PP 23/2003', year: 2003, title: 'Pengendalian Jumlah Kumulatif Defisit Anggaran Pendapatan dan Belanja Negara, dan Anggaran Pendapatan dan Belanja Daerah, serta Jumlah Kumulatif Pinjaman Pemerintah Pusat dan Pemerintah Daerah', sub: '10 hal • 5 BAB • 10 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'pp-66-2008', level: 'pp', num: 'PP 66/2008', year: 2008, title: 'Besaran Nilai Simpanan yang Dijamin Lembaga Penjamin Simpanan', sub: '5 hal • 3 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'pp-36-2023', level: 'pp', num: 'PP 36/2023', year: 2023, title: 'Devisa Hasil Ekspor dari Kegiatan Pengusahaan, Pengelolaan, dan/atau Pengolahan Sumber Daya Alam', sub: '22 hal • 9 BAB • 23 Pasal • dengan penjelasan • dikonversi agy dari gambar', ready: true },
+      { id: 'pp-12-2021', level: 'pp', num: 'PP 12/2021', year: 2021, title: 'Perubahan atas PP Nomor 14 Tahun 2016 tentang Penyelenggaraan Perumahan dan Kawasan Permukiman', sub: '71 hal • Pasal I–II • dengan penjelasan • disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dirapikan Claude', ready: true },
       { id: 'pp-42-2006', level: 'pp', num: 'PP 42/2006', year: 2006, title: 'Pelaksanaan UU Nomor 41 Tahun 2004 tentang Wakaf', sub: '47 hal • 11 BAB • 61 Pasal • dengan penjelasan • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
       { id: 'pp-37-1998', level: 'pp', num: 'PP 37/1998', year: 1998, title: 'Peraturan Jabatan Pejabat Pembuat Akta Tanah', sub: '36 hal • 9 BAB • 38 Pasal • dengan penjelasan • teks asli PDF (konversi Python dari tata letak), dirapikan Claude', ready: true },
       { id: 'pp-1-2011', level: 'pp', num: 'PP 1/2011', year: 2011, title: 'Penetapan dan Alih Fungsi Lahan Pertanian Pangan Berkelanjutan', sub: '32 hal • 4 BAB • 51 Pasal • dengan penjelasan • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
@@ -3120,7 +3122,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261228-42`;
+        s.src = `data/${folder}/${id}.js?v=20261228-44`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3369,6 +3371,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261227-49"></script>
+  <script src="assets/topik.js?p=20261227-50"></script>
 </body>
 </html>
