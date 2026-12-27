@@ -58,7 +58,9 @@ b. Nomor 23 Tahun 2017 tentang Perubahan Kedua atas Peraturan Menteri kesehatan 
 
 c. Nomor 5 Tahun 2018 tentang Perubahan Ketiga atas Peraturan Menteri Kesehatan Nomor 71 Tahun 2013 tentang Pelayanan Kesehatan pada Jaminan Kesehatan Nasional (Berita Negara Republik Indonesia Tahun 2018 Nomor 367);
 
-berbunyi sebagai berikut: **Pasal 6**
+berbunyi sebagai berikut:
+
+**Pasal 6**
 
 (1) Persyaratan yang harus dipenuhi sebagaimana dimaksud dalam Pasal 5 ayat (1), bagi Fasilitas Kesehatan tingkat pertama terdiri atas:
 
@@ -90,7 +92,9 @@ c. untuk klinik pratama atau yang setara harus memiliki:
 
 1. surat izin operasional;
 
-2. Surat Izin Praktik (SIP) bagi dokter/dokter gigi dan Surat Izin Praktik atau Surat Izin Kerja (SIP/SIK) bagi tenaga kesehatan lain; 3. Surat Izin Praktik Apoteker (SIPA) bagi apoteker dalam hal klinik menyelenggarakan pelayanan kefarmasian;
+2. Surat Izin Praktik (SIP) bagi dokter/dokter gigi dan Surat Izin Praktik atau Surat Izin Kerja (SIP/SIK) bagi tenaga kesehatan lain;
+
+3. Surat Izin Praktik Apoteker (SIPA) bagi apoteker dalam hal klinik menyelenggarakan pelayanan kefarmasian;
 
 4. Nomor Pokok Wajib Pajak (NPWP);
 
@@ -118,7 +122,9 @@ d. untuk rumah sakit kelas D pratama atau yang setara harus memiliki:
 
 ### Pasal II
 
-1. Ketentuan mengenai bukti pelaporan pengukuran indikator nasional mutu pelayanan kesehatan sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf a angka 5 ditetapkan oleh Menteri paling lambat 1 (satu) tahun sejak Peraturan Menteri ini mulai berlaku. 2. Praktik dokter, praktik dokter gigi, dan praktik dokter layanan primer harus memenuhi persyaratan bukti pelaporan pengukuran indikator nasional mutu pelayanan kesehatan sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf a angka 5 dalam jangka waktu paling lama 3 (tiga) tahun terhitung sejak Peraturan Menteri ini mulai berlaku.
+1. Ketentuan mengenai bukti pelaporan pengukuran indikator nasional mutu pelayanan kesehatan sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf a angka 5 ditetapkan oleh Menteri paling lambat 1 (satu) tahun sejak Peraturan Menteri ini mulai berlaku.
+
+2. Praktik dokter, praktik dokter gigi, dan praktik dokter layanan primer harus memenuhi persyaratan bukti pelaporan pengukuran indikator nasional mutu pelayanan kesehatan sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf a angka 5 dalam jangka waktu paling lama 3 (tiga) tahun terhitung sejak Peraturan Menteri ini mulai berlaku.
 
 3. Peraturan Menteri ini mulai berlaku pada tanggal diundangkan dan memiliki daya laku surut sejak 1 Januari 2021. Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
