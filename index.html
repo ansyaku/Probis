@@ -2642,6 +2642,8 @@
       { id: 'perpres-100-2020', level: 'perpres', num: 'Perpres 100/2020', year: 2020, title: 'Perubahan Ketiga atas Peraturan Presiden Nomor 19 Tahun 2005 tentang Pembiayaan Sekunder Perumahan', sub: '14 hal • Pasal I dan II (12 angka) • dengan penjelasan • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'perpres-99-2026', level: 'perpres', num: 'Perpres 99/2026', year: 2026, title: 'Kementerian Koordinator Bidang Hilirisasi dan Energi', sub: '18 hal • 8 BAB • 46 Pasal • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'perpres-132-2024', level: 'perpres', num: 'Perpres 132/2024', year: 2024, title: 'Pengelolaan Dana Perkebunan', sub: '18 hal • 34 Pasal • dari pindaian, OCR dibetulkan dengan gambar halaman, belum dikoreksi agy', ready: true },
+      { id: 'perpres-4-2016', level: 'perpres', num: 'Perpres 4/2016', year: 2016, title: 'Percepatan Pembangunan Infrastruktur Ketenagalistrikan', sub: '40 hal • 11 BAB • 47 Pasal • disusun ulang dari PDF pindaian (OCR ulang: Apple Vision + Tesseract), dirapikan Claude; belum dicocokkan per halaman', ready: true },
+      { id: 'perpres-46-2019', level: 'perpres', num: 'Perpres 46/2019', year: 2019, title: 'Pemberian Jaminan dan Subsidi Bunga oleh Pemerintah Pusat dalam rangka Percepatan Penyediaan Air Minum', sub: '15 hal • 6 BAB • 24 Pasal • disusun ulang dari PDF pindaian (OCR ulang: Apple Vision + Tesseract), dirapikan Claude; belum dicocokkan per halaman', ready: true },
       { id: 'perpres-89-2025', level: 'perpres', num: 'Perpres 89/2025', year: 2025, title: 'Perubahan Kedua atas Perpres Nomor 4 Tahun 2016 tentang Percepatan Pembangunan Infrastruktur Ketenagalistrikan', sub: '7 hal • Pasal I–II • pDF pindaian; teks disalin Claude dari gambar halaman, belum dikoreksi', ready: true },
       { id: 'perpres-14-2017', level: 'perpres', num: 'Perpres 14/2017', year: 2017, title: 'Perubahan atas Perpres Nomor 4 Tahun 2016 tentang Percepatan Pembangunan Infrastruktur Ketenagalistrikan', sub: '14 hal • Pasal I–II • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'perpres-7-2025', level: 'perpres', num: 'Perpres 7/2025', year: 2025, title: 'Perubahan atas Perpres Nomor 61 Tahun 2024 tentang Neraca Komoditas', sub: '21 hal • Pasal I–II • pindaian, disalin agy/Codex (belum dikoreksi)', ready: true },
@@ -3084,7 +3086,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261227-117`;
+        s.src = `data/${folder}/${id}.js?v=20261227-119`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3333,6 +3335,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261227-31"></script>
+  <script src="assets/topik.js?p=20261227-32"></script>
 </body>
 </html>
