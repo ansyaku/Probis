@@ -5,7 +5,7 @@ nomor: "Permen PKP Nomor 1 Tahun 2026"
 tahun: 2026
 judul: "Perubahan Kedua atas Permen PKP Nomor 5 Tahun 2025 tentang Besaran Penghasilan dan Kriteria MBR serta Persyaratan Kemudahan Pembangunan dan Perolehan Rumah"
 status: "Berlaku"
-catatan: "Teks asli PDF (konversi Python), dirapikan Claude. Naskah sumber masih berlabel 'Rancangan' walau telah ditandatangani 13 Januari 2026; tanggal pengundangan dan nomor Berita Negara kosong"
+catatan: "Teks asli PDF (konversi Python), dirapikan Claude. Naskah sumber masih berlabel “Rancangan” walau telah ditandatangani 13 Januari 2026; tanggal pengundangan dan nomor Berita Negara kosong"
 sumber_pdf: "Permen PKP Nomor 1 Tahun 2026 - Perubahan Kedua atas Permen PKP Nomor 5 Tahun 2025 tentang Besaran Penghasilan dan Kriteria MBR serta Persyaratan Kemudahan Pembangunan dan Perolehan Rumah.pdf"
 halaman: 4
 ---
