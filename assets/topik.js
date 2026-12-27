@@ -212,6 +212,11 @@ window.TOPIK = [
       { nama: 'Perkawinan', items: ['satu-uu-1-1974', 'uu-1-1974', 'uu-16-2019', 'pp-9-1975'] },
       { nama: 'Paspor dan dokumen perjalanan', items: ['permen-imipas-11-2026', 'permen-imipas-2-2026'] }
     ] },
+  { key: 'kebudayaan', nama: 'Kebudayaan', ikon: '🏛️', warna: '#6b4a8a', ket: 'Pemajuan kebudayaan, cagar budaya, dan register nasional cagar budaya',
+    sub: [
+      { nama: 'Pemajuan kebudayaan', items: ['uu-5-2017', 'pp-87-2021'] },
+      { nama: 'Cagar budaya', items: ['uu-11-2010', 'pp-1-2022'] }
+    ] },
   { key: 'usaha', nama: 'Ekonomi & Usaha', ikon: '🏭', warna: '#8a6a1d', ket: 'Cipta Kerja, penanaman modal, industri, perdagangan, persaingan usaha, dan ketenagakerjaan',
     sub: [
       { nama: 'Cipta Kerja', items: ['satu-uu-11-2020', 'uu-11-2020', 'perpu-2-2022', 'uu-6-2023', 'pp-9-2021'] },
