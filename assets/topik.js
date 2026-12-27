@@ -147,7 +147,7 @@ window.TOPIK = [
   { key: 'danantara', nama: 'Danantara', ikon: '🏢', warna: '#7a4a1d', ket: 'BUMN, Badan Pengelola Investasi Daya Anagata Nusantara, holding, dan penyertaan modal negara',
     sub: [
       { nama: 'Undang-Undang BUMN', items: ['satu-uu-19-2003', 'uu-19-2003', 'uu-1-2025', 'uu-16-2025', 'satu-uu-40-2007', 'uu-40-2007'] },
-      { nama: 'Tata kelola, organ, dan aset BUMN', items: ['perbpbumn-1-2026', 'permen-bumn-2-2023', 'permen-bumn-3-2023', 'pp-41-2003', 'pp-45-2005', 'permen-bumn-1-2023'] },
+      { nama: 'Tata kelola, organ, dan aset BUMN', items: ['perbpbumn-1-2026', 'permen-bumn-2-2023', 'permen-bumn-3-2023', 'pp-41-2003', 'pp-45-2005', 'permen-bumn-1-2023', 'pp-12-1998', 'pp-45-2001'] },
       { nama: 'Organisasi dan tata kelola Danantara', items: ['satu-pp-10-2025', 'pp-10-2025', 'pp-19-2026', 'pp-34-2025'] },
       { nama: 'Penyertaan modal negara dan holding', items: ['satu-pp-18-1973', 'satu-pp-35-2009', 'pp-16-2025', 'pp-15-2025', 'satu-pp-44-2005', 'pp-44-2005', 'pp-72-2016', 'pp-33-2005', 'pp-59-2009', 'satu-pp-66-2007', 'pp-66-2007', 'pp-75-2008', 'pp-53-2020', 'pp-18-1973', 'pp-15-2020', 'pp-20-2020', 'pp-67-2020', 'pp-72-2020', 'pp-102-2021', 'pp-60-2023', 'pp-16-2024', 'pp-43-2022', 'pp-51-2022', 'pp-63-2022', 'satu-pp-41-1970', 'pp-41-1970', 'pp-44-2023', 'pmk-146-2022', 'pp-95-2015'] },
       { nama: 'Lembaga Pengelola Investasi (INA)', items: ['pp-74-2020', 'pp-73-2020', 'pp-49-2021'] }
