@@ -2305,6 +2305,7 @@
       { id: 'pp-23-2003', level: 'pp', num: 'PP 23/2003', year: 2003, title: 'Pengendalian Jumlah Kumulatif Defisit Anggaran Pendapatan dan Belanja Negara, dan Anggaran Pendapatan dan Belanja Daerah, serta Jumlah Kumulatif Pinjaman Pemerintah Pusat dan Pemerintah Daerah', sub: '10 hal • 5 BAB • 10 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'pp-66-2008', level: 'pp', num: 'PP 66/2008', year: 2008, title: 'Besaran Nilai Simpanan yang Dijamin Lembaga Penjamin Simpanan', sub: '5 hal • 3 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'pp-36-2023', level: 'pp', num: 'PP 36/2023', year: 2023, title: 'Devisa Hasil Ekspor dari Kegiatan Pengusahaan, Pengelolaan, dan/atau Pengolahan Sumber Daya Alam', sub: '22 hal • 9 BAB • 23 Pasal • dengan penjelasan • dikonversi agy dari gambar', ready: true },
+      { id: 'pp-1-2011', level: 'pp', num: 'PP 1/2011', year: 2011, title: 'Penetapan dan Alih Fungsi Lahan Pertanian Pangan Berkelanjutan', sub: '32 hal • 4 BAB • 51 Pasal • dengan penjelasan • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
       { id: 'pp-24-2016', level: 'pp', num: 'PP 24/2016', year: 2016, title: 'Perubahan atas PP Nomor 37 Tahun 1998 tentang Peraturan Jabatan Pejabat Pembuat Akta Tanah', sub: '20 hal • Pasal I–II • dengan penjelasan • disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dirapikan Claude', ready: true },
       { id: 'pp-25-2018', level: 'pp', num: 'PP 25/2018', year: 2018, title: 'Perubahan atas PP Nomor 42 Tahun 2006 tentang Pelaksanaan UU Nomor 41 Tahun 2004 tentang Wakaf', sub: '13 hal • Pasal I–II • dengan penjelasan • disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dirapikan Claude', ready: true },
       { id: 'pp-224-1961', level: 'pp', num: 'PP 224/1961', year: 1961, title: 'Pelaksanaan Pembagian Tanah dan Pemberian Ganti Kerugian', sub: '17 hal • 9 BAB • 21 Pasal • dengan penjelasan • teks asli PDF (konversi Python dari tata letak), dirapikan Claude', ready: true },
@@ -2516,6 +2517,7 @@
       { id: 'uu-41-1999', level: 'uu-pp', num: 'UU 41/1999', year: 1999, title: 'Kehutanan', sub: '61 hal • XVII BAB • 84 Pasal • dengan penjelasan • dikoreksi Claude • diubah UU 19/2004 dan Perpu 2/2022 (Cipta Kerja, ditetapkan UU 6/2023); versi terbaru di Satu Naskah', ready: true },
       { id: 'uu-21-2014', level: 'uu-pp', num: 'UU 21/2014', year: 2014, title: 'Panas Bumi', sub: '61 hal • XII BAB • 88 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-41-2009', level: 'uu-pp', num: 'UU 41/2009', year: 2009, title: 'Perlindungan Lahan Pertanian Pangan Berkelanjutan', sub: '63 hal • XVIII BAB • 77 Pasal • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'uu-51-2009', level: 'uu-pp', num: 'UU 51/2009', year: 2009, title: 'Perubahan Kedua atas UU Nomor 5 Tahun 1986 tentang Peradilan Tata Usaha Negara', sub: '33 hal • Pasal I–II • dengan penjelasan • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
       { id: 'uu-9-2004', level: 'uu-pp', num: 'UU 9/2004', year: 2004, title: 'Perubahan atas UU Nomor 5 Tahun 1986 tentang Peradilan Tata Usaha Negara', sub: '29 hal • Pasal I–II • dengan penjelasan • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
       { id: 'uu-20-2011', level: 'uu-pp', num: 'UU 20/2011', year: 2011, title: 'Rumah Susun', sub: '82 hal • XIX BAB • 120 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-7-2014', level: 'uu-pp', num: 'UU 7/2014', year: 2014, title: 'Perdagangan', sub: '79 hal • XIX BAB • 122 Pasal • konversi Python, belum dikoreksi agy', ready: true },
@@ -3110,7 +3112,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261228-32`;
+        s.src = `data/${folder}/${id}.js?v=20261228-34`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3359,6 +3361,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261227-44"></script>
+  <script src="assets/topik.js?p=20261227-45"></script>
 </body>
 </html>
