@@ -5,7 +5,7 @@ nomor: "Perpres Nomor 4 Tahun 2016"
 tahun: 2016
 judul: "Percepatan Pembangunan Infrastruktur Ketenagalistrikan"
 status: "Berlaku"
-catatan: "Disusun ulang dari PDF pindaian (OCR ulang: Apple Vision + Tesseract), dirapikan Claude; belum dicocokkan per halaman"
+catatan: "Disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dicocokkan silang dengan salinan Codex; dirapikan Claude"
 sumber_pdf: "Perpres Nomor 4 Tahun 2016 - Percepatan Pembangunan Infrastruktur Ketenagalistrikan.pdf"
 halaman: 40
 ---
@@ -29,8 +29,6 @@ a. bahwa dalam rangka peningkatan pemenuhan kebutuhan tenaga listrik rakyat seca
 b. bahwa dalam rangka pelaksanaan pembangunan infrastruktur ketenagalistrikan sebagaimana dimaksud dalam huruf a, Pemerintah Pusat menugaskan kepada PT PLN (Persero) dengan memberikan dukungan berupa penjaminan, percepatan Perizinan dan Nonperizinan, penyediaan energi primer, tata ruang, penyediaan tanah, dan penyelesaian hambatan dan permasalahan, serta penyelesaian permasalahan hukum yang dihadapi;
 
 c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Presiden tentang Percepatan Pembangunan Infrastruktur Ketenagalistrikan;
-
-PUN tk 1G
 
 **Mengingat:**
 
@@ -66,7 +64,7 @@ Dalam Peraturan Presiden ini yang dimaksud dengan:
 
 5. Nonperizinan adalah segala bentuk pelayanan, fasilitas fiskal, data, dan informasi sesuai dengan ketentuan peraturan perundang-undangan.
 
-6. Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang Undang Dasar Negara Republik Indonesia Tahun 1945. pn
+6. Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
 
 7. Pemerintah Daerah adalah kepala daerah sebagai unsur penyelenggara pemerintahan daerah yang memimpin pelaksanaan urusan pemerintahan yang menjadi kewenangan daerah otonom.
 
@@ -80,7 +78,7 @@ Dalam Peraturan Presiden ini yang dimaksud dengan:
 
 12. Badan Penanaman Modal dan Pelayanan Terpadu Satu Pintu Provinsi yang selanjutnya disingkat BPMPTSP Provinsi adalah penyelenggara PTSP di provinsi.
 
-13. Badan Penanaman Modal dan Pelayanan Terpadu Satu Pintu Kabupaten/Kota yang selanjutnya disingkat BPMPTSP Kabupaten/Kota adalah penyelenggara PTSP di kabupaten/kota. 33 Cb 2),
+13. Badan Penanaman Modal dan Pelayanan Terpadu Satu Pintu Kabupaten/Kota yang selanjutnya disingkat BPMPTSP Kabupaten/Kota adalah penyelenggara PTSP di kabupaten/kota.
 
 ## BAB II — PENYELENGGARAAN PIK
 
@@ -103,8 +101,6 @@ Dalam Peraturan Presiden ini yang dimaksud dengan:
 ### Pasal 4
 
 (1) Pelaksanaan PIK oleh PT PLN (Persero) sebagaimana dimaksud dalam Pasal 3 ayat (1) dilakukan melalui:
-
-YA
 
 a. Swakelola; dan
 
@@ -130,13 +126,13 @@ c. tersedianya pasokan bahan bakar;
 
 d. pembangkit pemikul beban puncak (peaker) yang berfungsi mengontrol keandalan operasi; dan/atau
 
-e. pengembangan sistem isolated
+e. pengembangan sistem isolated.
 
 (2) Pelaksanaan PIK melalui Swakelola meliputi:
 
 a. pembangkit; dan/atau
 
-b. transmisi. an Hp,
+b. transmisi.
 
 ### Pasal 6
 
@@ -144,7 +140,7 @@ b. transmisi. an Hp,
 
 a. penyertaan modal negara;
 
-b. penerusan pinjaman dari pinjaman Pemerintah yang berasal dari Iuar negeri dan/atau dalam negeri;
+b. penerusan pinjaman dari pinjaman Pemerintah yang berasal dari luar negeri dan/atau dalam negeri;
 
 c. pinjaman PT PLN (Persero) dari lembaga keuangan;
 
@@ -166,8 +162,6 @@ d. pemanfaatan laba usaha perusahaan dengan menekan rasio pembayaran dividen (di
 
 (1) Dalam rangka pelaksanaan pinjaman oleh PT PLN (Persero) sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf c, Pemerintah Pusat menyediakan jaminan Pemerintah terhadap kewajiban pembayaran PT PLN (Persero).
 
-Pasi Pay N Eng, 22
-
 (2) Jaminan Pemerintah sebagaimana dimaksud pada ayat (1) bersifat jaminan penuh terhadap pembayaran kewajiban PT PLN (Persero) kepada pemberi pinjaman.
 
 (3) Permintaan jaminan Pemerintah sebagaimana dimaksud pada ayat (1) diajukan oleh Direktur Utama PT PLN (Persero) kepada menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara.
@@ -179,8 +173,6 @@ Pasi Pay N Eng, 22
 ### Pasal 8
 
 Dalam rangka pinjaman PT PLN (Persero) dari lembaga keuangan sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf c berupa pinjaman dari bank-bank badan usaha milik negara, menteri yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara dapat memfasilitasi pembentukan sindikasi bank.
-
-Tn, L
 
 **Bagian Ketiga — Pelaksanaan PIK melalui Kerja Sama Penyediaan Tenaga Listrik dengan Anak Perusahaan PT PLN (Persero)**
 
@@ -198,7 +190,7 @@ b. memiliki ketersediaan energi yang akan digunakan oleh PT PLN (Persero) dalam 
 
 ### Pasal 10
 
-(1) Pelaksanaan PIK melalui kerja sama penyediaan tenaga listrik dari anak perusahaan PT PLN (Persero), dapat diberikan jaminan Pemerintah. ag
+(1) Pelaksanaan PIK melalui kerja sama penyediaan tenaga listrik dari anak perusahaan PT PLN (Persero), dapat diberikan jaminan Pemerintah.
 
 (2) Jaminan Pemerintah sebagaimana dimaksud pada ayat (1) merupakan jaminan kelayakan usaha PT PLN (Persero) atas kewajiban finansialnya berdasarkan perjanjian jual beli tenaga listrik.
 
@@ -215,8 +207,6 @@ b. memiliki ketersediaan energi yang akan digunakan oleh PT PLN (Persero) dalam 
 ### Pasal 11
 
 Pelaksanaan PIK melalui kerja sama penyediaan tenaga listrik dengan PPL sebagaimana dimaksud dalam Pasal 4 ayat (2) huruf b dilakukan dalam hal:
-
-Pa
 
 a. membutuhkan pendanaan yang sangat besar;
 
@@ -238,7 +228,7 @@ f. terdapat beberapa PPL yang akan mengembangkan pembangkit di suatu wilayah ter
 
 (3) Permintaan jaminan Pemerintah sebagaimana dimaksud pada ayat (1) diajukan oleh Direktur Utama PT PLN (Persero) kepada menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara.
 
-(4) Permintaan jaminan Pemerintah sebagaimana dimaksud pada ayat (3) dilakukan sebelum dilaksanakannya proses pengadaan atas PIK yang bersangkutan. ·29,2
+(4) Permintaan jaminan Pemerintah sebagaimana dimaksud pada ayat (3) dilakukan sebelum dilaksanakannya proses pengadaan atas PIK yang bersangkutan.
 
 (5) Terhadap permintaan jaminan Pemerintah sebagaimana dimaksud pada ayat (3), menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara memberikan persetujuan prinsip dalam jangka waktu 25 (dua puluh lima) hari kerja sejak permohonan diterima dan dinyatakan lengkap.
 
@@ -256,7 +246,7 @@ b. menetapkan harga jual Energi Primer Ketenagalistrikan untuk operasional pemba
 
 ### Pasal 14
 
-(1) Pelaksanaan PIK dilakukan dengan mengutamakan pemanfaatan energi baru dan terbarukan dalam rangka mencapai sasaran proporsi energi baru dan terbarukan dalam bauran energi sesuai dengan ketentuan peraturan perundang-undangan di bidang energi. a3
+(1) Pelaksanaan PIK dilakukan dengan mengutamakan pemanfaatan energi baru dan terbarukan dalam rangka mencapai sasaran proporsi energi baru dan terbarukan dalam bauran energi sesuai dengan ketentuan peraturan perundang-undangan di bidang energi.
 
 (2) Dalam rangka pemanfaatan energi baru dan terbarukan sebagaimana dimaksud pada ayat (1), Pemerintah Pusat dan/atau Pemerintah Daerah dapat memberikan dukungan berupa:
 
@@ -286,8 +276,6 @@ b. pemberian preferensi harga; atau
 
 c. reverse engineering.
 
-Pan 3 21
-
 (3) Pelaksanaan penggunaan barang/jasa dalam negeri sebagaimana dimaksud pada ayat (2) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
 
 ### Pasal 16
@@ -300,7 +288,7 @@ Pan 3 21
 
 ### Pasal 17
 
-Dalam rangka meningkatkan penggunaan barang/jasa dalam negeri, menteri yang menyelenggarakan urusan pemerintahan di bidang perindustrian menetapkan standar spesifikasi dan standar harga komponen infrastruktur ketenagalistrikan yang diproduksi di dalam negeri. to. 4
+Dalam rangka meningkatkan penggunaan barang/jasa dalam negeri, menteri yang menyelenggarakan urusan pemerintahan di bidang perindustrian menetapkan standar spesifikasi dan standar harga komponen infrastruktur ketenagalistrikan yang diproduksi di dalam negeri.
 
 ## BAB V — PERIZINAN DAN NONPERIZINAN
 
@@ -326,13 +314,11 @@ e. izin mendirikan bangunan.
 
 (3) Kepala Badan Koordinasi Penanaman Modal menerbitkan Perizinan dan Nonperizinan sebagaimana dimaksud pada ayat (2) yang telah didelegasikan atau dilimpahkan oleh menteri atau kepala lembaga kepada Kepala Badan Koordinasi Penanaman Modal paling lambat 3 (tiga) hari kerja sejak diterimanya dokumen Perizinan secara lengkap dan benar kecuali yang diatur waktunya dalam undang-undang atau peraturan pemerintah.
 
-Rp, 2
-
 (4) Terhadap Perizinan dan Nonperizinan sebagaimana dimaksud pada ayat (2) yang menjadi kewenangan menteri atau kepala lembaga dan belum dilimpahkan kepada Kepala Badan Koordinasi Penanaman Modal, PTSP Pusat menyampaikan penyelesaian Perizinan dan Nonperizinan kepada menteri atau kepala lembaga.
 
 (5) Terhadap Perizinan dan Nonperizinan sebagaimana dimaksud pada ayat (2) yang menjadi kewenangan Pemerintah Daerah, Kepala Badan Koordinasi Penanaman Modal melalui PTSP Pusat menyampaikan penyelesaian Perizinan dan Nonperizinan kepada gubernur melalui BPMPTSP Provinsi atau bupati/walikota melalui BPMPTSP Kabupaten/Kota.
 
-(6) Menteri, kepala lembaga, gubernur, dan/atau bupati/walikota · memberikan rekomendasi yang diperlukan dalam pemberian Perizinan dan Nonperizinan sebagaimana dimaksud pada ayat (2) paling lambat 5 (lima) hari kerja sejak diterimanya dokumen Perizinan secara lengkap dan benar.
+(6) Menteri, kepala lembaga, gubernur, dan/atau bupati/walikota memberikan rekomendasi yang diperlukan dalam pemberian Perizinan dan Nonperizinan sebagaimana dimaksud pada ayat (2) paling lambat 5 (lima) hari kerja sejak diterimanya dokumen Perizinan secara lengkap dan benar.
 
 (7) PTSP Pusat melakukan penyelesaian Perizinan dan Nonperizinan sebagaimana dimaksud pada ayat (2) paling lambat 5 (lima) hari kerja sejak diajukan kepada PTSP Pusat secara lengkap dan benar.
 
@@ -372,21 +358,19 @@ c. persetujuan rencana teknis bangunan gedung.
 
 (1) Penetapan lokasi atau izin lokasi untuk PIK diberikan oleh PTSP Pusat, BPMPTSP Provinsi, atau BPMPTSP Kabupaten/Kota sesuai dengan kewenangannya berdasarkan pertimbangan teknis pertanahan.
 
-(2) Dalam hal PT PLN (Persero) atau PPL telah memperoleh hak atas tanah dan/atau izin pinjam pakai kawasan hutan, PT PLN (Persero) atau badan usaha tidak disyaratkan memperoleh izin lokasi. ar
+(2) Dalam hal PT PLN (Persero) atau PPL telah memperoleh hak atas tanah dan/atau izin pinjam pakai kawasan hutan, PT PLN (Persero) atau badan usaha tidak disyaratkan memperoleh izin lokasi.
 
-(3) Pertimbangan teknis pertanahan sebagaimana dimaksud pada ayat (1), diberikan oleh Kantor Pertanahan sesuai lokasi proyek
+(3) Pertimbangan teknis pertanahan sebagaimana dimaksud pada ayat (1), diberikan oleh Kantor Pertanahan sesuai lokasi proyek.
 
 ### Pasal 22
 
 (1) Dalam hal pertimbangan teknis pertanahan sebagaimana dimaksud dalam Pasal 21 ayat (3) telah diberikan, proses penetapan lokasi atau izin lokasi dilakukan setelah PT PLN (Persero) atau PPL menyampaikan komitmen pemohon Perizinan dan Nonperizinan untuk pemenuhan persyaratan teknis sebagaimana dimaksud dalam Pasal 20 ayat (5).
 
-(2) Dalam hal pertimbangan teknis pertanahan sebagaimana dimaksud dalam Pasal 21 ayat (3) telah diberikan dan menteri/ kepala lembaga, gubernur, dan bupati/walikota belum menetapkan Perizinan dan Nonperizinan dalam bentuk Perizinan dan Nonperizinan daftar pemenuhan persyaratan (checklist) sebagaimana dimaksud dalam Pasal 20 ayat (1), proses penetapan lokasi atau izin lokasi dilakukan bersamaan dengan proses penerbitan izin lingkungan, izin mendirikan bangunan, izin gangguan, dan persetujuan rencana teknis bangunan gedung melalui penggunaan data secara bersama (data sharing).
+(2) Dalam hal pertimbangan teknis pertanahan sebagaimana dimaksud dalam Pasal 21 ayat (3) telah diberikan dan menteri/kepala lembaga, gubernur, dan bupati/walikota belum menetapkan Perizinan dan Nonperizinan dalam bentuk Perizinan dan Nonperizinan daftar pemenuhan persyaratan (checklist) sebagaimana dimaksud dalam Pasal 20 ayat (1), proses penetapan lokasi atau izin lokasi dilakukan bersamaan dengan proses penerbitan izin lingkungan, izin mendirikan bangunan, izin gangguan, dan persetujuan rencana teknis bangunan gedung melalui penggunaan data secara bersama (data sharing).
 
 ### Pasal 23
 
 (1) Dalam hal lokasi PIK terdapat pada beberapa lokasi dalam satu wilayah kabupaten/kota namun merupakan satu kesatuan rangkaian PIK, Perizinan dan Nonperizinan cukup diberikan 1 (satu) kali untuk seluruh lokasi PIK oleh BPMPTSP Kabupaten/Kota.
-
-Pan N
 
 (2) Dalam hal lokasi PIK terdapat pada beberapa kabupaten/kota dalam satu wilayah provinsi, namun merupakan satu kesatuan rangkaian PIK, Perizinan dan Nonperizinan cukup diberikan 1 (satu) kali untuk seluruh lokasi PIK oleh BPMPTSP Provinsi.
 
@@ -397,10 +381,6 @@ Pan N
 (1) Dalam hal persyaratan Perizinan dan Nonperizinan yang disampaikan kepada bupati/walikota telah terpenuhi dan Perizinan dan Nonperizinan tidak diberikan dalam jangka waktu yang telah ditetapkan, Kepala Badan Koordinasi Penanaman Modal melalui PTSP Pusat menyampaikan kepada gubernur untuk pemberian sanksi administratif sesuai dengan ketentuan peraturan perundang-undangan di bidang pemerintahan daerah.
 
 (2) Dalam hal sanksi administratif telah dikenakan dan Perizinan dan Nonperizinan tidak diterbitkan oleh bupati/walikota sebagaimana dimaksud pada ayat (1), gubernur mengambil alih pemberian Perizinan dan Nonperizinan dimaksud.
-
-P:
-
-Ag, LL
 
 ### Pasal 25
 
@@ -420,7 +400,7 @@ c. izin mendirikan bangunan.
 
 (2) Dalam hal PIK berada pada kawasan hutan, selain mendapatkan Perizinan sebagaimana dimaksud pada ayat (1) juga perlu mendapatkan izin pinjam pakai kawasan hutan.
 
-(3) PTSP Pusat menerbitkan izin prinsip pembangunan/ konstruksi kepada PT PLN (Persero), anak perusahaan PT PLN (Persero), atau PPL yang telah mendapatkan Perizinan sebagaimana dimaksud pada ayat (1). tp, 2
+(3) PTSP Pusat menerbitkan izin prinsip pembangunan/konstruksi kepada PT PLN (Persero), anak perusahaan PT PLN (Persero), atau PPL yang telah mendapatkan Perizinan sebagaimana dimaksud pada ayat (1).
 
 ### Pasal 27
 
@@ -436,8 +416,6 @@ c. izin mendirikan bangunan.
 
 (1) Menteri/kepala lembaga wajib mendelegasikan atau melimpahkan wewenang pemberian Perizinan dan Nonperizinan terkait dengan pelaksanaan PIK kepada PTSP Pusat melalui Kepala Badan Koordinasi Penanaman Modal.
 
-Tn, 2
-
 (2) Gubernur atau bupati/walikota wajib mendelegasikan wewenang pemberian Perizinan dan Nonperizinan terkait dengan percepatan pelaksanaan PIK kepada Kepala BPMPTSP Provinsi atau Kepala BPMPTSP Kabupaten/Kota.
 
 (3) Perizinan dan Nonperizinan sebagaimana dimaksud pada ayat (1) dan ayat (2) dapat tidak didelegasikan atau dilimpahkan berdasarkan ketentuan peraturan perundang-undangan dan/atau pertimbangan teknis tidak dimungkinkan untuk didelegasikan atau dilimpahkan.
@@ -452,7 +430,7 @@ a. kompleksitas;
 
 b. keahlian tertentu; dan
 
-c. efisiensi dan efektifitas, dalam pemberian Perizinan dan Nonperizinan. 33 oi H4
+c. efisiensi dan efektifitas, dalam pemberian Perizinan dan Nonperizinan.
 
 (7) Terhadap Perizinan dan Nonperizinan yang dapat tidak didelegasikan atau dilimpahkan sebagaimana dimaksud pada ayat (3), menteri/kepala lembaga dan gubernur atau bupati/walikota:
 
@@ -470,7 +448,7 @@ b. menugaskan pejabat pada PTSP.
 
 (1) Izin yang diberikan sebelum Peraturan Presiden ini diundangkan, tetap berlaku sepanjang kegiatan yang dilakukan sesuai dengan izin yang diberikan.
 
-(2) Pengawasan terhadap pelaksanaan izin sebagaimana dimaksud pada ayat (1) dilakukan sesuai dengan ketentuan peraturan perundang-undangan. to, 4
+(2) Pengawasan terhadap pelaksanaan izin sebagaimana dimaksud pada ayat (1) dilakukan sesuai dengan ketentuan peraturan perundang-undangan.
 
 ### Pasal 30
 
@@ -486,7 +464,7 @@ Kepala Badan Koordinasi Penanaman Modal melaporkan perkembangan pelaksanaan Peri
 
 (3) Langkah-langkah teknis sebagaimana dimaksud pada ayat (2) dapat berupa perubahan Rencana Tata Ruang Wilayah, Rencana Detail Tata Ruang Daerah, atau Rencana Zonasi Wilayah Pesisir dan Pulau-Pulau Kecil sesuai dengan ketentuan peraturan perundang-undangan.
 
-(4) Dalam hal dilakukan perubahan Rencana Tata Ruang Wilayah, Rencana Detail Tata Ruang Daerah, atau Rencana Zonasi Wilayah Pesisir dan Pulau-Pulau Kecil sebagaimana dimaksud pada ayat (3), PT PLN (Persero), anak perusahaan PT PLN (Persero), atau PPL mengajukan usulan perubahan kepada kementerian/ lembaga dan/atau Pemerintah Daerah bersangkutan.
+(4) Dalam hal dilakukan perubahan Rencana Tata Ruang Wilayah, Rencana Detail Tata Ruang Daerah, atau Rencana Zonasi Wilayah Pesisir dan Pulau-Pulau Kecil sebagaimana dimaksud pada ayat (3), PT PLN (Persero), anak perusahaan PT PLN (Persero), atau PPL mengajukan usulan perubahan kepada kementerian/lembaga dan/atau Pemerintah Daerah bersangkutan.
 
 (5) Kementerian/lembaga dan/atau Pemerintah Daerah sebagaimana dimaksud pada ayat (4) dapat melakukan perubahan Rencana Tata Ruang Wilayah, Rencana Detail Tata Ruang Daerah, atau Rencana Zonasi Wilayah Pesisir dan Pulau-Pulau Kecil sesuai dengan ketentuan peraturan perundang-undangan.
 
@@ -510,7 +488,7 @@ Kepala Badan Koordinasi Penanaman Modal melaporkan perkembangan pelaksanaan Peri
 
 (2) Penyediaan tanah sebagaimana dimaksud pada ayat (1) dilakukan melalui pengadaan tanah berdasarkan ketentuan peraturan perundang-undangan di bidang pengadaan tanah bagi pembangunan untuk kepentingan umum dengan menggunakan waktu minimum.
 
-(3) Tanah untuk PIK yang telah ditetapkan lokasinya oleh gubernur, tidak dapat dilakukan pemindahan hak atas tanahnya oleh pemilik hak kepada pihak lain selain kepada Badan Pertanahan Nasional. an Pan T To. L
+(3) Tanah untuk PIK yang telah ditetapkan lokasinya oleh gubernur, tidak dapat dilakukan pemindahan hak atas tanahnya oleh pemilik hak kepada pihak lain selain kepada Badan Pertanahan Nasional.
 
 ### Pasal 34
 
@@ -518,13 +496,11 @@ Kepala Badan Koordinasi Penanaman Modal melaporkan perkembangan pelaksanaan Peri
 
 (2) Penetapan besarnya nilai jual beli atau tukar menukar atau cara lain yang disepakati kedua belah pihak sebagaimana dimaksud pada ayat (1) dilakukan berdasarkan hasil penilaian jasa Penilai atau Penilai Publik.
 
-(3) Dalam hal pemegang hak atas tanah sebagaimana dimaksud pada ayat (1) tidak menyetujui besaran hasil penilaian jasa Penilai atau Penilai Publik sebagaimana dimaksud · pada ayat (2), PT PLN (Persero), anak perusahaan PT PLN (Persero), atau PPL dapat menetapkan nilai jual beli atau tukar menukar atau cara lain yang disepakati kedua belah pihak berdasarkan skema analisis manfaat dan biaya (cost and benefit analysis) dengan tetap memperhatikan tata kelola yang baik (good governance).
+(3) Dalam hal pemegang hak atas tanah sebagaimana dimaksud pada ayat (1) tidak menyetujui besaran hasil penilaian jasa Penilai atau Penilai Publik sebagaimana dimaksud pada ayat (2), PT PLN (Persero), anak perusahaan PT PLN (Persero), atau PPL dapat menetapkan nilai jual beli atau tukar menukar atau cara lain yang disepakati kedua belah pihak berdasarkan skema analisis manfaat dan biaya (cost and benefit analysis) dengan tetap memperhatikan tata kelola yang baik (good governance).
 
 ### Pasal 35
 
 Dalam hal penyediaan tanah yang diperlukan untuk transmisi dan/atau gardu yang tidak dapat dilakukan pengadaannya sebagaimana dimaksud dalam Pasal 34, penyediaan tanah oleh PT PLN (Persero), anak perusahaan PT PLN (Persero), atau PPL dapat dilakukan melalui sewa, pinjam pakai, atau kerja sama dengan pemegang hak atas tanah berdasarkan kesepakatan kedua belah pihak.
-
-REPUBLIK INDONESIA.
 
 ### Pasal 36
 
@@ -558,7 +534,7 @@ c. kerja sama penyediaan infrastruktur atas Barang Milik Negara/Daerah berupa ta
 
 (2) Dalam hal penyelesaian hambatan dan permasalahan sebagaimana dimaksud pada ayat (1) bersifat mendesak untuk kepentingan dan kemanfaatan umum serta pelayanan publik, menteri/kepala lembaga atau Pemerintah Daerah mengambil diskresi sesuai dengan Asas-Asas Umum Pemerintahan yang Baik, berdasarkan alasan-alasan yang objektif, tidak menimbulkan konflik kepentingan, dan dilakukan dengan iktikad baik serta memperhatikan ketentuan peraturan perundang-undangan di bidang administrasi pemerintahan.
 
-(3) Pengambilan diskresi sebagaimana dimaksud pada ayat (2) termasuk dilakukan dalam rangka penanganan dampak sosial yang timbul dalam pelaksanaan PIK
+(3) Pengambilan diskresi sebagaimana dimaksud pada ayat (2) termasuk dilakukan dalam rangka penanganan dampak sosial yang timbul dalam pelaksanaan PIK.
 
 (4) Dalam hal tertentu pengambilan diskresi sebagaimana dimaksud pada ayat (2) dilakukan berdasarkan koordinasi dan pembahasan dengan kementerian/lembaga dan/atau Pemerintah Daerah.
 
@@ -566,7 +542,7 @@ c. kerja sama penyediaan infrastruktur atas Barang Milik Negara/Daerah berupa ta
 
 ### Pasal 39
 
-Dalam hal peraturan perundang-undangan belum mengatur atau tidak jelas mengatur kewenangan untuk penyelesaian hambatan dan permasalahan dalam pelaksanaan PIK, menteri/ kepala lembaga dan/atau Pemerintah Daerah berwenang untuk Psi Pan N Yg menetapkan dan/atau melakukan keputusan dan/atau tindakan yang diperlukan dalam rangka penyelesaian hambatan dan permasalahan dimaksud sepanjang sesuai dengan Asas-Asas Umum Pemerintahan yang Baik.
+Dalam hal peraturan perundang-undangan belum mengatur atau tidak jelas mengatur kewenangan untuk penyelesaian hambatan dan permasalahan dalam pelaksanaan PIK, menteri/kepala lembaga dan/atau Pemerintah Daerah berwenang untuk menetapkan dan/atau melakukan keputusan dan/atau tindakan yang diperlukan dalam rangka penyelesaian hambatan dan permasalahan dimaksud sepanjang sesuai dengan Asas-Asas Umum Pemerintahan yang Baik.
 
 ### Pasal 40
 
@@ -578,8 +554,6 @@ Dalam hal peraturan perundang-undangan belum mengatur atau tidak jelas mengatur 
 
 (4) Dalam hal pengambilan langkah-langkah penyelesaian hambatan dan permasalahan sebagaimana dimaksud pada ayat (1) terdapat permasalahan hukum, penyelesaiannya dilakukan dengan mendahulukan pelaksanaan ketentuan peraturan perundang-undangan di bidang perseroan terbatas.
 
-Pan BA
-
 ## BAB IX — PENYELESAIAN PERMASALAHAN HUKUM DALAM PELAKSANAAN PIK
 
 ### Pasal 41
@@ -590,7 +564,7 @@ Pan BA
 
 a. menteri yang menyelenggarakan urusan pemerintahan di bidang energi dan sumber daya mineral sebagai pembina teknis penyelenggaraan PIK sebagaimana dimaksud dalam Pasal 3 ayat (2) dalam hal laporan menyangkut pelaksanaan teknis PIK; atau
 
-b. menteri yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara sebagai pembina korporasi dan manajemen penyelenggaraan PIK sebagaimana dimaksud dalam Pasal 3 ayat (3) dalam hal laporan menyangkut pelaksanaan korporasi dan manajemen penyelenggaraan PIK. 3 ob ·29.
+b. menteri yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara sebagai pembina korporasi dan manajemen penyelenggaraan PIK sebagaimana dimaksud dalam Pasal 3 ayat (3) dalam hal laporan menyangkut pelaksanaan korporasi dan manajemen penyelenggaraan PIK.
 
 ### Pasal 42
 
@@ -601,8 +575,6 @@ b. menteri yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik
 a. menteri yang menyelenggarakan urusan pemerintahan di bidang energi dan sumber daya mineral sebagai pembina teknis penyelenggaraan PIK sebagaimana dimaksud dalam Pasal 3 ayat (2) dalam hal laporan menyangkut pelaksanaan teknis PIK; atau
 
 b. menteri yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara sebagai pembina korporasi dan manajemen penyelenggaraan PIK sebagaimana dimaksud dalam Pasal 3 ayat (3) dalam hal laporan menyangkut pelaksanaan korporasi dan manajemen penyelenggaraan PIK.
-
-Ps s YG 1" O.
 
 ### Pasal 43
 
@@ -622,9 +594,9 @@ c. tindak pidana yang bukan bersifat administratif.
 
 (5) Dalam hal hasil pemeriksaan Aparat Pengawasan Intern Pemerintah berupa kesalahan administrasi yang menimbulkan kerugian negara sebagaimana dimaksud pada ayat (3) huruf b, penyelesaian dilakukan melalui penyempurnaan administrasi dan pengembalian kerugian negara paling lama 10 (sepuluh) hari kerja sejak hasil pemeriksaan Aparat Pengawasan Intern Pemerintah disampaikan.
 
-(6) Penyelesaian hasil pemeriksaan Aparat Pengawasan Intern Pemerintah sebagaimana dimaksud pada ayat (4) dan ayat (S5) disampaikan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang energi dan sumber daya mineral atau menteri yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara kepada Kejaksaan Agung atau Kepolisian Negara Republik Indonesia sebagaimana dimaksud pada ayat (2) paling lama 5 (lima) hari kerja. a Es Th
+(6) Penyelesaian hasil pemeriksaan Aparat Pengawasan Intern Pemerintah sebagaimana dimaksud pada ayat (4) dan ayat (5) disampaikan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang energi dan sumber daya mineral atau menteri yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara kepada Kejaksaan Agung atau Kepolisian Negara Republik Indonesia sebagaimana dimaksud pada ayat (2) paling lama 5 (lima) hari kerja.
 
-(7) Dalam hal hasil pemeriksaan Aparat Pengawasan Intern Pemerintah berupa tindak pidana yang bukan bersifat administratif sebagaimana dimaksud pada ayat (3) huruf C, menteri yang menyelenggarakan urusan pemerintahan di bidang energi dan sumber daya mineral atau menteri yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara dalam jangka waktu paling lama 5 (lima) hari kerja wajib menyampaikan kepada Kejaksaan Agung atau Kepolisian Negara Republik Indonesia sebagaimana dimaksud pada ayat (2), untuk ditindaklanjuti sesuai dengan ketentuan peraturan perundang-undangan.
+(7) Dalam hal hasil pemeriksaan Aparat Pengawasan Intern Pemerintah berupa tindak pidana yang bukan bersifat administratif sebagaimana dimaksud pada ayat (3) huruf c, menteri yang menyelenggarakan urusan pemerintahan di bidang energi dan sumber daya mineral atau menteri yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara dalam jangka waktu paling lama 5 (lima) hari kerja wajib menyampaikan kepada Kejaksaan Agung atau Kepolisian Negara Republik Indonesia sebagaimana dimaksud pada ayat (2), untuk ditindaklanjuti sesuai dengan ketentuan peraturan perundang-undangan.
 
 ## BAB X — KETENTUAN LAIN-LAIN
 
@@ -642,7 +614,7 @@ b. Keputusan Presiden Nomor 39 Tahun 1991 tentang Koordinasi Pengelolaan Pinjama
 
 (1) Untuk mendukung pelaksanaan PIK, dibentuk Tim Koordinasi Pelaksanaan PIK yang selanjutnya disebut Tim Koordinasi.
 
-(2) Tim Koordinasi sebagaimana dimaksud pada ayat (1) dibentuk oleh menteri yang menyelenggarakan koordinasi urusan pemerintahan di bidang perekonomian, dengan keanggotaan terdiri atas wakil dari kementerian yang menyelenggarakan koordinasi urusan pemerintahan di bidang kemaritiman, kementerian yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangunan nasional, kementerian yang menyelenggarakan urusan pemerintahan di bidang dalam negeri, kementerian yang menyelenggarakan urusan pemerintahan di bidang keuangan negara, kementerian yang menyelenggarakan urusan pemerintahan di bidang energi dan sumber daya mineral, kementerian yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara, kementerian yang menyelenggarakan urusan pemerintahan di bidang perindustrian, kementerian yang Pa TA F9. 2 menyelenggarakan urusan pemerintahan di bidang agraria dan tata ruang, kementerian yang menyelenggarakan urusan pemerintahan di bidang lingkungan hidup dan kehutanan, lembaga yang menyelenggarakan urusan pemerintahan di bidang koordinasi penanaman modal, lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan keuangan dan pembangunan, dan Sekretariat Kabinet, serta instansi terkait lainnya.
+(2) Tim Koordinasi sebagaimana dimaksud pada ayat (1) dibentuk oleh menteri yang menyelenggarakan koordinasi urusan pemerintahan di bidang perekonomian, dengan keanggotaan terdiri atas wakil dari kementerian yang menyelenggarakan koordinasi urusan pemerintahan di bidang kemaritiman, kementerian yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangunan nasional, kementerian yang menyelenggarakan urusan pemerintahan di bidang dalam negeri, kementerian yang menyelenggarakan urusan pemerintahan di bidang keuangan negara, kementerian yang menyelenggarakan urusan pemerintahan di bidang energi dan sumber daya mineral, kementerian yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara, kementerian yang menyelenggarakan urusan pemerintahan di bidang perindustrian, kementerian yang menyelenggarakan urusan pemerintahan di bidang agraria dan tata ruang, kementerian yang menyelenggarakan urusan pemerintahan di bidang lingkungan hidup dan kehutanan, lembaga yang menyelenggarakan urusan pemerintahan di bidang koordinasi penanaman modal, lembaga yang menyelenggarakan urusan pemerintahan di bidang pengawasan keuangan dan pembangunan, dan Sekretariat Kabinet, serta instansi terkait lainnya.
 
 (3) Tim Koordinasi sebagaimana dimaksud pada ayat (1) mempunyai tugas melakukan koordinasi dan memberikan bantuan yang diperlukan untuk kelancaran pelaksanaan PIK.
 
@@ -658,14 +630,14 @@ PT PLN (Persero) wajib menyampaikan laporan secara berkala setiap 6 (enam) bulan
 
 Peraturan Presiden ini mulai berlaku pada tanggal diundangkan.
 
-Pan 1G Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
+Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
 
 Ditetapkan di Jakarta
 pada tanggal 8 Januari 2016
 
 PRESIDEN REPUBLIK INDONESIA,
 
-ttd
+ttd.
 
 JOKO WIDODO
 

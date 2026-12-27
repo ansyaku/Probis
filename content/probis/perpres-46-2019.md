@@ -5,7 +5,7 @@ nomor: "Perpres Nomor 46 Tahun 2019"
 tahun: 2019
 judul: "Pemberian Jaminan dan Subsidi Bunga oleh Pemerintah Pusat dalam rangka Percepatan Penyediaan Air Minum"
 status: "Berlaku"
-catatan: "Disusun ulang dari PDF pindaian (OCR ulang: Apple Vision + Tesseract), dirapikan Claude; belum dicocokkan per halaman"
+catatan: "Disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dicocokkan silang dengan salinan Codex; dirapikan Claude"
 sumber_pdf: "Perpres Nomor 46 Tahun 2019 - Pemberian Jaminan dan Subsidi Bunga oleh Pemerintah Pusat dalam rangka Percepatan Penyediaan Air Minum.pdf"
 halaman: 15
 ---
@@ -24,15 +24,13 @@ halaman: 15
 
 **Menimbang:**
 
-a. bahwa dalam rangka percepatan penyediaan air minum bagi penduduk dan untuk mendorong pencapaian akses aman 100· (seratus persen) air minum, perlu diberikan akses pembiayaan bagi Perusahaan Daerah air minum (PDAM) untuk memperoleh kredit investasi dari perbankan nasional,
+a. bahwa dalam rangka percepatan penyediaan air minum bagi penduduk dan untuk mendorong pencapaian akses aman 100% (seratus persen) air minum, perlu diberikan akses pembiayaan bagi Perusahaan Daerah Air Minum (PDAM) untuk memperoleh kredit investasi dari perbankan nasional;
 
 b. bahwa untuk mendorong perbankan nasional dalam memberikan kredit investasi kepada PDAM, masih diperlukan pemberian jaminan dan subsidi bunga oleh Pemerintah Pusat atas kewajiban pembayaran kredit investasi PDAM kepada bank;
 
-c. bahwa Pemerintah Pusat dalam rangka pemberian jaminan dan subsidi bunga diperlukan adanya komitmen dari PDAM untuk memenuhi target indikator kinerja utama dan adanya upaya Pemerintah Daerah untuk melakukan perbaikan manajemen PDAM:
+c. bahwa Pemerintah Pusat dalam rangka pemberian jaminan dan subsidi bunga diperlukan adanya komitmen dari PDAM untuk memenuhi target indikator kinerja utama dan adanya upaya Pemerintah Daerah untuk melakukan perbaikan manajemen PDAM;
 
 d. bahwa Peraturan Presiden Nomor 29 tahun 2009 tentang Pemberian Jaminan dan Subsidi Bunga oleh Pemerintah Pusat dalam Rangka Percepatan Penyediaan Air Minum tidak mengatur tentang ketentuan sebagaimana dimaksud dalam pertimbangan huruf c, sehingga perlu diganti;
-
-Pad
 
 e. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, dan huruf d, perlu menetapkan Peraturan Presiden tentang Pemberian Jaminan dan Subsidi Bunga oleh Pemerintah Pusat dalam rangka Percepatan Penyediaan Air Minum;
 
@@ -49,8 +47,6 @@ e. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, h
 5. Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan kedua atas Undang-Undang Nomor 23 Tahun 2014 Tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);
 
 6. Peraturan Pemerintah Nomor 122 Tahun 2015 tentang Sistem Penyediaan Air Minum (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 345, Tambahan Lembaran Negara Republik Indonesia Nomor 5802).
-
-IS
 
 **MEMUTUSKAN:**
 
@@ -72,11 +68,11 @@ Dalam Peraturan Presiden ini yang dimaksud dengan:
 
 4. Dana Alokasi Umum, yang selanjutnya disebut DAU adalah dana yang bersumber dari pendapatan Anggaran Pendapatan dan Belanja Negara yang dialokasikan dengan tujuan pemerataan kemampuan keuangan antar-Daerah untuk mendanai kebutuhan Daerah dalam rangka pelaksanaan Desentralisasi.
 
-5. Dana Bagi Hasil, yang selanjutnya disebut DBH adalah dana yang bersumber dari pendapatan Anggaran Pendapatan dan Belanja Negara yang dialokasikan kepada Daerah penghasil berdasarkan angka persentase tertentu dengan tujuan mengurangi ketimpangan kemampuan keuangan antara Pemerintah Pusat dan Daerah. an ya 3:
+5. Dana Bagi Hasil, yang selanjutnya disebut DBH adalah dana yang bersumber dari pendapatan Anggaran Pendapatan dan Belanja Negara yang dialokasikan kepada Daerah penghasil berdasarkan angka persentase tertentu dengan tujuan mengurangi ketimpangan kemampuan keuangan antara Pemerintah Pusat dan Daerah.
 
-6. Jaminan · Pemerintah Pusat, adalah jaminan yang diberikan oleh Pemerintah Pusat kepada bank pemberi kredit sehubungan dengan pembayaran kembali pokok kredit investasi PDAM yang telah jatuh tempo sebesar 70% (tujuh puluh persen).
+6. Jaminan Pemerintah Pusat, adalah jaminan yang diberikan oleh Pemerintah Pusat kepada bank pemberi kredit sehubungan dengan pembayaran kembali pokok kredit investasi PDAM yang telah jatuh tempo sebesar 70% (tujuh puluh persen).
 
-7. Subsidi Bunga adalah subsidi yang diberikan oleh Pemerintah Pusat terhadap bunga atas kredit investasi yang disalurkan bank kepada PDAM
+7. Subsidi Bunga adalah subsidi yang diberikan oleh Pemerintah Pusat terhadap bunga atas kredit investasi yang disalurkan bank kepada PDAM.
 
 ### Pasal 2
 
@@ -130,19 +126,19 @@ c. kesediaan PDAM untuk memenuhi target Indikator Kinerja Utama (IKU) PDAM dalam
 
 d. kesediaan gubernur atau bupati/wali kota melakukan perbaikan manajemen PDAM sesuai rekomendasi Pemerintah Pusat, baik finansial maupun non finansial dalam hal PDAM tidak memenuhi target indikator kinerja utama yang ditetapkan sebagaimana dimaksud pada huruf c;
 
-e. kesediaan gubernur atau bupati/wali kota memberikan dukungan kepada PDAM untuk memastikan penyelesaian utang kepada Pemerintah Pusat dalam bentuk penyertaan modal Pemerintah Daerah dan/atau bentuk dukungan lainnya sesuai dengan peraturan perundang-undangan, termasuk mengambil alih kewajiban PDAM kepada Pemerintah Pusat, dan
+e. kesediaan gubernur atau bupati/wali kota memberikan dukungan kepada PDAM untuk memastikan penyelesaian utang kepada Pemerintah Pusat dalam bentuk penyertaan modal Pemerintah Daerah dan/atau bentuk dukungan lainnya sesuai dengan peraturan perundang-undangan, termasuk mengambil alih kewajiban PDAM kepada Pemerintah Pusat; dan
 
 f. kesediaan gubernur atau bupati/wali kota untuk dilakukan pemotongan DAU dan/atau DBH dalam rangka penyelesaian kewajiban PDAM kepada Pemerintah Pusat yang dialihkan menjadi kewajiban Pemerintah Daerah.
 
-(3) Gubernur atau bupati/wali kota dalam menandatangani perjanjian induk (umbrella agreement) sebagaimana dimaksud pada ayat (1) wajib mendapatkan persetujuan Dewan Perwakilan Rakyat Daerah mengenai dukungan Pemerintah Daerah dalam program pinjaman bersubsidi dan penjaminan serta pemotongan DAU dan/atau DBH . s3 Ia
+(3) Gubernur atau bupati/wali kota dalam menandatangani perjanjian induk (umbrella agreement) sebagaimana dimaksud pada ayat (1) wajib mendapatkan persetujuan Dewan Perwakilan Rakyat Daerah mengenai dukungan Pemerintah Daerah dalam program pinjaman bersubsidi dan penjaminan serta pemotongan DAU dan/atau DBH.
 
 ### Pasal 7
 
 (1) Guna memperoleh jaminan Pemerintah Pusat sebagaimana dimaksud dalam Pasal 2 ayat (1) huruf (a) dalam perjanjian kredit investasi antara bank dengan PDAM paling sedikit memuat ketentuan sebagai berikut:
 
-a kewajiban PDAM untuk membuka rekening pada bank pemberi kredit investasi, atau bank yang ditunjuk oleh bank pemberi kredit investasi untuk keperluan transaksi penerimaan dan pengeluaran PDAM: dan
+a. kewajiban PDAM untuk membuka rekening pada bank pemberi kredit investasi, atau bank yang ditunjuk oleh bank pemberi kredit investasi untuk keperluan transaksi penerimaan dan pengeluaran PDAM; dan
 
-b. hak bank pemberi kredit investasi, atau bank yang ditunjuk oleh bank pemberi kredit investasi untuk memblokir dana sebesar kewajiban yang akan jatuh tempo, dan selanjutnya mendebet langsung , dana yang diblokir tersebut.
+b. hak bank pemberi kredit investasi, atau bank yang ditunjuk oleh bank pemberi kredit investasi untuk memblokir dana sebesar kewajiban yang akan jatuh tempo, dan selanjutnya mendebet langsung dana yang diblokir tersebut.
 
 (2) Pembukaan rekening untuk keperluan transaksi penerimaan dan pengeluaran PDAM sebagaimana dimaksud pada ayat (1) huruf a dimaksudkan untuk memastikan ketersediaan dana pembayaran kembali kredit PDAM kepada bank.
 
@@ -153,8 +149,6 @@ b. hak bank pemberi kredit investasi, atau bank yang ditunjuk oleh bank pemberi 
 2) Menteri yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum memberikan rekomendasi dan pedoman teknis kelayakan proyek investasi yang diajukan oleh PDAM.
 
 (3) Ketentuan lebih lanjut mengenai pemberian rekomendasi dan pedoman teknis sebagaimana dimaksud pada ayat (2) diatur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum.
-
-Pai Hita
 
 ### Pasal 9
 
@@ -174,8 +168,6 @@ Pai Hita
 
 (4) Pelaksanaan pembayaran jaminan Pemerintah Pusat sebanyak 70% (tujuh puluh persen) sebagaimana dimaksud pada ayat (1) diperhitungkan sebagai utang PDAM kepada Pemerintah Pusat.
 
-Ta a:·
-
 ### Pasal 11
 
 Setiap pembayaran jaminan Pemerintah Pusat kepada bank harus didasarkan pada perjanjian penyelesaian utang antara PDAM dan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan.
@@ -186,7 +178,7 @@ Setiap pembayaran jaminan Pemerintah Pusat kepada bank harus didasarkan pada per
 
 (2) Dalam hal:
 
-a. Pemerintah Daerah tidak memberikan dukungan kepada PDAM dalam menyelesaikan pembayaran penyelesaian utang kepada Pemerintah · Pusat; dan/atau
+a. Pemerintah Daerah tidak memberikan dukungan kepada PDAM dalam menyelesaikan pembayaran penyelesaian utang kepada Pemerintah Pusat; dan/atau
 
 b. Pemerintah Daerah gagal memastikan kemampuan PDAM untuk memenuhi pembayaran penyelesaian utang kepada Pemerintah Pusat, kewajiban pembayaran penyelesaian utang PDAM beralih kepada Pemerintah Daerah.
 
@@ -194,11 +186,9 @@ b. Pemerintah Daerah gagal memastikan kemampuan PDAM untuk memenuhi pembayaran p
 
 ### Pasal 13
 
-Ketentuan lebih lanjut mengenai tata cara pemberian jaminan Pemerintah Pusat sebagaimana dimaksud pada Pasal 5, tata cara penyampaian tagihan dan pelaksanaan pembayaran sebagaimana dimaksud pada Pasal 10 ayat (2) dan ayat (3) serta mekanisme pemotongan DAU dan/atau DBH sebagaimana dimaksud pada Pasal 12 ayat (3) diatur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di Bidang Keuangan.
+Ketentuan lebih lanjut mengenai tata cara pemberian jaminan Pemerintah Pusat sebagaimana dimaksud pada Pasal 5, tata cara penyampaian tagihan dan pelaksanaan pembayaran sebagaimana dimaksud pada Pasal 10 ayat (2) dan ayat (3) serta mekanisme pemotongan DAU dan/atau DBH sebagaimana dimaksud pada Pasal 12 ayat (3) diatur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan.
 
-BAB I ..
-
-Pasi an BAB ill SUBSIDI BUNGA DAN TINGKAT BUNGA
+## BAB III — SUBSIDI BUNGA DAN TINGKAT BUNGA
 
 ### Pasal 14
 
@@ -214,7 +204,7 @@ a. tingkat bunga sebesar imbal hasil rata-rata tertimbang hasil lelang SPN 12 Bu
 
 b. selisih bunga di atas imbal hasil rata-rata tertimbang hasil lelang SPN 12 Bulan paling tinggi sebesar 5% (lima persen) menjadi subsidi yang ditanggung Pemerintah Pusat.
 
-(2) Dalam hal terjadi perubahan kebijakan yang menyebabkan tingkat bunga sebagaimana dimaksud pada ayat (1) tidak dapat dilakukan, Menteri Keuangan dapat melakukan peninjauan kembali tingkat bunga dan/atau perubahan acuan suku bunga sebagaimana dimaksud pada ayat (1). 5g 3, Ag
+(2) Dalam hal terjadi perubahan kebijakan yang menyebabkan tingkat bunga sebagaimana dimaksud pada ayat (1) tidak dapat dilakukan, Menteri Keuangan dapat melakukan peninjauan kembali tingkat bunga dan/atau perubahan acuan suku bunga sebagaimana dimaksud pada ayat (1).
 
 (3) Ketentuan lebih lanjut mengenai peninjauan kembali tingkat bunga dan/atau perubahan acuan suku bunga sebagaimana dimaksud pada ayat (2) diatur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan.
 
@@ -234,9 +224,9 @@ Ketentuan lebih lanjut mengenai mekanisme pemberian dan pembayaran subsidi bunga
 
 ### Pasal 19
 
-(1) Pemantauan dan evaluasi atas pemberian jaminan dan subsidi bunga kepada PDAM dalam rangka percepatan penyediaan air minum dilakukan oleh tim koordinasi yang dibentuk oleh menteri yang membidangi koordinator bidang perekonomian 3: 7
+(1) Pemantauan dan evaluasi atas pemberian jaminan dan subsidi bunga kepada PDAM dalam rangka percepatan penyediaan air minum dilakukan oleh tim koordinasi yang dibentuk oleh menteri yang membidangi koordinator bidang perekonomian.
 
-(2) Tim koordinasi sebagaimana dimaksud pada ayat (1) paling sedikit terdiri dari kementerian yang menyelenggarakan koordinasi, sinkronisasi, dan pengendalian urusan kementerian dalam penyelenggaraan pemerintahan di bidang perekonomian kementerian yang menyelenggarakan urusan pemerintahan dalam negeri, kementerian yang menyelenggarakan urusan pemerintahan di bidang keuangan, kementerian yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum, kementerian yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangunan nasional, dan badan yang menyelenggarakan urusan pemerintahan di bidang pengawasan keuangan. . negara/ daerah dan pembangunan.
+(2) Tim koordinasi sebagaimana dimaksud pada ayat (1) paling sedikit terdiri dari kementerian yang menyelenggarakan koordinasi, sinkronisasi, dan pengendalian urusan kementerian dalam penyelenggaraan pemerintahan di bidang perekonomian, kementerian yang menyelenggarakan urusan pemerintahan dalam negeri, kementerian yang menyelenggarakan urusan pemerintahan di bidang keuangan, kementerian yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum, kementerian yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangunan nasional, dan badan yang menyelenggarakan urusan pemerintahan di bidang pengawasan keuangan. negara/daerah dan pembangunan.
 
 (3) Tim koordinasi sebagaimana dimaksud pada ayat (1) mempunyai tugas sebagai berikut:
 
@@ -249,8 +239,6 @@ c. melaksanakan pemantauan, evaluasi dan pengawasan atas pelaksanaan penjaminan 
 (4) Dalam melaksanakan tugas, tim koordinasi dapat meminta bantuan Kantor Akuntan Publik, atau Badan Pengawasan Keuangan dan Pembangunan untuk melakukan audit keuangan atas pekerjaan yang dibiayai dengan kredit investasi.
 
 (5) Pembentukan tim koordinasi oleh menteri yang menyelenggarakan koordinasi, sinkronisasi, dan pengendalian urusan kementerian dalam penyelenggaraan pemerintahan di bidang perekonomian, paling lambat 3 (tiga) bulan sejak Peraturan Presiden ini diterbitkan.
-
-MN s Ag
 
 (6) Ketentuan mengenai susunan organisasi, dan tata kerja tim koordinasi diatur dengan peraturan menteri yang menyelenggarakan koordinasi, sinkronisasi, dan pengendalian urusan kementerian dalam penyelenggaraan pemerintahan di bidang perekonomian.
 
@@ -269,8 +257,6 @@ MN s Ag
 ### Pasal 21
 
 (1) Surat Jaminan Pemerintah Pusat, berikut perubahan atau penegasan atas surat jaminan yang telah diterbitkan sebelum berlakunya Peraturan Presiden ini dinyatakan tetap berlaku.
-
-T
 
 (2) Jaminan dan subsidi bunga Pemerintah Pusat kepada bank yang melakukan penandatanganan perjanjian kredit investasi dengan PDAM yang diberikan sebelum berlakunya Peraturan Presiden ini dinyatakan tetap berlaku.
 
