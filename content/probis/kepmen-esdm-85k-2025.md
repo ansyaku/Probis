@@ -123,6 +123,7 @@ Tembusan:
 14. Para Pemegang Izin Usaha Penyediaan Tenaga Listrik untuk Kepentingan Umum
 15. Para Pemegang Izin Usaha Penyediaan Tenaga Listrik untuk Kepentingan Sendiri
 
+
 ## LAMPIRAN
 
 **KEPUTUSAN MENTERI ENERGI DAN SUMBER DAYA MINERAL**
@@ -177,6 +178,8 @@ a. energi baru dan energi terbarukan sekitar 73,6% (tujuh puluh tiga koma enam p
 
 9. porsi energi baru dan energi terbarukan ditargetkan lebih tinggi sekitar 51,6% (lima puluh satu koma enam persen) daripada energi fosil paling lambat mulai tahun 2044;
 
+10. akselerasi:
+
 a. dedieselisasi;
 
 b. gasifikasi PLTG/PLTGU/PLTMG/PLTMGU;
@@ -217,13 +220,31 @@ b. interkoneksi antarpulau:
 
 **DAFTAR ISI**
 
+**EXECUTIVE SUMMARY .................................................................................... 6**
+
+**DAFTAR ISI ..................................................................................................... 9**
+
+**DAFTAR GAMBAR ......................................................................................... 12**
+
+**DAFTAR TABEL ............................................................................................. 16**
+
+**DAFTAR SINGKATAN DAN ISTILAH ............................................................... 17**
+
+**PENDAHULUAN .................................................................................. 19**
+
+I.A. Latar Belakang ......................................................................... 19
+
 I.B. Visi dan Misi Sektor Ketenagalistrikan ...................................... 19
 
 I.C. Pertimbangan Perubahan Rencana Umum Ketenagalistrikan Nasional Tahun 2019 Sampai dengan Tahun 2038 ................... 20
 
 I.D. Pokok-Pokok Kebijakan Energi Nasional Terkait Ketenagalistrikan ................................................................................................ 21
 
+I.E. Landasan Hukum ..................................................................... 24
+
 **KEBIJAKAN KETENAGALISTRIKAN NASIONAL ................................... 25**
+
+II.A. Umum ...................................................................................... 25
 
 II.B. Penyediaan Tenaga Listrik Untuk Kepentingan Umum .............. 25
 
@@ -287,7 +308,13 @@ II.C.8. Kebijakan Pemanfaatan Jaringan Tenaga Listrik untuk Kepentingan Telekomu
 
 II.C.9. Kebijakan Pengawasan Keteknikan ............................ 95
 
+**KONDISI PENYEDIAAN TENAGA LISTRIK SAAT INI ......................... 100**
+
+III.A. Umum ................................................................................ 100
+
 III.B. Data Sumber Energi Primer .................................................... 100
+
+III.B.1. Batubara ................................................................. 104
 
 III.B.2. Gas Bumi ................................................................ 104
 
@@ -295,9 +322,21 @@ III.B.3. Minyak Bumi ...........................................................
 
 III.B.4. Panas Bumi ............................................................. 105
 
+III.B.5. Air ........................................................................... 105
+
+III.B.6. Surya ....................................................................... 105
+
+III.B.7. Bioenergi ................................................................. 106
+
+III.B.8. Angin ....................................................................... 106
+
 III.B.9. Arus Laut ................................................................ 107
 
+III.B.10. Nuklir ...................................................................... 107
+
 III.C. Wilayah Usaha Penyediaan Tenaga Listrik .............................. 107
+
+III.D. Konsumsi Tenaga Listrik ........................................................ 112
 
 III.E. Kapasitas Pembangkit Tenaga Listrik ..................................... 113
 
@@ -309,7 +348,13 @@ III.H. Perkembangan Rasio Elektrifikasi dan Rasio Desa Berlistrik ... 120
 
 **PROYEKSI KEBUTUHAN DAN PENYEDIAAN TENAGA LISTRIK**
 
+**NASIONAL ................................................................................................... 122**
+
+IV.A. Umum ................................................................................ 122
+
 IV.B. Proyeksi Kebutuhan Tenaga Listrik Nasional .......................... 122
+
+IV.B.1. Metodologi ............................................................... 122
 
 IV.B.2. Data Historis ........................................................... 124
 
@@ -319,11 +364,19 @@ IV.B.4. Hasil Proyeksi Kebutuhan Tenaga Listrik ................. 128
 
 IV.C. Proyeksi Penyediaan Tenaga Listrik ........................................ 131
 
+IV.C.1. Metodologi ............................................................... 131
+
 IV.C.2. Data dan Asumsi ..................................................... 131
 
 IV.C.3. Hasil Optimasi Pembangkitan Tenaga Listrik ........... 133
 
 **RENCANA PENGEMBANGAN SISTEM PENYEDIAAN**
+
+**TENAGA LISTRIK NASIONAL ....................................................................... 170**
+
+V.A. Umum .................................................................................... 170
+
+V.B. Peningkatan Rasio Elektrifikasi .............................................. 171
 
 V.C. Pemenuhan Kebutuhan Tenaga Listrik ................................... 172
 
@@ -334,6 +387,12 @@ V.E. Fleksibilitas Pemenuhan Kebutuhan Tenaga Listrik ................ 180
 V.F. Pengembangan Transmisi Tenaga Listrik ................................ 181
 
 V.G. Pengembangan Distribusi Tenaga Listrik ................................ 184
+
+V.H. Listrik Perdesaan .................................................................... 185
+
+**APPENDIX A ................................................................................................ 186**
+
+**APPENDIX B ................................................................................................ 212**
 
 ### DAFTAR GAMBAR
 
@@ -629,7 +688,7 @@ I.E. Landasan Hukum Landasan hukum penyusunan RUKN:
 
 1. Undang-Undang Nomor 30 Tahun 2007 tentang Energi;
 
-2. Undang-Undang Nomor 30 Tahun 2009 tentang Ketenagalistrikan sebagaimana telah diubah dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang;
+2. Undang-Undang Nomor Tahun 2009 tentang Ketenagalistrikan sebagaimana telah diubah dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang;
 
 3. Peraturan Pemerintah Nomor 14 Tahun 2012 tentang Kegiatan Usaha Penyediaan Tenaga Listrik sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 23 Tahun 2014 tentang Perubahan atas Peraturan Pemerintah Nomor 14 Tahun 2012 tentang Kegiatan Usaha Penyediaan Tenaga Listrik;
 
@@ -1394,6 +1453,8 @@ II.C.5. Kebijakan Tenaga Teknik Ketenagalistrikan Dalam rangka mendukung pembang
 
 1. kompetensi penguasaan ilmu pengetahuan dan teknologi;
 
+2. produktif;
+
 3. sebagai aset bangsa berpenghasilan sendiri;
 
 4. unggul dalam kompetisi menghadapi persaingan global; dan 5. berkembang secara berkelanjutan. Untuk menghasilkan lulusan pendidikan dan/atau pelatihan vokasi yang memiliki keterampilan kerja yang andal dan sesuai dengan kebutuhan dunia usaha dunia industri (DUDI), lembaga pendidikan vokasi harus menerapkan sistem yang efektif, antara lain:
@@ -1789,15 +1850,29 @@ III.C. Wilayah Usaha Penyediaan Tenaga Listrik Sesuai dengan Pasal 11 Undang-Und
 
 III.D. Konsumsi Tenaga Listrik Konsumsi tenaga listrik nasional mengalami pertumbuhan rata-rata sekitar 7,9% (tujuh koma sembilan persen) per tahun dalam 5 (lima) tahun terakhir. Pertumbuhan konsumsi tenaga listrik nasional sekitar 1,2% (satu koma dua persen) pada tahun 2020 akibat pandemi COVID-19. Pada tahun berikutnya, konsumsi tenaga listrik kembali meningkat menjadi sekitar 8,4% (delapan koma empat persen) pada tahun 2021, sekitar 10,3% (sepuluh koma tiga persen) pada tahun 2022, sekitar 7,7% (tujuh koma tujuh persen) pada tahun 2023, dan sekitar 12% (dua belas persen) pada tahun 2024. Perkembangan konsumsi tenaga listrik nasional didominasi oleh konsumsi tenaga listrik di wilayah usaha PT PLN (Persero) diikuti konsumsi tenaga listrik oleh pemegang IUPTLS dan konsumsi tenaga listrik di luar wilayah usaha PT PLN (Persero). Secara sektoral, konsumsi tenaga listrik nasional didominasi oleh sektor industri dan sektor rumah tangga. Perkembangan konsumsi tenaga listrik nasional berdasarkan wilayah usaha/jenis izin dapat dilihat pada Gambar 13. 2020 2021 2022 2023 2024 * PLN PPU IUPTLS Total * data sementara Gambar 13. Perkembangan Konsumsi Tenaga Listrik Nasional Berdasarkan Wilayah Usaha/Jenis Izin (dalam TWh) Pada tahun 2024, konsumsi tenaga listrik nasional didominasi oleh konsumsi tenaga listrik di wilayah usaha PT PLN (Persero), diikuti oleh konsumsi tenaga listrik pemegang IUPTLS, dan terakhir konsumsi tenaga listrik di wilayah usaha selain PT PLN (Persero). Di wilayah usaha PT PLN (Persero), konsumsi tenaga listrik didominasi oleh sektor rumah tangga sekitar 30% (tiga puluh persen) dari total konsumsi tenaga listrik nasional dan sektor industri sekitar 21% (dua puluh satu persen) dari total konsumsi tenaga listrik nasional. Konsumsi tenaga listrik di wilayah usaha selain PT PLN (Persero) didominasi oleh sektor industri sekitar 10% (sepuluh persen) dari total konsumsi tenaga listrik nasional. Wilayah usaha dengan konsumsi tenaga listrik terbesar adalah PT Indonesia Morowali Industrial Park, PT Weda Bay Energi, PT Cikarang Listrindo, dan PT PLN Batam. Perkembangan konsumsi tenaga listrik nasional per sektor pemakai dapat dilihat pada Gambar 14 dan konsumsi tenaga listrik nasional tahun 2024 per sektor per wilayah usaha dapat dilihat pada Gambar 15. * 2020 2021 2022 2023 2024 * data sementara Rumah Tangga Industri Bisnis Publik Total Gambar 14. Perkembangan Konsumsi Tenaga Listrik Nasional per Sektor Pemakai (dalam TWh) Rumah Tangga Industri 0% 20% Rumah Tangga
 
+**IUPTLS 30%**
+
 Bisnis 20% 1,4 0% * Industri PPU PLN Publik TWh 10% 10% 70% Publik 0% 5% Industri Bisnis 21% 14% * data sementara Gambar 15. Konsumsi Tenaga Listrik Nasional Tahun 2024 per Sektor per Wilayah Usaha (dalam TWh)
 
 III.E. Kapasitas Pembangkit Tenaga Listrik Sampai dengan tahun 2024, total kapasitas terpasang pembangkit tenaga listrik nasional mencapai sekitar 101 (seratus satu) GW yang terdiri atas pembangkit tenaga listrik di wilayah usaha PT PLN (Persero) sekitar 75% (tujuh puluh lima persen) dari total kapasitas terpasang pembangkit tenaga listrik nasional, private power utility (PPU) sekitar 4,7% (empat koma tujuh persen) dari total kapasitas terpasang pembangkit tenaga listrik nasional, pemegang IUPTLS sekitar 20,3% (dua puluh koma tiga persen) dari total kapasitas terpasang pembangkit tenaga listrik nasional. Pembangkit tenaga listrik di wilayah usaha PT PLN (Persero) sebagian besar adalah milik PT PLN (Persero) sekitar 46% (empat puluh enam persen) dari total kapasitas terpasang pembangkit tenaga listrik nasional dan milik independent power producer (IPP) sekitar 28% (dua puluh delapan persen) dari total kapasitas terpasang pembangkit tenaga listrik nasional. Pembangkit tenaga listrik di wilayah usaha selain PT PLN (Persero) sebagian besar dimiliki oleh private power utility (PPU) sekitar 4% (empat persen) dari total kapasitas terpasang pembangkit tenaga listrik nasional. Kapasitas terpasang pembangkit tenaga listrik nasional tahun 2024 per pemilik selengkapnya dapat dilihat pada Gambar 16. Pemerint ah
 
 IPP
 
+0,04 28,1 0,0% 28%
+
 IUPTLS
 
+**20,4 PLN**
+
+20,3% 75,5
+
+**75,0% GW**
+
 PPU
+
+**PPU PLN 4,8**
+
+3,7 4,7% 46,4 46% 4%
 
 IPP
 
@@ -1805,15 +1880,31 @@ Sewa 1,0 1,02 1% 1% Gambar 16. Kapasitas Terpasang Pembangkit Tenaga Listrik Nas
 
 PLTU/MT
 
+53,81 53%
+
 PLTA/M/MH
 
+**7,06 PLTGB PLTB**
+
+**EBT 7%PLTP 0,45 0,15**
+
+0% 14,90 0% Fosil 2,64 15% 3% 85,79 GW PLT Bio PLTS
+
 WHB
+
+3,70 0,91 0,18 85%
+
+**4% 1% 0% PLTD**
+
+5,82 6%
 
 PLTG/GU/MG/MG
 
 U
 
 26,17 26% Gambar 17. Kapasitas Terpasang Pembangkit Tenaga Listrik Nasional Tahun 2024 per Jenis Kapasitas pembangkit tenaga listrik terpasang dalam 5 (lima) tahun terakhir mengalami kenaikan dengan rata-rata kenaikan setiap tahunnya sekitar 7,7% (tujuh koma tujuh persen). Pertumbuhan kapasitas pembangkit tenaga listrik nasional paling rendah terjadi pada tahun 2021 sekitar 3,7% (tiga koma tujuh persen). Pada tahun 2024 pertumbuhan kapasitas pembangkit meningkat mencapai sekitar 11% (sebelas persen). Selama 5 (lima) tahun terakhir, pembangkit tenaga listrik yang terhubung di wilayah usaha PT PLN (Persero) mengalami peningkatan rata-rata per tahun sekitar 5,2% (lima koma dua persen), sedangkan pembangkit tenaga listrik IUPTLS mengalami peningkatan tertinggi yaitu rata-rata sekitar 23,5% (dua puluh tiga koma lima persen) setiap tahunnya. Perkembangan kapasitas terpasang pembangkit tenaga listrik nasional berdasarkan pemilik dapat dilihat pada Gambar 18. Selama 5 (lima) tahun terakhir, pembangkit tenaga listrik terbesar masih didominasi oleh PLTU/PLTU mulut tambang yang mengalami penambahan ratarata sekitar 9,3% (sembilan koma tiga persen) setiap tahunnya. Selain itu, PLTG/PLGU/PLTMG/PLTMGU mengalami peningkatan sekitar 5,4% (lima koma empat persen) setiap tahunnya. Kapasitas terpasang PLTD selama 5 (lima) tahun terakhir mengalami peningkatan sekitar 6,4% (enam koma empat persen) setiap tahunnya yang berasal dari pembangkit tenaga listrik IUPTLS. 20,4 14,2 11,6 4,8 4,2 9,1 4,2 8,1 4,1 4,0 75,5 72,2 67,9 63,2 61,5 * 2020 2021 2022 2023 2024 PLN PPU IUPTLS Pemerintah * data sementara Gambar 18. Perkembangan Kapasitas Terpasang Pembangkit Tenaga Listrik Nasional Berdasarkan Pemilik (dalam GW) Saat ini Pemerintah memprioritaskan untuk mengembangkan pembangkit energi baru dan energi terbarukan sebagai bentuk pemenuhan komitmen Pemerintah terhadap penurunan target emisi GRK. Selama 5 (lima) tahun terakhir, total kapasitas terpasang pembangkit energi baru dan energi terbarukan mengalami peningkatan rata-rata sekitar 7,1% (tujuh koma satu persen) setiap tahunnya. Pertumbuhan kapasitas terpasang pembangkit energi baru dan energi terbarukan terendah terjadi pada tahun 2020 sekitar 4,5% (empat koma lima persen) dan tertinggi pada tahun 2021 sekitar 8,7% (delapan koma tujuh persen). Pertumbuhan kapasitas terpasang pembangkit energi baru dan energi terbarukan pada tahun 2024 yaitu sekitar 8,3% (delapan koma tiga persen). Pertumbuhan kapasitas terpasang pembangkit tenaga listrik nasional per jenis dapat dilihat pada Gambar
+
+19. 14,92 13,78 5,82 13,04 4,64 12,05 11,08 4,57 26,17 4,47 4,43 23,19 22,24 21,68 21,22 53,81 49,13 43,96 36,96 38,25 * 2020 2021 2022 2023 2024
 
 **PLTU/MT PLTG/GU/MG/MGU PLTD PLT EBT**
 
@@ -1921,7 +2012,11 @@ IV.C.3. Hasil Optimasi Pembangkitan Tenaga Listrik Sebagai upaya untuk memenuhi 
 
 9. PLTN sekitar 35 (tiga puluh lima) GW atau sekitar 7,9% (tujuh koma sembilan persen); dan 10. waste heat sekitar 0,9 (nol koma sembilan) GW atau sekitar 0,2% (nol koma dua persen). Proyeksi kapasitas pembangkit tenaga listrik dapat dilihat pada Gambar 41. Gambar 41 menunjukkan proyeksi kapasitas pembangkit tenaga listrik yang cenderung mengalami peningkatan. Peningkatan yang sangat signifikan terjadi pada pembangkit tenaga angin, pembangkit yang memanfaatkan energi surya, dan pembangkit yang memanfaatkan energi air, sedangkan untuk kapasitas pembangkit fosil mengalami penurunan yang sangat signifikan. Ocean Waste Heat Diesel Solar Wind Hydro
 
+H2
+
 Gas_CCS Gas Nuclear Geothermal Bioenergy
+
+NH3
 
 Coal_CCS_CfBio Coal Storage 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 41. Proyeksi Kapasitas Pembangkit Tenaga Listrik (dalam GW) Produksi tenaga listrik pada tahun 2060 sekitar 1.947 (seribu sembilan ratus empat puluh tujuh) TWh dan akan didominasi oleh energi baru dan energi terbarukan yang beragam seperti air, nuklir, angin, surya, arus laut, bioenergi, panas bumi, amonia (NH3), dan green hydrogen (H2). Produksi tenaga listrik pada tahun 2060 akan berasal dari:
 
@@ -1947,7 +2042,11 @@ a. energi baru dan energi terbarukan sekitar 73,6% (tujuh puluh tiga koma enam p
 
 2. PLTG/PLTGU/PLTMG/PLTMGU + CCS sekitar 161 (seratus enam puluh satu) TWh atau sekitar 8,3% (delapan koma tiga persen); dan 3. PLTG/PLTGU/PLTMG/PLTMGU sekitar 4 (empat) TWh atau sekitar 0,2% (nol koma dua persen). Hasil proyeksi produksi tenaga listrik berdasarkan energi primer dapat dilihat pada Gambar 42. Ocean 2.000 Waste Heat Diesel 1.800 Solar Wind 1.600 Hydro
 
+H2
+
 1.400 Gas_CCS Gas Nuclear 1.200 Geothermal Bioenergy 1.000
+
+NH3
 
 Coal_CCS_CfBio Coal - 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 42. Hasil Proyeksi Produksi Tenaga Listrik (dalam TWh) Bauran energi merupakan porsi produksi tenaga listrik berdasarkan jenis energi primer yang terdiri atas batubara, gas, bahan bakar minyak, dan energi baru dan energi terbarukan. Porsi energi baru dan energi terbarukan dalam bauran energi akan terus meningkat setiap tahun. Pada tahun 2025 bauran energi baru dan energi terbarukan ditargetkan paling rendah sekitar 15,9% (lima belas koma sembilan persen) selanjutnya ditargetkan meningkat pada tahun 2030 sekitar 21,0% (dua puluh satu koma nol persen), pada tahun 2040 sekitar 41,3% (empat puluh satu koma tiga persen), pada tahun 2050 sekitar 64,7% (enam puluh empat koma tujuh persen), dan pada tahun 2060 sekitar 73,6% (tujuh puluh tiga koma enam persen). Porsi energi baru dan energi terbarukan ditargetkan lebih tinggi persentasenya dibandingkan porsi energi fosil paling lambat mulai tahun 2044 yaitu sekitar 51,6% (lima puluh satu koma enam persen). Bauran energi pembangkitan tenaga listrik pada tahun 2060 terdiri atas:
 
@@ -1987,7 +2086,11 @@ Gambar 43. Proyeksi Bauran Energi Pembangkitan Tenaga Listrik Nasional Gambar 43
 
 Solar Wind Hydro
 
+H2
+
 Gas_CCS Gas Nuclear Geothermal Bioenergy
+
+NH3
 
 Coal_CCS_CfBio Coal Storage 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 45. Proyeksi Kapasitas Pembangkit Tenaga Listrik (dalam GW) dengan Tambahan Produksi Green Hydrogen Produksi tenaga listrik pada tahun 2060 sekitar 2.305 (dua ribu tiga ratus lima) TWh dan akan didominasi oleh energi baru dan energi terbarukan yang beragam seperti surya, angin, arus laut, air, bioenergi, panas bumi, amonia (NH3), dan green hydrogen (H2). Produksi tenaga listrik pada tahun 2060 akan berasal dari:
 
@@ -2011,9 +2114,15 @@ a. energi baru dan energi terbarukan sekitar 77,7% (tujuh puluh tujuh koma tujuh
 
 1. PLTU Cfbio + CCS sekitar 349 (tiga ratus empat puluh sembilan) TWh atau sekitar 15,1% (lima belas koma satu persen); dan 2. PLTG/PLTGU/PLTMG/PLTMGU + CCS sekitar 161 (seratus enam puluh satu) TWh atau sekitar 7,0% (tujuh koma nol persen); dan 3. PLTG/PLTGU/PLTMG/PLTMGU sekitar 4 (empat) TWh atau sekitar 0,2% (nol koma dua persen); Hasil proyeksi produksi tenaga listrik berdasarkan energi primer dapat dilihat pada Gambar 46. 2.400 Ocean Waste Heat 2.200 Diesel 2.000 Solar Wind 1.800 Hydro
 
+H2
+
 1.600 Gas_CCS Gas 1.400 Nuclear Geothermal 1.200 Bioenergy
 
+**1.000 NH3**
+
 Coal_CCS_CfBio Coal - 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 46. Hasil Proyeksi Produksi Tenaga Listrik (dalam TWh) dengan Tambahan Produksi Green Hydrogen Biaya investasi yang diperlukan untuk menyediakan kapasitas pembangkit tenaga listrik sekitar 443 (empat ratus empat puluh tiga) GW yang dilengkapi storage sekitar 34 (tiga puluh empat) GW, dan interkoneksi jaringan transmisi tenaga listrik antarprovinsi dan antarpulau sampai dengan tahun 2060 adalah sekitar USD1.092.011.000.000,00 (satu triliun sembilan puluh dua miliar sebelas juta dolar Amerika Serikat) atau rata-rata sekitar USD30.333.000.000,00 (tiga puluh miliar tiga ratus tiga puluh tiga juta dolar Amerika Serikat) per tahun. Rincian biaya investasi tersebut terdiri atas biaya investasi pembangkit tenaga listrik sekitar USD988.868.000.000,00 (sembilan ratus delapan puluh delapan miliar delapan ratus enam puluh delapan juta dolar Amerika Serikat) dan jaringan transmisi tenaga listrik sekitar USD103.143.000.000,00 (seratus tiga miliar seratus empat puluh tiga juta dolar Amerika Serikat). Proyeksi kebutuhan investasi pembangkitan dan transmisi tenaga listrik dapat dilihat pada Gambar 47. Gambar 47 menunjukkan proyeksi kebutuhan investasi pembangkitan dan transmisi tenaga listrik antarregion bahwa tahun 2028 sampai dengan tahun 2043 cenderung difokuskan pada PLTA. Terjadi peningkatan investasi pada PLTN yang diawali dari tahun 2028 sampai dengan tahun 2060 dan puncaknya terjadi pada tahun 2045. Transmisi H2 53 53 53 53
+
+**NH3 BESS**
 
 PS Ocean
 
@@ -2072,7 +2181,11 @@ IV.C.3.a.1.b. Optimasi Pembangkitan Tenaga Listrik Untuk memenuhi kebutuhan tena
 
 Solar Wind Hydro
 
+H2
+
 Gas_CCS Gas Nuclear Geothermal Bioenergy
+
+NH3
 
 Coal_CCS_CfBio Coal Storage 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 51. Proyeksi Kapasitas Pembangkit Tenaga Listrik Regional Sumatera Produksi tenaga listrik pada tahun 2060 sekitar 396,3 (tiga ratus sembilan puluh enam koma tiga) TWh, terdiri atas pembangkit VRE sekitar 12,1% (dua belas koma satu persen) dan pembangkit dispatchable (non-VRE) sekitar 87,9% (delapan puluh tujuh koma sembilan persen). Produksi pembangkit VRE terdiri atas:
 
@@ -2094,7 +2207,11 @@ Coal_CCS_CfBio Coal Storage 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 20
 
 8. PLTBio sekitar 23,3 (dua puluh tiga koma tiga) TWh atau sekitar 5,9% (lima koma sembilan persen); dan 9. PLTN sekitar 118,3 (seratus delapan belas koma tiga) TWh atau sekitar 29,8% (dua puluh sembilan koma delapan persen). Proyeksi produksi pembangkitan tenaga listrik regional Sumatera dapat dilihat pada Gambar 52. Ocean Waste Heat Diesel Solar Wind Hydro
 
+H2
+
 Gas_CCS Gas Nuclear Geothermal Bioenergy
+
+NH3
 
 Coal_CCS_CfBio Coal - 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 52. Proyeksi Produksi Pembangkitan Tenaga Listrik Regional Sumatera Porsi energi baru dan energi terbarukan dalam bauran energi pembangkitan tenaga listrik pada tahun 2025 ditargetkan paling rendah 38% (tiga puluh delapan persen),
 
@@ -2170,7 +2287,11 @@ IV.C.3.a.2.b. Optimasi Pembangkitan Tenaga Listrik Untuk memenuhi kebutuhan tena
 
 8. PLTBio sekitar 33,3 (tiga puluh tiga koma tiga) TWh atau sekitar 4,4% (empat koma empat persen); dan 9. PLTN sekitar 78,8 (tujuh puluh delapan koma delapan) TWh atau sekitar 10,4% (sepuluh koma empat persen). Proyeksi produksi pembangkitan tenaga listrik regional Jawa dan Bali dapat dilihat pada Gambar 57. Ocean Waste Heat Diesel Solar Wind Hydro
 
+H2
+
 Gas_CCS Gas Nuclear Geothermal Bioenergy
+
+NH3
 
 Coal_CCS_CfBio Coal - 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 57. Proyeksi Produksi Pembangkitan Tenaga Listrik Regional Jawa dan Bali Porsi energi baru dan energi terbarukan dalam bauran energi pembangkitan tenaga listrik pada tahun 2025 ditargetkan paling rendah 8% (delapan persen), kemudian meningkat menjadi sekitar 14% (empat belas persen) pada tahun 2030, sekitar 36% (tiga puluh enam persen) pada tahun 2040, sekitar 55% (lima puluh lima persen) pada tahun 2050, dan sekitar 60% (enam puluh persen) pada tahun 2060. Porsi energi baru dan energi terbarukan ditargetkan lebih tinggi daripada energi fosil paling lambat mulai tahun 2048 sekitar 51% (lima puluh satu persen). Bauran energi pembangkitan tenaga listrik pada tahun 2060 terdiri atas pembangkit yang memanfaatkan energi baru sekitar 25% (dua puluh lima persen), energi terbarukan SRE sekitar 14% (empat belas persen), energi terbarukan VRE sekitar 21% (dua puluh satu persen), dan energi fosil + CCS sekitar 40% (empat puluh persen). Proyeksi bauran energi pembangkitan tenaga listrik regional Jawa dan Bali dapat dilihat pada Gambar 58. 100% 90% 80% 70% 60% 50% 40% 30% 20% 10% 0% 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Coal Oil Gas VRE SRE NE Gambar 58. Proyeksi Bauran Energi Pembangkitan Tenaga Listrik Regional Jawa dan Bali Puncak emisi CO2 pada pembangkitan tenaga listrik diperkirakan terjadi pada tahun 2035 sekitar 286 (dua ratus delapan puluh enam) juta ton CO2,. Emisi akan mencapai 0 (nol) mulai tahun 2056. Proyeksi emisi CO2 pembangkitan tenaga listrik regional Jawa dan Bali dapat dilihat pada Gambar 59. 300,0 280,0 260,0 240,0 220,0 200,0 180,0 160,0 140,0 120,0 100,0 80,0 60,0 40,0 20,0 - (20,0) (40,0) 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Coal Coal_CCS_CfBio Gas Gas_CCS Diesel Bioenergy Gambar 59. Proyeksi Emisi CO2 Pembangkitan Tenaga Listrik Regional Jawa dan Bali
 
@@ -2218,7 +2339,11 @@ IV.C.3.a.3.b. Optimasi Pembangkitan Tenaga Listrik Untuk memenuhi kebutuhan tena
 
 9. Waste heat sekitar 0,7 (nol koma tujuh) GW atau sekitar 0,8% (nol koma delapan persen); dan 10. PLTN sekitar 7,0 (tujuh koma nol) GW atau sekitar 8,3% (delapan koma tiga persen). Proyeksi kapasitas pembangkit tenaga listrik regional Kalimantan dapat dilihat pada Gambar 62. Ocean Waste Heat Diesel Solar Wind Hydro
 
+H2
+
 Gas_CCS Gas Nuclear Geothermal Bioenergy
+
+NH3
 
 Coal_CCS_CfBio Coal Storage 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 62. Hasil Proyeksi Kapasitas Pembangkit Tenaga Listrik Regional Kalimantan Produksi tenaga listrik pada tahun 2060 sekitar sekitar 379,8 (tiga ratus tujuh puluh sembilan koma delapan) TWh terdiri atas pembangkit VRE sekitar 9,8% (sembilan koma delapan persen) dan pembangkit dispatchable (non-VRE) sekitar 90,2% (sembilan puluh koma dua persen). Produksi pembangkit VRE terdiri atas:
 
@@ -2242,7 +2367,11 @@ Coal_CCS_CfBio Coal Storage 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 20
 
 9. PLTN sekitar 55,0 (lima puluh lima koma nol) TWh atau sekitar 14,5% (empat belas koma lima persen); dan 10. waste heat sekitar 5,2 (lima koma dua) TWh atau sekitar 1,4% (satu koma empat persen). Proyeksi produksi pembangkitan tenaga listrik regional Kalimantan dapat dilihat pada Gambar 63. Ocean Waste Heat Diesel Solar Wind Hydro
 
+H2
+
 Gas_CCS Gas Nuclear Geothermal Bioenergy
+
+NH3
 
 Coal_CCS_CfBio Coal - 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 63. Proyeksi Produksi Pembangkitan Tenaga Listrik Regional Kalimantan Bauran energi merupakan porsi produksi berdasarkan jenis energi primer terdiri atas batubara, gas, bahan bakar minyak (BBM), dan energi baru dan energi terbarukan. Porsi energi baru dan energi terbarukan dalam bauran energi pembangkitan tenaga listrik pada tahun 2025 ditargetkan paling rendah 23% (dua puluh tiga persen), kemudian menurun menjadi sekitar 19% (sembilan belas persen) pada tahun 2030, kemudian meningkat sekitar 47% (empat puluh tujuh persen) pada tahun 2040, sekitar 78% (tujuh puluh delapan persen) pada tahun 2050, dan sekitar 93% (sembilan puluh tiga persen) pada tahun 2060. Porsi energi baru dan energi terbarukan ditargetkan lebih tinggi daripada energi fosil paling lambat mulai tahun 2041 sekitar 52% (lima puluh dua persen). Bauran energi pembangkitan tenaga listrik pada tahun 2060 terdiri atas pembangkit energi baru sekitar 23% (dua puluh tiga persen), energi terbarukan SRE sekitar 60% (enam puluh persen), energi terbarukan VRE sekitar 10% (sepuluh persen), dan energi fosil + CCS sekitar 7% (tujuh persen). Proyeksi bauran energi pembangkitan tenaga listrik regional Kalimantan dapat dilihat pada Gambar 64. 100% 90% 80% 70% 60% 50% 40% 30% 20% 10% 0% 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Coal Oil Gas VRE SRE NE Gambar 64. Proyeksi Bauran Energi Pembangkitan Tenaga Listrik Regional Kalimantan Puncak emisi CO2 pada pembangkitan tenaga listrik diperkirakan terjadi pada tahun 2031 sekitar 79 (tujuh puluh sembilan) juta ton CO2. Emisi mendekati 0 (nol) pada tahun 2057 dan mencapai 0 (nol) mulai tahun 2060. Proyeksi emisi CO2 pembangkitan tenaga listrik regional Kalimantan dapat dilihat pada Gambar 65. 80,0 70,0 60,0 50,0 40,0 30,0 20,0 10,0 - (10,0) 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Coal Coal_CCS_CfBio Gas Gas_CCS Diesel Bioenergy Gambar 65. Proyeksi Emisi CO2 Pembangkitan Tenaga Listrik Regional Kalimantan Dengan memperhitungkan kebutuhan tenaga listrik untuk produksi green hydrogen dengan pengembangan nuklir maka kebutuhan kapasitas pembangkit tenaga listrik akan meningkat. Untuk memenuhi kebutuhan tenaga listrik sampai dengan tahun 2060 diperlukan tambahan pembangkit tenaga listrik rata-rata sekitar 2,4 (dua koma empat) GW per tahun. Kapasitas pembangkit tenaga listrik pada tahun 2060 diproyeksikan sekitar 92,9 (sembilan puluh dua koma sembilan)
 
@@ -2268,7 +2397,11 @@ GW. Pembangkit yang memanfaatkan energi baru dan energi terbarukan akan mendomin
 
 9. Waste heat sekitar 0,7 (nol koma tujuh) GW atau sekitar 0,7% (nol koma tujuh persen); dan 10. PLTN sekitar 16,0 (enam belas koma nol) GW atau sekitar 17,2% (tujuh belas koma dua persen). Proyeksi kapasitas pembangkit tenaga listrik regional Kalimantan dapat dilihat pada Gambar 66. Ocean Waste Heat Diesel Solar Wind Hydro
 
+H2
+
 Gas_CCS Gas Nuclear Geothermal Bioenergy
+
+NH3
 
 Coal_CCS_CfBio Coal Storage 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 66. Hasil Proyeksi Kapasitas Pembangkit Tenaga Listrik Regional Kalimantan dengan Tambahan Produksi Green Hydrogen Produksi tenaga listrik pada tahun 2060 sekitar sekitar 449,5 (empat ratus empat puluh sembilan koma lima) TWh terdiri atas pembangkit VRE sekitar 8,3% (delapan koma tiga persen) dan pembangkit dispatchable (non-VRE) sekitar 91,7% (sembilan puluh satu koma tujuh persen). Produksi pembangkit VRE terdiri atas:
 
@@ -2292,7 +2425,11 @@ Coal_CCS_CfBio Coal Storage 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 20
 
 9. PLTN sekitar 124,7 (seratus dua puluh empat koma tujuh) TWh atau sekitar 27,7% (dua puluh tujuh koma tujuh persen); dan 10. waste heat sekitar 5,2 (lima koma dua) TWh atau sekitar 1,2% (satu koma dua persen). Proyeksi produksi pembangkitan tenaga listrik regional Kalimantan dapat dilihat pada Gambar 67. Ocean Waste Heat Diesel Solar Wind Hydro
 
+H2
+
 Gas_CCS Gas Nuclear Geothermal Bioenergy
+
+NH3
 
 Coal_CCS_CfBio Coal - 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 67. Proyeksi Produksi Pembangkitan Tenaga Listrik Regional Kalimantan dengan Tambahan Produksi Green Hydrogen
 
@@ -2333,6 +2470,8 @@ IV.C.3.a.4.b. Optimasi Pembangkitan Tenaga Listrik Untuk memenuhi kebutuhan tena
 6. PLTBio sekitar 0,2 (nol koma dua) GW atau sekitar 0,6% (nol koma enam persen);
 
 7. PLTN sekitar 3,0 (tiga koma nol) GW atau sekitar 8,4% (delapan koma empat persen); dan 8. waste heat sekitar 0,2 (nol koma dua) GW atau sekitar 0,6% (nol koma enam persen). Proyeksi kapasitas pembangkit tenaga listrik regional Sulawesi dapat dilihat pada Gambar 69. Ocean Waste Heat Diesel Solar Wind Hydro
+
+H2
 
 
 
@@ -2406,7 +2545,11 @@ IV.C.3.a.5.b. Optimasi Pembangkitan Tenaga Listrik Untuk memenuhi kebutuhan tena
 
 Hydro
 
+H2
+
 Gas_CCS Gas Nuclear Geothermal Bioenergy
+
+NH3
 
 Coal Storage 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 75. Proyeksi Kapasitas Pembangkit Tenaga Listrik Regional Maluku, Papua, dan Nusa Tenggara Produksi tenaga listrik pada tahun 2060 sekitar 266,2 (dua ratus enam puluh enam koma dua) TWh, terdiri atas pembangkit VRE sekitar 50,3% (lima puluh koma tiga persen) dan pembangkit dispatchable (non-VRE) sekitar 49,7% (empat puluh sembilan koma tujuh persen). Produksi pembangkit VRE terdiri atas:
 
@@ -2426,7 +2569,11 @@ Coal Storage 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 20
 
 6. PLTG/PLTGU/PLTMG/PLTMGU + CCS sekitar 37,4 (tiga puluh tujuh koma empat) TWh atau sekitar 14,0% (empat belas koma nol persen); dan 7. PLTBio sekitar 3,0 (tiga koma nol) TWh atau sekitar 1,1% (satu koma satu persen). Hasil proyeksi produksi pembangkitan tenaga listrik regional Maluku, Papua, dan Nusa Tenggara dapat dilihat pada Gambar 76. Ocean Waste Heat Diesel Solar Wind Hydro
 
+H2
+
 Gas_CCS Gas Nuclear Geothermal Bioenergy
+
+NH3
 
 Coal_CCS_CfBio Coal - 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 76. Proyeksi Produksi Pembangkitan Tenaga Listrik Regional Maluku, Papua, dan Nusa Tenggara Porsi energi baru dan energi terbarukan dalam bauran energi pembangkitan tenaga listrik pada tahun 2025 ditargetkan paling rendah 13% (tiga belas persen), kemudian meningkat menjadi sekitar 18% (delapan belas persen) pada tahun 2030, sekitar 30% (tiga puluh persen) pada tahun 2040, sekitar 60% (enam puluh persen) pada tahun 2050, dan sekitar 72% (tujuh puluh dua persen) pada tahun 2060. Porsi energi baru dan energi terbarukan ditargetkan lebih tinggi daripada energi fosil paling lambat mulai tahun 2048 sekitar 53% (lima puluh tiga persen). Bauran energi pembangkitan tenaga listrik pada tahun 2060 terdiri atas pembangkit energi baru sekitar 12% (dua belas persen), energi terbarukan SRE sekitar 10% (sepuluh persen), energi terbarukan VRE sekitar 50% (lima puluh persen), dan energi fosil + CCS sekitar 28% (dua puluh delapan persen). Proyeksi bauran energi pembangkitan tenaga listrik regional Maluku, Papua, dan Nusa Tenggara dapat dilihat pada Gambar 77. 100% 90% 80% 70% 60% 50% 40% 30% 20% 10% 0% 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Coal Oil Gas VRE SRE NE Gambar 77. Proyeksi Bauran Energi Pembangkitan Tenaga Listrik Regional Maluku, Papua, dan Nusa Tenggara Puncak emisi CO2 pada pembangkitan tenaga listrik diperkirakan terjadi pada tahun 2041 sekitar 98 (sembilan puluh delapan) juta ton CO2. Emisi mendekati 0 (nol) pada tahun 2057. Proyeksi emisi CO2 pembangkitan tenaga listrik regional Maluku, Papua, dan Nusa Tenggara dapat dilihat pada Gambar 78. 100,0 90,0 80,0 70,0 60,0 50,0 40,0 30,0 20,0 10,0 - (10,0) 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Coal Coal_CCS_CfBio Gas Gas_CCS Diesel Bioenergy Gambar 78. Proyeksi Emisi CO2 Pembangkitan Tenaga Listrik Regional Maluku, Papua, dan Nusa Tenggara Dengan memperhitungkan kebutuhan tenaga listrik untuk produksi green hydrogen dengan pemanfaatan potensi energi air di Papua dan potensi surya di Nusa Tenggara maka kebutuhan kapasitas pembangkit tenaga listrik akan meningkat. Kapasitas pembangkit tenaga listrik pada tahun 2060 diproyeksikan sekitar 278,2 (dua ratus tujuh puluh delapan koma dua) GW. Pembangkit yang memanfaatkan energi baru dan energi terbarukan akan mendominasi kapasitas pembangkit tenaga listrik terdiri dari sekitar 84,1% (delapan puluh empat koma satu persen) pembangkit VRE yang dilengkapi storage sekitar 41,6 (empat puluh satu koma enam) GW dan sekitar 15,9% (lima belas koma sembilan persen) pembangkit dispatchable (non-VRE). Kapasitas pembangkit VRE terdiri atas:
 
@@ -2446,7 +2593,11 @@ Coal_CCS_CfBio Coal - 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 203
 
 6. PLTG/PLTGU/PLTMG/PLTMGU + CCS sekitar 7,4 (tujuh koma empat) GW atau sekitar 2,7% (dua koma tujuh persen); dan 7. PLTBio sekitar 0,1 (nol koma satu) GW atau sekitar 0,04% (nol koma nol empat persen). Proyeksi kapasitas pembangkit tenaga listrik regional Maluku, Papua, dan Nusa Tenggara dapat dilihat pada Gambar 79. Ocean Waste Heat Diesel Solar Wind Hydro
 
+H2
+
 Gas_CCS Gas Nuclear Geothermal Bioenergy
+
+NH3
 
 Coal_CCS_CfBio Coal Storage 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 79. Proyeksi Kapasitas Pembangkit Tenaga Listrik Regional Maluku, Papua, dan Nusa Tenggara dengan green hydrogen Produksi tenaga listrik pada tahun 2060 sekitar 555,3 (lima ratus lima puluh lima koma tiga) TWh, terdiri atas pembangkit VRE sekitar 58,0% (lima puluh delapan koma nol persen) dan pembangkit dispatchable (non-VRE) sekitar 42,0% (empat puluh dua koma nol persen). Produksi pembangkit VRE terdiri atas:
 
@@ -2466,7 +2617,11 @@ Coal_CCS_CfBio Coal Storage 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 20
 
 6. PLTG/PLTGU/PLTMG/PLTMGU + CCS sekitar 37,4 (tiga puluh tujuh koma empat) TWh atau sekitar 6,7% (enam koma tujuh persen); dan 7. PLTBio sekitar 3,0 (tiga koma nol) TWh atau sekitar 0,5% (nol koma lima persen). Hasil proyeksi produksi pembangkitan tenaga listrik regional Maluku, Papua, dan Nusa Tenggara dapat dilihat pada Gambar 80. Ocean Waste Heat Diesel Solar Wind Hydro
 
+H2
+
 Gas_CCS Gas Nuclear Geothermal Bioenergy
+
+NH3
 
 Coal_CCS_CfBio Coal - 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039 2040 2041 2042 2043 2044 2045 2046 2047 2048 2049 2050 2051 2052 2053 2054 2055 2056 2057 2058 2059 2060 Gambar 80. Proyeksi Produksi Pembangkitan Tenaga Listrik Regional Maluku, Papua, dan Nusa Tenggara dengan green hydrogen
 
@@ -3382,15 +3537,31 @@ A.12. Peta Potensi Energi Terbarukan Indonesia
 
 Appendix ini berisikan Proyeksi Kapasitas, Bauran Energi dan Transmisi Antarprovinsi Tahun 2025 sampai dengan Tahun 2060.
 
+B. 1. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2025 Nasional 7% 1% 0% 0% 0% 0% 0% 0% 2025 2%3%3%0% 0% 0% 0% 0% 0% 3%
+
+**7% 5% NRE**
+
 NRE
+
+0% 1% 4% 16%
 
 |  | 16% 563 S TWh CO 6 |
 |---|---|
 | 0% |  |
 
+0%
+
+**1,4 OIL**
+
 **COAL GW**
 
+**20% COAL GAS 4%**
+
+56% 56% 1,5 63% 63% 24% 24% 0% 0,3 8,4 2,9 4,4 0,1 2,4 0,7 0,4 1,5 0,7 0,8 0,5 0,1 5,6 0,1 0,5 3,1 0,5 11,6 4,4 2,2 Kapasitas 1,1 12,3 Transmisi
+
 (GW)
+
+1,4 1,2 Bauran Energi 9,6 13,4
 
 DMN
 
@@ -3398,11 +3569,31 @@ DMN
 
 0,7 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 2. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2026 Nasional 7% 1% 0% 0% 0% 0% 0% 1% 2026 2%3%4%1% 0% 0% 0% 0% 1% 3%
+
+**5% NRE 7% NRE**
+
+0% 0% 2% 17%
+
 |  | 16% 602 S % TWh C 6 |
 |---|---|
 | 0% |  |
 
+0%
+
+**1,4 OIL COAL**
+
+**20% GW 52% COAL**
+
+2% 52%
+
+**GAS 4,1**
+
+63% 63% 4,8 29% 29% 0% 0,3 9,3 3,1 5,1 0,4 4,7 0,8 0,6 2,3 0,7 0,8 0,5 0,1 5,9 5,2 1,5 0,1 0,5 3,6 0,6 11,9 4,4 3,3 Kapasitas 1,3 12,3 Transmisi
+
 (GW)
+
+1,9 1,4 Bauran Energi 13,7
 
 DMN
 
@@ -3410,7 +3601,27 @@ DMN
 
 0,9 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 3. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2027 Nasional 7% 1%1% 0% 0% 0% 0% 1% 2027 2%3% 5%1% 0% 0% 0% 0% 0% 3%
+
+**NRE 5% 6% NRE**
+
+0% 0% 17% 1% 18% 0%
+
+**OIL 1,4 COAL**
+
+**GAS OIL 51%**
+
+0% TWh GW
+
+**20% COAL 51% 20%**
+
+**1% 7,1 GAS**
+
+62% 62% 4,9 30% 30% 0% 0% 0,3 11,4 3,1 0,4 5,1 0,9 0,7 2,4 0,7 0,8 1,1 0,5 0,2 5,2 1,1 1,7 0,1 0,5 0,6 4,4 3,7 Kapasitas 1,4 12,7 Transmisi
+
 (GW)
+
+2,5 1,8 Bauran Energi 11,3 14,2
 
 DMN
 
@@ -3418,129 +3629,563 @@ DMN
 
 1,2 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 4. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2028 Nasional 7% 2%1% 0% 0% 0% 0% 1% 2028 6% 2%0% 0% 0% 0% 1% 2%3% 4%
+
 **NRE NRE**
+
+5% 19% 6% 0% 0% 20% 0% 1%
+
+**1,5 OIL COAL**
+
+GAS 50% TWh
+
+**COAL OIL GW 50%**
+
+0% 19% 19% 11,5
+
+**61% 1% GAS**
+
+61% 5,6 29% 29% 0% 0% 0,3 12,8 3,1 6,4 0,4 5,1 0,7 2,4 0,7 0,9 1,1 0,1 0,6 0,1 5,2 1,1 2,1 0,1 0,7 4,8 0,8 12,2 4,4 3,8 Kapasitas 1,8 12,9 Transmisi
 
 (GW)
 
+2,5 1,9 Bauran Energi 11,4 15,8
+
 DMN
+
+**(GW) 0,1**
 
 1,4 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 5. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2029 Nasional 7% 2%1% 0% 0% 0% 0% 1% 2029 7% 2%0% 0% 0% 0% 1% 3% 2%3%
+
 **NRE NRE**
+
+5% 20% 7% 22% 0% 0% 0% 1%
+
+**COAL 1,8**
+
+**OIL 49%**
+
+GAS TWh COAL OIL GW 49% 0% 11,9 19% 19% 61% 1% 61%
+
+**GAS 5,7**
+
+29% 29% 0% 0% 0,3 13,8 3,2 7,2 0,4 5,7 1,2 0,7 2,5 0,7 1,5 0,1 0,6 0,1 5,2 1,1 2,1 0,1 0,7 5,2 0,8 12,9 4,5 3,9 Kapasitas Transmisi
 
 (GW)
 
+Bauran Energi 11,6 16,5
+
 DMN
 
+**(GW) 0,1**
+
 1,5 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
+
+B. 6. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2030 Nasional 7% 2%2% 0% 0% 0% 0% 1% 2030 3%0% 0% 0% 0% 1% 8% 4% 3%
+
+**NRE 2% NRE**
+
+6% 21% 24% 0% 0% 7%
+
+**COAL 47%**
+
+1,9 0% 0%
+
+**OIL 47%**
 
 GAS TWh COAL GW
 
+**0% OIL**
+
+12,8 20% 59% 59%
+
+**20% 0% GAS 5,9**
+
+29% 29% 0% 0% 0,3 14,3 3,2 0,4 5,8 1,3 0,8 2,8 1,3 1,5 0,1 0,6 0,1 5,9 5,3 0,1 2,2 0,1 0,8 6,5 14,5 4,5 Kapasitas 2,1 13,2 Transmisi
+
 (GW)
 
+2,8 2,3 Bauran Energi 13,9 16,7
+
 DMN
+
+**(GW) 0,1**
 
 1,6 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 7. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2031 Nasional 7% 3%2%0% 0% 0% 0% 1% 2031 3%0% 0% 0% 0% 1% 10%
+
+**5% NRE 3%**
+
+**NRE 3%**
+
+24% 7% 27%
+
+**COAL 44%**
+
+8% 3,1 0% 0% COAL 45% TWh
+
 **GW OIL**
+
+56% 0% 0%
+
+**GAS 56% 14,1**
+
+**0% OIL**
+
+**6,7 20% GAS**
+
+20% 0% 28% 0% 28% 1% 0,3 15,2 3,4 0,4 5,8 1,4 0,8 2,9 1,3 1,2 1,5 0,1 0,7 0,1 5,9 5,3 0,1 2,3 0,1 0,8 1,1 14,6 4,5 4,2 Kapasitas 2,2 14,3 Transmisi
 
 (GW)
 
+2,8 2,5 Bauran Energi 14,4 18,1
+
 DMN
+
+**(GW) 0,1**
 
 1,5 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 8. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2032 Nasional 3%2%0% 0% 0% 0% 1% 2032 4%0% 0% 0% 0% 0% 6% 11%
+
+**5% NRE**
+
+**2% NRE**
+
+26% 3%
+
+**31% COAL 42% 8%**
+
+**3,4 COAL 42%**
+
+0% 0% TWh 54% 10% GW
+
+**54% OIL**
+
+**14,1 GAS**
+
+0% 0% 7,3
+
+**0% OIL 20% GAS**
+
+20% 0% 27% 1% 0% 27% 0,3 15,7 3,9 9,5 0,4 6,1 1,4 1,1 1,2 1,7 0,1 0,9 0,1 5,9 5,3 0,1 2,4 0,1 0,8 8,8 1,2 14,6 4,5 4,5 Kapasitas 2,2 15,8 Transmisi
+
 (GW)
 
+2,8 2,7 Bauran Energi 14,6 19,3
+
 DMN
+
+**(GW) 0,3**
 
 1,7 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 9. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2033 Nasional 4%2%0% 0% 0% 0% 1% 2033 4%0% 0% 0% 0% 0% 6% 13%
+
+**7% NRE**
+
+**NRE 2% 39%**
+
+**29% COAL**
+
+4% 35%
+
+**COAL 40% 3,4 10%**
+
+51% TWh
+
+**51% GW**
+
+14,2 0% 0% 11%
+
+**OIL GAS 7,4**
+
+**0% 20% 0% 0% GAS OIL**
+
+26% 20% 0% 1% 0% 26% 0,4 16,1 3,9 9,8 0,4 6,4 1,6 1,1 3,4 2,1 1,7 1,8 0,1 0,1 5,9 5,4 0,1 0,9 2,4 0,1 0,8 10,5 1,3 14,8 4,5 4,5 Kapasitas 3,1 16,9 Transmisi
+
 (GW)
 
+3,1 2,8 Bauran Energi 16,2 20,7
+
 DMN
+
+**(GW) 0,5**
 
 1,8 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 10. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2034 Nasional 4%2%0% 0% 0% 1% 1% 2034 4%0% 0% 0% 0% 0% 6% 14%
+
+**6% NRE**
+
+**38% NRE COAL**
+
+29% 2%
+
+**COAL 4% 36% 39%**
+
+3,4 10% 51% TWh
+
+**51% GW**
+
+14,2 0% 0%
+
+**OIL GAS 11% 7,4**
+
+**0% 20% GAS**
+
+**0% 0% OIL**
+
+20% 25% 1% 0% 0% 25% 0,5 16,3 3,9 10,1 0,4 6,4 1,6 1,2 3,4 2,1 1,7 1,8 0,1 1,1 0,1 5,9 5,4 0,1 0,9 2,5 0,1 0,9 10,5 1,3 14,8 6,5 4,9 Kapasitas 3,1 16,9 Transmisi
+
 (GW)
+
+3,1 2,9 Bauran Energi 16,2 20,7
 
 DMN
 
+**(GW) 0,5**
+
 1,9 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
+
+B. 11. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2035 Nasional 4%3%0% 0% 0% 2%1% 2035 5%0% 0% 0% 1% 0% 5% 14%
+
+**6% NRE**
+
+37%
+
+**NRE COAL 30%**
+
+2%
+
+**COAL 38% 38% 3,4**
+
+10% 50% 4% TWh 50% GW 14,4 0% 0%
+
+**8,4 OIL GAS 11%**
+
+**0% 19% GAS**
+
+**0% 0% OIL 1%**
+
+19% 25% 0% 1% 25% 0,6 16,7 3,9 10,4 0,4 6,4 1,6 1,2 3,4 2,1 1,7 1,8 0,1 1,2 0,1 5,4 0,1 2,6 0,1 0,9 10,5 1,3 14,8 6,9 5,3 Kapasitas 3,1 16,9 Transmisi
 
 (GW)
 
+3,5 Bauran Energi 16,2 20,7
+
 DMN
 
+**(GW) 0,6**
+
 1,9 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
+
+B. 12. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2036 Nasional 4% 3%0% 0% 0%2%1% 2036 6%0% 0% 0% 1%0% 5% 14%
+
+**NRE 35% 6%**
 
 COAL
 
+**32% NRE**
+
+**COAL 2% 39% 36%**
+
+3,4 48% 10% TWh 49% 4% GW 14,3
+
+**0% 0% 8,4 OIL GAS**
+
+**11% GAS**
+
+0% 19% 1%
+
+**OIL 0% 0% 24%**
+
+19% 0% 1% 24% 0,7 16,8 10,8 0,4 6,4 1,6 1,2 3,4 2,1 1,7 1,8 0,1 1,2 0,1 6,1 5,4 0,1 1,2 2,6 0,1 0,9 10,5 1,4 15,8 5,3 Kapasitas 3,1 16,9 Transmisi
+
 (GW)
 
+4,1 3,8 Bauran Energi 18,1 21,1
+
 DMN
+
+**(GW) 1,4**
 
 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 13. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2037 Nasional 4% 4%0% 0% 0%3%1% 2037 7% 0% 0% 0%2%0% 5%
+
+**14% 34% NRE**
+
+**COAL 6%**
+
+**1030 NRE 33%**
+
+**35% COAL 47%**
+
+3,4 42% 48% 2% TWh
+
 GW
+
+10% 4% 14,2
+
+**8,4 GAS**
+
+**0% 0% OIL GAS 1%**
+
+19% 11%
+
+**0% 24% OIL**
+
+19% 0% 0% 1% 0% 24% 0,7 17,3 11,1 0,4 6,4 1,6 1,3 3,4 2,1 2,1 1,8 0,1 1,2 0,1 6,2 5,4 0,1 1,2 2,7 0,1 0,9 10,5 1,4 16,8 7,1 5,4 Kapasitas 3,1 16,9 Transmisi
 
 (GW)
 
+4,1 4,3 Bauran Energi 19,8 22,5
+
 DMN
+
+**(GW) 1,4**
 
 2,1 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 14. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2038 Nasional 4%0% 0% 0%4%1% 2038 8% 0% 0% 0%2%0% 4% 5% 32%
+
+**14% NRE COAL**
+
+8% 1067
+
+**36% COAL 45% NRE 33%**
+
+3,4 46% 43% TWh 2% GW 14,1 5% 11% 8,7
+
+**GAS GAS 1%**
+
+**OIL 0% 0%**
+
+18% 12% 23%
+
+**0% OIL**
+
+18% 0% 0% 1% 23% 0% 0,7 17,8 11,5 0,4 6,4 1,7 1,4 3,4 2,4 2,6 1,8 0,1 1,2 0,3 6,4 5,4 0,1 1,3 2,7 0,1 0,9 10,5 1,4 17,8 7,2 5,4 Kapasitas 3,1 16,9 Transmisi
+
 (GW)
+
+4,1 4,5 Bauran Energi 20,6 24,1
 
 DMN
 
+**(GW) 1,5**
+
 2,2 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
+
+B. 15. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2039 Nasional 0%4%1% 2039 0%3%0% 5%0% 0% 9% 0% 0% 4% 30% 5%
+
+**COAL 14%**
+
+**NRE 1108**
+
+**43% 31% COAL NRE**
+
+9% 38% 3,5 44% 45% TWh
+
+**GW 2%**
+
+14,2 6% 1% 9,1
+
+**11% GAS GAS**
+
+**OIL 0% 0% 18% 23%**
+
+**12% 0% OIL**
+
+1% 23% 18% 0% 0% 0% 0,8 18,4 11,9 0,4 6,4 1,7 1,4 3,4 2,4 2,9 1,8 0,1 1,3 0,3 6,9 5,4 0,1 1,6 2,8 0,1 0,9 10,5 1,4 18,8 7,2 5,6 Kapasitas 3,6 16,9 Transmisi
 
 (GW)
 
+4,3 5,1 Bauran Energi 24,1 25,7
+
 DMN
 
+**(GW) 1,6**
+
 2,2 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
+
+B. 16. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2040 Nasional 0%5%0% 2040 0%3%0% 6%0% 0% 0% 0% 11% 4% 29%
+
+**5% COAL**
+
+**41% NRE 1140 COAL 30%**
+
+14%
+
+**NRE 4,2 41% 42%**
+
+10% TWh 48%
 
 GW
 
+14,2 2% 1%
+
+**9,4 GAS**
+
+**GAS 6%**
+
+11% 22%
+
+**OIL 17%**
+
+**0% 0% 1% OIL 22%**
+
+0% 12% 17% 0% 0% 0% 0,8 19,3 4,1 12,3 0,4 6,7 1,9 1,4 3,4 2,5 3,2 2,1 0,1 1,4 0,6 7,2 5,4 0,1 3,1 2,9 0,1 0,9 10,5 1,5 21,5 7,2 5,8 Kapasitas 19,1 Transmisi
+
 (GW)
 
+4,3 5,8 Bauran Energi 24,3 27,5
+
 DMN
+
+**(GW) 1,7**
 
 2,5 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 17. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2041 Nasional 0%6%0% 2041 0%3%0% 7%0% 0% 0% 0% 13% 27% 4%
+
 COAL
+
+**38% 4% COAL**
+
+**1193 28% NRE**
+
+39% 4,2
+
+**44% 14% NRE**
+
+TWh GW 10% 51% 1% 15,5
+
+**GAS 9,6 2%**
+
+**GAS 21%**
+
+6% 12% 17%
+
+**OIL 1% 21%**
+
+**OIL 0% 0%**
+
+0% 17% 13% 0% 0% 0% 0,9 19,6 4,1 13,3 0,4 6,9 2,1 1,4 3,4 2,6 3,3 3,7 0,1 1,4 0,6 7,2 6,2 0,1 3,7 2,9 0,1 11,2 1,5 22,5 7,2 Kapasitas 4,1 21,6 Transmisi
 
 (GW)
 
+4,3 6,2 Bauran Energi 24,3 29,3
+
 DMN
 
+**(GW) 1,8**
+
 3,2 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
+
+B. 18. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2042 Nasional 0%6% 0% 2042 0%4%0% 0% 0% 0% 0% 8% 13% 25%
+
+**4% COAL 35%**
 
 | CO 1253 37 TWh |  |
 |---|---|
 |  | 2% |
 
+27% 4%
+
 NRE
+
+4,2 14%
+
+**47% NRE 2%**
 
 GW
 
+10% 54%
+
+**18,4 GAS**
+
+10,1 2% 20% 6% 20%
+
+**14% OIL OIL**
+
+16% 0% 0% 15% 0% 0% 0% 0% 0,9 4,1 13,6 0,4 7,5 2,3 1,5 3,4 2,9 3,4 8,2 0,1 1,7 0,7 7,3 6,2 0,1 3,9 0,1 11,9 1,5 23,5 7,2 6,5 Kapasitas 4,5 21,6 Transmisi
+
 (GW)
 
+4,3 6,2 Bauran Energi 24,3 29,9
+
 DMN
+
+**(GW) 1,8**
 
 3,6 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 19. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2043 Nasional 0% 7% 0% 2043 0%4%0% 0% 0% 0% 0% 8% 14% 24%
+
+**33% COAL 4%**
+
 COAL
 
+25% 1303 4% 35%
+
+**NRE 4,2**
+
+**2% 14% NRE**
+
+49% TWh GW
+
+**10% 56% 21,3 GAS**
+
+**10,3 GAS**
+
+2% 2% 19% 19% 16% 6%
+
+**15% OIL OIL 16%**
+
+0% 0% 16% 0% 0% 0% 0% 20,4 4,1 14,4 0,4 7,7 2,6 1,6 3,4 3,1 3,5 10,2 0,1 0,9 7,4 6,2 0,1 0,1 12,9 1,5 24,5 7,2 6,7 Kapasitas 4,8 21,6 Transmisi
+
 (GW)
+
+4,3 6,4 Bauran Energi 24,3 29,9
 
 DMN
 
+**(GW) 1,9**
+
 3,8 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 20. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2044 Nasional 0% 8% 0% 2044 0% 0% 0%5%0% 0% 0% 8% 22% 14%
+
+**31% COAL**
+
+**4% COAL**
+
+24% 1356 33% 4%
+
+**4,2 NRE 2%**
+
+TWh 14% NRE
+
+**52% GW**
+
+**22,6 10% 57% GAS**
+
+**10,3 GAS 2% 18%**
+
+2% 18% 15% 6%
+
+**OIL 15% OIL**
+
+17% 0% 0% 0% 0% 0% 18% 0% 4,4 14,7 0,4 9,4 2,7 1,6 3,9 3,1 3,8 13,6 0,1 2,2 7,5 6,2 0,1 4,2 3,1 0,1 13,3 1,6 25,5 7,2 Kapasitas 4,9 21,6 Transmisi
+
 (GW)
+
+4,3 6,7 Bauran Energi 24,2 29,9
 
 DMN
 
@@ -3548,11 +4193,35 @@ DMN
 
 4,2 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 21. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2045 Nasional 0% 8% 0% 2045 0%5%0% 0% 0% 0% 0% 18% 14% 8% 26%
+
 COAL
 
 COAL
+
+5% 23% 1407 31% 5%
+
+**4,9 4% NRE**
+
+TWh 15% NRE GW
+
+**54% GAS 5%**
+
+24,8 60%
+
+**10% GAS 17% 10,3 17%**
+
+15% 1%
+
+**15% 6% OIL**
+
+**OIL 0% 0%**
+
+18% 0% 0% 0% 0% 19% 21,8 4,6 14,5 0,4 10,6 2,7 1,6 4,8 3,1 13,6 0,1 2,3 7,5 6,3 0,1 4,3 3,2 0,1 1,6 13,3 1,6 26,5 7,2 7,1 Kapasitas 4,9 21,6 Transmisi
 
 (GW)
+
+4,3 6,8 Bauran Energi 24,9 30,2
 
 DMN
 
@@ -3560,21 +4229,65 @@ DMN
 
 7,5 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 22. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2046 Nasional 9% 0% 2046 0%5%0% 0% 0% 0% 17% 0% 1% 24% 15%
+
+**9% COAL**
+
 COAL
+
+22% 5% 5% 1455 30% 5,1
 
 NRE
 
+5% TWh 6% GW GAS
+
+**NRE 56%**
+
+16% 24,8
+
+**GAS 16% 16% 62%**
+
+11,1 10% 14%
+
+**14% 1% OIL**
+
+**OIL 0% 0%**
+
+6% 0% 0% 0% 18% 0% 18% 22,6 4,9 0,4 11,8 2,8 1,7 4,9 3,2 13,7 0,1 2,6 7,5 6,6 0,1 4,3 3,2 0,1 2,2 13,3 1,7 26,5 7,3 7,2 Kapasitas 4,9 21,9 Transmisi
+
 (GW)
+
+4,3 7,5 Bauran Energi 26,7 30,2
 
 DMN
 
+**(GW) 2,4**
+
 13,7 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
+
+B. 23. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2047 Nasional 9% 0% 2047 0%5%0% 0% 0% 16% 0% 1% 0% 23%
+
+**16% COAL**
+
+**10% COAL**
+
+20% 5% 28% 1503 5,2 6% 5% GAS NRE TWh
 
 GW
 
+**NRE GAS 15% 15%**
+
+24,9 4% 59% 18% 64% 11,1 13% 13%
+
+**10% OIL 0% 0%**
+
 OIL
 
+0% 0% 1% 0% 0% 5% 18% 18% 1,2 23,3 5,1 14,8 0,4 12,5 2,8 1,7 5,1 3,2 13,9 0,1 3,6 7,5 0,1 4,3 3,3 0,1 2,5 13,3 1,8 26,5 7,4 7,7 Kapasitas 4,9 21,9 Transmisi
+
 (GW)
+
+4,3 7,3 Bauran Energi 26,7 34,3
 
 DMN
 
@@ -3582,9 +4295,31 @@ DMN
 
 20,8 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 24. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2048 Nasional 10% 0% 2048 0%6%0% 0% 0% 15% 1% 0% 22% 0%
+
+**16% COAL**
+
+**COAL 11% 5%**
+
+19% 27% 1541 5,3 5%
+
+**7% GAS**
+
+NRE TWh GW 15% 14%
+
 **GAS NRE**
 
+61% 4% 12% 11,1 19% 66% 12%
+
+**OIL 0% 0%**
+
+**10% OIL**
+
+0% 0% 0% 0% 1% 18% 18% 5% 1,3 24,4 5,2 14,9 0,4 13,3 2,9 1,7 5,2 3,2 4,1 0,1 4,6 7,5 7,1 0,1 4,3 3,4 0,1 2,6 13,4 1,8 7,5 7,9 Kapasitas 21,9 Transmisi
+
 (GW)
+
+4,3 8,1 Bauran Energi 26,7 35,9
 
 DMN
 
@@ -3592,9 +4327,33 @@ DMN
 
 26,6 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 25. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2049 Nasional 10% 0% 2049 0%6%0% 0% 0% 13% 18% 0% 0% 1%
+
+**16% COAL**
+
+**COAL 6%**
+
+11% 19% 26% 1579 7%
+
+**5,3 GAS**
+
+14% TWh GW
+
+**7% NRE GAS 14%**
+
+**NRE 26,6**
+
+63% 12% 11% 11,1 67% 5% 21% 0% 1%
+
 OIL
 
+**OIL 0% 0%**
+
+0% 10% 0% 1% 17% 18% 5% 1,2 25,7 5,2 15,1 0,4 13,7 1,8 5,6 3,2 4,1 14,5 0,1 4,7 7,5 7,1 0,1 4,3 3,4 0,1 2,9 13,5 1,9 29,8 7,5 9,4 Kapasitas 21,9 Transmisi
+
 (GW)
+
+4,3 8,4 Bauran Energi 26,6 35,9
 
 DMN
 
@@ -3602,84 +4361,322 @@ DMN
 
 32,7 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 26. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2050 Nasional 11% 0% 2050 0%6%0% 0% 0% 12% 18% 0% 0% 1%
+
+**17% COAL 6% COAL**
+
+12% 24% 18% 1614 7%
+
+**GAS 5,4 13%**
+
+TWh GAS GW 13%
+
+**NRE 8%**
+
+**26,7 11% 11% NRE**
+
+65% 1% 11,1 0%
+
+**69% OIL**
+
+**OIL 0% 0% 23% 5%**
+
+0% 0% 17% 10% 17% 1% 5% 1,3 26,6 5,2 15,3 0,4 13,8 1,9 3,2 4,1 14,9 0,1 7,6 7,1 0,1 4,3 3,5 0,1 13,8 30,3 7,6 9,4 Kapasitas 5,1 25,3 Transmisi
+
 (GW)
+
+4,6 8,4 Bauran Energi 26,6 35,9
 
 DMN
 
+**(GW) 2,9**
+
 43,3 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
+
+B. 27. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2051 Nasional 0% 2051 1% 6%0% 11% 12% 8% 0% 0% 0%3%0%
 
 |  | 9% |
 |---|---|
 | 16% 389 G 1 GW E |  |
 
+**COAL 17%**
+
+11% 23% 12% 1648 11% 5,8 GAS TWh
+
+**NRE 11% 10% 0% 1% 26,7**
+
+**NRE 8%**
+
+66% 11,1
+
+**0% 1% 72% OIL 0%**
+
+24% 4% 0% 17% 10% 17% 5% 1% 1,3 26,9 5,2 15,5 0,4 13,3 1,7 6,6 3,2 4,1 14,9 0,1 7,7 7,1 0,1 4,2 3,5 0,1 13,8 2,1 30,3 7,7 9,4 Kapasitas 5,1 25,3 Transmisi
+
 (GW)
+
+4,8 8,4 Bauran Energi 26,7 36,8
 
 DMN
 
+**(GW) 2,8**
+
 43,8 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
+
+B. 28. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2052 Nasional 0% 2052 1% 6%0% 11% 12% 8% 0% 0% 0%3%1%
 
 |  | 9% |
 |---|---|
 | 16% 392 GW RE |  |
 
+**COAL 17%**
+
+12% 23% 12% 1677 10% 5,8 GAS TWh
+
+**2% NRE**
+
+11% 10% 0% 26,9
+
+**NRE 8%**
+
+66% 11,1
+
+**0% 1% 72% OIL 0%**
+
+4% 0% 24% 17% 10% 17% 5% 1% 1,5 5,2 15,8 0,4 13,4 1,7 6,7 3,2 4,1 15,1 0,1 8,2 7,1 0,1 4,2 3,6 0,1 13,8 2,2 30,3 7,8 9,4 Kapasitas 5,1 25,3 Transmisi
+
 (GW)
 
+4,8 8,5 Bauran Energi 26,7 37,4
+
 DMN
+
+**(GW) 2,8**
 
 43,8 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 29. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2053 Nasional 0% 2053 1% 6%0% 11% 11% 7% 0% 0% 0%3%1% 9%
+
 **COAL COAL**
+
+17% 12% 16% 23%
+
+**12% 1715 9% GAS**
+
+**GAS 12%**
+
+TWh GW 3%
+
+**9% NRE 11% 0%**
+
+**27,3 NRE**
+
+**8% 66% OIL 11,1**
+
+**1% 72% OIL 0% 0%**
+
+4% 24% 17% 0% 10% 17% 5% 1% 1,6 5,2 15,7 0,4 13,6 2,9 1,7 6,9 3,2 4,1 15,2 0,1 8,1 1,1 8,4 7,1 0,1 4,1 3,6 0,1 3,1 13,8 2,4 30,3 7,9 9,4 Kapasitas 5,1 25,3 Transmisi
 
 (GW)
 
+8,4 Bauran Energi 26,7 39,4
+
 DMN
+
+**(GW) 2,8**
 
 44,8 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 30. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2054 Nasional 0% 2054 2% 7% 0% 12% 10% 6% 0% 0% 3%2% 10%
+
 **COAL COAL**
+
+0% 13% 16% 16% 23% 7% 1752
+
+**11% GAS**
+
+6,1 11% GAS 4% TWh GW 7% 0%
+
+**NRE 10% 27,4**
 
 **OIL NRE**
 
+11,1 8% 66% 3%
+
+**OIL 0% 73% 0%**
+
+17% 4% 0% 24% 16% 10% 5% 1% 1,7 26,9 5,2 15,7 0,4 14,6 2,9 1,7 6,9 3,2 4,1 15,3 0,1 8,1 1,1 8,4 7,1 0,1 3,7 0,1 3,1 13,8 2,6 30,3 7,9 9,4 Kapasitas 5,1 25,3 Transmisi
+
 (GW)
+
+4,9 8,4 Bauran Energi 24,9 42,8
 
 DMN
 
+**(GW) 2,7**
+
 45,5 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
+
+B. 31. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2055 Nasional 0% 4% 2055 7% 0% 2% 12% 13% 6% 17% 0% 0%
+
+**COAL 5% COAL**
+
+2% 2% 15% 0% 21%
+
+**GAS 1773**
+
+16% 7% 2% 9% 6,1
+
+**11% GAS 0%**
 
 TWh GW
 
+**11% 9% OIL**
+
+**NRE 27,3**
+
+**NRE 0% 11,1 68%**
+
+**OIL 0% 16%**
+
+8% 77% 0% 16% 4% 24% 5% 10% 1% 1,8 27,1 5,2 15,3 0,4 1,7 7,3 3,2 4,1 15,3 0,1 8,1 1,1 7,1 0,1 4,2 3,7 0,1 3,1 2,6 30,3 8,7 Kapasitas 5,1 25,3 Transmisi
+
 (GW)
 
+4,9 8,5 Bauran Energi 27,2 47,2
+
 DMN
+
+**(GW) 2,7**
 
 45,5 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 32. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2056 Nasional 0% 3% 2056 7% 0% 2% 13% 13% 6% 18%
+
+**0% 0% COAL COAL 0%**
+
+6%
+
+**14% GAS 21%**
+
+2% 8% 0% 1811 0% 16% 9%
+
+**0% 6,1 GAS**
+
+10% 11% TWh
+
+**10% GW OIL**
+
+**NRE 27,3**
+
+**0% NRE 0% 11,1**
+
+**69% OIL 16%**
+
+77% 8% 0% 16% 4% 24% 5% 9% 1% 1,8 27,2 5,2 15,3 0,4 14,3 1,7 7,4 3,2 4,1 15,5 0,1 9,6 1,1 7,7 7,1 0,1 4,2 3,7 0,1 3,1 12,7 2,7 30,3 8,1 8,7 Kapasitas 5,1 25,3 Transmisi
+
 (GW)
 
+4,9 8,5 Bauran Energi 27,3 47,2
+
 DMN
+
+**(GW) 2,7**
 
 45,7 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 33. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2057 Nasional 0% 1% 2057 7% 0% 1% 13% 13% 18% 6%
+
+**0% 0% COAL 0% COAL**
+
+6%
+
+**13% GAS 19% 9%**
+
+0% 3% 1857
+
+**0% 16% 9% GAS 0%**
+
+6,3 10% TWh 10% GW
+
+**11% OIL**
+
+**0% 29,5 NRE**
+
+**0% OIL 17%**
+
+**11,1 NRE**
+
+71% 0% 78% 8% 16% 4% 24% 5% 9% 1% 1,8 27,2 5,2 15,6 0,4 15,8 1,7 7,4 3,2 4,1 15,6 0,1 10,6 1,3 7,7 7,1 0,1 4,2 3,6 0,1 3,1 12,7 2,7 30,3 8,2 8,4 Kapasitas 5,1 25,3 Transmisi
+
 (GW)
+
+4,9 8,6 Bauran Energi 27,3 47,3
 
 DMN
 
+**(GW) 2,7**
+
 47,6 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
 
+B. 34. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2058 Nasional 0% 1% 2058 8% 0% 1% 13% 13% 18% 6%
+
+**COAL 0% COAL 0% 0%**
+
+6%
+
+**19% 13% GAS**
+
+0% 9% 3% 1895
+
+**GAS 16% 9% 0% 0%**
+
+9% 6,5 9% TWh GW
+
 OIL
+
+11% 0% 29,8
+
+**NRE 0% OIL 17%**
+
+**11,1 NRE**
 
 72% 0% 16% 78% 8% 4% 24% 5% 9% 1% 1,8 27,3 5,2 15,9 0,4 16,1 3,2 1,7 7,4 3,2 4,1 15,8 0,1 12,4 1,4 7,7 7,1 0,1 4,3 3,5 0,1 3,1 12,7 2,8 30,3 8,2 8,4 Kapasitas 6,8 25,3 Transmisi
 
 (GW)
 
+4,9 Bauran Energi 27,3 47,3
+
 DMN
 
+**(GW) 2,7**
+
 50,3 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
+
+B. 35. Proyeksi Kapasitas, Bauran Energi dan Aliran Daya Antarprovinsi Tahun 2059 Nasional 0% 0% 2059 8% 0% 0% 14% 13% 18% 6%
+
+**COAL COAL 0% 0% 0%**
+
+**7% 18% 12% GAS 9% 0%**
+
+1933
+
+**3% GAS 9% 0%**
+
+0% 9% 17% 6,8 9% TWh GW OIL 0%
+
+**29,6 12% NRE OIL 0% 17%**
+
+**11,1 NRE**
 
 73% 0% 16% 79% 8% 5% 25% 4% 9% 1% 1,9 27,4 5,2 15,8 0,4 17,4 3,3 1,6 9,6 3,2 4,1 19,1 0,1 12,5 1,4 7,7 7,1 0,1 4,3 3,4 0,1 3,1 12,7 2,9 30,3 8,3 8,5 Kapasitas 7,3 25,3 Transmisi
 
 (GW)
 
+4,9 9,1 Bauran Energi 27,3 47,3
+
 DMN
+
+**(GW) 2,7**
 
 52,7 Aliran Daya (GW) Warna region: semakin merah, makin tinggi porsi demand
