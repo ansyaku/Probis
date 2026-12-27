@@ -2015,6 +2015,8 @@
       { id: 'pmk-3-2026', level: 'pmk-kmk', num: 'PMK 3/2026', year: 2026, title: 'Standar Biaya Keluaran dalam Penganggaran Kementerian Negara/Lembaga', sub: '154 hal • 8 Pasal • Lampiran I (daftar SBK) dan II (rincian SBK) dalam tabel • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'kmk-296-2026', level: 'pmk-kmk', num: 'KMK 296/2026', year: 2026, title: 'Rincian Besaran Standar Biaya Masukan Tahun Anggaran 2027', sub: '126 hal • Diktum KESATU–KEEMPAT • Lampiran I dan II: tabel besaran SBM TA 2027 • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'pmk-62-2023', level: 'pmk-kmk', num: 'PMK 62/2023', year: 2023, title: 'Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan', sub: '670 hal • 11 BAB • 261 Pasal • lampiran belum dikonversi; lampiran berlaku ada di PMK 41/2026 • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pmk-23-2021', level: 'pmk-kmk', num: 'PMK 23/2021', year: 2021, title: 'Perubahan atas PMK Nomor 127/PMK.02/2020 tentang Tata Cara Penggunaan dan Pergeseran Anggaran pada Bagian Anggaran Bendahara Umum Negara Pengelolaan Belanja Lainnya (BA 999.08)', sub: '8 hal • Pasal I–II • disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dirapikan Claude; belum dicocokkan per halaman', ready: true },
+      { id: 'pmk-115-2025', level: 'pmk-kmk', num: 'PMK 115/2025', year: 2025, title: 'Perubahan atas PMK Nomor 179/PMK.02/2022 tentang Pengelolaan Penerimaan Negara Bukan Pajak dari Kekayaan Negara Dipisahkan oleh Bendahara Umum Negara', sub: '4 hal • Pasal I–II • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'pmk-107-2024', level: 'pmk-kmk', num: 'PMK 107/2024', year: 2024, title: 'Perubahan atas Peraturan Menteri Keuangan Nomor 62 Tahun 2023 tentang Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan', sub: '577 hal • Pasal I (55 angka) dan II • Lampiran I–IV pengganti (sudah diganti lagi oleh PMK 41/2026) • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'pmk-41-2026', level: 'pmk-kmk', num: 'PMK 41/2026', year: 2026, title: 'Perubahan Kedua atas Peraturan Menteri Keuangan Nomor 62 Tahun 2023 tentang Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan', sub: '541 hal • Pasal I (40 angka) dan II • Lampiran I–IV yang berlaku (mengganti seluruh lampiran PMK 62/2023) • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'pmk-88-2024', level: 'pmk-kmk', num: 'PMK 88/2024', year: 2024, title: 'Tata Cara Pemberian Pinjaman yang Bersumber dari Dana Saldo Anggaran Lebih', sub: '16 hal • 7 BAB • 26 Pasal • lampiran format surat • konversi Python, belum dikoreksi agy', ready: true },
@@ -3088,7 +3090,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261228-6`;
+        s.src = `data/${folder}/${id}.js?v=20261228-8`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3337,6 +3339,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261227-33"></script>
+  <script src="assets/topik.js?p=20261227-34"></script>
 </body>
 </html>
