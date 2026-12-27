@@ -169,8 +169,8 @@ window.TOPIK = [
       { nama: 'Tata ruang', items: ['uu-26-2007', 'pp-34-2026', 'permen-atr-13-2021', 'permen-atr-15-2021', 'permen-atr-14-2022'] },
       { nama: 'Informasi geospasial dan Kebijakan Satu Peta', items: ['satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perpres-27-2014', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025', 'permen-atr-1-2023'] },
       { nama: 'Kawasan khusus', items: ['satu-uu-39-2009', 'uu-39-2009', 'satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
-      { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011', 'uu-4-2016', 'satu-pp-25-2020', 'pp-25-2020', 'pp-21-2024', 'pmk-111-2021', 'permenpupr-16-2021'] },
-      { nama: 'Bangunan gedung dan jasa konstruksi', items: ['permenpupr-14-2017'] },
+      { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011', 'uu-4-2016', 'satu-pp-25-2020', 'pp-25-2020', 'pp-21-2024', 'pmk-111-2021', 'permenpupr-16-2021', 'permenpupr-14-2021'] },
+      { nama: 'Bangunan gedung dan jasa konstruksi', items: ['permenpupr-14-2017', 'uu-28-2002'] },
       { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021'] }
     ] },
   { key: 'pertanian', nama: 'Pertanian & Perkebunan', ikon: '🌾', warna: '#5a7a1e', ket: 'Budi daya pertanian, lahan pertanian pangan, perkebunan dan kelapa sawit, serta pupuk bersubsidi',
