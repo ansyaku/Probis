@@ -59,7 +59,7 @@ window.TOPIK = [
   { key: 'fiskal', nama: 'Keuangan Negara (Umum)', ikon: '🏛️', warna: '#3d4f8a', ket: 'Keuangan negara dan perbendaharaan, belanja, subsidi dan PSO, Badan Layanan Umum, dan SOP Kementerian Keuangan',
     sub: [
       { nama: 'Subsidi pupuk', items: ['satu-pmk-68-2016', 'pmk-68-2016', 'pmk-47-2025', 'pmk-19-2026', 'satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026', 'satu-permentan-10-2022', 'permentan-10-2022', 'permentan-1-2024', 'permentan-4-2025', 'permen-kp-22-2025'] },
-      { nama: 'Keuangan negara dan perbendaharaan', items: ['uu-17-2003', 'uu-1-2004', 'uu-15-2004', 'pp-39-2007', 'pp-23-2005', 'pp-74-2012', 'pp-71-2010', 'pp-8-2006', 'pp-50-2018', 'perpres-75-2021', 'pmk-67-2026', 'pmk-147-2021', 'pp-60-2008', 'pmk-222-2021', 'kmk-105-2022', 'pmk-10-2015', 'pmk-255-2015', 'pmk-100-2025', 'pp-45-2013', 'pmk-129-2020', 'pmk-202-2022', 'pmk-76-2025', 'satu-pmk-129-2020', 'pmk-173-2023', 'pmk-174-2023', 'pmk-175-2023', 'pmk-155-2023', 'pmk-72-2026'] },
+      { nama: 'Keuangan negara dan perbendaharaan', items: ['uu-17-2003', 'uu-1-2004', 'uu-15-2004', 'pp-39-2007', 'pp-23-2005', 'pp-74-2012', 'pp-71-2010', 'pp-8-2006', 'pp-50-2018', 'perpres-75-2021', 'pmk-67-2026', 'pmk-147-2021', 'pp-60-2008', 'pmk-222-2021', 'kmk-105-2022', 'pmk-10-2015', 'pmk-255-2015', 'pmk-100-2025', 'pp-45-2013', 'pmk-129-2020', 'pmk-202-2022', 'pmk-76-2025', 'satu-pmk-129-2020', 'pmk-173-2023', 'pmk-174-2023', 'pmk-175-2023', 'pmk-155-2023', 'pmk-72-2026', 'pmk-179-2017'] },
       { nama: 'Subsidi, kompensasi, dan kewajiban pelayanan publik (PSO)', items: ['pmk-20-2025', 'pmk-166-2023', 'pmk-73-2025', 'pmk-2-2024', 'pmk-97-2022', 'pmk-84-2016', 'pmk-173-2013', 'permenhub-55-2019', 'permenhub-73-2019'] },
       { nama: 'Organisasi, proses bisnis, dan SOP Kementerian Keuangan', items: ['satu-pmk-131-2015', 'pmk-131-2015', 'pmk-128-2020', 'kmk-158-2020', 'kmk-269-2021'] },
       { nama: 'Keanggotaan dan kontribusi pada organisasi internasional', items: ['perpres-30-2019', 'keppres-13-2023', 'permenlu-8-2023', 'satu-uu-9-1966', 'uu-26-1956', 'uu-8-1966', 'uu-9-1966', 'uu-2-1967', 'perpres-172-2015'] },
@@ -84,7 +84,7 @@ window.TOPIK = [
     ] },
   { key: 'kekayaan-negara', nama: 'Kekayaan Negara', ikon: '🏷️', warna: '#6b4a2f', ket: 'Barang milik negara/daerah, piutang negara, lelang, dan penilaian kekayaan negara',
     sub: [
-      { nama: 'Barang milik negara/daerah (BMN/BMD)', items: ['satu-pp-27-2014', 'pmk-153-2021', 'pmk-40-2024', 'pmk-115-2020', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021', 'pmk-181-2016', 'pmk-207-2021', 'pmk-83-2016', 'satu-pmk-145-2021', 'pmk-145-2021', 'pmk-162-2023', 'perber-186-2009', 'pmk-138-2024', 'pmk-140-2020', 'pmk-207-2022'] },
+      { nama: 'Barang milik negara/daerah (BMN/BMD)', items: ['satu-pp-27-2014', 'pmk-153-2021', 'pmk-40-2024', 'pmk-115-2020', 'satu-pmk-111-2016', 'pmk-111-2016', 'pmk-165-2021', 'pmk-181-2016', 'pmk-207-2021', 'pmk-83-2016', 'satu-pmk-145-2021', 'pmk-145-2021', 'pmk-162-2023', 'perber-186-2009', 'pmk-138-2024', 'pmk-140-2020', 'pmk-207-2022', 'pmk-120-2024'] },
       { nama: 'Piutang negara', items: ['perpu-49-1960', 'satu-pp-28-2022', 'pp-28-2022', 'pp-4-2026', 'satu-pp-14-2005', 'pp-14-2005', 'pp-33-2006', 'pp-35-2017'] },
       { nama: 'Lelang', items: ['stb-189-1908', 'pmk-122-2023', 'pmk-86-2024'] },
       { nama: 'Penilaian kekayaan negara dan SDA', items: ['pmk-99-2024', 'perdirjen-kn-5-2021', 'perpres-75-2017'] }
