@@ -1803,6 +1803,7 @@
             { id: 'uu-4-1996', level: 'uu-pp', num: 'UU 4/1996', year: 1996, title: 'Hak Tanggungan atas Tanah beserta Benda-Benda yang Berkaitan dengan Tanah', sub: '43 hal • IX BAB • 31 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
             { id: 'permen-atr-5-2020', level: 'lainnya', num: 'Permen ATR/BPN 5/2020', year: 2020, title: 'Pelayanan Hak Tanggungan Terintegrasi secara Elektronik', sub: '23 hal • VII BAB • 38 Pasal • mencabut Permen ATR/BPN 9/2019 • lampiran format surat pernyataan dan sertipikat HT-el diketik ulang dari gambar • teks asli PDF, dirapikan Claude', ready: true },
             { id: 'permen-atr-25-2016', level: 'lainnya', num: 'Permen ATR/BPN 25/2016', year: 2016, title: 'Persyaratan dan Tata Cara Pengenaan Tarif PNBP terhadap Pihak Tertentu', sub: '12 hal • 12 Pasal • mencabut Permen ATR/BPN 14/2016 • lampiran format permohonan dan daftar tarif pihak tertentu sebagai tabel • teks asli PDF, dirapikan Claude', ready: true },
+      { id: 'permen-atr-13-2017', level: 'lainnya', num: 'Permen ATR/BPN 13/2017', year: 2017, title: 'Tata Cara Blokir dan Sita', sub: '24 hal • 5 BAB • 45 Pasal • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
       { id: 'permen-atr-2-2017', level: 'lainnya', num: 'Permen ATR/BPN 2/2017', year: 2017, title: 'Tata Cara Pendaftaran Tanah Wakaf di Kementerian Agraria dan Tata Ruang-Badan Pertanahan Nasional', sub: '18 hal • 4 BAB • 16 Pasal • dengan lampiran • teks asli PDF (konversi Python), dirapikan Claude; lampiran berupa format keputusan', ready: true },
             { id: 'pmk-180-2021', level: 'pmk-kmk', num: 'PMK 180/PMK.02/2021', year: 2021, title: 'Jenis dan Tarif atas Jenis PNBP Kebutuhan Mendesak atas Pelayanan Pertimbangan Teknis Pertanahan yang Berlaku pada Kementerian ATR/BPN', sub: '9 hal • 11 Pasal • rumus tarif PKKPR/RKKPR, Tanah Timbul, HSBK • OCR ulang, dicek Claude dengan gambar asli', ready: true },
             { id: 'pp-48-2025', level: 'pp', num: 'PP 48/2025', year: 2025, title: 'Penertiban Kawasan dan Tanah Telantar', sub: '42 hal • X BAB • 50 Pasal • dengan penjelasan • mencabut PP 20/2021 • PDF pindaian, OCR ulang digabung teks asli, dirapikan Claude', ready: true },
@@ -2515,6 +2516,7 @@
       { id: 'uu-41-1999', level: 'uu-pp', num: 'UU 41/1999', year: 1999, title: 'Kehutanan', sub: '61 hal • XVII BAB • 84 Pasal • dengan penjelasan • dikoreksi Claude • diubah UU 19/2004 dan Perpu 2/2022 (Cipta Kerja, ditetapkan UU 6/2023); versi terbaru di Satu Naskah', ready: true },
       { id: 'uu-21-2014', level: 'uu-pp', num: 'UU 21/2014', year: 2014, title: 'Panas Bumi', sub: '61 hal • XII BAB • 88 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-41-2009', level: 'uu-pp', num: 'UU 41/2009', year: 2009, title: 'Perlindungan Lahan Pertanian Pangan Berkelanjutan', sub: '63 hal • XVIII BAB • 77 Pasal • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'uu-9-2004', level: 'uu-pp', num: 'UU 9/2004', year: 2004, title: 'Perubahan atas UU Nomor 5 Tahun 1986 tentang Peradilan Tata Usaha Negara', sub: '29 hal • Pasal I–II • dengan penjelasan • teks asli PDF (konversi Python), dirapikan Claude', ready: true },
       { id: 'uu-20-2011', level: 'uu-pp', num: 'UU 20/2011', year: 2011, title: 'Rumah Susun', sub: '82 hal • XIX BAB • 120 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-7-2014', level: 'uu-pp', num: 'UU 7/2014', year: 2014, title: 'Perdagangan', sub: '79 hal • XIX BAB • 122 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-39-2014', level: 'uu-pp', num: 'UU 39/2014', year: 2014, title: 'Perkebunan', sub: '74 hal • XIX BAB • 118 Pasal • diubah Cipta Kerja • PDF pindaian, disalin AI, lengkap dengan penjelasan', ready: true },
@@ -3108,7 +3110,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261228-30`;
+        s.src = `data/${folder}/${id}.js?v=20261228-32`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3357,6 +3359,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261227-43"></script>
+  <script src="assets/topik.js?p=20261227-44"></script>
 </body>
 </html>
