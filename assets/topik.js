@@ -225,7 +225,7 @@ window.TOPIK = [
       { nama: 'Cipta Kerja', items: ['satu-uu-11-2020', 'uu-11-2020', 'perpu-2-2022', 'uu-6-2023', 'pp-9-2021'] },
       { nama: 'Penanaman modal', items: ['satu-uu-25-2007', 'uu-25-2007'] },
       { nama: 'Perseroan terbatas', items: ['satu-uu-40-2007', 'uu-40-2007', 'uu-4-1971', 'uu-16-2001', 'uu-28-2004', 'satu-uu-16-2001'] },
-      { nama: 'Perindustrian, perdagangan, dan ekonomi kreatif', items: ['uu-3-2014', 'uu-7-2014', 'uu-24-2019', 'pp-80-2019', 'pp-14-2015', 'permendag-16-2025', 'permendag-19-2026', 'pp-29-2021', 'pp-3-2026', 'satu-pp-29-2021', 'pp-20-2024', 'permendag-6-2026', 'pp-34-2018', 'pp-24-2022', 'perpres-19-2024'] },
+      { nama: 'Perindustrian, perdagangan, dan ekonomi kreatif', items: ['uu-3-2014', 'uu-7-2014', 'uu-24-2019', 'pp-80-2019', 'pp-14-2015', 'permendag-16-2025', 'permendag-19-2026', 'pp-29-2021', 'pp-3-2026', 'satu-pp-29-2021', 'pp-20-2024', 'permendag-6-2026', 'pp-34-2018', 'pp-24-2022', 'perpres-19-2024', 'permenperin-12-2012', 'perpres-74-2022'] },
       { nama: 'Impor, ekspor, dan neraca komoditas', items: ['satu-perpres-61-2024', 'perpres-61-2024', 'perpres-7-2025', 'permendag-18-2025', 'permendag-31-2025', 'permendag-11-2026', 'permendag-15-2026', 'permendag-16-2026', 'permendag-37-2026', 'permendag-17-2026'] },
       { nama: 'Minyak goreng rakyat dan DMO', items: ['permendag-43-2025', 'permendag-20-2026', 'kepmendag-2397-2025', 'kepmendag-334-2026', 'kepdirjen-pdn-3-2026'] },
       { nama: 'Persaingan usaha dan perlindungan konsumen', items: ['satu-uu-5-1999', 'uu-5-1999', 'uu-8-1999'] },
