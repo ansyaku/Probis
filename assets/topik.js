@@ -285,7 +285,7 @@ window.TOPIK2 = [
   { key: 'kereta', nama: 'Revitalisasi Perkeretaapian', ikon: '🚆', warna: '#1f5f8b', ket: 'Kebijakan dasar perkeretaapian, rencana induk dan rencana strategis, angkutan perkotaan dan kawasan berorientasi transit (TOD), PSO dan subsidi, serta pengelolaan prasarana',
     sub: [
       { nama: 'Kebijakan dasar dan penyelenggaraan perkeretaapian', items: ['satu-uu-23-2007', 'uu-23-2007', 'pp-33-2021', 'pp-72-2009', 'pp-61-2016'] },
-      { nama: 'Rencana induk dan rencana strategis perkeretaapian', items: [] },
+      { nama: 'Rencana induk dan rencana strategis perkeretaapian', items: ['kepmenhub-296-2020'] },
       { nama: 'Transportasi perkotaan dan kawasan berorientasi transit (TOD)', items: ['satu-pergub-dki-67-2019', 'permen-atr-16-2017', 'pergub-dki-67-2019', 'pergub-dki-50-2021'] },
       { nama: 'Kewajiban pelayanan publik (PSO) dan subsidi', items: ['permenhub-32-2024', 'pmk-84-2016', 'pmk-97-2022'] },
       { nama: 'Prasarana: penggunaan, perawatan, dan pengoperasian', items: ['permenhub-14-2024', 'kepmenhub-1048-2026'] },
