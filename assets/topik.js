@@ -275,11 +275,11 @@ window.TOPIK = [
 window.TOPIK2 = [
   { key: 'whoosh', nama: 'Whoosh', ikon: '🚄', warna: '#b4232c', ket: 'Kereta Cepat Jakarta–Bandung: penugasan dan percepatan, komite, penjaminan pemerintah, penyelenggaraan kereta api kecepatan tinggi, lokasi, dan Proyek Strategis Nasional',
     sub: [
-      { nama: 'Penugasan dan percepatan Kereta Cepat Jakarta–Bandung', items: [] },
+      { nama: 'Penugasan dan percepatan Kereta Cepat Jakarta–Bandung', items: ['perpres-29-2026'] },
       { nama: 'Komite Kereta Cepat Jakarta–Bandung', items: [] },
       { nama: 'Penjaminan pemerintah dan pembiayaan', items: ['pmk-69-2023', 'pmk-148-2022'] },
       { nama: 'Penyelenggaraan kereta api kecepatan tinggi', items: ['satu-uu-23-2007', 'uu-23-2007', 'pp-33-2021', 'pp-72-2009', 'pp-61-2016', 'permenhub-14-2024'] },
-      { nama: 'Penetapan lokasi dan pengadaan tanah', items: ['perpres-66-2020', 'satu-pmk-139-2020', 'pmk-139-2020', 'pmk-95-2023'] },
+      { nama: 'Penetapan lokasi dan pengadaan tanah', items: ['perpres-66-2020', 'satu-pmk-139-2020', 'pmk-139-2020', 'pmk-95-2023', 'kepgub-dki-1640-2019'] },
       { nama: 'Proyek Strategis Nasional', items: ['perpres-3-2016'] }
     ] }
 ];
