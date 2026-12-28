@@ -1018,6 +1018,7 @@
         <button class="mode-tab" id="tab-peta" onclick="switchMode('peta')">🧭 Peta Peraturan</button>
         <button class="mode-tab active" id="tab-sdsn" onclick="switchMode('sdsn')">📜 Naskah Probis</button>
         <button class="mode-tab" id="tab-topik" onclick="switchMode('topik')">📚 Topics</button>
+        <button class="mode-tab" id="tab-topik2" onclick="switchMode('topik2')">🗂️ Topics 2</button>
         <button class="mode-tab" id="tab-visual" onclick="switchMode('visual')">💡 Knowledge</button>
         <a class="mode-tab" href="peta-uu.html" style="text-decoration:none">🌳 Peta UU Asal</a>
         <a class="mode-tab" href="dicabut.html" style="text-decoration:none">🚫 Dicabut</a>
@@ -1179,6 +1180,18 @@
       <div id="topik-isi"></div>
     </section>
 
+    <!-- ==================== TAB TOPICS 2 (assets/topik.js, window.TOPIK2) ==================== -->
+    <section id="view-topik2" class="view-section">
+      <div class="catalog-hero">
+        <div>
+          <h1>Topics 2</h1>
+          <p>Rak tematik per proyek atau isu. Satu buku mengumpulkan semua naskah yang terkait satu proyek, lintas sektor dan lintas jenis peraturan.</p>
+        </div>
+        <span class="meta-chip">Lintas Naskah • Per Proyek</span>
+      </div>
+      <div id="topik2-isi"></div>
+    </section>
+
     <section id="view-visual" class="view-section">
       <div class="catalog-hero">
         <div>
@@ -1263,7 +1276,7 @@
     // ==================== MODE SWITCH ====================
     function switchMode(mode) {
       try { sessionStorage.setItem('probis_tab', mode); } catch {}
-      ['peta', 'sdsn', 'topik', 'visual'].forEach(m => {
+      ['peta', 'sdsn', 'topik', 'topik2', 'visual'].forEach(m => {
         document.getElementById('view-' + m).classList.toggle('active', m === mode);
         document.getElementById('tab-' + m).classList.toggle('active', m === mode);
       });
@@ -3252,7 +3265,7 @@
         document.getElementById('doc-meta').innerHTML = chips.join('');
         const tg = window.topikUntuk ? window.topikUntuk(id) : [];
         document.getElementById('doc-topik').innerHTML = '<span class="rt-label">🏷️ Topik:</span>' + (tg.length
-          ? tg.map(x => `<button class="rt-tag${x.langsung ? '' : ' lewat'}" style="--warna:${x.warna}" title="${escapeHtml(x.topik + ' › ' + x.sub + (x.langsung ? '' : ' (lewat Satu Naskah)'))}" onclick="switchMode('topik'); bukaTopik('${x.key}')">${x.ikon} ${escapeHtml(x.topik)} › ${escapeHtml(x.sub)}</button>`).join('')
+          ? tg.map(x => `<button class="rt-tag${x.langsung ? '' : ' lewat'}" style="--warna:${x.warna}" title="${escapeHtml(x.topik + ' › ' + x.sub + (x.langsung ? '' : ' (lewat Satu Naskah)'))}" onclick="bukaTopikDariTag('${x.key}')">${x.ikon} ${escapeHtml(x.topik)} › ${escapeHtml(x.sub)}</button>`).join('')
           : '<span class="rt-kosong">belum dialokasikan</span>');
 
         const parsed = parseMarkdownToHtml(body, id);
@@ -3285,7 +3298,7 @@
 
     function backToCatalog(mode) {
       try { sessionStorage.removeItem('probis_open_doc'); } catch {}
-      if (!mode) mode = window.asalTopik ? 'topik' : 'sdsn';
+      if (!mode) mode = window.asalTopik ? (window.asalTopik === 'topik2' ? 'topik2' : 'topik') : 'sdsn';
       window.asalTopik = false;
       switchMode(mode);
       document.getElementById('sdsn-reader-screen').style.display = 'none';
@@ -3452,6 +3465,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-95"></script>
+  <script src="assets/topik.js?p=20261229-96"></script>
 </body>
 </html>
