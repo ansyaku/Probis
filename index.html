@@ -2766,6 +2766,8 @@
       { id: 'perpres-100-2020', level: 'perpres', num: 'Perpres 100/2020', year: 2020, title: 'Perubahan Ketiga atas Peraturan Presiden Nomor 19 Tahun 2005 tentang Pembiayaan Sekunder Perumahan', sub: '14 hal • Pasal I dan II (12 angka) • dengan penjelasan • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'perpres-99-2026', level: 'perpres', num: 'Perpres 99/2026', year: 2026, title: 'Kementerian Koordinator Bidang Hilirisasi dan Energi', sub: '18 hal • 8 BAB • 46 Pasal • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'perpres-132-2024', level: 'perpres', num: 'Perpres 132/2024', year: 2024, title: 'Pengelolaan Dana Perkebunan', sub: '18 hal • 34 Pasal • dari pindaian, OCR dibetulkan dengan gambar halaman, belum dikoreksi agy', ready: true },
+      { id: 'perpres-58-2017', level: 'perpres', num: 'Perpres 58/2017', year: 2017, title: 'Perubahan atas Perpres Nomor 3 Tahun 2016 tentang Percepatan Pelaksanaan Proyek Strategis Nasional', sub: '8 hal • Pasal I–II • disusun dari PDF pindaian (OCR Apple Vision), dirapikan Claude • lampiran daftar Proyek Strategis Nasional (13 hal, PDF terpisah) belum dimuat', ready: true },
+      { id: 'perpres-107-2015', level: 'perpres', num: 'Perpres 107/2015', year: 2015, title: 'Percepatan Penyelenggaraan Prasarana dan Sarana Kereta Cepat antara Jakarta dan Bandung', sub: '8 hal • 17 Pasal • teks asli PDF, dirapikan Claude • telah diubah dengan Perpres 93/2021 dan Perpres 29/2026', ready: true },
       { id: 'perpres-29-2026', level: 'perpres', num: 'Perpres 29/2026', year: 2026, title: 'Perubahan Kedua atas Perpres Nomor 107 Tahun 2015 tentang Percepatan Penyelenggaraan Prasarana dan Sarana Kereta Cepat antara Jakarta dan Bandung', sub: '5 hal • Pasal I–II • disusun ulang Claude dari gambar halaman PDF pindaian (lapisan OCR rusak) • perubahan kedua Perpres 107/2015', ready: true },
       { id: 'perpres-68-2022', level: 'perpres', num: 'Perpres 68/2022', year: 2022, title: 'Revitalisasi Pendidikan Vokasi dan Pelatihan Vokasi', sub: '19 hal • 10 BAB • 28 Pasal • disusun dari PDF pindaian (OCR Apple Vision, dicocokkan dengan lapisan teks PDF dan Tesseract), dirapikan Claude • mencabut Keppres 68/1998', ready: true },
       { id: 'perpres-5-2014', level: 'perpres', num: 'Perpres 5/2014', year: 2014, title: 'Tunjangan Jabatan Fungsional Auditor', sub: '7 hal • 8 Pasal • dengan lampiran • teks asli PDF, konversi Python belum dikoreksi; lampiran dari PDF terpisah • mencabut Perpres 66/2007', ready: true },
@@ -3218,7 +3220,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261229-3`;
+        s.src = `data/${folder}/${id}.js?v=20261229-5`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3467,6 +3469,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261229-97"></script>
+  <script src="assets/topik.js?p=20261229-98"></script>
 </body>
 </html>
