@@ -2049,6 +2049,8 @@
       { id: 'pmk-3-2026', level: 'pmk-kmk', num: 'PMK 3/2026', year: 2026, title: 'Standar Biaya Keluaran dalam Penganggaran Kementerian Negara/Lembaga', sub: '154 hal • 8 Pasal • Lampiran I (daftar SBK) dan II (rincian SBK) dalam tabel • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'kmk-296-2026', level: 'pmk-kmk', num: 'KMK 296/2026', year: 2026, title: 'Rincian Besaran Standar Biaya Masukan Tahun Anggaran 2027', sub: '126 hal • Diktum KESATU–KEEMPAT • Lampiran I dan II: tabel besaran SBM TA 2027 • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'pmk-62-2023', level: 'pmk-kmk', num: 'PMK 62/2023', year: 2023, title: 'Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan', sub: '670 hal • 11 BAB • 261 Pasal • lampiran belum dikonversi; lampiran berlaku ada di PMK 41/2026 • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pmk-103-2007', level: 'pmk-kmk', num: 'PMK 103/2007', year: 2007, title: 'Pembebasan Bea Masuk atas Impor Buku Ilmu Pengetahuan', sub: '3 hal • 8 Pasal • teks dari salinan HTML (konversi Python), dirapikan Claude', ready: true },
+      { id: 'pmk-5-2020', level: 'pmk-kmk', num: 'PMK 5/2020', year: 2020, title: 'Buku Pelajaran Umum, Kitab Suci, dan Buku Pelajaran Agama yang atas Impor dan/atau Penyerahannya Dibebaskan dari Pengenaan Pajak Pertambahan Nilai', sub: '5 hal • 7 Pasal • disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dirapikan Claude', ready: true },
       { id: 'pmk-225-2021', level: 'pmk-kmk', num: 'PMK 225/2021', year: 2021, title: 'Pengelolaan Barang Milik Negara yang Berasal dari Perjanjian Kerjasama/Karya Pengusahaan Pertambangan Batubara', sub: '108 hal • 20 BAB • 110 Pasal • disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dirapikan Claude; belum dicocokkan per halaman', ready: true },
       { id: 'pmk-120-2024', level: 'pmk-kmk', num: 'PMK 120/2024', year: 2024, title: 'Tata Cara Pengelolaan Barang Milik Negara yang Tidak Digunakan untuk Penyelenggaraan Tugas dan Fungsi Kementerian/Lembaga', sub: '106 hal • 12 BAB • 41 Pasal • dengan lampiran • teks asli PDF, konversi Python belum dikoreksi; tabel lampiran perlu dicek dengan PDF', ready: true },
       { id: 'pmk-179-2017', level: 'pmk-kmk', num: 'PMK 179/2017', year: 2017, title: 'Sistem Akuntansi dan Pelaporan Keuangan Pengelolaan Pemberian Pinjaman', sub: '101 hal • 8 BAB • 12 Pasal • disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dirapikan Claude. Baru batang tubuh; Lampiran (Modul SAPPP, hal 16–101, banyak tabel) belum dikonversi', ready: true },
@@ -3156,7 +3158,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261228-82`;
+        s.src = `data/${folder}/${id}.js?v=20261228-84`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3405,6 +3407,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-66"></script>
+  <script src="assets/topik.js?p=20261230-67"></script>
 </body>
 </html>
