@@ -215,6 +215,16 @@ window.TOPIK = [
       { nama: 'Perkawinan', items: ['satu-uu-1-1974', 'uu-1-1974', 'uu-16-2019', 'pp-9-1975'] },
       { nama: 'Paspor dan dokumen perjalanan', items: ['permen-imipas-11-2026', 'permen-imipas-2-2026'] }
     ] },
+  { key: 'pendidikan', nama: 'Pendidikan', ikon: '🎓', warna: '#2f5f8a', ket: 'Guru dan dosen, pendidikan tinggi, pendanaan perguruan tinggi, vokasi, sertifikasi profesi, dan ilmu pengetahuan dan teknologi',
+    sub: [
+      { nama: 'Guru dan dosen', items: [] },
+      { nama: 'Tunjangan guru ASN daerah', items: [] },
+      { nama: 'Penyelenggaraan dan mutu pendidikan tinggi', items: ['permendiktisaintek-5-2026', 'permendikbudristek-32-2021'] },
+      { nama: 'Pendanaan perguruan tinggi dan bantuan mahasiswa', items: [] },
+      { nama: 'Satu data pendidikan', items: [] },
+      { nama: 'Vokasi dan sertifikasi profesi', items: [] },
+      { nama: 'Ilmu pengetahuan dan teknologi', items: [] }
+    ] },
   { key: 'kebudayaan', nama: 'Kebudayaan', ikon: '🏛️', warna: '#6b4a8a', ket: 'Pemajuan kebudayaan, cagar budaya, dan register nasional cagar budaya',
     sub: [
       { nama: 'Pemajuan kebudayaan', items: ['uu-5-2017', 'pp-87-2021'] },
