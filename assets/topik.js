@@ -218,11 +218,11 @@ window.TOPIK = [
   { key: 'pendidikan', nama: 'Pendidikan', ikon: '🎓', warna: '#2f5f8a', ket: 'Guru dan dosen, pendidikan tinggi, pendanaan perguruan tinggi, vokasi, sertifikasi profesi, dan ilmu pengetahuan dan teknologi',
     sub: [
       { nama: 'Guru dan dosen', items: ['permendikbudristek-19-2024', 'pp-41-2009', 'uu-14-2005', 'permendiktisaintek-52-2025'] },
-      { nama: 'Tunjangan guru ASN daerah', items: ['permendikdasmen-10-2026', 'kmk-8-km7-2025'] },
+      { nama: 'Tunjangan guru ASN daerah', items: ['permendikdasmen-10-2026', 'kmk-8-km7-2025', 'kmk-22-2025'] },
       { nama: 'Penyelenggaraan dan mutu pendidikan tinggi', items: ['permendiktisaintek-5-2026', 'permendikbudristek-32-2021', 'permendiktisaintek-9-2026', 'permendikbudristek-39-2021', 'permendikbudristek-50-2024', 'permendikbudristek-41-2021', 'permendikbudristek-55-2024', 'permendiktisaintek-39-2025'] },
       { nama: 'Pendanaan perguruan tinggi dan bantuan mahasiswa', items: ['permendiktisaintek-2-2026', 'permendiktisaintek-1-2026', 'pp-26-2015'] },
       { nama: 'Satu data pendidikan', items: ['permendikbudristek-31-2022', 'permendiktisaintek-14-2026'] },
-      { nama: 'Vokasi dan sertifikasi profesi', items: [] },
+      { nama: 'Vokasi dan sertifikasi profesi', items: ['permenaker-6-2025'] },
       { nama: 'Ilmu pengetahuan dan teknologi', items: [] }
     ] },
   { key: 'kebudayaan', nama: 'Kebudayaan', ikon: '🏛️', warna: '#6b4a8a', ket: 'Pemajuan kebudayaan, cagar budaya, dan register nasional cagar budaya',
