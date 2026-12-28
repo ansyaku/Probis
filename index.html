@@ -2717,6 +2717,8 @@
       { id: 'perpres-100-2020', level: 'perpres', num: 'Perpres 100/2020', year: 2020, title: 'Perubahan Ketiga atas Peraturan Presiden Nomor 19 Tahun 2005 tentang Pembiayaan Sekunder Perumahan', sub: '14 hal • Pasal I dan II (12 angka) • dengan penjelasan • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'perpres-99-2026', level: 'perpres', num: 'Perpres 99/2026', year: 2026, title: 'Kementerian Koordinator Bidang Hilirisasi dan Energi', sub: '18 hal • 8 BAB • 46 Pasal • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'perpres-132-2024', level: 'perpres', num: 'Perpres 132/2024', year: 2024, title: 'Pengelolaan Dana Perkebunan', sub: '18 hal • 34 Pasal • dari pindaian, OCR dibetulkan dengan gambar halaman, belum dikoreksi agy', ready: true },
+      { id: 'perpres-121-2020', level: 'perpres', num: 'Perpres 121/2020', year: 2020, title: 'Perubahan atas Peraturan Presiden Nomor 40 Tahun 2016 tentang Penetapan Harga Gas Bumi', sub: '9 hal • Pasal I–II • disusun ulang dari PDF pindaian (OCR Apple Vision dicocokkan dengan lapisan teks PDF), dirapikan Claude', ready: true },
+      { id: 'perpres-40-2016', level: 'perpres', num: 'Perpres 40/2016', year: 2016, title: 'Penetapan Harga Gas Bumi', sub: '8 hal • 10 Pasal • disusun ulang dari PDF pindaian (OCR Apple Vision), dirapikan Claude', ready: true },
       { id: 'perpres-74-2022', level: 'perpres', num: 'Perpres 74/2022', year: 2022, title: 'Kebijakan Industri Nasional Tahun 2020-2024', sub: '5 hal • 7 Pasal • disusun ulang dari PDF pindaian (OCR Apple Vision), dirapikan Claude. Lampiran KIN 2020-2024 (217 halaman, PDF terpisah) belum dimuat', ready: true },
       { id: 'perpres-19-2024', level: 'perpres', num: 'Perpres 19/2024', year: 2024, title: 'Percepatan Pengembangan Industri Gim Nasional', sub: '46 hal • 13 Pasal • dengan lampiran • disusun ulang dari PDF pindaian (OCR Apple Vision + Tesseract), dirapikan Claude. Matriks program dalam lampiran (halaman 26 sampai dengan 46) belum dimuat', ready: true },
       { id: 'perpres-37-2023', level: 'perpres', num: 'Perpres 37/2023', year: 2023, title: 'Kebijakan Nasional Sumber Daya Air', sub: '44 hal • 12 Pasal • dengan lampiran • disusun ulang dari PDF pindaian (OCR ulang: Apple Vision + Tesseract), dirapikan Claude; belum dicocokkan per halaman', ready: true },
@@ -3164,7 +3166,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261228-91`;
+        s.src = `data/${folder}/${id}.js?v=20261228-93`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3413,6 +3415,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-70"></script>
+  <script src="assets/topik.js?p=20261230-71"></script>
 </body>
 </html>
