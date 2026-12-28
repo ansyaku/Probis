@@ -219,9 +219,9 @@ window.TOPIK = [
     sub: [
       { nama: 'Guru dan dosen', items: ['permendikbudristek-19-2024', 'pp-41-2009'] },
       { nama: 'Tunjangan guru ASN daerah', items: [] },
-      { nama: 'Penyelenggaraan dan mutu pendidikan tinggi', items: ['permendiktisaintek-5-2026', 'permendikbudristek-32-2021', 'permendiktisaintek-9-2026', 'permendikbudristek-39-2021', 'permendikbudristek-50-2024'] },
+      { nama: 'Penyelenggaraan dan mutu pendidikan tinggi', items: ['permendiktisaintek-5-2026', 'permendikbudristek-32-2021', 'permendiktisaintek-9-2026', 'permendikbudristek-39-2021', 'permendikbudristek-50-2024', 'permendikbudristek-41-2021'] },
       { nama: 'Pendanaan perguruan tinggi dan bantuan mahasiswa', items: ['permendiktisaintek-2-2026', 'permendiktisaintek-1-2026'] },
-      { nama: 'Satu data pendidikan', items: [] },
+      { nama: 'Satu data pendidikan', items: ['permendikbudristek-31-2022'] },
       { nama: 'Vokasi dan sertifikasi profesi', items: [] },
       { nama: 'Ilmu pengetahuan dan teknologi', items: [] }
     ] },
