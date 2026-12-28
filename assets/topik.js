@@ -223,7 +223,7 @@ window.TOPIK = [
       { nama: 'Pendanaan perguruan tinggi dan bantuan mahasiswa', items: ['satu-pp-26-2015', 'permendiktisaintek-2-2026', 'permendiktisaintek-1-2026', 'pp-26-2015', 'pp-8-2020'] },
       { nama: 'Satu data pendidikan', items: ['permendikbudristek-31-2022', 'permendiktisaintek-14-2026'] },
       { nama: 'Vokasi dan sertifikasi profesi', items: ['permenaker-6-2025', 'pp-10-2018', 'perpres-68-2022'] },
-      { nama: 'Ilmu pengetahuan dan teknologi', items: [] }
+      { nama: 'Ilmu pengetahuan dan teknologi', items: ['uu-11-2019'] }
     ] },
   { key: 'kebudayaan', nama: 'Kebudayaan', ikon: '🏛️', warna: '#6b4a8a', ket: 'Pemajuan kebudayaan, cagar budaya, dan register nasional cagar budaya',
     sub: [
