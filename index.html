@@ -2673,6 +2673,8 @@
       { id: 'uu-19-2019', level: 'uu-pp', num: 'UU 19/2019', year: 2019, title: 'Perubahan Kedua atas UU 30/2002 tentang KPK', sub: '43 hal • Pasal I (37 angka) dan II • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'uu-8-1999', level: 'uu-pp', num: 'UU 8/1999', year: 1999, title: 'Perlindungan Konsumen', sub: '54 hal • XV BAB • 65 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'uu-1-2023', level: 'uu-pp', num: 'UU 1/2023', year: 2023, title: 'Kitab Undang-Undang Hukum Pidana (KUHP)', sub: '345 hal • 2 Buku • XLII BAB • 624 Pasal • dengan penjelasan • konversi Python dari pindaian, belum dikoreksi agy', ready: true },
+      { id: 'kuhd-1847', level: 'uu-pp', num: 'KUHD (Stb. 1847-23)', year: 1847, title: 'Kitab Undang-Undang Hukum Dagang (Wetboek van Koophandel)', sub: '196 hal • 24 BAB • 980 Pasal • terjemahan tidak resmi (Biro Hukum dan Humas BUA Mahkamah Agung RI); ketentuan perseroan terbatas, kepailitan, dan sebagian pelayaran telah diganti undang-undang tersendiri. Label Pasal 204 dan 652 disisipkan karena tidak tercetak di sumber', ready: true },
+      { id: 'kuhper-1847', level: 'uu-pp', num: 'KUHPerdata (Stb. 1847-23)', year: 1847, title: 'Kitab Undang-Undang Hukum Perdata (Burgerlijk Wetboek)', sub: '354 hal • 61 BAB • 2122 Pasal • terjemahan tidak resmi (Biro Hukum dan Humas BUA Mahkamah Agung RI); berlaku sepanjang belum diatur undang-undang baru, a.l. UU 1/1974 (perkawinan), UU 5/1960 (Buku II tentang bumi), UU 4/1996 (hipotek atas tanah). Pasal 1897–1899 tidak termuat dalam sumber', ready: true },
       { id: 'uu-20-2025', level: 'uu-pp', num: 'UU 20/2025', year: 2025, title: 'Kitab Undang-Undang Hukum Acara Pidana (KUHAP)', sub: '238 hal • XXIII BAB • 369 Pasal • dengan penjelasan • konversi Python dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'uu-23-2014', level: 'uu-pp', num: 'UU 23/2014', year: 2014, title: 'Pemerintahan Daerah', sub: '460 hal • XXVII BAB • 411 Pasal • dengan penjelasan • lampiran matriks urusan menyusul • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-2-2015', level: 'uu-pp', num: 'UU 2/2015', year: 2015, title: 'Penetapan Perpu 2/2014 tentang Perubahan atas UU 23/2014 (Pemda) menjadi UU', sub: '15 hal • 2 Pasal • lampiran Perpu 2/2014 • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
@@ -3270,7 +3272,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261230-9`;
+        s.src = `data/${folder}/${id}.js?v=20261230-11`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3519,6 +3521,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-6"></script>
+  <script src="assets/topik.js?p=20261230-7"></script>
 </body>
 </html>
