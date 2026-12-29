@@ -3,10 +3,10 @@ id: perpres-49-2017
 kategori: perpres
 nomor: "Perpres Nomor 49 Tahun 2017"
 tahun: 2017
-judul: "Perubahan Kedua atas Perpres Nomor 98 Tahun 2015 tentang Percepatan Penyelenggaraan Kereta Api Ringan (*Light Rail Transit*) Terintegrasi di Wilayah Jakarta, Bogor, Depok, dan Bekasi"
+judul: "Perubahan Kedua atas Perpres Nomor 98 Tahun 2015 tentang Percepatan Penyelenggaraan Kereta Api Ringan (Light Rail Transit) Terintegrasi di Wilayah Jakarta, Bogor, Depok, dan Bekasi"
 status: "Berlaku"
 catatan: "Mengubah Perpres 98/2015 (perubahan kedua); lihat Satu Naskah satu-perpres-98-2015. Teks asli PDF, dirapikan dan diperiksa terhadap PDF oleh Claude."
-sumber_pdf: "Perpres Nomor 49 Tahun 2017 - Perubahan Kedua atas Perpres Nomor 98 Tahun 2015 tentang Percepatan Penyelenggaraan Kereta Api Ringan (*Light Rail Transit*) Terintegrasi di Wilayah Jakarta, Bogor, Depok, dan Bekasi.pdf"
+sumber_pdf: "Perpres Nomor 49 Tahun 2017 - Perubahan Kedua atas Perpres Nomor 98 Tahun 2015 tentang Percepatan Penyelenggaraan Kereta Api Ringan (Light Rail Transit) Terintegrasi di Wilayah Jakarta, Bogor, Depok, dan Bekasi.pdf"
 halaman: 14
 ---
 

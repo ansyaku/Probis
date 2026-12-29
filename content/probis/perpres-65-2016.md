@@ -3,10 +3,10 @@ id: perpres-65-2016
 kategori: perpres
 nomor: "Perpres Nomor 65 Tahun 2016"
 tahun: 2016
-judul: "Perubahan atas Perpres Nomor 98 Tahun 2015 tentang Percepatan Penyelenggaraan Kereta Api Ringan (*Light Rail Transit*) Terintegrasi di Wilayah Jakarta, Bogor, Depok, dan Bekasi"
+judul: "Perubahan atas Perpres Nomor 98 Tahun 2015 tentang Percepatan Penyelenggaraan Kereta Api Ringan (Light Rail Transit) Terintegrasi di Wilayah Jakarta, Bogor, Depok, dan Bekasi"
 status: "Berlaku"
 catatan: "Mengubah Perpres 98/2015; lihat Satu Naskah satu-perpres-98-2015. Teks asli PDF, dirapikan dan diperiksa terhadap PDF oleh Claude."
-sumber_pdf: "Perpres Nomor 65 Tahun 2016 - Perubahan atas Perpres Nomor 98 Tahun 2015 tentang Percepatan Penyelenggaraan Kereta Api Ringan (*Light Rail Transit*) Terintegrasi di Wilayah Jakarta, Bogor, Depok, dan Bekasi.pdf"
+sumber_pdf: "Perpres Nomor 65 Tahun 2016 - Perubahan atas Perpres Nomor 98 Tahun 2015 tentang Percepatan Penyelenggaraan Kereta Api Ringan (Light Rail Transit) Terintegrasi di Wilayah Jakarta, Bogor, Depok, dan Bekasi.pdf"
 halaman: 10
 ---
 
