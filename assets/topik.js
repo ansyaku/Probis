@@ -286,7 +286,7 @@ window.TOPIK2 = [
     sub: [
       { nama: 'Kebijakan dasar dan penyelenggaraan perkeretaapian', items: ['satu-uu-23-2007', 'uu-23-2007', 'pp-33-2021', 'pp-72-2009', 'pp-61-2016'] },
       { nama: 'Rencana induk dan rencana strategis perkeretaapian', items: ['kepmenhub-296-2020', 'kepmenhub-2128-2018'] },
-      { nama: 'Transportasi perkotaan dan kawasan berorientasi transit (TOD)', items: ['satu-perpres-98-2015', 'satu-pergub-dki-67-2019', 'permen-atr-16-2017', 'pergub-dki-67-2019', 'pergub-dki-50-2021', 'perpres-98-2015', 'perpres-65-2016', 'perpres-49-2017'] },
+      { nama: 'Transportasi perkotaan dan kawasan berorientasi transit (TOD)', items: ['satu-perpres-98-2015', 'satu-pergub-dki-67-2019', 'permen-atr-16-2017', 'pergub-dki-67-2019', 'pergub-dki-50-2021', 'perpres-98-2015', 'perpres-65-2016', 'perpres-49-2017', 'perpres-55-2018'] },
       { nama: 'Kewajiban pelayanan publik (PSO) dan subsidi', items: ['permenhub-32-2024', 'pmk-84-2016', 'pmk-97-2022'] },
       { nama: 'Prasarana: penggunaan, perawatan, dan pengoperasian', items: ['permenhub-14-2024', 'kepmenhub-1048-2026'] },
       { nama: 'Kereta cepat dan proyek strategis', items: ['satu-perpres-107-2015', 'satu-perpres-3-2016', 'pp-42-2021'] }
