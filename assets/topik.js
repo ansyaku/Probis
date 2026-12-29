@@ -293,7 +293,7 @@ window.TOPIK2 = [
     ] },
   { key: 'depok', nama: 'Depok', ikon: '🏙️', warna: '#2e7d4f', ket: 'Peraturan Kota Depok: peraturan daerah dan peraturan wali kota tentang pajak daerah dan retribusi daerah serta perumahan.',
     sub: [
-      { nama: 'Pajak daerah dan retribusi daerah', items: ['satu-perda-depok-1-2024', 'perda-depok-1-2024', 'perda-depok-8-2025', 'perwali-depok-1-2025'] },
+      { nama: 'Pajak daerah dan retribusi daerah', items: ['satu-perda-depok-1-2024', 'perda-depok-1-2024', 'perda-depok-8-2025', 'perwali-depok-1-2025', 'perwali-depok-1-2024', 'perwali-depok-1-2026'] },
       { nama: 'Perumahan dan rumah susun', items: ['perwali-depok-29-2016'] }
     ] }
 ];
