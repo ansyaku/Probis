@@ -210,7 +210,7 @@ e. Modernisasi Teknologi
 
 Modernisasi teknologi perkeretaapian nasional merupakan syarat utama dalam peningkatan layanan transportasi perkeretaapian, karena penggunaan teknologi yang telah usang menimbulkan biaya tinggi (tidak efisien).
 
-Konsep modernisasi teknologi perkeretaapian nasional harus diarahkan pada penggunaan teknologi sarana perkeretaapian yang berdaya angkut massal, kecepatan tinggi, hemat energi dan ramah lingkungan. Teknologi perkeretaapian yang modern telah berkembang pesat terutama untuk teknologi sistem • kendali operasi bahkan sampai pada teknologi tanpa awak, serta teknologi hibrida yang memungkinkan penggunaan berbagai sumber energi alternatif. Namun demikian dalam pemilihan teknologi perkeretaapian hendaknya memperhatikan keberlanjutan pengembangan teknologi tersebut dan tidak hanya sebagai pemakai teknologi modern, tetapi juga ikut serta dalam mengembangkan teknologi tersebut (alih teknologi).
+Konsep modernisasi teknologi perkeretaapian nasional harus diarahkan pada penggunaan teknologi sarana perkeretaapian yang berdaya angkut massal, kecepatan tinggi, hemat energi dan ramah lingkungan. Teknologi perkeretaapian yang modern telah berkembang pesat terutama untuk teknologi sistem kendali operasi bahkan sampai pada teknologi tanpa awak, serta teknologi hibrida yang memungkinkan penggunaan berbagai sumber energi alternatif. Namun demikian dalam pemilihan teknologi perkeretaapian hendaknya memperhatikan keberlanjutan pengembangan teknologi tersebut dan tidak hanya sebagai pemakai teknologi modern, tetapi juga ikut serta dalam mengembangkan teknologi tersebut (alih teknologi).
 
 f. Ramah Lingkungan
 
@@ -234,7 +234,7 @@ b. Mewujudkan perkeretaapian yang berteknologi modern, daya angkut besar, berkec
 
 c. Mewujudkan pelayanan prasarana dan sarana perkeretaapian yang handal dengan tujuan untuk memperlancar perpindahan orang dan/atau barang secara massal dengan selamat, aman, nyaman, cepat dan lancar, tepat, tertib dan teratur, efisien, serta menunjang pemerataan, pertumbuhan, stabilitas, pendorong, dan penggerak pembangunan nasional, dan terintegrasi dengan moda lain, serta terjangkau oleh seluruh lapisan masyarakat.
 
-2.2. Strategi dan Target Pengembangan Perkeretaapian Nasional dalam Tataran Transportasi Nasional
+#### 2.2. Strategi dan Target Pengembangan Perkeretaapian Nasional dalam Tataran Transportasi Nasional
 
 #### 2.2.1 Strategi Pengembangan Perkeretaapian Nasional
 
@@ -695,7 +695,7 @@ c. Pengembangan sistem persinyalan, telekomunikasi dan kelistrikan.
 
 d. Pengembangan stasiun kereta api termasuk fasilitas park and ride pada pusat-pusat kegiatan strategis nasional, provinsi dan kabupaten/kota.
 
-Spesifikasi teknis dasar untuk jaringan kereta api di koridor Madura yang dilakukan dengan skema reaktivasi jalur mati mengikuti penggunaan lebar jalan rel 1067 mm. Penggunaan lebar gauge yang berbeda tetap dimungkinkan berdasarkan kajian maupun kebijakan. Rencana jaringan jalur kereta api di Pulau Madura • sebagaimana terlihat pada Gambar 12.
+Spesifikasi teknis dasar untuk jaringan kereta api di koridor Madura yang dilakukan dengan skema reaktivasi jalur mati mengikuti penggunaan lebar jalan rel 1067 mm. Penggunaan lebar gauge yang berbeda tetap dimungkinkan berdasarkan kajian maupun kebijakan. Rencana jaringan jalur kereta api di Pulau Madura sebagaimana terlihat pada Gambar 12.
 
 **Gambar 12. Rencana Jaringan Kereta Api di Pulau Madura Tahun 2030**
 
@@ -1084,7 +1084,7 @@ Keberlanjutan pengembangan teknologi harus didukung dengan adanya pengembangan i
 
 g. Dukungan regulasi terkait dengan pemasaran.
 
-Dilakukan dengan memberikan proteksi dan privilege produk-produk industri perkeretaapian dan UKM pendukung dalam memasarkan produknya • sehingga mampu diserap oleh pasar domestik pada khususnya.
+Dilakukan dengan memberikan proteksi dan privilege produk-produk industri perkeretaapian dan UKM pendukung dalam memasarkan produknya sehingga mampu diserap oleh pasar domestik pada khususnya.
 
 #### 4.5. Rencana Investasi Prasarana Perkeretaapian
 
@@ -1389,9 +1389,7 @@ Regulasi ini disusun untuk memastikan bahwa SDM Perkeretaapian baik regulator ma
 
 Pengembangan pola dan kurikulum diklat diperlukan sebagai bagian dari program jaminan pencapaian kualitas atau kompetensi SDM pada setiap bidang tugas di perkeretaapian sesuai dengan standar kompetensi yang ditetapkan pemerintah.
 
-4) Pemenuhan fasilitas diklat berdasarkan kompetensi SDM
-
-Perkeretaapian.
+4) Pemenuhan fasilitas diklat berdasarkan kompetensi SDM Perkeretaapian.
 
 Untuk memenuhi standar kualifikasi dan kompetensi SDM perkeretaapian tersebut, diperlukan fasilitas diklat termasuk simulator baik sarana maupun prasarana perkeretaapian sesuai dengan persyaratan kompetensi yang dibutuhkan. Langkah awal yang harus dilakukan adalah dengan melakukan pemetaan kebutuhan kuantitas dan kualitas SDM regulator maupun operator perkeretaapian, sehingga dapat diketahui jenis dan fasilitas diklat yang dibutuhkan untuk pengembangan kompetensi SDM perkeretaapian tersebut.
 
