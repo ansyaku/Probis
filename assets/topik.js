@@ -131,7 +131,7 @@ window.TOPIK = [
       { nama: 'Sistem pembayaran', items: ['uu-3-2011', 'pbi-10-2025', 'padg-32-2025', 'pbi-10-2026', 'pbi-23-7-2021', 'pbi-17-9-2015', 'padg-21-12-2019', 'padg-27-2026', 'padg-24-2025', 'padg-21-11-2019', 'satu-padg-17-2023', 'padg-17-2023', 'padg-1-2025', 'padg-14-2025', 'padg-3-2026', 'satu-padg-21-18-2019', 'padg-21-18-2019', 'padg-23-8-2021', 'padg-24-1-2022', 'padg-3-2025', 'pbi-19-8-2017', 'padg-19-10-2017', 'juknis-1-dksp-2026'] },
       { nama: 'Pengelolaan uang Rupiah', items: ['pbi-3-2026', 'padg-42-2026'] },
       { nama: 'Pasar uang dan pasar valuta asing', items: ['pbi-6-2024', 'satu-padg-13-2024', 'padg-13-2024', 'padg-16-2025', 'padg-9-2025', 'padg-17-2026', 'padg-13-2025', 'padg-11-2026'] },
-      { nama: 'Lalu lintas devisa dan pendanaan luar negeri bank', items: ['padg-12-2025', 'padg-13-2026'] },
+      { nama: 'Lalu lintas devisa dan pendanaan luar negeri bank', items: ['padg-12-2025', 'padg-13-2026', 'padg-19-2026'] },
       { nama: 'Koordinasi stabilitas dan penanganan krisis', items: ['satu-uu-9-2016', 'perpu-1-2020', 'uu-2-2020', 'kmk-872-2018', 'pp-33-2020'] }
     ] },
   { key: 'sektor-keuangan', nama: 'Sektor Keuangan', ikon: '🏦', warna: '#1d5c7a', ket: 'Perbankan, OJK, LPS, pasar modal, asuransi, dan stabilitas sistem keuangan',
@@ -271,7 +271,7 @@ window.TOPIK = [
   { key: 'digital', nama: 'Digital & Data', ikon: '💻', warna: '#2d5f8a', ket: 'Informasi dan transaksi elektronik, SPBE, keamanan siber, data pribadi, statistik, arsip, dan geospasial',
     sub: [
       { nama: 'Informasi dan transaksi elektronik', items: ['satu-uu-11-2008', 'uu-11-2008', 'uu-19-2016', 'uu-1-2024', 'perpres-32-2024', 'permenkominfo-5-2020', 'permenkominfo-10-2021'] },
-      { nama: 'Pelindungan data pribadi dan keamanan siber', items: ['uu-27-2022', 'perpres-82-2022', 'perpres-47-2023', 'perbssn-7-2023', 'perbssn-8-2023', 'perbssn-9-2023', 'perbssn-10-2023', 'perbssn-1-2024', 'perbssn-2-2024', 'perbssn-5-2024', 'perbssn-14-2024', 'perbssn-5-2025', 'pbi-2-2024', 'padg-24-2024', 'seojk-29-2022'] },
+      { nama: 'Pelindungan data pribadi dan keamanan siber', items: ['uu-27-2022', 'perpres-82-2022', 'perpres-47-2023', 'perbssn-7-2023', 'perbssn-8-2023', 'perbssn-9-2023', 'perbssn-10-2023', 'perbssn-1-2024', 'perbssn-2-2024', 'perbssn-5-2024', 'perbssn-14-2024', 'perbssn-5-2025', 'pbi-2-2024', 'padg-24-2024', 'seojk-29-2022', 'padg-29-2026'] },
       { nama: 'Sistem Pemerintahan Berbasis Elektronik', items: ['perpres-95-2018', 'perpres-132-2022', 'pmk-110-2024', 'perbssn-4-2021', 'perpres-82-2023'] },
       { nama: 'Pos, telekomunikasi, dan penyiaran', items: ['pp-46-2021', 'pp-52-2000', 'satu-per-13-bc-2021', 'permenkominfo-1-2020'] },
       { nama: 'Keterbukaan informasi publik dan kearsipan', items: ['uu-14-2008', 'pp-61-2010', 'uu-43-2009', 'pp-28-2012'] },
