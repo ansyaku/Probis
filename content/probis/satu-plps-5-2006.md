@@ -6,7 +6,7 @@ tahun: 2008
 judul: "Susunan Dalam Satu Naskah - PLPS Penanganan Bank Gagal yang Berdampak Sistemik"
 status: "Dicabut"
 catatan: "Konsolidasi tidak resmi; peraturan beserta perubahannya dicabut oleh PLPS 1 Tahun 2017"
-sumber_pdf: "PLPS Nomor 5-PLPS-2006 - Penanganan Bank Gagal yang Berdampak Sistemik.pdf;PLPS Nomor 3-PLPS-2008 - Perubahan atas PLPS Nomor 5-PLPS-2006 tentang Penanganan Bank Gagal yang Berdampak Sistemik.pdf"
+sumber_pdf: "PLPS Nomor 5-PLPS-2006 - Penanganan Bank Gagal yang Berdampak Sistemik.pdf; PLPS Nomor 3-PLPS-2008 - Perubahan atas PLPS Nomor 5-PLPS-2006 tentang Penanganan Bank Gagal yang Berdampak Sistemik.pdf"
 halaman: 20
 ---
 
