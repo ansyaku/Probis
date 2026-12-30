@@ -131,7 +131,7 @@ window.TOPIK = [
       { nama: 'Sistem pembayaran', items: ['uu-3-2011', 'pbi-10-2025', 'padg-32-2025', 'pbi-10-2026', 'pbi-23-7-2021', 'pbi-17-9-2015', 'padg-21-12-2019', 'padg-27-2026', 'padg-24-2025', 'padg-21-11-2019', 'satu-padg-17-2023', 'padg-17-2023', 'padg-1-2025', 'padg-14-2025', 'padg-3-2026', 'satu-padg-21-18-2019', 'padg-21-18-2019', 'padg-23-8-2021', 'padg-24-1-2022', 'padg-3-2025', 'pbi-19-8-2017', 'padg-19-10-2017', 'juknis-1-dksp-2026'] },
       { nama: 'Pengelolaan uang Rupiah', items: ['pbi-3-2026', 'padg-42-2026'] },
       { nama: 'Pasar uang dan pasar valuta asing', items: ['pbi-6-2024', 'satu-padg-13-2024', 'padg-13-2024', 'padg-16-2025', 'padg-9-2025', 'padg-17-2026', 'padg-13-2025', 'padg-11-2026'] },
-      { nama: 'Lalu lintas devisa dan pendanaan luar negeri bank', items: ['padg-12-2025', 'padg-13-2026', 'padg-19-2026'] },
+      { nama: 'Lalu lintas devisa dan pendanaan luar negeri bank', items: ['padg-12-2025', 'padg-13-2026', 'padg-19-2026', 'padg-8-2026', 'padg-5-2023'] },
       { nama: 'Koordinasi stabilitas dan penanganan krisis', items: ['satu-uu-9-2016', 'perpu-1-2020', 'uu-2-2020', 'kmk-872-2018', 'pp-33-2020'] }
     ] },
   { key: 'sektor-keuangan', nama: 'Sektor Keuangan', ikon: '🏦', warna: '#1d5c7a', ket: 'Perbankan, OJK, LPS, pasar modal, asuransi, dan stabilitas sistem keuangan',
