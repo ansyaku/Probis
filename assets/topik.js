@@ -127,7 +127,7 @@ window.TOPIK = [
   { key: 'moneter', nama: 'Moneter', ikon: '💱', warna: '#5a3d8a', ket: 'Bank sentral dan kebijakan moneter',
     sub: [
       { nama: 'Devisa hasil ekspor', items: ['satu-pp-36-2023', 'pp-36-2023', 'pp-8-2025', 'pp-2-2026', 'pp-21-2026', 'pp-22-2024'] },
-      { nama: 'Bank Indonesia dan kebijakan moneter', items: ['satu-uu-23-1999', 'uu-23-1999', 'uu-3-2004', 'uu-6-2009', 'pbi-13-2024', 'pbi-9-2025', 'keppres-23-2017', 'pbi-9-2024', 'pbi-11-2024', 'pbi-4-2024', 'satu-padg-27-2025', 'padg-27-2025', 'padg-22-2026', 'padg-26-2026', 'padg-39-2026', 'pbi-6-2025', 'pbi-5-2025'] },
+      { nama: 'Bank Indonesia dan kebijakan moneter', items: ['satu-uu-23-1999', 'uu-23-1999', 'uu-3-2004', 'uu-6-2009', 'pbi-13-2024', 'pbi-9-2025', 'keppres-23-2017', 'pbi-9-2024', 'pbi-11-2024', 'pbi-4-2024', 'satu-padg-27-2025', 'padg-27-2025', 'padg-22-2026', 'padg-26-2026', 'padg-39-2026', 'pbi-6-2025', 'pbi-5-2025', 'padg-19-2025'] },
       { nama: 'Sistem pembayaran', items: ['uu-3-2011', 'pbi-10-2025', 'padg-32-2025', 'pbi-10-2026', 'pbi-23-7-2021', 'pbi-17-9-2015', 'padg-21-12-2019', 'padg-27-2026', 'padg-24-2025', 'padg-21-11-2019', 'satu-padg-17-2023', 'padg-17-2023', 'padg-1-2025', 'padg-14-2025', 'padg-3-2026', 'satu-padg-21-18-2019', 'padg-21-18-2019', 'padg-23-8-2021', 'padg-24-1-2022', 'padg-3-2025', 'pbi-19-8-2017', 'padg-19-10-2017'] },
       { nama: 'Pengelolaan uang Rupiah', items: [] },
       { nama: 'Pasar uang dan pasar valuta asing', items: ['pbi-6-2024', 'satu-padg-13-2024', 'padg-13-2024', 'padg-16-2025', 'padg-9-2025'] },
@@ -144,7 +144,7 @@ window.TOPIK = [
       { nama: 'Stabilitas sistem keuangan', items: ['satu-uu-9-2016', 'pmk-64-2025', 'perpu-1-2020', 'kmk-872-2018', 'pmk-33-2020', 'plps-1-2024', 'pojk-2-2018', 'satu-pojk-5-2024', 'pojk-5-2024', 'pojk-22-2026', 'plps-2-2024', 'pbi-4-2024', 'satu-padg-27-2025', 'padg-27-2025', 'padg-22-2026', 'padg-26-2026', 'padg-39-2026'] },
       { nama: 'Profesi keuangan: akuntan, penilai, aktuaris, konsultan pajak', items: ['uu-34-1954', 'uu-5-2011', 'pp-20-2015', 'pmk-216-2017', 'satu-pmk-101-2014', 'pmk-101-2014', 'pmk-56-2017', 'pmk-228-2019', 'pmk-227-2020', 'pmk-55-2026', 'pmk-44-2026', 'pojk-5-2025'] },
       { nama: 'Dana pensiun', items: ['pojk-27-2023'] },
-      { nama: 'Anti pencucian uang', items: ['uu-8-2010'] }
+      { nama: 'Anti pencucian uang', items: ['uu-8-2010', 'padg-15-2025'] }
     ] },
   { key: 'danantara', nama: 'Danantara', ikon: '🏢', warna: '#7a4a1d', ket: 'BUMN, Badan Pengelola Investasi Daya Anagata Nusantara, holding, dan penyertaan modal negara',
     sub: [
