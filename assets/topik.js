@@ -192,7 +192,7 @@ window.TOPIK = [
   { key: 'kelautan', nama: 'Kelautan & Perikanan', ikon: '🐟', warna: '#1f6f8b', ket: 'Ruang laut dan pesisir, kawasan konservasi, perikanan tangkap, budi daya ikan, pengolahan dan pemasaran hasil perikanan, serta pergaraman',
     sub: [
       { nama: 'Dasar hukum perikanan dan kelautan', items: ['satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009', 'satu-uu-32-2014', 'uu-32-2014', 'pp-27-2021'] },
-      { nama: 'Wilayah negara dan hukum laut', items: ['uu-17-1985', 'uu-5-1983'] },
+      { nama: 'Wilayah negara dan hukum laut', items: ['uu-17-1985', 'uu-5-1983', 'uu-43-2008', 'uu-6-1996'] },
       { nama: 'Ruang laut, pesisir, dan sedimentasi', items: ['satu-permen-kp-30-2021', 'permen-kp-5-2025', 'kepmen-kp-7-2024', 'kepmen-kp-47-2024', 'permen-kp-30-2021', 'kepmen-kp-13-2026'] },
       { nama: 'Kawasan konservasi dan wisata bahari', items: ['permen-kp-7-2025', 'permen-kp-26-2024', 'kepdirjen-prl-53-2023', 'kepdirjen-prl-55-2023'] },
       { nama: 'Iklim dan nilai ekonomi karbon kelautan', items: ['permen-kp-1-2025', 'kepmen-kp-52-2024'] },
