@@ -187,7 +187,8 @@ const CABUT_MANUAL = { 'pp-79-2014': { oleh: 'pp-40-2025', label: 'PP 79/2014' }
 for (const [id, v] of Object.entries(CABUT_MANUAL)) if (!cabut.has(id) && katalog.has(v.oleh)) cabut.set(id, v);
 // Pencabutan oleh peraturan yang belum ada di pustaka (dicatat dari status JDIH yang dikirim pemilik).
 const CABUT_LUAR = {
-  'pp-8-2013': { label: 'PP 8/2013', tentang: 'Ketelitian Peta Rencana Tata Ruang', olehLuar: 'PP 21/2021', olehLuarJudul: 'Penyelenggaraan Penataan Ruang' }
+  'pp-8-2013': { label: 'PP 8/2013', tentang: 'Ketelitian Peta Rencana Tata Ruang', olehLuar: 'PP 21/2021', olehLuarJudul: 'Penyelenggaraan Penataan Ruang' },
+  'uu-4-2014': { label: 'UU 4/2014', tentang: 'Penetapan Perppu 1/2013 tentang Perubahan Kedua UU Mahkamah Konstitusi', olehLuar: 'Putusan MK 1-2/PUU-XII/2014', olehLuarJudul: 'Pengujian UU 4/2014 (dibatalkan seluruhnya)' }
 };
 for (const [id, v] of Object.entries(CABUT_LUAR)) if (!cabut.has(id)) cabut.set(id, { oleh: null, ...v });
 for (const id of revoked) if (!cabut.has(id)) cabut.set(id, { oleh: null });
