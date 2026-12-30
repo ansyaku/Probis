@@ -259,7 +259,7 @@ window.TOPIK = [
       { nama: 'Bantuan hukum dan advokat', items: [, 'pp-83-2008', 'permenkumham-4-2021', 'uu-16-2011', 'perma-1-2014', 'uu-18-2003', 'pp-42-2013'] },
       { nama: 'Pemberantasan korupsi', items: ['uu-31-1999', 'uu-28-1999', 'satu-uu-30-2002', 'uu-30-2002', 'uu-10-2015', 'uu-19-2019', 'perkpk-2-2014', 'perpres-54-2018'] },
       { nama: 'Administrasi pemerintahan', items: ['uu-30-2014', 'pp-71-2019', 'uu-25-2009', 'uu-17-2014', 'uu-42-2014', 'uu-2-2018', 'uu-13-2019', 'satu-uu-17-2014'] },
-      { nama: 'Hubungan luar negeri dan Perwakilan RI', items: ['keppres-108-2003', 'kepmenlu-46-2023'] },
+      { nama: 'Hubungan luar negeri dan Perwakilan RI', items: ['keppres-108-2003', 'kepmenlu-46-2023', 'permenlu-4-2023'] },
       { nama: 'Hari libur nasional dan cuti bersama', items: ['skb-libur-2027'] },
       { nama: 'Pengadaan barang/jasa pemerintah', items: ['satu-perpres-16-2018', 'perpres-16-2018', 'perpres-12-2021', 'perpres-46-2025'] },
       { nama: 'Akuntabilitas kinerja instansi pemerintah', items: ['perpres-29-2014', 'permenpanrb-88-2021', 'pmk-239-2016'] },
