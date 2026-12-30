@@ -205,7 +205,7 @@ window.TOPIK = [
       { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-35-2023', 'pmk-14-2024', 'pmk-29-2024', 'pmk-142-2023', 'pmk-87-2024', 'pp-1-2024', 'pmk-2-2024', 'pp-37-2023', 'pmk-97-2025'] },
       { nama: 'Dana bagi hasil (DBH)', items: ['pmk-35-2026', 'pmk-15-2026', 'pmk-10-2026', 'pmk-16-2026', 'pmk-22-2026'] },
       { nama: 'Dana alokasi umum (DAU)', items: ['pmk-35-2026', 'pmk-15-2026'] },
-      { nama: 'Dana alokasi khusus (DAK)', items: ['pmk-25-2026', 'pmk-119-2025', 'permenkes-18-2024'] },
+      { nama: 'Dana alokasi khusus (DAK)', items: ['pmk-25-2026', 'pmk-119-2025', 'permenkes-18-2024', 'permendagri-6-2025'] },
       { nama: 'Dana insentif daerah / insentif fiskal (DID)', items: ['pmk-91-2024'] },
       { nama: 'Dana otonomi khusus dan dana keistimewaan', items: ['pmk-33-2024', 'satu-pmk-163-2023', 'pmk-163-2023', 'pmk-88-2025', 'satu-uu-21-2001', 'uu-21-2001', 'perpu-1-2008', 'uu-35-2008', 'uu-2-2021', 'pp-107-2021', 'uu-11-2006'] },
       { nama: 'Pengelolaan keuangan daerah', items: ['pp-12-2019', 'permendagri-77-2020', 'permendagri-52-2012', 'satu-permendagri-19-2016', 'permendagri-19-2016', 'permendagri-7-2024'] },
@@ -213,7 +213,7 @@ window.TOPIK = [
     ] },
   { key: 'adminduk', nama: 'Adminduk & Paspor', ikon: '🪪', warna: '#2f4f6b', ket: 'Administrasi kependudukan, pencatatan sipil, perkawinan, dan paspor',
     sub: [
-      { nama: 'Administrasi kependudukan dan pencatatan sipil', items: ['satu-uu-23-2006', 'uu-23-2006', 'uu-24-2013', 'pp-40-2019', 'perpres-96-2018', 'permendagri-108-2019', 'satu-permendagri-7-2019', 'permendagri-7-2019', 'permendagri-2-2023', 'permendagri-96-2019', 'permendagri-72-2022', 'permendagri-7-2026', 'permendagri-6-2026', 'satu-permendagri-109-2019', 'permendagri-109-2019', 'permendagri-17-2023', 'permendagri-19-2026'] },
+      { nama: 'Administrasi kependudukan dan pencatatan sipil', items: ['satu-uu-23-2006', 'uu-23-2006', 'uu-24-2013', 'pp-40-2019', 'perpres-96-2018', 'permendagri-108-2019', 'satu-permendagri-7-2019', 'permendagri-7-2019', 'permendagri-2-2023', 'permendagri-96-2019', 'permendagri-72-2022', 'permendagri-7-2026', 'permendagri-6-2026', 'satu-permendagri-109-2019', 'permendagri-109-2019', 'permendagri-17-2023', 'permendagri-19-2026', 'permendagri-10-2026'] },
       { nama: 'Perkawinan', items: ['satu-uu-1-1974', 'uu-1-1974', 'uu-16-2019', 'pp-9-1975'] },
       { nama: 'Paspor dan dokumen perjalanan', items: ['permen-imipas-11-2026', 'permen-imipas-2-2026'] },
       { nama: 'Pengawasan keimigrasian dan organisasi imigrasi', items: ['permen-imipas-3-2024'] }
@@ -221,7 +221,7 @@ window.TOPIK = [
   { key: 'pendidikan', nama: 'Pendidikan', ikon: '🎓', warna: '#2f5f8a', ket: 'Guru dan dosen, pendidikan tinggi, pendanaan perguruan tinggi, vokasi, sertifikasi profesi, dan ilmu pengetahuan dan teknologi',
     sub: [
       { nama: 'Guru dan dosen', items: ['permendikbudristek-19-2024', 'pp-41-2009', 'uu-14-2005', 'permendiktisaintek-52-2025'] },
-      { nama: 'Tunjangan guru ASN daerah', items: ['satu-kmk-8-km7-2025', 'permendikdasmen-10-2026', 'kmk-8-km7-2025', 'kmk-22-2025'] },
+      { nama: 'Tunjangan guru ASN daerah', items: ['satu-kmk-8-km7-2025', 'permendikdasmen-10-2026', 'kmk-8-km7-2025', 'kmk-22-2025', 'permendagri-6-2025'] },
       { nama: 'Penyelenggaraan dan mutu pendidikan tinggi', items: ['permendiktisaintek-5-2026', 'permendikbudristek-32-2021', 'permendiktisaintek-9-2026', 'permendikbudristek-39-2021', 'permendikbudristek-50-2024', 'permendikbudristek-41-2021', 'permendikbudristek-55-2024', 'permendiktisaintek-39-2025'] },
       { nama: 'Pendanaan perguruan tinggi dan bantuan mahasiswa', items: ['satu-pp-26-2015', 'permendiktisaintek-2-2026', 'permendiktisaintek-1-2026', 'pp-26-2015', 'pp-8-2020', 'pmk-63-2024'] },
       { nama: 'Satu data pendidikan', items: ['permendikbudristek-31-2022', 'permendiktisaintek-14-2026'] },
