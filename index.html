@@ -1639,6 +1639,8 @@
             { id: 'permen-atr-16-2021', level: 'lainnya', num: 'Permen ATR/BPN 16/2021', year: 2021, title: 'Perubahan Ketiga atas Peraturan Menteri Negara Agraria/Kepala Badan Pertanahan Nasional Nomor 3 Tahun 1997 tentang Ketentuan Pelaksanaan Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah', sub: '47 hal • Pasal I–III • lampiran • teks asli PDF dan agy, dirapikan Claude', ready: true },
             { id: 'permendagri-72-2022', level: 'lainnya', num: 'Permendagri 72/2022', year: 2022, title: 'Standar dan Spesifikasi Perangkat Keras, Perangkat Lunak, dan Blangko Kartu Tanda Penduduk Elektronik serta Penyelenggaraan Identitas Kependudukan Digital', sub: '32 hal • 27 Pasal • lampiran • teks asli PDF dan agy, dirapikan Claude', ready: true },
             { id: 'permendagri-7-2026', level: 'lainnya', num: 'Permendagri 7/2026', year: 2026, title: 'Penerbitan Kartu Identitas Anak', sub: '13 hal • 35 Pasal • lampiran • teks asli PDF dan agy, dirapikan Claude', ready: true },
+      { id: 'permendagri-26-2020', level: 'lainnya', num: 'Permendagri 26/2020', year: 2020, title: 'Penyelenggaraan Ketertiban Umum dan Ketenteraman Masyarakat serta Pelindungan Masyarakat', sub: '49 hal • 10 BAB • 43 Pasal • dengan lampiran • batang tubuh dari teks asli PDF; lampiran (hal. 25–49, pindaian) di-OCR Tesseract dan belum dikoreksi; bagan susunan organisasi dan piagam berupa gambar', ready: true },
+      { id: 'permendagri-1-2017', level: 'lainnya', num: 'Permendagri 1/2017', year: 2017, title: 'Penataan Desa', sub: '45 hal • 9 BAB • 81 Pasal • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'permendagri-21-2024', level: 'lainnya', num: 'Permendagri 21/2024', year: 2024, title: 'Pengelolaan Bank Perekonomian Rakyat Milik Pemerintah Daerah dan Bank Perekonomian Rakyat Syariah Milik Pemerintah Daerah', sub: '33 hal • 17 BAB • 75 Pasal • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'permendagri-5-2024', level: 'lainnya', num: 'Permendagri 5/2024', year: 2024, title: 'Satu Data Pemerintahan Dalam Negeri', sub: '29 hal • 13 BAB • 49 Pasal • dengan lampiran • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'permendagri-10-2026', level: 'lainnya', num: 'Permendagri 10/2026', year: 2026, title: 'Sistem Manajemen Keamanan Informasi Administrasi Kependudukan', sub: '27 hal • 7 BAB • 77 Pasal • teks asli PDF, konversi Python belum dikoreksi', ready: true },
@@ -3286,7 +3288,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261230-25`;
+        s.src = `data/${folder}/${id}.js?v=20261230-27`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3535,6 +3537,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-14"></script>
+  <script src="assets/topik.js?p=20261230-15"></script>
 </body>
 </html>

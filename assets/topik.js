@@ -198,8 +198,8 @@ window.TOPIK = [
   { key: 'regional', nama: 'Pemerintahan Daerah', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
     sub: [
       { nama: 'Pemerintahan daerah', items: ['satu-uu-23-2014', 'uu-23-2014', 'uu-2-2015', 'uu-9-2015', 'pp-12-2017', 'uu-11-2006', 'pp-2-2018', 'perpres-55-2022', 'permendagri-52-2014'] },
-      { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024', 'pmk-15-2026', 'permendagri-13-2024', 'permendagri-4-2007'] },
-      { nama: 'Perangkat daerah, perkotaan, dan ketenteraman masyarakat', items: ['permendagri-7-2023', 'permendagri-24-2024'] },
+      { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024', 'pmk-15-2026', 'permendagri-13-2024', 'permendagri-4-2007', 'permendagri-1-2017'] },
+      { nama: 'Perangkat daerah, perkotaan, dan ketenteraman masyarakat', items: ['permendagri-7-2023', 'permendagri-24-2024', 'permendagri-26-2020'] },
       { nama: 'Layanan, data, dan bantuan pemerintah Kementerian Dalam Negeri', items: ['permendagri-1-2026', 'permendagri-1-2025', 'permendagri-5-2024'] },
       { nama: 'Ibu Kota Nusantara', items: ['satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
       { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-35-2023', 'pmk-14-2024', 'pmk-29-2024', 'pmk-142-2023', 'pmk-87-2024', 'pp-1-2024', 'pmk-2-2024', 'pp-37-2023', 'pmk-97-2025'] },
