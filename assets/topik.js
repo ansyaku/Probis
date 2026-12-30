@@ -192,7 +192,7 @@ window.TOPIK = [
   { key: 'kelautan', nama: 'Kelautan & Perikanan', ikon: '🐟', warna: '#1f6f8b', ket: 'Ruang laut dan pesisir, kawasan konservasi, perikanan tangkap, budi daya ikan, pengolahan dan pemasaran hasil perikanan, serta pergaraman',
     sub: [
       { nama: 'Dasar hukum perikanan dan kelautan', items: ['satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009', 'satu-uu-32-2014', 'uu-32-2014', 'pp-27-2021'] },
-      { nama: 'Wilayah negara dan hukum laut', items: ['uu-17-1985', 'uu-5-1983', 'uu-43-2008', 'uu-6-1996'] },
+      { nama: 'Wilayah negara dan hukum laut', items: ['uu-17-1985', 'uu-5-1983', 'uu-43-2008', 'uu-6-1996', 'uu-16-2023'] },
       { nama: 'Ruang laut, pesisir, dan sedimentasi', items: ['satu-permen-kp-30-2021', 'permen-kp-5-2025', 'kepmen-kp-7-2024', 'kepmen-kp-47-2024', 'permen-kp-30-2021', 'kepmen-kp-13-2026'] },
       { nama: 'Kawasan konservasi dan wisata bahari', items: ['permen-kp-7-2025', 'permen-kp-26-2024', 'kepdirjen-prl-53-2023', 'kepdirjen-prl-55-2023'] },
       { nama: 'Iklim dan nilai ekonomi karbon kelautan', items: ['permen-kp-1-2025', 'kepmen-kp-52-2024'] },
@@ -261,7 +261,7 @@ window.TOPIK = [
       { nama: 'Bantuan hukum dan advokat', items: [, 'pp-83-2008', 'permenkumham-4-2021', 'uu-16-2011', 'perma-1-2014', 'uu-18-2003', 'pp-42-2013'] },
       { nama: 'Pemberantasan korupsi', items: ['uu-31-1999', 'uu-28-1999', 'satu-uu-30-2002', 'uu-30-2002', 'uu-10-2015', 'uu-19-2019', 'perkpk-2-2014', 'perpres-54-2018'] },
       { nama: 'Administrasi pemerintahan', items: ['uu-30-2014', 'pp-71-2019', 'uu-25-2009', 'uu-17-2014', 'uu-42-2014', 'uu-2-2018', 'uu-13-2019', 'satu-uu-17-2014'] },
-      { nama: 'Hubungan luar negeri dan Perwakilan RI', items: ['keppres-108-2003', 'kepmenlu-46-2023', 'permenlu-4-2023', 'permenlu-8-2024'] },
+      { nama: 'Hubungan luar negeri dan Perwakilan RI', items: ['keppres-108-2003', 'kepmenlu-46-2023', 'permenlu-4-2023', 'permenlu-8-2024', 'uu-37-1999'] },
       { nama: 'Hari libur nasional dan cuti bersama', items: ['skb-libur-2027'] },
       { nama: 'Pengadaan barang/jasa pemerintah', items: ['satu-perpres-16-2018', 'perpres-16-2018', 'perpres-12-2021', 'perpres-46-2025'] },
       { nama: 'Akuntabilitas kinerja instansi pemerintah', items: ['perpres-29-2014', 'permenpanrb-88-2021', 'pmk-239-2016'] },
