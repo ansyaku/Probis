@@ -1246,7 +1246,7 @@ Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Dalam Negeri No
 
 Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.
 
-Salinan sesuai dengan aslinya Plh. Kepala Biro Hukum, ttd Wahyu Chandra Purwonegoro, M.Hum Pembina Tk. I (IV/b) NIP. 19800708 200812 1 001 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.
+Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
 Ditetapkan di Jakarta
 pada tanggal 20 November 2024

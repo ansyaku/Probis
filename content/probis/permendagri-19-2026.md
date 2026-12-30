@@ -144,9 +144,7 @@ Hasil pengujian teknis dan pengujian fungsi disampaikan oleh Dirjen kepada Mente
 
 Peraturan Menteri ini mulai berlaku pada tanggal diundangkan.
 
-Salinan sesuai dengan aslinya Kepala Biro Hukum, R. Gani Muhamad, SH., MAP.
-
-Pembina Utama Madya (IV/d) NIP. 19690818 199603 1 001 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.
+Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
 Ditetapkan di Jakarta
 pada tanggal 31 Agustus 2026
@@ -618,8 +616,4 @@ ttd
 
 **MUHAMMAD TITO KARNAVIAN**
 
-Salinan sesuai dengan aslinya Kepala Biro Hukum,
-
-R. Gani Muhamad, SH., MAP. Pembina Utama Madya (IV/d)
-
-**NIP. 19690818 199603 1 001**
+**

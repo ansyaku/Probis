@@ -566,7 +566,9 @@ e. bentuk pengawasan lainnya, sesuai dengan ketentuan peraturan perundang-undang
 
 ### Pasal 29
 
-Peraturan Menteri ini mulai berlaku pada tanggal diundangkan Salinan sesuai dengan aslinya Plh. Kepala Biro Hukum, Wahyu Chandra Purwonegoro, M.Hum Pembina Tk. I (IV/b) NIP. 19800708 200812 1 001 Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.
+Peraturan Menteri ini mulai berlaku pada tanggal diundangkan
+
+Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri ini dengan penempatannya dalam Berita Negara Republik Indonesia.
 
 Ditetapkan di Jakarta
 pada tanggal 24 Desember 2024
