@@ -200,7 +200,7 @@ window.TOPIK = [
       { nama: 'Pemerintahan daerah', items: ['satu-uu-23-2014', 'uu-23-2014', 'uu-2-2015', 'uu-9-2015', 'pp-12-2017', 'uu-11-2006', 'pp-2-2018', 'perpres-55-2022', 'permendagri-52-2014'] },
       { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024', 'pmk-15-2026', 'permendagri-13-2024', 'permendagri-4-2007'] },
       { nama: 'Perangkat daerah, perkotaan, dan ketenteraman masyarakat', items: ['permendagri-7-2023', 'permendagri-24-2024'] },
-      { nama: 'Layanan, data, dan bantuan pemerintah Kementerian Dalam Negeri', items: ['permendagri-1-2026', 'permendagri-1-2025'] },
+      { nama: 'Layanan, data, dan bantuan pemerintah Kementerian Dalam Negeri', items: ['permendagri-1-2026', 'permendagri-1-2025', 'permendagri-5-2024'] },
       { nama: 'Ibu Kota Nusantara', items: ['satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
       { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-35-2023', 'pmk-14-2024', 'pmk-29-2024', 'pmk-142-2023', 'pmk-87-2024', 'pp-1-2024', 'pmk-2-2024', 'pp-37-2023', 'pmk-97-2025'] },
       { nama: 'Dana bagi hasil (DBH)', items: ['pmk-35-2026', 'pmk-15-2026', 'pmk-10-2026', 'pmk-16-2026', 'pmk-22-2026'] },
@@ -209,7 +209,7 @@ window.TOPIK = [
       { nama: 'Dana insentif daerah / insentif fiskal (DID)', items: ['pmk-91-2024'] },
       { nama: 'Dana otonomi khusus dan dana keistimewaan', items: ['pmk-33-2024', 'satu-pmk-163-2023', 'pmk-163-2023', 'pmk-88-2025', 'satu-uu-21-2001', 'uu-21-2001', 'perpu-1-2008', 'uu-35-2008', 'uu-2-2021', 'pp-107-2021', 'uu-11-2006'] },
       { nama: 'Pengelolaan keuangan daerah', items: ['pp-12-2019', 'permendagri-77-2020', 'permendagri-52-2012', 'satu-permendagri-19-2016', 'permendagri-19-2016', 'permendagri-7-2024'] },
-      { nama: 'Badan usaha milik daerah (BUMD)', items: ['pp-54-2017', 'permendagri-118-2018', 'permendagri-37-2018', 'permendagri-23-2024', 'pp-122-2015', 'satu-permendagri-71-2016', 'permendagri-71-2016', 'permendagri-21-2020', 'permendagri-70-2016'] }
+      { nama: 'Badan usaha milik daerah (BUMD)', items: ['pp-54-2017', 'permendagri-118-2018', 'permendagri-37-2018', 'permendagri-23-2024', 'pp-122-2015', 'satu-permendagri-71-2016', 'permendagri-71-2016', 'permendagri-21-2020', 'permendagri-70-2016', 'permendagri-21-2024'] }
     ] },
   { key: 'adminduk', nama: 'Adminduk & Paspor', ikon: '🪪', warna: '#2f4f6b', ket: 'Administrasi kependudukan, pencatatan sipil, perkawinan, dan paspor',
     sub: [
