@@ -182,7 +182,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Penyelenggaraan dan budi daya pertanian', items: ['uu-22-2019', 'satu-pp-26-2021', 'pp-26-2021', 'pp-52-2023', 'permentan-11-2026', 'permentan-17-2026', 'permentan-48-2006'] },
       { nama: 'Lahan pertanian pangan berkelanjutan', items: ['uu-41-2009', 'pp-1-2011'] },
-      { nama: 'Perkebunan dan kelapa sawit', items: ['uu-39-2014', 'perpres-16-2025', 'perpres-40-2023', 'pp-24-2015', 'perpres-132-2024', 'pmk-10-2026', 'per-4-bpdp-2026', 'permendag-16-2026', 'permendag-37-2026', 'permentan-49-2014', 'permentan-131-2013', 'juknisbun-15-2023', 'juknisbun-14-2023', 'juknisbun-32-2023', 'juknisbun-36-2023'] },
+      { nama: 'Perkebunan dan kelapa sawit', items: ['uu-39-2014', 'perpres-16-2025', 'perpres-40-2023', 'pp-24-2015', 'perpres-132-2024', 'pmk-10-2026', 'per-4-bpdp-2026', 'permendag-16-2026', 'permendag-37-2026', 'permentan-49-2014', 'permentan-131-2013', 'juknisbun-15-2023', 'juknisbun-14-2023', 'juknisbun-32-2023', 'juknisbun-36-2023', 'juknisbun-11-2023'] },
       { nama: 'Bantuan pemerintah sektor pertanian', items: ['permentan-2-2026'] },
       { nama: 'Mutu dan peredaran beras', items: ['permentan-22-2025', 'satu-permentan-31-2017', 'permentan-31-2017', 'permentan-48-2017'] },
       { nama: 'Penyuluhan dan kelembagaan petani', items: ['permentan-27-2023', 'permentan-67-2016'] },
