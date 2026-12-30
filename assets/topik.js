@@ -104,7 +104,7 @@ window.TOPIK = [
       { nama: 'Perpajakan internasional dan pajak minimum global', items: ['pmk-136-2024', 'perpres-77-2019', 'pmk-35-2019', 'pmk-192-2018', 'kmk-417-1996', 'kmk-634-1994', 'pmk-82-2009', 'pmk-14-2011'] },
       { nama: 'Bea meterai', items: ['uu-10-2020', 'pmk-78-2024', 'pp-86-2021'] },
       { nama: 'Pajak pertambahan nilai dan PPnBM', items: ['satu-pmk-48-2023', 'pmk-48-2023', 'pmk-52-2025', 'satu-uu-8-1983', 'satu-pmk-11-2025', 'pmk-11-2025', 'pmk-53-2025', 'pp-49-2022', 'satu-pp-73-2019', 'pp-73-2019', 'pp-74-2021', 'pp-61-2020', 'pmk-59-2024', 'pp-47-2020', 'pmk-60-2022', 'pmk-131-2024', 'pp-44-2022', 'pmk-50-2025', 'pmk-69-2022', 'pmk-5-2020'] },
-      { nama: 'Pajak daerah dan retribusi daerah', items: ['uu-1-2022', 'pp-35-2023', 'permen-esdm-5-2024', 'permendagri-16-2025'] },
+      { nama: 'Pajak daerah dan retribusi daerah', items: ['uu-1-2022', 'pp-35-2023', 'permen-esdm-5-2024', 'permendagri-16-2025', 'permendagri-11-2026'] },
       { nama: 'Pajak Bumi dan Bangunan (PBB)', items: ['satu-pmk-186-2019', 'pmk-186-2019', 'pmk-234-2022', 'pmk-85-2024'] },
       { nama: 'Fasilitas perpajakan di kawasan', items: ['pp-41-2021'] },
       { nama: 'Perpajakan sektor migas dan minerba', items: ['pmk-67-2020', 'satu-pp-79-2010', 'pp-37-2018', 'pp-15-2022', 'pp-41-1982'] }
@@ -199,7 +199,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Pemerintahan daerah', items: ['satu-uu-23-2014', 'uu-23-2014', 'uu-2-2015', 'uu-9-2015', 'pp-12-2017', 'uu-11-2006', 'pp-2-2018', 'perpres-55-2022', 'permendagri-52-2014'] },
       { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024', 'pmk-15-2026', 'permendagri-13-2024', 'permendagri-4-2007'] },
-      { nama: 'Perangkat daerah, perkotaan, dan ketenteraman masyarakat', items: [] },
+      { nama: 'Perangkat daerah, perkotaan, dan ketenteraman masyarakat', items: ['permendagri-7-2023'] },
       { nama: 'Layanan, data, dan bantuan pemerintah Kementerian Dalam Negeri', items: ['permendagri-1-2026', 'permendagri-1-2025'] },
       { nama: 'Ibu Kota Nusantara', items: ['satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
       { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-35-2023', 'pmk-14-2024', 'pmk-29-2024', 'pmk-142-2023', 'pmk-87-2024', 'pp-1-2024', 'pmk-2-2024', 'pp-37-2023', 'pmk-97-2025'] },
