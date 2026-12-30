@@ -182,7 +182,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Penyelenggaraan dan budi daya pertanian', items: ['uu-22-2019', 'satu-pp-26-2021', 'pp-26-2021', 'pp-52-2023', 'permentan-11-2026', 'permentan-17-2026', 'permentan-48-2006', 'kepmentan-591-2020'] },
       { nama: 'Lahan pertanian pangan berkelanjutan', items: ['uu-41-2009', 'pp-1-2011'] },
-      { nama: 'Perkebunan dan kelapa sawit', items: ['uu-39-2014', 'perpres-16-2025', 'perpres-40-2023', 'pp-24-2015', 'perpres-132-2024', 'pmk-10-2026', 'per-4-bpdp-2026', 'permendag-16-2026', 'permendag-37-2026', 'permentan-49-2014', 'permentan-131-2013', 'juknisbun-15-2023', 'juknisbun-14-2023', 'juknisbun-32-2023', 'juknisbun-36-2023', 'juknisbun-11-2023', 'kepmentan-27-2021'] },
+      { nama: 'Perkebunan dan kelapa sawit', items: ['uu-39-2014', 'perpres-16-2025', 'perpres-40-2023', 'pp-24-2015', 'perpres-132-2024', 'pmk-10-2026', 'per-4-bpdp-2026', 'permendag-16-2026', 'permendag-37-2026', 'permentan-49-2014', 'permentan-131-2013', 'juknisbun-15-2023', 'juknisbun-14-2023', 'juknisbun-32-2023', 'juknisbun-36-2023', 'juknisbun-11-2023', 'kepmentan-27-2021', 'permenperin-32-2024'] },
       { nama: 'Bantuan pemerintah sektor pertanian', items: ['permentan-2-2026'] },
       { nama: 'Mutu dan peredaran beras', items: ['permentan-22-2025', 'satu-permentan-31-2017', 'permentan-31-2017', 'permentan-48-2017'] },
       { nama: 'Penyuluhan dan kelembagaan petani', items: ['permentan-27-2023', 'permentan-67-2016'] },
@@ -259,7 +259,7 @@ window.TOPIK = [
       { nama: 'Bantuan hukum dan advokat', items: [, 'pp-83-2008', 'permenkumham-4-2021', 'uu-16-2011', 'perma-1-2014', 'uu-18-2003', 'pp-42-2013'] },
       { nama: 'Pemberantasan korupsi', items: ['uu-31-1999', 'uu-28-1999', 'satu-uu-30-2002', 'uu-30-2002', 'uu-10-2015', 'uu-19-2019', 'perkpk-2-2014', 'perpres-54-2018'] },
       { nama: 'Administrasi pemerintahan', items: ['uu-30-2014', 'pp-71-2019', 'uu-25-2009', 'uu-17-2014', 'uu-42-2014', 'uu-2-2018', 'uu-13-2019', 'satu-uu-17-2014'] },
-      { nama: 'Hubungan luar negeri dan Perwakilan RI', items: ['keppres-108-2003', 'kepmenlu-46-2023', 'permenlu-4-2023'] },
+      { nama: 'Hubungan luar negeri dan Perwakilan RI', items: ['keppres-108-2003', 'kepmenlu-46-2023', 'permenlu-4-2023', 'permenlu-8-2024'] },
       { nama: 'Hari libur nasional dan cuti bersama', items: ['skb-libur-2027'] },
       { nama: 'Pengadaan barang/jasa pemerintah', items: ['satu-perpres-16-2018', 'perpres-16-2018', 'perpres-12-2021', 'perpres-46-2025'] },
       { nama: 'Akuntabilitas kinerja instansi pemerintah', items: ['perpres-29-2014', 'permenpanrb-88-2021', 'pmk-239-2016'] },
