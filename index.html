@@ -1764,6 +1764,8 @@
             { id: 'pbi-17-9-2015', level: 'lainnya', num: 'PBI 17/9/PBI/2015', year: 2015, title: 'Penyelenggaraan Transfer Dana dan Kliring Berjadwal oleh Bank Indonesia', sub: '63 hal • 17 BAB • 77 Pasal • dengan penjelasan • diubah terakhir PBI 21/8/PBI/2019 • naskah asli 2015 • konversi Python, teks asli PDF', ready: true },
             { id: 'padg-21-12-2019', level: 'lainnya', num: 'PADG 21/12/PADG/2019', year: 2019, title: 'Penyelenggaraan Transfer Dana dan Kliring Berjadwal oleh Bank Indonesia', sub: '93 hal • 14 BAB • 117 Pasal • dengan penjelasan • mencabut SEBI 18/7/DPSP/2016 dan perubahannya • lampiran I–XI tidak ada di PDF • konversi Python, teks asli PDF', ready: true },
             { id: 'padg-24-2025', level: 'lainnya', num: 'PADG 24/2025', year: 2025, title: 'Penyelenggaraan Setelmen Dana Seketika melalui Sistem Bank Indonesia-Real Time Gross Settlement', sub: '70 hal • 14 BAB • 99 Pasal • dengan penjelasan • mencabut PADG 20/15/PADG/2018 dan perubahannya • Lampiran II dicabut PADG 27/2026 • lampiran I–XI tidak ada di PDF • konversi Python, teks asli PDF', ready: true },
+      { id: 'padg-20-2025', level: 'lainnya', num: 'PADG 20/2025', year: 2025, title: 'Operasi Moneter Rupiah', sub: '186 hal • 13 BAB • 409 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
+      { id: 'padg-21-2023', level: 'lainnya', num: 'PADG 21/2023', year: 2023, title: 'Peraturan Pelaksanaan Pinjaman Likuiditas Jangka Pendek bagi Bank Umum Konvensional', sub: '88 hal • 13 BAB • 81 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'padg-21-28-2019', level: 'lainnya', num: 'PADG 21/28/PADG/2019', year: 2019, title: 'Pemantauan Kegiatan Lalu Lintas Devisa Bank dan Nasabah', sub: '71 hal • 10 BAB • 50 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'padg-11-2024', level: 'lainnya', num: 'PADG 11/2024', year: 2024, title: 'Transaksi Pasar Valuta Asing', sub: '44 hal • 15 BAB • 64 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'padg-22-2025', level: 'lainnya', num: 'PADG 22/2025', year: 2025, title: 'Perubahan atas PADG Nomor 21 Tahun 2023 tentang Peraturan Pelaksanaan Pinjaman Likuiditas Jangka Pendek bagi Bank Umum Konvensional', sub: '42 hal • Pasal I–II • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
@@ -3329,7 +3331,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261230-73`;
+        s.src = `data/${folder}/${id}.js?v=20261230-75`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3578,6 +3580,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-39"></script>
+  <script src="assets/topik.js?p=20261230-40"></script>
 </body>
 </html>
