@@ -266,7 +266,7 @@ window.TOPIK = [
       { nama: 'Pengadaan barang/jasa pemerintah', items: ['satu-perpres-16-2018', 'perpres-16-2018', 'perpres-12-2021', 'perpres-46-2025'] },
       { nama: 'Akuntabilitas kinerja instansi pemerintah', items: ['perpres-29-2014', 'permenpanrb-88-2021', 'pmk-239-2016'] },
       { nama: 'Standar pelayanan dan SOP administrasi pemerintahan', items: ['permenpanrb-15-2014', 'permenpanrb-35-2012'] },
-      { nama: 'Pertahanan negara', items: ['uu-23-2019'] },
+      { nama: 'Pertahanan negara', items: ['uu-23-2019', 'uu-3-2002', 'uu-34-2004'] },
       { nama: 'Kepolisian Negara', items: [] },
       { nama: 'Tata kelola pengawasan intern dan SPIP', items: ['pmk-109-2021', 'kmk-1-km9-2025', 'kmk-296-2010'] },
       { nama: 'Perencanaan, pelaksanaan, dan tindak lanjut pengawasan', items: ['kep-275-ij-2017', 'kep-53-ij-2018', 'kep-175-ij-2018', 'kep-176-ij-2018', 'per-6-ij-2020', 'per-6-ij-2021', 'per-5-ij-2021', 'per-11-ij-2022'] },
