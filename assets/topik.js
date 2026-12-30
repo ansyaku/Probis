@@ -184,8 +184,8 @@ window.TOPIK = [
       { nama: 'Lahan pertanian pangan berkelanjutan', items: ['uu-41-2009', 'pp-1-2011'] },
       { nama: 'Perkebunan dan kelapa sawit', items: ['uu-39-2014', 'perpres-16-2025', 'perpres-40-2023', 'pp-24-2015', 'perpres-132-2024', 'pmk-10-2026', 'per-4-bpdp-2026', 'permendag-16-2026', 'permendag-37-2026'] },
       { nama: 'Bantuan pemerintah sektor pertanian', items: ['permentan-2-2026'] },
-      { nama: 'Mutu dan peredaran beras', items: ['permentan-22-2025', 'permentan-31-2017'] },
-      { nama: 'Penyuluhan dan kelembagaan petani', items: [] },
+      { nama: 'Mutu dan peredaran beras', items: ['permentan-22-2025', 'permentan-31-2017', 'permentan-48-2017'] },
+      { nama: 'Penyuluhan dan kelembagaan petani', items: ['permentan-27-2023'] },
       { nama: 'Pupuk bersubsidi', items: ['satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026', 'satu-permentan-10-2022', 'permentan-10-2022', 'permentan-1-2024', 'permentan-4-2025'] }
     ] },
   { key: 'kelautan', nama: 'Kelautan & Perikanan', ikon: '🐟', warna: '#1f6f8b', ket: 'Ruang laut dan pesisir, kawasan konservasi, perikanan tangkap, budi daya ikan, pengolahan dan pemasaran hasil perikanan, serta pergaraman',
