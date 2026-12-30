@@ -1576,6 +1576,8 @@
             { id: 'permentan-2-2026', level: 'lainnya', num: 'Permentan 2/2026', year: 2026, title: 'Pedoman Umum Pengelolaan Bantuan Pemerintah Lingkup Kementerian Pertanian', sub: '19 hal • 9 BAB • 44 Pasal • 2 lampiran dimuat • konversi Python, teks asli PDF; lampiran disalin agy', ready: true },
       { id: 'permentan-17-2026', level: 'lainnya', num: 'Permentan 17/2026', year: 2026, title: 'Perubahan atas Permentan Nomor 11 Tahun 2026 tentang Pemasukan dan Pengeluaran Bahan Pakan Asal Tumbuhan', sub: '3 hal • Pasal I–II • konversi Python dari teks PDF, belum dikoreksi', ready: true },
       { id: 'permentan-11-2026', level: 'lainnya', num: 'Permentan 11/2026', year: 2026, title: 'Pemasukan dan Pengeluaran Bahan Pakan Asal Tumbuhan ke dan dari Wilayah Negara Republik Indonesia', sub: '40 hal • 73 Pasal • dengan lampiran • konversi Python dari teks PDF, belum dikoreksi; tabel lampiran perlu dicek dengan PDF', ready: true },
+      { id: 'permentan-31-2017', level: 'lainnya', num: 'Permentan 31/PERMENTAN/PP.130/8/2017', year: 2017, title: 'Kelas Mutu Beras', sub: '7 hal • 3 Pasal • dengan lampiran • teks asli PDF, konversi Python belum dikoreksi. Diubah Permentan 22 Tahun 2025; ketentuan beras khusus (Pasal 2 dan Lampiran II) dicabut oleh Permentan 48/PERMENTAN/PP.130/12/2017 (Pasal 22).', ready: true },
+      { id: 'permentan-22-2025', level: 'lainnya', num: 'Permentan 22/2025', year: 2025, title: 'Perubahan atas Permentan Nomor 31-PERMENTAN-PP.130-8-2017 tentang Kelas Mutu Beras', sub: '4 hal • Pasal I–II • dengan lampiran • teks asli PDF, konversi Python belum dikoreksi. Perubahan Permentan 31/PERMENTAN/PP.130/8/2017 tentang Kelas Mutu Beras; nomor Berita Negara belum tercantum di PDF.', ready: true },
             { id: 'permen-esdm-3-2025', level: 'lainnya', num: 'Permen ESDM 3/2025', year: 2025, title: 'Konservasi Energi oleh Pemerintah dan Pemerintah Daerah', sub: '18 hal • 8 BAB • 34 Pasal • 2 lampiran dimuat • pelaksana PP 33/2023 • konversi Python, teks asli PDF; lampiran disalin agy', ready: true },
             { id: 'permen-esdm-8-2025', level: 'lainnya', num: 'Permen ESDM 8/2025', year: 2025, title: 'Manajemen Energi', sub: '29 hal • 9 BAB • 41 Pasal • 2 lampiran dimuat • pelaksana PP 33/2023 • konversi Python, teks asli PDF; lampiran disalin agy', ready: true },
             { id: 'permen-esdm-10-2025', level: 'lainnya', num: 'Permen ESDM 10/2025', year: 2025, title: 'Peta Jalan (Road Map) Transisi Energi Sektor Ketenagalistrikan', sub: '19 hal • 4 BAB • 20 Pasal • 1 lampiran dimuat (6 gambar) • peta jalan hingga 2060 • konversi Python, teks asli PDF; lampiran disalin agy', ready: true },
@@ -3406,7 +3408,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261230-202`;
+        s.src = `data/${folder}/${id}.js?v=20261230-204`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3655,6 +3657,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-104"></script>
+  <script src="assets/topik.js?p=20261230-105"></script>
 </body>
 </html>
