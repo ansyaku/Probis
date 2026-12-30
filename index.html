@@ -1761,6 +1761,8 @@
             { id: 'pbi-17-9-2015', level: 'lainnya', num: 'PBI 17/9/PBI/2015', year: 2015, title: 'Penyelenggaraan Transfer Dana dan Kliring Berjadwal oleh Bank Indonesia', sub: '63 hal • 17 BAB • 77 Pasal • dengan penjelasan • diubah terakhir PBI 21/8/PBI/2019 • naskah asli 2015 • konversi Python, teks asli PDF', ready: true },
             { id: 'padg-21-12-2019', level: 'lainnya', num: 'PADG 21/12/PADG/2019', year: 2019, title: 'Penyelenggaraan Transfer Dana dan Kliring Berjadwal oleh Bank Indonesia', sub: '93 hal • 14 BAB • 117 Pasal • dengan penjelasan • mencabut SEBI 18/7/DPSP/2016 dan perubahannya • lampiran I–XI tidak ada di PDF • konversi Python, teks asli PDF', ready: true },
             { id: 'padg-24-2025', level: 'lainnya', num: 'PADG 24/2025', year: 2025, title: 'Penyelenggaraan Setelmen Dana Seketika melalui Sistem Bank Indonesia-Real Time Gross Settlement', sub: '70 hal • 14 BAB • 99 Pasal • dengan penjelasan • mencabut PADG 20/15/PADG/2018 dan perubahannya • Lampiran II dicabut PADG 27/2026 • lampiran I–XI tidak ada di PDF • konversi Python, teks asli PDF', ready: true },
+      { id: 'pbi-5-2025', level: 'lainnya', num: 'PBI 5/2025', year: 2025, title: 'Kebijakan Moneter', sub: '28 hal • 9 BAB • 43 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
+      { id: 'pbi-6-2025', level: 'lainnya', num: 'PBI 6/2025', year: 2025, title: 'Pengelolaan Likuiditas untuk Mendukung Pertumbuhan Ekonomi yang Berkelanjutan', sub: '17 hal • 9 BAB • 23 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
             { id: 'permenkes-18-2024', level: 'lainnya', num: 'Permenkes 18/2024', year: 2024, title: 'Petunjuk Teknis Pengelolaan Dana Bantuan Operasional Kesehatan', sub: '14 hal • 8 BAB • 29 Pasal • berlaku 1 Januari 2025 • disalin Claude dari teks PDF', ready: true },
             { id: 'permenkes-34-2022', level: 'lainnya', num: 'Permenkes 34/2022', year: 2022, title: 'Akreditasi Pusat Kesehatan Masyarakat, Klinik, Laboratorium Kesehatan, Unit Transfusi Darah, Tempat Praktik Mandiri Dokter, dan Tempat Praktik Mandiri Dokter Gigi', sub: '16 hal • 6 BAB • 37 Pasal • mencabut Permenkes 46/2015, 42/2016, 27/2019 • disalin Claude dari teks PDF', ready: true },
             { id: 'permenkes-30-2022', level: 'lainnya', num: 'Permenkes 30/2022', year: 2022, title: 'Indikator Nasional Mutu Pelayanan Kesehatan Tempat Praktik Mandiri Dokter dan Dokter Gigi, Klinik, Pusat Kesehatan Masyarakat, Rumah Sakit, Laboratorium Kesehatan, dan Unit Transfusi Darah', sub: '93 hal • 9 Pasal • lampiran (87 hal) belum disalin karena 75 halaman atau lebih • disalin Claude dari teks PDF', ready: true },
@@ -3298,7 +3300,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261230-42`;
+        s.src = `data/${folder}/${id}.js?v=20261230-44`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3547,6 +3549,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-23"></script>
+  <script src="assets/topik.js?p=20261230-24"></script>
 </body>
 </html>
