@@ -2810,6 +2810,8 @@
       { id: 'uu-41-1999', level: 'uu-pp', num: 'UU 41/1999', year: 1999, title: 'Kehutanan', sub: '61 hal • XVII BAB • 84 Pasal • dengan penjelasan • dikoreksi Claude • diubah UU 19/2004 dan Perpu 2/2022 (Cipta Kerja, ditetapkan UU 6/2023); versi terbaru di Satu Naskah', ready: true },
       { id: 'uu-21-2014', level: 'uu-pp', num: 'UU 21/2014', year: 2014, title: 'Panas Bumi', sub: '61 hal • XII BAB • 88 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-41-2009', level: 'uu-pp', num: 'UU 41/2009', year: 2009, title: 'Perlindungan Lahan Pertanian Pangan Berkelanjutan', sub: '63 hal • XVIII BAB • 77 Pasal • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'uud-asli-1945', level: 'uu-pp', num: 'UUD 1945 (asli)', year: 1945, title: 'Undang-Undang Dasar 1945 — Naskah Asli beserta Penjelasan', sub: '18 hal • 16 BAB • 41 Pasal • dengan penjelasan • naskah asli sebelum amandemen (sesuai Lembaran Negara 1959 Nomor 75, Dekrit Presiden 5 Juli 1959), beserta Penjelasan. Telah diubah dengan Perubahan I–IV (1999–2002); lihat UUD 1945 naskah terpadu. Teks sumber memuat salah ketik yang tidak dikoreksi. Konversi Python belum dikoreksi.', ready: true },
+      { id: 'uud-1945', level: 'uu-pp', num: 'UUD 1945', year: 1945, title: 'Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 (Naskah Terpadu Perubahan I–IV)', sub: '27 hal • 20 BAB • 78 Pasal • naskah terpadu tidak resmi: UUD 1945 dipadukan dengan Perubahan I (1999), II (2000), III (2001), dan IV (2002). Bunyi sebelum perubahan ditampilkan sebagai kutipan di bawah pasal yang diubah. Konversi Python belum dikoreksi.', ready: true },
       { id: 'uu-12-2006', level: 'uu-pp', num: 'UU 12/2006', year: 2006, title: 'Kewarganegaraan Republik Indonesia', sub: '32 hal • 8 BAB • 45 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi. Pasal 41 pernah diuji di MK (Putusan 80/PUU-XIV/2016).', ready: true },
       { id: 'uu-11-2019', level: 'uu-pp', num: 'UU 11/2019', year: 2019, title: 'Sistem Nasional Ilmu Pengetahuan dan Teknologi', sub: '83 hal • 13 BAB • 100 Pasal • dengan penjelasan • disusun dari PDF pindaian (OCR Apple Vision, dicocokkan dengan lapisan teks PDF dan Tesseract), dirapikan Claude • mencabut UU 18/2002', ready: true },
       { id: 'uu-14-2005', level: 'uu-pp', num: 'UU 14/2005', year: 2005, title: 'Guru dan Dosen', sub: '50 hal • 8 BAB • 84 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
@@ -3434,7 +3436,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261230-230`;
+        s.src = `data/${folder}/${id}.js?v=20261230-232`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3683,6 +3685,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-123"></script>
+  <script src="assets/topik.js?p=20261230-124"></script>
 </body>
 </html>
