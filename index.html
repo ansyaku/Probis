@@ -2810,6 +2810,8 @@
       { id: 'uu-41-1999', level: 'uu-pp', num: 'UU 41/1999', year: 1999, title: 'Kehutanan', sub: '61 hal • XVII BAB • 84 Pasal • dengan penjelasan • dikoreksi Claude • diubah UU 19/2004 dan Perpu 2/2022 (Cipta Kerja, ditetapkan UU 6/2023); versi terbaru di Satu Naskah', ready: true },
       { id: 'uu-21-2014', level: 'uu-pp', num: 'UU 21/2014', year: 2014, title: 'Panas Bumi', sub: '61 hal • XII BAB • 88 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-41-2009', level: 'uu-pp', num: 'UU 41/2009', year: 2009, title: 'Perlindungan Lahan Pertanian Pangan Berkelanjutan', sub: '63 hal • XVIII BAB • 77 Pasal • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'uu-24-2009', level: 'uu-pp', num: 'UU 24/2009', year: 2009, title: 'Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan', sub: '57 hal • 9 BAB • 75 Pasal • dengan penjelasan • dengan lampiran • penjelasan dirakit ulang dari lapisan teks; lampiran (warna bendera, lambang negara, lirik dan partitur Indonesia Raya) dimuat sebagai gambar halaman. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
+      { id: 'uu-24-2000', level: 'uu-pp', num: 'UU 24/2000', year: 2000, title: 'Perjanjian Internasional', sub: '19 hal • 8 BAB • 22 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'uu-37-1999', level: 'uu-pp', num: 'UU 37/1999', year: 1999, title: 'Hubungan Luar Negeri', sub: '22 hal • 10 BAB • 40 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'uu-16-2023', level: 'uu-pp', num: 'UU 16/2023', year: 2023, title: 'Landas Kontinen', sub: '39 hal • 11 BAB • 59 Pasal • dengan penjelasan • mencabut UU 1/1973 tentang Landas Kontinen Indonesia. Lapisan teks PDF rusak; di-OCR ulang dengan Tesseract, belum dikoreksi.', ready: true },
       { id: 'uu-6-1996', level: 'uu-pp', num: 'UU 6/1996', year: 1996, title: 'Perairan Indonesia', sub: '36 hal • 7 BAB • 27 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
@@ -3455,7 +3457,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261230-256`;
+        s.src = `data/${folder}/${id}.js?v=20261230-258`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3704,6 +3706,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-138"></script>
+  <script src="assets/topik.js?p=20261230-139"></script>
 </body>
 </html>
