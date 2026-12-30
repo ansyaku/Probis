@@ -1761,6 +1761,8 @@
             { id: 'pbi-17-9-2015', level: 'lainnya', num: 'PBI 17/9/PBI/2015', year: 2015, title: 'Penyelenggaraan Transfer Dana dan Kliring Berjadwal oleh Bank Indonesia', sub: '63 hal • 17 BAB • 77 Pasal • dengan penjelasan • diubah terakhir PBI 21/8/PBI/2019 • naskah asli 2015 • konversi Python, teks asli PDF', ready: true },
             { id: 'padg-21-12-2019', level: 'lainnya', num: 'PADG 21/12/PADG/2019', year: 2019, title: 'Penyelenggaraan Transfer Dana dan Kliring Berjadwal oleh Bank Indonesia', sub: '93 hal • 14 BAB • 117 Pasal • dengan penjelasan • mencabut SEBI 18/7/DPSP/2016 dan perubahannya • lampiran I–XI tidak ada di PDF • konversi Python, teks asli PDF', ready: true },
             { id: 'padg-24-2025', level: 'lainnya', num: 'PADG 24/2025', year: 2025, title: 'Penyelenggaraan Setelmen Dana Seketika melalui Sistem Bank Indonesia-Real Time Gross Settlement', sub: '70 hal • 14 BAB • 99 Pasal • dengan penjelasan • mencabut PADG 20/15/PADG/2018 dan perubahannya • Lampiran II dicabut PADG 27/2026 • lampiran I–XI tidak ada di PDF • konversi Python, teks asli PDF', ready: true },
+      { id: 'padg-17-2026', level: 'lainnya', num: 'PADG 17/2026', year: 2026, title: 'Penguatan Kualitas Pelaku dan Penyelenggara Infrastruktur Pasar Keuangan serta Penyelenggaraan Self-Regulatory Organization di Pasar Uang dan Pasar Valuta Asing', sub: '82 hal • 16 BAB • 133 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
+      { id: 'padg-31-2026', level: 'lainnya', num: 'PADG 31/2026', year: 2026, title: 'Pelaksanaan Layanan Kebanksentralan', sub: '74 hal • 14 BAB • 110 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'padg-42-2026', level: 'lainnya', num: 'PADG 42/2026', year: 2026, title: 'Penyelenggara Jasa Pengolahan Uang Rupiah', sub: '65 hal • 16 BAB • 109 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'pbi-3-2026', level: 'lainnya', num: 'PBI 3/2026', year: 2026, title: 'Uang Rupiah Kertas dan Logam', sub: '56 hal • 10 BAB • 113 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'padg-19-2025', level: 'lainnya', num: 'PADG 19/2025', year: 2025, title: 'Infrastruktur dan Kepesertaan Operasi Moneter', sub: '38 hal • 10 BAB • 74 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
@@ -3304,7 +3306,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261230-48`;
+        s.src = `data/${folder}/${id}.js?v=20261230-50`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3553,6 +3555,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-26"></script>
+  <script src="assets/topik.js?p=20261230-27"></script>
 </body>
 </html>
