@@ -192,6 +192,7 @@ window.TOPIK = [
   { key: 'kelautan', nama: 'Kelautan & Perikanan', ikon: '🐟', warna: '#1f6f8b', ket: 'Ruang laut dan pesisir, kawasan konservasi, perikanan tangkap, budi daya ikan, pengolahan dan pemasaran hasil perikanan, serta pergaraman',
     sub: [
       { nama: 'Dasar hukum perikanan dan kelautan', items: ['satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009', 'satu-uu-32-2014', 'uu-32-2014', 'pp-27-2021'] },
+      { nama: 'Wilayah negara dan hukum laut', items: [] },
       { nama: 'Ruang laut, pesisir, dan sedimentasi', items: ['satu-permen-kp-30-2021', 'permen-kp-5-2025', 'kepmen-kp-7-2024', 'kepmen-kp-47-2024', 'permen-kp-30-2021', 'kepmen-kp-13-2026'] },
       { nama: 'Kawasan konservasi dan wisata bahari', items: ['permen-kp-7-2025', 'permen-kp-26-2024', 'kepdirjen-prl-53-2023', 'kepdirjen-prl-55-2023'] },
       { nama: 'Iklim dan nilai ekonomi karbon kelautan', items: ['permen-kp-1-2025', 'kepmen-kp-52-2024'] },
@@ -266,6 +267,7 @@ window.TOPIK = [
       { nama: 'Akuntabilitas kinerja instansi pemerintah', items: ['perpres-29-2014', 'permenpanrb-88-2021', 'pmk-239-2016'] },
       { nama: 'Standar pelayanan dan SOP administrasi pemerintahan', items: ['permenpanrb-15-2014', 'permenpanrb-35-2012'] },
       { nama: 'Pertahanan negara', items: ['uu-23-2019'] },
+      { nama: 'Kepolisian Negara', items: [] },
       { nama: 'Tata kelola pengawasan intern dan SPIP', items: ['pmk-109-2021', 'kmk-1-km9-2025', 'kmk-296-2010'] },
       { nama: 'Perencanaan, pelaksanaan, dan tindak lanjut pengawasan', items: ['kep-275-ij-2017', 'kep-53-ij-2018', 'kep-175-ij-2018', 'kep-176-ij-2018', 'per-6-ij-2020', 'per-6-ij-2021', 'per-5-ij-2021', 'per-11-ij-2022'] },
       { nama: 'Audit', items: ['per-8-ij-2015', 'per-1-ij-2021', 'per-14-ij-2022', 'per-5-ij-2017', 'per-9-ij-2014', 'kep-131-ij-2021', 'per-10-ij-2014', 'kep-201-ij-2021', 'perpres-5-2014'] },
