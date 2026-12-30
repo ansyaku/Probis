@@ -2155,6 +2155,7 @@
       { id: 'kmk-8-km7-2025', level: 'pmk-kmk', num: 'KMK 8/KM.7/2025', year: 2025, title: 'Penyaluran dan Pelaporan Dana Alokasi Khusus Nonfisik Dana Tunjangan Guru Aparatur Sipil Negara Daerah', sub: '12 hal • dengan lampiran • teks asli PDF, konversi Python belum dikoreksi; formulir laporan tahunan diketik ulang sebagai tabel', ready: true },
       { id: 'kmk-191-2026', level: 'pmk-kmk', num: 'KMK 191/2026', year: 2026, title: 'Kerangka Ekonomi Makro dan Pokok-Pokok Kebijakan Fiskal Tahun 2027', sub: '185 hal • dengan lampiran • teks asli PDF (lapisan teks digital), dirapikan Claude. Hanya batang tubuh (hal 1–2). Lampiran KEM-PPKF 2027 (183 hal, hal 3–185) belum disalin karena panjang dan penuh tabel serta grafik', ready: true },
       { id: 'pmk-62-2023', level: 'pmk-kmk', num: 'PMK 62/2023', year: 2023, title: 'Perencanaan Anggaran, Pelaksanaan Anggaran, serta Akuntansi dan Pelaporan Keuangan', sub: '670 hal • 11 BAB • 261 Pasal • lampiran belum dikonversi; lampiran berlaku ada di PMK 41/2026 • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'pmk-12-2022', level: 'lainnya', num: 'PMK 12/PMK.02/2022', year: 2022, title: 'Pedoman Umum Pemeriksaan Penerimaan Negara Bukan Pajak', sub: '35 hal • 8 BAB • 41 Pasal • pDF pindaian, di-OCR ulang dengan Tesseract dan belum dikoreksi; label BAB VI tidak tercetak di sumber dan ditambahkan', ready: true },
       { id: 'pmk-89-2023', level: 'pmk-kmk', num: 'PMK 89/2023', year: 2023, title: 'Tata Cara Pelaksanaan Pemberian Penjaminan Pemerintah untuk Percepatan Penyelenggaraan Prasarana dan Sarana Kereta Cepat antara Jakarta dan Bandung', sub: '19 hal • 8 BAB • 28 Pasal • teks asli PDF, dirapikan Claude', ready: true },
       { id: 'pmk-63-2024', level: 'pmk-kmk', num: 'PMK 63/2024', year: 2024, title: 'Tarif Layanan Badan Layanan Umum Perguruan Tinggi Negeri pada Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi', sub: '23 hal • 26 Pasal • dengan lampiran • teks asli PDF, dirapikan Claude • tanggal pengundangan dan nomor Berita Negara kosong pada naskah sumber • mencabut 45 PMK tarif layanan BLU PTN (lihat Pasal 25)', ready: true },
       { id: 'pmk-164-2021', level: 'pmk-kmk', num: 'PMK 164/PMK.01/2021', year: 2021, title: 'Pedoman Tata Naskah Dinas di Lingkungan Kementerian Keuangan', sub: '150 hal • 8 BAB • 64 Pasal • dengan lampiran • disusun dari PDF pindaian (OCR Apple Vision, dicocokkan dengan lapisan teks PDF dan Tesseract), dirapikan Claude • lampiran (hal 35–150, contoh format naskah dinas) belum dimuat • mencabut PMK 136/PMK.01/2018', ready: true },
@@ -3297,7 +3298,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261230-41`;
+        s.src = `data/${folder}/${id}.js?v=20261230-42`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3546,6 +3547,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-22"></script>
+  <script src="assets/topik.js?p=20261230-23"></script>
 </body>
 </html>
