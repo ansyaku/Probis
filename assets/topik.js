@@ -219,7 +219,7 @@ window.TOPIK = [
     ] },
   { key: 'adminduk', nama: 'Adminduk & Paspor', ikon: '🪪', warna: '#2f4f6b', ket: 'Administrasi kependudukan, pencatatan sipil, perkawinan, dan paspor',
     sub: [
-      { nama: 'Administrasi kependudukan dan pencatatan sipil', items: ['satu-uu-23-2006', 'uu-23-2006', 'uu-24-2013', 'pp-40-2019', 'perpres-96-2018', 'permendagri-108-2019', 'satu-permendagri-7-2019', 'permendagri-7-2019', 'permendagri-2-2023', 'permendagri-96-2019', 'satu-permendagri-72-2022', 'permendagri-72-2022', 'permendagri-7-2026', 'permendagri-6-2026', 'satu-permendagri-109-2019', 'permendagri-109-2019', 'permendagri-17-2023', 'permendagri-19-2026', 'permendagri-10-2026'] },
+      { nama: 'Administrasi kependudukan dan pencatatan sipil', items: ['satu-uu-23-2006', 'uu-23-2006', 'uu-24-2013', 'pp-40-2019', 'perpres-96-2018', 'permendagri-108-2019', 'satu-permendagri-7-2019', 'permendagri-7-2019', 'permendagri-2-2023', 'permendagri-96-2019', 'satu-permendagri-72-2022', 'permendagri-72-2022', 'permendagri-7-2026', 'permendagri-6-2026', 'satu-permendagri-109-2019', 'permendagri-109-2019', 'permendagri-17-2023', 'permendagri-19-2026', 'permendagri-10-2026', 'uu-12-2006'] },
       { nama: 'Perkawinan', items: ['satu-uu-1-1974', 'uu-1-1974', 'uu-16-2019', 'pp-9-1975'] },
       { nama: 'Paspor dan dokumen perjalanan', items: ['permen-imipas-11-2026', 'permen-imipas-2-2026'] },
       { nama: 'Pengawasan keimigrasian dan organisasi imigrasi', items: ['permen-imipas-3-2024', 'permen-imipas-2-2025'] }
