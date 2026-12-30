@@ -187,7 +187,7 @@ window.TOPIK = [
       { nama: 'Mutu dan peredaran beras', items: ['permentan-22-2025', 'satu-permentan-31-2017', 'permentan-31-2017', 'permentan-48-2017'] },
       { nama: 'Penyuluhan dan kelembagaan petani', items: ['permentan-27-2023', 'permentan-67-2016'] },
       { nama: 'Pupuk bersubsidi', items: ['satu-permentan-15-2025', 'permentan-15-2025', 'permentan-3-2026', 'satu-permentan-10-2022', 'permentan-10-2022', 'permentan-1-2024', 'permentan-4-2025'] },
-      { nama: 'Kesehatan hewan dan peternakan', items: ['permentan-31-2023', 'permentan-61-2015'] },
+      { nama: 'Kesehatan hewan dan peternakan', items: ['permentan-31-2023', 'permentan-61-2015', 'permentan-31-2014'] },
     ] },
   { key: 'kelautan', nama: 'Kelautan & Perikanan', ikon: '🐟', warna: '#1f6f8b', ket: 'Ruang laut dan pesisir, kawasan konservasi, perikanan tangkap, budi daya ikan, pengolahan dan pemasaran hasil perikanan, serta pergaraman',
     sub: [
