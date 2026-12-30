@@ -227,6 +227,7 @@ window.TOPIK = [
     ] },
   { key: 'pendidikan', nama: 'Pendidikan', ikon: '🎓', warna: '#2f5f8a', ket: 'Guru dan dosen, pendidikan tinggi, pendanaan perguruan tinggi, vokasi, sertifikasi profesi, dan ilmu pengetahuan dan teknologi',
     sub: [
+      { nama: 'Sistem pendidikan nasional', items: [] },
       { nama: 'Guru dan dosen', items: ['permendikbudristek-19-2024', 'pp-41-2009', 'uu-14-2005', 'permendiktisaintek-52-2025'] },
       { nama: 'Tunjangan guru ASN daerah', items: ['satu-kmk-8-km7-2025', 'permendikdasmen-10-2026', 'kmk-8-km7-2025', 'kmk-22-2025', 'permendagri-6-2025'] },
       { nama: 'Penyelenggaraan dan mutu pendidikan tinggi', items: ['permendiktisaintek-5-2026', 'permendikbudristek-32-2021', 'permendiktisaintek-9-2026', 'permendikbudristek-39-2021', 'permendikbudristek-50-2024', 'permendikbudristek-41-2021', 'permendikbudristek-55-2024', 'permendiktisaintek-39-2025'] },
