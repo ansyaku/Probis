@@ -1639,6 +1639,8 @@
             { id: 'permen-atr-16-2021', level: 'lainnya', num: 'Permen ATR/BPN 16/2021', year: 2021, title: 'Perubahan Ketiga atas Peraturan Menteri Negara Agraria/Kepala Badan Pertanahan Nasional Nomor 3 Tahun 1997 tentang Ketentuan Pelaksanaan Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah', sub: '47 hal • Pasal I–III • lampiran • teks asli PDF dan agy, dirapikan Claude', ready: true },
             { id: 'permendagri-72-2022', level: 'lainnya', num: 'Permendagri 72/2022', year: 2022, title: 'Standar dan Spesifikasi Perangkat Keras, Perangkat Lunak, dan Blangko Kartu Tanda Penduduk Elektronik serta Penyelenggaraan Identitas Kependudukan Digital', sub: '32 hal • 27 Pasal • lampiran • teks asli PDF dan agy, dirapikan Claude', ready: true },
             { id: 'permendagri-7-2026', level: 'lainnya', num: 'Permendagri 7/2026', year: 2026, title: 'Penerbitan Kartu Identitas Anak', sub: '13 hal • 35 Pasal • lampiran • teks asli PDF dan agy, dirapikan Claude', ready: true },
+      { id: 'permendagri-17-2023', level: 'lainnya', num: 'Permendagri 17/2023', year: 2023, title: 'Perubahan atas Peraturan Menteri Dalam Negeri Nomor 102 Tahun 2019 tentang Pemberian Hak Akses dan Pemanfaatan Data Kependudukan', sub: '8 hal • Pasal I–II • teks asli PDF, konversi Python belum dikoreksi', ready: true },
+      { id: 'permendagri-4-2007', level: 'lainnya', num: 'Permendagri 4/2007', year: 2007, title: 'Pedoman Pengelolaan Kekayaan Desa', sub: '7 hal • 7 BAB • 23 Pasal • teks asli PDF, konversi Python belum dikoreksi', ready: true },
             { id: 'permendagri-96-2019', level: 'lainnya', num: 'Permendagri 96/2019', year: 2019, title: 'Pendataan dan Penerbitan Dokumen Kependudukan bagi Penduduk Rentan Administrasi Kependudukan', sub: '36 hal • 26 Pasal • lampiran formulir • teks asli PDF dan agy, dirapikan Claude', ready: true },
             { id: 'pp-40-2019', level: 'pp', num: 'PP 40/2019', year: 2019, title: 'Pelaksanaan Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan sebagaimana telah diubah dengan Undang-Undang Nomor 24 Tahun 2013 tentang Perubahan atas Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan', sub: '64 hal • 70 Pasal • penjelasan • dikonversi agy dari pindaian, dirapikan Claude', ready: true },
             { id: 'pp-76-2020', level: 'pp', num: 'PP 76/2020', year: 2020, title: 'Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kepolisian Negara Republik Indonesia', sub: '11 hal • 10 Pasal • penjelasan • dikonversi agy dari pindaian, dirapikan Claude', ready: true },
@@ -3272,7 +3274,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261230-11`;
+        s.src = `data/${folder}/${id}.js?v=20261230-13`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3521,6 +3523,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-7"></script>
+  <script src="assets/topik.js?p=20261230-8"></script>
 </body>
 </html>

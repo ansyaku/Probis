@@ -198,7 +198,9 @@ window.TOPIK = [
   { key: 'regional', nama: 'Pemerintahan Daerah', ikon: '🏘️', warna: '#2a6f6b', ket: 'Pemerintahan daerah, desa, dan hubungan pusat-daerah',
     sub: [
       { nama: 'Pemerintahan daerah', items: ['satu-uu-23-2014', 'uu-23-2014', 'uu-2-2015', 'uu-9-2015', 'pp-12-2017', 'uu-11-2006', 'pp-2-2018', 'perpres-55-2022', 'permendagri-52-2014'] },
-      { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024', 'pmk-15-2026', 'permendagri-13-2024'] },
+      { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024', 'pmk-15-2026', 'permendagri-13-2024', 'permendagri-4-2007'] },
+      { nama: 'Perangkat daerah, perkotaan, dan ketenteraman masyarakat', items: [] },
+      { nama: 'Layanan, data, dan bantuan pemerintah Kementerian Dalam Negeri', items: [] },
       { nama: 'Ibu Kota Nusantara', items: ['satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
       { nama: 'Hubungan keuangan pusat dan daerah', items: ['uu-1-2022', 'pp-35-2023', 'pmk-14-2024', 'pmk-29-2024', 'pmk-142-2023', 'pmk-87-2024', 'pp-1-2024', 'pmk-2-2024', 'pp-37-2023', 'pmk-97-2025'] },
       { nama: 'Dana bagi hasil (DBH)', items: ['pmk-35-2026', 'pmk-15-2026', 'pmk-10-2026', 'pmk-16-2026', 'pmk-22-2026'] },
@@ -211,9 +213,10 @@ window.TOPIK = [
     ] },
   { key: 'adminduk', nama: 'Adminduk & Paspor', ikon: '🪪', warna: '#2f4f6b', ket: 'Administrasi kependudukan, pencatatan sipil, perkawinan, dan paspor',
     sub: [
-      { nama: 'Administrasi kependudukan dan pencatatan sipil', items: ['satu-uu-23-2006', 'uu-23-2006', 'uu-24-2013', 'pp-40-2019', 'perpres-96-2018', 'permendagri-108-2019', 'satu-permendagri-7-2019', 'permendagri-7-2019', 'permendagri-2-2023', 'permendagri-96-2019', 'permendagri-72-2022', 'permendagri-7-2026', 'permendagri-6-2026', 'satu-permendagri-109-2019', 'permendagri-109-2019'] },
+      { nama: 'Administrasi kependudukan dan pencatatan sipil', items: ['satu-uu-23-2006', 'uu-23-2006', 'uu-24-2013', 'pp-40-2019', 'perpres-96-2018', 'permendagri-108-2019', 'satu-permendagri-7-2019', 'permendagri-7-2019', 'permendagri-2-2023', 'permendagri-96-2019', 'permendagri-72-2022', 'permendagri-7-2026', 'permendagri-6-2026', 'satu-permendagri-109-2019', 'permendagri-109-2019', 'permendagri-17-2023'] },
       { nama: 'Perkawinan', items: ['satu-uu-1-1974', 'uu-1-1974', 'uu-16-2019', 'pp-9-1975'] },
-      { nama: 'Paspor dan dokumen perjalanan', items: ['permen-imipas-11-2026', 'permen-imipas-2-2026'] }
+      { nama: 'Paspor dan dokumen perjalanan', items: ['permen-imipas-11-2026', 'permen-imipas-2-2026'] },
+      { nama: 'Pengawasan keimigrasian dan organisasi imigrasi', items: [] }
     ] },
   { key: 'pendidikan', nama: 'Pendidikan', ikon: '🎓', warna: '#2f5f8a', ket: 'Guru dan dosen, pendidikan tinggi, pendanaan perguruan tinggi, vokasi, sertifikasi profesi, dan ilmu pengetahuan dan teknologi',
     sub: [
