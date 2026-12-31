@@ -258,8 +258,8 @@ window.TOPIK = [
       { nama: 'Pengadaan alat peralatan pertahanan dan keamanan', items: [] },
       { nama: 'Penelitian, standardisasi, sertifikasi, dan pemeliharaan alpalhankam', items: [] },
       { nama: 'Telekomunikasi, sistem informasi, dan keamanan siber pertahanan', items: [] },
-      { nama: 'Prajurit, kesehatan, dan kesejahteraan', items: [] },
-      { nama: 'Hibah, kawasan hutan, dan perizinan senjata api', items: [] }
+      { nama: 'Prajurit, kesehatan, dan kesejahteraan', items: ['permenhan-6-2023'] },
+      { nama: 'Hibah, kawasan hutan, dan perizinan senjata api', items: ['permenhan-5-2023'] }
     ] },
   { key: 'usaha', nama: 'Ekonomi & Usaha', ikon: '🏭', warna: '#8a6a1d', ket: 'Cipta Kerja, penanaman modal, industri, perdagangan, persaingan usaha, dan ketenagakerjaan',
     sub: [
