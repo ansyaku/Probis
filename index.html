@@ -3037,6 +3037,7 @@
       { id: 'uu-41-1999', level: 'uu-pp', num: 'UU 41/1999', year: 1999, title: 'Kehutanan', sub: '61 hal • XVII BAB • 84 Pasal • dengan penjelasan • dikoreksi Claude • diubah UU 19/2004 dan Perpu 2/2022 (Cipta Kerja, ditetapkan UU 6/2023); versi terbaru di Satu Naskah', ready: true },
       { id: 'uu-21-2014', level: 'uu-pp', num: 'UU 21/2014', year: 2014, title: 'Panas Bumi', sub: '61 hal • XII BAB • 88 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-41-2009', level: 'uu-pp', num: 'UU 41/2009', year: 2009, title: 'Perlindungan Lahan Pertanian Pangan Berkelanjutan', sub: '63 hal • XVIII BAB • 77 Pasal • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'uu-17-2011', level: 'uu-pp', num: 'UU 17/2011', year: 2011, title: 'Intelijen Negara', sub: '35 hal • 10 BAB • 50 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'uu-3-2026', level: 'uu-pp', num: 'UU 3/2026', year: 2026, title: 'Pelindungan Saksi dan Korban', sub: '62 hal • 11 BAB • 82 Pasal • dengan penjelasan • mencabut UU 13/2006 tentang Perlindungan Saksi dan Korban beserta perubahannya (UU 31/2014). Termasuk Penjelasan. Naskah hasil pindaian: OCR Apple Vision, dicocokkan dengan lapisan teks PDF dan gambar halaman; mungkin masih ada salah ketik OCR.', ready: true },
       { id: 'uu-37-2008', level: 'uu-pp', num: 'UU 37/2008', year: 2008, title: 'Ombudsman Republik Indonesia', sub: '34 hal • 12 BAB • 47 Pasal • dengan penjelasan • termasuk Penjelasan. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'uu-1-1970', level: 'uu-pp', num: 'UU 1/1970', year: 1970, title: 'Keselamatan Kerja', sub: '15 hal • 11 BAB • 35 Pasal • ejaan lama sesuai naskah asli; naskah sumber tidak memuat Penjelasan. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
@@ -3238,6 +3239,7 @@
       { id: 'perpres-100-2020', level: 'perpres', num: 'Perpres 100/2020', year: 2020, title: 'Perubahan Ketiga atas Peraturan Presiden Nomor 19 Tahun 2005 tentang Pembiayaan Sekunder Perumahan', sub: '14 hal • Pasal I dan II (12 angka) • dengan penjelasan • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'perpres-99-2026', level: 'perpres', num: 'Perpres 99/2026', year: 2026, title: 'Kementerian Koordinator Bidang Hilirisasi dan Energi', sub: '18 hal • 8 BAB • 46 Pasal • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'perpres-132-2024', level: 'perpres', num: 'Perpres 132/2024', year: 2024, title: 'Pengelolaan Dana Perkebunan', sub: '18 hal • 34 Pasal • dari pindaian, OCR dibetulkan dengan gambar halaman, belum dikoreksi agy', ready: true },
+      { id: 'perpres-90-2012', level: 'perpres', num: 'Perpres 90/2012', year: 2012, title: 'Badan Intelijen Negara', sub: '23 hal • 8 BAB • 62 Pasal • diubah dengan Perpres 73/2017 dan Perpres 79/2020. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'perpres-73-2017', level: 'perpres', num: 'Perpres 73/2017', year: 2017, title: 'Perubahan atas Perpres Nomor 90 Tahun 2012 tentang Badan Intelijen Negara', sub: '9 hal • Pasal I–II • mengubah Perpres 90/2012. Naskah hasil pindaian: OCR Apple Vision, dicocokkan dengan lapisan teks PDF. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'perpres-67-2013', level: 'perpres', num: 'Perpres 67/2013', year: 2013, title: 'Koordinasi Intelijen Negara', sub: '9 hal • 7 BAB • 17 Pasal • naskah hasil pindaian: OCR Apple Vision, dicocokkan dengan lapisan teks PDF. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'perpres-79-2020', level: 'perpres', num: 'Perpres 79/2020', year: 2020, title: 'Perubahan Kedua atas Perpres Nomor 90 Tahun 2012 tentang Badan Intelijen Negara', sub: '8 hal • Pasal I–II • perubahan kedua atas Perpres 90/2012. Naskah hasil pindaian: OCR Apple Vision, dicocokkan dengan lapisan teks PDF. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
@@ -3708,7 +3710,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261231-271`;
+        s.src = `data/${folder}/${id}.js?v=20261231-273`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3957,6 +3959,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-292"></script>
+  <script src="assets/topik.js?p=20261230-293"></script>
 </body>
 </html>

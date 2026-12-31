@@ -264,7 +264,7 @@ window.TOPIK = [
       { nama: 'Undang-undang dan kebijakan pertahanan negara', items: ['uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025', 'uu-23-2019', 'permenhan-6-2026', 'permenhan-17-2023', 'permenhan-12-2023'] },
       { nama: 'Pengadaan alat peralatan pertahanan dan keamanan', items: ['satu-permenhan-16-2019', 'permenhan-10-2022', 'permenhan-22-2025', 'permenhan-7-2022', 'permenhan-5-2024', 'permenhan-14-2020', 'permenhan-17-2014', 'permenhan-16-2019'] },
       { nama: 'Penelitian, standardisasi, sertifikasi, dan pemeliharaan alpalhankam', items: ['permenhan-17-2022', 'permenhan-5-2020', 'permenhan-8-2021', 'permenhan-3-2022', 'permenhan-9-2021'] },
-      { nama: 'Intelijen negara', items: ['perpres-79-2020', 'perpres-67-2013', 'perpres-73-2017'] },
+      { nama: 'Intelijen negara', items: ['perpres-79-2020', 'perpres-67-2013', 'perpres-73-2017', 'perpres-90-2012', 'uu-17-2011'] },
       { nama: 'Telekomunikasi, sistem informasi, dan keamanan siber pertahanan', items: ['permenhan-37-2025', 'permenhan-7-2023', 'permenhan-21-2023', 'permenhan-34-2025', 'permenhan-19-2023', 'permenhan-38-2011', 'permenhan-21-2011', 'permenhan-8-2016'] },
       { nama: 'Prajurit, kesehatan, dan kesejahteraan', items: ['permenhan-6-2023', 'permenhan-12-2024', 'permenhan-11-2021', 'permenhan-18-2020'] },
       { nama: 'Hibah, kawasan hutan, dan perizinan senjata api', items: ['satu-permenhan-2-2020', 'permenhan-5-2023', 'permenhan-35-2025', 'permenhan-13-2025', 'permenhan-2-2020'] }
