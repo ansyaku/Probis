@@ -51,7 +51,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Perlindungan dan pengelolaan lingkungan hidup', items: ['satu-uu-32-2009', 'uu-32-2009', 'uu-16-2016', 'pp-22-2021', 'uu-18-2008', 'pp-81-2012', 'perpres-109-2006', 'pp-27-2020', 'perpres-97-2017', 'perpres-83-2018', 'pp-26-2025', 'pp-4-2001', 'pp-74-2001', 'pp-21-2010', 'pp-40-2012', 'permen-lhk-4-2021', 'permen-lh-14-2025', 'perpres-109-2025', 'permen-lhk-10-2024', 'permen-lh-12-2026'] },
       { nama: 'Nilai ekonomi karbon dan perdagangan karbon', items: ['perpres-110-2025', 'permen-lhk-21-2022', 'permenhut-6-2026', 'pojk-14-2023', 'perpres-98-2021', 'permen-kp-1-2025', 'permen-lh-23-2025', 'permen-lh-7-2026', 'permen-lh-11-2026', 'permen-lh-9-2026'] },
-      { nama: 'Kehutanan dan konservasi', items: ['satu-uu-41-1999', 'uu-41-1999', 'uu-19-2004', 'satu-uu-5-1990', 'uu-5-1990', 'uu-32-2024', 'satu-pp-23-2021', 'pp-23-2021', 'pp-8-2026', 'pmk-16-2026', 'satu-permen-lhk-7-2021', 'permen-lhk-7-2021', 'permenhut-20-2025', 'pp-26-2020', 'uu-37-2014', 'putusan-mk-35-2012', 'permen-lhk-18-2024'] },
+      { nama: 'Kehutanan dan konservasi', items: ['satu-uu-41-1999', 'uu-41-1999', 'uu-19-2004', 'satu-uu-5-1990', 'uu-5-1990', 'uu-32-2024', 'satu-pp-23-2021', 'pp-23-2021', 'pp-8-2026', 'pmk-16-2026', 'satu-permen-lhk-7-2021', 'permen-lhk-7-2021', 'permenhut-20-2025', 'pp-26-2020', 'uu-37-2014', 'putusan-mk-35-2012', 'permen-lhk-18-2024', 'permenhan-13-2025'] },
       { nama: 'Sumber daya air, kelautan, dan perikanan', items: ['satu-uu-17-2019', 'uu-17-2019', 'satu-uu-32-2014', 'uu-32-2014', 'satu-uu-31-2004', 'uu-31-2004', 'uu-45-2009', 'perpres-16-2017', 'pp-27-2021', 'pp-37-2012', 'uu-37-2014', 'permen-esdm-5-2024', 'permenpupr-12-2015', 'permenpupr-28-2015', 'permenpupr-25-2016', 'permenpu-12-2014', 'permen-esdm-4-2026', 'permenpupr-4-2017', 'permenpupr-27-2016', 'inpres-2-2025', 'perpres-46-2019', 'perpres-37-2023', 'pp-30-2024'] },
       { nama: 'Pendanaan lingkungan hidup (BPDLH)', items: ['pmk-176-2023', 'pp-46-2017', 'perpres-77-2018', 'pmk-124-2020', 'pmk-28-2025', 'permen-lh-2-2025'] },
       { nama: 'Kebencanaan', items: ['uu-24-2007', 'perka-bnpb-2-2012', 'pp-21-2008', 'pmk-29-2024', 'pmk-28-2025'] }
@@ -255,11 +255,11 @@ window.TOPIK = [
   { key: 'pertahanan', nama: 'Pertahanan', ikon: '🛡️', warna: '#4a5a3a', ket: 'Pertahanan negara, pengadaan alat peralatan pertahanan, dan penyelenggaraan di lingkungan Kementerian Pertahanan dan TNI',
     sub: [
       { nama: 'Undang-undang pertahanan dan TNI', items: ['uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025', 'uu-23-2019'] },
-      { nama: 'Pengadaan alat peralatan pertahanan dan keamanan', items: [] },
+      { nama: 'Pengadaan alat peralatan pertahanan dan keamanan', items: ['permenhan-10-2022'] },
       { nama: 'Penelitian, standardisasi, sertifikasi, dan pemeliharaan alpalhankam', items: [] },
       { nama: 'Telekomunikasi, sistem informasi, dan keamanan siber pertahanan', items: ['permenhan-37-2025'] },
       { nama: 'Prajurit, kesehatan, dan kesejahteraan', items: ['permenhan-6-2023', 'permenhan-12-2024'] },
-      { nama: 'Hibah, kawasan hutan, dan perizinan senjata api', items: ['permenhan-5-2023', 'permenhan-35-2025'] }
+      { nama: 'Hibah, kawasan hutan, dan perizinan senjata api', items: ['permenhan-5-2023', 'permenhan-35-2025', 'permenhan-13-2025'] }
     ] },
   { key: 'usaha', nama: 'Ekonomi & Usaha', ikon: '🏭', warna: '#8a6a1d', ket: 'Cipta Kerja, penanaman modal, industri, perdagangan, persaingan usaha, dan ketenagakerjaan',
     sub: [
@@ -285,10 +285,10 @@ window.TOPIK = [
       { nama: 'Administrasi pemerintahan', items: ['uu-30-2014', 'pp-71-2019', 'uu-25-2009', 'uu-17-2014', 'uu-42-2014', 'uu-2-2018', 'uu-13-2019', 'satu-uu-17-2014'] },
       { nama: 'Hubungan luar negeri dan Perwakilan RI', items: ['keppres-108-2003', 'kepmenlu-46-2023', 'permenlu-4-2023', 'permenlu-8-2024', 'uu-37-1999', 'uu-24-2000'] },
       { nama: 'Hari libur nasional dan cuti bersama', items: ['skb-libur-2027'] },
-      { nama: 'Pengadaan barang/jasa pemerintah', items: ['satu-perpres-16-2018', 'perpres-16-2018', 'perpres-12-2021', 'perpres-46-2025'] },
+      { nama: 'Pengadaan barang/jasa pemerintah', items: ['satu-perpres-16-2018', 'perpres-16-2018', 'perpres-12-2021', 'perpres-46-2025', 'permenhan-10-2022'] },
       { nama: 'Akuntabilitas kinerja instansi pemerintah', items: ['perpres-29-2014', 'permenpanrb-88-2021', 'pmk-239-2016'] },
       { nama: 'Standar pelayanan dan SOP administrasi pemerintahan', items: ['permenpanrb-15-2014', 'permenpanrb-35-2012'] },
-      { nama: 'Pertahanan negara', items: ['uu-23-2019', 'uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025'] },
+      { nama: 'Pertahanan negara', items: ['uu-23-2019', 'uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025', 'permenhan-13-2025'] },
       { nama: 'Kepolisian Negara', items: ['uu-2-2002', 'uu-5-2026'] },
       { nama: 'Tata kelola pengawasan intern dan SPIP', items: ['pmk-109-2021', 'kmk-1-km9-2025', 'kmk-296-2010'] },
       { nama: 'Perencanaan, pelaksanaan, dan tindak lanjut pengawasan', items: ['kep-275-ij-2017', 'kep-53-ij-2018', 'kep-175-ij-2018', 'kep-176-ij-2018', 'per-6-ij-2020', 'per-6-ij-2021', 'per-5-ij-2021', 'per-11-ij-2022'] },
