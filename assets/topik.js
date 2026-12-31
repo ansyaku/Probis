@@ -72,7 +72,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Surat Utang Negara (SUN)', items: ['uu-24-2002', 'pp-76-2005', 'pmk-111-2024', 'pmk-94-2025', 'pmk-114-2023'] },
       { nama: 'Surat Berharga Syariah Negara (SBSN)', items: ['uu-19-2008', 'pp-16-2023', 'pmk-100-2023', 'permen-ppn-8-2020'] },
-      { nama: 'Pinjaman dan hibah', items: ['pp-10-2011', 'pmk-117-2022', 'pp-38-2025', 'pmk-88-2024', 'permen-ppn-10-2020', 'permen-ppn-5-2025', 'permen-ppn-5-2022', 'permen-ppn-6-2025', 'kepmen-ppn-15-2026', 'kepmen-ppn-45-2026', 'kepmen-ppn-52-2026', 'kepmen-ppn-109-2026'] },
+      { nama: 'Pinjaman dan hibah', items: ['pp-10-2011', 'pmk-117-2022', 'pp-38-2025', 'pmk-88-2024', 'permen-ppn-10-2020', 'permen-ppn-5-2025', 'permen-ppn-5-2022', 'permen-ppn-6-2025', 'kepmen-ppn-15-2026', 'kepmen-ppn-45-2026', 'kepmen-ppn-52-2026', 'kepmen-ppn-109-2026', 'permen-ppn-2-2014', 'permen-ppn-6-2016'] },
       { nama: 'Defisit, risiko, dan lindung nilai', items: ['pp-23-2003', 'pmk-36-2017'] },
       { nama: 'Penjaminan pemerintah', items: ['perpres-82-2015', 'perpres-103-2020', 'pmk-69-2023'] },
       { nama: 'Obligasi dan sukuk daerah', items: ['pmk-87-2024'] },
