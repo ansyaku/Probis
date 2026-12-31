@@ -115,7 +115,7 @@ window.TOPIK = [
       { nama: 'Impor, nilai pabean, dan sanksi', items: ['pmk-46-2022', 'pmk-26-2017', 'pmk-144-2022', 'satu-pp-28-2008', 'pp-28-2008', 'pp-39-2019', 'satu-pmk-158-2017', 'pmk-158-2017', 'pmk-97-2020', 'pp-34-2011', 'pmk-145-2022', 'pmk-149-2022', 'pmk-51-2017', 'pmk-136-2022', 'pmk-200-2011', 'pmk-258-2016', 'pp-21-1996', 'pp-55-1996', 'pp-54-2023', 'satu-pmk-200-2011', 'satu-pmk-51-2017', 'permendag-16-2025', 'perpres-44-2018', 'satu-per-13-bc-2021', 'per-13-bc-2021', 'per-7-bc-2023', 'inpres-5-2020', 'pmk-78-2023', 'pmk-185-2022', 'per-1-bc-2023', 'per-11-bc-2024', 'pmk-178-2017', 'pmk-106-2019', 'pmk-175-2021', 'pmk-45-2026', 'pmk-102-2019', 'pmk-216-2019', 'pmk-103-2007', 'pmk-200-2019', 'pmk-40-2018'] },
       { nama: 'Karantina hewan, ikan, dan tumbuhan', items: ['uu-21-2019', 'pp-29-2023', 'perbarantin-1-2024', 'perbarantin-14-2024', 'perbarantin-2-2025', 'pmk-27-2024', 'perbarantin-3-2024'] },
       { nama: 'Barang kiriman', items: ['satu-pmk-96-2023', 'pmk-96-2023', 'pmk-111-2023', 'pmk-4-2025', 'pmk-141-2023'] },
-      { nama: 'Ekspor dan bea keluar', items: ['pp-55-2008', 'pmk-155-2022', 'pmk-106-2022', 'satu-pmk-38-2024', 'pmk-38-2024', 'pmk-68-2025', 'uu-2-2009', 'pp-43-2019', 'permendag-6-2026', 'permendag-34-2023', 'permendag-39-2020', 'permendag-19-2019', 'permendag-59-2019'] },
+      { nama: 'Ekspor dan bea keluar', items: ['pp-55-2008', 'pmk-155-2022', 'pmk-106-2022', 'satu-pmk-38-2024', 'pmk-38-2024', 'pmk-68-2025', 'uu-2-2009', 'pp-43-2019', 'permendag-6-2026', 'permendag-34-2023', 'permendag-39-2020', 'permendag-19-2019', 'permendag-59-2019', 'permendag-24-2018'] },
       { nama: 'Kawasan pabean, TPS, penimbunan, dan barang tidak dikuasai', items: ['pmk-109-2020', 'per-10-bc-2020', 'pmk-108-2020', 'pmk-92-2025'] },
       { nama: 'Penindakan, patroli laut, dan pembukuan', items: ['pmk-81-2021', 'pmk-105-2023', 'pmk-179-2019', 'pmk-104-2024'] },
       { nama: 'Tempat penimbunan berikat dan kawasan', items: ['satu-pp-32-2009', 'pp-32-2009', 'pp-85-2015', 'satu-pmk-131-2018', 'pmk-131-2018', 'pmk-65-2021', 'pmk-120-2013', 'satu-pmk-272-2015', 'pmk-272-2015', 'pmk-28-2018', 'pp-41-2021', 'pmk-22-2023'] },
@@ -180,7 +180,7 @@ window.TOPIK = [
     ] },
   { key: 'pertanian', nama: 'Pertanian & Perkebunan', ikon: '🌾', warna: '#5a7a1e', ket: 'Budi daya pertanian, lahan pertanian pangan, perkebunan dan kelapa sawit, serta pupuk bersubsidi',
     sub: [
-      { nama: 'Penyelenggaraan dan budi daya pertanian', items: ['uu-22-2019', 'satu-pp-26-2021', 'pp-26-2021', 'pp-52-2023', 'permentan-11-2026', 'permentan-17-2026', 'permentan-48-2006', 'kepmentan-591-2020', 'permentan-127-2014'] },
+      { nama: 'Penyelenggaraan dan budi daya pertanian', items: ['uu-22-2019', 'satu-pp-26-2021', 'pp-26-2021', 'pp-52-2023', 'permentan-11-2026', 'permentan-17-2026', 'permentan-48-2006', 'kepmentan-591-2020', 'permentan-127-2014', 'uu-13-2010'] },
       { nama: 'Lahan pertanian pangan berkelanjutan', items: ['uu-41-2009', 'pp-1-2011'] },
       { nama: 'Perkebunan dan kelapa sawit', items: ['uu-39-2014', 'perpres-16-2025', 'perpres-40-2023', 'pp-24-2015', 'perpres-132-2024', 'pmk-10-2026', 'per-4-bpdp-2026', 'permendag-16-2026', 'permendag-37-2026', 'permentan-49-2014', 'permentan-131-2013', 'juknisbun-15-2023', 'juknisbun-14-2023', 'juknisbun-32-2023', 'juknisbun-36-2023', 'juknisbun-11-2023', 'kepmentan-27-2021', 'permenperin-32-2024'] },
       { nama: 'Bantuan pemerintah sektor pertanian', items: ['permentan-2-2026'] },

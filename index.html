@@ -1431,6 +1431,7 @@
       { id: 'satu-uu-9-2016', level: 'satu-naskah', num: 'UU 9/2016 jo. UU 4/2023', year: 2023, title: 'Susunan Dalam Satu Naskah - Pencegahan dan Penanganan Krisis Sistem Keuangan (UU PPKSK)', sub: 'Satu naskah • 43 angka perubahan (UU 4/2023 Pasal 6 dan 276) distabilo • kotak per pasal yang berubah', ready: true },
       { id: 'perkpk-2-2014', level: 'lainnya', num: 'Peraturan KPK 2/2014', year: 2014, title: 'Pedoman Pelaporan dan Penetapan Status Gratifikasi', sub: '10 hal • 5 BAB • 17 Pasal • konversi Python, teks asli PDF', ready: true },
       { id: 'permendag-16-2025', level: 'lainnya', num: 'Permendag 16/2025', year: 2025, title: 'Kebijakan dan Pengaturan Impor', sub: '119 hal • 25 BAB • 96 Pasal • lampiran (hal 79–119) belum dimuat • mencabut Permendag 36/2023 • konversi Python, teks asli PDF', ready: true },
+      { id: 'permendag-24-2018', level: 'lainnya', num: 'Permendag 24/2018', year: 2018, title: 'Ketentuan dan Tata Cara Penerbitan Surat Keterangan Asal untuk Barang Asal Indonesia', sub: '77 hal • 23 Pasal • dengan lampiran • diubah dengan Permendag 19/2019, 59/2019, 39/2020, dan 34/2023. Lampiran (formulir SKA) belum dikonversi. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'permendag-59-2019', level: 'lainnya', num: 'Permendag 59/2019', year: 2019, title: 'Perubahan Kedua atas Permendag Nomor 24 Tahun 2018 tentang Ketentuan dan Tata Cara Penerbitan Surat Keterangan Asal untuk Barang Asal Indonesia', sub: '76 hal • Pasal I–II • dengan lampiran • lampiran III pengganti belum dikonversi. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'permendag-19-2019', level: 'lainnya', num: 'Permendag 19/2019', year: 2019, title: 'Perubahan atas Permendag Nomor 24 Tahun 2018 tentang Ketentuan dan Tata Cara Penerbitan Surat Keterangan Asal untuk Barang Asal Indonesia', sub: '68 hal • Pasal I–II • dengan lampiran • mengganti Lampiran III Permendag 24/2018; lampiran belum dikonversi. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'permendag-39-2020', level: 'lainnya', num: 'Permendag 39/2020', year: 2020, title: 'Perubahan Ketiga atas Permendag Nomor 24 Tahun 2018 tentang Ketentuan dan Tata Cara Penerbitan Surat Keterangan Asal untuk Barang Asal Indonesia', sub: '11 hal • Pasal I–II • teks asli PDF, konversi Python belum dikoreksi', ready: true },
@@ -2816,6 +2817,7 @@
       { id: 'uu-41-1999', level: 'uu-pp', num: 'UU 41/1999', year: 1999, title: 'Kehutanan', sub: '61 hal • XVII BAB • 84 Pasal • dengan penjelasan • dikoreksi Claude • diubah UU 19/2004 dan Perpu 2/2022 (Cipta Kerja, ditetapkan UU 6/2023); versi terbaru di Satu Naskah', ready: true },
       { id: 'uu-21-2014', level: 'uu-pp', num: 'UU 21/2014', year: 2014, title: 'Panas Bumi', sub: '61 hal • XII BAB • 88 Pasal • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-41-2009', level: 'uu-pp', num: 'UU 41/2009', year: 2009, title: 'Perlindungan Lahan Pertanian Pangan Berkelanjutan', sub: '63 hal • XVIII BAB • 77 Pasal • konversi Python, belum dikoreksi agy', ready: true },
+      { id: 'uu-13-2010', level: 'uu-pp', num: 'UU 13/2010', year: 2010, title: 'Hortikultura', sub: '84 hal • 18 BAB • 133 Pasal • dengan penjelasan • beberapa ketentuan diubah oleh UU Cipta Kerja (UU 6/2023). Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'uu-8-2016', level: 'uu-pp', num: 'UU 8/2016', year: 2016, title: 'Penyandang Disabilitas', sub: '102 hal • 13 BAB • 153 Pasal • dengan penjelasan • mencabut UU 4/1997 tentang Penyandang Cacat. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'uu-20-2003', level: 'uu-pp', num: 'UU 20/2003', year: 2003, title: 'Sistem Pendidikan Nasional', sub: '57 hal • 22 BAB • 77 Pasal • dengan penjelasan • revisi UU Sisdiknas masih dibahas DPR (per Desember 2026). Lapisan teks PDF rusak; di-OCR ulang dengan Tesseract, belum dikoreksi.', ready: true },
       { id: 'uu-4-2024', level: 'uu-pp', num: 'UU 4/2024', year: 2024, title: 'Kesejahteraan Ibu dan Anak pada Fase Seribu Hari Pertama Kehidupan', sub: '36 hal • 9 BAB • 46 Pasal • dengan penjelasan • lapisan teks PDF rusak; di-OCR ulang dengan Tesseract, belum dikoreksi.', ready: true },
@@ -3474,7 +3476,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261231-16`;
+        s.src = `data/${folder}/${id}.js?v=20261231-18`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3723,6 +3725,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-154"></script>
+  <script src="assets/topik.js?p=20261230-155"></script>
 </body>
 </html>
