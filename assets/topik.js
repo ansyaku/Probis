@@ -76,7 +76,7 @@ window.TOPIK = [
       { nama: 'Defisit, risiko, dan lindung nilai', items: ['pp-23-2003', 'pmk-36-2017'] },
       { nama: 'Penjaminan pemerintah', items: ['perpres-82-2015', 'perpres-103-2020', 'pmk-69-2023'] },
       { nama: 'Obligasi dan sukuk daerah', items: ['pmk-87-2024'] },
-      { nama: 'Kerja sama pemerintah dan badan usaha (KPBU)', items: ['satu-permen-ppn-7-2023', 'perpres-38-2015', 'pmk-68-2024', 'perpres-3-2016', 'perpres-82-2015', 'satu-pmk-223-2012', 'pmk-223-2012', 'pmk-170-2018', 'pmk-260-2016', 'permen-ppn-6-2022', 'permen-ppn-9-2025', 'permen-ppn-7-2023'] }
+      { nama: 'Kerja sama pemerintah dan badan usaha (KPBU)', items: ['satu-permen-ppn-7-2023', 'perpres-38-2015', 'pmk-68-2024', 'perpres-3-2016', 'perpres-82-2015', 'satu-pmk-223-2012', 'pmk-223-2012', 'pmk-170-2018', 'pmk-260-2016', 'permen-ppn-6-2022', 'permen-ppn-9-2025', 'permen-ppn-7-2023', 'permen-ppn-4-2015'] }
     ] },
   { key: 'perencanaan', nama: 'Perencanaan & Penganggaran', ikon: '📊', warna: '#4a6b2f', ket: 'Perencanaan pembangunan nasional, RPJMN dan RKP, penganggaran, standar biaya, dan PNBP',
     sub: [
