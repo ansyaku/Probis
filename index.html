@@ -2208,6 +2208,8 @@
             { id: 'satu-pmk-186-2019', level: 'satu-naskah', num: 'PMK 186/PMK.03/2019 jo. 234/PMK.03/2022', year: 2022, title: 'Susunan Dalam Satu Naskah - PMK Klasifikasi Objek Pajak dan Tata Cara Penetapan NJOP PBB', sub: 'diubah 11 pasal, lampiran SPPT ditambahkan • konsolidasi tidak resmi', ready: true },
             { id: 'pmk-85-2024', level: 'pmk-kmk', num: 'PMK 85/2024', year: 2024, title: 'Penilaian Pajak Bumi dan Bangunan Perdesaan dan Perkotaan', sub: '41 hal • 18 Pasal • lampiran pedoman penilaian (hal 12–41) dimuat: tabel, rumus, diagram Mermaid • mencabut PMK 208/PMK.07/2018 • teks asli PDF', ready: true },
             { id: 'permenkominfo-1-2023', level: 'lainnya', num: 'Permenkominfo 1/2023', year: 2023, title: 'Interoperabilitas Data dalam Penyelenggaraan Sistem Pemerintahan Berbasis Elektronik dan Satu Data Indonesia', sub: '30 hal • 4 BAB • 14 Pasal • Lampiran I–IV dimuat (standar sebagai tabel, 8 bagan sebagai gambar) • teks asli PDF', ready: true },
+      { id: 'permenkominfo-1-2010', level: 'lainnya', num: 'Permenkominfo 01/PER/M.KOMINFO/01/2010', year: 2010, title: 'Penyelenggaraan Jaringan Telekomunikasi', sub: '24 hal • 10 BAB • 88 Pasal • oCR Apple Vision dari pindaian (diluruskan per halaman), dirapikan Claude; belum dibaca ulang seluruhnya. Status belum dipastikan di JDIH per 1 Jan 2027', ready: true },
+      { id: 'permenkominfo-20-2016', level: 'lainnya', num: 'Permenkominfo 20/2016', year: 2016, title: 'Perlindungan Data Pribadi dalam Sistem Elektronik', sub: '24 hal • 12 BAB • 39 Pasal • teks asli PDF, dirapikan Claude; halaman 1 (pindaian) diketik ulang dari gambar', ready: true },
       { id: 'permenkominfo-10-2015', level: 'lainnya', num: 'Permenkominfo 10/2015', year: 2015, title: 'Tata Cara Pendaftaran Sistem Elektronik Instansi Penyelenggara Negara', sub: '13 hal • 4 BAB • 12 Pasal • dengan lampiran • teks asli PDF, dirapikan Claude; lampiran (format surat) ditampilkan sebagai gambar halaman. Status belum dipastikan di JDIH per 1 Jan 2027', ready: true },
             { id: 'pp-13-2024', level: 'pp', num: 'PP 13/2024', year: 2024, title: 'Jenis dan Tarif atas Jenis PNBP yang Berlaku pada Badan Pusat Statistik', sub: '13 hal • 9 Pasal • penjelasan • lampiran tarif sebagai tabel • mencabut PP 7/2015 • pindaian, diketik ulang dan dicocokkan dengan gambar', ready: true },
             { id: 'perbig-18-2021', level: 'lainnya', num: 'Peraturan BIG 18/2021', year: 2021, title: 'Tata Cara Penyelenggaraan Informasi Geospasial', sub: '189 hal • IV BAB • 106 Pasal • mencabut Peraturan BIG 1/2020 • batang tubuh saja, lampiran standar pengumpulan DG Dasar (142 hal pindaian) ditunda • teks asli PDF, dirapikan Claude', ready: true },
@@ -3738,7 +3740,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20270101-14`;
+        s.src = `data/${folder}/${id}.js?v=20270101-16`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3987,6 +3989,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-314"></script>
+  <script src="assets/topik.js?p=20261230-315"></script>
 </body>
 </html>
