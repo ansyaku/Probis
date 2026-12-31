@@ -207,6 +207,9 @@ window.TOPIK = [
     sub: [
       { nama: 'Pemerintahan daerah', items: ['satu-uu-23-2014', 'uu-23-2014', 'uu-2-2015', 'uu-9-2015', 'pp-12-2017', 'uu-11-2006', 'pp-2-2018', 'perpres-55-2022', 'permendagri-52-2014'] },
       { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024', 'pmk-15-2026', 'permendagri-13-2024', 'permendagri-4-2007', 'permendagri-1-2017', 'permendagri-3-2024', 'permendagri-66-2007', 'permendagri-47-2016', 'permendagri-81-2015'] },
+      { nama: 'Dana Desa: prioritas dan petunjuk operasional penggunaan', items: [] },
+      { nama: 'Pembangunan, pemberdayaan, dan pendampingan masyarakat desa', items: [] },
+      { nama: 'Transmigrasi dan Kementerian Desa dan PDT', items: [] },
       { nama: 'Perangkat daerah, perkotaan, dan ketenteraman masyarakat', items: ['permendagri-7-2023', 'permendagri-24-2024', 'permendagri-26-2020'] },
       { nama: 'Layanan, data, dan bantuan pemerintah Kementerian Dalam Negeri', items: ['permendagri-1-2026', 'permendagri-1-2025', 'permendagri-5-2024'] },
       { nama: 'Ibu Kota Nusantara', items: ['satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
@@ -259,6 +262,7 @@ window.TOPIK = [
       { nama: 'Undang-Undang Dasar 1945', items: ['uud-1945', 'uud-asli-1945', 'uu-24-2009'] },
       { nama: 'Hukum pidana dan acara pidana', items: ['uu-1-2023', 'uu-1-2026', 'uu-20-2025', 'uu-44-2008'] },
       { nama: 'Hukum perdata dan hukum dagang', items: ['kuhper-1847', 'kuhd-1847'] },
+      { nama: 'Pembangunan hukum nasional', items: [] },
       { nama: 'Kekuasaan kehakiman, peradilan, dan penyelesaian sengketa', items: ['uu-48-2009', 'uu-2-1986', 'uu-8-2004', 'uu-49-2009', 'uu-30-1999', 'uu-37-2004', 'perma-1-2016', 'perma-2-2015', 'perma-4-2019', 'perma-7-2022', 'satu-uu-2-1986', 'satu-perma-2-2015', 'uu-9-2004', 'uu-51-2009', 'uu-5-1986', 'sema-6-1994', 'perma-6-2018', 'perma-3-2022', 'satu-perma-1-2019', 'perma-1-2019', 'satu-uu-14-1985', 'uu-14-1985', 'uu-5-2004', 'uu-3-2009', 'satu-uu-24-2003', 'uu-24-2003', 'uu-8-2011', 'uu-4-2014', 'uu-7-2020', 'satu-uu-22-2004', 'uu-22-2004', 'uu-18-2011'] },
       { nama: 'Bantuan hukum dan advokat', items: [, 'pp-83-2008', 'permenkumham-4-2021', 'uu-16-2011', 'perma-1-2014', 'uu-18-2003', 'pp-42-2013'] },
       { nama: 'Pemberantasan korupsi', items: ['uu-31-1999', 'uu-28-1999', 'satu-uu-30-2002', 'uu-30-2002', 'uu-10-2015', 'uu-19-2019', 'perkpk-2-2014', 'perpres-54-2018'] },
