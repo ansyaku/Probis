@@ -121,8 +121,8 @@ window.TOPIK = [
       { nama: 'Tempat penimbunan berikat dan kawasan', items: ['satu-pp-32-2009', 'pp-32-2009', 'pp-85-2015', 'satu-pmk-131-2018', 'pmk-131-2018', 'pmk-65-2021', 'pmk-120-2013', 'satu-pmk-272-2015', 'pmk-272-2015', 'pmk-28-2018', 'pp-41-2021', 'pmk-22-2023'] },
       { nama: 'Mitra utama kepabeanan dan operator ekonomi bersertifikat (MITA, AEO)', items: ['pmk-128-2023', 'pmk-137-2023', 'satu-kep-173-bc-2024', 'kep-173-bc-2024', 'kep-37-bc-2025', 'kep-46-bc-2026', 'kep-146-bc-2026'] },
       { nama: 'Jaminan kepabeanan dan cukai', items: ['pmk-168-2022'] },
-      { nama: 'Pelunasan dan pita cukai', items: [] },
-      { nama: 'Tarif cukai', items: ['satu-pmk-192-2021', 'pmk-192-2021', 'pmk-109-2022', 'pmk-191-2022', 'pmk-97-2024', 'satu-pmk-193-2021', 'pmk-193-2021', 'pmk-192-2022', 'pmk-96-2024', 'pmk-160-2023'] },
+      { nama: 'Pelunasan dan pita cukai', items: ['per-9-bc-2024'] },
+      { nama: 'Tarif cukai', items: ['satu-pmk-192-2021', 'pmk-192-2021', 'pmk-109-2022', 'pmk-191-2022', 'pmk-97-2024', 'satu-pmk-193-2021', 'pmk-193-2021', 'pmk-192-2022', 'pmk-96-2024', 'pmk-160-2023', 'per-19-bc-2024'] },
       { nama: 'Pembebasan cukai', items: ['satu-pmk-82-2024', 'pmk-82-2024', 'pmk-34-2026'] }
     ] },
   { key: 'moneter', nama: 'Moneter', ikon: '💱', warna: '#5a3d8a', ket: 'Bank sentral dan kebijakan moneter',
