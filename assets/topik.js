@@ -249,7 +249,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Undang-undang kepariwisataan', items: [] },
       { nama: 'Perencanaan, data, dan tata kelola kepariwisataan', items: ['permenpar-1-2026', 'permenpar-2-2025', 'permenpar-3-2026', 'permenpar-10-2019'] },
-      { nama: 'Destinasi dan pengembangan wisata', items: ['permenparekraf-5-2020', 'permen-kp-14-2016'] },
+      { nama: 'Destinasi dan pengembangan wisata', items: ['permenparekraf-5-2020', 'permen-kp-14-2016', 'permenpar-2-2017', 'permenpar-7-2016'] },
       { nama: 'Usaha, standar, sertifikasi, dan perizinan pariwisata', items: ['permenpar-13-2015'] }
     ] },
   { key: 'pertahanan', nama: 'Pertahanan', ikon: '🛡️', warna: '#4a5a3a', ket: 'Pertahanan negara, pengadaan alat peralatan pertahanan, dan penyelenggaraan di lingkungan Kementerian Pertahanan dan TNI',
