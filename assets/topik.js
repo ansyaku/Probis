@@ -160,7 +160,7 @@ window.TOPIK = [
   { key: 'smv', nama: 'SMV', ikon: '🏗️', warna: '#4a5d73', ket: 'Special Mission Vehicle dan investasi pemerintah Kemenkeu: PT SMI, PT SMF, PT PII, LPEI, LPDP, BPDP, dan BPDLH',
     sub: [
       { nama: 'PT Sarana Multi Infrastruktur (SMI)', items: ['satu-pp-66-2007', 'pp-66-2007', 'pp-75-2008', 'pp-53-2020', 'pmk-232-2015', 'pmk-174-2016', 'pmk-80-2022', 'pp-95-2015'] },
-      { nama: 'PT Sarana Multigriya Finansial (SMF) dan pembiayaan sekunder perumahan', items: ['satu-perpres-19-2005', 'perpres-19-2005', 'perpres-1-2008', 'perpres-101-2016', 'perpres-100-2020', 'pmk-111-2021', 'pojk-12-2026'] },
+      { nama: 'PT Sarana Multigriya Finansial (SMF) dan pembiayaan sekunder perumahan', items: ['satu-perpres-19-2005', 'perpres-19-2005', 'perpres-1-2008', 'perpres-101-2016', 'perpres-100-2020', 'pmk-111-2021', 'pojk-12-2026', 'permenpkp-7-2026'] },
       { nama: 'PT Penjaminan Infrastruktur Indonesia (PII)', items: ['satu-pp-35-2009', 'pp-35-2009', 'pp-50-2016', 'pp-55-2020', 'perpres-78-2010', 'pmk-148-2022', 'perpres-103-2020'] },
       { nama: 'Lembaga Pembiayaan Ekspor Indonesia (LPEI)', items: ['uu-2-2009', 'pp-43-2019', 'pmk-58-2020', 'pmk-144-2021', 'pmk-183-2021', 'pmk-208-2021', 'pmk-198-2018'] },
       { nama: 'Investasi pemerintah', items: ['pp-63-2019', 'pmk-53-2020', 'satu-pmk-168-2018', 'pmk-168-2018', 'pmk-158-2021', 'pmk-193-2020'] },
@@ -175,7 +175,7 @@ window.TOPIK = [
       { nama: 'Informasi geospasial dan Kebijakan Satu Peta', items: ['satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perpres-27-2014', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025', 'permen-atr-1-2023'] },
       { nama: 'Kawasan khusus', items: ['satu-uu-39-2009', 'uu-39-2009', 'satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
       { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011', 'uu-4-2016', 'satu-pp-25-2020', 'pp-25-2020', 'pp-21-2024', 'pmk-111-2021', 'permenpupr-16-2021', 'permenpupr-14-2021', 'pp-12-2021', 'pp-13-2021'] },
-      { nama: 'Perumahan MBR dan kemudahan pembiayaan perumahan', items: [, 'permenpkp-1-2026', 'satu-permenpkp-5-2025', 'permenpkp-5-2025', 'permenpkp-2-2026', 'satu-permenpkp-9-2025', 'permenpkp-9-2025', 'permenpkp-11-2025'] },
+      { nama: 'Perumahan MBR dan kemudahan pembiayaan perumahan', items: [, 'permenpkp-1-2026', 'satu-permenpkp-5-2025', 'permenpkp-5-2025', 'permenpkp-2-2026', 'satu-permenpkp-9-2025', 'permenpkp-9-2025', 'permenpkp-11-2025', 'permenpkp-7-2026'] },
       { nama: 'Bangunan gedung dan jasa konstruksi', items: ['permenpupr-14-2017', 'uu-28-2002', 'uu-2-2017', 'pp-22-2020', 'permenpu-24-2008', 'permenpu-26-2008', 'pp-16-2021', 'pp-14-2021'] },
       { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021'] }
     ] },
@@ -208,7 +208,7 @@ window.TOPIK = [
       { nama: 'Pemerintahan daerah', items: ['satu-uu-23-2014', 'uu-23-2014', 'uu-2-2015', 'uu-9-2015', 'pp-12-2017', 'uu-11-2006', 'pp-2-2018', 'perpres-55-2022', 'permendagri-52-2014'] },
       { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024', 'pmk-15-2026', 'permendagri-13-2024', 'permendagri-4-2007', 'permendagri-1-2017', 'permendagri-3-2024', 'permendagri-66-2007', 'permendagri-47-2016', 'permendagri-81-2015'] },
       { nama: 'Dana Desa: prioritas dan petunjuk operasional penggunaan', items: [] },
-      { nama: 'Pembangunan, pemberdayaan, dan pendampingan masyarakat desa', items: [] },
+      { nama: 'Pembangunan, pemberdayaan, dan pendampingan masyarakat desa', items: ['permendes-6-2023'] },
       { nama: 'Transmigrasi dan Kementerian Desa dan PDT', items: [] },
       { nama: 'Perangkat daerah, perkotaan, dan ketenteraman masyarakat', items: ['permendagri-7-2023', 'permendagri-24-2024', 'permendagri-26-2020'] },
       { nama: 'Layanan, data, dan bantuan pemerintah Kementerian Dalam Negeri', items: ['permendagri-1-2026', 'permendagri-1-2025', 'permendagri-5-2024'] },
