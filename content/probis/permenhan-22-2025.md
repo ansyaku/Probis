@@ -298,7 +298,7 @@ d. membentuk tim pengendalian/pengawasan yang beranggotakan pejabat atau persone
 
 e. menilai kinerja Penyedia.
 
-4. Pasal 1 1 dihapus.
+4. Pasal 11 dihapus.
 
 5. Ketentuan huruf k ayat (2) Pasal 47 dihapus sehingga Pasal 47 berbunyi sebagai berikut:
 
