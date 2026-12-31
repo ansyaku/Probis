@@ -254,7 +254,7 @@ window.TOPIK = [
     ] },
   { key: 'pertahanan', nama: 'Pertahanan', ikon: '🛡️', warna: '#4a5a3a', ket: 'Pertahanan negara, pengadaan alat peralatan pertahanan, dan penyelenggaraan di lingkungan Kementerian Pertahanan dan TNI',
     sub: [
-      { nama: 'Undang-undang dan kebijakan pertahanan negara', items: ['uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025', 'uu-23-2019'] },
+      { nama: 'Undang-undang dan kebijakan pertahanan negara', items: ['uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025', 'uu-23-2019', 'permenhan-6-2026'] },
       { nama: 'Pengadaan alat peralatan pertahanan dan keamanan', items: ['satu-permenhan-16-2019', 'permenhan-10-2022', 'permenhan-22-2025', 'permenhan-7-2022', 'permenhan-5-2024', 'permenhan-14-2020', 'permenhan-17-2014', 'permenhan-16-2019'] },
       { nama: 'Penelitian, standardisasi, sertifikasi, dan pemeliharaan alpalhankam', items: ['permenhan-17-2022', 'permenhan-5-2020', 'permenhan-8-2021', 'permenhan-3-2022', 'permenhan-9-2021'] },
       { nama: 'Telekomunikasi, sistem informasi, dan keamanan siber pertahanan', items: ['permenhan-37-2025', 'permenhan-7-2023', 'permenhan-21-2023', 'permenhan-34-2025', 'permenhan-19-2023'] },
@@ -288,7 +288,7 @@ window.TOPIK = [
       { nama: 'Pengadaan barang/jasa pemerintah', items: ['satu-perpres-16-2018', 'perpres-16-2018', 'perpres-12-2021', 'perpres-46-2025', 'permenhan-10-2022'] },
       { nama: 'Akuntabilitas kinerja instansi pemerintah', items: ['perpres-29-2014', 'permenpanrb-88-2021', 'pmk-239-2016'] },
       { nama: 'Standar pelayanan dan SOP administrasi pemerintahan', items: ['permenpanrb-15-2014', 'permenpanrb-35-2012'] },
-      { nama: 'Pertahanan negara', items: ['uu-23-2019', 'uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025', 'permenhan-13-2025', 'permenhan-16-2019'] },
+      { nama: 'Pertahanan negara', items: ['uu-23-2019', 'uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025', 'permenhan-13-2025', 'permenhan-16-2019', 'permenhan-6-2026'] },
       { nama: 'Kepolisian Negara', items: ['uu-2-2002', 'uu-5-2026'] },
       { nama: 'Tata kelola pengawasan intern dan SPIP', items: ['pmk-109-2021', 'kmk-1-km9-2025', 'kmk-296-2010'] },
       { nama: 'Perencanaan, pelaksanaan, dan tindak lanjut pengawasan', items: ['kep-275-ij-2017', 'kep-53-ij-2018', 'kep-175-ij-2018', 'kep-176-ij-2018', 'per-6-ij-2020', 'per-6-ij-2021', 'per-5-ij-2021', 'per-11-ij-2022'] },
