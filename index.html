@@ -3149,6 +3149,8 @@
       { id: 'perpres-100-2020', level: 'perpres', num: 'Perpres 100/2020', year: 2020, title: 'Perubahan Ketiga atas Peraturan Presiden Nomor 19 Tahun 2005 tentang Pembiayaan Sekunder Perumahan', sub: '14 hal • Pasal I dan II (12 angka) • dengan penjelasan • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'perpres-99-2026', level: 'perpres', num: 'Perpres 99/2026', year: 2026, title: 'Kementerian Koordinator Bidang Hilirisasi dan Energi', sub: '18 hal • 8 BAB • 46 Pasal • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'perpres-132-2024', level: 'perpres', num: 'Perpres 132/2024', year: 2024, title: 'Pengelolaan Dana Perkebunan', sub: '18 hal • 34 Pasal • dari pindaian, OCR dibetulkan dengan gambar halaman, belum dikoreksi agy', ready: true },
+      { id: 'perpres-108-2013', level: 'perpres', num: 'Perpres 108/2013', year: 2013, title: 'Bentuk dan Isi Laporan Pengelolaan Program Jaminan Sosial', sub: '12 hal • 2 BAB • 9 Pasal • dengan lampiran • lampiran (kerangka laporan) berupa teks. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
+      { id: 'perpres-105-2013', level: 'perpres', num: 'Perpres 105/2013', year: 2013, title: 'Jaminan Pemeliharaan Kesehatan Menteri dan Pejabat Tertentu', sub: '7 hal • 7 Pasal • teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'perpres-13-2026', level: 'perpres', num: 'Perpres 13/2026', year: 2026, title: 'Pengelolaan Kesehatan', sub: '241 hal • 5 BAB • 29 Pasal • dengan lampiran • mencabut Perpres 72/2012 tentang Sistem Kesehatan Nasional. Naskah PDF hasil pindaian; teks dari lapisan OCR, dikoreksi sebagian. Lampiran belum dikonversi.', ready: true },
       { id: 'perpres-63-2019', level: 'perpres', num: 'Perpres 63/2019', year: 2019, title: 'Penggunaan Bahasa Indonesia', sub: '28 hal • 4 BAB • 44 Pasal • mencabut Perpres 16/2010 tentang Penggunaan Bahasa Indonesia dalam Pidato Resmi Presiden dan/atau Wakil Presiden serta Pejabat Negara Lainnya. Naskah hasil pindaian, dibaca ulang dengan OCR Apple Vision dan dirapikan oleh Claude.', ready: true },
       { id: 'perpres-55-2018', level: 'perpres', num: 'Perpres 55/2018', year: 2018, title: 'Rencana Induk Transportasi Jakarta, Bogor, Depok, Tangerang, dan Bekasi Tahun 2018-2029', sub: '100 hal • 14 Pasal • dengan lampiran • salinan pindaian; teks dibaca ulang dengan Apple Vision lalu dirapikan dan diperiksa terhadap PDF oleh Claude. Tabel 1–9 (strategi, program, waktu pelaksanaan, penanggung jawab) dikonversi dari gambar tabel: ■ = tahun pelaksanaan; mungkin masih ada salah baca kecil, cocokkan dengan PDF. Peta (Gambar 1–9) tidak dikonversi.', ready: true },
@@ -3612,7 +3614,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261231-160`;
+        s.src = `data/${folder}/${id}.js?v=20261231-162`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3861,6 +3863,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-232"></script>
+  <script src="assets/topik.js?p=20261230-233"></script>
 </body>
 </html>
