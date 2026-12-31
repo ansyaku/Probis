@@ -207,8 +207,8 @@ window.TOPIK = [
     sub: [
       { nama: 'Pemerintahan daerah', items: ['satu-uu-23-2014', 'uu-23-2014', 'uu-2-2015', 'uu-9-2015', 'pp-12-2017', 'uu-11-2006', 'pp-2-2018', 'perpres-55-2022', 'permendagri-52-2014'] },
       { nama: 'Desa', items: ['satu-uu-6-2014', 'uu-6-2014', 'uu-3-2024', 'pmk-15-2026', 'permendagri-13-2024', 'permendagri-4-2007', 'permendagri-1-2017', 'permendagri-3-2024', 'permendagri-66-2007', 'permendagri-47-2016', 'permendagri-81-2015'] },
-      { nama: 'Dana Desa: prioritas dan petunjuk operasional penggunaan', items: [] },
-      { nama: 'Pembangunan, pemberdayaan, dan pendampingan masyarakat desa', items: ['permendes-6-2023'] },
+      { nama: 'Dana Desa: prioritas dan petunjuk operasional penggunaan', items: ['permendes-10-2025'] },
+      { nama: 'Pembangunan, pemberdayaan, dan pendampingan masyarakat desa', items: ['permendes-6-2023', 'permendes-5-2024', 'permendes-10-2025'] },
       { nama: 'Transmigrasi dan Kementerian Desa dan PDT', items: [] },
       { nama: 'Perangkat daerah, perkotaan, dan ketenteraman masyarakat', items: ['permendagri-7-2023', 'permendagri-24-2024', 'permendagri-26-2020'] },
       { nama: 'Layanan, data, dan bantuan pemerintah Kementerian Dalam Negeri', items: ['permendagri-1-2026', 'permendagri-1-2025', 'permendagri-5-2024'] },
