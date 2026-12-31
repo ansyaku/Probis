@@ -1794,6 +1794,7 @@
             { id: 'pp-76-2020', level: 'pp', num: 'PP 76/2020', year: 2020, title: 'Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kepolisian Negara Republik Indonesia', sub: '11 hal • 10 Pasal • penjelasan • dikonversi agy dari pindaian, dirapikan Claude', ready: true },
             { id: 'perpres-96-2018', level: 'perpres', num: 'Perpres 96/2018', year: 2018, title: 'Persyaratan dan Tata Cara Pendaftaran Penduduk dan Pencatatan Sipil', sub: '43 hal • 83 Pasal • dikonversi agy dari pindaian, dirapikan Claude', ready: true },
             { id: 'perpol-5-2021', level: 'lainnya', num: 'Perpol 5/2021', year: 2021, title: 'Penerbitan dan Penandaan Surat Izin Mengemudi', sub: '34 hal • 47 Pasal • teks asli PDF, dirapikan Claude', ready: true },
+      { id: 'perkap-12-2009', level: 'lainnya', num: 'Perkap 12/2009', year: 2009, title: 'Pengawasan dan Pengendalian Penanganan Perkara Pidana di Lingkungan Kepolisian Negara Republik Indonesia', sub: '72 hal • 14 BAB • 152 Pasal • teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'perpol-8-2021', level: 'lainnya', num: 'Perpol 8/2021', year: 2021, title: 'Penanganan Tindak Pidana Berdasarkan Keadilan Restoratif', sub: '29 hal • 5 BAB • 21 Pasal • dengan lampiran • naskah PDF hasil pindaian; di-OCR dengan Apple Vision (garis pindaian dibersihkan) dan dikoreksi terhadap gambar halaman. Lampiran (format surat dan buku register) ditampilkan sebagai gambar halaman.', ready: true },
       { id: 'perkap-6-2019', level: 'lainnya', num: 'Perkap 6/2019', year: 2019, title: 'Penyidikan Tindak Pidana', sub: '27 hal • 8 BAB • 46 Pasal • teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'perkap-5-2024', level: 'lainnya', num: 'Perkap 5/2024', year: 2024, title: 'Penanganan Tempat Kejadian Perkara Tindak Pidana Terorisme', sub: '14 hal • 8 BAB • 40 Pasal • prosedur dalam Perkap 23/2011 tentang Prosedur Penindakan Tersangka Tindak Pidana Terorisme disebut telah dicabut (lihat konsiderans). Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
@@ -3633,7 +3634,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261231-182`;
+        s.src = `data/${folder}/${id}.js?v=20261231-183`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3882,6 +3883,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-244"></script>
+  <script src="assets/topik.js?p=20261230-245"></script>
 </body>
 </html>
