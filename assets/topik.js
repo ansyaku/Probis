@@ -275,7 +275,7 @@ window.TOPIK = [
       { nama: 'Persaingan usaha dan perlindungan konsumen', items: ['satu-uu-5-1999', 'uu-5-1999', 'uu-8-1999'] },
       { nama: 'Ketenagakerjaan', items: ['uu-27-2026', 'uu-2-2004', 'permenaker-14-2025'] },
       { nama: 'Keselamatan dan kesehatan kerja (K3)', items: ['uu-1-1970'] },
-      { nama: 'Pelatihan kerja dan standar kompetensi kerja (SKKNI)', items: [] },
+      { nama: 'Pelatihan kerja dan standar kompetensi kerja (SKKNI)', items: ['kepmenaker-145-2026', 'permenaker-3-2016'] },
       { nama: 'UMKM dan Kredit Usaha Rakyat (KUR)', items: ['satu-permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2023', 'permenko-perekonomian-7-2024', 'permenko-perekonomian-7-2025', 'permenko-perekonomian-12-2025', 'permenko-perekonomian-2-2021', 'permen-kp-2-2026'] }
     ] },
   { key: 'hukum', nama: 'Hukum, Tata Kelola & Pengawasan Intern', ikon: '⚖️', warna: '#5c4a3d', ket: 'Hukum pidana, hukum perdata dan dagang, pemberantasan korupsi, administrasi pemerintahan, pengadaan, pertahanan, dan pengawasan intern Kemenkeu',
@@ -297,7 +297,7 @@ window.TOPIK = [
       { nama: 'Kepolisian Negara', items: ['uu-2-2002', 'uu-5-2026'] },
       { nama: 'Tata kelola pengawasan intern dan SPIP', items: ['pmk-109-2021', 'kmk-1-km9-2025', 'kmk-296-2010'] },
       { nama: 'Perencanaan, pelaksanaan, dan tindak lanjut pengawasan', items: ['kep-275-ij-2017', 'kep-53-ij-2018', 'kep-175-ij-2018', 'kep-176-ij-2018', 'per-6-ij-2020', 'per-6-ij-2021', 'per-5-ij-2021', 'per-11-ij-2022'] },
-      { nama: 'Audit', items: ['per-8-ij-2015', 'per-1-ij-2021', 'per-14-ij-2022', 'per-5-ij-2017', 'per-9-ij-2014', 'kep-131-ij-2021', 'per-10-ij-2014', 'kep-201-ij-2021', 'perpres-5-2014'] },
+      { nama: 'Audit', items: ['per-8-ij-2015', 'per-1-ij-2021', 'per-14-ij-2022', 'per-5-ij-2017', 'per-9-ij-2014', 'kep-131-ij-2021', 'per-10-ij-2014', 'kep-201-ij-2021', 'perpres-5-2014', 'kepmenaker-145-2026'] },
       { nama: 'Pemeriksaan dan forensik', items: ['per-1-ij-2022', 'per-1-ij-2016', 'kep-93-ij-2026'] },
       { nama: 'Reviu, asistensi, dan konsultansi', items: ['per-3-ij-2013', 'kep-29-ij-2020', 'kep-30-ij-2020', 'se-1-mk9-2019', 'kep-146-ij-2013', 'per-6-ij-2015', 'per-10-ij-2015'] },
       { nama: 'Integritas, kepatuhan, dan kode etik', items: ['kep-152-ij-2021', 'kep-34-ij-2020', 'per-1-ij-2018', 'per-6-ij-2016', 'per-5-ij-2019', 'per-2-ij-2017', 'per-8-ij-2022', 'perkpk-2-2014'] },
