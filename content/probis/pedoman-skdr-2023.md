@@ -3,7 +3,7 @@ id: pedoman-skdr-2023
 kategori: lainnya
 nomor: "Pedoman Kemenkes 2023"
 tahun: 2023
-judul: "Sistem Kewaspadaan Dini dan Respon (SKDR) Penyakit Potensial KLB-Wabah"
+judul: "Sistem Kewaspadaan Dini dan Respon (SKDR) Penyakit Potensial KLB/Wabah"
 status: "Berlaku"
 catatan: "Pedoman teknis Kementerian Kesehatan (Direktorat Surveilans dan Kekarantinaan Kesehatan), cetakan 2023; bukan peraturan perundang-undangan. Tabel, diagram, dan formulir ditampilkan sebagai gambar dari PDF. Konversi Python, belum dikoreksi."
 sumber_pdf: "Pedoman Kemenkes 2023 - Sistem Kewaspadaan Dini dan Respon (SKDR) Penyakit Potensial KLB-Wabah.pdf"
