@@ -119,9 +119,9 @@ window.TOPIK = [
       { nama: 'Kawasan pabean, TPS, penimbunan, dan barang tidak dikuasai', items: ['pmk-109-2020', 'per-10-bc-2020', 'pmk-108-2020', 'pmk-92-2025'] },
       { nama: 'Penindakan, patroli laut, dan pembukuan', items: ['pmk-81-2021', 'pmk-105-2023', 'pmk-179-2019', 'pmk-104-2024'] },
       { nama: 'Tempat penimbunan berikat dan kawasan', items: ['satu-pp-32-2009', 'pp-32-2009', 'pp-85-2015', 'satu-pmk-131-2018', 'pmk-131-2018', 'pmk-65-2021', 'pmk-120-2013', 'satu-pmk-272-2015', 'pmk-272-2015', 'pmk-28-2018', 'pp-41-2021', 'pmk-22-2023', 'per-4-bc-2025', 'per-27-bc-2023'] },
-      { nama: 'Mitra utama kepabeanan dan operator ekonomi bersertifikat (MITA, AEO)', items: ['pmk-128-2023', 'pmk-137-2023', 'satu-kep-173-bc-2024', 'kep-173-bc-2024', 'kep-37-bc-2025', 'kep-46-bc-2026', 'kep-146-bc-2026', 'per-21-bc-2024'] },
+      { nama: 'Mitra utama kepabeanan dan operator ekonomi bersertifikat (MITA, AEO)', items: ['pmk-128-2023', 'pmk-137-2023', 'satu-kep-173-bc-2024', 'kep-173-bc-2024', 'kep-37-bc-2025', 'kep-46-bc-2026', 'kep-146-bc-2026', 'per-21-bc-2024', 'per-20-bc-2024'] },
       { nama: 'Jaminan kepabeanan dan cukai', items: ['pmk-168-2022'] },
-      { nama: 'Pelunasan dan pita cukai', items: ['per-9-bc-2024', 'per-1-bc-2026'] },
+      { nama: 'Pelunasan dan pita cukai', items: ['per-9-bc-2024', 'per-1-bc-2026', 'per-24-bc-2018'] },
       { nama: 'Tarif cukai', items: ['satu-pmk-192-2021', 'pmk-192-2021', 'pmk-109-2022', 'pmk-191-2022', 'pmk-97-2024', 'satu-pmk-193-2021', 'pmk-193-2021', 'pmk-192-2022', 'pmk-96-2024', 'pmk-160-2023', 'per-19-bc-2024', 'per-16-bc-2022'] },
       { nama: 'Pembebasan cukai', items: ['satu-pmk-82-2024', 'pmk-82-2024', 'pmk-34-2026'] }
     ] },
