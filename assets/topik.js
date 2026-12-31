@@ -14,7 +14,7 @@ window.TOPIK = [
   { key: 'transportation', nama: 'Transportasi', ikon: '🚆', warna: '#0c6f8a', ket: 'Jalan, kereta api, laut, udara, dan multimoda',
     sub: [
       { nama: 'Transportasi jalan', items: ['satu-permenhub-118-2018', 'satu-uu-22-2009', 'uu-22-2009', 'satu-uu-38-2004', 'uu-38-2004', 'uu-2-2022', 'satu-perpres-55-2019', 'perpres-55-2019', 'perpres-79-2023', 'satu-perpres-64-2012', 'perpres-64-2012', 'perpres-125-2015', 'permen-esdm-25-2017', 'permen-esdm-19-2010', 'pp-23-2024', 'pp-30-2021', 'pp-32-2011', 'pp-55-2012', 'pp-79-2013', 'permenhub-118-2018', 'permenhub-17-2019', 'permenhub-12-2019', 'permenhub-73-2019', 'satu-perpol-5-2021', 'perpol-5-2021', 'perpol-2-2023', 'permenhub-13-2024'] },
-      { nama: 'Jalan dan jalan tol: penyelenggaraan, teknis, dan pengusahaan', items: [] },
+      { nama: 'Jalan dan jalan tol: penyelenggaraan, teknis, dan pengusahaan', items: ['permenpu-16-2014'] },
       { nama: 'Transportasi perkeretaapian', items: ['satu-uu-23-2007', 'uu-23-2007', 'pp-72-2009', 'pp-61-2016', 'pp-33-2021', 'permenhub-14-2024', 'permenhub-32-2024', 'kepmenhub-1048-2026'] },
       { nama: 'Transportasi laut dan pelabuhan', items: ['satu-uu-17-2008', 'uu-17-2008', 'uu-66-2024', 'satu-uu-32-2014', 'uu-32-2014', 'pp-61-2009', 'pp-64-2015', 'pp-31-2021', 'pp-20-2010', 'pp-22-2011', 'permenhub-55-2019', 'pp-21-2010', 'kepmenhub-36-2025'] },
       { nama: 'Transportasi udara dan bandar udara', items: ['satu-permenhub-77-2011', 'satu-uu-1-2009', 'uu-1-2009', 'uu-21-2025', 'pp-32-2021', 'pp-70-2001', 'pp-77-2012', 'permenhub-89-2015', 'permenhub-77-2011', 'permenhub-92-2011', 'permenhub-30-2021', 'permenhub-8-2026', 'pp-3-2001', 'pp-40-2012', 'kepmenhub-55-2025', 'kepmenhub-1041-2026', 'permenhub-2-2026', 'permenhub-6-2026', 'kepmenhub-37-2025', 'kepmenhub-1290-2026', 'kepdirjen-hubud-4-2025', 'kepdirjen-hubud-7-2025', 'kepdirjen-hubud-21-2025', 'kepdirjen-hubud-8-2026'] },
@@ -183,7 +183,7 @@ window.TOPIK = [
       { nama: 'Kawasan khusus', items: ['satu-uu-39-2009', 'uu-39-2009', 'satu-uu-3-2022', 'uu-3-2022', 'uu-21-2023'] },
       { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011', 'uu-4-2016', 'satu-pp-25-2020', 'pp-25-2020', 'pp-21-2024', 'pmk-111-2021', 'permenpupr-16-2021', 'permenpupr-14-2021', 'pp-12-2021', 'pp-13-2021'] },
       { nama: 'Perumahan MBR dan kemudahan pembiayaan perumahan', items: [, 'permenpkp-1-2026', 'satu-permenpkp-5-2025', 'permenpkp-5-2025', 'permenpkp-2-2026', 'satu-permenpkp-9-2025', 'permenpkp-9-2025', 'permenpkp-11-2025', 'permenpkp-7-2026', 'permenpkp-4-2026', 'permenpkp-8-2026'] },
-      { nama: 'Bangunan gedung dan jasa konstruksi', items: ['permenpupr-14-2017', 'uu-28-2002', 'uu-2-2017', 'pp-22-2020', 'permenpu-24-2008', 'permenpu-26-2008', 'pp-16-2021', 'pp-14-2021'] },
+      { nama: 'Bangunan gedung dan jasa konstruksi', items: ['permenpupr-14-2017', 'uu-28-2002', 'uu-2-2017', 'pp-22-2020', 'permenpu-24-2008', 'permenpu-26-2008', 'pp-16-2021', 'pp-14-2021', 'se-menpupr-15-2019'] },
       { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021', 'permenaker-14-2025', 'permenpar-6-2025'] }
     ] },
   { key: 'pertanian', nama: 'Pertanian & Perkebunan', ikon: '🌾', warna: '#5a7a1e', ket: 'Budi daya pertanian, lahan pertanian pangan, perkebunan dan kelapa sawit, serta pupuk bersubsidi',
