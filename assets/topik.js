@@ -69,7 +69,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Surat Utang Negara (SUN)', items: ['uu-24-2002', 'pp-76-2005', 'pmk-111-2024', 'pmk-94-2025', 'pmk-114-2023'] },
       { nama: 'Surat Berharga Syariah Negara (SBSN)', items: ['uu-19-2008', 'pp-16-2023', 'pmk-100-2023'] },
-      { nama: 'Pinjaman dan hibah', items: ['pp-10-2011', 'pmk-117-2022', 'pp-38-2025', 'pmk-88-2024'] },
+      { nama: 'Pinjaman dan hibah', items: ['pp-10-2011', 'pmk-117-2022', 'pp-38-2025', 'pmk-88-2024', 'permen-ppn-10-2020'] },
       { nama: 'Defisit, risiko, dan lindung nilai', items: ['pp-23-2003', 'pmk-36-2017'] },
       { nama: 'Penjaminan pemerintah', items: ['perpres-82-2015', 'perpres-103-2020', 'pmk-69-2023'] },
       { nama: 'Obligasi dan sukuk daerah', items: ['pmk-87-2024'] },
@@ -78,7 +78,7 @@ window.TOPIK = [
   { key: 'perencanaan', nama: 'Perencanaan & Penganggaran', ikon: '📊', warna: '#4a6b2f', ket: 'Perencanaan pembangunan nasional, RPJMN dan RKP, penganggaran, standar biaya, dan PNBP',
     sub: [
       { nama: 'Perencanaan pembangunan nasional', items: ['uu-25-2004', 'pp-17-2017', 'pp-20-2004', 'pp-39-2006', 'pp-40-2006', 'perpres-12-2025', 'permen-ppn-4-2026', 'satu-perpres-3-2016', 'perpres-3-2016'] },
-      { nama: 'Rencana kerja K/L dan sinkronisasi perencanaan dan penganggaran', items: [] },
+      { nama: 'Rencana kerja K/L dan sinkronisasi perencanaan dan penganggaran', items: ['permen-ppn-3-2024'] },
       { nama: 'Pemantauan, evaluasi, dan manajemen risiko pembangunan', items: [] },
       { nama: 'Tujuan Pembangunan Berkelanjutan (TPB/SDGs) dan rencana aksi nasional', items: [] },
       { nama: 'Penganggaran dan pelaksanaan anggaran', items: ['pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-73-2025', 'pmk-139-2024', 'pmk-23-2021', 'satu-pmk-127-2020', 'pmk-127-2020', 'kmk-191-2026'] },
