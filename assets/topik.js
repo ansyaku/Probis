@@ -265,7 +265,7 @@ window.TOPIK = [
       { nama: 'Pengadaan alat peralatan pertahanan dan keamanan', items: ['satu-permenhan-16-2019', 'permenhan-10-2022', 'permenhan-22-2025', 'permenhan-7-2022', 'permenhan-5-2024', 'permenhan-14-2020', 'permenhan-17-2014', 'permenhan-16-2019'] },
       { nama: 'Penelitian, standardisasi, sertifikasi, dan pemeliharaan alpalhankam', items: ['permenhan-17-2022', 'permenhan-5-2020', 'permenhan-8-2021', 'permenhan-3-2022', 'permenhan-9-2021'] },
       { nama: 'Intelijen negara', items: ['perpres-79-2020', 'perpres-67-2013', 'perpres-73-2017'] },
-      { nama: 'Telekomunikasi, sistem informasi, dan keamanan siber pertahanan', items: ['permenhan-37-2025', 'permenhan-7-2023', 'permenhan-21-2023', 'permenhan-34-2025', 'permenhan-19-2023', 'permenhan-38-2011', 'permenhan-21-2011'] },
+      { nama: 'Telekomunikasi, sistem informasi, dan keamanan siber pertahanan', items: ['permenhan-37-2025', 'permenhan-7-2023', 'permenhan-21-2023', 'permenhan-34-2025', 'permenhan-19-2023', 'permenhan-38-2011', 'permenhan-21-2011', 'permenhan-8-2016'] },
       { nama: 'Prajurit, kesehatan, dan kesejahteraan', items: ['permenhan-6-2023', 'permenhan-12-2024', 'permenhan-11-2021', 'permenhan-18-2020'] },
       { nama: 'Hibah, kawasan hutan, dan perizinan senjata api', items: ['satu-permenhan-2-2020', 'permenhan-5-2023', 'permenhan-35-2025', 'permenhan-13-2025', 'permenhan-2-2020'] }
     ] },
@@ -311,7 +311,7 @@ window.TOPIK = [
   { key: 'digital', nama: 'Digital & Data', ikon: '💻', warna: '#2d5f8a', ket: 'Informasi dan transaksi elektronik, SPBE, keamanan siber, data pribadi, statistik, arsip, dan geospasial',
     sub: [
       { nama: 'Informasi dan transaksi elektronik', items: ['satu-uu-11-2008', 'uu-11-2008', 'uu-19-2016', 'uu-1-2024', 'perpres-32-2024', 'permenkominfo-5-2020', 'permenkominfo-10-2021'] },
-      { nama: 'Pelindungan data pribadi dan keamanan siber', items: ['uu-27-2022', 'perpres-82-2022', 'perpres-47-2023', 'perbssn-7-2023', 'perbssn-8-2023', 'perbssn-9-2023', 'perbssn-10-2023', 'perbssn-1-2024', 'perbssn-2-2024', 'perbssn-5-2024', 'perbssn-14-2024', 'perbssn-5-2025', 'pbi-2-2024', 'satu-padg-24-2024', 'padg-24-2024', 'seojk-29-2022', 'padg-29-2026', 'juknis-kks-dpid-2026', 'perbssn-3-2026'] },
+      { nama: 'Pelindungan data pribadi dan keamanan siber', items: ['uu-27-2022', 'perpres-82-2022', 'perpres-47-2023', 'perbssn-7-2023', 'perbssn-8-2023', 'perbssn-9-2023', 'perbssn-10-2023', 'perbssn-1-2024', 'perbssn-2-2024', 'perbssn-5-2024', 'perbssn-14-2024', 'perbssn-5-2025', 'pbi-2-2024', 'satu-padg-24-2024', 'padg-24-2024', 'seojk-29-2022', 'padg-29-2026', 'juknis-kks-dpid-2026', 'perbssn-3-2026', 'perbssn-10-2019'] },
       { nama: 'Sistem Pemerintahan Berbasis Elektronik', items: ['perpres-95-2018', 'perpres-132-2022', 'pmk-110-2024', 'perbssn-4-2021', 'perpres-82-2023'] },
       { nama: 'Pos, telekomunikasi, dan penyiaran', items: ['pp-46-2021', 'pp-52-2000', 'satu-per-13-bc-2021', 'permenkominfo-1-2020'] },
       { nama: 'Keterbukaan informasi publik dan kearsipan', items: ['uu-14-2008', 'pp-61-2010', 'uu-43-2009', 'pp-28-2012'] },

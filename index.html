@@ -1431,6 +1431,7 @@
       { id: 'satu-uu-9-2016', level: 'satu-naskah', num: 'UU 9/2016 jo. UU 4/2023', year: 2023, title: 'Susunan Dalam Satu Naskah - Pencegahan dan Penanganan Krisis Sistem Keuangan (UU PPKSK)', sub: 'Satu naskah • 43 angka perubahan (UU 4/2023 Pasal 6 dan 276) distabilo • kotak per pasal yang berubah', ready: true },
       { id: 'perkpk-2-2014', level: 'lainnya', num: 'Peraturan KPK 2/2014', year: 2014, title: 'Pedoman Pelaporan dan Penetapan Status Gratifikasi', sub: '10 hal • 5 BAB • 17 Pasal • konversi Python, teks asli PDF', ready: true },
       { id: 'permendag-16-2025', level: 'lainnya', num: 'Permendag 16/2025', year: 2025, title: 'Kebijakan dan Pengaturan Impor', sub: '119 hal • 25 BAB • 96 Pasal • lampiran (hal 79–119) belum dimuat • mencabut Permendag 36/2023 • konversi Python, teks asli PDF', ready: true },
+      { id: 'permenhan-8-2016', level: 'lainnya', num: 'Permenhan 8/2016', year: 2016, title: 'Penyelenggaraan Telekomunikasi Khusus di Lingkungan Kementerian Pertahanan dan Tentara Nasional Indonesia', sub: '18 hal • 5 BAB • 31 Pasal • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'permenhan-21-2011', level: 'lainnya', num: 'Permenhan 21/2011', year: 2011, title: 'Pembinaan dan Penyelenggaraan Persandian Pertahanan', sub: '12 hal • 6 BAB • 19 Pasal • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'permenhan-12-2023', level: 'lainnya', num: 'Permenhan 12/2023', year: 2023, title: 'Doktrin Pertahanan Negara', sub: '3 hal • 4 Pasal • dengan lampiran • batang tubuh saja; lampiran tidak termuat dalam PDF sumber. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'permenhan-17-2023', level: 'lainnya', num: 'Permenhan 17/2023', year: 2023, title: 'Strategi Peperangan Asimetris', sub: '3 hal • 4 Pasal • dengan lampiran • batang tubuh saja; lampiran tidak termuat dalam PDF sumber. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
@@ -2062,6 +2063,7 @@
             { id: 'perbssn-5-2024', level: 'lainnya', num: 'Peraturan BSSN 5/2024', year: 2024, title: 'Rencana Aksi Nasional Keamanan Siber Tahun 2024-2028', sub: '31 hal • 2 BAB • 11 Pasal • 13 tabel • teks asli PDF', ready: true },
             { id: 'perbssn-14-2024', level: 'lainnya', num: 'Peraturan BSSN 14/2024', year: 2024, title: 'Pemberlakuan Standar Kompetensi Kerja Nasional Indonesia Bidang Keamanan Siber dan Sandi', sub: '10 hal • 7 Pasal • 6 tabel • teks asli PDF', ready: true },
             { id: 'perbssn-5-2025', level: 'lainnya', num: 'Peraturan BSSN 5/2025', year: 2025, title: 'Peta Jalan Pelindungan Infrastruktur Informasi Vital Sektor Administrasi Pemerintahan Tahun 2025-2029', sub: '30 hal • 8 Pasal • 3 tabel • teks asli PDF', ready: true },
+      { id: 'perbssn-10-2019', level: 'lainnya', num: 'Peraturan BSSN 10/2019', year: 2019, title: 'Pelaksanaan Persandian untuk Pengamanan Informasi di Pemerintah Daerah', sub: '20 hal • 7 BAB • 33 Pasal • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'perbssn-3-2026', level: 'lainnya', num: 'Peraturan BSSN 3/2026', year: 2026, title: 'Organisasi dan Tata Kerja Balai Layanan Kriptografi', sub: '9 hal • 9 BAB • 23 Pasal • dengan lampiran • teks asli PDF, konversi Python belum dikoreksi', ready: true },
             { id: 'permenkominfo-5-2020', level: 'lainnya', num: 'Permenkominfo 5/2020', year: 2020, title: 'Penyelenggara Sistem Elektronik Lingkup Privat', sub: '41 hal • 7 BAB • 49 Pasal • 1 gambar • teks asli PDF', ready: true },
             { id: 'permenkominfo-10-2021', level: 'lainnya', num: 'Permenkominfo 10/2021', year: 2021, title: 'Perubahan atas Peraturan Menteri Komunikasi dan Informatika Nomor 5 Tahun 2020 tentang Penyelenggara Sistem Elektronik Lingkup Privat', sub: '4 hal • 1 Pasal • teks asli PDF', ready: true },
@@ -3706,7 +3708,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261231-269`;
+        s.src = `data/${folder}/${id}.js?v=20261231-271`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3955,6 +3957,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-291"></script>
+  <script src="assets/topik.js?p=20261230-292"></script>
 </body>
 </html>
