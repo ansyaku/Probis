@@ -181,7 +181,7 @@ window.TOPIK = [
     ] },
   { key: 'pertanian', nama: 'Pertanian & Perkebunan', ikon: '🌾', warna: '#5a7a1e', ket: 'Budi daya pertanian, lahan pertanian pangan, perkebunan dan kelapa sawit, serta pupuk bersubsidi',
     sub: [
-      { nama: 'Penyelenggaraan dan budi daya pertanian', items: ['uu-22-2019', 'satu-pp-26-2021', 'pp-26-2021', 'pp-52-2023', 'permentan-11-2026', 'permentan-17-2026', 'permentan-48-2006', 'kepmentan-591-2020', 'permentan-127-2014', 'uu-13-2010', 'permentan-40-2014', 'permentan-37-2016', 'permentan-24-2025', 'permentan-70-2014', 'permentan-4-2026', 'pp-109-2015'] },
+      { nama: 'Penyelenggaraan dan budi daya pertanian', items: ['uu-22-2019', 'satu-pp-26-2021', 'pp-26-2021', 'pp-52-2023', 'permentan-11-2026', 'permentan-17-2026', 'permentan-48-2006', 'kepmentan-591-2020', 'permentan-127-2014', 'uu-13-2010', 'permentan-40-2014', 'permentan-37-2016', 'permentan-24-2025', 'permentan-70-2014', 'permentan-4-2026', 'pp-109-2015', 'permentan-22-2021', 'pp-25-2014'] },
       { nama: 'Lahan pertanian pangan berkelanjutan', items: ['uu-41-2009', 'pp-1-2011'] },
       { nama: 'Perkebunan dan kelapa sawit', items: ['uu-39-2014', 'perpres-16-2025', 'perpres-40-2023', 'pp-24-2015', 'perpres-132-2024', 'pmk-10-2026', 'per-4-bpdp-2026', 'permendag-16-2026', 'permendag-37-2026', 'permentan-49-2014', 'permentan-131-2013', 'juknisbun-15-2023', 'juknisbun-14-2023', 'juknisbun-32-2023', 'juknisbun-36-2023', 'juknisbun-11-2023', 'kepmentan-27-2021', 'permenperin-32-2024'] },
       { nama: 'Bantuan pemerintah sektor pertanian', items: ['permentan-2-2026'] },
