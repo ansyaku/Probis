@@ -248,7 +248,7 @@ window.TOPIK = [
   { key: 'pariwisata', nama: 'Pariwisata', ikon: '🏝️', warna: '#1f7a7a', ket: 'Kepariwisataan, destinasi, usaha dan standar pariwisata, serta tata kelola Kementerian Pariwisata',
     sub: [
       { nama: 'Undang-undang kepariwisataan', items: [] },
-      { nama: 'Perencanaan, data, dan tata kelola kepariwisataan', items: ['permenpar-1-2026', 'permenpar-2-2025', 'permenpar-3-2026', 'permenpar-10-2019', 'permenpar-6-2026'] },
+      { nama: 'Perencanaan, data, dan tata kelola kepariwisataan', items: ['permenpar-1-2026', 'permenpar-2-2025', 'permenpar-3-2026', 'permenpar-10-2019', 'permenpar-6-2026', 'permenpar-21-2016'] },
       { nama: 'Destinasi dan pengembangan wisata', items: ['permenparekraf-5-2020', 'permen-kp-14-2016', 'permenpar-2-2017', 'permenpar-7-2016', 'permenpar-5-2017'] },
       { nama: 'Usaha, standar, sertifikasi, dan perizinan pariwisata', items: ['permenpar-13-2015', 'permenpar-18-2015', 'permenpar-16-2019', 'permenpar-4-2025'] }
     ] },
@@ -257,7 +257,7 @@ window.TOPIK = [
       { nama: 'Undang-undang pertahanan dan TNI', items: ['uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025', 'uu-23-2019'] },
       { nama: 'Pengadaan alat peralatan pertahanan dan keamanan', items: ['permenhan-10-2022', 'permenhan-22-2025', 'permenhan-7-2022', 'permenhan-5-2024'] },
       { nama: 'Penelitian, standardisasi, sertifikasi, dan pemeliharaan alpalhankam', items: ['permenhan-17-2022', 'permenhan-5-2020', 'permenhan-8-2021', 'permenhan-3-2022', 'permenhan-9-2021'] },
-      { nama: 'Telekomunikasi, sistem informasi, dan keamanan siber pertahanan', items: ['permenhan-37-2025', 'permenhan-7-2023', 'permenhan-21-2023', 'permenhan-34-2025'] },
+      { nama: 'Telekomunikasi, sistem informasi, dan keamanan siber pertahanan', items: ['permenhan-37-2025', 'permenhan-7-2023', 'permenhan-21-2023', 'permenhan-34-2025', 'permenhan-19-2023'] },
       { nama: 'Prajurit, kesehatan, dan kesejahteraan', items: ['permenhan-6-2023', 'permenhan-12-2024', 'permenhan-11-2021', 'permenhan-18-2020'] },
       { nama: 'Hibah, kawasan hutan, dan perizinan senjata api', items: ['permenhan-5-2023', 'permenhan-35-2025', 'permenhan-13-2025'] }
     ] },
