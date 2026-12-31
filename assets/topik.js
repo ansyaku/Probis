@@ -42,7 +42,7 @@ window.TOPIK = [
     sub: [
       { nama: 'SJSN dan BPJS', items: ['satu-uu-40-2004', 'uu-40-2004', 'satu-uu-24-2011', 'uu-24-2011', 'pojk-5-2013', 'perpres-108-2013'] },
       { nama: 'Jaminan kesehatan nasional', items: ['satu-permenkes-71-2013', 'satu-perpres-82-2018', 'perpres-82-2018', 'perpres-75-2019', 'perpres-64-2020', 'perpres-59-2024', 'satu-pp-87-2013', 'pp-87-2013', 'pp-84-2015', 'pp-53-2018', 'satu-pmk-78-2020', 'pmk-78-2020', 'pmk-51-2024', 'satu-pmk-10-2018', 'pmk-10-2018', 'pmk-33-2019', 'pmk-160-2019', 'pmk-8-2022', 'pmk-206-2013', 'pmk-39-2015', 'pmk-110-2025', 'pmk-73-2026', 'pmk-156-2019', 'permenkes-3-2023', 'permenkes-16-2019', 'satu-perpres-32-2014', 'perpres-32-2014', 'perpres-46-2021', 'permenkes-6-2022', 'kepmenkes-1645-2024', 'permenkes-23-2017', 'permenkes-7-2021', 'permenkes-5-2018', 'perbpjskes-1-2017', 'permenkes-99-2015', 'permenkes-71-2013', 'kepmenkes-1495-2026', 'kepmenkes-1451-2026', 'perpres-105-2013'] },
-      { nama: 'Jaminan sosial ketenagakerjaan (JKK, JKM, JHT, JP, JKP)', items: ['satu-pp-44-2015', 'pp-44-2015', 'pp-82-2019', 'pp-49-2023', 'pp-45-2015', 'satu-pp-46-2015', 'pp-46-2015', 'pp-60-2015', 'satu-pp-37-2021', 'pp-37-2021', 'pp-6-2025', 'satu-pp-99-2013', 'pp-99-2013', 'pp-55-2015', 'pp-27-2026'] },
+      { nama: 'Jaminan sosial ketenagakerjaan (JKK, JKM, JHT, JP, JKP)', items: ['satu-pp-44-2015', 'pp-44-2015', 'pp-82-2019', 'pp-49-2023', 'pp-45-2015', 'satu-pp-46-2015', 'pp-46-2015', 'pp-60-2015', 'satu-pp-37-2021', 'pp-37-2021', 'pp-6-2025', 'satu-pp-99-2013', 'pp-99-2013', 'pp-55-2015', 'pp-27-2026', 'permenaker-2-2025'] },
       { nama: 'Jaminan sosial dan pensiun ASN, TNI, Polri (Taspen dan Asabri)', items: ['satu-pp-70-2015', 'pp-70-2015', 'pp-66-2017', 'pp-8-2024', 'pmk-82-2015', 'pmk-39-2021', 'satu-pmk-70-2018', 'pmk-70-2018', 'pmk-229-2020', 'pp-25-1981', 'uu-11-1969', 'perdirjen-ag-2-2022'] },
       { nama: 'Kesejahteraan sosial dan penanganan fakir miskin', items: ['uu-11-2009', 'uu-13-2011', 'uu-14-2019', 'pp-39-2012', 'pp-63-2013', 'pp-16-2015', 'uu-9-1961', 'uu-13-1998', 'uu-4-2024', 'uu-8-2016'] },
       { nama: 'Perlindungan sosial, bantuan sosial, dan data tunggal (DTSEN)', items: ['inpres-4-2025', 'permensos-3-2025', 'inpres-8-2025', 'perpres-163-2024', 'perpres-63-2017', 'satu-pmk-254-2015', 'pmk-254-2015', 'pmk-228-2016', 'pp-63-2013', 'pp-16-2015', 'permensos-2-2026'] }
@@ -274,7 +274,7 @@ window.TOPIK = [
       { nama: 'Minyak goreng rakyat dan DMO', items: ['permendag-43-2025', 'permendag-20-2026', 'kepmendag-2397-2025', 'kepmendag-334-2026', 'kepdirjen-pdn-3-2026'] },
       { nama: 'Persaingan usaha dan perlindungan konsumen', items: ['satu-uu-5-1999', 'uu-5-1999', 'uu-8-1999'] },
       { nama: 'Ketenagakerjaan', items: ['uu-27-2026', 'uu-2-2004', 'permenaker-14-2025'] },
-      { nama: 'Keselamatan dan kesehatan kerja (K3)', items: [] },
+      { nama: 'Keselamatan dan kesehatan kerja (K3)', items: ['uu-1-1970'] },
       { nama: 'Pelatihan kerja dan standar kompetensi kerja (SKKNI)', items: [] },
       { nama: 'UMKM dan Kredit Usaha Rakyat (KUR)', items: ['satu-permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2023', 'permenko-perekonomian-7-2024', 'permenko-perekonomian-7-2025', 'permenko-perekonomian-12-2025', 'permenko-perekonomian-2-2021', 'permen-kp-2-2026'] }
     ] },
