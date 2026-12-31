@@ -5,7 +5,7 @@ nomor: "Perpres Nomor 3 Tahun 2016"
 tahun: 2016
 judul: "Percepatan Pelaksanaan Proyek Strategis Nasional"
 status: "Berlaku"
-catatan: "Batang tubuh saja; lampiran daftar PSN (PDF terpisah, 13 hal) belum dimuat. Perubahan-perubahannya belum ada di katalog. Konversi Python dari teks asli PDF, dirapikan Claude."
+catatan: "Lampiran daftar PSN (PDF terpisah, 13 hal) ditampilkan sebagai gambar halaman. Perubahan-perubahannya belum ada di katalog. Konversi Python dari teks asli PDF, dirapikan Claude."
 sumber_pdf: "Perpres Nomor 3 Tahun 2016 - Percepatan Pelaksanaan Proyek Strategis Nasional.pdf"
 halaman: 27
 ---
@@ -473,3 +473,33 @@ ttd.
 YASONNA H. LAOLY
 
 LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2016 NOMOR 4
+
+## LAMPIRAN
+
+*Lampiran daftar Proyek Strategis Nasional (PDF terpisah, 13 halaman) berupa tabel; ditampilkan sebagai gambar halaman.*
+
+![Lampiran halaman 1](assets/images/perpres-3-2016-lampiran-hal-1.png)
+
+![Lampiran halaman 2](assets/images/perpres-3-2016-lampiran-hal-2.png)
+
+![Lampiran halaman 3](assets/images/perpres-3-2016-lampiran-hal-3.png)
+
+![Lampiran halaman 4](assets/images/perpres-3-2016-lampiran-hal-4.png)
+
+![Lampiran halaman 5](assets/images/perpres-3-2016-lampiran-hal-5.png)
+
+![Lampiran halaman 6](assets/images/perpres-3-2016-lampiran-hal-6.png)
+
+![Lampiran halaman 7](assets/images/perpres-3-2016-lampiran-hal-7.png)
+
+![Lampiran halaman 8](assets/images/perpres-3-2016-lampiran-hal-8.png)
+
+![Lampiran halaman 9](assets/images/perpres-3-2016-lampiran-hal-9.png)
+
+![Lampiran halaman 10](assets/images/perpres-3-2016-lampiran-hal-10.png)
+
+![Lampiran halaman 11](assets/images/perpres-3-2016-lampiran-hal-11.png)
+
+![Lampiran halaman 12](assets/images/perpres-3-2016-lampiran-hal-12.png)
+
+![Lampiran halaman 13](assets/images/perpres-3-2016-lampiran-hal-13.png)
