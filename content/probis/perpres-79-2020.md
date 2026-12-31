@@ -140,7 +140,7 @@ g. pengendalian kegiatan dan/atau operasi Intelijen pengamanan aparatur; dan
 
 h. penyusunan laporan Intelijen pengamanan aparatur.
 
-3. Ketentuan Pasal  29 diubah sehingga berbunyi sebagai berikut:
+3. Ketentuan Pasal 29 diubah sehingga berbunyi sebagai berikut:
 
 **Pasal 29**
 

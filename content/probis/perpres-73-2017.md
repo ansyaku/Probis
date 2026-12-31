@@ -74,7 +74,7 @@ j. Deputi Bidang Komunikasi dan Informasi;
 
 k. Deputi Bidang Analisis dan Produksi Intelijen;
 
-1. Inspektorat Utama;
+l. Inspektorat Utama;
 
 m. Staf Ahli Bidang Ideologi dan Politik;
 
@@ -196,13 +196,13 @@ e. penyampaian produk Intelijen kepada Kepala BIN sesuai kebutuhan dan petunjuk 
 
 (6) Penentuan jumlah Koordinator Wilayah sebagaimana dimaksud pada ayat (5) didasarkan pada analisis organisasi dan beban kerja.
 
-10. Di antara
-
 10. Di antara Pasal 39 dan Pasal 40 disisipkan 1 (satu) pasal yakni Pasal 39A sehingga berbunyi sebagai berikut:
 
 **Pasal 39A**
 
-Pembentukan dan penentuan jumlah Koordinator Wilayah sebagaimana dimaksud dalam Pasal 39 ayat (5) dan ayat (6) ditetapkan oleh Kepala BIN setelah mendapat persetujuan tertulis dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara. 11.Di antara Bagian Kelimabelas dan Bagian Keenambelas disisipkan 1 (satu) bagian, yakni Bagian Kelimabelas A, dan di antara Pasal 40 dan Pasal 41 disisipkan 2 (dua) pasal yakni Pasal 40A dan 40B sehingga berbunyi sebagai berikut:
+Pembentukan dan penentuan jumlah Koordinator Wilayah sebagaimana dimaksud dalam Pasal 39 ayat (5) dan ayat (6) ditetapkan oleh Kepala BIN setelah mendapat persetujuan tertulis dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara.
+
+11. Di antara Bagian Kelimabelas dan Bagian Keenambelas disisipkan 1 (satu) bagian, yakni Bagian Kelimabelas A, dan di antara Pasal 40 dan Pasal 41 disisipkan 2 (dua) pasal yakni Pasal 40A dan 40B sehingga berbunyi sebagai berikut:
 
 Bagian Kelimabelas A Unit Pelaksana Teknis
 
@@ -215,8 +215,6 @@ Bagian Kelimabelas A Unit Pelaksana Teknis
 **Pasal 40B**
 
 Pembentukan Unit Pelaksana Teknis sebagaimana dimaksud dalam Pasal 40A, ditetapkan oleh Kepala BIN setelah mendapat persetujuan tertulis dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara.
-
-12. Di antara..
 
 12. Di antara Pasal 60 dan Pasal 61 disisipkan 1 (satu) pasal yakni Pasal 60A sehingga berbunyi sebagai berikut:
 
