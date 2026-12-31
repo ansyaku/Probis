@@ -281,7 +281,7 @@ window.TOPIK = [
   { key: 'hukum', nama: 'Hukum, Tata Kelola & Pengawasan Intern', ikon: '⚖️', warna: '#5c4a3d', ket: 'Hukum pidana, hukum perdata dan dagang, pemberantasan korupsi, administrasi pemerintahan, pengadaan, pertahanan, dan pengawasan intern Kemenkeu',
     sub: [
       { nama: 'Undang-Undang Dasar 1945', items: ['uud-1945', 'uud-asli-1945', 'uu-24-2009'] },
-      { nama: 'Hukum pidana dan acara pidana', items: ['uu-1-2023', 'uu-1-2026', 'uu-20-2025', 'uu-44-2008'] },
+      { nama: 'Hukum pidana dan acara pidana', items: ['uu-1-2023', 'uu-1-2026', 'uu-20-2025', 'uu-44-2008', 'pp-92-2015'] },
       { nama: 'Hukum perdata dan hukum dagang', items: ['kuhper-1847', 'kuhd-1847'] },
       { nama: 'Pembangunan hukum nasional', items: ['permenkum-21-2026'] },
       { nama: 'Kekuasaan kehakiman, peradilan, dan penyelesaian sengketa', items: ['uu-48-2009', 'uu-2-1986', 'uu-8-2004', 'uu-49-2009', 'uu-30-1999', 'uu-37-2004', 'perma-1-2016', 'perma-2-2015', 'perma-4-2019', 'perma-7-2022', 'satu-uu-2-1986', 'satu-perma-2-2015', 'uu-9-2004', 'uu-51-2009', 'uu-5-1986', 'sema-6-1994', 'perma-6-2018', 'perma-3-2022', 'satu-perma-1-2019', 'perma-1-2019', 'satu-uu-14-1985', 'uu-14-1985', 'uu-5-2004', 'uu-3-2009', 'satu-uu-24-2003', 'uu-24-2003', 'uu-8-2011', 'uu-4-2014', 'uu-7-2020', 'satu-uu-22-2004', 'uu-22-2004', 'uu-18-2011'] },
@@ -294,7 +294,7 @@ window.TOPIK = [
       { nama: 'Akuntabilitas kinerja instansi pemerintah', items: ['perpres-29-2014', 'permenpanrb-88-2021', 'pmk-239-2016'] },
       { nama: 'Standar pelayanan dan SOP administrasi pemerintahan', items: ['permenpanrb-15-2014', 'permenpanrb-35-2012'] },
       { nama: 'Pertahanan negara', items: ['uu-23-2019', 'uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025', 'permenhan-13-2025', 'permenhan-16-2019', 'permenhan-6-2026'] },
-      { nama: 'Kepolisian Negara', items: ['uu-2-2002', 'uu-5-2026'] },
+      { nama: 'Kepolisian Negara', items: ['uu-2-2002', 'uu-5-2026', 'perkap-1-2009'] },
       { nama: 'Tata kelola pengawasan intern dan SPIP', items: ['pmk-109-2021', 'kmk-1-km9-2025', 'kmk-296-2010'] },
       { nama: 'Perencanaan, pelaksanaan, dan tindak lanjut pengawasan', items: ['kep-275-ij-2017', 'kep-53-ij-2018', 'kep-175-ij-2018', 'kep-176-ij-2018', 'per-6-ij-2020', 'per-6-ij-2021', 'per-5-ij-2021', 'per-11-ij-2022'] },
       { nama: 'Audit', items: ['per-8-ij-2015', 'per-1-ij-2021', 'per-14-ij-2022', 'per-5-ij-2017', 'per-9-ij-2014', 'kep-131-ij-2021', 'per-10-ij-2014', 'kep-201-ij-2021', 'perpres-5-2014', 'kepmenaker-145-2026'] },
