@@ -77,7 +77,7 @@ window.TOPIK = [
     ] },
   { key: 'perencanaan', nama: 'Perencanaan & Penganggaran', ikon: '📊', warna: '#4a6b2f', ket: 'Perencanaan pembangunan nasional, RPJMN dan RKP, penganggaran, standar biaya, dan PNBP',
     sub: [
-      { nama: 'Perencanaan pembangunan nasional', items: ['uu-25-2004', 'pp-17-2017', 'pp-20-2004', 'pp-39-2006', 'pp-40-2006', 'perpres-12-2025', 'permen-ppn-4-2026', 'satu-perpres-3-2016', 'perpres-3-2016', 'permen-ppn-4-2025', 'permen-ppn-6-2019'] },
+      { nama: 'Perencanaan pembangunan nasional', items: ['uu-25-2004', 'pp-17-2017', 'pp-20-2004', 'pp-39-2006', 'pp-40-2006', 'perpres-12-2025', 'permen-ppn-4-2026', 'satu-perpres-3-2016', 'perpres-3-2016', 'permen-ppn-4-2025', 'permen-ppn-6-2019', 'permen-ppn-1-2025'] },
       { nama: 'Rencana kerja K/L dan sinkronisasi perencanaan dan penganggaran', items: ['permen-ppn-3-2024'] },
       { nama: 'Pemantauan, evaluasi, dan manajemen risiko pembangunan', items: [] },
       { nama: 'Tujuan Pembangunan Berkelanjutan (TPB/SDGs) dan rencana aksi nasional', items: ['permen-ppn-6-2024', 'permen-ppn-1-2024'] },
@@ -221,7 +221,7 @@ window.TOPIK = [
       { nama: 'Dana alokasi umum (DAU)', items: ['pmk-35-2026', 'pmk-15-2026'] },
       { nama: 'Dana alokasi khusus (DAK)', items: ['pmk-25-2026', 'pmk-119-2025', 'permenkes-18-2024', 'permendagri-6-2025', 'permenparekraf-1-2023', 'permen-ppn-2-2026'] },
       { nama: 'Dana insentif daerah / insentif fiskal (DID)', items: ['pmk-91-2024'] },
-      { nama: 'Dana otonomi khusus dan dana keistimewaan', items: ['pmk-33-2024', 'satu-pmk-163-2023', 'pmk-163-2023', 'pmk-88-2025', 'satu-uu-21-2001', 'uu-21-2001', 'perpu-1-2008', 'uu-35-2008', 'uu-2-2021', 'pp-107-2021', 'uu-11-2006'] },
+      { nama: 'Dana otonomi khusus dan dana keistimewaan', items: ['pmk-33-2024', 'satu-pmk-163-2023', 'pmk-163-2023', 'pmk-88-2025', 'satu-uu-21-2001', 'uu-21-2001', 'perpu-1-2008', 'uu-35-2008', 'uu-2-2021', 'pp-107-2021', 'uu-11-2006', 'permen-ppn-1-2025'] },
       { nama: 'Pengelolaan keuangan daerah', items: ['pp-12-2019', 'permendagri-77-2020', 'permendagri-52-2012', 'satu-permendagri-19-2016', 'permendagri-19-2016', 'permendagri-7-2024'] },
       { nama: 'Badan usaha milik daerah (BUMD)', items: ['pp-54-2017', 'permendagri-118-2018', 'permendagri-37-2018', 'permendagri-23-2024', 'pp-122-2015', 'satu-permendagri-71-2016', 'permendagri-71-2016', 'permendagri-21-2020', 'permendagri-70-2016', 'permendagri-21-2024'] }
     ] },
@@ -308,7 +308,7 @@ window.TOPIK = [
       { nama: 'Sistem Pemerintahan Berbasis Elektronik', items: ['perpres-95-2018', 'perpres-132-2022', 'pmk-110-2024', 'perbssn-4-2021', 'perpres-82-2023'] },
       { nama: 'Pos, telekomunikasi, dan penyiaran', items: ['pp-46-2021', 'pp-52-2000', 'satu-per-13-bc-2021', 'permenkominfo-1-2020'] },
       { nama: 'Keterbukaan informasi publik dan kearsipan', items: ['uu-14-2008', 'pp-61-2010', 'uu-43-2009', 'pp-28-2012'] },
-      { nama: 'Statistik, satu data, dan informasi geospasial', items: ['uu-28-2026', 'uu-16-1997', 'pp-51-1999', 'uu-4-2011', 'pp-45-2021', 'perbps-5-2020', 'perbps-10-2023', 'inpres-4-2025', 'perpres-27-2014', 'satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025', 'kepka-bps-846-2024', 'perbps-4-2020', 'perbps-4-2019', 'perbps-2-2019', 'pp-13-2024', 'permenkominfo-1-2023', 'permenkes-18-2022', 'kepka-bps-6-2000', 'permen-ppn-17-2020'] }
+      { nama: 'Statistik, satu data, dan informasi geospasial', items: ['uu-28-2026', 'uu-16-1997', 'pp-51-1999', 'uu-4-2011', 'pp-45-2021', 'perbps-5-2020', 'perbps-10-2023', 'inpres-4-2025', 'perpres-27-2014', 'satu-perpres-9-2016', 'perpres-9-2016', 'perpres-23-2021', 'perbig-18-2021', 'perbig-3-2023', 'perbig-3-2024', 'perbig-3-2025', 'kepka-bps-846-2024', 'perbps-4-2020', 'perbps-4-2019', 'perbps-2-2019', 'pp-13-2024', 'permenkominfo-1-2023', 'permenkes-18-2022', 'kepka-bps-6-2000', 'permen-ppn-17-2020', 'permen-ppn-7-2025'] }
     ] }
 ];
 
