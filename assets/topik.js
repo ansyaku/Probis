@@ -79,7 +79,7 @@ window.TOPIK = [
     sub: [
       { nama: 'Perencanaan pembangunan nasional', items: ['uu-25-2004', 'pp-17-2017', 'pp-20-2004', 'pp-39-2006', 'pp-40-2006', 'perpres-12-2025', 'permen-ppn-4-2026', 'satu-perpres-3-2016', 'perpres-3-2016', 'permen-ppn-4-2025', 'permen-ppn-6-2019', 'permen-ppn-1-2025'] },
       { nama: 'Rencana kerja K/L dan sinkronisasi perencanaan dan penganggaran', items: ['permen-ppn-3-2024', 'permen-ppn-6-2026', 'permen-ppn-1-2021'] },
-      { nama: 'Pemantauan, evaluasi, dan manajemen risiko pembangunan', items: ['permen-ppn-11-2024', 'permen-ppn-1-2023'] },
+      { nama: 'Pemantauan, evaluasi, dan manajemen risiko pembangunan', items: ['permen-ppn-11-2024', 'permen-ppn-1-2023', 'kepmenaker-121-2026'] },
       { nama: 'Tujuan Pembangunan Berkelanjutan (TPB/SDGs) dan rencana aksi nasional', items: ['permen-ppn-6-2024', 'permen-ppn-1-2024', 'permen-ppn-1-2026', 'permen-ppn-8-2026'] },
       { nama: 'Penganggaran dan pelaksanaan anggaran', items: ['pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-73-2025', 'pmk-139-2024', 'pmk-23-2021', 'satu-pmk-127-2020', 'pmk-127-2020', 'kmk-191-2026'] },
       { nama: 'Standar biaya', items: ['pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026'] },
@@ -274,8 +274,8 @@ window.TOPIK = [
       { nama: 'Minyak goreng rakyat dan DMO', items: ['permendag-43-2025', 'permendag-20-2026', 'kepmendag-2397-2025', 'kepmendag-334-2026', 'kepdirjen-pdn-3-2026'] },
       { nama: 'Persaingan usaha dan perlindungan konsumen', items: ['satu-uu-5-1999', 'uu-5-1999', 'uu-8-1999'] },
       { nama: 'Ketenagakerjaan', items: ['uu-27-2026', 'uu-2-2004', 'permenaker-14-2025'] },
-      { nama: 'Keselamatan dan kesehatan kerja (K3)', items: ['uu-1-1970'] },
-      { nama: 'Pelatihan kerja dan standar kompetensi kerja (SKKNI)', items: ['kepmenaker-145-2026', 'permenaker-3-2016'] },
+      { nama: 'Keselamatan dan kesehatan kerja (K3)', items: ['uu-1-1970', 'permenaker-5-2018'] },
+      { nama: 'Pelatihan kerja dan standar kompetensi kerja (SKKNI)', items: ['kepmenaker-145-2026', 'permenaker-3-2016', 'kepmenaker-121-2026'] },
       { nama: 'UMKM dan Kredit Usaha Rakyat (KUR)', items: ['satu-permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2023', 'permenko-perekonomian-7-2024', 'permenko-perekonomian-7-2025', 'permenko-perekonomian-12-2025', 'permenko-perekonomian-2-2021', 'permen-kp-2-2026'] }
     ] },
   { key: 'hukum', nama: 'Hukum, Tata Kelola & Pengawasan Intern', ikon: '⚖️', warna: '#5c4a3d', ket: 'Hukum pidana, hukum perdata dan dagang, pemberantasan korupsi, administrasi pemerintahan, pengadaan, pertahanan, dan pengawasan intern Kemenkeu',
