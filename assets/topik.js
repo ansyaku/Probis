@@ -78,6 +78,9 @@ window.TOPIK = [
   { key: 'perencanaan', nama: 'Perencanaan & Penganggaran', ikon: '📊', warna: '#4a6b2f', ket: 'Perencanaan pembangunan nasional, RPJMN dan RKP, penganggaran, standar biaya, dan PNBP',
     sub: [
       { nama: 'Perencanaan pembangunan nasional', items: ['uu-25-2004', 'pp-17-2017', 'pp-20-2004', 'pp-39-2006', 'pp-40-2006', 'perpres-12-2025', 'permen-ppn-4-2026', 'satu-perpres-3-2016', 'perpres-3-2016'] },
+      { nama: 'Rencana kerja K/L dan sinkronisasi perencanaan dan penganggaran', items: [] },
+      { nama: 'Pemantauan, evaluasi, dan manajemen risiko pembangunan', items: [] },
+      { nama: 'Tujuan Pembangunan Berkelanjutan (TPB/SDGs) dan rencana aksi nasional', items: [] },
       { nama: 'Penganggaran dan pelaksanaan anggaran', items: ['pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-73-2025', 'pmk-139-2024', 'pmk-23-2021', 'satu-pmk-127-2020', 'pmk-127-2020', 'kmk-191-2026'] },
       { nama: 'Standar biaya', items: ['pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026'] },
       { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024', 'pmk-27-2024', 'pmk-94-2024', 'pmk-17-2022', 'pp-76-2020', 'pmk-115-2025', 'satu-pmk-179-2022', 'pmk-179-2022', 'pmk-12-2022'] }
