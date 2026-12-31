@@ -257,9 +257,9 @@ window.TOPIK = [
       { nama: 'Undang-undang pertahanan dan TNI', items: ['uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025', 'uu-23-2019'] },
       { nama: 'Pengadaan alat peralatan pertahanan dan keamanan', items: [] },
       { nama: 'Penelitian, standardisasi, sertifikasi, dan pemeliharaan alpalhankam', items: [] },
-      { nama: 'Telekomunikasi, sistem informasi, dan keamanan siber pertahanan', items: [] },
+      { nama: 'Telekomunikasi, sistem informasi, dan keamanan siber pertahanan', items: ['permenhan-37-2025'] },
       { nama: 'Prajurit, kesehatan, dan kesejahteraan', items: ['permenhan-6-2023', 'permenhan-12-2024'] },
-      { nama: 'Hibah, kawasan hutan, dan perizinan senjata api', items: ['permenhan-5-2023'] }
+      { nama: 'Hibah, kawasan hutan, dan perizinan senjata api', items: ['permenhan-5-2023', 'permenhan-35-2025'] }
     ] },
   { key: 'usaha', nama: 'Ekonomi & Usaha', ikon: '🏭', warna: '#8a6a1d', ket: 'Cipta Kerja, penanaman modal, industri, perdagangan, persaingan usaha, dan ketenagakerjaan',
     sub: [
