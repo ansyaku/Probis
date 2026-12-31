@@ -1431,6 +1431,7 @@
       { id: 'satu-uu-9-2016', level: 'satu-naskah', num: 'UU 9/2016 jo. UU 4/2023', year: 2023, title: 'Susunan Dalam Satu Naskah - Pencegahan dan Penanganan Krisis Sistem Keuangan (UU PPKSK)', sub: 'Satu naskah • 43 angka perubahan (UU 4/2023 Pasal 6 dan 276) distabilo • kotak per pasal yang berubah', ready: true },
       { id: 'perkpk-2-2014', level: 'lainnya', num: 'Peraturan KPK 2/2014', year: 2014, title: 'Pedoman Pelaporan dan Penetapan Status Gratifikasi', sub: '10 hal • 5 BAB • 17 Pasal • konversi Python, teks asli PDF', ready: true },
       { id: 'permendag-16-2025', level: 'lainnya', num: 'Permendag 16/2025', year: 2025, title: 'Kebijakan dan Pengaturan Impor', sub: '119 hal • 25 BAB • 96 Pasal • lampiran (hal 79–119) belum dimuat • mencabut Permendag 36/2023 • konversi Python, teks asli PDF', ready: true },
+      { id: 'permenhan-12-2023', level: 'lainnya', num: 'Permenhan 12/2023', year: 2023, title: 'Doktrin Pertahanan Negara', sub: '3 hal • 4 Pasal • dengan lampiran • batang tubuh saja; lampiran tidak termuat dalam PDF sumber. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'permenhan-17-2023', level: 'lainnya', num: 'Permenhan 17/2023', year: 2023, title: 'Strategi Peperangan Asimetris', sub: '3 hal • 4 Pasal • dengan lampiran • batang tubuh saja; lampiran tidak termuat dalam PDF sumber. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'permenhan-38-2011', level: 'lainnya', num: 'Permenhan 38/2011', year: 2011, title: 'Kebijakan Sistem Informasi Pertahanan Negara', sub: '3 hal • 3 Pasal • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'permenhan-6-2026', level: 'lainnya', num: 'Permenhan 6/2026', year: 2026, title: 'Kebijakan Pemberdayaan Wilayah Pertahanan', sub: '31 hal • 5 Pasal • dengan lampiran • mencabut Permenhan 40/2011 tentang Kebijakan Pemberdayaan Wilayah Pertahanan (belum ada di pustaka). Lampiran berupa teks. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
@@ -3233,6 +3234,7 @@
       { id: 'perpres-100-2020', level: 'perpres', num: 'Perpres 100/2020', year: 2020, title: 'Perubahan Ketiga atas Peraturan Presiden Nomor 19 Tahun 2005 tentang Pembiayaan Sekunder Perumahan', sub: '14 hal • Pasal I dan II (12 angka) • dengan penjelasan • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'perpres-99-2026', level: 'perpres', num: 'Perpres 99/2026', year: 2026, title: 'Kementerian Koordinator Bidang Hilirisasi dan Energi', sub: '18 hal • 8 BAB • 46 Pasal • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'perpres-132-2024', level: 'perpres', num: 'Perpres 132/2024', year: 2024, title: 'Pengelolaan Dana Perkebunan', sub: '18 hal • 34 Pasal • dari pindaian, OCR dibetulkan dengan gambar halaman, belum dikoreksi agy', ready: true },
+      { id: 'perpres-79-2020', level: 'perpres', num: 'Perpres 79/2020', year: 2020, title: 'Perubahan Kedua atas Perpres Nomor 90 Tahun 2012 tentang Badan Intelijen Negara', sub: '8 hal • Pasal I–II • perubahan kedua atas Perpres 90/2012. Naskah hasil pindaian: OCR Apple Vision, dicocokkan dengan lapisan teks PDF. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'perpres-17-2011', level: 'perpres', num: 'Perpres 17/2011', year: 2011, title: 'Komisi Kepolisian Nasional', sub: '18 hal • 7 BAB • 45 Pasal • mencabut Perpres 17/2005 tentang Komisi Kepolisian Nasional. Naskah PDF hasil pindaian; di-OCR dengan Tesseract, dikoreksi sebagian.', ready: true },
       { revoked: true, id: 'perpres-12-2013', level: 'perpres', num: 'Perpres 12/2013', year: 2013, title: 'Jaminan Kesehatan', sub: '39 hal • 12 BAB • 47 Pasal • dicabut oleh Perpres 82/2018 tentang Jaminan Kesehatan. Perubahan-perubahannya (Perpres 111/2013, 19/2016, 28/2016) belum ada di pustaka. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'perpres-108-2013', level: 'perpres', num: 'Perpres 108/2013', year: 2013, title: 'Bentuk dan Isi Laporan Pengelolaan Program Jaminan Sosial', sub: '12 hal • 2 BAB • 9 Pasal • dengan lampiran • lampiran (kerangka laporan) berupa teks. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
@@ -3700,7 +3702,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261231-263`;
+        s.src = `data/${folder}/${id}.js?v=20261231-265`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3949,6 +3951,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-288"></script>
+  <script src="assets/topik.js?p=20261230-289"></script>
 </body>
 </html>
