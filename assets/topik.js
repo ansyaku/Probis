@@ -301,7 +301,7 @@ window.TOPIK = [
       { nama: 'Standar pelayanan dan SOP administrasi pemerintahan', items: ['permenpanrb-15-2014', 'permenpanrb-35-2012'] },
       { nama: 'Pertahanan negara', items: ['uu-23-2019', 'uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025', 'permenhan-13-2025', 'permenhan-16-2019', 'permenhan-6-2026'] },
       { nama: 'Kepolisian Negara', items: ['uu-2-2002', 'uu-5-2026', 'perkap-1-2009', 'perkap-5-2024', 'perpres-17-2011', 'pp-2-2003', 'perkap-6-2019', 'perpol-8-2021', 'perkap-12-2009', 'perpol-2-2024', 'perpol-7-2022'] },
-      { nama: 'Tata kelola pengawasan intern dan SPIP', items: ['pmk-109-2021', 'kmk-1-km9-2025', 'kmk-296-2010', 'perbpkp-3-2026'] },
+      { nama: 'Tata kelola pengawasan intern dan SPIP', items: ['pmk-109-2021', 'kmk-1-km9-2025', 'kmk-296-2010', 'perbpkp-3-2026', 'perbpkp-5-2021'] },
       { nama: 'Perencanaan, pelaksanaan, dan tindak lanjut pengawasan', items: ['kep-275-ij-2017', 'kep-53-ij-2018', 'kep-175-ij-2018', 'kep-176-ij-2018', 'per-6-ij-2020', 'per-6-ij-2021', 'per-5-ij-2021', 'per-11-ij-2022'] },
       { nama: 'Audit', items: ['per-8-ij-2015', 'per-1-ij-2021', 'per-14-ij-2022', 'per-5-ij-2017', 'per-9-ij-2014', 'kep-131-ij-2021', 'per-10-ij-2014', 'kep-201-ij-2021', 'perpres-5-2014', 'kepmenaker-145-2026'] },
       { nama: 'Pemeriksaan dan forensik', items: ['per-1-ij-2022', 'per-1-ij-2016', 'kep-93-ij-2026'] },
