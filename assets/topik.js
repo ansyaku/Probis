@@ -177,7 +177,7 @@ window.TOPIK = [
       { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011', 'uu-4-2016', 'satu-pp-25-2020', 'pp-25-2020', 'pp-21-2024', 'pmk-111-2021', 'permenpupr-16-2021', 'permenpupr-14-2021', 'pp-12-2021', 'pp-13-2021'] },
       { nama: 'Perumahan MBR dan kemudahan pembiayaan perumahan', items: [, 'permenpkp-1-2026', 'satu-permenpkp-5-2025', 'permenpkp-5-2025', 'permenpkp-2-2026', 'satu-permenpkp-9-2025', 'permenpkp-9-2025', 'permenpkp-11-2025', 'permenpkp-7-2026', 'permenpkp-4-2026', 'permenpkp-8-2026'] },
       { nama: 'Bangunan gedung dan jasa konstruksi', items: ['permenpupr-14-2017', 'uu-28-2002', 'uu-2-2017', 'pp-22-2020', 'permenpu-24-2008', 'permenpu-26-2008', 'pp-16-2021', 'pp-14-2021'] },
-      { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021'] }
+      { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021', 'permenaker-14-2025'] }
     ] },
   { key: 'pertanian', nama: 'Pertanian & Perkebunan', ikon: '🌾', warna: '#5a7a1e', ket: 'Budi daya pertanian, lahan pertanian pangan, perkebunan dan kelapa sawit, serta pupuk bersubsidi',
     sub: [
@@ -248,7 +248,7 @@ window.TOPIK = [
   { key: 'pariwisata', nama: 'Pariwisata', ikon: '🏝️', warna: '#1f7a7a', ket: 'Kepariwisataan, destinasi, usaha dan standar pariwisata, serta tata kelola Kementerian Pariwisata',
     sub: [
       { nama: 'Undang-undang kepariwisataan', items: ['uu-18-2025'] },
-      { nama: 'Perencanaan, data, dan tata kelola kepariwisataan', items: ['permenpar-1-2026', 'permenpar-2-2025', 'permenpar-3-2026', 'permenpar-10-2019', 'permenpar-6-2026', 'permenpar-21-2016'] },
+      { nama: 'Perencanaan, data, dan tata kelola kepariwisataan', items: ['permenpar-1-2026', 'permenpar-2-2025', 'permenpar-3-2026', 'permenpar-10-2019', 'permenpar-6-2026', 'permenpar-21-2016', 'permenpar-10-2016'] },
       { nama: 'Destinasi dan pengembangan wisata', items: ['permenparekraf-5-2020', 'permen-kp-14-2016', 'permenpar-2-2017', 'permenpar-7-2016', 'permenpar-5-2017', 'permenparekraf-2-2020', 'permen-kp-47-2016'] },
       { nama: 'Usaha, standar, sertifikasi, dan perizinan pariwisata', items: ['permenpar-13-2015', 'permenpar-18-2015', 'permenpar-16-2019', 'permenpar-4-2025', 'permenparekraf-18-2021'] }
     ] },
@@ -270,7 +270,7 @@ window.TOPIK = [
       { nama: 'Impor, ekspor, dan neraca komoditas', items: ['satu-perpres-61-2024', 'perpres-61-2024', 'perpres-7-2025', 'permendag-18-2025', 'permendag-31-2025', 'permendag-11-2026', 'permendag-15-2026', 'permendag-16-2026', 'permendag-37-2026', 'permendag-17-2026'] },
       { nama: 'Minyak goreng rakyat dan DMO', items: ['permendag-43-2025', 'permendag-20-2026', 'kepmendag-2397-2025', 'kepmendag-334-2026', 'kepdirjen-pdn-3-2026'] },
       { nama: 'Persaingan usaha dan perlindungan konsumen', items: ['satu-uu-5-1999', 'uu-5-1999', 'uu-8-1999'] },
-      { nama: 'Ketenagakerjaan', items: ['uu-27-2026', 'uu-2-2004'] },
+      { nama: 'Ketenagakerjaan', items: ['uu-27-2026', 'uu-2-2004', 'permenaker-14-2025'] },
       { nama: 'UMKM dan Kredit Usaha Rakyat (KUR)', items: ['satu-permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2022', 'permenko-perekonomian-1-2023', 'permenko-perekonomian-7-2024', 'permenko-perekonomian-7-2025', 'permenko-perekonomian-12-2025', 'permenko-perekonomian-2-2021', 'permen-kp-2-2026'] }
     ] },
   { key: 'hukum', nama: 'Hukum, Tata Kelola & Pengawasan Intern', ikon: '⚖️', warna: '#5c4a3d', ket: 'Hukum pidana, hukum perdata dan dagang, pemberantasan korupsi, administrasi pemerintahan, pengadaan, pertahanan, dan pengawasan intern Kemenkeu',
