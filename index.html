@@ -3243,6 +3243,7 @@
       { id: 'perpres-99-2026', level: 'perpres', num: 'Perpres 99/2026', year: 2026, title: 'Kementerian Koordinator Bidang Hilirisasi dan Energi', sub: '18 hal • 8 BAB • 46 Pasal • konversi Codex dari pindaian, belum dikoreksi agy', ready: true },
       { id: 'perpres-132-2024', level: 'perpres', num: 'Perpres 132/2024', year: 2024, title: 'Pengelolaan Dana Perkebunan', sub: '18 hal • 34 Pasal • dari pindaian, OCR dibetulkan dengan gambar halaman, belum dikoreksi agy', ready: true },
       { id: 'perpres-90-2012', level: 'perpres', num: 'Perpres 90/2012', year: 2012, title: 'Badan Intelijen Negara', sub: '23 hal • 8 BAB • 62 Pasal • diubah dengan Perpres 73/2017 dan Perpres 79/2020. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
+      { id: 'satu-perpres-90-2012', level: 'satu-naskah', num: 'Perpres 90/2012 jo. 73/2017 jo. 79/2020', year: 2012, title: 'Susunan Dalam Satu Naskah - Peraturan Presiden Nomor 90 Tahun 2012 tentang Badan Intelijen Negara', sub: 'Satu naskah • konsolidasi tidak resmi', ready: true },
       { id: 'perpres-73-2017', level: 'perpres', num: 'Perpres 73/2017', year: 2017, title: 'Perubahan atas Perpres Nomor 90 Tahun 2012 tentang Badan Intelijen Negara', sub: '9 hal • Pasal I–II • mengubah Perpres 90/2012. Naskah hasil pindaian: OCR Apple Vision, dicocokkan dengan lapisan teks PDF. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'perpres-67-2013', level: 'perpres', num: 'Perpres 67/2013', year: 2013, title: 'Koordinasi Intelijen Negara', sub: '9 hal • 7 BAB • 17 Pasal • naskah hasil pindaian: OCR Apple Vision, dicocokkan dengan lapisan teks PDF. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'perpres-79-2020', level: 'perpres', num: 'Perpres 79/2020', year: 2020, title: 'Perubahan Kedua atas Perpres Nomor 90 Tahun 2012 tentang Badan Intelijen Negara', sub: '8 hal • Pasal I–II • perubahan kedua atas Perpres 90/2012. Naskah hasil pindaian: OCR Apple Vision, dicocokkan dengan lapisan teks PDF. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
@@ -3713,7 +3714,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261231-278`;
+        s.src = `data/${folder}/${id}.js?v=20261231-279`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3962,6 +3963,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-296"></script>
+  <script src="assets/topik.js?p=20261230-297"></script>
 </body>
 </html>
