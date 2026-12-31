@@ -73,14 +73,14 @@ window.TOPIK = [
       { nama: 'Defisit, risiko, dan lindung nilai', items: ['pp-23-2003', 'pmk-36-2017'] },
       { nama: 'Penjaminan pemerintah', items: ['perpres-82-2015', 'perpres-103-2020', 'pmk-69-2023'] },
       { nama: 'Obligasi dan sukuk daerah', items: ['pmk-87-2024'] },
-      { nama: 'Kerja sama pemerintah dan badan usaha (KPBU)', items: ['perpres-38-2015', 'pmk-68-2024', 'perpres-3-2016', 'perpres-82-2015', 'satu-pmk-223-2012', 'pmk-223-2012', 'pmk-170-2018', 'pmk-260-2016', 'permen-ppn-6-2022', 'permen-ppn-9-2025'] }
+      { nama: 'Kerja sama pemerintah dan badan usaha (KPBU)', items: ['perpres-38-2015', 'pmk-68-2024', 'perpres-3-2016', 'perpres-82-2015', 'satu-pmk-223-2012', 'pmk-223-2012', 'pmk-170-2018', 'pmk-260-2016', 'permen-ppn-6-2022', 'permen-ppn-9-2025', 'permen-ppn-7-2023'] }
     ] },
   { key: 'perencanaan', nama: 'Perencanaan & Penganggaran', ikon: '📊', warna: '#4a6b2f', ket: 'Perencanaan pembangunan nasional, RPJMN dan RKP, penganggaran, standar biaya, dan PNBP',
     sub: [
       { nama: 'Perencanaan pembangunan nasional', items: ['uu-25-2004', 'pp-17-2017', 'pp-20-2004', 'pp-39-2006', 'pp-40-2006', 'perpres-12-2025', 'permen-ppn-4-2026', 'satu-perpres-3-2016', 'perpres-3-2016', 'permen-ppn-4-2025', 'permen-ppn-6-2019', 'permen-ppn-1-2025'] },
       { nama: 'Rencana kerja K/L dan sinkronisasi perencanaan dan penganggaran', items: ['permen-ppn-3-2024', 'permen-ppn-6-2026', 'permen-ppn-1-2021'] },
       { nama: 'Pemantauan, evaluasi, dan manajemen risiko pembangunan', items: ['permen-ppn-11-2024', 'permen-ppn-1-2023'] },
-      { nama: 'Tujuan Pembangunan Berkelanjutan (TPB/SDGs) dan rencana aksi nasional', items: ['permen-ppn-6-2024', 'permen-ppn-1-2024'] },
+      { nama: 'Tujuan Pembangunan Berkelanjutan (TPB/SDGs) dan rencana aksi nasional', items: ['permen-ppn-6-2024', 'permen-ppn-1-2024', 'permen-ppn-1-2026'] },
       { nama: 'Penganggaran dan pelaksanaan anggaran', items: ['pmk-62-2023', 'pmk-107-2024', 'pmk-41-2026', 'pmk-73-2025', 'pmk-139-2024', 'pmk-23-2021', 'satu-pmk-127-2020', 'pmk-127-2020', 'kmk-191-2026'] },
       { nama: 'Standar biaya', items: ['pmk-54-2026', 'kmk-296-2026', 'pmk-3-2026'] },
       { nama: 'Penerimaan negara bukan pajak', items: ['uu-9-2018', 'pp-44-2025', 'pp-19-2025', 'pmk-212-2021', 'pmk-64-2026', 'pmk-51-2023', 'satu-pmk-118-2019', 'pmk-118-2019', 'pmk-45-2024', 'pmk-27-2024', 'pmk-94-2024', 'pmk-17-2022', 'pp-76-2020', 'pmk-115-2025', 'satu-pmk-179-2022', 'pmk-179-2022', 'pmk-12-2022'] }
