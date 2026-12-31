@@ -177,7 +177,7 @@ window.TOPIK = [
       { nama: 'Perkotaan dan permukiman', items: ['uu-20-2011', 'uu-1-2011', 'uu-4-2016', 'satu-pp-25-2020', 'pp-25-2020', 'pp-21-2024', 'pmk-111-2021', 'permenpupr-16-2021', 'permenpupr-14-2021', 'pp-12-2021', 'pp-13-2021'] },
       { nama: 'Perumahan MBR dan kemudahan pembiayaan perumahan', items: [, 'permenpkp-1-2026', 'satu-permenpkp-5-2025', 'permenpkp-5-2025', 'permenpkp-2-2026', 'satu-permenpkp-9-2025', 'permenpkp-9-2025', 'permenpkp-11-2025', 'permenpkp-7-2026', 'permenpkp-4-2026', 'permenpkp-8-2026'] },
       { nama: 'Bangunan gedung dan jasa konstruksi', items: ['permenpupr-14-2017', 'uu-28-2002', 'uu-2-2017', 'pp-22-2020', 'permenpu-24-2008', 'permenpu-26-2008', 'pp-16-2021', 'pp-14-2021'] },
-      { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021', 'permenaker-14-2025'] }
+      { nama: 'Perizinan berusaha berbasis risiko', items: ['pp-28-2025', 'pp-5-2021', 'permenaker-14-2025', 'permenpar-6-2025'] }
     ] },
   { key: 'pertanian', nama: 'Pertanian & Perkebunan', ikon: '🌾', warna: '#5a7a1e', ket: 'Budi daya pertanian, lahan pertanian pangan, perkebunan dan kelapa sawit, serta pupuk bersubsidi',
     sub: [
@@ -248,9 +248,9 @@ window.TOPIK = [
   { key: 'pariwisata', nama: 'Pariwisata', ikon: '🏝️', warna: '#1f7a7a', ket: 'Kepariwisataan, destinasi, usaha dan standar pariwisata, serta tata kelola Kementerian Pariwisata',
     sub: [
       { nama: 'Undang-undang kepariwisataan', items: ['uu-18-2025'] },
-      { nama: 'Perencanaan, data, dan tata kelola kepariwisataan', items: ['permenpar-1-2026', 'permenpar-2-2025', 'permenpar-3-2026', 'permenpar-10-2019', 'permenpar-6-2026', 'permenpar-21-2016', 'permenpar-10-2016', 'permenparekraf-1-2023'] },
+      { nama: 'Perencanaan, data, dan tata kelola kepariwisataan', items: ['permenpar-1-2026', 'permenpar-2-2025', 'permenpar-3-2026', 'permenpar-10-2019', 'permenpar-6-2026', 'permenpar-21-2016', 'permenpar-10-2016', 'permenparekraf-1-2023', 'permenpar-7-2025'] },
       { nama: 'Destinasi dan pengembangan wisata', items: ['permenparekraf-5-2020', 'permen-kp-14-2016', 'permenpar-2-2017', 'permenpar-7-2016', 'permenpar-5-2017', 'permenparekraf-2-2020', 'permen-kp-47-2016', 'permenparekraf-9-2021'] },
-      { nama: 'Usaha, standar, sertifikasi, dan perizinan pariwisata', items: ['permenpar-13-2015', 'permenpar-18-2015', 'permenpar-16-2019', 'permenpar-4-2025', 'permenparekraf-18-2021'] }
+      { nama: 'Usaha, standar, sertifikasi, dan perizinan pariwisata', items: ['permenpar-13-2015', 'permenpar-18-2015', 'permenpar-16-2019', 'permenpar-4-2025', 'permenparekraf-18-2021', 'permenpar-6-2025'] }
     ] },
   { key: 'pertahanan', nama: 'Pertahanan', ikon: '🛡️', warna: '#4a5a3a', ket: 'Pertahanan negara, pengadaan alat peralatan pertahanan, dan penyelenggaraan di lingkungan Kementerian Pertahanan dan TNI',
     sub: [
