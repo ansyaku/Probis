@@ -255,8 +255,8 @@ window.TOPIK = [
   { key: 'pertahanan', nama: 'Pertahanan', ikon: '🛡️', warna: '#4a5a3a', ket: 'Pertahanan negara, pengadaan alat peralatan pertahanan, dan penyelenggaraan di lingkungan Kementerian Pertahanan dan TNI',
     sub: [
       { nama: 'Undang-undang pertahanan dan TNI', items: ['uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025', 'uu-23-2019'] },
-      { nama: 'Pengadaan alat peralatan pertahanan dan keamanan', items: ['permenhan-10-2022'] },
-      { nama: 'Penelitian, standardisasi, sertifikasi, dan pemeliharaan alpalhankam', items: [] },
+      { nama: 'Pengadaan alat peralatan pertahanan dan keamanan', items: ['permenhan-10-2022', 'permenhan-22-2025'] },
+      { nama: 'Penelitian, standardisasi, sertifikasi, dan pemeliharaan alpalhankam', items: ['permenhan-17-2022'] },
       { nama: 'Telekomunikasi, sistem informasi, dan keamanan siber pertahanan', items: ['permenhan-37-2025'] },
       { nama: 'Prajurit, kesehatan, dan kesejahteraan', items: ['permenhan-6-2023', 'permenhan-12-2024'] },
       { nama: 'Hibah, kawasan hutan, dan perizinan senjata api', items: ['permenhan-5-2023', 'permenhan-35-2025', 'permenhan-13-2025'] }
