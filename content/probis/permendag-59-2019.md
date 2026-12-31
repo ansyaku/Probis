@@ -76,7 +76,9 @@ Beberapa ketentuan dalam Peraturan Menteri Perdagangan Nomor 24 Tahun 2018 tenta
 
 5. Barang adalah barang mentah, barang setengah jadi, atau barang jadi.
 
-6. Barang asal Indonesia (Indonesia originating goods) adalah Barang yang berasal dari Indonesia yang telah memenuhi Ketentuan Asal Barang Indonesia (Rules of Origin of Indonesia). 6A. Nomor Induk Berusaha yang selanjutnya disingkat NIB adalah identitas Pelaku Usaha yang diterbitkan oleh Lembaga Online Single Submission setelah Pelaku Usaha melakukan pendaftaran.
+6. Barang asal Indonesia (Indonesia originating goods) adalah Barang yang berasal dari Indonesia yang telah memenuhi Ketentuan Asal Barang Indonesia (Rules of Origin of Indonesia).
+
+6A. Nomor Induk Berusaha yang selanjutnya disingkat NIB adalah identitas Pelaku Usaha yang diterbitkan oleh Lembaga Online Single Submission setelah Pelaku Usaha melakukan pendaftaran.
 
 7. Hak Akses adalah hak yang diberikan untuk melakukan interaksi dengan sistem elektronik yang berdiri sendiri atau dengan jaringan.
 
