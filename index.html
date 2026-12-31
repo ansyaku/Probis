@@ -1671,6 +1671,8 @@
             { id: 'permentan-2-2026', level: 'lainnya', num: 'Permentan 2/2026', year: 2026, title: 'Pedoman Umum Pengelolaan Bantuan Pemerintah Lingkup Kementerian Pertanian', sub: '19 hal • 9 BAB • 44 Pasal • 2 lampiran dimuat • konversi Python, teks asli PDF; lampiran disalin agy', ready: true },
       { id: 'permentan-17-2026', level: 'lainnya', num: 'Permentan 17/2026', year: 2026, title: 'Perubahan atas Permentan Nomor 11 Tahun 2026 tentang Pemasukan dan Pengeluaran Bahan Pakan Asal Tumbuhan', sub: '3 hal • Pasal I–II • konversi Python dari teks PDF, belum dikoreksi', ready: true },
       { id: 'permentan-11-2026', level: 'lainnya', num: 'Permentan 11/2026', year: 2026, title: 'Pemasukan dan Pengeluaran Bahan Pakan Asal Tumbuhan ke dan dari Wilayah Negara Republik Indonesia', sub: '40 hal • 73 Pasal • dengan lampiran • konversi Python dari teks PDF, belum dikoreksi; tabel lampiran perlu dicek dengan PDF', ready: true },
+      { id: 'permentan-6-2025', level: 'lainnya', num: 'Permentan 6/2025', year: 2025, title: 'Perubahan atas Permentan Nomor 05-PERMENTAN-KB.410-1-2018 tentang Pembukaan dan/atau Pengolahan Lahan Perkebunan Tanpa Membakar', sub: '24 hal • Pasal I–II • dengan lampiran • teks asli PDF, konversi Python belum dikoreksi; tabel lampiran perlu dicek dengan PDF', ready: true },
+      { id: 'permentan-5-2018', level: 'lainnya', num: 'Permentan 05/PERMENTAN/KB.410/1/2018', year: 2018, title: 'Pembukaan dan/atau Pengolahan Lahan Perkebunan Tanpa Membakar', sub: '19 hal • 8 BAB • 37 Pasal • dengan lampiran • teks asli PDF, dirapikan Claude; diubah dengan Permentan 6/2025. Lampiran I–V tidak termuat dalam PDF sumber', ready: true },
       { id: 'permentan-22-2021', level: 'lainnya', num: 'Permentan 22/2021', year: 2021, title: 'Praktik Hortikultura yang Baik', sub: '31 hal • 6 BAB • 70 Pasal • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'permentan-4-2026', level: 'lainnya', num: 'Permentan 4/2026', year: 2026, title: 'Produksi, Sertifikasi, dan Pengawasan Peredaran Benih Hortikultura', sub: '21 hal • 6 BAB • 57 Pasal • mencabut Permentan 23/2021 tentang Pembenihan Hortikultura. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'permentan-70-2014', level: 'lainnya', num: 'Permentan 70/2014', year: 2014, title: 'Pedoman Perizinan Usaha Budidaya Hortikultura', sub: '19 hal • 8 BAB • 45 Pasal • dengan lampiran • nomor lengkap 70/Permentan/PD.200/6/2014. Lampiran ditampilkan sebagai gambar halaman. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
@@ -3729,7 +3731,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20270101-2`;
+        s.src = `data/${folder}/${id}.js?v=20270101-4`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3978,6 +3980,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-308"></script>
+  <script src="assets/topik.js?p=20261230-309"></script>
 </body>
 </html>
