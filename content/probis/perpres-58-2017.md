@@ -5,7 +5,7 @@ nomor: "Perpres Nomor 58 Tahun 2017"
 tahun: 2017
 judul: "Perubahan atas Perpres Nomor 3 Tahun 2016 tentang Percepatan Pelaksanaan Proyek Strategis Nasional"
 status: "Berlaku"
-catatan: "Disusun dari PDF pindaian (OCR Apple Vision), dirapikan Claude • lampiran daftar Proyek Strategis Nasional (13 hal, PDF terpisah) belum dimuat"
+catatan: "Disusun dari PDF pindaian (OCR Apple Vision), dirapikan Claude • lampiran daftar Proyek Strategis Nasional (13 hal, PDF terpisah) ditampilkan sebagai gambar halaman"
 sumber_pdf: "Perpres Nomor 58 Tahun 2017 - Perubahan atas Perpres Nomor 3 Tahun 2016 tentang Percepatan Pelaksanaan Proyek Strategis Nasional.pdf"
 halaman: 8
 ---
@@ -150,3 +150,33 @@ SEKRETARIAT KABINET RI
 Deputi Bidang Perekonomian,
 
 Agustina Murbaningsih
+
+## LAMPIRAN
+
+*Lampiran daftar Proyek Strategis Nasional (PDF terpisah, 13 halaman) berupa tabel; ditampilkan sebagai gambar halaman.*
+
+![Lampiran halaman 1](assets/images/perpres-58-2017-lampiran-hal-1.png)
+
+![Lampiran halaman 2](assets/images/perpres-58-2017-lampiran-hal-2.png)
+
+![Lampiran halaman 3](assets/images/perpres-58-2017-lampiran-hal-3.png)
+
+![Lampiran halaman 4](assets/images/perpres-58-2017-lampiran-hal-4.png)
+
+![Lampiran halaman 5](assets/images/perpres-58-2017-lampiran-hal-5.png)
+
+![Lampiran halaman 6](assets/images/perpres-58-2017-lampiran-hal-6.png)
+
+![Lampiran halaman 7](assets/images/perpres-58-2017-lampiran-hal-7.png)
+
+![Lampiran halaman 8](assets/images/perpres-58-2017-lampiran-hal-8.png)
+
+![Lampiran halaman 9](assets/images/perpres-58-2017-lampiran-hal-9.png)
+
+![Lampiran halaman 10](assets/images/perpres-58-2017-lampiran-hal-10.png)
+
+![Lampiran halaman 11](assets/images/perpres-58-2017-lampiran-hal-11.png)
+
+![Lampiran halaman 12](assets/images/perpres-58-2017-lampiran-hal-12.png)
+
+![Lampiran halaman 13](assets/images/perpres-58-2017-lampiran-hal-13.png)
