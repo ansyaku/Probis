@@ -258,7 +258,7 @@ window.TOPIK = [
       { nama: 'Pengadaan alat peralatan pertahanan dan keamanan', items: ['permenhan-10-2022', 'permenhan-22-2025'] },
       { nama: 'Penelitian, standardisasi, sertifikasi, dan pemeliharaan alpalhankam', items: ['permenhan-17-2022'] },
       { nama: 'Telekomunikasi, sistem informasi, dan keamanan siber pertahanan', items: ['permenhan-37-2025', 'permenhan-7-2023', 'permenhan-21-2023'] },
-      { nama: 'Prajurit, kesehatan, dan kesejahteraan', items: ['permenhan-6-2023', 'permenhan-12-2024'] },
+      { nama: 'Prajurit, kesehatan, dan kesejahteraan', items: ['permenhan-6-2023', 'permenhan-12-2024', 'permenhan-11-2021', 'permenhan-18-2020'] },
       { nama: 'Hibah, kawasan hutan, dan perizinan senjata api', items: ['permenhan-5-2023', 'permenhan-35-2025', 'permenhan-13-2025'] }
     ] },
   { key: 'usaha', nama: 'Ekonomi & Usaha', ikon: '🏭', warna: '#8a6a1d', ket: 'Cipta Kerja, penanaman modal, industri, perdagangan, persaingan usaha, dan ketenagakerjaan',
