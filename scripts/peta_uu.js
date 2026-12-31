@@ -183,7 +183,10 @@ const CABUT_MANUAL = { 'pp-79-2014': { oleh: 'pp-40-2025', label: 'PP 79/2014' }
   // Permenkes bernomor gaya lama .../MENKES/PER/.../tahun, juga belum dikenali pola rujukan.
   'permenkes-1691-2011': { oleh: 'permenkes-11-2017', label: 'Permenkes 1691/MENKES/PER/VIII/2011', tentang: 'Keselamatan Pasien Rumah Sakit', jenis: 'permen' },
   'permenkes-269-2008': { oleh: 'permenkes-24-2022', label: 'Permenkes 269/MENKES/PER/III/2008', tentang: 'Rekam Medis', jenis: 'permen' },
-  'kepmenkes-394-2019': { oleh: 'kepmenkes-304-2026', label: 'Kepmenkes HK.01.07/MENKES/394/2019', tentang: 'PNPK Tata Laksana Stroke', jenis: 'permen' } };
+  'kepmenkes-394-2019': { oleh: 'kepmenkes-304-2026', label: 'Kepmenkes HK.01.07/MENKES/394/2019', tentang: 'PNPK Tata Laksana Stroke', jenis: 'permen'  },
+  // Permendes belum dikenali pola rujukan; dicatat dari pasal pencabutan Permendes PDT 3/2025 dan 13/2025.
+  'permendes-4-2023': { oleh: 'permendes-3-2025', label: 'Permendes PDTT 4/2023', tentang: 'Perubahan Kedua atas Permendes PDTT 18/2019 tentang Pedoman Umum Pendampingan Masyarakat Desa', jenis: 'permen' },
+  'permendes-6-2023': { oleh: 'permendes-13-2025', label: 'Permendes PDTT 6/2023', tentang: 'Perubahan atas Permendes PDTT 21/2020 tentang Pedoman Umum Pembangunan Desa dan Pemberdayaan Masyarakat Desa', jenis: 'permen' } };
 for (const [id, v] of Object.entries(CABUT_MANUAL)) if (!cabut.has(id) && katalog.has(v.oleh)) cabut.set(id, v);
 // Pencabutan oleh peraturan yang belum ada di pustaka (dicatat dari status JDIH yang dikirim pemilik).
 const CABUT_LUAR = {
