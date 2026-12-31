@@ -2054,6 +2054,7 @@
             { id: 'padg-24-2024', level: 'lainnya', num: 'PADG 24/2024', year: 2024, title: 'Keamanan Sistem Informasi dan Ketahanan Siber bagi Penyelenggara Sistem Pembayaran, Pelaku Pasar Uang dan Pasar Valuta Asing, serta Pihak Lain yang Diatur dan Diawasi Bank Indonesia', sub: '40 hal • 11 BAB • 132 Pasal • teks asli PDF', ready: true },
       { id: 'satu-padg-24-2024', level: 'satu-naskah', num: 'PADG 24/2024 jo. 29/2026', year: 2026, title: 'Susunan Dalam Satu Naskah - PADG Keamanan Sistem Informasi dan Ketahanan Siber bagi Penyelenggara Sistem Pembayaran, Pelaku Pasar Uang dan Pasar Valuta Asing, serta Pihak Lain yang Diatur dan Diawasi Bank Indonesia', sub: 'Satu naskah • perubahan PADG 29/2026', ready: true },
             { id: 'seojk-29-2022', level: 'lainnya', num: 'SEOJK 29/SEOJK.03/2022', year: 2022, title: 'Ketahanan dan Keamanan Siber bagi Bank Umum', sub: '111 hal • 6 lampiran • 15 tabel • teks asli PDF', ready: true },
+      { id: 'seojk-26-2016', level: 'lainnya', num: 'SEOJK 26/2016', year: 2016, title: 'Kewajiban Penyediaan Modal Minimum sesuai Profil Risiko dan Pemenuhan Capital Equivalency Maintained Assets', sub: '23 hal • dengan lampiran • teks asli PDF, konversi Python belum dikoreksi; tabel lampiran perlu dicek dengan PDF', ready: true },
       { id: 'seojk-11-2019', level: 'lainnya', num: 'SEOJK 11/2019', year: 2019, title: 'Penerapan Fungsi Kepatuhan bagi Bank Pembiayaan Rakyat Syariah', sub: '9 hal • teks asli PDF, konversi Python belum dikoreksi', ready: true },
             { id: 'permen-esdm-26-2018', level: 'lainnya', num: 'Permen ESDM 26/2018', year: 2018, title: 'Pelaksanaan Kaidah Pertambangan yang Baik dan Pengawasan Pertambangan Mineral dan Batubara', sub: '46 hal • IX BAB • 61 Pasal • mencabut Permen ESDM 2/2013, 7/2014, 38/2014 dan 3 Kepmen • konversi Python dari teks asli PDF, dirapikan Claude', ready: true },
             { id: 'permenpanrb-15-2014', level: 'lainnya', num: 'Permenpan RB 15/2014', year: 2014, title: 'Pedoman Standar Pelayanan', sub: '14 hal • 5 Pasal • lampiran pedoman (12 hal) • mencabut Permenpan RB 36/2012 • konversi Python dari teks asli PDF, dirapikan Claude', ready: true },
@@ -2237,6 +2238,7 @@
       { id: 'pojk-2-2018', level: 'lainnya', num: 'POJK 2/POJK.03/2018', year: 2018, title: 'Penetapan Bank Sistemik dan Capital Surcharge', sub: '17 hal • 6 BAB • 18 Pasal • dengan penjelasan • dicabut POJK 5/2024', ready: true, revoked: true },
       { id: 'pojk-5-2024', level: 'lainnya', num: 'POJK 5/2024', year: 2024, title: 'Penetapan Status Pengawasan dan Penanganan Permasalahan Bank Umum', sub: '78 hal • 7 BAB • 140 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'pojk-22-2026', level: 'lainnya', num: 'POJK 22/2026', year: 2026, title: 'Perubahan atas POJK Nomor 5 Tahun 2024 tentang Penetapan Status Pengawasan dan Penanganan Permasalahan Bank Umum', sub: '18 hal • Pasal I dan II • dengan penjelasan dan lampiran • konversi Python, teks asli PDF', ready: true },
+      { id: 'pojk-4-2016', level: 'lainnya', num: 'POJK 4/2016', year: 2016, title: 'Penilaian Tingkat Kesehatan Bank Umum', sub: '27 hal • 7 BAB • 19 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'pojk-27-2022', level: 'lainnya', num: 'POJK 27/2022', year: 2022, title: 'Perubahan Kedua atas POJK Nomor 11-POJK.03-2016 tentang Kewajiban Penyediaan Modal Minimum Bank Umum', sub: '15 hal • Pasal I–II • dengan penjelasan • perubahan kedua atas POJK 11/POJK.03/2016. Teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'pojk-35-2024', level: 'lainnya', num: 'POJK 35/2024', year: 2024, title: 'Perizinan dan Kelembagaan Dana Pensiun', sub: '128 hal • 11 BAB • 163 Pasal • dengan penjelasan • dengan lampiran • teks asli PDF, konversi Python belum dikoreksi; lampiran formulir dikonversi sebagai teks, cocokkan tata letaknya dengan PDF. Mencabut antara lain POJK 9/POJK.05/2014 dan POJK 15/POJK.05/2019 (Pasal 162); berlaku 3 bulan sejak diundangkan.', ready: true },
       { id: 'pojk-8-2018', level: 'lainnya', num: 'POJK 8/POJK.05/2018', year: 2018, title: 'Pendanaan Dana Pensiun', sub: '72 hal • 11 BAB • 81 Pasal • dengan penjelasan • teks asli PDF, konversi Python belum dikoreksi. Dicabut oleh POJK 27 Tahun 2023 tentang Penyelenggaraan Usaha Dana Pensiun (Pasal 180).', ready: true },
@@ -3664,7 +3666,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20261231-213`;
+        s.src = `data/${folder}/${id}.js?v=20261231-215`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -3913,6 +3915,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-262"></script>
+  <script src="assets/topik.js?p=20261230-263"></script>
 </body>
 </html>
