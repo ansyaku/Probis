@@ -245,6 +245,22 @@ window.TOPIK = [
       { nama: 'Pemajuan kebudayaan', items: ['uu-5-2017', 'pp-87-2021'] },
       { nama: 'Cagar budaya', items: ['uu-11-2010', 'pp-1-2022'] }
     ] },
+  { key: 'pariwisata', nama: 'Pariwisata', ikon: '🏝️', warna: '#1f7a7a', ket: 'Kepariwisataan, destinasi, usaha dan standar pariwisata, serta tata kelola Kementerian Pariwisata',
+    sub: [
+      { nama: 'Undang-undang kepariwisataan', items: [] },
+      { nama: 'Perencanaan, data, dan tata kelola kepariwisataan', items: [] },
+      { nama: 'Destinasi dan pengembangan wisata', items: [] },
+      { nama: 'Usaha, standar, sertifikasi, dan perizinan pariwisata', items: [] }
+    ] },
+  { key: 'pertahanan', nama: 'Pertahanan', ikon: '🛡️', warna: '#4a5a3a', ket: 'Pertahanan negara, pengadaan alat peralatan pertahanan, dan penyelenggaraan di lingkungan Kementerian Pertahanan dan TNI',
+    sub: [
+      { nama: 'Undang-undang pertahanan dan TNI', items: ['uu-3-2002', 'satu-uu-34-2004', 'uu-34-2004', 'uu-3-2025', 'uu-23-2019'] },
+      { nama: 'Pengadaan alat peralatan pertahanan dan keamanan', items: [] },
+      { nama: 'Penelitian, standardisasi, sertifikasi, dan pemeliharaan alpalhankam', items: [] },
+      { nama: 'Telekomunikasi, sistem informasi, dan keamanan siber pertahanan', items: [] },
+      { nama: 'Prajurit, kesehatan, dan kesejahteraan', items: [] },
+      { nama: 'Hibah, kawasan hutan, dan perizinan senjata api', items: [] }
+    ] },
   { key: 'usaha', nama: 'Ekonomi & Usaha', ikon: '🏭', warna: '#8a6a1d', ket: 'Cipta Kerja, penanaman modal, industri, perdagangan, persaingan usaha, dan ketenagakerjaan',
     sub: [
       { nama: 'Cipta Kerja', items: ['satu-uu-11-2020', 'uu-11-2020', 'perpu-2-2022', 'uu-6-2023', 'pp-9-2021'] },
