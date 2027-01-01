@@ -24,24 +24,21 @@ aside{position:sticky;top:64px;align-self:start;height:calc(100vh - 82px);displa
 .tabs button.on{color:var(--tosca);border-bottom-color:var(--tosca)}
 .pane{flex:1;overflow:auto;padding:8px 8px 20px}
 .pane[hidden]{display:none}
-.toc ul{list-style:none}
-.toc ul ul{margin-left:13px;border-left:1px solid var(--border);padding-left:4px}
-.toc li.tutup>ul{display:none}
-.toc .r{display:flex;align-items:flex-start;gap:2px}
-.toc .cr{flex:none;width:20px;height:22px;border:0;background:none;color:var(--sub);cursor:pointer;font-size:11px;transition:transform .15s}
-.toc li.tutup>.r .cr{transform:rotate(-90deg)}
-.toc .cr.kosong{visibility:hidden}
-.toc a{flex:1;display:block;padding:3px 6px;border-radius:6px;color:var(--text);text-decoration:none;font-size:13.2px;line-height:1.35}
-.toc a:hover{background:var(--muted)}
-.toc a.aktif,.toc .l1>.r a.aktif{background:var(--tosca);color:#fff}
-.toc .l1>.r a{font-weight:800;color:var(--tosca);text-transform:uppercase;font-size:12px;letter-spacing:.05em;padding-top:8px}
-.toc .l2>.r a{font-weight:700}
-.toc .l4>.r a{color:var(--sub);font-size:12.6px}
-.toc .l4>.r a::before{content:"📄 ";font-size:11px}
-.toc .l5>.r a{color:var(--sub);font-size:12.6px}
-.toc .n{font-size:11px;color:var(--sub);background:var(--muted);border-radius:8px;padding:0 6px;margin-left:4px;white-space:nowrap}
-.toc a.aktif .n{background:rgba(255,255,255,.2);color:#fff}
-.toc li.sembunyi{display:none}
+.ak-kel{font-size:11.5px;font-weight:800;color:var(--sub);text-transform:uppercase;letter-spacing:.06em;margin:14px 6px 5px}
+.ak-kel:first-child{margin-top:6px}
+a.ak{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:6px 9px;margin:2px 0;border-radius:8px;text-decoration:none;color:var(--text);font-size:13.6px;line-height:1.35;border:1px solid transparent}
+a.ak:hover{background:var(--muted)}
+a.ak b{font-weight:650;color:var(--tosca)}
+a.ak .n{flex:none;font-size:11px;color:var(--sub);background:var(--muted);border-radius:8px;padding:0 6px}
+a.ak .lp{display:block;font-size:11px;color:var(--sub);font-weight:400}
+a.ak.aktif{background:var(--tosca);border-color:var(--tosca)}
+a.ak.aktif b,a.ak.aktif .lp{color:#fff}
+a.ak.aktif .n{background:rgba(255,255,255,.2);color:#fff}
+a.ak.sembunyi,.ak-kel.sembunyi,details.ak-bt.sembunyi{display:none}
+details.ak-bt summary{cursor:pointer;list-style:none}
+details.ak-bt summary::-webkit-details-marker{display:none}
+details.ak-bt summary::after{content:" ▸";font-size:11px}
+details.ak-bt[open] summary::after{content:" ▾"}
 .bm-kosong{color:var(--sub);font-size:13.5px;padding:14px 10px;line-height:1.6}
 .bm{border:1px solid var(--border);border-radius:10px;padding:9px 10px;margin:6px 2px;background:#fff}
 .bm .jd{display:flex;gap:6px;align-items:flex-start}
@@ -79,14 +76,6 @@ aside{position:sticky;top:64px;align-self:start;height:calc(100vh - 82px);displa
 .hs .s{font-size:13px;margin-top:2px;color:#2d4a47}
 .hs mark,.isi mark.hl{background:#ffe58a;color:inherit;border-radius:2px;padding:0 1px}
 .isi mark.hl.kini{background:#ff9f43;outline:2px solid #ff9f43}
-.cepat{padding:16px 20px;margin-top:14px}
-.cepat h2{font-size:15px;color:var(--tosca);margin-bottom:8px}
-.cepat .kel{font-size:12px;font-weight:700;color:var(--sub);text-transform:uppercase;letter-spacing:.05em;margin:12px 0 6px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:8px}
-.grid a{display:block;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:9px 11px;text-decoration:none;color:var(--text)}
-.grid a:hover{border-color:var(--tosca);box-shadow:0 0 0 1px var(--tosca)}
-.grid a b{display:block;font-size:14px;color:var(--tosca)}
-.grid a span{font-size:12px;color:var(--sub)}
 /* ---------- naskah ---------- */
 .isi{isolation:isolate;margin-top:14px;padding:22px 34px 40px;font-size:var(--fs);line-height:1.75}
 .isi h1{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--tosca);border-radius:10px;padding:10px 16px;margin:34px 0 18px}
@@ -118,15 +107,15 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
 .isi hr{border:0;border-top:2px dashed var(--border);margin:26px 0}
 .isi blockquote{font-size:13.5px;line-height:1.6;background:#fff;border:1px solid #cfdedb;border-radius:4px;padding:22px 26px;margin:14px 0 22px;max-width:860px}
 /* Formulir: dua lembar kertas bertumpuk + penjepit di atas */
-.isi>blockquote{position:relative;margin:38px 22px 34px 6px;padding:34px 30px 26px;border-color:#d9e3e1;border-radius:3px;
+.isi>blockquote,.fp>blockquote{position:relative;margin:38px 22px 34px 6px;padding:34px 30px 26px;border-color:#d9e3e1;border-radius:3px;
   background:linear-gradient(#fff,#fff) padding-box;
   box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 24px rgba(10,107,102,.10)}
-.isi>blockquote::before{content:"";position:absolute;inset:0;z-index:-1;background:#fbfdfc;border:1px solid #d3dfdc;border-radius:3px;transform:translate(9px,9px) rotate(1.1deg);box-shadow:0 8px 20px rgba(10,107,102,.10)}
-.isi>blockquote::after{content:"";position:absolute;top:-17px;left:50%;width:112px;height:30px;margin-left:-56px;border-radius:8px 8px 5px 5px;
+.isi>blockquote::before,.fp>blockquote::before{content:"";position:absolute;inset:0;z-index:-1;background:#fbfdfc;border:1px solid #d3dfdc;border-radius:3px;transform:translate(9px,9px) rotate(1.1deg);box-shadow:0 8px 20px rgba(10,107,102,.10)}
+.isi>blockquote::after,.fp>blockquote::after{content:"";position:absolute;top:-17px;left:50%;width:112px;height:30px;margin-left:-56px;border-radius:8px 8px 5px 5px;
   background:linear-gradient(180deg,#d9e1e0 0%,#aeb9b7 45%,#8f9b99 55%,#c3ccca 100%);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -2px 3px rgba(0,0,0,.18),0 3px 5px rgba(0,0,0,.18)}
-.isi>blockquote>.klip-lubang{position:absolute;top:-24px;left:50%;width:42px;height:16px;margin-left:-21px;border:5px solid #9aa6a4;border-bottom:0;border-radius:12px 12px 0 0}
-.isi>blockquote>.klip-lubang+*{margin-top:0}
+.isi>blockquote>.klip-lubang,.fp>blockquote>.klip-lubang{position:absolute;top:-24px;left:50%;width:42px;height:16px;margin-left:-21px;border:5px solid #9aa6a4;border-bottom:0;border-radius:12px 12px 0 0}
+.isi blockquote>.klip-lubang+*{margin-top:0}
 .isi>blockquote::selection{background:#ffe58a}
 .isi blockquote p{text-align:left}
 .isi blockquote>:first-child{margin-top:0}.isi blockquote>:last-child{margin-bottom:0}
@@ -138,10 +127,24 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
 .isi table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.5}
 .isi th,.isi td{border:1px solid var(--border);padding:7px 10px;text-align:left;vertical-align:top}
 .isi th{background:var(--tosca);color:#fff}
+.isi blockquote th{background:none;color:inherit;font-weight:400;border-color:#eef4f3}
 .isi blockquote th:empty{display:none}
 .isi blockquote table:has(th:empty) thead{display:none}
 .isi blockquote td{border-color:#eef4f3}
 .isi .bagan{border:1px dashed var(--border);border-radius:8px;padding:10px 14px;color:var(--sub);font-size:13.5px;background:var(--bg)}
+/* Dua kolom: ketentuan | contoh naskah */
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:22px;align-items:start;margin:6px 0 30px}
+.duo .ket{min-width:0}
+.duo .ket>.label-kol,.contoh>.label-kol{font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--sub);margin-bottom:8px}
+.contoh{isolation:isolate;position:sticky;top:132px;max-height:calc(100vh - 146px);overflow:auto;background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:12px 10px 4px 14px}
+.ftab{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:4px}
+.ftab button{font:inherit;font-size:12.3px;line-height:1.3;text-align:left;border:1px solid var(--border);background:#fff;color:var(--tosca);border-radius:8px;padding:4px 9px;cursor:pointer;max-width:100%}
+.ftab button:hover{border-color:var(--tosca)}
+.ftab button.on{background:var(--tosca);color:#fff;border-color:var(--tosca)}
+.ftab button i{font-style:normal;font-weight:800;margin-right:4px}
+.fp[hidden]{display:none}
+.fp>h4{margin-top:12px}
+.fp>blockquote{margin-left:2px;margin-right:16px}
 .kilat{animation:kilat 1.6s ease}
 @keyframes kilat{0%{background:#ffe58a}100%{}}
 #toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--text);color:#fff;font-size:13.5px;padding:8px 16px;border-radius:9px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:99}
@@ -157,8 +160,10 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
   .isi blockquote{padding:14px 12px}
   header small{display:none}
   #stat{display:none}
+  .duo{grid-template-columns:1fr}
+  .contoh{position:static;max-height:none}
 }
-@media print{header,aside,.cari-bar,.cepat,.aksi,#lanjut{display:none!important}.wrap{display:block}.isi{border:0}}
+@media print{.contoh{position:static;max-height:none}.fp[hidden]{display:block}.ftab{display:none}header,aside,.cari-bar,.aksi,#lanjut{display:none!important}.wrap{display:block}.isi{border:0}}
 </style>
 </head>
 <body>
@@ -169,15 +174,15 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
 
 <div class="wrap">
   <aside id="aside">
-    <div class="tabs"><button id="tab-isi" class="on" onclick="tab('isi')">📑 Daftar Isi</button><button id="tab-bm" onclick="tab('bm')">★ Bookmark <span id="nbm"></span></button></div>
-    <div class="pane toc" id="pane-isi"></div>
+    <div class="tabs"><button id="tab-isi" class="on" onclick="tab('isi')">⚡ Akses Cepat</button><button id="tab-bm" onclick="tab('bm')">★ Bookmark <span id="nbm"></span></button></div>
+    <div class="pane" id="pane-isi"></div>
     <div class="pane" id="pane-bm" hidden></div>
   </aside>
 
   <main>
     <section class="kartu hero">
       <h1>Pedoman Tata Naskah Dinas di Lingkungan Kementerian Keuangan</h1>
-      <p class="sub">PMK Nomor 164/PMK.01/2021: batang tubuh (8 BAB, 64 Pasal) dan lampiran lengkap (susunan, format, dan pengelolaan naskah dinas). Cari kata apa saja di kotak bawah, buka bagian lewat Daftar Isi, dan tandai bagian yang sering dipakai dengan ☆.</p>
+      <p class="sub">PMK Nomor 164/PMK.01/2021: batang tubuh (8 BAB, 64 Pasal) dan lampiran lengkap (susunan, format, dan pengelolaan naskah dinas). Cari kata apa saja di kotak bawah, buka jenis naskah lewat Akses Cepat (ketentuan di kiri, contoh naskah di kanan), dan tandai bagian yang sering dipakai dengan ☆.</p>
       <div class="chips" id="chips"></div>
       <button id="lanjut" hidden></button>
     </section>
@@ -192,7 +197,6 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
       <div id="hasil" hidden></div>
     </div>
 
-    <section class="kartu cepat" id="cepat"></section>
     <article class="kartu isi" id="isi"></article>
   </main>
 </div>
@@ -291,6 +295,7 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
   md = md.replace(/\n## BAB I\b/, '\n# Batang Tubuh\n\n## BAB I');
   $('#isi').innerHTML = render(md);
   const byId = Object.fromEntries(H.map(h => [h.id, h]));
+  const norm0 = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   const jalur = h => { const p=[]; for(let x=h.induk;x;x=x.induk) p.unshift(x.label); return p.join(' › '); };
 
   // ---------- indeks teks per bagian ----------
@@ -306,32 +311,49 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
 
   // ---------- chips & akses cepat ----------
   $('#chips').innerHTML = `<span class="chip">✓ Berlaku</span><span class="chip">${DATA.halaman} halaman</span><span class="chip">${H.filter(h=>/^pasal-/.test(h.id)).length} Pasal</span><span class="chip">${H.filter(h=>h.lv===4).length} contoh format</span><span class="chip b" title="${attr(DATA.catatan)}">Lampiran disalin AI dari PDF, belum dicocokkan manusia</span>`;
-  const kartu = h => `<a href="#${h.id}"><b>${esc(h.label.replace(/^[A-H]\. /,''))}</b><span>${h.nFormat ? h.nFormat+' format' : esc(jalur(h).split(' › ').pop().replace(/^([IVX]+)\. .*/, 'Lampiran $1'))}</span></a>`;
   const lam = r => byId['lampiran-'+r];
-  const grup = (judul, hs) => hs.length ? `<div class="kel">${judul}</div><div class="grid">${hs.map(kartu).join('')}</div>` : '';
-  $('#cepat').innerHTML = '<h2>⚡ Akses cepat</h2>'
-    + grup('Naskah dinas arahan (Lampiran II)', lam('ii').anak)
-    + grup('Naskah dinas korespondensi (Lampiran III)', lam('iii').anak)
-    + grup('Naskah dinas khusus (Lampiran IV)', lam('iv').anak)
-    + grup('Ketentuan yang sering dicari (Lampiran I, V, VI)', [...lam('i').anak, ...lam('v').anak, ...lam('vi').anak]);
+  const pendek = h => h.label.replace(/^[A-H]\. /,'').replace(/^\d{1,2}\. /,'');
 
-  // ---------- daftar isi ----------
-  function pohon(list){
-    return '<ul>' + list.map(h => {
-      const ada = h.anak.length > 0, n = h.nFormat ? `<span class="n">${h.nFormat} format</span>` : (h.lv===2 && /^bab-/.test(h.id) ? `<span class="n">${h.anak.length} pasal</span>` : '');
-      return `<li class="l${h.lv}${ada && h.lv>=2 ? ' tutup' : ''}" data-id="${h.id}"><div class="r"><button class="cr${ada?'':' kosong'}" aria-label="buka/tutup">▼</button><a href="#${h.id}">${esc(h.label)}${n}</a></div>${ada ? pohon(h.anak) : ''}</li>`;
-    }).join('') + '</ul>';
-  }
-  $('#pane-isi').innerHTML = pohon(H.filter(h => h.lv===1));
-  $('#pane-isi').addEventListener('click', e => {
-    const c = e.target.closest('.cr'); if (c) { c.closest('li').classList.toggle('tutup'); return; }
-    if (e.target.closest('a') && innerWidth <= 900) $('#aside').classList.remove('buka');
+  // ---------- dua kolom: ketentuan | contoh naskah ----------
+  H.filter(h => h.lv===3 && h.nFormat).forEach(h => {
+    const h3 = document.getElementById(h.id), ket = [], fmt = [];
+    let el = h3.nextElementSibling;
+    while (el && !/^H[1-3]$/.test(el.tagName)) { const n = el.nextElementSibling; if (el.tagName==='H4') fmt.push([el]); else if (fmt.length) fmt[fmt.length-1].push(el); else ket.push(el); el = n; }
+    const duo = document.createElement('div'); duo.className = 'duo';
+    const k = document.createElement('div'); k.className = 'ket'; k.innerHTML = '<div class="label-kol">📋 Ketentuan</div>'; ket.forEach(e => k.append(e));
+    const c = document.createElement('div'); c.className = 'contoh';
+    const jenis = norm0(pendek(h));
+    const tb = fmt.map((f,n) => { let t = byId[f[0].id].label; const nt = norm0(t); if (nt.startsWith(jenis)) t = t.slice(jenis.length).trim(); t = t ? t[0].toUpperCase()+t.slice(1) : 'Umum'; return `<button data-f="${n}" class="${n?'':'on'}" title="${attr(byId[f[0].id].label)}"><i>${n+1}</i>${esc(t)}</button>`; }).join('');
+    c.innerHTML = `<div class="label-kol">🗂️ Contoh naskah (${fmt.length})</div>` + (fmt.length>1 ? `<div class="ftab">${tb}</div>` : '');
+    fmt.forEach((f,n) => { const d = document.createElement('div'); d.className = 'fp'; d.dataset.f = n; if (n) d.hidden = true; f.forEach(e => d.append(e)); c.append(d); });
+    duo.append(k, c); h3.after(duo);
   });
-  const liToc = id => $('#pane-isi').querySelector(`li[data-id="${id}"]`);
-  function bukaJalur(id){ for (let h=byId[id]; h; h=h.induk) { const li = liToc(h.id); if (li && h.id!==id) li.classList.remove('tutup'); } }
+  function pilihFormat(fp){
+    const c = fp.closest('.contoh'); c.querySelectorAll('.fp').forEach(x => x.hidden = x!==fp);
+    c.querySelectorAll('.ftab button').forEach(b => b.classList.toggle('on', b.dataset.f===fp.dataset.f));
+  }
+  const tampakkan = el => { const fp = el && el.closest('.fp'); if (fp && fp.hidden) pilihFormat(fp); };
+  $('#isi').addEventListener('click', e => { const b = e.target.closest('.ftab button'); if (!b) return; const c = b.closest('.contoh'); pilihFormat(c.querySelector(`.fp[data-f="${b.dataset.f}"]`)); c.scrollTop = 0; });
+
+  // ---------- panel kiri: akses cepat ----------
+  const item = (h, lp) => `<a class="ak" href="#${h.id}" data-id="${h.id}"><span><b>${esc(pendek(h))}</b>${lp ? `<span class="lp">${esc(lp)}</span>` : ''}</span>${h.nFormat ? `<span class="n">${h.nFormat} format</span>` : ''}</a>`;
+  const kel = (judul, isi) => `<div class="ak-kel">${judul}</div>` + isi;
+  const bt = H.filter(h => h.lv===2 && /^bab-/.test(h.id));
+  $('#pane-isi').innerHTML =
+      kel('Naskah dinas arahan', lam('ii').anak.map(h => item(h)).join(''))
+    + kel('Naskah dinas korespondensi', lam('iii').anak.map(h => item(h)).join(''))
+    + kel('Naskah dinas khusus', lam('iv').anak.map(h => item(h)).join(''))
+    + kel('Ketentuan umum naskah dinas', lam('i').anak.map(h => item(h, 'Lampiran I')).join(''))
+    + kel('Pengelolaan naskah dinas', lam('v').anak.map(h => item(h, 'Lampiran V')).join(''))
+    + kel('Jika Nadine gangguan (manual)', lam('vi').anak.map(h => item(h, 'Lampiran VI')).join(''))
+    + `<details class="ak-bt"><summary class="ak-kel">Batang tubuh (8 BAB, 64 Pasal)</summary>${item(byId['pembukaan'])}${bt.map(h => item(h, h.anak.length+' pasal')).join('')}</details>`;
+  $('#pane-isi').addEventListener('click', e => { if (e.target.closest('a') && innerWidth <= 900) $('#aside').classList.remove('buka'); });
+  const AK = {}; $('#pane-isi').querySelectorAll('a.ak').forEach(a => AK[a.dataset.id] = a);
+  const akUntuk = id => { for (let h=byId[id]; h; h=h.induk) if (AK[h.id]) return AK[h.id]; return null; };
+  function bukaJalur(id){ if (id==='pembukaan') return; const a = akUntuk(id); const d = a && a.closest('details'); if (d) d.open = true; }
 
   // ---------- posisi baca: sorot daftar isi, remah roti, simpan terakhir ----------
-  const judulEl = H.map(h => document.getElementById(h.id));
+  const judulEl = H.map(h => document.getElementById(h.id)).filter(el => !el.closest('.contoh'));
   let aktif = null, tSimpan;
   function perbaruiPosisi(){
     let cur = judulEl[0];
@@ -339,8 +361,8 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
     if (!cur || cur.id === aktif) return;
     aktif = cur.id;
     $('#pane-isi').querySelectorAll('a.aktif').forEach(a => a.classList.remove('aktif'));
-    const li = liToc(aktif);
-    if (li) { bukaJalur(aktif); const a = li.querySelector(':scope>.r>a'); a.classList.add('aktif'); if (!$('#pane-isi').hidden) { const p=$('#pane-isi'), r=a.getBoundingClientRect(), pr=p.getBoundingClientRect(); if (r.top<pr.top||r.bottom>pr.bottom) p.scrollTop += r.top - pr.top - pr.height/3; } }
+    const a = akUntuk(aktif);
+    if (a && aktif!=='pembukaan') { bukaJalur(aktif); a.classList.add('aktif'); if (!$('#pane-isi').hidden) { const p=$('#pane-isi'), r=a.getBoundingClientRect(), pr=p.getBoundingClientRect(); if (r.top<pr.top||r.bottom>pr.bottom) p.scrollTop += r.top - pr.top - pr.height/3; } }
     const h = byId[aktif], jj = []; for (let x=h; x; x=x.induk) jj.unshift(`<a href="#${x.id}">${esc(x.label)}</a>`);
     $('#remah').innerHTML = '📍 ' + jj.join(' › ');
     clearTimeout(tSimpan); tSimpan = setTimeout(() => localStorage.setItem('probis_tnd_terakhir', aktif), 800);
@@ -352,7 +374,9 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
 
   function ke(id, kilat=true){
     const el = document.getElementById(id); if (!el) return;
-    bukaJalur(id); el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    bukaJalur(id); tampakkan(el);
+    const c = el.closest('.contoh');
+    if (c) { c.closest('.duo').scrollIntoView({ behavior: 'smooth', block: 'start' }); c.scrollTop = 0; } else el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     history.replaceState(null, '', '#'+id);
     if (kilat) { el.classList.remove('kilat'); void el.offsetWidth; el.classList.add('kilat'); }
   }
@@ -417,17 +441,19 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
     $('#hasil').hidden = false;
   }
   function filterToc(q){
-    const nq = norm(q), semua = $('#pane-isi').querySelectorAll('li');
-    if (nq.length < 2) { semua.forEach(li => li.classList.remove('sembunyi')); return; }
+    const nq = norm(q), semua = $('#pane-isi').querySelectorAll('a.ak');
+    if (nq.length < 2) { $('#pane-isi').querySelectorAll('.sembunyi').forEach(x => x.classList.remove('sembunyi')); return; }
     const cocok = new Set();
     BAGIAN.forEach(b => { if (norm(b.h.teks + ' ' + b.teks).includes(nq)) for (let h=b.h; h; h=h.induk) cocok.add(h.id); });
-    semua.forEach(li => { const ok = cocok.has(li.dataset.id); li.classList.toggle('sembunyi', !ok); if (ok && li.querySelector(':scope>ul')) li.classList.remove('tutup'); });
+    semua.forEach(a => a.classList.toggle('sembunyi', !cocok.has(a.dataset.id)));
+    $('#pane-isi').querySelectorAll('.ak-kel:not(summary)').forEach(k => { let n = k.nextElementSibling, ada = false; while (n && n.matches('a.ak')) { if (!n.classList.contains('sembunyi')) ada = true; n = n.nextElementSibling; } k.classList.toggle('sembunyi', !ada); });
+    const d = $('#pane-isi details'); d.classList.toggle('sembunyi', !d.querySelector('a.ak:not(.sembunyi)')); if (!d.classList.contains('sembunyi')) d.open = true;
   }
   window.loncat = d => {
     if (!MARK.length) return;
     MARK[iMark]?.classList.remove('kini');
     iMark = (iMark + d + MARK.length) % MARK.length;
-    const m = MARK[iMark]; m.classList.add('kini'); bukaJalur(m.closest('#isi > *')?._b?.h.id || '');
+    const m = MARK[iMark]; m.classList.add('kini'); tampakkan(m);
     m.scrollIntoView({ behavior: 'smooth', block: 'center' });
     $('#stat').textContent = `${iMark+1} / ${MARK.length}`;
   };
