@@ -612,5 +612,45 @@ YASONNA H. LAOLY
 
 LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2014 NOMOR 399
 
-*Lampiran (rincian konsumen pengguna dan titik serah Jenis BBM Tertentu, hal. 17–22) belum disalin dan menyusul; sementara lihat PDF asli.*
+## LAMPIRAN
+
+**PERATURAN PRESIDEN REPUBLIK INDONESIA**
+
+**NOMOR 191 TAHUN 2014**
+
+**TENTANG**
+
+**PENYEDIAAN, PENDISTRIBUSIAN DAN HARGA JUAL ECERAN BAHAN BAKAR MINYAK**
+
+**RINCIAN KONSUMEN PENGGUNA DAN TITIK SERAH JENIS BAHAN BAKAR MINYAK TERTENTU**
+
+| Jenis Bahan Bakar Minyak Tertentu | Konsumen Pengguna | | Titik Serah |
+| --- | --- | --- | --- |
+| Minyak Tanah (*Kerosene*) | Rumah Tangga | 1. Untuk Memasak: Rumah tangga pada wilayah yang belum terkonversi *Liquefied Petroleum Gas* (LPG). | Terminal Bahan Bakar Minyak (BBM)/Depot |
+| | | 2. Untuk Penerangan: Rumah tangga pada wilayah yang belum dialiri listrik (distribusi tertutup). | Terminal Bahan Bakar Minyak (BBM)/Depot |
+| | Usaha Mikro | Usaha Mikro pada wilayah yang belum terkonversi LPG. | Terminal BBM/Depot |
+| | Usaha Perikanan | Untuk memasak dan penerangan di perahu nelayan kecil pada wilayah yang belum terkonversi LPG. | Terminal BBM/Depot |
+| Minyak Solar (*Gas Oil*) | Usaha Mikro | Mesin-mesin perkakas yang motor penggeraknya menggunakan Minyak Solar untuk keperluan usaha mikro. Pembelian dilakukan dengan verifikasi dan surat rekomendasi dari Kepala SKPD Kabupaten/Kota yang membidangi Usaha Mikro. | Penyalur |
+| | Usaha Perikanan | 1. Nelayan yang menggunakan kapal ikan Indonesia dengan ukuran maksimum 30 (tiga puluh) GT yang terdaftar di Kementerian Kelautan dan Perikanan, SKPD Provinsi/Kabupaten/Kota yang membidangi perikanan dengan verifikasi dan surat rekomendasi dari Pelabuhan Perikanan atau Kepala SKPD Provinsi/Kabupaten/Kota yang membidangi perikanan sesuai dengan kewenangannya masing-masing. | Penyalur |
+| | | 2. Pembudi Daya Ikan Skala Kecil (kincir) dengan verifikasi dan surat rekomendasi dari SKPD Kabupaten/Kota yang membidangi perikanan. | Penyalur |
+| | Usaha Pertanian | Petani/kelompok tani/Usaha Pelayanan Jasa Alat Mesin Pertanian yang melakukan usaha tani tanaman pangan, holtikultura, perkebunan dengan luas maksimal 2 (dua) Hektare, dan peternakan dengan menggunakan mesin pertanian dengan verifikasi dan rekomendasi dari Lurah/Kepala Desa/Kepala SKPD Kabupaten/Kota yang membidangi pertanian. | Penyalur |
+| Minyak Solar (*Gas Oil*) | Transportasi | 1. Kendaraan bermotor perseorangan di jalan untuk angkutan orang atau barang dengan tanda nomor kendaraan berwarna dasar hitam dengan tulisan putih. | Penyalur |
+| | | 2. Kendaraan bermotor umum di jalan untuk angkutan orang atau barang dengan tanda nomor kendaraan berwarna dasar kuning dengan tulisan hitam, kecuali mobil barang untuk pengangkutan hasil kegiatan perkebunan dan pertambangan dengan jumlah roda lebih dari 6 (enam) buah. | Penyalur |
+| | | 3. Semua jenis kendaraan untuk pelayanan umum antara lain mobil *ambulance*, mobil jenazah, mobil pemadam kebakaran dan mobil pengangkut sampah. | Penyalur |
+| | | 4. Transportasi air yang menggunakan motor tempel dan diusahakan oleh Warga Negara Indonesia atau Badan Hukum Indonesia yang digunakan untuk angkutan umum/perseorangan dengan verifikasi dan rekomendasi dari Lurah/Kepala Desa/Kepala SKPD Kabupaten/Kota yang membidangi transportasi. | Penyalur |
+| | | 5. Sarana transportasi laut berupa kapal berbendera Indonesia dengan trayek dalam negeri berupa angkutan umum penumpang berdasarkan kuota yang ditetapkan oleh Badan Pengatur. | Penyalur |
+| | | 6. Sarana transportasi angkutan umum berupa kapal berbendera Indonesia untuk angkutan sungai, danau dan penyeberangan berdasarkan kuota yang ditetapkan oleh Badan Pengatur. | Penyalur/Terminal BBM/Depot |
+| | | 7. Sarana transportasi angkutan umum berupa kapal pelayaran rakyat/perintis berdasarkan kuota yang ditetapkan oleh Badan Pengatur. | Penyalur/Terminal BBM/Depot |
+| | | 8. Sarana transportasi darat berupa kereta api umum penumpang dan barang berdasarkan kuota yang ditetapkan oleh Badan Pengatur. | Terminal BBM/Depot |
+| Minyak Solar (*Gas Oil*) | Pelayanan Umum | 1. Krematorium dan tempat ibadah untuk proses pembakaran dan/atau penerangan dengan verifikasi dan surat rekomendasi dari Kepala SKPD Kabupaten/Kota yang membidanginya. | Penyalur/Terminal BBM/Depot |
+| | | 2. Panti asuhan dan panti jompo untuk penerangan dengan verifikasi dan surat rekomendasi dari SKPD Kabupaten/Kota yang membidanginya. | Terminal BBM/Depot dan Penyalur |
+| | | 3. Rumah sakit tipe C dan tipe D, dan puskesmas untuk penerangan dengan verifikasi dan surat rekomendasi dari SKPD Kabupaten/Kota yang membidanginya. | Terminal BBM/Depot dan Penyalur |
+
+PRESIDEN REPUBLIK INDONESIA,
+
+ttd.
+
+JOKO WIDODO
+
+*Lampiran tidak diubah oleh Perpres 43/2018, 69/2021, maupun 117/2021.*
 
