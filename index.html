@@ -3169,6 +3169,8 @@
       { id: 'uu-30-2002', level: 'uu-pp', num: 'UU 30/2002', year: 2002, title: 'Komisi Pemberantasan Tindak Pidana Korupsi', sub: '40 hal • XII BAB • 72 Pasal • dengan penjelasan • diubah UU 10/2015 dan UU 19/2019 • konversi Python, belum dikoreksi agy', ready: true },
       { id: 'uu-10-2015', level: 'uu-pp', num: 'UU 10/2015', year: 2015, title: 'Penetapan Perpu 1/2015 tentang Perubahan atas UU 30/2002 (KPK) menjadi UU', sub: '12 hal • 2 Pasal • lampiran Perpu 1/2015 (Pasal 33A, 33B) • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'uu-19-2019', level: 'uu-pp', num: 'UU 19/2019', year: 2019, title: 'Perubahan Kedua atas UU 30/2002 tentang KPK', sub: '43 hal • Pasal I (37 angka) dan II • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
+      { id: 'perkpk-7-2016', level: 'lainnya', num: 'Peraturan KPK 7/2016', year: 2016, title: 'Tata Cara Pendaftaran, Pengumuman, dan Pemeriksaan Harta Kekayaan Penyelenggara Negara', sub: '13 hal • 9 BAB • 24 Pasal • teks asli PDF (Berita Negara), dirapikan Claude.', ready: true },
+      { id: 'perkpk-2-2019', level: 'lainnya', num: 'Peraturan KPK 2/2019', year: 2019, title: 'Pelaporan Gratifikasi', sub: '20 hal • 9 BAB • 34 Pasal • teks asli PDF (Berita Negara), dirapikan Claude.', ready: true },
       { id: 'perkpk-1-2026', level: 'lainnya', num: 'Peraturan KPK 1/2026', year: 2026, title: 'Perubahan atas Peraturan KPK Nomor 2 Tahun 2019 tentang Pelaporan Gratifikasi', sub: '10 hal • Pasal I–II • salinan bertanda tangan elektronik; tanggal dan nomor pengundangan belum tercantum pada naskah sumber.', ready: true },
       { id: 'uu-8-1999', level: 'uu-pp', num: 'UU 8/1999', year: 1999, title: 'Perlindungan Konsumen', sub: '54 hal • XV BAB • 65 Pasal • dengan penjelasan • konversi Python, teks asli PDF', ready: true },
       { id: 'uu-1-2023', level: 'uu-pp', num: 'UU 1/2023', year: 2023, title: 'Kitab Undang-Undang Hukum Pidana (KUHP)', sub: '345 hal • 2 Buku • XLII BAB • 624 Pasal • dengan penjelasan • konversi Python dari pindaian, belum dikoreksi agy', ready: true },
@@ -3793,7 +3795,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20270101-72`;
+        s.src = `data/${folder}/${id}.js?v=20270101-74`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -4042,6 +4044,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-345"></script>
+  <script src="assets/topik.js?p=20261230-346"></script>
 </body>
 </html>
