@@ -5,7 +5,7 @@ nomor: "Permendag Nomor 19 Tahun 2026"
 tahun: 2026
 judul: "Penyelenggaraan Usaha Perdagangan melalui Sistem Elektronik"
 status: "Berlaku"
-catatan: "Mencabut Permendag 31/2023. Batang tubuh saja; lampiran format (hal 37–38) belum dimuat. Konversi Python dari teks asli PDF, dirapikan Claude."
+catatan: "Mencabut Permendag 31/2023. Lampiran format (hal 37–38) disalin agy (Claude Sonnet) dari PDF, belum dicocokkan manusia. Konversi Python dari teks asli PDF, dirapikan Claude."
 sumber_pdf: "Permendag Nomor 19 Tahun 2026 - Penyelenggaraan Usaha Perdagangan melalui Sistem Elektronik.pdf"
 halaman: 38
 ---
@@ -1083,3 +1083,103 @@ Ditandatangani secara elektronik
 DHAHANA PUTRA
 
 BERITA NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR 367
+
+## LAMPIRAN
+
+LAMPIRAN
+PERATURAN MENTERI PERDAGANGAN REPUBLIK INDONESIA
+NOMOR 19 TAHUN 2026
+TENTANG
+PENYELENGGARAAN USAHA PERDAGANGAN MELALUI SISTEM ELEKTRONIK
+
+**FORMAT SURAT PERMOHONAN PENGELUARAN DARI DAFTAR PRIORITAS PENGAWASAN/DAFTAR HITAM SERTA PEMBUKAAN BLOKIR SEMENTARA LAYANAN PPMSE**
+
+I. Format Surat Permohonan Pengeluaran dari Daftar Prioritas Pengawasan/Daftar Hitam\*)
+
+> (Kop Perusahaan)
+>
+> Nomor : (kota), (tanggal, bulan, tahun)
+>
+> Sifat : Penting
+>
+> Lampiran : ... (...) berkas
+>
+> Hal : Permohonan Pengeluaran dari Daftar Prioritas Pengawasan/Daftar Hitam\*)
+>
+> Yth.
+> Direktur Jenderal Perlindungan Konsumen dan Tertib Niaga, Kementerian Perdagangan
+> di
+> Tempat.
+>
+> Bersamaan dengan surat ini, PT (...) mengajukan permohonan untuk dapat dilakukan pengeluaran dari Daftar Prioritas Pengawasan/Daftar Hitam\*) terhadap situs dan/atau aplikasi (...). Sebagai bentuk pemenuhan ketentuan peraturan perundang-undangan di bidang Perdagangan Melalui Sistem Elektronik, kami sampaikan hal-hal sebagai berikut:
+>
+> 1. PT (...) telah memenuhi ketentuan dalam Pasal (...) Peraturan (...), yaitu (...); dan
+>
+> 2. PT (...) berkomitmen untuk mematuhi peraturan perundang-undangan di bidang PMSE.
+>
+> Bersama surat ini kami sampaikan bukti pendukung sebagai lampiran dari surat ini.
+>
+> Demikian disampaikan, atas perhatian Bapak Direktur Jenderal Perlindungan Konsumen dan Tertib Niaga diucapkan terima kasih.
+>
+> Penanggung Jawab Perusahaan,
+>
+> (ttd dan cap perusahaan)
+>
+> (Nama Lengkap)
+>
+> Tembusan:
+>
+> 1. Direktur Jenderal Perdagangan Dalam Negeri, Kementerian Perdagangan;
+>
+> 2. Direktur Tertib Niaga, Kementerian Perdagangan; dan
+>
+> 3. Direktur Perdagangan Melalui Sistem Elektronik dan Perdagangan Jasa, Kementerian Perdagangan.
+
+\*) Pilih salah satu.
+
+II. Format Surat Permohonan Pembukaan Blokir Sementara Layanan PPMSE
+
+> (Kop Perusahaan)
+>
+> Nomor : (kota), (tanggal, bulan, tahun)
+>
+> Sifat : Penting
+>
+> Lampiran : ... (...) berkas
+>
+> Hal : Permohonan Pembukaan Pemblokiran Sementara Layanan PPMSE
+>
+> Yth.
+> Direktur Jenderal Perlindungan Konsumen dan Tertib Niaga, Kementerian Perdagangan
+> di
+> Tempat.
+>
+> Bersamaan dengan surat ini, PT (...) mengajukan permohonan untuk dapat dilakukan pembukaan pemblokiran sementara layanan PPMSE terhadap situs dan/atau aplikasi (...). Sebagai bentuk pemenuhan ketentuan peraturan perundang-undangan di bidang Perdagangan Melalui Sistem Elektronik, kami sampaikan hal-hal sebagai berikut:
+>
+> 1. PT (...) telah memenuhi ketentuan dalam Pasal (...) Peraturan (...), yaitu (...); dan
+>
+> 2. PT (...) berkomitmen untuk mematuhi peraturan perundang-undangan di bidang PMSE.
+>
+> Bersama surat ini kami sampaikan bukti pendukung sebagai lampiran dari surat ini.
+>
+> Demikian disampaikan, atas perhatian Bapak Direktur Jenderal Perlindungan Konsumen dan Tertib Niaga diucapkan terima kasih.
+>
+> Penanggung Jawab Perusahaan,
+>
+> (ttd dan cap perusahaan)
+>
+> (Nama Lengkap)
+>
+> Tembusan:
+>
+> 1. Direktur Jenderal Perdagangan Dalam Negeri, Kementerian Perdagangan;
+>
+> 2. Direktur Tertib Niaga, Kementerian Perdagangan; dan
+>
+> 3. Direktur Perdagangan Melalui Sistem Elektronik dan Perdagangan Jasa, Kementerian Perdagangan.
+
+**MENTERI PERDAGANGAN REPUBLIK INDONESIA,**
+
+ttd.
+
+BUDI SANTOSO
