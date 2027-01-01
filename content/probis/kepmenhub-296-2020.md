@@ -5,7 +5,7 @@ nomor: "KM Menhub Nomor 296 Tahun 2020"
 tahun: 2020
 judul: "Perubahan atas Keputusan Menteri Perhubungan Nomor KP 2128 Tahun 2018 tentang Rencana Induk Perkeretaapian Nasional"
 status: "Berlaku"
-catatan: "Pindaian, disalin dengan OCR (Apple Vision) dan diperiksa terhadap gambar halaman. Tabel matriks asal tujuan (Tabel 3–15) tidak dikonversi (menyusul, antre agy); peta (Gambar 1–16) dipasang sebagai gambar halaman PDF. Tabel program 4.3.2 disusun dari diagram batang: tanda ✓ berarti batang program melewati tahap tersebut."
+catatan: "Pindaian, disalin dengan OCR (Apple Vision) dan diperiksa terhadap gambar halaman. Tabel matriks asal tujuan (Tabel 3–15) disalin agy dari PDF, jumlah tiap baris dicocokkan dengan kolom Oi; peta (Gambar 1–16) dipasang sebagai gambar halaman PDF. Tabel program 4.3.2 disusun dari diagram batang: tanda ✓ berarti batang program melewati tahap tersebut."
 sumber_pdf: "KM Menhub Nomor 296 Tahun 2020 - Perubahan atas KP 2128 Tahun 2018 tentang Rencana Induk Perkeretaapian Nasional.pdf"
 halaman: 89
 ---
@@ -403,11 +403,39 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Tabel 3. Matriks Asal Tujuan Penumpang Pulau Sumatera Tahun 2030**
 
-*(Tabel matriks tidak dikonversi; lihat PDF hal. 20.)*
+| | NAD | Sumut | Sumbar | Riau | Jambi | Sumsel | Bengkulu | Lampung | Babel | Kepri | Oi |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| NAD | 227.000 | 206.000 | 49.000 | 25.000 | 13.000 | 39.000 | 11.000 | 25.000 | 8.000 | 11.000 | 614.000 |
+| Sumut | 311.000 | 583.000 | 104.000 | 109.000 | 21.000 | 108.000 | 25.000 | 66.000 | 14.000 | 19.000 | 1.360.000 |
+| Sumbar | 83.000 | 119.000 | 226.000 | 105.000 | 34.000 | 81.000 | 40.000 | 50.000 | 11.000 | 26.000 | 775.000 |
+| Riau | 829.000 | 2.795.000 | 2.331.000 | 1.056.000 | 312.000 | 807.000 | 376.000 | 430.000 | 75.000 | 333.000 | 9.344.000 |
+| Jambi | 402.000 | 519.000 | 774.000 | 352.000 | 217.000 | 1.297.000 | 182.000 | 532.000 | 83.000 | 113.000 | 4.471.000 |
+| Sumsel | 1.118.000 | 2.203.000 | 1.415.000 | 642.000 | 912.000 | 5.522.000 | 762.000 | 2.257.000 | 487.000 | 204.000 | 15.522.000 |
+| Bengkulu | 247.000 | 484.000 | 721.000 | 328.000 | 141.000 | 837.000 | 244.000 | 496.000 | 77.000 | 48.000 | 3.623.000 |
+| Lampung | 722.000 | 1.432.000 | 914.000 | 374.000 | 409.000 | 2.465.000 | 493.000 | 2.105.000 | 220.000 | 120.000 | 9.254.000 |
+| Babel | 96.000 | 186.000 | 120.000 | 57.000 | 56.000 | 456.000 | 67.000 | 189.000 | 44.000 | 21.000 | 1.292.000 |
+| Kepri | 211.000 | 305.000 | 408.000 | 268.000 | 82.000 | 206.000 | 45.000 | 111.000 | 22.000 | 87.000 | 1.745.000 |
+| Di | 4.246.000 | 8.832.000 | 7.062.000 | 3.316.000 | 2.197.000 | 11.818.000 | 2.245.000 | 6.261.000 | 1.041.000 | 982.000 | 48.000.000 |
+
+*(Disalin agy dari PDF hal. 20.)*
 
 **Tabel 4. Matriks Asal Tujuan Perjalanan Barang Pulau Sumatera Tahun 2030**
 
-*(Tabel matriks tidak dikonversi; lihat PDF hal. 21.)*
+| | NAD | Sumut | Sumbar | Riau | Jambi | Sumsel | Bengkulu | Lampung | Babel | Kepri | Oi |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| NAD | 0 | 47.450.000 | 6.169.000 | 1.926.000 | 687.000 | 3.738.000 | 923.000 | 2.233.000 | 159.000 | 629.000 | 63.914.000 |
+| Sumut | 21.913.000 | 0 | 9.922.000 | 9.074.000 | 1.291.000 | 6.804.000 | 1.678.000 | 3.192.000 | 226.000 | 1.020.000 | 55.120.000 |
+| Sumbar | 3.051.000 | 10.618.000 | 0 | 9.920.000 | 1.823.000 | 3.282.000 | 2.371.000 | 1.960.000 | 140.000 | 1.323.000 | 34.488.000 |
+| Riau | 2.914.000 | 29.742.000 | 30.381.000 | 0 | 1.741.000 | 3.134.000 | 2.264.000 | 1.723.000 | 134.000 | 3.083.000 | 75.116.000 |
+| Jambi | 1.170.000 | 4.761.000 | 6.290.000 | 1.964.000 | 0 | 11.550.000 | 1.157.000 | 2.800.000 | 199.000 | 642.000 | 30.533.000 |
+| Sumsel | 3.844.000 | 15.143.000 | 6.822.000 | 2.130.000 | 6.954.000 | 0 | 3.672.000 | 8.901.000 | 1.528.000 | 706.000 | 49.700.000 |
+| Bengkulu | 440.000 | 1.721.000 | 2.273.000 | 711.000 | 324.000 | 1.695.000 | 0 | 1.013.000 | 75.000 | 83.000 | 8.335.000 |
+| Lampung | 5.361.000 | 16.591.000 | 9.516.000 | 2.732.000 | 3.938.000 | 20.800.000 | 5.121.000 | 0 | 867.000 | 892.000 | 65.818.000 |
+| Babel | 390.000 | 1.200.000 | 690.000 | 218.000 | 288.000 | 3.698.000 | 373.000 | 899.000 | 0 | 74.000 | 7.830.000 |
+| Kepri | 837.000 | 2.903.000 | 3.529.000 | 2.713.000 | 501.000 | 900.000 | 225.000 | 496.000 | 42.000 | 0 | 12.146.000 |
+| Di | 39.920.000 | 130.129.000 | 75.592.000 | 31.388.000 | 17.547.000 | 55.601.000 | 17.784.000 | 23.217.000 | 3.370.000 | 8.452.000 | 403.000.000 |
+
+*(Disalin agy dari PDF hal. 21.)*
 
 **Gambar 1. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Sumatera Tahun 2030**
 
@@ -417,11 +445,31 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Tabel 5. Matriks Asal Tujuan Penumpang Pulau Jawa Tahun 2030**
 
-*(Tabel matriks tidak dikonversi; lihat PDF hal. 23.)*
+| | DKI Jakarta | Jawa Barat | Jawa Tengah | DI Yogyakarta | Jawa Timur | Banten | Oi |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| DKI Jakarta | 60.614.000 | 64.468.000 | 17.782.000 | 3.059.000 | 9.964.000 | 18.085.000 | 173.972.000 |
+| Jawa Barat | 31.356.000 | 139.872.000 | 18.840.000 | 3.241.000 | 10.557.000 | 9.356.000 | 213.222.000 |
+| Jawa Tengah | 9.613.000 | 20.938.000 | 105.999.000 | 8.903.000 | 50.695.000 | 2.869.000 | 199.017.000 |
+| DI Yogyakarta | 2.032.000 | 4.425.000 | 10.938.000 | 3.855.000 | 10.713.000 | 345.000 | 32.308.000 |
+| Jawa Timur | 5.794.000 | 12.619.000 | 54.674.000 | 9.405.000 | 111.139.000 | 1.741.000 | 195.372.000 |
+| Banten | 15.648.000 | 16.643.000 | 4.591.000 | 450.000 | 2.606.000 | 4.671.000 | 44.609.000 |
+| Di | 125.057.000 | 258.965.000 | 212.824.000 | 28.913.000 | 195.674.000 | 37.067.000 | 858.500.000 |
+
+*(Disalin agy dari PDF hal. 23.)*
 
 **Tabel 6. Matriks Asal Tujuan Perjalanan Barang Pulau Jawa Tahun 2030**
 
-*(Tabel matriks tidak dikonversi; lihat PDF hal. 24.)*
+| | DKI Jakarta | Jawa Barat | Jawa Tengah | DI Yogyakarta | Jawa Timur | Banten | Oi |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| DKI Jakarta | 0 | 31.854.000 | 11.849.000 | 1.838.000 | 5.548.000 | 14.878.000 | 65.967.000 |
+| Jawa Barat | 32.257.000 | 0 | 39.722.000 | 6.160.000 | 18.598.000 | 25.038.000 | 121.775.000 |
+| Jawa Tengah | 10.363.000 | 34.302.000 | 0 | 12.469.000 | 82.268.000 | 8.043.000 | 147.445.000 |
+| DI Yogyakarta | 1.106.000 | 3.658.000 | 8.574.000 | 0 | 8.772.000 | 380.000 | 22.490.000 |
+| Jawa Timur | 4.784.000 | 15.834.000 | 82.502.000 | 12.793.000 | 0 | 3.652.000 | 119.565.000 |
+| Banten | 15.755.000 | 26.180.000 | 9.739.000 | 668.000 | 4.416.000 | 0 | 56.758.000 |
+| Di | 64.265.000 | 111.828.000 | 152.386.000 | 33.928.000 | 119.602.000 | 51.991.000 | 534.000.000 |
+
+*(Disalin agy dari PDF hal. 24.)*
 
 **Gambar 2. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Jawa Tahun 2030**
 
@@ -431,11 +479,27 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Tabel 7. Matriks Asal Tujuan Penumpang Pulau Kalimantan Tahun 2030**
 
-*(Tabel matriks tidak dikonversi; lihat PDF hal. 26.)*
+| | Kalimantan Barat | Kalimantan Selatan | Kalimantan Tengah | Kalimantan Timur | Oi |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Kalimantan Barat | 457.000 | 360.000 | 43.000 | 152.000 | 1.012.000 |
+| Kalimantan Selatan | 293.000 | 1.477.000 | 173.000 | 874.000 | 2.817.000 |
+| Kalimantan Tengah | 35.000 | 174.000 | 22.000 | 103.000 | 334.000 |
+| Kalimantan Timur | 122.000 | 862.000 | 101.000 | 752.000 | 1.837.000 |
+| Di | 907.000 | 2.873.000 | 339.000 | 1.881.000 | 6.000.000 |
+
+*(Disalin agy dari PDF hal. 26.)*
 
 **Tabel 8. Matriks Asal Tujuan Perjalanan Barang Pulau Kalimantan Tahun 2030**
 
-*(Tabel matriks tidak dikonversi; lihat PDF hal. 26.)*
+| | Kalimantan Barat | Kalimantan Selatan | Kalimantan Tengah | Kalimantan Timur | Oi |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Kalimantan Barat | 0 | 2.487.000 | 595.000 | 917.000 | 3.999.000 |
+| Kalimantan Selatan | 2.233.000 | 0 | 1.763.000 | 6.459.000 | 10.455.000 |
+| Kalimantan Tengah | 597.000 | 1.966.000 | 0 | 1.050.000 | 3.613.000 |
+| Kalimantan Timur | 768.000 | 5.307.000 | 858.000 | 0 | 6.933.000 |
+| Di | 3.598.000 | 9.760.000 | 3.216.000 | 8.426.000 | 25.000.000 |
+
+*(Disalin agy dari PDF hal. 26.)*
 
 **Gambar 3. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Kalimantan Tahun 2030**
 
@@ -445,11 +509,31 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Tabel 9. Matriks Asal Tujuan Penumpang Pulau Sulawesi Tahun 2030**
 
-*(Tabel matriks tidak dikonversi; lihat PDF hal. 28.)*
+| | Gorontalo | Sulawesi Barat | Sulawesi Selatan | Sulawesi Tengah | Sulawesi Tenggara | Sulawesi Utara | Oi |
+|---|---|---|---|---|---|---|---|
+| Gorontalo | 184.000 | 2.000 | 4.000 | 8.000 | 8.000 | 680.000 | 886.000 |
+| Sulawesi Barat | 37.000 | 93.000 | 357.000 | 144.000 | 77.000 | 88.000 | 796.000 |
+| Sulawesi Selatan | 352.000 | 1.385.000 | 5.294.000 | 377.000 | 1.141.000 | 922.000 | 9.471.000 |
+| Sulawesi Tengah | 73.000 | 62.000 | 42.000 | 95.000 | 51.000 | 41.000 | 364.000 |
+| Sulawesi Tenggara | 58.000 | 26.000 | 98.000 | 40.000 | 676.000 | 213.000 | 1.111.000 |
+| Sulawesi Utara | 601.000 | 4.000 | 10.000 | 4.000 | 25.000 | 2.228.000 | 2.872.000 |
+| Di | 1.305.000 | 1.572.000 | 5.805.000 | 668.000 | 1.978.000 | 4.172.000 | 15.500.000 |
+
+*(Disalin agy dari PDF hal. 28.)*
 
 **Tabel 10. Matriks Asal Tujuan Perjalanan Barang Pulau Sulawesi Tahun 2030**
 
-*(Tabel matriks tidak dikonversi; lihat PDF hal. 29.)*
+| | Gorontalo | Sulawesi Barat | Sulawesi Selatan | Sulawesi Tengah | Sulawesi Tenggara | Sulawesi Utara | Oi |
+|---|---|---|---|---|---|---|---|
+| Gorontalo | 0 | 61.000 | 339.000 | 101.000 | 158.000 | 1.736.000 | 2.395.000 |
+| Sulawesi Barat | 27.000 | 0 | 2.286.000 | 97.000 | 129.000 | 42.000 | 2.581.000 |
+| Sulawesi Selatan | 435.000 | 4.309.000 | 0 | 1.373.000 | 4.195.000 | 2.031.000 | 12.343.000 |
+| Sulawesi Tengah | 102.000 | 215.000 | 1.108.000 | 0 | 211.000 | 69.000 | 1.705.000 |
+| Sulawesi Tenggara | 65.000 | 164.000 | 2.113.000 | 90.000 | 0 | 225.000 | 2.657.000 |
+| Sulawesi Utara | 2.306.000 | 127.000 | 2.159.000 | 92.000 | 635.000 | 0 | 5.319.000 |
+| Di | 2.935.000 | 4.876.000 | 8.005.000 | 1.753.000 | 5.328.000 | 4.103.000 | 27.000.000 |
+
+*(Disalin agy dari PDF hal. 29.)*
 
 **Gambar 4. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Sulawesi Tahun 2030**
 
@@ -459,11 +543,31 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Tabel 11. Matriks Asal Tujuan Penumpang Pulau Papua Tahun 2030**
 
-*(Tabel matriks tidak dikonversi; lihat PDF hal. 31.)*
+| | Sorong | Manokwari | Nabire | Sarmi | Jayapura | Timika | Oi |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Sorong | 27.000 | 25.500 | 24.000 | 27.000 | 115.500 | 16.500 | 235.500 |
+| Manokwari | 19.500 | 18.750 | 30.000 | 117.000 | 55.500 | 14.250 | 255.000 |
+| Nabire | 21.000 | 15.000 | 3.000 | 21.300 | 57.000 | 21.750 | 139.050 |
+| Sarmi | 18.000 | 109.500 | 23.700 | 4.050 | 63.000 | 21.150 | 239.400 |
+| Jayapura | 123.000 | 45.000 | 72.000 | 78.000 | 33.000 | 105.000 | 456.000 |
+| Timika | 28.500 | 30.750 | 23.250 | 23.850 | 64.500 | 4.200 | 175.050 |
+| Di | 237.000 | 244.500 | 175.950 | 271.200 | 388.500 | 182.850 | 1.500.000 |
+
+*(Disalin agy dari PDF hal. 31.)*
 
 **Tabel 12. Matriks Asal Tujuan Perjalanan Barang Pulau Papua Tahun 2030**
 
-*(Tabel matriks tidak dikonversi; lihat PDF hal. 32.)*
+| | Sorong | Manokwari | Nabire | Sarmi | Jayapura | Timika | Oi |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Sorong | 0 | 552.500 | 130.000 | 117.000 | 520.000 | 110.500 | 1.430.000 |
+| Manokwari | 455.000 | 0 | 325.000 | 71.500 | 331.500 | 91.000 | 1.274.000 |
+| Nabire | 65.000 | 260.000 | 0 | 58.500 | 240.500 | 52.000 | 676.000 |
+| Sarmi | 78.000 | 123.500 | 136.500 | 0 | 227.500 | 45.500 | 611.000 |
+| Jayapura | 487.500 | 253.500 | 344.500 | 357.500 | 0 | 364.000 | 1.807.000 |
+| Timika | 84.500 | 104.000 | 143.000 | 149.500 | 221.000 | 0 | 702.000 |
+| Di | 1.170.000 | 1.293.500 | 1.079.000 | 754.000 | 1.540.500 | 663.000 | 6.500.000 |
+
+*(Disalin agy dari PDF hal. 32.)*
 
 **Gambar 5. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Papua Tahun 2030**
 
@@ -473,7 +577,20 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Tabel 13. Matriks Asal Tujuan Penumpang Pulau Bali Tahun 2030**
 
-*(Tabel matriks tidak dikonversi; lihat PDF hal. 34.)*
+| | Jembrana | Buleleng | Bangli | Karangasem | Tabanan | Gianyar | Klungkung | Badung | Denpasar | Di |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Jembrana | 0 | 56.421 | 14.033 | 19.387 | 36.481 | 25.538 | 10.529 | 31.003 | 32.986 | 226.378 |
+| Buleleng | 56.421 | 0 | 75.164 | 107.003 | 125.324 | 108.447 | 48.871 | 135.135 | 125.065 | 781.430 |
+| Bangli | 14.033 | 75.164 | 0 | 84.335 | 80.814 | 199.995 | 84.496 | 101.799 | 101.683 | 742.319 |
+| Karangasem | 19.387 | 107.003 | 84.335 | 0 | 73.924 | 120.924 | 73.983 | 80.079 | 110.469 | 670.104 |
+| Tabanan | 36.481 | 125.324 | 80.814 | 73.924 | 0 | 173.995 | 56.295 | 364.240 | 254.022 | 1.165.095 |
+| Gianyar | 25.538 | 108.447 | 199.995 | 120.924 | 173.995 | 0 | 202.386 | 205.672 | 254.855 | 1.291.812 |
+| Klungkung | 10.529 | 48.871 | 84.496 | 73.983 | 56.295 | 202.386 | 0 | 64.099 | 89.727 | 630.386 |
+| Badung | 31.003 | 135.135 | 101.799 | 80.079 | 364.240 | 205.672 | 64.099 | 0 | 201.792 | 1.183.819 |
+| Denpasar | 32.986 | 125.065 | 101.683 | 110.469 | 254.022 | 254.855 | 201.792 | 89.727 | 0 | 1.170.599 |
+| Di | 226.378 | 781.430 | 742.319 | 670.104 | 1.165.095 | 1.291.812 | 742.451 | 1.071.754 | 1.170.599 | 7.861.942 |
+
+*(Disalin agy dari PDF hal. 34.)*
 
 **Gambar 6. Desire line Perjalanan Penumpang Menggunakan Moda Kereta Api di Pulau Bali Tahun 2030**
 
@@ -483,7 +600,21 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Tabel 14. Matriks Asal Tujuan Penumpang Pulau Batam Tahun 2030**
 
-*(Tabel matriks tidak dikonversi; lihat PDF hal. 36.)*
+| | Tj. Uncang | Bt. Aji | Tambesi | Batamindo | Muka Kng | Batam Ctr | Bt. Ampar | Baloi | Bandaramas | Bandara | Oi |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Tj. Uncang | 0 | 50 | 192 | 110 | 220 | 388 | 582 | 1.201 | 159 | 299 | 3.201 |
+| Bt. Aji | 55 | 0 | 910 | 212 | 505 | 728 | 332 | 692 | 395 | 374 | 4.203 |
+| Tambesi | 230 | 849 | 0 | 411 | 1.060 | 1.947 | 86 | 103 | 691 | 553 | 5.930 |
+| Batamindo | 57 | 151 | 246 | 0 | 164 | 272 | 60 | 52 | 97 | 258 | 1.357 |
+| Muka Kuning | 242 | 526 | 1.034 | 275 | 0 | 780 | 430 | 823 | 489 | 636 | 5.235 |
+| Batam Center | 401 | 825 | 1.960 | 487 | 687 | 0 | 745 | 1.520 | 719 | 719 | 8.063 |
+| Bt. Ampar | 523 | 291 | 90 | 59 | 446 | 755 | 0 | 3.212 | 398 | 674 | 6.448 |
+| Baloi | 964 | 621 | 130 | 55 | 758 | 1.246 | 2.532 | 0 | 726 | 983 | 8.015 |
+| Bandaramas | 149 | 365 | 633 | 185 | 652 | 838 | 395 | 791 | 0 | 383 | 4.391 |
+| Bandara | 434 | 511 | 635 | 424 | 614 | 685 | 744 | 1.038 | 431 | 0 | 5.516 |
+| Di | 3.055 | 4.189 | 5.830 | 2.218 | 5.106 | 7.639 | 5.906 | 9.432 | 4.105 | 4.879 | 52.359 |
+
+*(Disalin agy dari PDF hal. 36.)*
 
 **Gambar 7. Desire line Perjalanan Penumpang Menggunakan Moda Kereta Api di Pulau Batam Tahun 2030**
 
@@ -493,7 +624,15 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Tabel 15. Matriks Asal Tujuan Penumpang Pulau Madura Tahun 2030**
 
-*(Tabel matriks tidak dikonversi; lihat PDF hal. 38.)*
+| | Bangkalan | Sampang | Pamekasan | Sumenep | Oi |
+| --- | --- | --- | --- | --- | --- |
+| Bangkalan | 0 | 171.195 | 98.810 | 88.580 | 358.585 |
+| Sampang | 171.195 | 0 | 329.965 | 177.699 | 678.859 |
+| Pamekasan | 98.810 | 329.965 | 0 | 273.481 | 702.256 |
+| Sumenep | 88.580 | 177.699 | 273.481 | 0 | 539.760 |
+| Di | 358.585 | 678.859 | 702.256 | 539.760 | 2.279.460 |
+
+*(Disalin agy dari PDF hal. 38.)*
 
 **Gambar 8. Desire line Perjalanan Penumpang Menggunakan Moda Kereta Api di Pulau Madura Tahun 2030**
 
