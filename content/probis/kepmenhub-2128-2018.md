@@ -972,7 +972,9 @@ Penggunaan lebar gauge yang berbeda tetap dimungkinkan berdasarkan kajian maupun
 
 **Gambar 17. Rencana Jaringan Kereta Api di Pulau Sulawesi Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 65. Judul gambar tertulis demikian dalam naskah, sedangkan petanya menggambarkan Pulau Papua.)*
+![Gambar 17. Rencana Jaringan Kereta Api di Pulau Sulawesi Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-65.png)
+
+*(Gambar halaman PDF hal. 65. Judul gambar tertulis demikian dalam naskah, sedangkan petanya menggambarkan Pulau Papua.)*
 
 #### 4.3.2. Program Utama Pengembangan Jaringan Jalur dan Jaringan Layanan Perkeretaapian
 
