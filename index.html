@@ -3774,7 +3774,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20270101-52`;
+        s.src = `data/${folder}/${id}.js?v=20270101-53`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -4023,6 +4023,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-334"></script>
+  <script src="assets/topik.js?p=20261230-335"></script>
 </body>
 </html>

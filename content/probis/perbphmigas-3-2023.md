@@ -456,7 +456,7 @@ d. bentuk pembinaan lainnya.
 
 (3) Pengawasan sebagaimana dimaksud pada ayat (1) dilakukan melalui verifikasi:
 
-a.
+a. volume; dan/atau
 
 b. lapangan.
 
