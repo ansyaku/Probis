@@ -5,7 +5,7 @@ nomor: "KP Menhub Nomor 2128 Tahun 2018"
 tahun: 2018
 judul: "Rencana Induk Perkeretaapian Nasional"
 status: "Berlaku, diubah"
-catatan: "Diubah dengan KM Menhub Nomor 296 Tahun 2020 (Lampiran diganti seluruhnya). Pindaian, disalin dengan OCR (Apple Vision) dan diperiksa terhadap gambar halaman. Tabel matriks asal tujuan (Tabel 3–15) dan peta (Gambar 1–17) tidak dikonversi; lihat PDF. Tabel program 4.3.2 disusun dari diagram batang: tanda ✓ berarti batang program melewati tahap tersebut."
+catatan: "Diubah dengan KM Menhub Nomor 296 Tahun 2020 (Lampiran diganti seluruhnya). Pindaian, disalin dengan OCR (Apple Vision) dan diperiksa terhadap gambar halaman. Tabel matriks asal tujuan (Tabel 3–15) tidak dikonversi (menyusul, antre agy); peta (Gambar 1–17) dipasang sebagai gambar halaman PDF. Tabel program 4.3.2 disusun dari diagram batang: tanda ✓ berarti batang program melewati tahap tersebut."
 sumber_pdf: "KP Menhub Nomor 2128 Tahun 2018 - Rencana Induk Perkeretaapian Nasional.pdf"
 halaman: 95
 ---
@@ -411,7 +411,9 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Gambar 1. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Sumatera Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 24.)*
+![Gambar 1. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Sumatera Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-24.png)
+
+*(Gambar halaman PDF hal. 24; peta tidak diketik ulang.)*
 
 **Tabel 5. Matriks Asal Tujuan Penumpang Pulau Jawa Tahun 2030**
 
@@ -423,7 +425,9 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Gambar 2. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Jawa Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 27.)*
+![Gambar 2. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Jawa Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-27.png)
+
+*(Gambar halaman PDF hal. 27; peta tidak diketik ulang.)*
 
 **Tabel 7. Matriks Asal Tujuan Penumpang Pulau Kalimantan Tahun 2030**
 
@@ -435,7 +439,9 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Gambar 3. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Kalimantan Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 29.)*
+![Gambar 3. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Kalimantan Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-29.png)
+
+*(Gambar halaman PDF hal. 29; peta tidak diketik ulang.)*
 
 **Tabel 9. Matriks Asal Tujuan Penumpang Pulau Sulawesi Tahun 2030**
 
@@ -447,7 +453,9 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Gambar 4. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Sulawesi Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 32.)*
+![Gambar 4. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Sulawesi Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-32.png)
+
+*(Gambar halaman PDF hal. 32; peta tidak diketik ulang.)*
 
 **Tabel 11. Matriks Asal Tujuan Penumpang Pulau Papua Tahun 2030**
 
@@ -459,7 +467,9 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Gambar 5. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Papua Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 35.)*
+![Gambar 5. Desire line Perjalanan Penumpang dan Barang Menggunakan Moda Kereta Api di Pulau Papua Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-35.png)
+
+*(Gambar halaman PDF hal. 35; peta tidak diketik ulang.)*
 
 **Tabel 13. Matriks Asal Tujuan Penumpang Pulau Bali Tahun 2030**
 
@@ -467,7 +477,9 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Gambar 6. Desire line Perjalanan Penumpang Menggunakan Moda Kereta Api di Pulau Bali Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 37.)*
+![Gambar 6. Desire line Perjalanan Penumpang Menggunakan Moda Kereta Api di Pulau Bali Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-37.png)
+
+*(Gambar halaman PDF hal. 37; peta tidak diketik ulang.)*
 
 **Tabel 14. Matriks Asal Tujuan Penumpang Pulau Batam Tahun 2030**
 
@@ -475,7 +487,9 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Gambar 7. Desire line Perjalanan Penumpang Menggunakan Moda Kereta Api di Pulau Batam Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 39.)*
+![Gambar 7. Desire line Perjalanan Penumpang Menggunakan Moda Kereta Api di Pulau Batam Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-39.png)
+
+*(Gambar halaman PDF hal. 39; peta tidak diketik ulang.)*
 
 **Tabel 15. Matriks Asal Tujuan Penumpang Pulau Madura Tahun 2030**
 
@@ -483,7 +497,9 @@ Karakteristik perpindahan penumpang dan/ atau barang baik dalam provinsi maupun 
 
 **Gambar 8. Desire line Perjalanan Penumpang Menggunakan Moda Kereta Api di Pulau Madura Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 41.)*
+![Gambar 8. Desire line Perjalanan Penumpang Menggunakan Moda Kereta Api di Pulau Madura Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-41.png)
+
+*(Gambar halaman PDF hal. 41; peta tidak diketik ulang.)*
 
 ### RENCANA KEBUTUHAN PRASARANA PERKERETAAPIAN NASIONAL
 
@@ -615,7 +631,9 @@ Pengembangan jalur kereta api dengan menggunakan lebar gauge yang berbeda sepert
 
 **Gambar 9. Rencana Jaringan Kereta Api di Pulau Sumatera Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 48.)*
+![Gambar 9. Rencana Jaringan Kereta Api di Pulau Sumatera Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-48.png)
+
+*(Gambar halaman PDF hal. 48; peta tidak diketik ulang.)*
 
 2. Pulau Batam
 
@@ -635,7 +653,9 @@ Intergrasi antar jaringan pelayanan dilakukan dengan menggunakan teknologi yang 
 
 **Gambar 10. Rencana Jaringan Kereta Api di Pulau Batam Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 50.)*
+![Gambar 10. Rencana Jaringan Kereta Api di Pulau Batam Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-50.png)
+
+*(Gambar halaman PDF hal. 50; peta tidak diketik ulang.)*
 
 b. Rencana jaringan jalur kereta api di Pulau Jawa, Madura dan Bali
 
@@ -677,11 +697,15 @@ Rencana jaringan jalur kereta api di Pulau Jawa sebagaimana terlihat pada Gambar
 
 **Gambar 11. Rencana Jaringan Kereta Api di Pulau Jawa Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 54.)*
+![Gambar 11. Rencana Jaringan Kereta Api di Pulau Jawa Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-54.png)
+
+*(Gambar halaman PDF hal. 54; peta tidak diketik ulang.)*
 
 **Gambar 12. Rencana Jaringan Kereta Api Cepat di Pulau Jawa Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 55.)*
+![Gambar 12. Rencana Jaringan Kereta Api Cepat di Pulau Jawa Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-55.png)
+
+*(Gambar halaman PDF hal. 55; peta tidak diketik ulang.)*
 
 2. Pulau Madura
 
@@ -699,7 +723,9 @@ Spesifikasi teknis dasar untuk jaringan kereta api di koridor Madura yang dilaku
 
 **Gambar 13. Rencana Jaringan Kereta Api di Pulau Madura Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 57.)*
+![Gambar 13. Rencana Jaringan Kereta Api di Pulau Madura Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-57.png)
+
+*(Gambar halaman PDF hal. 57; peta tidak diketik ulang.)*
 
 3. Pulau Bali
 
@@ -723,7 +749,9 @@ Intergrasi antar jaringan pelayanan dilakukan dengan menggunakan teknologi yang 
 
 **Gambar 14. Rencana Jaringan Kereta Api di Pulau Bali Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 59.)*
+![Gambar 14. Rencana Jaringan Kereta Api di Pulau Bali Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-59.png)
+
+*(Gambar halaman PDF hal. 59; peta tidak diketik ulang.)*
 
 d. Rencana jaringan jalur kereta api di Pulau Kalimantan
 
@@ -749,7 +777,9 @@ Penggunaan lebar gauge yang berbeda tetap dimungkinkan berdasarkan kajian maupun
 
 **Gambar 15. Rencana Jaringan Kereta Api di Pulau Kalimantan Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 61.)*
+![Gambar 15. Rencana Jaringan Kereta Api di Pulau Kalimantan Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-61.png)
+
+*(Gambar halaman PDF hal. 61; peta tidak diketik ulang.)*
 
 e. Rencana jaringan jalur kereta api di Pulau Sulawesi
 
@@ -779,7 +809,9 @@ Penggunaan lebar gauge yang berbeda tetap dimungkinkan berdasarkan kajian maupun
 
 **Gambar 16. Rencana Jaringan Kereta Api di Pulau Sulawesi Tahun 2030**
 
-*(Peta tidak dikonversi; lihat PDF hal. 63.)*
+![Gambar 16. Rencana Jaringan Kereta Api di Pulau Sulawesi Tahun 2030](assets/images/kepmenhub-2128-2018-bagan-63.png)
+
+*(Gambar halaman PDF hal. 63; peta tidak diketik ulang.)*
 
 Rencana jaringan jalur kereta api di Pulau Papua Sasaran pengembangan jaringan jalur kereta api di Pulau Papua adalah untuk menghubungkan wilayah/kota yang mempunyai potensi angkutan penumpang dan/atau angkutan barang dari wilayah sumber daya alam (kawasan tambang, perkebunan dan pertanian) atau kawasan produksi dengan pelabuhan.
 

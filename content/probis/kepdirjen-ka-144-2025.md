@@ -5,7 +5,7 @@ nomor: "Kepdirjen Perkeretaapian Nomor KP-DJKA 144 Tahun 2025"
 tahun: 2025
 judul: "Rencana Strategis Direktorat Jenderal Perkeretaapian Tahun 2025-2029"
 status: "Berlaku"
-catatan: "Naskah keputusan dan Kata Pengantar berupa pindaian (dibaca dengan Apple Vision); isi Renstra dikonversi dari teks dan tabel PDF, dirapikan dan diperiksa oleh Claude. Rumus indikator ditulis ulang sebagai teks. Grafik, peta, dan diagram tidak dikonversi (ada keterangan halaman PDF); daftar isi tidak dimuat."
+catatan: "Naskah keputusan dan Kata Pengantar berupa pindaian (dibaca dengan Apple Vision); isi Renstra dikonversi dari teks dan tabel PDF, dirapikan dan diperiksa oleh Claude. Rumus indikator ditulis ulang sebagai teks. Grafik, peta, dan diagram dipasang sebagai gambar potongan halaman PDF; daftar isi tidak dimuat."
 sumber_pdf: "Kepdirjen Perkeretaapian Nomor KP-144-DJKA-2025 - Rencana Strategis Direktorat Jenderal Perkeretaapian Tahun 2025-2029.pdf"
 halaman: 238
 ---
@@ -322,7 +322,9 @@ Pada Tabel 1.11 menyajikan data jaringan jalur rel kereta api di Indonesia berda
 | Panjang Jalur Kereta Api Eksisting 9.178.201 m | Panjang Jalur Kereta Api Aktif/Beroperasi 6.927.294 m Panjang Jalur Kereta Api Tidak Aktif/Tidak Beroperasi 2.233.207 m | Panjang Jalur Kereta Api di Pulau Sumatera 1.871.088 M Panjang Jalur Kereta Api di Pulau Jawa 4.939.026 M Panjang Jalur Kereta Api Jawa Dan Madura 1.872.790 m | Wilayah Sumatera Bagian Utara Wilayah Sumatera Bagian Barat Wilayah Sumatera Bagian Selatan Wilayah Jakarta Dan Banten Wilayah Jawa Bagian Barat Wilayah Jawa Bagian Tengah Wilayah Jawa Bagian Timur Panjang Jalur Kereta Api di Pulau Sulawesi 108.880 m Panjang Jalur Kereta Api di Pulau Papua 26.000 m Panjang Jalur Kereta Api Sumatera 360.417 m Panjang Jalur Kereta Api Jawa Dan Madura 1.872.790 m | 729.383 m 232.411 m 909.294 m 983.373 m 1.220.947 m 1.609.655 m 1.125.051 m |
 |---|---|---|---|---|
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 20.)*
+![Tabel 1.11 Jaringan Jalur Rel Berdasarkan Pulau Tahun 2024](assets/images/kepdirjen-ka-144-2025-bagan-20.png)
+
+*(Gambar halaman PDF hal. 20; gambar/grafik tidak diketik ulang.)*
 
 Sumber: Perkeretaapian dalam Angka, 2024
 
@@ -776,7 +778,9 @@ Dalam pembangunan Infrastruktur Perkotaan terdapat 1 (satu) Kegiatan Prioritas (
 |---|---|---|
 | Jumlah kota metropolitan dengan sistem angkutan umum massal perkotaan berbasis rel | 6 perkotaan (Jakarta, Surabaya, Bandung, Medan, Semarang dan Makassar)4 perkotaan (Jakarta, Surabaya, Bandung dan Medan) | 4 perkotaan (Jakarta, Surabaya, Bandung dan Medan) |
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 33.)*
+![Halaman 33](assets/images/kepdirjen-ka-144-2025-bagan-33.png)
+
+*(Gambar halaman PDF hal. 33; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 1.1 Evaluasi Capaian RPJMN Bidang Perkeretaapian Dalam Rangka Mendukung Agenda Pembangunan Prioritas Nasional (PN) 5**
 
@@ -851,7 +855,9 @@ Sumber: Perkeretaapian Dalam Angka, 2024
 
 Jika dilihat besaran kekurangan (gap), maka modal share angkutan penumpang dan kebutuhan prasarana kereta api (panjang rel, km) memiliki kekurangan (gap) di bawah 50%. Selanjutnya, besaran gap di atas 90% adalah modal share angkutan barang (%), jumlah angkutan barang yang terlayani, dan kebutuhan sarana kereta api khususnya jumlah kereta (unit). Lebih lanjut, Kebutuhan sarana kereta api merupakan kelompok dengan Persentase kekurangan (gap) tahun 2022-2030 rata-rata terbesar. Oleh karena itu, ke depannya Direktorat Jenderal Perkeretaapian dapat mengembangkan skema pendanaan dan kerja sama dalam pengembangan dan pengadaan sarana kereta api. Jika pengembangan dan pengadaan sarana kereta api terpenuhi 50% serta diimbangi peningkatan pelayanan, diharapkan pertumbuhan yang signifikan dari jumlah angkutan barang dan penumpang yang terlayani serta berdampak pada peningkatan modal share.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 37.)*
+![Halaman 37](assets/images/kepdirjen-ka-144-2025-bagan-37.png)
+
+*(Gambar halaman PDF hal. 37; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 1.2 Jumlah Angkutan Kereta Api Barang dan Penumpang di Setiap Pulau**
 
@@ -1096,11 +1102,13 @@ Kebutuhan pendanaan yang direncanakan dalam Renstra Direktorat Jenderal Perkeret
 
 Sumber: Direktorat Jenderal Perkeretaapian, 2024
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 43.)*
+![Halaman 43](assets/images/kepdirjen-ka-144-2025-bagan-43.png)
+
+*(Gambar halaman PDF hal. 43; gambar/grafik tidak diketik ulang.)*
 
 Pendanaan (dalam milyar rupiah)
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 43.)*
+*(Gambar/grafik: lihat gambar halaman PDF hal. 43 di atas.)*
 
 Tahun
 
@@ -1112,7 +1120,7 @@ Rencana (Renstra DJKA) Alokasi (DIPA) Realisasi (Penyerapan)
 
 Penganggaran Direktorat Jenderal Perkeretaapian pada tahun 2020 berbasis jenis belanja (belanja pegawai, belanja barang dan belanja modal) dan berbasis jenis sumber pendanaan (rupiah murni, pinjaman luar negeri, badan layanan umum, hibah luar negeri dan SBSN). Sedangkan penganggaran Direktorat Jenderal Perkeretaapian pada tahun 2021-2024 mengalami perubahan berdasarkan jenis kegiatan atau dikenal dengan
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 43.)*
+*(Gambar/grafik: lihat gambar halaman PDF hal. 43 di atas.)*
 
 Berikut disampaikan realisasi penyerapan anggaran Direktorat Jenderal Perkeretaapian tahun 2020. Realisasi penyerapan anggaran tahun 2020 mencapai 93,85% dengan sisa anggaran Rp. 673.411.797.817. Beberapa faktor yang menyebabkan kendala tahun 2020 adalah adanya Pandemi Covid-19 yang menyebabkan pekerjaan pembangunan mengalami keterlambatan dikarenakan adanya pembatasan jumlah tenaga kerja dan mobilisasi tenaga kerja, alat dan material mengalami hambatan. Selain itu juga ada beberapa faktor teknis dan non teknis antara lain adanya kebutuhan perubahan desain sehingga jadwal pembangunan menjadi mundur/terlambat, terdapat kegiatan yang tidak dapat dilaksanakan dengan maksimal dikarenakan lahan yang belum bebas, terdapat sisa anggaran dari kegiatan SBSN yang telah selesai pada tahun 2020, terdapat beberapa kegiatan SBSN baru hasil optimalisasi yang gagal lelang, kejadian bencana alam (banjir, longsor) dan terapat kelebihan alokasi belanja mengikat.
 
@@ -1149,13 +1157,15 @@ Jika dilihat dari komposisi anggaran berdasarkan sasaran program, perkembangan a
 
 Sumber: Direktorat Jenderal Perkeretaapian, 2024
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 45.)*
+![Halaman 45](assets/images/kepdirjen-ka-144-2025-bagan-45.png)
+
+*(Gambar halaman PDF hal. 45; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 1.4 Realisasi Anggaran Berdasarkan Program Kegiatan Tahun 2021-2024**
 
 (Sumber: Direktorat Jenderal Perkeretaapian, 2024)
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 45.)*
+*(Gambar/grafik: lihat gambar halaman PDF hal. 45 di atas.)*
 
 **Gambar 1.5 Komposisi Anggaran Berdasarkan Sasaran Program Tahun 2021-2024**
 
@@ -1207,7 +1217,9 @@ Capaian indikator kinerja program Direktorat Jenderal Tahun 2020-2024 disampaika
 
 Nilai capaian rasio keterhubungan antar wilayah selama 5 tahun 2020-2024 mengalami peningkatan dengan capaian tahun 2024 mencapai rasio 0,46 (pencapaian 100% dari target kinerja).
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 48.)*
+![1) IKP 1 Rasio Konektivitas Antar Wilayah](assets/images/kepdirjen-ka-144-2025-bagan-48.png)
+
+*(Gambar halaman PDF hal. 48; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 1.6 Capaian IKP 1 Rasio Konektivitas Antar Wilayah Tahun 2020-2024**
 
@@ -1267,7 +1279,9 @@ Nilai capaian tingkat kejadian kecelakaan transportasi kereta api selama 5 tahun
 
 Sebagai pembanding, jumlah kejadian kecelakaan kereta api di negara Inggris Raya 0 kejadian, Switzerland 5 kejadian, Jepang 6 kejadian, Korea Selatan 20 kejadian, Perancis dan Jerman 24 kejadian, India 33 kejadian, Australia 168 kejadian dan Amerika Serikat 570 kejadian (Sumber: Eurostat (2021) Statistics of Rail Accidents by type of accident, Japan Transport Safety Board Statistics (Railway), South Korean Ministry of Land Infrastructure and Transport).
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 50.)*
+![Halaman 50](assets/images/kepdirjen-ka-144-2025-bagan-50.png)
+
+*(Gambar halaman PDF hal. 50; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 1.7 Capaian IKP 2 Tingkat Kejadian Kecelakaan Transportasi**
 
@@ -1331,7 +1345,9 @@ e. Peningkatan kepercayaan publik, dimana masyarakat akan lebih cenderung memili
 
 Nilai capaian OTP transportasi kereta api selama 5 tahun 2020-2024 meningkat dengan capaian kinerja setiap tahun terpenuhi sesuai target (capaian 100%). Upaya agar OTP tetap terjaga antara lain: pemantauan kelaikan prasarana dan sarana kereta api, peningkatan keselamatan dan keamanan perlintasan sebidang, penanganan kecelakaan yang cepat agar mengurangi gangguan operasional. Perbandingan capaian kinerja On Time Performance (OTP) di beberapa negara lain diantaranya mengacu pada publikasi Eurostat (Statistics Modal Split of Passenger Transport) dan Statistical Handbook of Japan. Berdasarkan data tersebut, diperoleh bahwa kinerja OTP perjalanan kereta api di Indonesia masih lebih rendah dibandingkan OTP di negara-negara Jepang (OTP 90-95%), Cina (OTP 90-95%), Korea Selatan (OTP 90,95%), India (OTP 93,29%), Australia (95%), Jerman (OTP 93,8), Inggris Raya (OTP 93,4%), Perancis (92%) dan Switzerland (OTP 92,5%).
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 53.)*
+![3) IKP 3 Persentase Capaian On Time Performance (OTP) Transportasi Kereta Api](assets/images/kepdirjen-ka-144-2025-bagan-53.png)
+
+*(Gambar halaman PDF hal. 53; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 1.8 Capaian IKP 3 Persentase Capaian On Time Performance (OTP)**
 
@@ -1387,7 +1403,9 @@ Pada tahun 2020-2021 jumlah penumpang kereta api rendah diakibatkan adanya pemba
 
 2022 dan terus meningkat sampai 2023-2024 sejak berakhirnya pandemic covid-19. Nilai capaian kinerja setiap tahun selama 2020-2024 terus meningkat.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 56.)*
+![Halaman 56](assets/images/kepdirjen-ka-144-2025-bagan-56.png)
+
+*(Gambar halaman PDF hal. 56; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 1.9 Capaian IKP 4 Pemenuhan Target Angkutan Penumpang Kereta Api**
 
@@ -1457,7 +1475,9 @@ Jumlah angkutan barang kereta api tahun 2020-2023 sebanyak 217.875.324 ton (Tahu
 
 Angkutan barang kereta api di pulau Jawa tahun 2024 sebanyak 8.630.997 ton (rincian per komoditi: peti kemas sebanyak 5.028.352 ton; BBM sebanyak 1.773.411 ton; semen sebanyak 1.269.873 ton; batu bara sebanyak 34.596 ton; retail (ONS parcel, BHP) sebanyak 181.147 ton, pupuk sebanyak 24.180 ton serta barang lainnya (Bank Indonesia, Bea KLB, angkutan dinas, angkutan Satuan Kerja, Motis, Bea langsir) sebanyak 319.438 ton.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 58.)*
+![Halaman 58](assets/images/kepdirjen-ka-144-2025-bagan-58.png)
+
+*(Gambar halaman PDF hal. 58; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 1.10 Capaian IKP 5 Pemenuhan Target Angkutan Barang Kereta Api**
 
@@ -1505,7 +1525,9 @@ b. Penyesuaian aktivitas/anggaran melalui antisipasi kegiatan pendukung peningka
 
 Capaian kinerja setiap tahun selama 2020-2024 terpenuhi sesuai target. Perhitungan persentase pengoperasian jalur kereta api yang sesuai dengan Track Quality Index (TQI) mengacu pada hasil pengukuran bersama antara Direktorat Jenderal Perkeretaapian dengan PT. Kereta Api Indonesia di wilayah pulau Jawa dan Sumatera.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 61.)*
+![6) IKP 6 Persentase Pengoperasian Jalur Kereta Api yang sesuai dengan Track Quality Index (TDI) II dan II](assets/images/kepdirjen-ka-144-2025-bagan-61.png)
+
+*(Gambar halaman PDF hal. 61; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 1.11 Capaian IKP 6 Persentase Pengoperasian Jalur Kereta Api yang sesuai dengan Track Quality Index (TDI) II dan II Tahun 2020-2024**
 
@@ -1543,7 +1565,9 @@ c. Penyesuaian penempatan jabatan/pegawai melalui pengusulan pemenuhan peningkat
 
 Indikator Indeks Kepuasan Masyarakat (IKM) terhadap Pelayanan Publik Bidang Perkeretaapian merupakan indikator yang ditetapkan tahun 2023. Nilai capaian IKM selama 2 tahun 2023-2024 meningkat dan terpenuhi sesuai target.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 62.)*
+![7) IKP 7 Indeks Kepuasan Masyarakat (IKM) terhadap Pelayanan Publik Bidang Perkeretaapian](assets/images/kepdirjen-ka-144-2025-bagan-62.png)
+
+*(Gambar halaman PDF hal. 62; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 1.12 Capaian IKP 7 Indeks Kepuasan Masyarakat (IKM) terhadap Pelayanan Publik Bidang Perkeretaapian**
 
@@ -1597,7 +1621,9 @@ A. Efektivitas dukungan transportasi terhadap pembangunan nasional Sektor transp
 
 ibu hamil dan menyusui, maupun pihak lain yang berkebutuhan khusus). Untuk itu, Kementerian Perhubungan telah melaksanakan kegiatan penyediaan angkutan perintis untuk menjangkau DTPK (Daerah Terpencil, Perbatasan, dan Kepulauan), penyediaan angkutan bersubsidi/PSO untuk mengafirmasi kebutuhan masyarakat kelas menengah ke bawah, maupun penyediaan sejumlah fasilitas pendukung untuk melayani masyarakat berkebutuhan khusus dalam bertransportasi secara berkesetaraan. Data menunjukkan diperkirakan total volume angkutan perintis dan bersubsidi tersebut telah melayani lebih dari 80% lokasi DTPK dan melayani populasi masyarakat hingga lebih dari 35% penduduk Indonesia (dari total 69% penduduk kelas menengah ke bawah di Indonesia). Peningkatan konektivitas transportasi keperintisan ke wilayah DTPK dan penyediaan layanan angkutan subsidi untuk golongan ekonomi kelas menengah ke bawah (khususnya masyarakat miskin perkotaan) tetap menjadi prioritas pada Renstra 2025-2029. Karena sifat pelayanan perintis dan subsidi tersebut adalah layanan dasar (basic services) yang menjadi hajat hidup orang banyak, maka sesuai ketentuan perundang-undangan menjadi kewajiban pokok pemerintah untuk menyediakannya. Direktorat Jenderal Perkeretaapian yang ditugaskan dalam menyelenggarakan pelayanan kereta api angkutan perintis (saat ini sudah 6 lintas) dan pelaksanaan Public Service Obligation (PSO) Angkutan Perkeretaapian (saat ini sudah 46 lintas yang melayani KA ekonomi antarkota, perkotaan dan railink). Ke depan yang perlu dilakukan adalah peningkatan inovasi agar pelaksanaan pelayanan perintis dan bersubsidi lebih efisien dan efektif, diantaranya melalui peningkatan keterpaduan jaringan keperintisan antarmoda, peningkatan okupansi layanan, kerja sama dengan Pemda, serta upaya pelibatan peran swasta secara lebih ekstensif. 4. Pengembangan transportasi yang berkelanjutan sudah menjadi amanat dalam arah kebijakan pembangunan nasional. Sektor transportasi memberikan kontribusi dalam peningkatan emisi polusi dan gas rumah kaca yang berdampak pada perubahan iklim dunia. Sumbangan emisi GRK dari sektor transportasi secara nasional di Tahun 2023 menurut European Commission (2023) GHG Emissions of All World Countries 2023 Report adalah sekitar 11,74% dari total, dengan komposisi permoda adalah sebagai berikut: Lalu Lintas dan Angkutan Jalan (79%), Transportasi Udara (11%), Transportasi laut (10%) dan Transportasi Perkeretaapian (1%).
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 66.)*
+![Halaman 66](assets/images/kepdirjen-ka-144-2025-bagan-66.png)
+
+*(Gambar halaman PDF hal. 66; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 1.13 Komposisi Kontribusi Emisi GRK Tahun 2023**
 
@@ -1730,13 +1756,17 @@ api sering kali dinilai belum tepat sasaran, terutama pada layanan KRL Jabodetab
 
 Upaya untuk meningkatkan ketepatan sasaran PSO dapat dilakukan melalui: (1) penerapan tarif berbeda berdasarkan kemampuan ekonomi penumpang. Penumpang yang berhak mendapat subsidi akan membayar tarif lebih rendah, sedangkan mereka yang mampu membayar tarif normal, (2) Penggunaan data berbasis NIK (salah satu cara untuk memilah pengguna yang berhak menerima subsidi), (3). penyempurnaan sistem verifikasi untuk memastikan kelancaran penerapan skema subsidi baru, (4) evaluasi secara berkala pelaksanaan pemberian PSO untuk memastikan bahwa anggaran subsidi digunakan secara efektif dan akuntabel dan (5) meningkatkan kualitas layanan secara keseluruhan sesuai dengan Standar Pelayanan Minimum (SPM) yang telah ditetapkan.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 76.)*
+![Halaman 76](assets/images/kepdirjen-ka-144-2025-bagan-76.png)
+
+*(Gambar halaman PDF hal. 76; gambar/grafik tidak diketik ulang.)*
 
 • Belum terbentuknya badan usaha penyelenggara perkeretaapian sesuai amanat UU 23/2007. Operator PT. KAI sebagai Badan Usaha Milik Negara (BUMN) yang sudah eksis di dalam penyelenggaraan perkeretaapian, sering kali berperan ganda sebagai penyelenggara prasarana dan sarana perkeretaapian. Hal ini menyulitkan badan usaha baru untuk bersaing karena PT. KAI telah menguasai sebagian besar infrastruktur dan pasar. Sebagian besar aset dan jaringan kereta api di Indonesia masih dikuasai oleh PT. KAI. Hal ini membuat badan usaha swasta perlu membangun infrastruktur dari nol, yang membutuhkan modal besar. Pengembangan dan pembangunan prasarana perkeretaapian (jalur, stasiun, dan fasilitas operasi lainnya) membutuhkan pendanaan yang tidak sedikit dan membutuhkan investasi yang sangat besar dan bersifat jangka panjang. Masih
 
 banyak ketidakpastian dalam pendanaan dari sektor swasta, sehingga sulit bagi badan usaha baru untuk mengumpulkan investasi yang dibutuhkan.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 77.)*
+![Halaman 77](assets/images/kepdirjen-ka-144-2025-bagan-77.png)
+
+*(Gambar halaman PDF hal. 77; gambar/grafik tidak diketik ulang.)*
 
 • Penilaian mandiri (self assesment) berkaitan dengan track access cost (TAC) belum sepenuhnya dilakukan oleh badan usaha. Hal ini diakibatkan beberapa faktor seperti: (1) keterbatasan dalam pemahaman dan kompetensi teknis, (2) aspek regulasi dan kebijakan,
 
@@ -1765,7 +1795,9 @@ banyak ketidakpastian dalam pendanaan dari sektor swasta, sehingga sulit bagi ba
 
 pengembangan sumber daya manusia melalui pelatihan/diklat dan bimbingan teknis terkait teknologi perkeretaapian.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 79.)*
+![Halaman 79](assets/images/kepdirjen-ka-144-2025-bagan-79.png)
+
+*(Gambar halaman PDF hal. 79; gambar/grafik tidak diketik ulang.)*
 
 • Keterbatasan peralatan pengujian perkeretaapian serta jumlah dan kompetensi sumber daya manusia penguji yang masih belum optimal menyebabkan kegiatan pengujian sarana, prasarana dan sumber daya manusia perkeretaapian menjadi lambat sehingga dapat terjadi penumpukan. Keberadaan sarana dan prasarana perkeretaapian yang tersebar di beberapa lokasi (Jawa, Sumatera dan Sulawesi) menyebabkan kurang optimalnya pelayanan pengujian sarana, prasarana dan sumber daya manusia perkeretaapian. Ke depan perlu dilakukan optimalisasi pemenuhan peralatan pengujian perkeretaapian dan sumber daya manusia penguji serta pemeliharaan peralatan pengujian perkeretaapian termasuk penyediaan satuan pengujian di daerah agar pelayanan pengujian perkeretaapian bisa lebih cepat.
 
@@ -1929,7 +1961,9 @@ Berikut ini pada Tabel 1.41 disampaikan target indikator yang menjadi penugasan 
 | KP 03.01.02 : Kondisi Jalur Kereta Api Sesuai Standar Track Quality Index (TQI) Kategori 1 dan 2 | % | 93,85 | 94 | 98 | Direktorat Prasarana Perkeretaapian |  |
 | KP 03.01.06 : Ketersediaan Angkutan Umum Massal Perkotaan Berbasis Rel | Juta Penumpang/Hari | 2,989 | 2,825 | 2,836 | Direktorat Lalu Lintas dan Angkutan Kereta Api |  |
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 85.)*
+![Halaman 85](assets/images/kepdirjen-ka-144-2025-bagan-85.png)
+
+*(Gambar halaman PDF hal. 85; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 1.14 Dukungan Bidang Transportasi Perkeretaapian Terhadap Prioritas Nasional (Asta Cita) 2025-2029**
 
@@ -2035,7 +2069,9 @@ e. Berkelanjutan: sebagai negara yang berkomitmen untuk terus menerapkan prinsip
 
 Dalam rangka melaksanakan dan mewujudkan Visi Indonesia Emas 2045 yang tercantum dalam RPJPN Tahun 2025-2045, Presiden dan Wakil Presiden Periode 2025-2029 menetapkan Visi Presiden 2025-2029.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 91.)*
+![Halaman 91](assets/images/kepdirjen-ka-144-2025-bagan-91.png)
+
+*(Gambar halaman PDF hal. 91; gambar/grafik tidak diketik ulang.)*
 
 **Bersama Indonesia Maju Visi Menuju Indonesia Emas 2045**
 
@@ -2045,7 +2081,7 @@ Dalam rangka melaksanakan dan mewujudkan Visi Indonesia Emas 2045 yang tercantum
 
 Adapun pengertian dari masing-masing frasa dalam visi tersebut adalah sebagai berikut:
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 91.)*
+*(Gambar/grafik: lihat gambar halaman PDF hal. 91 di atas.)*
 
 c. Menuju: Dengan tujuan yang jelas, yaitu Indonesia Emas.
 
@@ -2139,7 +2175,9 @@ c. Implementasi secara menyeluruh melalui 3 (tiga) Agenda Kerangka Implementasi 
 
 8) Mewujudkan Kesinambungan Pembangunan, kesinambungan pembangunan untuk mengawal pencapaian Indonesia emas yang diwujudkan melalui kaidah pelaksanaan yang efektif serta pembiayaan pembangunan.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 95.)*
+![Halaman 95](assets/images/kepdirjen-ka-144-2025-bagan-95.png)
+
+*(Gambar halaman PDF hal. 95; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 2.5 Delapan Misi (Agenda) Pembangunan 2045**
 
@@ -2147,7 +2185,7 @@ c. Implementasi secara menyeluruh melalui 3 (tiga) Agenda Kerangka Implementasi 
 
 Kedelapan agenda tersebut dilaksanakan melalui 17 (tujuh belas) arah kebijakan menuju Indonesia Emas 2045 (17 IE).
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 95.)*
+*(Gambar/grafik: lihat gambar halaman PDF hal. 95 di atas.)*
 
 **Gambar 2.6 Misi (Agenda) dan (Tujuan) Pembangunan 2045**
 
@@ -2157,7 +2195,9 @@ Kedelapan agenda tersebut dilaksanakan melalui 17 (tujuh belas) arah kebijakan m
 
 Visi ini dicapai melalui Delapan Misi Presiden dan Wakil Presiden yang dituangkan dalam Delapan Asta Cita. Di dalam RPJMN Tahun 2025-2029 memuat delapan Prioritas Nasional pembangunan jangka menengah. Prioritas Nasional ini merupakan wujud implementasi langsung dari Asta Cita yang merupakan misi dari Presiden. Setiap Prioritas Nasional mencakup langkah-langkah strategis untuk mencapai keberhasilan pembangunan dalam periodik jangka menengah 2025-2029.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 96.)*
+![Halaman 96](assets/images/kepdirjen-ka-144-2025-bagan-96.png)
+
+*(Gambar halaman PDF hal. 96; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 2.7 Misi Presiden dan Wakil Presiden 2024-2029**
 
@@ -2169,7 +2209,9 @@ Lebih lanjut, RPJMN 2025-2029 menjadikan Astacita Presiden dan Wakil Presiden 20
 
 2025-2029. Prioritas Nasional (PN) tersebut merupakan wujud implementasi langsung dari Asta Cita, dimana setiap Prioritas Nasional mencakup langkah-langkah strategis untuk mencapai keberhasilan pembangunan dalam periode 2025-2029. Pengejawantahan Astacita Presiden 2025-2029 menjadi Prioritas Nasional (PN) dalam RPJMN 2025-2029 disampaikan pada Gambar 2.8.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 97.)*
+![Halaman 97](assets/images/kepdirjen-ka-144-2025-bagan-97.png)
+
+*(Gambar halaman PDF hal. 97; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 2.8 Asta Cita sebagai Prioritas Pembangunan (PN)**
 
@@ -2248,7 +2290,9 @@ Sumber: ditabelkan dari UU No 59 Tahun 2024 tentang RPJPN 2025-2045
 
 Dalam RPJMN 2025-2029 (Perpres No 12 Tahun 2025) disampaikan keterkaitan antara Prioritas Nasional (PN) dengan Arah (Tujuan) Pembangunan Nasional 2045 serta Agenda Pembangunan RPJPN 2025-2045 seperti pada Gambar 2.9.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 100.)*
+![Halaman 100](assets/images/kepdirjen-ka-144-2025-bagan-100.png)
+
+*(Gambar halaman PDF hal. 100; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 2.9 Keterkaitan antara Prioritas Nasional (PN) dalam RPJMN 2025-2029 dengan Arah (Tujuan) Pembangunan RPJPN 2025-2045**
 
@@ -2365,7 +2409,9 @@ Dalam RPJPN 2025-2024 ditetapkan 5 (lima) sasaran utama Visi Indonesia Emas 2045
 
 5. Sasaran kelima yaitu intensitas emisi GRK menurun menuju net zero emission, dimana komitmen Indonesia untuk melaksanakan pembangunan berkelanjutan ditunjukkan melalui penurunan intensitas emisi GRK 93,5 % dan peningkatan Indeks Kualitas Lingkungan Hidup menjadi 83,00 di Tahun 2045.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 105.)*
+![Halaman 105](assets/images/kepdirjen-ka-144-2025-bagan-105.png)
+
+*(Gambar halaman PDF hal. 105; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 2.10 Lima Sasaran Utama Visi Indonesia Emas 2045**
 
@@ -2410,7 +2456,9 @@ RPJMN Tahun 2025-2029 dilengkapi dengan sasaran pembangunan yang terukur. Sasara
 
 Sasaran utama pembangunan nasional dalam RPJMN 2025-2029 secara umum disampaikan pada Gambar 2.11, susunan sasaran tersebut berkesesuaian dan merupakan pelaksanaan dari sasaran pembangunan nasional dalam RPJPN 2025-2029.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 107.)*
+![Halaman 107](assets/images/kepdirjen-ka-144-2025-bagan-107.png)
+
+*(Gambar halaman PDF hal. 107; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 2.11 Sasaran Utama Pembangunan Nasional RPJMN Tahun 2025-2029**
 
@@ -2446,7 +2494,9 @@ Sasaran Strategis (SS) Kementerian Perhubungan 2025-2029 ditetapkan sebagai bent
 
 Pada Gambar 2.12 menjelaskan keterkaitan antara tujuan dengan sasaran strategis (SS) Kementerian Perhubungan, serta dukungannya terhadap Sasaran Utama dan sasaran serta indikator pada Prioritas Nasional (PN) pada RPJMN 2025-2029. Selain itu, sebagai bentuk komitmen Kementerian Perhubungan untuk mendukung pembangunan di segala bidang, maka dalam Gambar 2.12 digambarkan bahwa selain mendukung pencapaian sasaran dan indikator pada PN3 dan PN5 yang secara langsung terdapat kontribusi dari core business Kementerian Perhubungan, serta dukungan terhadap sasaran dan indikator pada PN4 dan PN7 di mana terdapat kontribusi dari supporting system Kementerian Perhubungan, maka untuk PN1, PN2, PN6, dan PN8 akan terdapat sejumlah kegiatan pendukung yang dapat di-tagging sebagai dukungan Kementerian Perhubungan, khususnya dalam mendukung pembangunan yang inklusif, ketahanan nasional (khususnya pangan, dan energi), pembangunan industri transportasi laut, penyediaan layanan perintis dan subsidi angkutan perkotaan, serta pengembangan transportasi yang ramah lingkungan dan berketahanan iklim.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 109.)*
+![Halaman 109](assets/images/kepdirjen-ka-144-2025-bagan-109.png)
+
+*(Gambar halaman PDF hal. 109; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 2.12 Peta Strategis Kementerian Perhubungan Tahun 2025-2029**
 
@@ -2470,7 +2520,9 @@ Pada Tabel 2.7 disampaikan Indikator Kinerja untuk setiap Sasaran Strategis (IKS
 
 **Tabel 2.6 Indikator Kinerja Sasaran Strategis (IKSS) Kementerian Perhubungan 2025-2029**
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 111.)*
+![Tabel 2.6 Indikator Kinerja Sasaran Strategis (IKSS) Kementerian Perhubungan 2025-2029](assets/images/kepdirjen-ka-144-2025-bagan-111.png)
+
+*(Gambar halaman PDF hal. 111; gambar/grafik tidak diketik ulang.)*
 
 #### 2.4.4 SASARAN PROGRAM DAN INDIKATOR KINERJA DIREKTORAT JENDERAL PERKERETAAPIAN 2025-2029
 
@@ -2796,7 +2848,9 @@ Dalam rangka pembangunan bidang transportasi, fokus pembangunan kinerja transpor
 
 3) Keselamatan dan keamanan transportasi.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 130.)*
+![Halaman 130](assets/images/kepdirjen-ka-144-2025-bagan-130.png)
+
+*(Gambar halaman PDF hal. 130; gambar/grafik tidak diketik ulang.)*
 
 dalam mewujudkan transportasi maju.
 
@@ -2818,7 +2872,9 @@ a. Dukungan bagi revitalisasi transportasi regional provinsi/kab/kota, termasuk 
 
 b. Dukungan transportasi terhadap daerah perbatasan dengan negara lain, daerah tertinggal, kepulauan terpencil dan terluar (DTPK), dan daerah transmigrasi.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 131.)*
+![Halaman 131](assets/images/kepdirjen-ka-144-2025-bagan-131.png)
+
+*(Gambar halaman PDF hal. 131; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 3.1 Fokus Kementerian Perhubungan dalam Penyelenggaraan Bidang Transportasi Tahun 2025-2029**
 
@@ -2836,7 +2892,9 @@ Selanjutnya, agar dapat menyelenggarakan lokus dan fokus pembangunan bidang tran
 
 Dalam mewujudkan pembangunan bidang transportasi tahun 2025-2029 sesuai fokus pembangunan di atas, perlu disusun strategi utama (grand strategy) Kementerian Perhubungan 2025-2029.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 132.)*
+![Halaman 132](assets/images/kepdirjen-ka-144-2025-bagan-132.png)
+
+*(Gambar halaman PDF hal. 132; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 3.2 Strategi Utama Pembangunan Kementerian Perhubungan Tahun 2025-2029**
 
@@ -2882,7 +2940,9 @@ Di dalam Dokumen Renstra Kementerian Perhubungan 2025-2029, terdapat 21 (dua pul
 
 2029, pencapaian kinerja pelayanan publik yang menjadi core-business Kementerian Perhubungan, focusing dukungan pada lokasi/sektor pembangunan utama dalam RPJMN 2025-2029, serta penyediaan sumber daya dan tata kelola bidang transportasi yang memadai.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 136.)*
+![Halaman 136](assets/images/kepdirjen-ka-144-2025-bagan-136.png)
+
+*(Gambar halaman PDF hal. 136; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 3.3 Struktur Arah Kebijakan (AK) untuk Mencapai Sasaran Strategis (SS) Kementerian Perhubungan**
 
@@ -3165,13 +3225,15 @@ Kerangka regulasi bidang perkeretaapian bertujuan untuk memastikan penyelenggara
 
 2. Revisi Regulasi Bidang Perkeretaapian Penguatan aspek regulasi bidang perkeretaapian dengan menyempurnakan dan melengkapi norma/standar/pedoman/kriteria sesuai perkembangan/kebutuhan penyelenggaraan perkeretaapian terkait perkembangan penerapan teknologi baru baik prasarana maupun, perbaikan tata kelola perijinan, investasi serta penyelenggaraan PSO, IMO, TAC serta kebutuhan peningkatan implementasi dalam penerapan regulasi bidang perkeretaapian, perkembangan keselamatan
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 150.)*
+![Halaman 150](assets/images/kepdirjen-ka-144-2025-bagan-150.png)
+
+*(Gambar halaman PDF hal. 150; gambar/grafik tidak diketik ulang.)*
 
 Kebutuhan regulasi pada Direktorat Jenderal Perkeretaapian meliputi: revisi KM 296 Tahun 2020 tentang Rencana Induk Perkeretaapian Nasional, 9 (sembilan) revisi regulasi peraturan menteri bidang prasarana perkeretaapian, 2 (dua) revisi regulasi peraturan menteri bidang sarana perkeretaapian, 4 (empat) revisi regulasi peraturan menteri bidang keselamatan perkeretaapian, 11 (sebelas) revisi regulasi peraturan menteri bidang lalu lintas dan angkutan kereta api dan 23 (dua puluh tiga) penyusunan naskah akademis, pedoman, petunjuk teknis, tata cara.
 
 3. Regulasi Pendukung Transformasi Kelembagaan Bidang Perkeretaapian
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 150.)*
+*(Gambar/grafik: lihat gambar halaman PDF hal. 150 di atas.)*
 
 ### 3.5 KERANGKA KELEMBAGAAN DIREKTORAT JENDERAL PERKERETAAPIAN 2025-2029
 
@@ -3209,7 +3271,9 @@ b. Balai Teknik Perkeretaapian Kelas II, yang terdiri atas: i. Balai Teknik Perk
 
 5. Balai Pengelola Kereta Api Sulawesi Selatan, sesuai dengan Peraturan Menteri Perhubungan Nomor PM 26 Tahun 2020 tentang Organisasi dan Tata Kerja Balai Pengelola Kereta Api Sulawesi Selatan.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 152.)*
+![Halaman 152](assets/images/kepdirjen-ka-144-2025-bagan-152.png)
+
+*(Gambar halaman PDF hal. 152; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 3.4 Struktur Organisasi Direktorat Jenderal Perkeretaapian sesuai Peraturan Menteri Perhubungan Nomor PM 4 Tahun 2025**
 
@@ -3327,7 +3391,9 @@ e) Kelembagaan Balai Perawatan Perkeretaapian dalam menjalankan tugas dan fungsi
 | 17 | Balai Pengelola Kereta Api Sulawesi Selatan | - |  | - |  | 1 |  | 3 | 4 | 111 | 119 |
 |  | Jumlah Seluruhnya | 1 |  | 5 |  | 34 |  | 32 | 406 | 1.234 | 1.712 |
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 157.)*
+![Halaman 157](assets/images/kepdirjen-ka-144-2025-bagan-157.png)
+
+*(Gambar halaman PDF hal. 157; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 3.5 Komposisi Jabatan Pegawai Direktorat Jenderal Perkeretaapian Tahun 2025-2029**
 
@@ -3429,7 +3495,9 @@ Berikut ini pada Tabel 3.8 dan Tabel 3.9 disampaikan kebutuhan pegawai Direktora
 | 21 | Asisten Penguji Sarana Perkeretaapian Penyelia | 14 |  |
 |  | Jumlah | 141 | 706 |
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 160.)*
+![Halaman 160](assets/images/kepdirjen-ka-144-2025-bagan-160.png)
+
+*(Gambar halaman PDF hal. 160; gambar/grafik tidak diketik ulang.)*
 
 4) Peningkatan Sumber Daya Manusia Operator Perkeretaapian Dalam rangka penyelenggaraan sarana, prasarana dan operasional perkeretaapian dibutuhkan sumber daya manusia. Data menunjukkan sampai tahun 2024, jumlah sumber daya manusia operator perkeretaapian sudah mencapai 12.537 orang yang terdiri dari Tenaga Pemeriksa Sarana, Pemeriksa Prasarana, Perawatan Sarana, Perawatan Prasarana, Penjaga Perlintasan Kereta Api (PJL), Awak Sarana
 
@@ -3485,7 +3553,9 @@ g. PT. KAI (Persero) Divisi LRT Sumatera Selatan merupakan badan usaha yang meng
 
 h. Konsorsium Kereta Api Sulawesi Selatan adalah badan usaha yang merupakan konsorsium PT. KAI (Persero) dengan PT. Sulsel Citra Indonesia dalam mengoperasikan kereta api Makassar-Parepare.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 162.)*
+![Halaman 162](assets/images/kepdirjen-ka-144-2025-bagan-162.png)
+
+*(Gambar halaman PDF hal. 162; gambar/grafik tidak diketik ulang.)*
 
 Perkembangan badan usaha penyelenggaraan perkeretaapian yang cukup pesat saat ini dan potensi peluang ke depan akan berkembang sejumlah kereta api terutama di perkotaan baru dan kereta api pengakses bandara baru akan sangat terbuka peluang badan usaha penyelenggara perkeretaapian lainnya. Namun perlu menjadi perhatian beberapa contoh penyelenggaraan sarana perkeretaapian dari pembangunan jalur kereta api baru yang dibangun pemerintah, kecenderungan untuk menunjuk PT. KAI sebagai operator sarana perkeretaapian masih besar. Ke depan perlu, perlu diarahkan peningkatan pembentukan badan usaha penyelenggaraan sarana dan prasarana perkeretaapian lainnya.
 
@@ -3508,7 +3578,9 @@ Dalam aspek regulasi dan kebijakan dalam mendukung penyelenggaraan perkeretaapia
 |---|---|
 | perkeretaapian, pemerintah daerah penyelenggaraan perkeretaapian termasuk dukungan terhadap subsidi angkutan perkeretaapian perintis atau pengembangan sarana/prasarana perkeretaapian di daerah dengan berbagai skema kerja sama. | diharapkan memprioritaskan alokasi anggaran untuk |
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 163.)*
+![Halaman 163](assets/images/kepdirjen-ka-144-2025-bagan-163.png)
+
+*(Gambar halaman PDF hal. 163; gambar/grafik tidak diketik ulang.)*
 
 mengamankan keselamatan di perlintasan sebidang sesuai kewenangannya, sebagai contoh evaluasi tahunan untuk perlintasan sebidang kereta api dengan jalan provinsi dan
 
@@ -3529,7 +3601,9 @@ a. PT. INKA (Persero) yaitu industri yang bergerak di bidang manufaktur kereta a
 | PT. LEN (Persero) dengan perusahaan yang fokus pada sistem perkeretaapian dan mengkhususkan diri dalam Engineering, Procurement, and Construction (EPC) untuk sistem persinyalan, catu daya sistem perkeretaapian, dan telekomunikasi perkeretaapian yang terintegrasi. PT Len Industri juga memiliki produk persinyalan dalam negeri seperti SiLVue (sistem kontrol pergerakan kereta api, SiLSafe, SiLMove, dan SiLTrack (pengatur keselamatan operasi). | membentuk PT Len Railway Systems (LRS) sebagai anak |
 |---|---|
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 165.)*
+![Halaman 165](assets/images/kepdirjen-ka-144-2025-bagan-165.png)
+
+*(Gambar halaman PDF hal. 165; gambar/grafik tidak diketik ulang.)*
 
 (Persero) menghasilkan produk alat penambat rel tipe KA-Clip dan hak kepemilikan PT. Kereta Api Indonesia (Persero). Pengembangan terus dilakukan dengan memproduksi alat penambat rel type e-Clip dan telah dilakukan test track dan sudah mendapat izin penggunaan pengesahan dan rekomendasi pemakaian dari Direktur Jenderal Perkeretaapian Kementerian Perhubungan. Alat Penambat Rel (Rail fastener) produksi Pindad sangat kompetitif, dengan jaminan kualitas pekerjaan yang tinggi dimana dalam proses produksi telah menggunakan Standar International maupun Nasional seperti Arema/Area Standar dan SNI.
 
@@ -4051,11 +4125,15 @@ Berdasarkan arahan di dalam Renstra Kementerian Perhubungan 2025-2029, dengan me
 
 Program dan direktif Presiden sifatnya adalah perintah yang wajib dilaksanakan oleh Kementerian/Lembaga. Oleh karena itu program dan kegiatan direktif tersebut akan diupayakan masuk ke dalam perencanaan tahunan Rencana Kerja Pemerintah (RKP) yang disusun oleh Kementerian PPN/Bappenas, Rencana Kerja (Renja) dan Rencana Kerja dan Anggaran (RKA) Kementerian Perhubungan dan Direktorat Jenderal Perkeretaapian serta dicatat sebagai perubahan terhadap Renstra (Rencana Strategis) akan dimasukkan dalam usulan Perubahan Renstra Direktorat Jenderal Perkeretaapian 2025-2029 sesuai dengan mekanisme yang telah diatur dalam Peraturan Presiden Nomor 80 Tahun 2025 tentang Penyusunan Rencana Strategis dan Rencana Kerja Kementerian/ Lembaga.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 193.)*
+![Halaman 193](assets/images/kepdirjen-ka-144-2025-bagan-193.png)
+
+*(Gambar halaman PDF hal. 193; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 4.1 Peta Indikasi Pembangunan/Pengembangan Infrastruktur Pendukung Pengembangan Kereta Api Penumpang Antar Kota dan Penguatan Kereta Api Barang**
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 194.)*
+![Gambar 4.1 Peta Indikasi Pembangunan/Pengembangan Infrastruktur Pendukung Pengembangan Kereta Api Penumpang Antar Kota dan Penguatan Kereta Api Barang](assets/images/kepdirjen-ka-144-2025-bagan-194.png)
+
+*(Gambar halaman PDF hal. 194; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 4.2 Peta Indikasi Pengembangan Kereta Api Perkotaan dalam Pengembangan Sistem Angkutan Umum Massal Perkotaan**
 
@@ -4095,11 +4173,13 @@ a. Pagu JM 2025-2029 untuk kegiatan Prioritas Nasional (PN) sesuai penugasan di 
 
 b. Pagu JM 2025-2029 untuk kegiatan Non-Prioritas Nasional (Non-PN) sebesar Rp. 23,093 T (52,27% dari total pagu JM 2025-2029 Direktorat Jenderal Perkeretaapian). Pagu JM untuk Non-PN ini digunakan untuk belanja wajib (pelayaran keperintisan, belanja gaji dan belanja operasional mendasar) dan belanja transportasi (pelayanan transportasi, keselamatan dan keamanan transportasi, infrastruktur konektivitas, dukungan manajemen dan penunjang teknis) merupakan kegiatan di luar penugasan PN di dalam Lampiran III RPJMN 2025-2029 yang bersumber dari APBN.
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 196.)*
+![Halaman 196](assets/images/kepdirjen-ka-144-2025-bagan-196.png)
+
+*(Gambar halaman PDF hal. 196; gambar/grafik tidak diketik ulang.)*
 
 **Rp 44.181,67 M**
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 196.)*
+*(Gambar/grafik: lihat gambar halaman PDF hal. 196 di atas.)*
 
 **Gambar 4.3 Indikasi Kerangka Pendanaan Secara Umum Direktorat Jenderal Perkeretaapian Tahun 2025-2029**
 
@@ -4152,25 +4232,29 @@ Tentunya dengan peningkatan pelayanan transportasi perkeretaapian harus seiring 
 
 **Gambar 4.4 Komposisi Kerangka Pendanaan Direktorat Jenderal Perkeretaapian Tahun 2025-2029**
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 199.)*
+![Gambar 4.4 Komposisi Kerangka Pendanaan Direktorat Jenderal Perkeretaapian Tahun 2025-2029](assets/images/kepdirjen-ka-144-2025-bagan-199.png)
+
+*(Gambar halaman PDF hal. 199; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 4.5 Kerangka Pendanaan Renstra Direktorat Jenderal Perkeretaapian Tahun 2025-2029**
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 200.)*
+![Gambar 4.5 Kerangka Pendanaan Renstra Direktorat Jenderal Perkeretaapian Tahun 2025-2029](assets/images/kepdirjen-ka-144-2025-bagan-200.png)
+
+*(Gambar halaman PDF hal. 200; gambar/grafik tidak diketik ulang.)*
 
 **Gambar 4.6 Kerangka Pendanaan Untuk Program dan Kegiatan Prioritas Direktorat Jenderal Perkeretaapian Tahun 2025-2029**
 
 Direktorat Jenderal Perkeretaapian sesuai tugas dan pokok wajib menyelenggarakan Pelayanan Publik (PSO) bidang Transportasi Perkeretaapian yang mana dialokasi anggaran sebesar Rp. 32,20 triliun yang bersumber dari APBN melalui Bagian Anggaran Bendahara Umum Negara (BA-BUN) untuk penyelenggaraan Kewajiban Pelayanan Publik (PSO) Bidang Transportasi Perkeretaapian : Rp. 32,20 triliun (68,55% dari total alokasi BABUN untuk PSO Transportasi sebesar Rp. 46,97 triliun).
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 200.)*
+*(Gambar/grafik: lihat gambar halaman PDF hal. 200 di atas.)*
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 200.)*
+*(Gambar/grafik: lihat gambar halaman PDF hal. 200 di atas.)*
 
 |  | 2025 | 2026 | 2027 | 2028 | 2029 |
 |---|---|---|---|---|---|
 | Indikasi PSO | 4.797,05 | 5.864,21 | 6.928,09 | 7.263,21 | 7.351,28 |
 
-*(Gambar/grafik tidak dikonversi; lihat PDF hal. 200.)*
+*(Gambar/grafik: lihat gambar halaman PDF hal. 200 di atas.)*
 
 **Gambar 4.7 Indikasi Kebutuhan Pendanaan PSO Bidang Transportasi Perkeretaapian Tahun 2025-2029**
 

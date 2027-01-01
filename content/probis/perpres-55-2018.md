@@ -5,7 +5,7 @@ nomor: "Perpres Nomor 55 Tahun 2018"
 tahun: 2018
 judul: "Rencana Induk Transportasi Jakarta, Bogor, Depok, Tangerang, dan Bekasi Tahun 2018-2029"
 status: "Berlaku"
-catatan: "Salinan pindaian; teks dibaca ulang dengan Apple Vision lalu dirapikan dan diperiksa terhadap PDF oleh Claude. Tabel 1–9 (strategi, program, waktu pelaksanaan, penanggung jawab) dikonversi dari gambar tabel: ■ = tahun pelaksanaan; mungkin masih ada salah baca kecil, cocokkan dengan PDF. Peta (Gambar 1–9) tidak dikonversi."
+catatan: "Salinan pindaian; teks dibaca ulang dengan Apple Vision lalu dirapikan dan diperiksa terhadap PDF oleh Claude. Tabel 1–9 (strategi, program, waktu pelaksanaan, penanggung jawab) dikonversi dari gambar tabel: ■ = tahun pelaksanaan; mungkin masih ada salah baca kecil, cocokkan dengan PDF. Peta (Gambar 1–9) dipasang sebagai gambar halaman PDF."
 sumber_pdf: "Perpres Nomor 55 Tahun 2018 - Rencana Induk Transportasi Jakarta, Bogor, Depok, Tangerang, dan Bekasi Tahun 2018-2029.pdf"
 halaman: 100
 ---
@@ -785,19 +785,27 @@ Tahapan pelaksanaan Strategi dan Program untuk Kebijakan Pengembangan Jaringan P
 
 **Gambar 1. Pembangunan/Pengembangan Terminal Tipe A di Wilayah Jabodetabek**
 
-*(Peta tidak dikonversi; lihat PDF hal. 47.)*
+![Gambar 1. Pembangunan/Pengembangan Terminal Tipe A di Wilayah Jabodetabek](assets/images/perpres-55-2018-bagan-47.png)
+
+*(Gambar halaman PDF hal. 47; peta tidak diketik ulang.)*
 
 **Gambar 2. Pembangunan/Pengembangan Terminal Barang di Wilayah Jabodetabek**
 
-*(Peta tidak dikonversi; lihat PDF hal. 48.)*
+![Gambar 2. Pembangunan/Pengembangan Terminal Barang di Wilayah Jabodetabek](assets/images/perpres-55-2018-bagan-48.png)
+
+*(Gambar halaman PDF hal. 48; peta tidak diketik ulang.)*
 
 **Gambar 3. Pembangunan/Peningkatan Kapasitas Ruas Jalan Tol**
 
-*(Peta tidak dikonversi; lihat PDF hal. 49.)*
+![Gambar 3. Pembangunan/Peningkatan Kapasitas Ruas Jalan Tol](assets/images/perpres-55-2018-bagan-49.png)
+
+*(Gambar halaman PDF hal. 49; peta tidak diketik ulang.)*
 
 **Gambar 4. Pembangunan/Pengembangan Kanal Cikarang Bekasi Laut (CBL)**
 
-*(Peta tidak dikonversi; lihat PDF hal. 50.)*
+![Gambar 4. Pembangunan/Pengembangan Kanal Cikarang Bekasi Laut (CBL)](assets/images/perpres-55-2018-bagan-50.png)
+
+*(Gambar halaman PDF hal. 50; peta tidak diketik ulang.)*
 
 #### 3. Kebijakan Pengembangan Sistem Transportasi Perkotaan Berbasis Jalan, dilaksanakan dengan strategi:
 
@@ -918,7 +926,9 @@ Tahapan pelaksanaan Strategi dan Program untuk Kebijakan Pengembangan Sistem Tra
 
 **Gambar 5. Pengembangan Rute Angkutan Umum Berbasis Jalan**
 
-*(Peta tidak dikonversi; lihat PDF hal. 56.)*
+![Gambar 5. Pengembangan Rute Angkutan Umum Berbasis Jalan](assets/images/perpres-55-2018-bagan-56.png)
+
+*(Gambar halaman PDF hal. 56; peta tidak diketik ulang.)*
 
 #### 4. Kebijakan Pengembangan Sistem Transportasi Perkotaan Berbasis Rel, dilaksanakan dengan strategi:
 
@@ -996,15 +1006,21 @@ Tahapan pelaksanaan Strategi dan Program untuk kebijakan Pengembangan Sistem Tra
 
 **Gambar 6. Jalur Kereta Api Ringan (*Light Rail Transit*)**
 
-*(Peta tidak dikonversi; lihat PDF hal. 61.)*
+![Gambar 6. Jalur Kereta Api Ringan (*Light Rail Transit*)](assets/images/perpres-55-2018-bagan-61.png)
+
+*(Gambar halaman PDF hal. 61; peta tidak diketik ulang.)*
 
 **Gambar 7. Jalur Kereta Api Massal Cepat (*Mass Rapid Transit*)**
 
-*(Peta tidak dikonversi; lihat PDF hal. 62.)*
+![Gambar 7. Jalur Kereta Api Massal Cepat (*Mass Rapid Transit*)](assets/images/perpres-55-2018-bagan-62.png)
+
+*(Gambar halaman PDF hal. 62; peta tidak diketik ulang.)*
 
 **Gambar 8. Pengembangan Rute dan Bangunan Kereta Api**
 
-*(Peta tidak dikonversi; lihat PDF hal. 63.)*
+![Gambar 8. Pengembangan Rute dan Bangunan Kereta Api](assets/images/perpres-55-2018-bagan-63.png)
+
+*(Gambar halaman PDF hal. 63; peta tidak diketik ulang.)*
 
 #### 5. Kebijakan Pengembangan Transportasi Perkotaan Terintegrasi, dilaksanakan dengan strategi:
 
@@ -1548,7 +1564,9 @@ Tahapan pelaksanaan Strategi dan Program untuk kebijakan Pengembangan Keterpadua
 
 **Gambar 9. Lokasi Pengembangan *Transit Oriented Development***
 
-*(Peta tidak dikonversi; lihat PDF hal. 96.)*
+![Gambar 9. Lokasi Pengembangan *Transit Oriented Development](assets/images/perpres-55-2018-bagan-96.png)
+
+*(Gambar halaman PDF hal. 96; peta tidak diketik ulang.)*
 
 #### 9. Kebijakan Pengembangan Transportasi Perkotaan yang Ramah Lingkungan, dilaksanakan dengan strategi:
 

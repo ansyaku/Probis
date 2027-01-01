@@ -5,7 +5,7 @@ nomor: "Perpres Nomor 98 Tahun 2015"
 tahun: 2015
 judul: "Percepatan Penyelenggaraan Kereta Api Ringan (Light Rail Transit) Terintegrasi di Wilayah Jakarta, Bogor, Depok, dan Bekasi"
 status: "Berlaku"
-catatan: "Lapisan teks PDF (urutannya terbalik per halaman) disusun ulang dan dikoreksi terhadap PDF oleh Claude. Lampiran berupa peta lintas pelayanan, tidak dikonversi; lihat PDF hal. 12."
+catatan: "Lapisan teks PDF (urutannya terbalik per halaman) disusun ulang dan dikoreksi terhadap PDF oleh Claude. Lampiran berupa peta lintas pelayanan, dipasang sebagai gambar halaman PDF hal. 12."
 sumber_pdf: "Perpres Nomor 98 Tahun 2015 - Percepatan Penyelenggaraan Kereta Api Ringan (Light Rail Transit) Terintegrasi di Wilayah Jakarta, Bogor, Depok, dan Bekasi.pdf"
 halaman: 12
 ---
@@ -220,7 +220,9 @@ ttd.
 
 **PETA LINTAS PELAYANAN PERCEPATAN PENYELENGGARAAN KERETA API RINGAN/*LIGHT RAIL TRANSIT* TERINTEGRASI DI WILAYAH JAKARTA, BOGOR, DEPOK, DAN BEKASI**
 
-*(Peta tidak dikonversi; lihat PDF hal. 12.)*
+![PETA LINTAS PELAYANAN PERCEPATAN PENYELENGGARAAN KERETA API RINGAN/*LIGHT RAIL TRANSIT* TERINTEGRASI DI WILAYAH JAKARTA, BOGOR, DEPOK, DAN BEKASI](assets/images/perpres-98-2015-bagan-12.png)
+
+*(Gambar halaman PDF hal. 12; peta tidak diketik ulang.)*
 
 PRESIDEN REPUBLIK INDONESIA,
 
