@@ -800,6 +800,37 @@
     .topik-sn { display: inline-block; font-size: 10.5px; font-weight: 700; color: #92400e; background: #fef3c7; border: 1px solid #f5d08a; border-radius: 999px; padding: 1px 8px; margin-top: 3px; }
     .topik-naskah-judul { display: block; font-size: 14.5px; font-weight: 600; color: var(--text); line-height: 1.4; margin-top: 3px; }
     .topik-kosong { font-size: 13px; color: var(--text-muted); font-style: italic; }
+    .kl-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 22px; margin: 30px 0 14px; }
+    .kl-bulat { display: flex; flex-direction: column; align-items: center; gap: 8px; background: none; border: 0; cursor: pointer; font: inherit; color: inherit; padding: 6px; text-align: center; }
+    .kl-lingkar { width: 140px; height: 140px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(circle at 32% 28%, #fff 0, color-mix(in srgb, var(--warna) 12%, #fff) 55%, color-mix(in srgb, var(--warna) 26%, #fff) 100%);
+      border: 4px solid var(--warna); box-shadow: 0 6px 18px color-mix(in srgb, var(--warna) 25%, transparent); transition: transform .18s, box-shadow .18s; }
+    .kl-lingkar.kecil { width: 64px; height: 64px; border-width: 3px; flex: none; }
+    .kl-lingkar.kecil .kl-ikon { font-size: 30px; }
+    .kl-ikon { font-size: 58px; line-height: 1; }
+    .kl-bulat:hover .kl-lingkar { transform: translateY(-4px) scale(1.04); box-shadow: 0 12px 26px color-mix(in srgb, var(--warna) 35%, transparent); }
+    .kl-nama { font-weight: 800; font-size: 15.5px; color: #0f172a; line-height: 1.3; }
+    .kl-jml { font-size: 12px; font-weight: 700; color: var(--warna); }
+    .kl-tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 10px; }
+    .kl-tags.sub { padding: 10px; background: #f8fbfb; border: 1px dashed #cfe3e0; border-radius: 10px; }
+    .kl-tag { --warna: #0a6b66; font: inherit; font-size: 12.5px; font-weight: 600; padding: 5px 11px; border-radius: 999px; cursor: pointer; background: #fff; color: #12302e; border: 1.5px solid color-mix(in srgb, var(--warna) 40%, #fff); }
+    .kl-tag b { font-size: 11px; color: var(--warna); margin-left: 3px; }
+    .kl-tag.aktif { background: var(--warna); color: #fff; border-color: var(--warna); }
+    .kl-tag.aktif b { color: #fff; }
+    .kl-cari { width: 100%; box-sizing: border-box; padding: 9px 13px; border: 1.5px solid var(--border); border-radius: 9px; font: inherit; font-size: 14px; margin: 4px 0 12px; }
+    .kl-tabel-wadah { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: #fff; }
+    .kl-tabel { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    .kl-tabel th { background: #0a6b66; color: #fff; text-align: left; padding: 9px 12px; font-size: 12.5px; }
+    .kl-tabel td { padding: 9px 12px; border-top: 1px solid #e5efee; vertical-align: top; }
+    .kl-tabel tbody tr { cursor: pointer; }
+    .kl-tabel tbody tr:hover { background: #f2f9f8; }
+    .kl-tabel tr.sn { background: #fcfaf2; }
+    .kl-no { color: #94a3b8; width: 36px; }
+    .kl-nomor { font-weight: 700; color: var(--tosca); white-space: nowrap; }
+    .kl-nomor .topik-sn { display: block; width: max-content; }
+    .kl-judul { font-weight: 600; color: var(--text); min-width: 260px; }
+    .kl-tagrow { display: inline-block; font-size: 11px; font-weight: 600; margin: 1px 4px 2px 0; padding: 2px 8px; border-radius: 999px; background: color-mix(in srgb, var(--warna) 12%, #fff); color: color-mix(in srgb, var(--warna) 80%, #000); border: 1px solid color-mix(in srgb, var(--warna) 30%, #fff); }
+    @media (max-width: 1100px) { .kl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 600px) { .kl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } .kl-lingkar { width: 104px; height: 104px; } .kl-ikon { font-size: 44px; } .kl-tabel td:nth-child(4), .kl-tabel th:nth-child(4), .kl-no, .kl-tabel th:first-child { display: none; } }
     .topik-paruh { font-family: var(--font-serif); font-size: 22px; color: #0f172a; margin: 26px 0 4px; padding-bottom: 8px; border-bottom: 3px solid var(--tosca); }
     .topik-kelompok { margin: 18px 0 8px; }
     .topik-kelompok h3 { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 16px; color: var(--tosca); margin: 0 0 2px; }
@@ -1179,7 +1210,7 @@
       <div class="catalog-hero">
         <div>
           <h1>Topics A · Keuangan &amp; Ekonomi</h1>
-          <p>Keuangan Publik, Moneter &amp; Sektor Keuangan, Kekayaan Negara Dipisahkan, Sumber Daya Alam, Infrastruktur, Industri &amp; Jasa, serta Digital. Pilih satu buku untuk melihat naskahnya per subtopik; Satu Naskah (versi terbaru) tampil paling atas.</p>
+          <p>Keuangan Publik, Moneter &amp; Sektor Keuangan, Kekayaan Negara Dipisahkan, Sumber Daya Alam, Infrastruktur, Industri &amp; Jasa, serta Digital. Klik satu lingkaran untuk membuka tabel naskahnya; saring dengan tag rak dan subtopik. Satu Naskah (versi terbaru) tampil paling atas.</p>
         </div>
         <span class="meta-chip">6 Kelompok • Paruh A</span>
       </div>
@@ -1191,7 +1222,7 @@
       <div class="catalog-hero">
         <div>
           <h1>Topics B · Manusia, Wilayah &amp; Negara</h1>
-          <p>Kesehatan, Sosial, Lingkungan, Spasial, Pemerintahan Daerah, serta Hukum &amp; Pemerintahan. Pilih satu buku untuk melihat naskahnya per subtopik; Satu Naskah (versi terbaru) tampil paling atas.</p>
+          <p>Kesehatan, Sosial, Lingkungan, Spasial, Pemerintahan Daerah, serta Hukum &amp; Pemerintahan. Klik satu lingkaran untuk membuka tabel naskahnya; saring dengan tag rak dan subtopik. Satu Naskah (versi terbaru) tampil paling atas.</p>
         </div>
         <span class="meta-chip">6 Kelompok • Paruh B</span>
       </div>
@@ -4062,6 +4093,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20270101-2"></script>
+  <script src="assets/topik.js?p=20270101-4"></script>
 </body>
 </html>

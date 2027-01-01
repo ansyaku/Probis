@@ -382,18 +382,18 @@ window.TOPIK = [
 /* Kelompok rak: 12 kelompok dari TOPIK + TOPIK2, dibagi dua tab. Paruh A (Keuangan & Ekonomi) = tab Topics A, paruh B (Manusia, Wilayah & Negara) = tab Topics B. */
 window.TOPIK_PARUH = { A: 'Keuangan & Ekonomi', B: 'Manusia, Wilayah & Negara' };
 window.TOPIK_KELOMPOK = [
-  { paruh: 'A', nama: 'Keuangan Publik', ikon: '🏛️', ket: 'APBN, perpajakan, kepabeanan, pembiayaan, dan kekayaan negara', keys: ['fiskal', 'perencanaan', 'pembiayaan', 'kekayaan-negara', 'perpajakan', 'pabean-cukai'] },
-  { paruh: 'A', nama: 'Moneter & Sektor Keuangan', ikon: '💱', ket: 'Bank sentral, sistem pembayaran, perbankan, OJK, LPS, pasar modal, dan asuransi', keys: ['moneter', 'sektor-keuangan'] },
-  { paruh: 'A', nama: 'Kekayaan Negara Dipisahkan', ikon: '🏢', ket: 'BUMN, Danantara, penyertaan modal negara, dan Special Mission Vehicle', keys: ['danantara', 'smv'] },
-  { paruh: 'A', nama: 'Sumber Daya Alam', ikon: '⛏️', ket: 'Energi, mineral dan batubara, pertanian, perkebunan, kelautan, dan perikanan', keys: ['energy', 'mineral', 'pertanian', 'kelautan'] },
-  { paruh: 'A', nama: 'Infrastruktur, Industri & Jasa', ikon: '🏗️', ket: 'Transportasi, Kereta Cepat Whoosh, revitalisasi perkeretaapian, industri, perdagangan, investasi, ketenagakerjaan, UMKM, dan pariwisata', keys: ['transportation', 'whoosh', 'kereta', 'usaha', 'pariwisata'] },
-  { paruh: 'A', nama: 'Digital', ikon: '💻', ket: 'Transaksi elektronik, telekomunikasi, data pribadi, keamanan siber, SPBE, statistik, dan satu data', keys: ['digital', 'siber', 'spbe', 'satu-data'] },
-  { paruh: 'B', nama: 'Kesehatan', ikon: '⚕️', ket: 'Layanan kesehatan, penyakit dan wabah, obat dan alat kesehatan, SDM kesehatan, pedoman klinis, dan JKN', keys: ['health', 'penyakit', 'obat', 'sdm-kesehatan', 'pnpk', 'pembiayaan-kesehatan'] },
-  { paruh: 'B', nama: 'Sosial', ikon: '🤝', ket: 'Jaminan sosial, bantuan sosial, pendidikan, kebudayaan, kependudukan, dan keimigrasian', keys: ['jamsos', 'pendidikan', 'adminduk'] },
-  { paruh: 'B', nama: 'Lingkungan', ikon: '🌏', ket: 'Lingkungan hidup, kehutanan, karbon dan iklim, sumber daya air, dan kebencanaan', keys: ['lingkungan', 'kehutanan', 'karbon', 'air', 'bencana'] },
-  { paruh: 'B', nama: 'Spasial', ikon: '🧭', ket: 'Pertanahan, tata ruang, kawasan, perumahan, permukiman, dan bangunan', keys: ['pertanahan', 'spasial', 'perumahan', 'konstruksi'] },
-  { paruh: 'B', nama: 'Pemerintahan Daerah', ikon: '🏙️', ket: 'Pemerintahan daerah, desa, transfer ke daerah, keuangan daerah, BUMD, serta peraturan Kota Depok dan Kabupaten Karo', keys: ['regional', 'desa', 'tkd', 'keuda', 'depok', 'karo'] },
-  { paruh: 'B', nama: 'Hukum & Pemerintahan', ikon: '⚖️', ket: 'Hukum dan peradilan, tata kelola dan pengawasan intern, naskah dinas, serta pertahanan dan keamanan', keys: ['hukum', 'tata-kelola', 'naskah-dinas', 'pertahanan'] }
+  { paruh: 'A', nama: 'Keuangan Publik', ikon: '💰', warna: '#0a6b66', ket: 'APBN, perpajakan, kepabeanan, pembiayaan, dan kekayaan negara', keys: ['fiskal', 'perencanaan', 'pembiayaan', 'kekayaan-negara', 'perpajakan', 'pabean-cukai'] },
+  { paruh: 'A', nama: 'Moneter & Sektor Keuangan', ikon: '🏦', warna: '#5b3f8c', ket: 'Bank sentral, sistem pembayaran, perbankan, OJK, LPS, pasar modal, dan asuransi', keys: ['moneter', 'sektor-keuangan'] },
+  { paruh: 'A', nama: 'Kekayaan Negara Dipisahkan', ikon: '💼', warna: '#8a5a1f', ket: 'BUMN, Danantara, penyertaan modal negara, dan Special Mission Vehicle', keys: ['danantara', 'smv'] },
+  { paruh: 'A', nama: 'Sumber Daya Alam', ikon: '🌾', warna: '#4f7a28', ket: 'Energi, mineral dan batubara, pertanian, perkebunan, kelautan, dan perikanan', keys: ['energy', 'mineral', 'pertanian', 'kelautan'] },
+  { paruh: 'A', nama: 'Infrastruktur, Industri & Jasa', ikon: '🚄', warna: '#1f5f8b', ket: 'Transportasi, Kereta Cepat Whoosh, revitalisasi perkeretaapian, industri, perdagangan, investasi, ketenagakerjaan, UMKM, dan pariwisata', keys: ['transportation', 'whoosh', 'kereta', 'usaha', 'pariwisata'] },
+  { paruh: 'A', nama: 'Digital', ikon: '📡', warna: '#2c6fb0', ket: 'Transaksi elektronik, telekomunikasi, data pribadi, keamanan siber, SPBE, statistik, dan satu data', keys: ['digital', 'siber', 'spbe', 'satu-data'] },
+  { paruh: 'B', nama: 'Kesehatan', ikon: '🩺', warna: '#b23a48', ket: 'Layanan kesehatan, penyakit dan wabah, obat dan alat kesehatan, SDM kesehatan, pedoman klinis, dan JKN', keys: ['health', 'penyakit', 'obat', 'sdm-kesehatan', 'pnpk', 'pembiayaan-kesehatan'] },
+  { paruh: 'B', nama: 'Sosial', ikon: '👨‍👩‍👧', warna: '#c0702a', ket: 'Jaminan sosial, bantuan sosial, pendidikan, kebudayaan, kependudukan, dan keimigrasian', keys: ['jamsos', 'pendidikan', 'adminduk'] },
+  { paruh: 'B', nama: 'Lingkungan', ikon: '🌳', warna: '#2e7d4f', ket: 'Lingkungan hidup, kehutanan, karbon dan iklim, sumber daya air, dan kebencanaan', keys: ['lingkungan', 'kehutanan', 'karbon', 'air', 'bencana'] },
+  { paruh: 'B', nama: 'Spasial', ikon: '🗺️', warna: '#7a4b2a', ket: 'Pertanahan, tata ruang, kawasan, perumahan, permukiman, dan bangunan', keys: ['pertanahan', 'spasial', 'perumahan', 'konstruksi'] },
+  { paruh: 'B', nama: 'Pemerintahan Daerah', ikon: '🏙️', warna: '#137a8a', ket: 'Pemerintahan daerah, desa, transfer ke daerah, keuangan daerah, BUMD, serta peraturan Kota Depok dan Kabupaten Karo', keys: ['regional', 'desa', 'tkd', 'keuda', 'depok', 'karo'] },
+  { paruh: 'B', nama: 'Hukum & Pemerintahan', ikon: '⚖️', warna: '#3d4a5c', ket: 'Hukum dan peradilan, tata kelola dan pengawasan intern, naskah dinas, serta pertahanan dan keamanan', keys: ['hukum', 'tata-kelola', 'naskah-dinas', 'pertahanan'] }
 ];
 window.TOPIK2 = [
   { key: 'whoosh', nama: 'Whoosh', ikon: '🚄', warna: '#b4232c', ket: 'Kereta Cepat Jakarta–Bandung: penugasan dan percepatan, komite, penjaminan pemerintah, penyelenggaraan kereta api kecepatan tinggi, lokasi, dan Proyek Strategis Nasional',
@@ -498,60 +498,101 @@ window.SN_MENCAKUP = {'satu-kep-173-bc-2024': ['kep-173-bc-2024', 'kep-37-bc-202
       <span><span class="topik-naskah-no">${esc(r.num)}</span><span class="topik-naskah-judul">${esc(r.title.replace(SN, ''))}</span></span></button>`).join('')}</div>`;
   }
 
-  function rak(nama) {
-    const R = RAK[nama];
-    const el = document.getElementById(R.el);
+  // Luar: enam lingkaran kelompok. Dalam: satu tabel naskah per kelompok, dengan tag rak dan subtopik sebagai penyaring.
+  const KEL = () => window.TOPIK_KELOMPOK || [];
+  const keadaan = {};  // per tab: { g: nama kelompok, rak: key, sub: nama subtopik, cari: teks }
+  const simpan = nama => { try { sessionStorage.setItem(RAK[nama].simpan, JSON.stringify(keadaan[nama])); } catch {} };
+  const rakKelompok = g => g.keys.map(k => semuaTopik().find(t => t.key === k)).filter(Boolean);
+  const kelompokDari = key => KEL().find(g => g.keys.includes(key));
+  const jsStr = s => esc(JSON.stringify(s));
+
+  function lingkaran(nama) {
+    const R = RAK[nama], el = document.getElementById(R.el);
     if (!el) return;
-    const buku = t => `
-      <button class="buku" style="--warna:${t.warna}" onclick="bukaTopik('${t.key}')">
-        <span class="buku-punggung"></span>
-        <span class="buku-sampul">
-          <span class="buku-ikon">${t.ikon}</span>
-          <span class="buku-judul">${esc(t.nama)}</span>
-          <span class="buku-ket">${esc(t.ket)}</span>
-          <span class="buku-jml">📖 ${jumlah(t)} naskah • ${t.sub.length} subtopik</span>
-        </span>
-      </button>`;
-    const KEL = (window.TOPIK_KELOMPOK || []).filter(g => g.paruh === R.paruh);
-    const data = R.data(), dipakai = new Set((window.TOPIK_KELOMPOK || []).flatMap(g => g.keys));
-    let html = R.hitung ? bilah() : '';
-    for (const g of KEL) {
-      const rk = g.keys.map(k => data.find(t => t.key === k)).filter(Boolean);
+    keadaan[nama] = null;
+    try { sessionStorage.removeItem(R.simpan); } catch {}
+    const gs = KEL().filter(g => g.paruh === R.paruh);
+    const dipakai = new Set(KEL().flatMap(g => g.keys));
+    const lain = R.data().filter(t => !dipakai.has(t.key));
+    const bulat = g => {
+      const rk = rakKelompok(g);
       const n = new Set(rk.flatMap(t => t.sub.flatMap(s => isiSub(s).map(r => r.id)))).size;
-      html += `<section class="topik-kelompok"><h3><span class="tk-ikon">${g.ikon}</span>${esc(g.nama)} <span class="tk-jml">${n} naskah • ${rk.length} rak</span></h3>
-        <p class="tk-ket">${esc(g.ket)}</p><div class="rak">${rk.map(buku).join('')}</div></section>`;
+      return `<button class="kl-bulat" style="--warna:${g.warna || '#0a6b66'}" onclick="bukaKelompok('${nama}', ${KEL().indexOf(g)})" title="${esc(g.ket)}">
+        <span class="kl-lingkar"><span class="kl-ikon">${g.ikon}</span></span>
+        <span class="kl-nama">${esc(g.nama)}</span>
+        <span class="kl-jml">${n} naskah • ${rk.length} rak</span></button>`;
+    };
+    el.innerHTML = (R.hitung ? bilah() : '') + `<div class="kl-grid">${gs.map(bulat).join('')}</div>` +
+      (lain.length ? `<section class="topik-kelompok"><h3>Lainnya</h3><div class="kl-grid">${lain.map(t => `<button class="kl-bulat" style="--warna:${t.warna}" onclick="bukaTopik('${t.key}')">
+        <span class="kl-lingkar"><span class="kl-ikon">${t.ikon}</span></span><span class="kl-nama">${esc(t.nama)}</span><span class="kl-jml">${jumlah(t)} naskah</span></button>`).join('')}</div></section>` : '');
+  }
+  const rak = lingkaran;
+
+  // Baris tabel: satu naskah sekali saja; tag-nya semua rak/subtopik tempat ia tercantum di kelompok ini.
+  function barisKelompok(rk) {
+    const peta = new Map();
+    for (const t of rk) for (const s of t.sub) for (const r of isiSub(s)) {
+      if (!peta.has(r.id)) peta.set(r.id, { r, tag: [] });
+      peta.get(r.id).tag.push({ key: t.key, rak: t.nama, warna: t.warna, sub: s.nama });
     }
-    const lain = data.filter(t => !dipakai.has(t.key));
-    if (lain.length) html += `<section class="topik-kelompok"><h3>Lainnya</h3><div class="rak">${lain.map(buku).join('')}</div></section>`;
-    el.innerHTML = html;
+    return [...peta.values()];
   }
 
-  window.bukaTopik = function (key) {
-    const nama = rakDari(key), R = RAK[nama];
-    const t = R.data().find(x => x.key === key);
-    if (!t) return rak(nama);
-    try { sessionStorage.setItem(R.simpan, key); } catch {}
-    const el = document.getElementById(R.el);
+  window.bukaKelompok = function (nama, gi, rakKey, sub) {
+    const R = RAK[nama], el = document.getElementById(R.el), g = KEL()[gi];
+    if (!el || !g) return lingkaran(nama);
+    const lama = keadaan[nama] && keadaan[nama].g === g.nama ? keadaan[nama] : {};
+    const rakBaru = rakKey === undefined ? (lama.rak || '') : rakKey;
+    const subBaru = sub === undefined ? (rakKey === undefined ? (lama.sub || '') : '') : sub;
+    keadaan[nama] = { g: g.nama, rak: rakBaru, sub: subBaru, cari: lama.cari || '' };
+    simpan(nama);
+    const k = keadaan[nama], rk = rakKelompok(g), semua = barisKelompok(rk);
+    const chip = (label, n, aktif, aksi, warna) => `<button class="kl-tag${aktif ? ' aktif' : ''}" ${warna ? `style="--warna:${warna}"` : ''} onclick="${aksi}">${label} <b>${n}</b></button>`;
+    const tRak = rk.map(t => chip(`${t.ikon} ${esc(t.nama)}`, jumlah(t), k.rak === t.key, `bukaKelompok('${nama}', ${gi}, '${t.key}', '')`, t.warna)).join('');
+    const rAktif = rk.find(t => t.key === k.rak);
+    const tSub = rAktif ? rAktif.sub.map(s => ({ s, n: isiSub(s).length })).filter(x => x.n).map(({ s, n }) =>
+      chip(esc(s.nama), n, k.sub === s.nama, `bukaKelompok('${nama}', ${gi}, '${rAktif.key}', ${jsStr(k.sub === s.nama ? '' : s.nama)})`, rAktif.warna)).join('') : '';
     el.innerHTML = `
-      <button class="topik-kembali" onclick="tutupTopik('${nama}')">← Semua Topik</button>
-      <div class="topik-kepala" style="--warna:${t.warna}"><span class="buku-ikon">${t.ikon}</span><div><h2>${esc(t.nama)}</h2><p>${esc(t.ket)}</p></div></div>
-      ${t.sub.map(s => {
-        const isi = isiSub(s);
-        return `<section class="topik-sub"><h3>${esc(s.nama)} <span>${isi.length}</span></h3>
-          ${isi.length ? `<div class="topik-daftar">${isi.map(r => {
-            const sn = r.level === 'satu-naskah';
-            const judul = sn ? r.title.replace(SN, '') : r.title;
-            return `<button class="topik-naskah${sn ? ' sn' : ''}" onclick="bukaDariTopik('${r.id}', '${nama}')">
-              <span class="topik-naskah-ikon">${sn ? '📚' : '📘'}</span>
-              <span><span class="topik-naskah-no">${esc(r.num)}</span>${sn ? '<span class="topik-sn">Satu Naskah</span>' : ''}
-              <span class="topik-naskah-judul">${esc(judul)}</span></span></button>`;
-          }).join('')}</div>` : '<p class="topik-kosong">Belum ada naskah di pustaka.</p>'}
-        </section>`;
-      }).join('')}`;
+      <button class="topik-kembali" onclick="tutupTopik('${nama}')">← Semua Kelompok</button>
+      <div class="topik-kepala" style="--warna:${g.warna}"><span class="kl-lingkar kecil"><span class="kl-ikon">${g.ikon}</span></span><div><h2>${esc(g.nama)}</h2><p>${esc(g.ket)}</p></div></div>
+      <div class="kl-tags">${chip('Semua rak', semua.length, !k.rak, `bukaKelompok('${nama}', ${gi}, '', '')`)}${tRak}</div>
+      ${tSub ? `<div class="kl-tags sub">${tSub}</div>` : ''}
+      <input class="kl-cari" type="search" placeholder="Cari nomor atau judul di kelompok ini..." value="${esc(k.cari)}" oninput="cariKelompok('${nama}', ${gi}, this.value)">
+      <div class="kl-tabel-wadah"><table class="kl-tabel"><thead><tr><th>No.</th><th>Nomor</th><th>Judul</th><th>Tag</th></tr></thead><tbody id="${R.el}-tbody"></tbody></table></div>`;
+    isiTabel(nama, gi);
     window.scrollTo({ top: 0 });
   };
 
-  // Dari tag topik di halaman naskah: pindah ke tab rak yang memuat topik itu, lalu buka bukunya.
+  function isiTabel(nama, gi) {
+    const R = RAK[nama], k = keadaan[nama], rk = rakKelompok(KEL()[gi]);
+    const q = (k.cari || '').toLowerCase().trim();
+    const rows = barisKelompok(rk).filter(x => (!k.rak || x.tag.some(t => t.key === k.rak && (!k.sub || t.sub === k.sub)))
+      && (!q || (x.r.num + ' ' + x.r.title).toLowerCase().includes(q)));
+    const tb = document.getElementById(`${R.el}-tbody`);
+    if (!tb) return;
+    tb.innerHTML = rows.length ? rows.map((x, i) => {
+      const sn = x.r.level === 'satu-naskah';
+      return `<tr class="${sn ? 'sn' : ''}" onclick="bukaDariTopik('${x.r.id}', '${nama}')">
+        <td class="kl-no">${i + 1}</td>
+        <td class="kl-nomor">${esc(x.r.num)}${sn ? '<span class="topik-sn">Satu Naskah</span>' : ''}</td>
+        <td class="kl-judul">${esc(sn ? x.r.title.replace(SN, '') : x.r.title)}</td>
+        <td>${x.tag.map(t => `<span class="kl-tagrow" style="--warna:${t.warna}" title="${esc(t.rak)}">${k.rak ? '' : `<b>${esc(t.rak)}</b> · `}${esc(t.sub)}</span>`).join('')}</td></tr>`;
+    }).join('') : '<tr><td colspan="4" class="topik-kosong">Tidak ada naskah yang cocok.</td></tr>';
+  }
+  window.cariKelompok = function (nama, gi, v) { keadaan[nama].cari = v; simpan(nama); isiTabel(nama, gi); };
+
+  // Dari tag topik di halaman naskah: buka kelompok yang memuat rak itu, dengan tag rak aktif.
+  window.bukaTopik = function (key) {
+    const nama = rakDari(key), g = kelompokDari(key);
+    if (g) return window.bukaKelompok(nama, KEL().indexOf(g), key, '');
+    const R = RAK[nama], t = R.data().find(x => x.key === key), el = document.getElementById(R.el);
+    if (!t || !el) return lingkaran(nama);
+    el.innerHTML = `<button class="topik-kembali" onclick="tutupTopik('${nama}')">← Semua Kelompok</button>
+      <div class="topik-kepala" style="--warna:${t.warna}"><span class="buku-ikon">${t.ikon}</span><div><h2>${esc(t.nama)}</h2><p>${esc(t.ket)}</p></div></div>
+      ${t.sub.map(s => `<section class="topik-sub"><h3>${esc(s.nama)} <span>${isiSub(s).length}</span></h3><div class="topik-daftar">${isiSub(s).map(r => `<button class="topik-naskah" onclick="bukaDariTopik('${r.id}', '${nama}')"><span class="topik-naskah-ikon">📘</span><span><span class="topik-naskah-no">${esc(r.num)}</span><span class="topik-naskah-judul">${esc(r.title)}</span></span></button>`).join('')}</div></section>`).join('')}`;
+    window.scrollTo({ top: 0 });
+  };
+
   window.bukaTopikDariTag = function (key) {
     switchMode(rakDari(key));
     window.bukaTopik(key);
@@ -559,8 +600,7 @@ window.SN_MENCAKUP = {'satu-kep-173-bc-2024': ['kep-173-bc-2024', 'kep-37-bc-202
 
   window.tutupTopik = function (nama) {
     nama = nama || 'topik';
-    try { sessionStorage.removeItem(RAK[nama].simpan); } catch {}
-    rak(nama);
+    lingkaran(nama);
     window.scrollTo({ top: 0 });
   };
 
@@ -571,9 +611,11 @@ window.SN_MENCAKUP = {'satu-kep-173-bc-2024': ['kep-173-bc-2024', 'kep-37-bc-202
   };
 
   for (const nama of Object.keys(RAK)) {
-    let key = null;
-    try { key = sessionStorage.getItem(RAK[nama].simpan); } catch {}
-    key && RAK[nama].data().some(t => t.key === key) ? window.bukaTopik(key) : rak(nama);
+    let s = null;
+    try { s = JSON.parse(sessionStorage.getItem(RAK[nama].simpan) || 'null'); } catch {}
+    const gi = s && s.g ? KEL().findIndex(g => g.nama === s.g && g.paruh === RAK[nama].paruh) : -1;
+    if (gi >= 0) { keadaan[nama] = { g: s.g, rak: s.rak || '', sub: s.sub || '', cari: s.cari || '' }; window.bukaKelompok(nama, gi); }
+    else lingkaran(nama);
   }
   let tab = null, doc = null;
   try { tab = sessionStorage.getItem('probis_tab'); doc = sessionStorage.getItem('probis_open_doc'); } catch {}
