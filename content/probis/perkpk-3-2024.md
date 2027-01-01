@@ -254,7 +254,7 @@ c. nilai estimasi pasar.
 
 10. Di antara Pasal 19 dan Pasal 20 disisipkan 1 (satu) Pasal, yakni Pasal 19A, yang berbunyi sebagai berikut:
 
-Pasal 19 A
+**Pasal 19A**
 
 (1) Komisi dapat memberikan akses laporan harta kekayaan kepada pengawas internal pada masing-masing kementerian/lembaga, pemerintah daerah, badan usaha milik negara, badan usaha milik daerah, anak perusahaan badan usaha milik negara, dan badan usaha milik daerah sesuai dengan prosedur yang ditetapkan.
 
