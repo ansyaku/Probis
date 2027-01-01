@@ -34,6 +34,8 @@ for b in baris:
             polos = re.sub(r'\s+terdiri atas:$', '', polos).rstrip(':')
             hasil.append('### ' + polos)
             continue
+        if polos == 'Format Naskah Dinas Pengaturan yang Berbentuk Peraturan':
+            polos = polos.upper()
         if re.match(r'^(CONTOH )?FORMAT [A-Z(]', polos) and len(polos) < 260 and polos == polos.upper():
             hasil.append('#### ' + polos)
             continue

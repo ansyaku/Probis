@@ -113,6 +113,8 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
 .isi blockquote>.klip-lubang+*{margin-top:0}
 .isi>blockquote::selection{background:#ffe58a}
 .isi blockquote p{text-align:left}
+.isi blockquote p.kap,.isi blockquote p.kap-tengah{text-align:center;font-size:inherit;color:var(--text);letter-spacing:0;margin:6px auto;max-width:none}
+.isi blockquote p.kap strong{font-weight:700}
 .isi blockquote>:first-child{margin-top:0}.isi blockquote>:last-child{margin-bottom:0}
 .isi blockquote blockquote{background:var(--kuningbg);border:1px dashed var(--kuningbd);box-shadow:none;border-radius:8px;padding:5px 10px;margin:4px 0 10px;font-size:12px;font-style:italic;color:var(--kuning);max-width:none}
 .isi blockquote blockquote p{margin:0;text-align:left}
@@ -130,6 +132,8 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
 /* Dua kolom: ketentuan | contoh naskah */
 .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:22px;align-items:start;margin:6px 0 30px}
 .duo .ket{min-width:0}
+.duo.tunggal{grid-template-columns:minmax(0,1fr)}
+.duo.tunggal .contoh{position:static;max-height:none}
 .duo .ket p{text-align:left}
 .duo .ket>.label-kol,.contoh>.label-kol{font-size:11.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--sub);margin-bottom:8px}
 .contoh{isolation:isolate;position:sticky;top:132px;max-height:calc(100vh - 146px);overflow:auto;background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:12px 10px 4px 14px}
@@ -314,7 +318,13 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
     const c = document.createElement('div'); c.className = 'contoh';
     c.innerHTML = `<div class="label-kol">🗂️ Contoh naskah</div>`;
     fmt.forEach((f,n) => { const d = document.createElement('div'); d.className = 'fp'; d.dataset.f = n; if (n) d.hidden = true; f.forEach(e => d.append(e)); c.append(d); });
-    duo.append(k, c); h3.after(duo);
+    if (ket.length) duo.append(k, c); else { duo.classList.add('tunggal'); duo.append(c); }
+    h3.after(duo);
+  });
+  // Di dalam formulir: baris di antara dua judul kapital (mis. "(JUDUL ...)") ikut rata tengah
+  document.querySelectorAll('#isi blockquote p:not(.kap)').forEach(p => {
+    const a = p.previousElementSibling, b = p.nextElementSibling;
+    if (a && b && a.matches('p.kap') && b.matches('p.kap')) p.classList.add('kap-tengah');
   });
   function pilihFormat(fp){
     const c = fp.closest('.contoh'); c.querySelectorAll('.fp').forEach(x => x.hidden = x!==fp);
@@ -329,7 +339,7 @@ h2:has(.on) .aksi,h3:has(.on) .aksi,h4:has(.on) .aksi,h5:has(.on) .aksi{opacity:
 
   // ---------- panel kiri: akses cepat ----------
   const item = (h, lp) => `<a class="ak" href="#${h.id}" data-id="${h.id}"><span><b>${esc(pendek(h))}</b>${lp ? `<span class="lp">${esc(lp)}</span>` : ''}</span></a>`
-    + h.anak.filter(f => f.lv===4).map((f,n) => `<a class="akf${n?'':' on'}" href="#${f.id}" data-id="${f.id}"><i>${n+1}</i><span>${esc(labelFormat(f,h))}</span></a>`).join('');
+    + (h.nFormat < 2 ? '' : h.anak.filter(f => f.lv===4).map((f,n) => `<a class="akf${n?'':' on'}" href="#${f.id}" data-id="${f.id}"><i>${n+1}</i><span>${esc(labelFormat(f,h))}</span></a>`).join(''));
   const kel = (judul, isi) => `<div class="ak-kel">${judul}</div>` + isi;
   const bt = H.filter(h => h.lv===2 && /^bab-/.test(h.id));
   $('#pane-isi').innerHTML =
