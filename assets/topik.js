@@ -30,7 +30,7 @@ window.TOPIK = [
     ] },
   { key: 'health', nama: 'Kesehatan', ikon: '🩺', warna: '#a33b4f', ket: 'Kesehatan, layanan kesehatan, dan tarif PNBP kesehatan',
     sub: [
-      { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024', 'permenkes-1-2026', 'permenkes-5-2026', 'perbpom-27-2022', 'perbpom-28-2022', 'perpres-72-2021', 'permenkes-6-2026', 'pp-2-2018', 'satu-kepmenkes-1098-2024', 'kepmenkes-1098-2024', 'kepmenkes-35-2025', 'kepmenkes-1450-2026', 'permenkes-3-2026', 'inpres-1-2017', 'kepmenkes-1645-2024', 'permenkes-11-2017', 'permenkes-24-2022', 'permendagri-13-2024', 'permenkes-18-2024', 'permenkes-18-2022', 'kepmenkes-1681-2024', 'kepmenkes-294-2026', 'permenkes-16-2024', 'permenkes-14-2024', 'permenkes-2-2025', 'permenkes-13-2025', 'perpres-13-2026', 'kepmenkes-1502-2023', 'inpres-4-2019', 'kepmenkes-321-2020', 'pedoman-ira-rra-2025', 'pedoman-skdr-2023', 'se-dirjen-p2p-861-2026', 'permenkes-59-2016', 'permenkes-19-2016'] },
+      { nama: 'Kesehatan', items: ['uu-17-2023', 'pp-28-2024', 'inpres-6-2016', 'permenkes-6-2024', 'permenkes-1-2026', 'permenkes-5-2026', 'perbpom-27-2022', 'perbpom-28-2022', 'perpres-72-2021', 'permenkes-6-2026', 'pp-2-2018', 'satu-kepmenkes-1098-2024', 'kepmenkes-1098-2024', 'kepmenkes-35-2025', 'kepmenkes-1450-2026', 'permenkes-3-2026', 'inpres-1-2017', 'kepmenkes-1645-2024', 'permenkes-11-2017', 'permenkes-24-2022', 'permendagri-13-2024', 'permenkes-18-2024', 'permenkes-18-2022', 'kepmenkes-1681-2024', 'kepmenkes-294-2026', 'permenkes-16-2024', 'permenkes-14-2024', 'permenkes-2-2025', 'permenkes-13-2025', 'perpres-13-2026', 'kepmenkes-1502-2023', 'inpres-4-2019', 'kepmenkes-321-2020', 'pedoman-ira-rra-2025', 'pedoman-skdr-2023', 'se-dirjen-p2p-861-2026', 'permenkes-59-2016', 'permenkes-19-2016', 'permenkes-47-2018'] },
       { nama: 'Narkotika, psikotropika, dan prekursor', items: ['uu-35-2009', 'uu-5-1997', 'pp-40-2013', 'pp-44-2010'] },
       { nama: 'Puskesmas dan mutu fasilitas pelayanan kesehatan', items: ['permenkes-19-2024', 'permenkes-34-2022', 'permenkes-30-2022', 'permenkes-11-2017', 'permenkes-24-2022'] },
       { nama: 'Standar pendidikan dan kompetensi dokter dan dokter gigi', items: ['kepkki-2183-2026', 'kepkki-1516-2026'] },
@@ -250,7 +250,7 @@ window.TOPIK = [
     ] },
   { key: 'kebudayaan', nama: 'Kebudayaan', ikon: '🏛️', warna: '#6b4a8a', ket: 'Pemajuan kebudayaan, cagar budaya, dan register nasional cagar budaya',
     sub: [
-      { nama: 'Pemajuan kebudayaan', items: ['uu-5-2017', 'pp-87-2021'] },
+      { nama: 'Pemajuan kebudayaan', items: ['uu-5-2017', 'pp-87-2021', 'permenbud-1-2025'] },
       { nama: 'Cagar budaya', items: ['uu-11-2010', 'pp-1-2022'] }
     ] },
   { key: 'pariwisata', nama: 'Pariwisata', ikon: '🏝️', warna: '#1f7a7a', ket: 'Kepariwisataan, destinasi, usaha dan standar pariwisata, serta tata kelola Kementerian Pariwisata',
