@@ -75,28 +75,49 @@ window.TOPIK = [
       { nama: 'Tarif cukai', items: ['satu-pmk-192-2021', 'pmk-192-2021', 'pmk-109-2022', 'pmk-191-2022', 'pmk-97-2024', 'satu-pmk-193-2021', 'pmk-193-2021', 'pmk-192-2022', 'pmk-96-2024', 'pmk-160-2023', 'per-19-bc-2024', 'satu-per-16-bc-2022', 'per-16-bc-2022', 'per-17-bc-2022'] },
       { nama: 'Pembebasan cukai', items: ['satu-pmk-82-2024', 'pmk-82-2024', 'pmk-34-2026'] }
     ] },
-  { key: 'moneter', nama: 'Moneter', ikon: '💱', warna: '#5a3d8a', ket: 'Bank sentral dan kebijakan moneter',
+  { key: 'bank', nama: 'Bank', ikon: '🏦', warna: '#1f5f8b', ket: 'Perbankan dan prinsip kehati-hatian bank: permodalan, likuiditas, risiko, dan pelaporan',
     sub: [
-      { nama: 'Devisa hasil ekspor', items: ['satu-pp-36-2023', 'pp-36-2023', 'pp-8-2025', 'pp-2-2026', 'pp-21-2026', 'pp-22-2024'] },
-      { nama: 'Bank Indonesia dan kebijakan moneter', items: ['satu-uu-23-1999', 'uu-23-1999', 'uu-3-2004', 'uu-6-2009', 'pbi-13-2024', 'pbi-9-2025', 'keppres-23-2017', 'pbi-9-2024', 'pbi-11-2024', 'pbi-4-2024', 'satu-padg-27-2025', 'padg-27-2025', 'padg-22-2026', 'padg-26-2026', 'padg-39-2026', 'pbi-6-2025', 'pbi-5-2025', 'padg-19-2025', 'padg-31-2026', 'satu-padg-21-2025', 'padg-21-2025', 'juknis-1-dpma-2025', 'juknis-4-dpma-2025', 'padg-2-2026', 'padg-4-2026', 'satu-padg-18-2025', 'padg-18-2025', 'padg-34-2026', 'padg-29-2025', 'padg-22-2025', 'satu-padg-21-2023', 'padg-21-2023', 'satu-padg-20-2025', 'padg-20-2025'] },
-      { nama: 'Sistem pembayaran', items: ['uu-3-2011', 'pbi-10-2025', 'padg-32-2025', 'pbi-10-2026', 'pbi-23-7-2021', 'pbi-17-9-2015', 'padg-21-12-2019', 'padg-27-2026', 'padg-24-2025', 'padg-21-11-2019', 'satu-padg-17-2023', 'padg-17-2023', 'padg-1-2025', 'padg-14-2025', 'padg-3-2026', 'satu-padg-21-18-2019', 'padg-21-18-2019', 'padg-23-8-2021', 'padg-24-1-2022', 'padg-3-2025', 'pbi-19-8-2017', 'padg-19-10-2017', 'juknis-1-dksp-2026'] },
-      { nama: 'Pengelolaan uang Rupiah', items: ['pbi-3-2026', 'padg-42-2026'] },
-      { nama: 'Pasar uang dan pasar valuta asing', items: ['pbi-6-2024', 'satu-padg-13-2024', 'padg-13-2024', 'padg-16-2025', 'padg-9-2025', 'padg-17-2026', 'padg-13-2025', 'padg-11-2026', 'padg-7-2026', 'satu-padg-11-2024', 'padg-11-2024'] },
-      { nama: 'Lalu lintas devisa dan pendanaan luar negeri bank', items: ['padg-12-2025', 'padg-13-2026', 'padg-19-2026', 'padg-8-2026', 'padg-5-2023', 'padg-24-26-2022', 'satu-padg-7-2024', 'padg-7-2024', 'satu-padg-21-28-2019', 'padg-21-28-2019'] }
+      { nama: 'Perbankan', items: ['satu-uu-7-1992', 'uu-7-1992', 'uu-10-1998', 'pp-21-2018', 'pp-34-2023', 'pojk-17-2023', 'satu-pojk-5-2024', 'pojk-18-2016', 'seojk-34-2016', 'pojk-6-2015'] },
+      { nama: 'Prinsip kehati-hatian bank: permodalan, likuiditas, risiko, dan pelaporan', items: ['satu-pojk-32-2018', 'satu-pojk-11-2016', 'seojk-11-2019', 'pojk-27-2022', 'seojk-26-2016', 'pojk-4-2016', 'pojk-65-2016', 'pojk-18-2025', 'pojk-34-2016', 'seojk-6-2020', 'pojk-38-2019', 'pojk-31-2019', 'pojk-12-2024', 'pojk-11-2022', 'pojk-11-2016', 'seojk-48-2017', 'pojk-20-2025', 'seojk-12-2018', 'seojk-25-2023', 'pojk-32-2018', 'seojk-24-2021', 'seojk-23-2022', 'seojk-29-2025'] }
     ] },
-  { key: 'sektor-keuangan', nama: 'Sektor Keuangan', ikon: '🏦', warna: '#1d5c7a', ket: 'Perbankan, OJK, LPS, pasar modal, asuransi, dan stabilitas sistem keuangan',
+  { key: 'asuransi', nama: 'Asuransi', ikon: '🛡️', warna: '#2e7d4f', ket: 'Perasuransian dan penjaminan',
+    sub: [
+      { nama: 'Perasuransian dan jaminan', items: ['satu-uu-40-2014', 'uu-42-1999', 'uu-1-2016', 'uu-34-1964', 'pp-17-1965', 'pp-18-1965', 'pmk-15-2017', 'pmk-16-2017', 'satu-pojk-1-2016', 'pojk-1-2016', 'pojk-36-2016', 'pojk-26-2025', 'pmk-36-2008', 'uu-33-1964', 'pojk-28-2025'] }
+    ] },
+  { key: 'dapen', nama: 'Dana Pensiun', ikon: '🧓', warna: '#8a5a1f', ket: 'Dana pensiun',
+    sub: [
+      { nama: 'Dana pensiun', items: ['pojk-27-2023', 'pojk-9-2014', 'pojk-28-2025', 'pojk-60-2020', 'pojk-15-2019', 'pojk-8-2018', 'pojk-35-2024'] }
+    ] },
+  { key: 'moneter', nama: 'Moneter', ikon: '💱', warna: '#5a3d8a', ket: 'Bank Indonesia, kebijakan moneter, dan pengelolaan uang Rupiah',
+    sub: [
+      { nama: 'Bank Indonesia dan kebijakan moneter', items: ['satu-uu-23-1999', 'uu-23-1999', 'uu-3-2004', 'uu-6-2009', 'pbi-13-2024', 'pbi-9-2025', 'keppres-23-2017', 'pbi-9-2024', 'pbi-11-2024', 'pbi-4-2024', 'satu-padg-27-2025', 'padg-27-2025', 'padg-22-2026', 'padg-26-2026', 'padg-39-2026', 'pbi-6-2025', 'pbi-5-2025', 'padg-19-2025', 'padg-31-2026', 'satu-padg-21-2025', 'padg-21-2025', 'juknis-1-dpma-2025', 'juknis-4-dpma-2025', 'padg-2-2026', 'padg-4-2026', 'satu-padg-18-2025', 'padg-18-2025', 'padg-34-2026', 'padg-29-2025', 'padg-22-2025', 'satu-padg-21-2023', 'padg-21-2023', 'satu-padg-20-2025', 'padg-20-2025'] },
+      { nama: 'Pengelolaan uang Rupiah', items: ['pbi-3-2026', 'padg-42-2026'] }
+    ] },
+  { key: 'sispem', nama: 'Sistem Pembayaran', ikon: '💳', warna: '#2c6fb0', ket: 'Sistem pembayaran',
+    sub: [
+      { nama: 'Sistem pembayaran', items: ['uu-3-2011', 'pbi-10-2025', 'padg-32-2025', 'pbi-10-2026', 'pbi-23-7-2021', 'pbi-17-9-2015', 'padg-21-12-2019', 'padg-27-2026', 'padg-24-2025', 'padg-21-11-2019', 'satu-padg-17-2023', 'padg-17-2023', 'padg-1-2025', 'padg-14-2025', 'padg-3-2026', 'satu-padg-21-18-2019', 'padg-21-18-2019', 'padg-23-8-2021', 'padg-24-1-2022', 'padg-3-2025', 'pbi-19-8-2017', 'padg-19-10-2017', 'juknis-1-dksp-2026'] }
+    ] },
+  { key: 'valas', nama: 'Valuta Asing', ikon: '💵', warna: '#4f7a28', ket: 'Pasar uang dan pasar valuta asing, lalu lintas devisa, dan devisa hasil ekspor',
+    sub: [
+      { nama: 'Pasar uang dan pasar valuta asing', items: ['pbi-6-2024', 'satu-padg-13-2024', 'padg-13-2024', 'padg-16-2025', 'padg-9-2025', 'padg-17-2026', 'padg-13-2025', 'padg-11-2026', 'padg-7-2026', 'satu-padg-11-2024', 'padg-11-2024'] },
+      { nama: 'Lalu lintas devisa dan pendanaan luar negeri bank', items: ['padg-12-2025', 'padg-13-2026', 'padg-19-2026', 'padg-8-2026', 'padg-5-2023', 'padg-24-26-2022', 'satu-padg-7-2024', 'padg-7-2024', 'satu-padg-21-28-2019', 'padg-21-28-2019'] },
+      { nama: 'Devisa hasil ekspor', items: ['satu-pp-36-2023', 'pp-36-2023', 'pp-8-2025', 'pp-2-2026', 'pp-21-2026', 'pp-22-2024'] }
+    ] },
+  { key: 'pasar-modal', nama: 'Pasar Modal', ikon: '📈', warna: '#b23a48', ket: 'Pasar modal dan perdagangan berjangka komoditi',
+    sub: [
+      { nama: 'Pasar modal dan perdagangan berjangka', items: ['satu-uu-8-1995', 'satu-uu-32-1997', 'uu-10-2011', 'pojk-31-2015', 'pojk-32-2024', 'pojk-18-2024', 'pojk-13-2025', 'pojk-31-2025', 'pp-31-2022', 'satu-uu-9-2006', 'uu-9-2006', 'uu-9-2011', 'satu-pp-36-2007', 'pp-36-2007', 'pp-70-2013', 'pmk-50-2025', 'seojk-16-2021', 'pojk-35-2014', 'pojk-33-2014', 'pojk-27-2014', 'pojk-34-2014', 'pojk-37-2014'] }
+    ] },
+  { key: 'ssk', nama: 'Stabilitas & Pengawasan', ikon: '🏛️', warna: '#3d4a5c', ket: 'Stabilitas sistem keuangan, pengawasan OJK, dan penjaminan simpanan (LPS)',
+    sub: [
+      { nama: 'Stabilitas sistem keuangan', items: ['satu-padg-23-2025', 'satu-uu-9-2016', 'pmk-64-2025', 'perpu-1-2020', 'kmk-872-2018', 'pmk-33-2020', 'plps-1-2024', 'pojk-2-2018', 'satu-pojk-5-2024', 'pojk-5-2024', 'pojk-22-2026', 'plps-2-2024', 'pbi-4-2024', 'satu-padg-27-2025', 'padg-27-2025', 'padg-22-2026', 'padg-26-2026', 'padg-39-2026', 'pojk-26-2015', 'plps-3-2008', 'satu-plps-4-2006', 'plps-4-2006', 'satu-plps-5-2006', 'plps-5-2006', 'plps-5-2024', 'plps-3-2020', 'plps-2-2007', 'plps-3-2005', 'plps-2-2011', 'plps-1-2014', 'plps-2-2019', 'plps-1-2019', 'plps-1-2021', 'plps-2-2017', 'plps-3-2017', 'plps-1-2017', 'plps-3-2011', 'pbi-17-22-2015', 'padg-1-2026', 'padg-23-2025', 'uu-2-2020', 'pp-33-2020'] },
+      { nama: 'Pengawasan jasa keuangan dan penjaminan simpanan', items: ['satu-uu-21-2011', 'satu-uu-24-2004', 'uu-7-2009', 'pp-66-2008', 'pp-33-2020', 'pmk-27-2026', 'pmk-33-2020', 'plps-1-2024', 'plps-2-2024', 'plps-2-2020', 'plps-4-2024', 'plps-1-2018', 'plps-2-2025', 'plps-1-2025', 'plps-1a-2005', 'plps-1-2023', 'plps-1-2015', 'plps-1-2007', 'plps-2-2005', 'plps-2-2008', 'satu-plps-1-2006', 'plps-1-2006', 'satu-plps-1-2022', 'plps-1-2022', 'plps-1-2010', 'plps-2-2014', 'satu-plps-2-2010', 'plps-2-2010', 'satu-plps-1-2005', 'plps-1-2005', 'plps-2-2022', 'satu-plps-4-2019', 'plps-4-2019', 'satu-plps-1-2011', 'plps-1-2011', 'plps-3-2019', 'plps-1-2012'] }
+    ] },
+  { key: 'sektor-keuangan', nama: 'Lainnya', ikon: '📁', warna: '#1d5c7a', ket: 'Pengembangan sektor keuangan, profesi keuangan, lembaga pembiayaan dan pergadaian, pelindungan konsumen, dan anti pencucian uang',
     sub: [
       { nama: 'Pengembangan dan penguatan sektor keuangan', items: ['uu-4-2023', 'pp-43-2025', 'pp-49-2024', 'perpres-114-2020', 'pojk-30-2024', 'pojk-42-2024', 'pmk-69-2022', 'pojk-22-2015', 'pojk-1-2015', 'pp-11-2014'] },
-      { nama: 'Perbankan', items: ['satu-uu-7-1992', 'uu-7-1992', 'uu-10-1998', 'pp-21-2018', 'pp-34-2023', 'pojk-17-2023', 'satu-pojk-5-2024', 'pojk-18-2016', 'seojk-34-2016', 'pojk-6-2015'] },
-      { nama: 'Prinsip kehati-hatian bank: permodalan, likuiditas, risiko, dan pelaporan', items: ['satu-pojk-32-2018', 'satu-pojk-11-2016', 'seojk-11-2019', 'pojk-27-2022', 'seojk-26-2016', 'pojk-4-2016', 'pojk-65-2016', 'pojk-18-2025', 'pojk-34-2016', 'seojk-6-2020', 'pojk-38-2019', 'pojk-31-2019', 'pojk-12-2024', 'pojk-11-2022', 'pojk-11-2016', 'seojk-48-2017', 'pojk-20-2025', 'seojk-12-2018', 'seojk-25-2023', 'pojk-32-2018', 'seojk-24-2021', 'seojk-23-2022', 'seojk-29-2025'] },
-      { nama: 'Lembaga pembiayaan dan pergadaian', items: ['pojk-30-2014', 'pojk-31-2016'] },
-      { nama: 'Pengawasan jasa keuangan dan penjaminan simpanan', items: ['satu-uu-21-2011', 'satu-uu-24-2004', 'uu-7-2009', 'pp-66-2008', 'pp-33-2020', 'pmk-27-2026', 'pmk-33-2020', 'plps-1-2024', 'plps-2-2024', 'plps-2-2020', 'plps-4-2024', 'plps-1-2018', 'plps-2-2025', 'plps-1-2025', 'plps-1a-2005', 'plps-1-2023', 'plps-1-2015', 'plps-1-2007', 'plps-2-2005', 'plps-2-2008', 'satu-plps-1-2006', 'plps-1-2006', 'satu-plps-1-2022', 'plps-1-2022', 'plps-1-2010', 'plps-2-2014', 'satu-plps-2-2010', 'plps-2-2010', 'satu-plps-1-2005', 'plps-1-2005', 'plps-2-2022', 'satu-plps-4-2019', 'plps-4-2019', 'satu-plps-1-2011', 'plps-1-2011', 'plps-3-2019', 'plps-1-2012'] },
-      { nama: 'Pelindungan konsumen dan penyelesaian sengketa sektor jasa keuangan', items: ['pojk-61-2020', 'pojk-22-2023', 'pojk-1-2014'] },
-      { nama: 'Pasar modal dan perdagangan berjangka', items: ['satu-uu-8-1995', 'satu-uu-32-1997', 'uu-10-2011', 'pojk-31-2015', 'pojk-32-2024', 'pojk-18-2024', 'pojk-13-2025', 'pojk-31-2025', 'pp-31-2022', 'satu-uu-9-2006', 'uu-9-2006', 'uu-9-2011', 'satu-pp-36-2007', 'pp-36-2007', 'pp-70-2013', 'pmk-50-2025', 'seojk-16-2021', 'pojk-35-2014', 'pojk-33-2014', 'pojk-27-2014', 'pojk-34-2014', 'pojk-37-2014'] },
-      { nama: 'Perasuransian dan jaminan', items: ['satu-uu-40-2014', 'uu-42-1999', 'uu-1-2016', 'uu-34-1964', 'pp-17-1965', 'pp-18-1965', 'pmk-15-2017', 'pmk-16-2017', 'satu-pojk-1-2016', 'pojk-1-2016', 'pojk-36-2016', 'pojk-26-2025', 'pmk-36-2008', 'uu-33-1964', 'pojk-28-2025'] },
-      { nama: 'Stabilitas sistem keuangan', items: ['satu-padg-23-2025', 'satu-uu-9-2016', 'pmk-64-2025', 'perpu-1-2020', 'kmk-872-2018', 'pmk-33-2020', 'plps-1-2024', 'pojk-2-2018', 'satu-pojk-5-2024', 'pojk-5-2024', 'pojk-22-2026', 'plps-2-2024', 'pbi-4-2024', 'satu-padg-27-2025', 'padg-27-2025', 'padg-22-2026', 'padg-26-2026', 'padg-39-2026', 'pojk-26-2015', 'plps-3-2008', 'satu-plps-4-2006', 'plps-4-2006', 'satu-plps-5-2006', 'plps-5-2006', 'plps-5-2024', 'plps-3-2020', 'plps-2-2007', 'plps-3-2005', 'plps-2-2011', 'plps-1-2014', 'plps-2-2019', 'plps-1-2019', 'plps-1-2021', 'plps-2-2017', 'plps-3-2017', 'plps-1-2017', 'plps-3-2011', 'pbi-17-22-2015', 'padg-1-2026', 'padg-23-2025', 'uu-2-2020', 'pp-33-2020'] },
       { nama: 'Profesi keuangan: akuntan, penilai, aktuaris, konsultan pajak', items: ['uu-34-1954', 'uu-5-2011', 'pp-20-2015', 'pmk-216-2017', 'satu-pmk-101-2014', 'pmk-101-2014', 'pmk-56-2017', 'pmk-228-2019', 'pmk-227-2020', 'pmk-55-2026', 'pmk-44-2026', 'pojk-5-2025'] },
-      { nama: 'Dana pensiun', items: ['pojk-27-2023', 'pojk-9-2014', 'pojk-28-2025', 'pojk-60-2020', 'pojk-15-2019', 'pojk-8-2018', 'pojk-35-2024'] },
+      { nama: 'Lembaga pembiayaan dan pergadaian', items: ['pojk-30-2014', 'pojk-31-2016'] },
+      { nama: 'Pelindungan konsumen dan penyelesaian sengketa sektor jasa keuangan', items: ['pojk-61-2020', 'pojk-22-2023', 'pojk-1-2014'] },
       { nama: 'Anti pencucian uang', items: ['uu-8-2010', 'padg-15-2025'] }
     ] },
   { key: 'danantara', nama: 'Danantara & BUMN', ikon: '🏢', warna: '#7a4a1d', ket: 'BUMN, Badan Pengelola Investasi Daya Anagata Nusantara, holding, dan penyertaan modal negara',
@@ -383,7 +404,7 @@ window.TOPIK = [
 window.TOPIK_PARUH = { A: 'Keuangan & Ekonomi', B: 'Manusia, Wilayah & Negara' };
 window.TOPIK_KELOMPOK = [
   { paruh: 'A', nama: 'Keuangan Publik', ikon: '💰', warna: '#0a6b66', ket: 'APBN, perpajakan, kepabeanan, pembiayaan, dan kekayaan negara', keys: ['fiskal', 'perencanaan', 'pembiayaan', 'kekayaan-negara', 'perpajakan', 'pabean-cukai'] },
-  { paruh: 'A', nama: 'Moneter & Sektor Keuangan', ikon: '🏦', warna: '#5b3f8c', ket: 'Bank sentral, sistem pembayaran, perbankan, OJK, LPS, pasar modal, dan asuransi', keys: ['moneter', 'sektor-keuangan'] },
+  { paruh: 'A', nama: 'Moneter & Sektor Keuangan', ikon: '🏦', warna: '#5b3f8c', ket: 'Bank, asuransi, dana pensiun, moneter, sistem pembayaran, valuta asing, pasar modal, serta stabilitas dan pengawasan sektor keuangan', keys: ['bank', 'asuransi', 'dapen', 'moneter', 'sispem', 'valas', 'pasar-modal', 'ssk', 'sektor-keuangan'] },
   { paruh: 'A', nama: 'Kekayaan Negara Dipisahkan', ikon: '💼', warna: '#8a5a1f', ket: 'BUMN, Danantara, penyertaan modal negara, dan Special Mission Vehicle', keys: ['danantara', 'smv'] },
   { paruh: 'A', nama: 'Sumber Daya Alam', ikon: '🌾', warna: '#4f7a28', ket: 'Energi, mineral dan batubara, pertanian, perkebunan, kelautan, dan perikanan', keys: ['energy', 'mineral', 'pertanian', 'kelautan'] },
   { paruh: 'A', nama: 'Infrastruktur, Industri & Jasa', ikon: '🚄', warna: '#1f5f8b', ket: 'Transportasi, Kereta Cepat Whoosh, revitalisasi perkeretaapian, industri, perdagangan, investasi, ketenagakerjaan, UMKM, dan pariwisata', keys: ['transportation', 'whoosh', 'kereta', 'usaha', 'pariwisata'] },
