@@ -1527,6 +1527,7 @@
       { id: 'pbi-23-7-2021', level: 'lainnya', num: 'PBI 23/7/PBI/2021', year: 2021, title: 'Penyelenggara Infrastruktur Sistem Pembayaran', sub: '223 hal • 11 BAB • 238 Pasal • dengan penjelasan • tetap berlaku sepanjang tidak bertentangan dengan PBI 10/2025 • ringkasan dan FAQ BI di PDF tidak disalin • OCR ulang, dirapikan Claude', ready: true },
       { id: 'pbi-10-2025', level: 'lainnya', num: 'PBI 10/2025', year: 2025, title: 'Pengaturan Industri Sistem Pembayaran', sub: '116 hal • 16 BAB • 186 Pasal • dengan penjelasan • mencabut PBI 22/23/PBI/2020 • konversi Python, teks asli PDF', ready: true },
       { id: 'permenkes-6-2024', level: 'lainnya', num: 'Permenkes 6/2024', year: 2024, title: 'Standar Teknis Pemenuhan Standar Pelayanan Minimal Kesehatan', sub: '130 hal • 9 Pasal • mencabut Permenkes 4/2019 • lampiran standar teknis (124 hal) menyusul • konversi Python, teks asli PDF', ready: true },
+      { id: 'permenkes-19-2016', level: 'lainnya', num: 'Permenkes 19/2016', year: 2016, title: 'Sistem Penanggulangan Gawat Darurat Terpadu', sub: '17 hal • 8 BAB • 32 Pasal • dengan lampiran • teks asli PDF, konversi Python belum dikoreksi', ready: true },
       { id: 'permenkes-59-2016', level: 'lainnya', num: 'Permenkes 59/2016', year: 2016, title: 'Pembebasan Biaya Pasien Penyakit Infeksi Emerging Tertentu', sub: '11 hal • 7 Pasal • dengan lampiran • teks asli PDF, konversi Python belum dikoreksi; tabel lampiran perlu dicek dengan PDF', ready: true },
       { id: 'perbpjskes-7-2018', level: 'lainnya', num: 'Peraturan BPJS Kesehatan 7/2018', year: 2018, title: 'Pengelolaan Administrasi Klaim Fasilitas Kesehatan dalam Penyelenggaraan Jaminan Kesehatan', sub: '28 hal • 7 BAB • 42 Pasal • teks asli PDF, konversi Python belum dikoreksi.', ready: true },
       { id: 'perbpjskes-5-2020', level: 'lainnya', num: 'Peraturan BPJS Kesehatan 5/2020', year: 2020, title: 'Perubahan Kedua atas Peraturan BPJS Kesehatan Nomor 6 Tahun 2018 tentang Administrasi Kepesertaan Program Jaminan Kesehatan', sub: '19 hal • Pasal I–II • perubahan kedua atas Peraturan BPJS Kesehatan 6/2018. Teks asli PDF, konversi Python belum dikoreksi.', ready: true },
@@ -2414,6 +2415,7 @@
       { id: 'permenhub-2-2026', level: 'lainnya', num: 'Permenhub Nomor PM 2 Tahun 2026', year: 2026, title: 'Peraturan Keselamatan Penerbangan Sipil Bagian 19 tentang Sistem Manajemen Keselamatan Penyedia Jasa Penerbangan', sub: '24 hal • 15 Pasal • pindaian, disalin agy/Codex (belum dikoreksi)', ready: true },
       { id: 'permenhub-6-2025', level: 'lainnya', num: 'Permenhub Nomor PM 6 Tahun 2025', year: 2025, title: 'Kode Simpul Transportasi Nasional', sub: '13 hal • 7 Pasal • pindaian, disalin agy/Codex (belum dikoreksi)', ready: true },
       { id: 'permenhub-32-2024', level: 'lainnya', num: 'Permenhub Nomor PM 32 Tahun 2024', year: 2024, title: 'Tata Cara Penyelenggaraan Kewajiban Pelayanan Publik Angkutan Orang dengan Kereta Api Pelayanan Kelas Ekonomi', sub: '11 hal • 19 Pasal • pindaian, disalin agy/Codex (belum dikoreksi)', ready: true },
+      { id: 'permenko-perekonomian-10-2023', level: 'lainnya', num: 'Permenko Perekonomian 10/2023', year: 2023, title: 'Perubahan Daftar Kegiatan Percepatan Investasi di Kawasan Industri Terpadu Batang', sub: '9 hal • 3 Pasal • dengan lampiran • pindaian; batang tubuh dari OCR Tesseract dirapikan Claude; lampiran (tabel) ditampilkan sebagai gambar halaman.', ready: true },
       { id: 'permenhub-7-2022', level: 'lainnya', num: 'Permenhub PM 7/2022', year: 2022, title: 'Penyelenggaraan Kereta Api Kecepatan Tinggi', sub: '527 hal • 10 BAB • 343 Pasal • dengan lampiran • lapisan teks OCR PDF; batang tubuh dirapikan dan dikoreksi (salah baca OCR, penomoran pasal) oleh Claude. Lampiran I–IV (hal. 208–527) belum dikonversi; lihat PDF.', ready: true },
       { id: 'pergub-dki-50-2021', level: 'lainnya', num: 'Pergub DKI 50/2021', year: 2021, title: 'Perubahan atas Pergub Nomor 67 Tahun 2019 tentang Penyelenggaraan Kawasan Berorientasi Transit', sub: '9 hal • Pasal I–II • teks asli PDF, dirapikan Claude', ready: true },
       { id: 'pergub-dki-67-2019', level: 'lainnya', num: 'Pergub DKI 67/2019', year: 2019, title: 'Penyelenggaraan Kawasan Berorientasi Transit', sub: '20 hal • 11 BAB • 43 Pasal • disusun ulang Claude dari gambar halaman PDF pindaian (lapisan teks dan OCR rusak) • telah diubah dengan Pergub DKI 50/2021', ready: true },
@@ -3786,7 +3788,7 @@
         window.__REG_CACHE__ = window.__REG_CACHE__ || {};
         if (window.__REG_CACHE__[id]) return resolve(window.__REG_CACHE__[id]);
         const s = document.createElement('script');
-        s.src = `data/${folder}/${id}.js?v=20270101-65`;
+        s.src = `data/${folder}/${id}.js?v=20270101-67`;
         s.onload = () => {
           if (window.__REG_CACHE__[id]) resolve(window.__REG_CACHE__[id]);
           else reject(new Error('Data kosong'));
@@ -4035,6 +4037,6 @@
   <script src="data/peta-peraturan.js?p=20261224-1"></script>
   <script src="assets/peta.js?p=20261220-2"></script>
   <script src="assets/tombol-home.js"></script>
-  <script src="assets/topik.js?p=20261230-341"></script>
+  <script src="assets/topik.js?p=20261230-342"></script>
 </body>
 </html>
