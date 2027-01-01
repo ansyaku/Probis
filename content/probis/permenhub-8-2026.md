@@ -5,7 +5,7 @@ nomor: "Permenhub Nomor 8 Tahun 2026"
 tahun: 2026
 judul: "Tata Cara Penetapan Tarif Penumpang Angkutan Udara Niaga Berjadwal Dalam Negeri Kelas Ekonomi"
 status: "Berlaku"
-catatan: "Dari teks PDF, dirapikan Claude"
+catatan: "Dari teks PDF, dirapikan Claude; lampiran (hal 13–21) disalin agy (Gemini) dari PDF, belum dicocokkan manusia"
 sumber_pdf: "Permenhub Nomor 8 Tahun 2026 - Tata Cara Penetapan Tarif Penumpang Angkutan Udara Niaga Berjadwal Dalam Negeri Kelas Ekonomi.pdf"
 halaman: 21
 ---
@@ -488,4 +488,80 @@ DHAHANA PUTRA
 
 BERITA NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR …
 
-*Tanggal pengundangan dan nomor Berita Negara belum tercantum pada PDF sumber. Lampiran berupa format rincian biaya operasional pesawat udara tidak disalin; lihat PDF asli.*
+*Tanggal pengundangan dan nomor Berita Negara belum tercantum pada PDF sumber.*
+
+## LAMPIRAN
+
+**PERATURAN MENTERI PERHUBUNGAN REPUBLIK INDONESIA**
+
+**NOMOR PM 8 TAHUN 2026**
+
+**TENTANG TATA CARA PENETAPAN TARIF PENUMPANG ANGKUTAN UDARA NIAGA BERJADWAL DALAM NEGERI KELAS EKONOMI**
+
+### RINCIAN BIAYA OPERASIONAL PESAWAT UDARA
+
+> 1. Jenis Pesawat Udara (Jet/Propeller) =
+>
+> 2. Tipe Pesawat Udara (Tipe Pesawat Udara yang dioperasikan-untuk penerbangan) =
+>
+> 3. Tahun Pembuatan Pesawat Udara (Jika di dalam operasinya Badan Usaha Angkutan Udara Niaga Berjadwal menggunakan lebih dari satu Pesawat Udara, maka untuk perhitungan tahun pembuatan dapat digunakan rata-rata tertimbang) =
+>
+> 4. Tahun Pembelian/Perolehan (Jika di dalam operasinya Badan Usaha Angkutan Udara Niaga Berjadwal menggunakan lebih dari satu Pesawat Udara, maka untuk perhitungan tahun pembelian perolehan dapat digunakan rata-rata tertimbang) =
+>
+> 5. Jumlah seluruh tipe Pesawat Udara yang dimiliki (Jumlah seluruh tipe Pesawat Udara baik jet/propeller yang dioperasikan baik untuk komersial/perintis) = unit
+>
+> 6. Jam Terbang Per Tahun untuk 1 (satu) Pesawat Udara (utilisasi / penggunaan rata-rata setiap Pesawat Udara untuk komersial dan perintis) = jam
+>
+> 7. Jam terbang per tahun secara total (utilisasi/penggunaan seluruh pesawat yang dimiliki baik untuk komersial maupun perintis) = jam
+>
+> 8. *Payload* per Pesawat Udara = Kg
+>
+> 9. Kapasitas Pesawat Udara
+>
+> a. Penumpang = Orang
+>
+> b. Barang / kargo = Kg
+>
+> 10. Kapasitas Tempat Duduk Terisi (*Load Factor*) = %
+>
+> 11. Nilai Tukar Rupiah terhadap Dolar Amerika Serikat = Rp
+>
+> 12. Jumlah Pemakaian Bahan Bakar Per Jam Terbang = liter
+>
+> 13. Harga Bahan Bakar Pesawat Udara Per Liter = Rp
+
+### RINCIAN CARA PERHITUNGAN KOMPONEN BIAYA OPERASIONAL PESAWAT UDARA
+
+| No. | KOMPONEN BIAYA OPERASIONAL PESAWAT UDARA |
+|---|---|
+| I. | BIAYA OPERASIONAL LANGSUNG |
+| A. | BIAYA OPERASIONAL LANGSUNG TETAP |
+| | 1.a. BIAYA PENYUSUTAN<br>a. Penyusutan Pesawat Udara<br>1) Harga Pesawat Udara dalam dolar Amerika Serikat<br>Harga Pesawat Udara dapat diasumsikan atas dasar:<br>- nilai perolehan Pesawat Udara, atau<br>- harga pasar Pesawat Udara saat ini, atau<br>- harga Pesawat Udara hasil reevaluasi, atau<br>- harga Pesawat Udara berdasarkan nilai buku<br>2) Nilai Konversi rupiah per dolar Amerika Serikat<br>prakiraan nilai tukar rupiah terhadap dolar Amerika Serikat<br>3) Harga Pesawat Udara dalam rupiah<br>Harga Pesawat Udara dalam dolar Amerika Serikat dikalikan dengan nilai konversi rupiah terhadap dolar Amerika Serikat atau (1 x 2)<br>4) Umur ekonomis<br>Batas umur prakiraan Pesawat Udara dapat dioperasikan secara ekonomis / masa penyusutan :<br>- masa penyusutan untuk Pesawat Udara baru 15 tahun<br>- masa penyusutan untuk Pesawat Udara lama 10 tahun<br>- untuk Pesawat Udara yang telah disusut habis (dibeli lebih dari 15 tahun), harus dilakukan reevaluasi guna mengetahui nilai buku Pesawat Udara<br>5) Biaya penyusutan pertahun<br>[*3) - nilai residu*] / *4)*<br>nilai residu = harga Pesawat Udara x 10 %<br>6) BIAYA PENYUSUTAN PESAWAT UDARA PER JAM<br>*biaya penyusutan per tahun* / *produksi jam terbang per tahun*<br>b. Penyusutan *Rotable*<br>1) Biaya penyusutan *rotable* per tahun<br>*harga rotable sparepart* / *masa pakai*<br>masa pakai : 10 tahun<br>harga *rotable sparepart* berdasarkan harga perolehan<br>*Apabila tidak tercatat harga perolehan, harga rotable sparepart diasumsikan 10 % s/d 15 % dari harga Pesawat Udara a 1) atau a 3)*<br>2) BIAYA PENYUSUTAN *ROTABLE* PER JAM<br>*biaya penyusutan rotable per tahun* / *produksi jam terbang per tahun*<br>c. PENYUSUTAN *ENGINE* (MESIN PESAWAT UDARA)<br>1) Jumlah mesin Pesawat Udara<br>2) Harga mesin Pesawat Udara<br>*Harga mesin Pesawat Udara berdasarkan harga perolehan X jumlah mesin*<br>3) Umur ekonomis mesin<br>Umur ekonomis mesin Pesawat Udara = umur ekonomis Pesawat Udara<br>4) BIAYA PENYUSUTAN MESIN PESAWAT UDARA PER JAM<br>*harga mesin Pesawat Udara* / (*umur ekonomis X produksi jam terbang per tahun*)<br>d. TOTAL BIAYA PENYUSUTAN PER JAM<br>*Total a 6) + b 2) + c 4)* |
+| | 1.b BIAYA SEWA PESAWAT UDARA<br>a. Total biaya sewa per tahun<br>Harga sewa Pesawat Udara terdiri dari:<br>- *Aircraft, Crew, Maintenance, Insurance* (ACMI);<br>- dsb<br>b. BIAYA SEWA PER JAM<br>*total biaya sewa per tahun* / *produksi jam terbang per tahun* |
+| | 2. BIAYA ASURANSI<br>a. Total biaya asuransi per tahun<br>Berdasarkan atas Premi yang dikeluarkan, terdiri dari:<br>- *hull insurance* (asuransi Pesawat Udara)<br>- *third party legal liability* (tanggung jawab terhadap pihak ketiga)<br>- awak pesawat, penumpang, bagasi, dan kargo<br>b. BIAYA ASURANSI PER JAM<br>*total biaya asuransi per tahun* / *produksi jam terbang per tahun* |
+| | 3. BIAYA GAJI TETAP PILOT, CO PILOT DAN AWAK KABIN<br>a. Komposisi per Pesawat Udara<br>- Pilot orang<br>- Co Pilot orang<br>- Awak Kabin orang<br>Jumlah orang<br>b. Biaya gaji per Pesawat Udara per Tahun<br>- Captain Pilot<br>- Co Pilot<br>- Awak Kabin<br>Jumlah<br>c. Biaya gaji per Pesawat Udara per Tahun.<br>*biaya gaji per Pesawat Udara per bulan X 12 X jumlah set awak pesawat per Pesawat Udara*<br>d. BIAYA GAJI TETAP PER JAM<br>*biaya gaji per pesawat per tahun* / *produksi jam terbang per tahun* |
+| | 4. BIAYA GAJI TETAP TEKNISI<br>a. Jumlah teknisi per Pesawat Udara orang<br>b. Biaya gaji teknisi per Pesawat Udara per bulan<br>c. Biaya gaji Teknisi per Pesawat Udara per Tahun<br>*biaya gaji teknisi per Pesawat Udara (per bulan X 12) X jumlah set tenaga teknisi per Pesawat Udara*<br>d. BIAYA GAJI TETAP TEKNISI PER JAM<br>*biaya gaji teknisi per Pesawat Udara per tahun* / *produksi jam terbang per tahun* |
+| | 5. PELATIHAN AWAK PESAWAT<br>a. Pilot<br>b. Awak Kabin<br>c. Teknisi<br>d. Biaya Pelatihan Per Jam |
+| | 6. TOTAL BIAYA OPERASIONAL LANGSUNG TETAP<br>*Total biaya : 1 + 2 + 3 + 4 + 5* |
+| B | BIAYA OPERASIONAL LANGSUNG VARIABEL |
+| | 1. BIAYA PELUMASAN<br>a. Pemakaian pelumas per jam terbang<br>*jumlah kebutuhan pelumas per jam (satuan liter) berdasarkan data teknis.*<br>b. Harga rata-rata Pelumas per liter<br>*jika lebih dari satu jenis Pelumas, maka digunakan harga tertimbang)*<br>*harga jenis 1 + harga jenis 2 + ......+ harga jenis ke N jumlah jenis pelumas (N)*<br>c. BIAYA PELUMAS PER JAM<br>(*a X b X jam terbang per tahun*) / *produksi jam terbang per tahun* |
+| | 2. BIAYA BAHAN BAKAR<br>a. Pemakaian bahan bakar per jam terbang<br>*jumlah kebutuhan bahan bakar per jam (satuan liter) berdasarkan data teknis*<br>b. Harga rata-rata bahan bakar per liter<br>*harga bahan bakar yang ditetapkan Pemerintah*<br>c. BIAYA BAHAN BAKAR PER JAM<br>(*a X b X jam terbang per tahun*) / *produksi jam terbang tahun* |
+| | 3. BIAYA TUNJANGAN PILOT, CO PILOT AWAK KABIN DAN TEKNISI<br>a. Komposisi Pesawat Udara:<br>- Pilot orang<br>- Co Pilot orang<br>- Awak Kabin orang<br>- Teknisi orang<br>Jumlah orang<br>b. Biaya tunjangan per tahun<br>- *Travel Allowance*<br>- *Production Allowance*<br>- *Hotel Accomodation*<br>- *Airport Transportation*<br>- *Standby Allowance*<br>- *Night Stop Allowance*<br>- *Crew Meals*<br>Jumlah<br>c. BIAYA TUNJANGAN PILOT, CO PILOT, AWAK KABIN DAN TEKNISI PER JAM<br>*biaya tunjangan per Pilot, Co Pilot, Awak Kabin dan Teknisi per tahun* / *produksi jam terbang per tahun* |
+| | 4. BIAYA *OVERHAUL* / PEMELIHARAAN<br>a. *Overhaul Engine* (... unit)<br>*jumlah unit engine yang digunakan*<br>1) *TBO (Time Between Overhaul)*<br>selang waktu overhaul engine dalam jam<br>2) Biaya *Overhaul Engine* per *TBO* (...unit)<br>- dalam dolar Amerika Serikat<br>- dalam rupiah<br>3) BIAYA *OVERHAUL ENGINE* PER JAM<br>*Biaya overhaul TBO per tahun* / *produksi jam terbang per tahun*<br>b. *Overhaul* Propeller (.....unit)<br>jumlah unit engine propeller yang digunakan<br>1) *TBO (Time Between Overhaul)*<br>selang waktu overhaul engine dalam jam<br>2) Biaya *Overhaul* Propeller per *TBO* (...unit)<br>- dalam dolar Amerika Serikat<br>- dalam rupiah<br>3) BIAYA *OVERHAUL* PROPELLER PER JAM<br>*Biaya overhaul TBO per tahun* / *produksi jam terbang per tahun*<br>c. *Overhaul Airframe*<br>1) *TBO (Time Between Overhaul)*<br>*selang waktu overhaul airframe dalam jam*<br>2) Biaya *Overhaul /airframe* per *TBO*<br>- dalam dolar Amerika Serikat<br>- dalam rupiah<br>3) BIAYA *OVERHAUL AIRFRAME* PER JAM<br>*biaya overhaul TBO per tahun* / *produksi jam terbang per tahun*<br>d. Pemeliharaan dan Pemakaian Suku Cadang Pesawat Udara<br>1) Biaya Pemeliharaan dan Pemakaian Suku Cadang per Tahun<br>- dalam dolar Amerika Serikat<br>- dalam rupiah<br>2) Biaya Pemeliharaan & Pemakaian Suku Cadang per Pesawat Udara<br>e. TOTAL BIAYA *OVERHAUL*/PEMELIHARAAN PER JAM<br>Untuk Pesawat Udara propeller = *b 3) + c 3)*<br>Untuk Pesawat Udara jet = *a 3) + c 3)* |
+| | 5. BIAYA JASA KEBANDARUDARAAN<br>a. Jasa Pendaratan<br>1) Jumlah pendaratan per tahun<br>*jumlah pendaratan sesuai dengan jumlah frekuensi penerbangan per tahun*<br>2) Biaya pendaratan per tahun<br>*Maximum Take Off Weight (MTOW) X tarif pendaratan per ton X jumlah pendaratan per tahun*<br>3) BIAYA PENDARATAN PER JAM<br>*biaya pendaratan per tahun* / *produksi jam terbang per tahun*<br>b. Jasa Penempatan<br>1) Jumlah penempatan Pesawat Udara per tahun<br>*jumlah penempatan Pesawat Udara sesuai dengan jumlah frekuensi penerbangan per tahun*<br>2) Biaya jasa penempatan Pesawat Udara per tahun<br>*Maximum Take Off Weight (MTOW) X tarif jasa penempatan per ton X jumlah penempatan Pesawat Udara per tahun*<br>3) BIAYA JASA PENEMPATAN PESAWAT UDARA PER JAM<br>*biaya jasa penempatan Pesawat Udara per tahun* / *produksi jam terbang per tahun*<br>c. Jasa Penyimpanan<br>1) Jumlah penyimpanan Pesawat Udara per tahun<br>*jumlah penyimpanan Pesawat Udara sesuai dengan jumlah frekuensi penerbangan per tahun*<br>2) Biaya jasa penyimpanan Pesawat Udara per tahun<br>*Maximum Take Off Weight (MTOW) X tarif jasa penyimpanan per ton X jumlah penyimpanan Pesawat Udara per tahun*<br>3) BIAYA JASA PENYIMPANAN PESAWAT UDARA PER JAM<br>*biaya jasa penyimpanan Pesawat Udara per tahun* / *produksi jam terbang per tahun*<br>d. TOTAL BIAYA JASA KEBANDARUDARAAN PER JAM<br>*a 3) + b 3) + c 3)* |
+| | 6. BIAYA PELAYANAN JASA NAVIGASI PENERBANGAN<br>a. Biaya pelayanan jasa navigasi penerbangan jelajah (*enroute navigation charges*)<br>*biaya pelayanan jasa navigasi penerbangan jelajah per tahun* / *produksi jam terbang per tahun*<br>b. Biaya pelayanan jasa navigasi penerbangan terminal (*terminal navigation charges*)<br>*biaya pelayanan jasa navigasi penerbangan terminal per tahun* / *produksi jam terbang per tahun*<br>c. TOTAL BIAYA PELAYANAN JASA NAVIGASI PENERBANGAN PER JAM<br>*a + b* |
+| | 7. BIAYA JASA *GROUND HANDLING* PENERBANGAN<br>a. Biaya *Ground Handling* per tahun,<br>*jumlah pendaratan per tahun X tarif ground handling*<br>b. Biaya Jasa *Ground Handling* Lainnya per tahun<br>*jumlah pendaratan per tahun X tarif jasa ground handling lainnya*<br>c. TOTAL BIAYA *GROUND HANDLING* PER JAM<br>(*a + b*) / *produksi jam terbang per tahun* |
+| | 8. BIAYA KATERING PENERBANGAN<br>a. Biaya Katering per tahun<br>Biaya katering yang digunakan untuk penerbangan<br>*jumlah penumpang per Pesawat Udara per tahun X biaya katering per penumpang*<br>b. TOTAL BIAYA KATERING PER JAM<br>*biaya katering per tahun* / *produksi jam terbang per tahun* |
+| | 9. TOTAL BlAYA OPERASIONAL LANGSUNG VARIABEL<br>*Total biaya: 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8* |
+| | TOTAL BlAYA OPERASIONAL LANGSUNG<br>*Total biaya: A + B* |
+| II. | BIAYA OPERASIONAL TIDAK LANGSUNG |
+| | 1. BIAYA ORGANISASI<br>a. Biaya pegawai selain awak pesawat udara per tahun<br>*biaya pegawai untuk penerbangan per tahun*<br>b. Biaya Umum per tahun<br>*biaya umum penunjang aktivitas produksi untuk penerbangan per tahun*<br>c. BIAYA ORGANISASI PER JAM<br>(*a + b*) / *produksi jam terbang per tahun* |
+| | 2. BIAYA PEMASARAN DAN PENJUALAN<br>a. Komisi Agen<br>komisi agen untuk penerbangan per tahun, yaitu:<br>*jumlah penumpang per Pesawat Udara per tahun X tarif penumpang X ...% komisi agen*<br>b. Dokumen Angkutan<br>pembuatan dokumen angkutan untuk penerbangan per tahun, yaitu:<br>*jumlah penumpang per Pesawat Udara per tahun X biaya per dokumen*<br>c. *Reservation System*<br>*reservation system* untuk penerbangan per tahun, yaitu:<br>*jumlah penumpang per Pesawat Udara per tahun X biaya reservation system*<br>d. *Promotion & Advertising*<br>biaya promosi untuk penerbangan per tahun<br>e. BIAYA PEMASARAN ATAU PENJUALAN PER JAM<br>(*a + b + c + d*) / *produksi jam terbang per tahun* |
+| | TOTAL BIAYA OPERASIONAL TIDAK LANGSUNG<br>*Total biaya = 1 + 2* |
+| III | TOTAL BIAYA OPERASI PER JAM<br>*Total biaya operasi langsung + Total biaya operasi tidak langsung* |
+
+MENTERI PERHUBUNGAN REPUBLIK INDONESIA,
+
+ttd.
+
+DUDY PURWAGANDHI

@@ -5,7 +5,7 @@ nomor: "Permenhub Nomor PM 89 Tahun 2015"
 tahun: 2015
 judul: "Penanganan Keterlambatan Penerbangan (Delay Management) pada Badan Usaha Angkutan Udara Niaga Berjadwal di Indonesia"
 status: "Berlaku"
-catatan: "Disusun ulang dari PDF pindaian (OCR ulang), dirapikan Claude; belum dicocokkan per halaman"
+catatan: "Disusun ulang dari PDF pindaian (OCR ulang), dirapikan Claude; belum dicocokkan per halaman; lampiran (hal 13–20) disalin agy (Gemini) dari PDF, belum dicocokkan manusia"
 sumber_pdf: "Permenhub Nomor PM 89 Tahun 2015 - Penanganan Keterlambatan Penerbangan (Delay Management) pada Badan Usaha Angkutan Udara Niaga Berjadwal di Indonesia.pdf"
 halaman: 20
 ---
@@ -368,4 +368,192 @@ YASONNA H. LAOLY
 
 BERITA NEGARA REPUBLIK INDONESIA TAHUN 2015 NOMOR 716
 
-*Lampiran I dan seterusnya berupa contoh kerangka SOP dan format tidak disalin; lihat PDF asli.*
+## LAMPIRAN
+
+## Lampiran I Peraturan Menteri Perhubungan Republik Indonesia
+
+Nomor : PM 89 Tahun 2015
+
+Tanggal : 8 Mei 2015
+
+**CONTOH KERANGKA**
+
+**STANDAR OPERASIONAL PROSEDUR**
+
+**(*STANDARD OPERATING PROCEDURE/SOP*)**
+
+**PENANGANAN KETERLAMBATAN PENERBANGAN (*DELAY MANAGEMENT*)**
+
+### BAB I — DASAR HUKUM
+
+- Referensi Legalitas
+
+### BAB II — LINGKUP KEGIATAN
+
+- Diagram Kegiatan
+- *Flow* Komunikasi dan Koordinasi
+
+### BAB III — PENANGANAN KETERLAMBATAN PENERBANGAN
+
+- Kategori Keterlambatan
+- Penanganan Keterlambatan pada Saat Penumpang di Bandar Udara (Di *Check-In Counter* dan *Boarding Gate*)
+- Penanganan Keterlambatan pada Saat Penumpang Di Dalam Pesawat
+
+### BAB IV — PESAWAT DAN CREW STANDBY
+
+- Jumlah Pesawat dan *Crew*
+- Jangkauan Area (*Coverage Area*)
+
+### BAB V — PETUGAS KHUSUS PENANGANAN KETERLAMBATAN PENERBANGAN
+
+MENTERI PERHUBUNGAN REPUBLIK INDONESIA,
+
+ttd
+
+IGNASIUS JONAN
+
+## Lampiran II Peraturan Menteri Perhubungan Republik Indonesia
+
+Nomor : PM 89 Tahun 2015
+
+Tanggal : 8 Mei 2015
+
+**PENANGANAN**
+
+**KETERLAMBATAN PENERBANGAN (DELAY MANAGEMENT)**
+
+**PT. ..........................................**
+
+Bulan : ...........................
+
+| NO | RUTE | NO PENERBANGAN | STD | ATD | SELISIH WAKTU | FAKTOR KETERLAMBATAN | URAIAN PENANGANAN | KOMPENSASI |
+|---|---|---|---|---|---|---|---|---|
+| (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) | (9) |
+| | | | | | | | | |
+| | | | | | | | | |
+
+Catatan :
+
+1. Lembar Pertama : Badan Usaha Angkutan Udara
+
+2. Lembar Kedua: Direktorat Angkutan Udara, Ditjen Perhubungan Udara
+
+3. Lembar Ketiga: Kantor Otoritas Bandar Udara
+
+Tempat, Tanggal Bulan dan Tahun
+
+Yang Melaporkan,
+
+Manager Operasi dan Pelayanan
+
+............................................
+
+MENTERI PERHUBUNGAN REPUBLIK INDONESIA,
+
+ttd
+
+IGNASIUS JONAN
+
+## Lampiran III Peraturan Menteri Perhubungan Republik Indonesia
+
+Nomor : PM 89 Tahun 2015
+
+Tanggal : 8 Mei 2015
+
+**CHECK-LIST INSPEKTUR ANGKUTAN UDARA**
+
+**DALAM PENGAWASAN PENANGANAN**
+
+**KETERLAMBATAN PENERBANGAN (DELAY MANAGEMENT)**
+
+**PT. ..............................................**
+
+Bandara : ......................................
+
+Tanggal : ......................................
+
+| NO. | BENTUK PELAYANAN | INDIKATOR | URAIAN INDIKATOR | KETERSEDIAAN (ADA) | KETERSEDIAAN (TDK) | HASIL PENGAMATAN |
+|---|---|---|---|---|---|---|
+| 1. | Penanganan keterlambatan dan pembatalan penerbangan | Mempunyai SOP tentang penanganan keterlambatan dan pembatalan penerbangan | Standar Operasi dan Prosedur (SOP) tentang penanganan keterlambatan dan pembatalan penerbangan yang berisi tentang:<br>a. Definisi keterlambatan penerbangan<br>b. Kebutuhan penumpang pada saat keterlambatan penerbangan<br>c. Cara berkomunikasi dengan penumpang yang efektif pada saat terjadi keterlambatan penerbangan<br>d. Kompensasi yang diberikan pada waktu keterlambatan penerbangan<br>e. Prosedur penanganan keterlambatan pada saat *check in* dan pada saat di ruang tunggu<br>f. Petugas yang bertanggung jawab | | | |
+| 2. | Pelaksanaan SOP di lapangan | (1) a. Informasi kepada penumpang apabila terjadi keterlambatan dan pembatalan penerbangan | 1) Adanya informasi yang benar dan jelas secara langsung mengenai alasan keterlambatan penerbangan dan kepastian keberangkatan yang disampaikan kepada penumpang secara langsung melalui telepon atau pesan layanan singkat, atau melalui media pengumuman, selambat-lambatnya 45 menit sebelum jadwal keberangkatan atau sejak pertama kali diketahui adanya keterlambatan | | | |
+| | | | 2) Adanya informasi yang benar dan jelas mengenai pembatalan penerbangan dan kepastian keberangkatan yang disampaikan kepada penumpang secara langsung melalui telepon atau pesan layanan singkat, atau melalui media pengumuman, paling lambat 7 (tujuh) hari kalender sebelum pelaksanaan penerbangan | | | |
+| | | (2) b. Pelayanan petugas pada saat terjadinya keterlambatan penerbangan | Tersedianya staf badan usaha angkutan udara niaga berjadwal setingkat *General Manager*, *Station Manager*, staf lainnyaatau pihak yang ditunjuk dan diberikan kewenangan penuh dalam mengambil keputusan di lapangan dalam menangani penumpang yang mengalami keterlambatan penerbangan | | | |
+| | | (3) c. Mekanisme pemberian kompensasi | Adanya pemberian kompensasi kepada penumpang sesuai peraturan perundangan yang berlaku pada saat terjadi keterlambatan sampai dengan 4 jam, dengan mekanisme sebagai berikut: | | | |
+| | | | 1) keterlambatan kategori 1, kompensasi berupa minuman ringan; | | | |
+| | | | 2) keterlambatan kategori 2, kompensasi berupa minuman dan makanan ringan (*snack box*); | | | |
+| | | | 3) keterlambatan kategori 3, kompensasi berupa minuman dan makanan berat (*heavy meal*); | | | |
+| | | | 4) keterlambatan kategori 4, kompensasi berupa minuman, makanan ringan (*snack box*), makanan berat (*heavy meal*); | | | |
+| | | | 5) keterlambatan kategori 5, kompensasi berupa ganti rugi sebesar Rp. 300.000,00 (tiga ratus ribu rupiah); | | | |
+| | | | 6) keterlambatan kategori 6, badan usaha angkutan udara wajib mengalihkan ke penerbangan berikutnya atau mengembalikan seluruh biaya tiket (*refund ticket*); | | | |
+| | | | 7) keterlambatan pada kategori 2 sampai dengan 5, penumpang dapat dialihkan ke penerbangan berikutnya atau mengembalikan seluruh biaya tiket (*refund ticket*). | | | |
+| | | (4) d. Mekanisme pemberian Ganti Kerugian | 1) Adanya pemberian Ganti Kerugian kepada penumpang sesuai peraturan perundangan yang berlaku pada saat terjadi keterlambatan kategori 5, dalam bentuk uang tunai, *voucher* yang dapat diuangkan, atau melalui transfer rekening, selambat-lambatnya 3 x 24 jam | | | |
+| | | | 2) Apabila terjadi keterlambatan kategori 6, wajib mengembalikan seluruh uang tiket kepada penumpang secara tunai atau melalui transfer ke rekening apabila tiket dibeli melalui transaksi non tunai. Untuk tunai dibayarkan pada saat terjadinya pembatalan, sedangkan untuk transaksi non tunai selambat-lambatnya 30 hari kalender. | | | |
+
+MENTERI PERHUBUNGAN REPUBLIK INDONESIA,
+
+ttd
+
+IGNASIUS JONAN
+
+## Lampiran IV Peraturan Menteri Perhubungan Republik Indonesia
+
+Nomor : PM 89 Tahun 2015
+
+Tanggal : 8 Mei 2015
+
+**FORMULASI PENILAIAN PENANGANGAN KETERLAMBATAN PENERBANGAN**
+
+| No | Komponen Penilaian | Rumus | Bobot |
+|---|---|---|---|
+| 1. | Ketaatan badan usaha angkutan udara dalam melaporkan pelaksanaan penerapan standar operasional prosedur (*Standard Operating Procedure*/ SOP) penanganan keterlambatan penerbangan (*delay management*) | a. Melaporkan setiap bulan secara berkala dalam 6 bulan : 10 point<br>b. Terlambat melaporkan 1 bulan dalam 6 bulan : 9 point<br>c. Terlambat melaporkan 2 bulan dalam 6 bulan : 8 point<br>d. Terlambat melaporkan 3 bulan dalam 6 bulan :7 point<br>e. Terlambat melaporkan 4 bulan dalam 6 bulan : 6point<br>f. Terlambat melaporkan 5 bulan dalam 6 bulan : 5 point<br>g. Terlambat melaporkan 6 bulan dalam 6 bulan : 3 point<br>h. Tidak pernah melaporkan : 0 point | 20% |
+| 2. | Jumlah temuan dalam pengawasan terkait penanganan keterlambatan penerbangan (*delay management*) oleh Inspektur Angkutan Udara | Jumlah *indicator* dalam *checklist* dikurangi jumlah temuan oleh inspektur angkutan udara dibagi dengan jumlah *indicator* dalam *checklist* | 30% |
+| 3. | Penanganan atau penyelesaian keluhan pengguna jasa angkutan udara terhadap keterlambatan penerbangan | a. Lebih dari 95% dari jumlah penyelesaian keluhan penumpang: 10 point<br>b. 90%-94% dari jumlah penyelesaian keluhan penumpang: 8 point<br>c. 80%-89% dari jumlah penyelesaian keluhan penumpang = 6 point<br>d. 50%-79% dari jumlah penyelesaian keluhan penumpang = 4 point<br>e. 0%-49% dari jumlah penyelesaian keluhan penumpang = 0 point | 50% |
+| TOTAL NILAI | | | 100% |
+
+Cara penilaian :
+
+1. Pada komponen penilaian nomor 1, cara perhitungannya sebagai berikut:
+
+a. Penilaian sebesar 10 point atau nilai 20% ((10/10) x 20%) apabila melaporkan setiap bulan secara berkala dalam 6 bulan.
+
+b. Penilaian sebesar 9 point atau nilai 18% ((9/10) x 20%) apabila terlambat melaporkan 1 bulan dalam 6 bulan.
+
+c. Penilaian sebesar 8 point atau nilai 16% ((8/10) x 20%) apabila terlambat melaporkan 2 bulan dalam 6 bulan.
+
+d. Penilaian sebesar 7 point atau nilai 14% ((7/10) x 20%) apabila terlambat melaporkan 3 bulan dalam 6 bulan.
+
+e. Penilaian sebesar 6 point atau nilai 12% ((6/10) x 20%) apabila terlambat melaporkan 4 bulan dalam 6 bulan.
+
+f. Penilaian sebesar 5 point atau nilai 10% ((5/10) x 20%) apabila terlambat melaporkan 5 bulan dalam 6 bulan.
+
+g. Penilaian sebesar 3 point atau nilai 6% ((3/10) x 20%) apabila terlambat melaporkan 6 bulan dalam 6 bulan.
+
+h. Tidak pernah melaporkan 0 point atau nilai 0%.
+
+2. Pada komponen penilaian nomor 2, cara perhitungannya adalah berdasarkan check list inspektur angkutan udara sebanyak 7 indikator dengan bobot 30%. Nilai maksimal sebesar 30% apabila tidak ada temuan ((7/7) x 30%) dan apabila ada temuan maka penilaiannya disesuaikan misalnya terdapat 1 temuan maka nilai menjadi ((7-1)/7 x 30%) atau sebesar 25,7%.
+
+3. Pada komponen penilaian nomor 3, cara perhitungannya adalah sebagai berikut:
+
+a. Jumlah penyelesaian keluhan penumpang sebanyak 95% mendapat point 10 dengan nilai maksimal 50% ((10/10) x 50%)
+
+b. Jumlah penyelesaian keluhan penumpang sebanyak 90% - 94% mendapat point 8 dengan nilai 40% ((8/10) x 50%)
+
+c. Jumlah penyelesaian keluhan penumpang sebanyak 80% - 89% mendapat point 6 dengan nilai 30% ((6/10) x 50%)
+
+d. Jumlah penyelesaian keluhan penumpang sebanyak 50% - 79% mendapat point 4 dengan nilai 20% ((4/10) x 50%)
+
+e. Jumlah penyelesaian keluhan penumpang sebanyak 0% - 49% mendapat point 0 dengan nilai 0%.
+
+Hasil penilaian berdasarkan nilai:
+
+1. nilai 80%-100% = Baik
+
+2. nilai 60%-79% = Cukup
+
+3. nilai di bawah 60% = Tidak baik
+
+MENTERI PERHUBUNGAN REPUBLIK INDONESIA,
+
+ttd
+
+IGNASIUS JONAN
