@@ -379,21 +379,21 @@ window.TOPIK = [
       { nama: 'Kepolisian Negara', items: ['uu-2-2002', 'uu-5-2026', 'perkap-1-2009', 'perkap-5-2024', 'perpres-17-2011', 'pp-2-2003', 'perkap-6-2019', 'perpol-8-2021', 'perkap-12-2009', 'perpol-2-2024', 'perpol-7-2022'] }
     ] }
 ];
-/* Kelompok rak di tab Topics: 12 kelompok, dua paruh (A: Keuangan & Ekonomi, B: Manusia, Wilayah & Negara). */
+/* Kelompok rak: 12 kelompok dari TOPIK + TOPIK2, dibagi dua tab. Paruh A (Keuangan & Ekonomi) = tab Topics A, paruh B (Manusia, Wilayah & Negara) = tab Topics B. */
 window.TOPIK_PARUH = { A: 'Keuangan & Ekonomi', B: 'Manusia, Wilayah & Negara' };
 window.TOPIK_KELOMPOK = [
   { paruh: 'A', nama: 'Keuangan Publik', ikon: '🏛️', ket: 'APBN, perpajakan, kepabeanan, pembiayaan, dan kekayaan negara', keys: ['fiskal', 'perencanaan', 'pembiayaan', 'kekayaan-negara', 'perpajakan', 'pabean-cukai'] },
   { paruh: 'A', nama: 'Moneter & Sektor Keuangan', ikon: '💱', ket: 'Bank sentral, sistem pembayaran, perbankan, OJK, LPS, pasar modal, dan asuransi', keys: ['moneter', 'sektor-keuangan'] },
   { paruh: 'A', nama: 'Kekayaan Negara Dipisahkan', ikon: '🏢', ket: 'BUMN, Danantara, penyertaan modal negara, dan Special Mission Vehicle', keys: ['danantara', 'smv'] },
   { paruh: 'A', nama: 'Sumber Daya Alam', ikon: '⛏️', ket: 'Energi, mineral dan batubara, pertanian, perkebunan, kelautan, dan perikanan', keys: ['energy', 'mineral', 'pertanian', 'kelautan'] },
-  { paruh: 'A', nama: 'Infrastruktur, Industri & Jasa', ikon: '🏗️', ket: 'Transportasi, industri, perdagangan, investasi, ketenagakerjaan, UMKM, dan pariwisata', keys: ['transportation', 'usaha', 'pariwisata'] },
+  { paruh: 'A', nama: 'Infrastruktur, Industri & Jasa', ikon: '🏗️', ket: 'Transportasi, Kereta Cepat Whoosh, revitalisasi perkeretaapian, industri, perdagangan, investasi, ketenagakerjaan, UMKM, dan pariwisata', keys: ['transportation', 'whoosh', 'kereta', 'usaha', 'pariwisata'] },
   { paruh: 'A', nama: 'Digital', ikon: '💻', ket: 'Transaksi elektronik, telekomunikasi, data pribadi, keamanan siber, SPBE, statistik, dan satu data', keys: ['digital', 'siber', 'spbe', 'satu-data'] },
   { paruh: 'B', nama: 'Kesehatan', ikon: '⚕️', ket: 'Layanan kesehatan, penyakit dan wabah, obat dan alat kesehatan, SDM kesehatan, pedoman klinis, dan JKN', keys: ['health', 'penyakit', 'obat', 'sdm-kesehatan', 'pnpk', 'pembiayaan-kesehatan'] },
   { paruh: 'B', nama: 'Sosial', ikon: '🤝', ket: 'Jaminan sosial, bantuan sosial, pendidikan, kebudayaan, kependudukan, dan keimigrasian', keys: ['jamsos', 'pendidikan', 'adminduk'] },
   { paruh: 'B', nama: 'Lingkungan', ikon: '🌏', ket: 'Lingkungan hidup, kehutanan, karbon dan iklim, sumber daya air, dan kebencanaan', keys: ['lingkungan', 'kehutanan', 'karbon', 'air', 'bencana'] },
   { paruh: 'B', nama: 'Spasial', ikon: '🧭', ket: 'Pertanahan, tata ruang, kawasan, perumahan, permukiman, dan bangunan', keys: ['pertanahan', 'spasial', 'perumahan', 'konstruksi'] },
-  { paruh: 'B', nama: 'Pemerintahan Daerah', ikon: '🏙️', ket: 'Pemerintahan daerah, desa, transfer ke daerah, keuangan daerah, dan BUMD', keys: ['regional', 'desa', 'tkd', 'keuda'] },
-  { paruh: 'B', nama: 'Hukum & Pemerintahan', ikon: '⚖️', ket: 'Hukum dan peradilan, tata kelola dan pengawasan intern, serta pertahanan dan keamanan', keys: ['hukum', 'tata-kelola', 'pertahanan'] }
+  { paruh: 'B', nama: 'Pemerintahan Daerah', ikon: '🏙️', ket: 'Pemerintahan daerah, desa, transfer ke daerah, keuangan daerah, BUMD, serta peraturan Kota Depok dan Kabupaten Karo', keys: ['regional', 'desa', 'tkd', 'keuda', 'depok', 'karo'] },
+  { paruh: 'B', nama: 'Hukum & Pemerintahan', ikon: '⚖️', ket: 'Hukum dan peradilan, tata kelola dan pengawasan intern, naskah dinas, serta pertahanan dan keamanan', keys: ['hukum', 'tata-kelola', 'naskah-dinas', 'pertahanan'] }
 ];
 window.TOPIK2 = [
   { key: 'whoosh', nama: 'Whoosh', ikon: '🚄', warna: '#b4232c', ket: 'Kereta Cepat Jakarta–Bandung: penugasan dan percepatan, komite, penjaminan pemerintah, penyelenggaraan kereta api kecepatan tinggi, lokasi, dan Proyek Strategis Nasional',
@@ -442,13 +442,15 @@ window.SN_MENCAKUP = {'satu-kep-173-bc-2024': ['kep-173-bc-2024', 'kep-37-bc-202
   };
   const jumlah = t => new Set(t.sub.flatMap(s => isiSub(s).map(r => r.id))).size;
   const SN = 'Susunan Dalam Satu Naskah - ';
-  // Dua rak: Topics (window.TOPIK) dan Topics 2 (window.TOPIK2), masing-masing tab dan wadahnya sendiri.
+  // Rak TOPIK dan TOPIK2 dilebur, lalu dibagi dua tab menurut paruh kelompoknya: Topics A (paruh A) dan Topics B (paruh B).
+  // Rak yang belum dicantumkan di TOPIK_KELOMPOK ikut tab Topics A, di bagian "Lainnya".
+  const semuaTopik = () => (window.TOPIK || []).concat(window.TOPIK2 || []);
+  const kunciParuh = p => new Set((window.TOPIK_KELOMPOK || []).filter(g => g.paruh === p).flatMap(g => g.keys));
   const RAK = {
-    topik: { data: () => window.TOPIK || [], el: 'topik-isi', simpan: 'probis_topik', hitung: true },
-    topik2: { data: () => window.TOPIK2 || [], el: 'topik2-isi', simpan: 'probis_topik2', hitung: false }
+    topik: { paruh: 'A', data: () => { const b = kunciParuh('B'); return semuaTopik().filter(t => !b.has(t.key)); }, el: 'topik-isi', simpan: 'probis_topik', hitung: true },
+    topik2: { paruh: 'B', data: () => { const b = kunciParuh('B'); return semuaTopik().filter(t => b.has(t.key)); }, el: 'topik2-isi', simpan: 'probis_topik2', hitung: true }
   };
-  const semuaTopik = () => RAK.topik.data().concat(RAK.topik2.data());
-  const rakDari = key => RAK.topik2.data().some(t => t.key === key) ? 'topik2' : 'topik';
+  const rakDari = key => kunciParuh('B').has(key) ? 'topik2' : 'topik';
 
   // Tag topik per naskah: langsung (id ada di items) atau lewat Satu Naskah yang mencakup / dicakupnya.
   window.topikUntuk = function (id) {
@@ -510,20 +512,14 @@ window.SN_MENCAKUP = {'satu-kep-173-bc-2024': ['kep-173-bc-2024', 'kep-37-bc-202
           <span class="buku-jml">📖 ${jumlah(t)} naskah • ${t.sub.length} subtopik</span>
         </span>
       </button>`;
-    const KEL = nama === 'topik' ? (window.TOPIK_KELOMPOK || []) : [];
-    if (!KEL.length) { el.innerHTML = (R.hitung ? bilah() : '') + `<div class="rak">${R.data().map(buku).join('')}</div>`; return; }
-    // Tab Topics: dua paruh, masing-masing enam kelompok; rak yang tidak tercantum di kelompok mana pun tetap tampil di akhir.
-    const data = R.data(), dipakai = new Set(KEL.flatMap(g => g.keys));
-    const paruh = window.TOPIK_PARUH || {};
+    const KEL = (window.TOPIK_KELOMPOK || []).filter(g => g.paruh === R.paruh);
+    const data = R.data(), dipakai = new Set((window.TOPIK_KELOMPOK || []).flatMap(g => g.keys));
     let html = R.hitung ? bilah() : '';
-    for (const p of [...new Set(KEL.map(g => g.paruh))]) {
-      html += `<h2 class="topik-paruh">${esc(paruh[p] || p)}</h2>`;
-      for (const g of KEL.filter(g => g.paruh === p)) {
-        const rk = g.keys.map(k => data.find(t => t.key === k)).filter(Boolean);
-        const n = new Set(rk.flatMap(t => t.sub.flatMap(s => isiSub(s).map(r => r.id)))).size;
-        html += `<section class="topik-kelompok"><h3><span class="tk-ikon">${g.ikon}</span>${esc(g.nama)} <span class="tk-jml">${n} naskah • ${rk.length} rak</span></h3>
-          <p class="tk-ket">${esc(g.ket)}</p><div class="rak">${rk.map(buku).join('')}</div></section>`;
-      }
+    for (const g of KEL) {
+      const rk = g.keys.map(k => data.find(t => t.key === k)).filter(Boolean);
+      const n = new Set(rk.flatMap(t => t.sub.flatMap(s => isiSub(s).map(r => r.id)))).size;
+      html += `<section class="topik-kelompok"><h3><span class="tk-ikon">${g.ikon}</span>${esc(g.nama)} <span class="tk-jml">${n} naskah • ${rk.length} rak</span></h3>
+        <p class="tk-ket">${esc(g.ket)}</p><div class="rak">${rk.map(buku).join('')}</div></section>`;
     }
     const lain = data.filter(t => !dipakai.has(t.key));
     if (lain.length) html += `<section class="topik-kelompok"><h3>Lainnya</h3><div class="rak">${lain.map(buku).join('')}</div></section>`;
