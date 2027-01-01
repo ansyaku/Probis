@@ -292,7 +292,7 @@ window.TOPIK = [
       { nama: 'Pembangunan hukum nasional', items: ['permenkum-21-2026'] },
       { nama: 'Kekuasaan kehakiman, peradilan, dan penyelesaian sengketa', items: ['uu-48-2009', 'uu-2-1986', 'uu-8-2004', 'uu-49-2009', 'uu-30-1999', 'uu-37-2004', 'perma-1-2016', 'perma-2-2015', 'perma-4-2019', 'perma-7-2022', 'satu-uu-2-1986', 'satu-perma-2-2015', 'uu-9-2004', 'uu-51-2009', 'uu-5-1986', 'sema-6-1994', 'perma-6-2018', 'perma-3-2022', 'satu-perma-1-2019', 'perma-1-2019', 'satu-uu-14-1985', 'uu-14-1985', 'uu-5-2004', 'uu-3-2009', 'satu-uu-24-2003', 'uu-24-2003', 'uu-8-2011', 'uu-4-2014', 'uu-7-2020', 'satu-uu-22-2004', 'uu-22-2004', 'uu-18-2011'] },
       { nama: 'Bantuan hukum dan advokat', items: [, 'pp-83-2008', 'permenkumham-4-2021', 'uu-16-2011', 'perma-1-2014', 'uu-18-2003', 'pp-42-2013'] },
-      { nama: 'Pemberantasan korupsi', items: ['uu-31-1999', 'uu-28-1999', 'satu-uu-30-2002', 'uu-30-2002', 'uu-10-2015', 'uu-19-2019', 'perkpk-2-2014', 'perpres-54-2018', 'perkpk-1-2026', 'uu-20-2001'] },
+      { nama: 'Pemberantasan korupsi', items: ['uu-31-1999', 'uu-28-1999', 'satu-uu-30-2002', 'uu-30-2002', 'uu-10-2015', 'uu-19-2019', 'perkpk-2-2014', 'perpres-54-2018', 'perkpk-1-2026', 'uu-20-2001', 'satu-uu-31-1999'] },
       { nama: 'Administrasi pemerintahan', items: ['uu-30-2014', 'pp-71-2019', 'uu-25-2009', 'uu-17-2014', 'uu-42-2014', 'uu-2-2018', 'uu-13-2019', 'satu-uu-17-2014', 'uu-37-2008'] },
       { nama: 'Hubungan luar negeri dan Perwakilan RI', items: ['keppres-108-2003', 'kepmenlu-46-2023', 'permenlu-4-2023', 'permenlu-8-2024', 'uu-37-1999', 'uu-24-2000'] },
       { nama: 'Hari libur nasional dan cuti bersama', items: ['skb-libur-2027'] },
