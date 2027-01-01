@@ -5,7 +5,7 @@ nomor: "Keputusan Kepala BPH Migas Nomor 036/KOM/BPH.DBBM/2026"
 tahun: 2026
 judul: "Pedoman Teknis Verifikasi atas Pendistribusian Jenis Bahan Bakar Minyak Tertentu dan Jenis Bahan Bakar Minyak Khusus Penugasan"
 status: "Berlaku"
-catatan: "Pindaian; batang tubuh dan Lampiran III–V disalin dari gambar oleh agy (Gemini), Lampiran I–II dan awal Lampiran III diketik ulang dari gambar oleh Claude. Lampiran IV (tabel) serta Lampiran VI dan seterusnya (formula, format berita acara) belum dikonversi."
+catatan: "Pindaian; batang tubuh, sebagian Lampiran III dan Lampiran V disalin dari gambar oleh agy (Gemini); Lampiran I, II dan awal Lampiran III diketik ulang dari gambar oleh Claude. Lampiran IV (tabel) serta Lampiran VI dan seterusnya (formula, format berita acara) belum dikonversi."
 sumber_pdf: "Keputusan Kepala BPH Migas Nomor 036-KOM-BPH.DBBM-2026 - Pedoman Teknis Verifikasi atas Pendistribusian JBT dan JBKP.pdf"
 halaman: 69
 ---
