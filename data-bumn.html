@@ -174,6 +174,7 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
   const SEMUA = '__semua', TANPA = '(Tanpa klaster)';
   const IKON = { 'Industri Pangan dan Pupuk': '🌾', 'Industri Kesehatan': '🏥', 'Industri Perkebunan dan Kehutanan': '🌳', 'Industri Manufaktur': '🏭', 'Industri Energi, Minyak dan Gas': '⛽', 'Industri Mineral dan Batubara': '⛏️', 'Jasa Keuangan': '🏦', 'Jasa Asuransi dan Dana Pensiun': '🛡️', 'Jasa Telekomunikasi dan Media': '📡', 'Jasa Infrastruktur': '🏗️', 'Jasa Pariwisata dan Pendukung': '✈️', 'Jasa Logistik': '🚢', [TANPA]: '📦', [SEMUA]: '📋' };
   const klOf = b => b.e.klaster || TANPA;
+  const pendek = k => k.replace(/^(Industri|Jasa) /, '');
   function petak() {
     const daftar = [SEMUA, ...D.klaster, TANPA];
     document.getElementById('petak').innerHTML = daftar.map(k => {
@@ -181,7 +182,7 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
       if (!isi.length) return '';
       const ind = isi.filter(b => b.e.kp === 'Induk').length, mi = isi.filter(b => b.e.kp === 'Minoritas').length;
       const ent = isi.reduce((s, b) => s + 1 + b.anak, 0);
-      return `<button class="pk${k === SEMUA ? ' semua' : ''}" data-k="${esc(k)}"><span class="ik">${IKON[k] || '🏢'}</span><span class="nm2">${esc(k === SEMUA ? 'Semua BUMN' : k)}</span><span class="jm">${isi.length}<small>BUMN</small></span><span class="rn">${ind} induk<br>${mi} minoritas<br>${ent.toLocaleString('id')} entitas grup</span></button>`;
+      return `<button class="pk${k === SEMUA ? ' semua' : ''}" data-k="${esc(k)}"><span class="ik">${IKON[k] || '🏢'}</span><span class="nm2">${esc(k === SEMUA ? 'Semua BUMN' : pendek(k))}</span><span class="jm">${isi.length}<small>BUMN</small></span><span class="rn">${ind} induk<br>${mi} minoritas<br>${ent.toLocaleString('id')} entitas grup</span></button>`;
     }).join('');
   }
   function bukaKlaster(k, dariHash) {
@@ -189,7 +190,7 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
     document.getElementById('v-petak').hidden = k != null;
     document.getElementById('v-tabel').hidden = k == null;
     if (k != null) {
-      const nama = k === SEMUA ? 'Semua BUMN' : k;
+      const nama = k === SEMUA ? 'Semua BUMN' : pendek(k);
       document.getElementById('judulk').innerHTML = `<span class="ik">${IKON[k] || '🏢'}</span><div><h2>${esc(nama)}</h2><div class="kd" id="jmlk"></div></div>`;
       gambar();
     }
@@ -243,7 +244,7 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
       let html = `<tr class="b${buka ? ' buka' : ''}">
         <td class="no" data-l="No.">${i + 1}</td>
         <td data-l="BUMN"><span class="nm">${tanda(e.nama)}</span>${e.tbk ? '<span class="bd tbk">Tbk</span>' : ''}<div class="kd">${tanda(e.singkat)}${e.singkat && e.kode ? ' · ' : ''}${tanda(e.kode)}</div></td>
-        <td data-l="Klaster">${e.klaster ? tanda(e.klaster) : '<span class="kd">—</span>'}</td>
+        <td data-l="Klaster">${e.klaster ? tanda(pendek(e.klaster)) : '<span class="kd">—</span>'}</td>
         <td data-l="Kepemilikan Pemerintah">${kp}</td>
         <td data-l="Induk Holding">${x.b.holding ? tanda(x.b.holding) : '<span class="kd">—</span>'}</td>
         <td class="num" data-l="Saham">${fmt(e.saham)}</td>
