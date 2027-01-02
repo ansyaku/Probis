@@ -5,7 +5,7 @@ nomor: "Permen ATR/BPN Nomor 7 Tahun 2019"
 tahun: 2019
 judul: "Perubahan Kedua atas Peraturan Menteri Negara Agraria/Kepala Badan Pertanahan Nasional Nomor 3 Tahun 1997 tentang Ketentuan Pelaksanaan Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah"
 status: "Berlaku"
-catatan: "Teks asli PDF (konversi Python), dirapikan Claude. Lampiran I sampai dengan Lampiran XI (format surat pengantar akta dan daftar isian, 50 halaman gambar) belum dimuat"
+catatan: "Teks asli PDF (konversi Python), dirapikan Claude. Lampiran I sampai dengan Lampiran XI (format surat pengantar akta dan daftar isian, hal 13–62, halaman gambar) di-OCR Tesseract lalu disalin agy dan Claude Code, belum dicocokkan manusia"
 sumber_pdf: "Permen ATR-BPN Nomor 7 Tahun 2019 - Perubahan Kedua atas Permen Agraria-KBPN Nomor 3 Tahun 1997 tentang Ketentuan Pelaksanaan PP Nomor 24 Tahun 1997 tentang Pendaftaran Tanah.pdf"
 halaman: 62
 ---
@@ -209,3 +209,1416 @@ REPUBLIK INDONESIA,
 ttd.
 
 WIDODO EKATJAHJANA
+
+## LAMPIRAN I
+
+**PERATURAN MENTERI AGRARIA DAN TATA RUANG/KEPALA BADAN PERTANAHAN NASIONAL**
+
+**NOMOR 7 TAHUN 2019**
+
+**TENTANG**
+
+**PERUBAHAN KEDUA ATAS PERATURAN MENTERI NEGARA AGRARIA/KEPALA BADAN PERTANAHAN NASIONAL NOMOR 3 TAHUN 1997 TENTANG KETENTUAN PELAKSANAAN PERATURAN PEMERINTAH NOMOR 24 TAHUN 1997 TENTANG PENDAFTARAN TANAH**
+
+**FORMAT SURAT PENGANTAR AKTA**
+
+> **Surat Pengantar**
+>
+> Nama PPAT
+> Alamat PPAT
+> Telp. PPAT
+> Email PPAT
+>
+> Bersama surat ini, disampaikan Akta ......................... Nomor ................ yang dibuat pada tanggal .................... dengan Kode Akta .................... dan Nilai sebesar Rp. ...................,- untuk permohonan pelayanan di Kantor Pertanahan Kabupaten/Kota .............................
+>
+> Detail akta telah dimasukkan ke dalam sistem elektronik, sesuai dengan diktum-diktum yang disebutkan dalam akta di atas yang merupakan satu kesatuan dengan Surat Pengantar ini.
+>
+> [QR Code]
+>
+> PPAT Kabupaten/Kota
+> .........................
+>
+> (Nama Lengkap PPAT)
+
+## LAMPIRAN II
+
+**PERATURAN MENTERI AGRARIA DAN TATA RUANG/KEPALA BADAN PERTANAHAN NASIONAL**
+
+**NOMOR 7 TAHUN 2019**
+
+**TENTANG**
+
+**PERUBAHAN KEDUA ATAS PERATURAN MENTERI NEGARA AGRARIA/KEPALA BADAN PERTANAHAN NASIONAL NOMOR 3 TAHUN 1997 TENTANG KETENTUAN PELAKSANAAN PERATURAN PEMERINTAH NOMOR 24 TAHUN 1997 TENTANG PENDAFTARAN TANAH**
+
+**BUKU TANAH**
+
+### A. Halaman 1
+
+> DAFTAR ISIAN 205
+>
+> **KEMENTERIAN AGRARIA DAN TATA RUANG /**
+> **BADAN PERTANAHAN NASIONAL**
+> **REPUBLIK INDONESIA**
+>
+>> Pencantuman nama instansi secara lengkap
+>
+>> Logo Burung Garuda Hitam
+>
+> **BUKU TANAH**
+>
+>> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+>
+> HAK : ..................................... No. .............................
+>
+> PROVINSI : .....................................................................
+>
+> KABUPATEN / KOTA : ....................................................
+>
+> KECAMATAN : ................................................................
+>
+> DESA / KELURAHAN : ....................................................
+>
+> DAFTAR ISIAN 307
+> No. .....................................
+>
+> DAFTAR ISIAN 208
+> No. .....................................
+>
+> KANTOR PERTANAHAN
+> KABUPATEN / KOTA
+> .....................................
+
+### B. Halaman 2
+
+**PENDAFTARAN - PERTAMA**
+
+Halaman :
+
+| | |
+| --- | --- |
+| a) HAK<br>No. :<br>Desa / Kel :<br>Tgl. berakhirnya hak : | f) NAMA PEMEGANG HAK<br>Tanggal lahir / akta pendirian |
+| b) NIB<br>Letak Tanah | |
+| c) ASAL HAK<br>1. Konversi<br>2. Pemberian Hak<br>3. Pemecahan / Pemisahan / Penggabungan bidang | g) PEMBUKUAN<br>.............................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kota<br>.............................................<br>.............................................<br>NIP |
+| d) DASAR PENDAFTARAN<br>1. Daftar Isian 202<br>Tgl.<br>No.<br>2. Surat Keputusan<br>Tgl.<br>No.<br>3. Permohonan Pemecahan / Pemisahan / Penggabungan bidang<br>Tgl.<br>No. | h) PENERBITAN SERTIPIKAT<br>.............................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kota<br>.............................................<br>.............................................<br>NIP |
+| e) SURAT UKUR<br>Tgl.<br>No.<br>Luas : | |
+| i) PENUNJUK | |
+
+> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+### C. Halaman 3 dan 4
+
+**PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+
+Halaman :
+
+| Sebab perubahan<br>Tanggal pendaftaran<br>No. Daftar Isian | Nama yang berhak<br>dan<br>Pemegang hak lain-lainnya | Tanda tangan Kepala Kantor<br>dan Cap Kantor |
+| --- | --- | --- |
+| | | |
+
+> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+## LAMPIRAN III
+
+**PERATURAN MENTERI AGRARIA DAN TATA RUANG/KEPALA BADAN PERTANAHAN NASIONAL**
+
+**NOMOR 7 TAHUN 2019**
+
+**TENTANG**
+
+**PERUBAHAN KEDUA ATAS PERATURAN MENTERI NEGARA AGRARIA/KEPALA BADAN PERTANAHAN NASIONAL NOMOR 3 TAHUN 1997 TENTANG KETENTUAN PELAKSANAAN PERATURAN PEMERINTAH NOMOR 24 TAHUN 1997 TENTANG PENDAFTARAN TANAH**
+
+**BUKU TANAH UNTUK TANAH WAKAF**
+
+### A. Halaman 1
+
+> DAFTAR ISIAN 205 A
+>
+> **KEMENTERIAN AGRARIA DAN TATA RUANG/**
+> **BADAN PERTANAHAN NASIONAL**
+> **REPUBLIK INDONESIA**
+>
+>> Pencantuman nama instansi secara lengkap
+>
+>> Logo Burung Garuda Hitam
+>
+> **BUKU TANAH**
+> **TANAH WAKAF**
+>
+>> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+>
+> Nomor : ........................................................................
+>
+> PROVINSI : .....................................................................
+>
+> KABUPATEN / KOTA : ....................................................
+>
+> KECAMATAN : ................................................................
+>
+> DESA / KELURAHAN : ....................................................
+>
+> DAFTAR ISIAN 307
+> No. .....................................
+>
+> DAFTAR ISIAN 208
+> No. .....................................
+>
+> KANTOR PERTANAHAN
+> KABUPATEN / KOTA
+> .....................................
+
+### B. Halaman 2
+
+**PENDAFTARAN - PERTAMA**
+
+Halaman :
+
+| | |
+| --- | --- |
+| a) TANAH WAKAF<br>No.<br>Desa / Kel. | f) NAMA NAZHIR |
+| b) NIB<br>Letak Tanah | |
+| c) ASAL HAK<br>1. Hak<br>No.<br>2. Konversi<br>3. Pemberian / Penetapan Tanah Wakaf<br>Tgl.<br>No.<br>4. Akta Ikrar Wakaf / Akta Pengganti Akta Ikrar Wakaf<br>Tgl.<br>No.<br>5. Nama Wakif | g) PEMBUKUAN<br>.............................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kota<br>.............................................<br>.............................................<br>NIP |
+| d) DASAR PENDAFTARAN<br>1. Daftar Isian 202<br>Tgl.<br>No.<br>2. Surat Keputusan<br>Tgl.<br>No. | h) PENERBITAN SERTIPIKAT<br>.............................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kota<br>.............................................<br>.............................................<br>NIP |
+| e) SURAT UKUR<br>Tgl.<br>No.<br>Luas : | |
+| i) PENUNJUK | |
+
+> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+### C. Halaman 3 dan 4
+
+**PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+
+Halaman :
+
+| Sebab perubahan<br>Tanggal Pendaftaran<br>No. Daftar isian | Nama Nazhir | Tanda tangan Kepala Kantor<br>dan Cap Kantor |
+| --- | --- | --- |
+| | | |
+
+> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+## LAMPIRAN IV
+
+**PERATURAN MENTERI AGRARIA DAN TATA RUANG/KEPALA BADAN PERTANAHAN NASIONAL**
+
+**NOMOR 7 TAHUN 2019**
+
+**TENTANG**
+
+**PERUBAHAN KEDUA ATAS PERATURAN MENTERI NEGARA AGRARIA/KEPALA BADAN PERTANAHAN NASIONAL NOMOR 3 TAHUN 1997 TENTANG KETENTUAN PELAKSANAAN PERATURAN PEMERINTAH NOMOR 24 TAHUN 1997 TENTANG PENDAFTARAN TANAH**
+
+**BUKU TANAH HAK MILIK ATAS SATUAN RUMAH SUSUN**
+
+### A. Halaman 1
+
+> DAFTAR ISIAN 205 B
+>
+> **KEMENTERIAN AGRARIA DAN TATA RUANG/**
+> **BADAN PERTANAHAN NASIONAL**
+> **REPUBLIK INDONESIA**
+>
+>> Pencantuman nama instansi secara lengkap
+>
+>> Logo Burung Garuda Hitam
+>
+> **BUKU TANAH**
+> **HAK MILIK ATAS SATUAN RUMAH SUSUN**
+>
+>> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+>
+> Nomor : ........................................................................
+>
+> PROVINSI : .....................................................................
+>
+> KABUPATEN / KOTA : ....................................................
+>
+> KECAMATAN : ................................................................
+>
+> DESA / KELURAHAN : ....................................................
+>
+> DAFTAR ISIAN 307
+> No. .....................................
+>
+> DAFTAR ISIAN 208
+> No. .....................................
+>
+> KANTOR PERTANAHAN
+> KABUPATEN / KOTA
+> .....................................
+
+### B. Halaman 2
+
+**PENDAFTARAN - PERTAMA**
+
+Halaman :
+
+| | |
+| --- | --- |
+| a) HAK MILIK ATAS SATUAN RUMAH SUSUN<br>No. :<br>Desa / Kel : | h) NAMA PEMEGANG HAK<br>Tanggal lahir / akta pendirian |
+| b) NIB<br>Letak Tanah | i) PEMBUKUAN<br>.............................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kota<br>.............................................<br>.............................................<br>NIP. |
+| c) HAK ATAS TANAH BERSAMA<br>Hak :<br>Nomor :<br>Berakhir :<br>Surat Ukur Tanggal :<br>Nomor : | |
+| d) IJIN LAYAK HUNI<br>Tanggal :<br>Nomor : | j) PENERBITAN SERTIPIKAT<br>.............................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kota<br>.............................................<br>.............................................<br>NIP. |
+| e) AKTA PEMISAHAN<br>Tanggal :<br>Nomor :<br>Dibuat :<br>DISAHKAN :<br>Oleh :<br>Tanggal :<br>Nomor : | k) PENUNJUK |
+| f) NILAI PERBANDINGAN PROPORSIONAL | l) CATATAN |
+| g) GAMBAR DENAH<br>Tanggal :<br>Nomor :<br>Luas / tipe : | |
+
+> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+### C. Halaman 3 dan 4
+
+**PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+
+Halaman :
+
+| Sebab perubahan,<br>Tanggal pendaftaran<br>No. Daftar isian | Nama yang berhak<br>dan<br>Pemegang hak lain-lainnya | Tanda tangan Kepala Kantor<br>dan Cap Kantor |
+| --- | --- | --- |
+| | | |
+
+> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+## LAMPIRAN V
+
+**PERATURAN MENTERI AGRARIA DAN TATA RUANG/KEPALA BADAN PERTANAHAN NASIONAL**
+
+**NOMOR 7 TAHUN 2019**
+
+**TENTANG**
+
+**PERUBAHAN KEDUA ATAS PERATURAN MENTERI NEGARA AGRARIA/KEPALA BADAN PERTANAHAN NASIONAL NOMOR 3 TAHUN 1997 TENTANG KETENTUAN PELAKSANAAN PERATURAN PEMERINTAH NOMOR 24 TAHUN 1997 TENTANG PENDAFTARAN TANAH**
+
+**BUKU TANAH HAK TANGGUNGAN**
+
+### A. Halaman 1
+
+> DAFTAR ISIAN 205 C
+>
+> **KEMENTERIAN AGRARIA DAN TATA RUANG /**
+> **BADAN PERTANAHAN NASIONAL**
+> **REPUBLIK INDONESIA**
+>
+>> Pencantuman nama instansi secara lengkap
+>
+>> Logo Burung Garuda Hitam
+>
+> **BUKU - TANAH**
+> **HAK TANGGUNGAN**
+>
+>> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+>
+> Nomor : ........................................................................
+>
+> PROVINSI : .....................................................................
+>
+> KABUPATEN / KOTA : ....................................................
+>
+> DAFTAR ISIAN 307
+> No. .....................................
+>
+> DAFTAR ISIAN 208
+> No. .....................................
+>
+> KANTOR PERTANAHAN
+> KABUPATEN / KOTA
+> .....................................
+
+### B. Halaman 2
+
+**PENDAFTARAN PERTAMA**
+
+| | |
+| --- | --- |
+| a). HAK TANGGUNGAN<br>No. .....................................<br>Peringkat : .......................... | b). Nama Pemegang Hak Tanggungan ini : |
+| c). Hak Tanggungan ini diberikan untuk menjamin pelunasan piutang hingga sejumlah :<br>Rp. ...................................................................................................................<br>......................................................................................................................... | |
+| d). OBYEK HAK TANGGUNGAN INI<br>Jenis dan Nomor Hak, benda-benda lain | |
+| e). Dengan syarat-syarat seperti tertera dalam akta Pejabat Pembuat Akta Tanah<br>.........................................................................................................................<br>Tanggal ............................................. Nomor ..................................................<br>yang salinannya merupakan bagian Sertipikat Hak Tanggungan ini. | |
+| f). PEMBUKUAN<br>.............................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kota<br>.............................................<br>.............................................<br>NIP. | g). PENERBITAN SERTIPIKAT<br>.............................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kota<br>.............................................<br>.............................................<br>NIP. |
+| h). | |
+
+> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+C. Halaman 3 dan 4
+
+> **PENDAFTARAN PERALIHAN HAK DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan Tanggal pendaftaran No. Daftar isian | Nama yang berhak dan Pemegang hak lain-lainnya | Tanda tangan Kepala Kantor dan Cap Kantor |
+> |---|---|---|
+> |  |  |  |
+>
+> } Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+## LAMPIRAN VI
+
+**PERATURAN MENTERI AGRARIA DAN TATA RUANG/KEPALA BADAN PERTANAHAN NASIONAL**
+
+**NOMOR 7 TAHUN 2019**
+
+**TENTANG**
+
+**PERUBAHAN KEDUA ATAS PERATURAN MENTERI NEGARA AGRARIA/KEPALA BADAN PERTANAHAN NASIONAL NOMOR 3 TAHUN 1997 TENTANG KETENTUAN PELAKSANAAN PERATURAN PEMERINTAH NOMOR 24 TAHUN 1997 TENTANG PENDAFTARAN TANAH**
+
+**SERTIPIKAT HAK ATAS TANAH**
+
+A. Sampul Depan Bagian Luar
+
+> DAFTAR ISIAN 206
+>
+> **KEMENTERIAN AGRARIA DAN TATA RUANG /**
+>
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **REPUBLIK INDONESIA**
+>
+> } Pencantuman nama instansi secara lengkap
+>
+> [Lambang Burung Garuda]
+>
+> } Logo Burung Garuda Emas
+>
+> **S E R T I P I K A T**
+>
+> **(TANDA BUKTI HAK)**
+>
+> **KANTOR PERTANAHAN**
+>
+> **KABUPATEN / KOTA**
+>
+> ...........................................
+>
+> □□•□□•□□•□□•□•□□□□□
+
+B. Sampul Depan Bagian Dalam
+
+> [Logo: KEMENTERIAN AGRARIA DAN TATA RUANG – BADAN PERTANAHAN NASIONAL]
+>
+> } Pencantuman Logo Instansi
+
+C. Sampul Belakang Bagian Dalam
+
+> **Ketentuan P.P. 24 Tahun 1997**
+>
+> **yang perlu diperhatikan**
+>
+> Pasal 17
+>
+> (3) Penempatan tanda-tanda batas termasuk pemeliharaannya, wajib dilakukan oleh pemegang hak atas tanah yang bersangkutan.
+>
+> Pasal 32
+>
+> (1) Sertipikat merupakan surat tanda bukti hak yang berlaku sebagai alat pembuktian yang kuat mengenai data fisik dan data yuridis yang termuat di dalamnya, sepanjang data fisik dan data yuridis tersebut sesuai dengan data yang ada dalam surat ukur dan buku tanah hak yang bersangkutan.
+>
+> (2) Dalam hal atas suatu bidang tanah sudah diterbitkan sertipikat secara sah atas nama orang atau badan hukum yang memperoleh tanah tersebut dengan itikad baik dan secara nyata menguasainya, maka pihak lain yang merasa mempunyai hak atas tanah itu tidak dapat lagi menuntut pelaksanaan hak tersebut apabila dalam waktu 5 (lima) tahun sejak diterbitkannya sertipikat itu telah tidak mengajukan keberatan secara tertulis kepada pemegang sertipikat dan Kepala Kantor Pertanahan yang bersangkutan ataupun tidak mengajukan gugatan ke Pengadilan mengenai penguasaan tanah atau penerbitan sertipikat tersebut.
+>
+> Pasal 36
+>
+> (1) Pemeliharaan data pendaftaran tanah dilakukan apabila terjadi perubahan pada data fisik atau data yuridis obyek pendaftaran tanah yang telah terdaftar.
+>
+> (2) Pemegang hak yang bersangkutan wajib mendaftarkan perubahan sebagaimana dimaksud pada ayat (1) kepada Kantor Pertanahan.
+>
+> Pasal 40
+>
+> (1) Selambat-lambatnya 7 (tujuh) hari kerja sejak tanggal ditandatanganinya akta yang bersangkutan, PPAT wajib menyampaikan akta yang dibuatnya berikut dokumen-dokumen yang bersangkutan kepada Kantor Pertanahan untuk didaftar.
+>
+> (2) PPAT wajib menyampaikan pemberitahuan tertulis mengenai telah disampaikannya akta sebagaimana dimaksud pada ayat (1) kepada para pihak yang bersangkutan.
+>
+> Pasal 42
+>
+> (1) Untuk pendaftaran peralihan hak karena pewarisan mengenai bidang tanah hak yang sudah didaftar dan hak milik atas satuan rumah susun sebagai yang diwajibkan menurut ketentuan sebagaimana dimaksud dalam pasal 36, wajib diserahkan oleh yang menerima hak atas tanah atau hak milik atas satuan rumah susun yang bersangkutan sebagai warisan kepada Kantor Pertanahan, sertipikat hak yang bersangkutan, surat kematian orang yang namanya dicatat sebagai pemegang haknya dan surat tanda bukti sebagai ahli waris.
+>
+> } Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+D. Sampul Belakang Bagian Luar
+
+> [Logo: KEMENTERIAN AGRARIA DAN TATA RUANG – BADAN PERTANAHAN NASIONAL]
+>
+> } Pencantuman Logo Instansi
+
+E. Halaman 1
+
+> DAFTAR ISIAN 206
+>
+> **KEMENTERIAN AGRARIA DAN TATA RUANG /**
+>
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **REPUBLIK INDONESIA**
+>
+> } Pencantuman nama instansi secara lengkap
+>
+> [Lambang Burung Garuda]
+>
+> } Logo Burung Garuda Hitam
+>
+> **S E R T I P I K A T**
+>
+> HAK : ................ No. ................
+>
+> } Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+>
+> P R O V I N S I : ................
+>
+> KABUPATEN / KOTA : ................
+>
+> KECAMATAN : ................
+>
+> D E S A / KELURAHAN : ................
+>
+> DAFTAR ISIAN 307
+>
+> No. ................
+>
+> DAFTAR ISIAN 208
+>
+> No. ................
+>
+> **KANTOR PERTANAHAN**
+>
+> **KABUPATEN / KOTA**
+>
+> ................
+>
+> □□•□□•□□•□□•□•□□□□□
+
+F. Halaman 2
+
+> **PENDAFTARAN - PERTAMA**
+>
+> Halaman :
+>
+> a) HAK :
+>
+> No. :
+>
+> Desa / Kel :
+>
+> Tgl. berakhirnya hak :
+>
+> b) NIB
+>
+> Letak Tanah
+>
+> c) ASAL HAK
+>
+> 1\. Konversi
+>
+> 2\. Pemberian Hak
+>
+> 3\. Pemecahan / Pemisahan / Penggabungan bidang
+>
+> d) DASAR PENDAFTARAN
+>
+> 1\. Daftar Isian 202
+>
+> Tgl.
+>
+> No.
+>
+> 2\. Surat Keputusan
+>
+> Tgl.
+>
+> No.
+>
+> 3\. Permohonan Pemecahan /
+>
+> Pemisahan / Penggabungan bidang
+>
+> Tgl.
+>
+> No.
+>
+> e) SURAT UKUR
+>
+> Tgl.
+>
+> No.
+>
+> Luas :
+>
+> f) NAMA PEMEGANG HAK
+>
+> Tanggal lahir / akta pendirian
+>
+> g) PEMBUKUAN
+>
+> ................................................................
+>
+> Kepala Kantor Pertanahan
+>
+> Kabupaten / Kota
+>
+> ............................................
+>
+> ttd
+>
+> ................................................................
+>
+> NIP
+>
+> h) PENERBITAN SERTIPIKAT
+>
+> ................................................................
+>
+> Kepala Kantor Pertanahan
+>
+> Kabupaten / Kota
+>
+> ............................................
+>
+> ................................................................
+>
+> NIP
+>
+> i) PENUNJUK
+
+Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+G. Halaman 3 dan Halaman 4
+
+> **PENDAFTARAN - PERTAMA**
+>
+> Halaman :
+>
+> a) HAK :
+>
+> No. :
+>
+> Desa / Kel :
+>
+> Tgl. berakhirnya hak :
+>
+> b) NIB
+>
+> Letak Tanah
+>
+> c) ASAL HAK
+>
+> 1\. Konversi
+>
+> 2\. Pemberian Hak
+>
+> 3\. Pemecahan / Pemisahan / Penggabungan bidang
+>
+> d) DASAR PENDAFTARAN
+>
+> 1\. Daftar Isian 202
+>
+> Tgl.
+>
+> No.
+>
+> 2\. Surat Keputusan
+>
+> Tgl.
+>
+> No.
+>
+> 3\. Permohonan Pemecahan /
+>
+> Pemisahan / Penggabungan bidang
+>
+> Tgl.
+>
+> No.
+>
+> e) SURAT UKUR
+>
+> Tgl.
+>
+> No.
+>
+> Luas :
+>
+> f) NAMA PEMEGANG HAK
+>
+> Tanggal lahir / akta pendirian
+>
+> g) PEMBUKUAN
+>
+> ................................................................
+>
+> Kepala Kantor Pertanahan
+>
+> Kabupaten / Kota
+>
+> ............................................
+>
+> ................................................................
+>
+> NIP
+>
+> h) PENERBITAN SERTIPIKAT
+>
+> ................................................................
+>
+> Kepala Kantor Pertanahan
+>
+> Kabupaten / Kota
+>
+> ............................................
+>
+> ................................................................
+>
+> NIP
+>
+> i) PENUNJUK
+
+Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+## LAMPIRAN VII
+
+PERATURAN MENTERI AGRARIA DAN TATA RUANG/
+
+KEPALA BADAN PERTANAHAN NASIONAL
+
+NOMOR 7 TAHUN 2019
+
+TENTANG
+
+PERUBAHAN KEDUA ATAS PERATURAN MENTERI NEGARA AGRARIA/KEPALA BADAN PERTANAHAN NASIONAL NOMOR 3 TAHUN 1997 TENTANG KETENTUAN PELAKSANAAN PERATURAN PEMERINTAH NOMOR 24 TAHUN 1997 TENTANG PENDAFTARAN TANAH
+
+**SERTIPIKAT UNTUK TANAH WAKAF**
+
+A. Sampul Depan Bagian Luar
+
+> DAFTAR ISIAN 206A
+>
+> **KEMENTERIAN AGRARIA DAN TATA RUANG/**
+>
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **REPUBLIK INDONESIA**
+>
+> [Logo Burung Garuda]
+>
+> **S E R T I P I K A T**
+>
+> **(TANDA BUKTI TANAH WAKAF)**
+>
+> **KANTOR PERTANAHAN**
+>
+> **KABUPATEN / KOTA**
+>
+> ............................................
+>
+> [ ][ ][•][ ][•][ ][•][ ][•][•][ ][ ][ ][ ]
+
+Pencantuman nama instansi secara lengkap
+
+Logo Burung Garuda Emas
+
+B. Sampul Depan Bagian Dalam
+
+> [Logo Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional]
+
+Pencantuman Logo Instansi
+
+C. Sampul Belakang Bagian Dalam
+
+> **Ketentuan P.P. 24 Tahun 1997**
+>
+> **yang perlu diperhatikan**
+>
+> Pasal 17
+>
+> (3) Penempatan tanda-tanda batas termasuk pemeliharaannya, wajib dilakukan oleh pemegang hak atas tanah yang bersangkutan.
+>
+> Pasal 32
+>
+> (1) Sertipikat merupakan surat tanda bukti hak yang berlaku sebagai alat pembuktian yang kuat mengenai data fisik dan data yuridis yang termuat di dalamnya, sepanjang data fisik dan data yuridis tersebut sesuai dengan data yang ada dalam surat ukur dan buku tanah hak yang bersangkutan.
+>
+> (2) Dalam hal atas suatu bidang tanah sudah diterbitkan sertipikat secara sah atas nama orang atau badan hukum yang memperoleh tanah tersebut dengan itikad baik dan secara nyata menguasainya, maka pihak lain yang merasa mempunyai hak atas tanah itu tidak dapat lagi menuntut pelaksanaan hak tersebut apabila dalam waktu 5 (lima) tahun sejak diterbitkannya sertipikat itu telah tidak mengajukan keberatan secara tertulis kepada pemegang sertipikat dan Kepala Kantor Pertanahan yang bersangkutan ataupun tidak mengajukan gugatan ke Pengadilan mengenai penguasaan tanah atau penerbitan sertipikat tersebut.
+>
+> Pasal 36
+>
+> (1) Pemeliharaan data pendaftaran tanah dilakukan apabila terjadi perubahan pada data fisik atau data yuridis objek pendaftaran tanah yang telah terdaftar.
+>
+> (2) Pemegang hak yang bersangkutan wajib mendaftarkan perubahan sebagaimana dimaksud pada ayat (1) kepada Kantor Pertanahan.
+>
+> Pasal 40
+>
+> (1) Selambat-lambatnya 7 (tujuh) hari kerja sejak tanggal ditandatanganinya akta yang bersangkutan, PPAT wajib menyampaikan akta yang dibuatnya berikut dokumen-dokumen yang bersangkutan kepada Kantor Pertanahan untuk didaftar.
+>
+> (2) PPAT wajib menyampaikan pemberitahuan tertulis mengenai telah disampaikannya akta sebagaimana dimaksud pada ayat (1) kepada para pihak yang bersangkutan.
+>
+> Pasal 42
+>
+> (1) Untuk pendaftaran peralihan hak karena pewarisan mengenai bidang tanah hak yang sudah didaftar dan hak milik atas satuan rumah susun sebagai yang diwajibkan menurut ketentuan sebagaimana dimaksud dalam pasal 36, wajib diserahkan oleh yang menerima hak atas tanah atau hak milik atas satuan rumah susun yang bersangkutan sebagai warisan kepada Kantor Pertanahan, sertipikat hak yang bersangkutan, surat kematian orang yang namanya dicatat sebagai pemegang haknya dan surat tanda bukti sebagai ahli waris.
+
+Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+D. Sampul Belakang Bagian Luar
+
+> [Logo Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional]
+
+Pencantuman Logo Instansi
+
+### E. Halaman 1
+
+> DAFTAR ISIAN 206A
+>
+> **KEMENTERIAN AGRARIA DAN TATA RUANG/**
+> **BADAN PERTANAHAN NASIONAL**
+> **REPUBLIK INDONESIA**
+>
+>> Pencantuman nama instansi secara lengkap
+>
+> [Logo Burung Garuda]
+>
+>> Logo Burung Garuda Hitam
+>
+> **SERTIPIKAT**
+> **TANAH WAKAF**
+>
+> Nomor : ........................................
+>
+>> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+>
+> PROVINSI : ........................................
+>
+> KABUPATEN / KOTA : ........................................
+>
+> KECAMATAN : ........................................
+>
+> DESA / KELURAHAN : ........................................
+>
+> KANTOR PERTANAHAN
+> KABUPATEN / KOTA
+>
+> DAFTAR ISIAN 307
+> No. ........................................
+>
+> DAFTAR ISIAN 208
+> No. ........................................
+>
+> □ □ • □ □ • □ □ • □ □ • □ • □ □ □ □ □
+
+### F. Halaman 2
+
+**PENDAFTARAN - PERTAMA**
+
+Halaman :
+
+<table>
+  <tr>
+    <td>a) TANAH WAKAF<br>No. ........................<br>Desa / Kel. ........................</td>
+    <td rowspan="2">f) NAMA NAZHIR</td>
+  </tr>
+  <tr>
+    <td>b) NIB :<br>Letak Tanah</td>
+  </tr>
+  <tr>
+    <td rowspan="2">c) ASAL HAK<br>1. Hak<br>No.<br>2. Konversi<br>3. Pemberian / Penetapan Tanah Wakaf<br>Tgl.<br>No.<br>4. Akta Ikrar Wakaf / Akta Pengganti Akta Ikrar Wakaf<br>Tgl.<br>No.<br>5. Nama Wakif</td>
+    <td>g) PEMBUKUAN<br>........................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kota<br><br>ttd<br><br>........................................<br>NIP. ...................................</td>
+  </tr>
+  <tr>
+    <td rowspan="3">h) PENERBITAN SERTIPIKAT<br>........................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kota<br><br>........................................<br>NIP. ...................................</td>
+  </tr>
+  <tr>
+    <td>d) DASAR PENDAFTARAN<br>1. Daftar Isian 202<br>Tgl.<br>No.<br>2. Surat Keputusan<br>Tgl.<br>No.</td>
+  </tr>
+  <tr>
+    <td>e) SURAT UKUR<br>Tgl.<br>No.<br>Luas :</td>
+  </tr>
+  <tr>
+    <td colspan="2">i) PENUNJUK</td>
+  </tr>
+</table>
+
+> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+### G. Halaman 3 dan Halaman 4
+
+**PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+
+Halaman :
+
+| Sebab perubahan<br>Tanggal Pendaftaran<br>No. Daftar isian | Nama Nazhir | Tanda tangan Kepala Kantor dan Cap Kantor |
+|---|---|---|
+| | | |
+
+> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+## LAMPIRAN VIII
+
+PERATURAN MENTERI AGRARIA DAN TATA RUANG/KEPALA BADAN PERTANAHAN NASIONAL
+
+NOMOR 7 TAHUN 2019
+
+TENTANG
+
+PERUBAHAN KEDUA ATAS PERATURAN MENTERI NEGARA AGRARIA/KEPALA BADAN PERTANAHAN NASIONAL NOMOR 3 TAHUN 1997 TENTANG KETENTUAN PELAKSANAAN PERATURAN PEMERINTAH NOMOR 24 TAHUN 1997 TENTANG PENDAFTARAN TANAH
+
+**SERTIPIKAT HAK MILIK ATAS SATUAN RUMAH SUSUN**
+
+### A. Sampul Depan Bagian Luar
+
+> DAFTAR ISIAN 206 B
+>
+> **KEMENTERIAN AGRARIA DAN TATA RUANG /**
+> **BADAN PERTANAHAN NASIONAL**
+> **REPUBLIK INDONESIA**
+>
+>> Pencantuman nama instansi secara lengkap
+>
+> [Logo Burung Garuda]
+>
+>> Logo Burung Garuda Emas
+>
+> **SERTIPIKAT**
+> **HAK MILIK ATAS SATUAN RUMAH SUSUN**
+>
+> **KANTOR PERTANAHAN**
+> **KABUPATEN / KOTA**
+>
+> ..................................................
+>
+> □ □ • □ □ • □ □ • □ □ • □ • □ □ □ □ □
+
+### B. Sampul Depan Bagian Dalam
+
+> [Logo Kementerian Agraria dan Tata Ruang / Badan Pertanahan Nasional]
+>
+>> Pencantuman Logo Instansi
+
+### C. Sampul Belakang Bagian Dalam
+
+> **Ketentuan P.P. 24 Tahun 1997**
+> **yang perlu diperhatikan**
+>
+> **Pasal 17**
+>
+> (3) Penempatan tanda-tanda batas, termasuk pemeliharaannya, wajib dilakukan oleh pemegang hak atas tanah yang bersangkutan.
+>
+> **Pasal 32**
+>
+> (1) Sertipikat merupakan surat tanda bukti hak yang berlaku sebagai alat pembuktian yang kuat mengenai data fisik dan data yuridis yang termuat di dalamnya, sepanjang data fisik dan data yuridis tersebut sesuai dengan data yang ada dalam surat ukur dan buku tanah hak yang bersangkutan.
+>
+> (2) Dalam hal atas suatu bidang tanah sudah diterbitkan sertipikat secara sah atas nama orang atau badan hukum yang memperoleh tanah tersebut dengan itikad baik dan secara nyata menguasainya, maka pihak lain yang merasa mempunyai hak atas tanah itu tidak dapat lagi menuntut pelaksanaan hak tersebut apabila dalam waktu 5 (lima) tahun sejak diterbitkannya sertipikat itu telah tidak mengajukan keberatan secara tertulis kepada pemegang sertipikat dan Kepala Kantor Pertanahan yang bersangkutan ataupun tidak mengajukan gugatan ke Pengadilan mengenai penguasaan tanah atau penerbitan sertipikat tersebut.
+>
+> **Pasal 36**
+>
+> (1) Pemeliharaan data pendaftaran tanah dilakukan apabila terjadi perubahan pada data fisik atau data yuridis obyek pendaftaran tanah yang telah terdaftar.
+>
+> (2) Pemegang hak yang bersangkutan wajib mendaftarkan perubahan sebagaimana dimaksud pada ayat (1) kepada Kantor Pertanahan.
+>
+> **Pasal 40**
+>
+> (1) Selambat-lambatnya 7 (tujuh) hari kerja sejak tanggal ditandatanganinya akta yang bersangkutan, PPAT wajib menyampaikan akta yang dibuatnya berikut dokumen-dokumen yang bersangkutan kepada Kantor Pertanahan untuk didaftar.
+>
+> (2) PPAT wajib menyampaikan pemberitahuan tertulis mengenai telah disampaikannya akta sebagaimana dimaksud pada ayat (1) kepada para pihak yang bersangkutan.
+>
+> **Pasal 42**
+>
+> (1) Untuk pendaftaran peralihan hak karena pewarisan mengenai bidang tanah hak yang sudah didaftar dan hak milik atas satuan rumah susun sebagai yang diwajibkan menurut ketentuan sebagaimana dimaksud dalam pasal 36, wajib diserahkan oleh yang menerima hak atas tanah atau hak milik atas satuan rumah susun yang bersangkutan sebagai warisan kepada Kantor Pertanahan, sertipikat hak yang bersangkutan, surat kematian orang yang namanya dicatat sebagai pemegang haknya dan surat tanda bukti sebagai ahli waris.
+>
+>> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+### D. Sampul Belakang Bagian Luar
+
+> [Logo Kementerian Agraria dan Tata Ruang / Badan Pertanahan Nasional]
+>
+>> Pencantuman Logo Instansi
+
+### E. Halaman 1
+
+> DAFTAR ISIAN 206 B
+>
+> **KEMENTERIAN AGRARIA DAN TATA RUANG/**
+> **BADAN PERTANAHAN NASIONAL**
+> **REPUBLIK INDONESIA**
+>
+>> Pencantuman nama instansi secara lengkap
+>
+> [Logo Burung Garuda]
+>
+>> Logo Burung Garuda Hitam
+>
+> **SERTIPIKAT**
+> **HAK MILIK ATAS SATUAN RUMAH SUSUN**
+>
+> Nomor : ........................................
+>
+>> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+>
+> PROVINSI : ........................................
+>
+> KABUPATEN / KOTA : ........................................
+>
+> KECAMATAN : ........................................
+>
+> DESA / KELURAHAN : ........................................
+>
+> KANTOR PERTANAHAN
+> KABUPATEN / KOTA
+>
+> DAFTAR ISIAN 307
+> No. ........................................
+>
+> DAFTAR ISIAN 208
+> No. ........................................
+>
+> □ □ • □ □ • □ □ • □ □ • □ • □ □ □ □ □
+
+### F. Halaman 2
+
+**PENDAFTARAN - PERTAMA**
+
+Halaman :
+
+<table>
+  <tr>
+    <td>a) HAK MILIK ATAS SATUAN RUMAH SUSUN<br>No. :<br>Desa / Kel :</td>
+    <td>h) NAMA PEMEGANG HAK<br><br>Tanggal lahir / akta pendirian</td>
+  </tr>
+  <tr>
+    <td>b) NIB<br>Letak Tanah</td>
+    <td rowspan="2">i) PEMBUKUAN<br>........................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kota<br><br>ttd<br><br>........................................<br>NIP. ...................................</td>
+  </tr>
+  <tr>
+    <td rowspan="2">c) HAK ATAS TANAH BERSAMA<br>Hak :<br>Nomor :<br>Berakhir :<br>Surat Ukur Tanggal :<br>Nomor :</td>
+  </tr>
+  <tr>
+    <td rowspan="2">j) PENERBITAN SERTIPIKAT<br>........................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kota<br><br>ttd<br><br>........................................<br>NIP. ...................................</td>
+  </tr>
+  <tr>
+    <td>d) IJIN LAYAK HUNI<br>Tanggal :<br>Nomor :</td>
+  </tr>
+  <tr>
+    <td rowspan="2">e) AKTA PEMISAHAN<br>Tanggal :<br>Nomor :<br>Dibuat :<br>DISAHKAN :<br>Oleh :<br>Tanggal :<br>Nomor :</td>
+    <td>k) PENUNJUK</td>
+  </tr>
+  <tr>
+    <td>l) CATATAN</td>
+  </tr>
+  <tr>
+    <td>f) NILAI PERBANDINGAN PROPORSIONAL</td>
+    <td rowspan="2">m) Untuk keperluan penerbitan sertipikat salinan sesuai dengan aslinya<br>........................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kota<br><br>........................................<br>NIP. ...................................</td>
+  </tr>
+  <tr>
+    <td>g) GAMBAR DENAH<br>Tanggal :<br>Nomor :<br>Luas / tipe :</td>
+  </tr>
+</table>
+
+> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+### G. Halaman 3 dan Halaman 4
+
+**PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+
+Halaman :
+
+| Sebab perubahan,<br>Tanggal pendaftaran<br>No. Daftar isian | Nama yang berhak dan Pemegang hak lain-lainnya | Tanda tangan Kepala Kantor dan Cap Kantor |
+|---|---|---|
+| | | |
+
+> Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+## LAMPIRAN IX
+
+PERATURAN MENTERI AGRARIA DAN TATA RUANG/KEPALA BADAN PERTANAHAN NASIONAL
+
+NOMOR 7 TAHUN 2019
+
+TENTANG
+
+PERUBAHAN KEDUA ATAS PERATURAN MENTERI NEGARA AGRARIA/KEPALA BADAN PERTANAHAN NASIONAL NOMOR 3 TAHUN 1997 TENTANG KETENTUAN PELAKSANAAN PERATURAN PEMERINTAH NOMOR 24 TAHUN 1997 TENTANG PENDAFTARAN TANAH
+
+**SERTIPIKAT HAK TANGGUNGAN**
+
+### A. Sampul Depan Bagian Luar
+
+> DAFTAR ISIAN 206 C
+>
+> **KEMENTERIAN AGRARIA DAN TATA RUANG /**
+> **BADAN PERTANAHAN NASIONAL**
+> **REPUBLIK INDONESIA**
+>
+>> Pencantuman nama instansi secara lengkap
+>
+> [Logo Burung Garuda]
+>
+>> Logo Burung Garuda Emas
+>
+> **DEMI KEADILAN**
+> **BERDASARKAN KETUHANAN YANG MAHA ESA**
+>
+> **SERTIPIKAT**
+> **HAK TANGGUNGAN**
+>
+> **KANTOR PERTANAHAN**
+> **KABUPATEN / KOTA**
+>
+> ..................................................
+>
+> □ □ • □ □ • □ □ • □ □ • □ • □ □ □ □ □
+
+### B. Sampul Depan Bagian Dalam
+
+> [Logo Kementerian Agraria dan Tata Ruang / Badan Pertanahan Nasional]
+>
+>> Pencantuman Logo Instansi
+
+### C. Sampul Belakang Bagian Dalam
+
+> [Logo Kementerian Agraria dan Tata Ruang / Badan Pertanahan Nasional]
+>
+> [Ornamen bawah]
+
+Pencantuman Logo Instansi
+
+### D. Sampul Belakang Bagian Luar
+
+> [Logo Kementerian Agraria dan Tata Ruang / Badan Pertanahan Nasional]
+
+Pencantuman Logo Instansi
+
+### E. Halaman 1
+
+> DAFTAR ISIAN 206 C
+>
+> **KEMENTERIAN AGRARIA DAN TATA RUANG /**
+> **BADAN PERTANAHAN NASIONAL**
+> **REPUBLIK INDONESIA**
+>
+> [Logo Burung Garuda Hitam]
+>
+> **SERTIPIKAT**
+> **HAK TANGGUNGAN**
+>
+> Nomor : ..............................
+>
+> PROVINSI : ........................................
+>
+> KABUPATEN / KOTA : ........................................
+>
+> DAFTAR ISIAN 307
+> No. ..............................
+>
+> DAFTAR ISIAN 208
+> No. ..............................
+>
+> KANTOR PERTANAHAN
+> KABUPATEN / KOTA
+> ........................................
+>
+> [Kotak kode: ☐☐·☐☐·☐☐☐☐·☐·☐☐☐☐☐]
+
+Pencantuman nama instansi secara lengkap
+
+Logo Burung Garuda Hitam
+
+Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+### F. Halaman 2
+
+> **PENDAFTARAN PERTAMA**
+>
+> a). HAK TANGGUNGAN
+> No. ..............................
+> Peringkat : ..............................
+>
+> b). Nama Pemegang Hak Tanggungan ini :
+>
+> c). Hak Tanggungan ini diberikan untuk menjamin pelunasan piutang hingga sejumlah :
+> Rp. ........................................................................
+> ........................................................................
+>
+> d). **OBYEK HAK TANGGUNGAN INI**
+> Jenis dan Nomor Hak, benda-benda lain
+>
+> e). Dengan syarat-syarat seperti tertera dalam akta Pejabat Pembuat Akta Tanah ........................................................................ Tanggal ........................................ Nomor ........................................ yang salinannya merupakan bagian Sertipikat Hak Tanggungan ini.
+>
+> f). **PEMBUKUAN**
+> ........................................
+> Kepala Kantor Pertanahan
+> Kabupaten / Kota
+> ........................................
+>
+> ttd
+>
+> ........................................
+> NIP
+>
+> g). **PENERBITAN SERTIPIKAT**
+> ........................................
+> Kepala Kantor Pertanahan
+> Kabupaten / Kota
+> ........................................
+>
+> ........................................
+> NIP
+>
+> h).
+
+Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+### G. Halaman 3 dan Halaman 4
+
+**PENDAFTARAN PERALIHAN HAK DAN PENCATATAN LAINNYA**
+
+| Sebab perubahan<br>Tanggal pendaftaran<br>No. Daftar isian | Nama yang berhak<br>dan<br>Pemegang hak lain-lainnya | Tanda tangan Kepala Kantor<br>dan Cap Kantor |
+| --- | --- | --- |
+| | | |
+
+Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+## LAMPIRAN X
+
+PERATURAN MENTERI AGRARIA DAN TATA RUANG/KEPALA BADAN PERTANAHAN NASIONAL
+
+NOMOR 7 TAHUN 2019
+
+TENTANG
+
+PERUBAHAN KEDUA ATAS PERATURAN MENTERI NEGARA AGRARIA/KEPALA BADAN PERTANAHAN NASIONAL NOMOR 3 TAHUN 1997 TENTANG KETENTUAN PELAKSANAAN PERATURAN PEMERINTAH NOMOR 24 TAHUN 1997 TENTANG PENDAFTARAN TANAH
+
+**SURAT UKUR**
+
+### A. SURAT UKUR
+
+**1. Halaman 1**
+
+> DAFTAR ISIAN 207
+>
+> [Kotak NIB: ☐☐·☐☐·☐☐·☐☐·☐·☐☐☐☐☐] NIB : ..............................
+>
+> **SURAT UKUR**
+>
+> Nomor : ..............................
+>
+> **SEBIDANG TANAH TERLETAK DALAM**
+>
+> Provinsi : ........................................................................
+>
+> Kabupaten / Kota : ........................................................................
+>
+> Kecamatan : ........................................................................
+>
+> Desa / Kelurahan : ........................................................................
+>
+> Peta : ........................................ Nomor Peta Pendaftaran : ........................................
+>
+> Lembar : ........................................ Kotak : ........................................
+>
+> Keadaan Tanah : ........................................................................
+>
+> Tanda-tanda batas : ........................................................................
+>
+> Luas : ........................................................................
+>
+> Penunjukan dan penetapan batas : ........................................................................
+>
+> [Ornamen bawah]
+
+Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+**2. Halaman 2 dan Halaman 3**
+
+> SKALA 1 : ..............................
+>
+> [Penunjuk arah utara]
+>
+> PENJELASAN : ........................................ batas tanah ini
+
+**3. Halaman 4**
+
+> Hal lain - lain :
+>
+> Daftar Isian 302 tgl. ........................................ No. ........................................
+>
+> Daftar Isian 307 tgl. ........................................ No. ........................................
+>
+> Tanggal Penomoran Surat Ukur ........................................................................
+>
+> ........................................
+> Kepala Seksi Infrastruktur Pertanahan
+> Kantor Pertanahan
+> Kabupaten / Kota
+> ........................................
+>
+> ........................................
+> NIP
+>
+> Lihat Surat Ukur Pemisahan / Penggabungan / Pengganti
+>
+> Nomor : ........................................ Nomor Hak : ........................................
+
+| Dikeluarkan Surat Ukur | | Luas | Nomor Hak | Sisa luas |
+| --- | --- | --- | --- | --- |
+| Tanggal | Nomor | | | |
+| | | | | |
+
+> Sisanya diuraikan dalam Surat Ukur Nomor : ........................................ Nomor Hak ........................................
+
+Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+### B. SURAT UKUR UNTUK SERTIPIKAT
+
+**1. Halaman 1**
+
+> DAFTAR ISIAN 207
+>
+> [Kotak NIB: ☐☐·☐☐·☐☐·☐☐·☐·☐☐☐☐☐] NIB : ..............................
+>
+> **SURAT UKUR**
+>
+> Nomor : ..............................
+>
+> **SEBIDANG TANAH TERLETAK DALAM**
+>
+> Provinsi : ........................................................................
+>
+> Kabupaten / Kota : ........................................................................
+>
+> Kecamatan : ........................................................................
+>
+> Desa / Kelurahan : ........................................................................
+>
+> Peta : ........................................ Nomor Peta Pendaftaran : ........................................
+>
+> Lembar : ........................................ Kotak : ........................................
+>
+> Keadaan Tanah : ........................................................................
+>
+> Tanda-tanda batas : ........................................................................
+>
+> Luas : ........................................................................
+>
+> Penunjukan dan penetapan batas : ........................................................................
+>
+> [Ornamen bawah]
+
+Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+**2. Halaman 2**
+
+> Hal lain - lain:
+>
+> Daftar Isian 302 tgl. ........................................ No. ........................................
+>
+> Daftar Isian 307 tgl. ........................................ No. ........................................
+>
+> Tanggal Penomoran Surat Ukur ........................................................................
+>
+> UNTUK SERTIPIKAT
+> ........................................
+> Kepala Kantor Pertanahan
+> Kabupaten / Kota
+> ........................................
+>
+> ........................................
+> NIP
+>
+> ........................................
+> Kepala Seksi Infrastruktur Pertanahan
+> Kantor Pertanahan
+> Kabupaten / Kota
+> ........................................
+>
+> ttd
+>
+> ........................................
+> NIP
+>
+> Lihat Surat Ukur Pemisahan / Penggabungan / Pengganti
+>
+> Nomor : ........................................ Nomor Hak : ........................................
+
+| Dikeluarkan Surat Ukur | | Luas | Nomor Hak | Sisa luas |
+| --- | --- | --- | --- | --- |
+| Tanggal | Nomor | | | |
+| | | | | |
+
+> Sisanya diuraikan dalam Surat Ukur Nomor : ........................................ Nomor Hak : ........................................
+
+Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+## LAMPIRAN XI
+
+PERATURAN MENTERI AGRARIA DAN TATA RUANG/KEPALA BADAN PERTANAHAN NASIONAL
+
+NOMOR 7 TAHUN 2019
+
+TENTANG
+
+PERUBAHAN KEDUA ATAS PERATURAN MENTERI NEGARA AGRARIA/KEPALA BADAN PERTANAHAN NASIONAL NOMOR 3 TAHUN 1997 TENTANG KETENTUAN PELAKSANAAN PERATURAN PEMERINTAH NOMOR 24 TAHUN 1997 TENTANG PENDAFTARAN TANAH
+
+**GAMBAR DENAH SATUAN RUMAH SUSUN**
+
+### A. Halaman 1
+
+> DAFTAR ISIAN 207A
+>
+> [Kotak NIB: ☐☐·☐☐·☐☐·☐☐·☐·☐☐☐☐☐] NIB : ..............................
+>
+> **GAMBAR DENAH**
+>
+> Nomor : ..............................
+>
+> Dari Satuan Rumah Susun yang merupakan bagian dari Rumah Susun yang dibangun di atas sebidang tanah bersama :
+>
+> Hak : ........................................................................
+>
+> Nomor : ........................................................................
+>
+> Surat Ukur : tanggal ........................................ Nomor ........................................
+>
+> Satuan Rumah Susun ini terletak pada lantai ........................................ Blok ........................................ dikenal setempat dengan sebutan / nama : ........................................................................
+>
+> Batas-batas dari Satuan Rumah Susun ini telah ditetapkan dalam pertelaan yang telah disahkan oleh ........................................................................ pada tanggal ........................................ Nomor ........................................ berpedoman pada ketentuan pasal 41 Peraturan Pemerintah Nomor 4 Tahun 1988 tentang Rumah Susun.
+>
+> Luas / tipe : ........................................................................
+>
+> Hal-hal lain : ........................................................................
+>
+> Daftar Isian 303 tanggal : ........................................ Nomor : ........................................
+>
+> Daftar Isian 307 tanggal : ........................................ Nomor : ........................................
+>
+> Tanggal Penomoran Gambar Denah ........................................................................
+>
+> An. Kepala Kantor Pertanahan
+> Kabupaten / Kota
+> ........................................
+> Kepala Seksi Infrastruktur Pertanahan
+>
+> ........................................
+> NIP
+>
+> [Ornamen bawah]
+
+Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+### B. Halaman 2
+
+> **DENAH SATUAN RUMAH SUSUN**
+>
+> SKALA 1 : ..............................
+>
+> [Penunjuk arah utara]
+>
+> Penjelasan :
+>
+> ________________________ Batas Luar / keliling
+
+C. Halaman 3
+
+> **DENAH BANGUNAN LANTAI**
+>
+> SKALA 1 : ..................................
+>
+> Penjelasan :
+>
+> □ Satuan rumah susun dimaksud
+
+D. Halaman 4
+
+> **CATATAN :**
+
+Pencantuman Logo instansi dibelakang tulisan sebagai watermark
+
+Lampiran I sampai dengan Lampiran XI merupakan satu kesatuan dan bagian tidak terpisahkan dari Peraturan Menteri Agraria dan Tata Ruang/ Kepala Badan Pertanahan Nasional Nomor 7 Tahun 2019 tentang Perubahan Kedua Atas Peraturan Menteri Negara Agraria/Kepala Badan Pertanahan Nasional Nomor 3 Tahun 1997 tentang Ketentuan Pelaksanaan Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah.
+
+MENTERI AGRARIA DAN TATA RUANG/
+KEPALA BADAN PERTANAHAN NASIONAL
+REPUBLIK INDONESIA,
+
+SOFYAN A. DJALIL
