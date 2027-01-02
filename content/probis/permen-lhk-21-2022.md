@@ -5,7 +5,7 @@ nomor: "Permen LHK Nomor 21 Tahun 2022"
 tahun: 2022
 judul: "Tata Laksana Penerapan Nilai Ekonomi Karbon"
 status: "Berlaku"
-catatan: "Dikonversi dari teks PDF, dirapikan Claude"
+catatan: "Dikonversi dari teks PDF, dirapikan Claude. Lampiran III (hal 58–79) disalin Claude Code dari PDF, belum dicocokkan manusia."
 sumber_pdf: "Permen LHK Nomor 21 Tahun 2022 - Tata Laksana Penerapan Nilai Ekonomi Karbon.pdf"
 halaman: 79
 ---
@@ -1808,4 +1808,416 @@ BERITA NEGARA REPUBLIK INDONESIA TAHUN 2022 NOMOR 1064
 
 ## LAMPIRAN
 
-Lampiran I (format surat keterangan persetujuan dan otorisasi) dan Lampiran II (pedoman dan formulir isian Dokumen Rancangan Aksi Mitigasi) tidak disalin. Lampiran III (Pedoman Validasi dan Verifikasi Penerbitan SPE-GRK, halaman 58–79) menyusul.
+Lampiran I (format surat keterangan persetujuan dan otorisasi) dan Lampiran II (pedoman dan formulir isian Dokumen Rancangan Aksi Mitigasi) tidak disalin.
+
+## LAMPIRAN III
+
+**PERATURAN MENTERI LINGKUNGAN HIDUP DAN KEHUTANAN**
+
+**REPUBLIK INDONESIA**
+
+**NOMOR 21 TAHUN 2022**
+
+**TENTANG**
+
+**TATA LAKSANA PENERAPAN NILAI EKONOMI KARBON**
+
+**PEDOMAN VALIDASI DAN VERIFIKASI PENERBITAN SERTIFIKAT PENGURANGAN EMISI GAS RUMAH KACA**
+
+## A. Pendahuluan
+
+Upaya menurunkan tingkat Emisi GRK sebagai bentuk upaya penanggulangan dampak perubahan iklim perlu ditingkatkan, terutama setelah Indonesia meratifikasi Persetujuan Paris melalui Undang-Undang Nomor 16 Tahun 2016 tentang Pengesahan *Paris Agreement to the United Nations Framework Convention on Climate Change* (Persetujuan Paris atas Konvensi Kerangka Kerja Perserikatan Bangsa-Bangsa mengenai Perubahan Iklim). Persetujuan Paris merupakan komitmen para negara pihak untuk menjaga pemanasan global di bawah 2°C (dua derajat celsius).
+
+Untuk mengetahui capaian dan kinerja suatu Aksi Mitigasi Perubahan Iklim, setidaknya diperlukan proses pengukuran, pelaporan dan verifikasi Aksi Mitigasi Perubahan Iklim. Pedoman ini disusun untuk membantu Verifikator dalam melakukan Validasi dan Verifikasi. Secara khusus, pedoman ini banyak mengambil pembelajaran dari pedoman Validasi dan Verifikasi dalam *clean development mechanism* dan *joint crediting mechanism*.
+
+## B. Tujuan
+
+Pedoman Validasi dan Verifikasi dalam mekanisme SPE-GRK selanjutnya disebut sebagai “Pedoman V/V” bertujuan untuk memastikan:
+
+1. kejelasan tentang persyaratan minimum dalam pelaksanaan kegiatan Validasi dan Verifikasi di bawah Penyelenggaraan Penerbitan dan Penggunaan SPE-GRK yang selanjutnya disebut sebagai Mekanisme SPE-GRK; dan
+
+2. kualitas dalam penyusunan, pelaksanaan, dan pelaporan Validasi dan Verifikasi Aksi Mitigasi Perubahan Iklim dalam rangka penerbitan SPE-GRK.
+
+## C. Ruang Lingkup
+
+Dokumen ini berisikan pedoman yang berlaku untuk Verifikator yang berada di bawah kontrak kesepakatan dengan penanggung jawab/pelaksana aksi untuk melakukan Validasi atau Verifikasi suatu Aksi Mitigasi Perubahan Iklim dalam mekanisme SPE-GRK berdasarkan metodologi yang telah disetujui.
+
+Pedoman ini menjelaskan persyaratan yang harus dipenuhi, kecuali dalam hal yang ditunjukkan dengan istilah "sebaiknya" dan "dapat" sebagaimana dimaksud dalam paragraf 10 di bawah.
+
+## D. Acuan Normatif
+
+Penerapan pedoman Validasi dan Verifikasi harus mengacu terhadap dokumen sebagai berikut:
+
+1. Peraturan Menteri LHK Nomor P.72/MENLHK/SETJEN/KUM.1/12/2017 tentang Pedoman Pelaksanaan Pengukuran, Pelaporan dan Verifikasi Aksi dan Sumber Daya Pengendalian Perubahan Iklim;
+
+2. SNI ISO 14064 tentang Gas Rumah Kaca khususnya bagian 3: 2009 Spesifikasi dengan panduan untuk Validasi dan Verifikasi dari pernyataan GRK yang selanjutnya disebut sebagai "ISO 14064-3;
+
+3. Ketentuan Umum Penyelenggaraan Penerbitan dan Penggunaan Sertifikat Penurunan Emisi Indonesia yang selanjutnya disebut sebagai "Ketentuan Umum"; dan
+
+4. Pedoman pembuatan Dokumen Rancangan Aksi Mitigasi yang selanjutnya disebut sebagai "Pedoman DRAM".
+
+## E. Istilah dan Definisi
+
+1. Validasi adalah proses evaluasi sistematis, independen dan terdokumentasi yang dilakukan Verifikator untuk memastikan bahwa rancangan Aksi Mitigasi Perubahan Iklim memenuhi persyaratan yang ditetapkan dalam mekanisme SPE-GRK.
+
+2. Verifikasi adalah proses evaluasi sistematis, independen dan terdokumentasi yang dilakukan secara berkala setelah Aksi Mitigasi Perubahan Iklim berjalan (*ex-post*) oleh Verifikator untuk memastikan keberhasilan menjalankan rancangan Aksi Mitigasi Perubahan Iklim termasuk jumlah penurunan emisi yang dihasilkannya.
+
+3. Permintaan Tindakan Korektif yang selanjutnya disingkat PTK adalah permintaan yang diajukan oleh Verifikator kepada penanggung jawab/pelaksana selama pelaksanaan Validasi atau Verifikasi dalam hal telah terjadi kesalahan, belum terpenuhinya persyaratan Validasi atau Verifikasi atau ditemukannya risiko yang dapat menyebabkan penurunan emisi tidak dapat dipantau atau dihitung.
+
+4. Permintaan Klarifikasi yang selanjutnya disingkat PK adalah permintaan yang diajukan oleh Verifikator kepada penanggung jawab/pelaksana selama pelaksanaan Validasi atau Verifikasi dalam hal informasi yang diberikan tidak mencukupi atau tidak jelas.
+
+5. Permintaan Tindakan Selanjutnya yang selanjutnya disingkat PTS adalah permintaan yang diajukan oleh Verifikator kepada penanggung jawab/pelaksana selama proses Validasi untuk masalah yang akan ditindaklanjuti dalam proses Verifikasi pertama Aksi Mitigasi Perubahan Iklim atau diajukan selama proses Verifikasi untuk masalah yang akan ditindaklanjuti dalam proses Verifikasi berikutnya.
+
+Pedoman V/V ini menggunakan pengertian sebagai berikut:
+
+1. "sebaiknya" digunakan untuk menunjukkan bahwa di antara beberapa kemungkinan, terdapat satu tindakan yang direkomendasikan; dan
+
+2. "dapat" digunakan untuk menunjukkan tindakan yang diizinkan.
+
+Istilah-istilah lainnya yang terdapat dalam Pedoman V/V ini mengacu pada "Daftar Istilah" yang berada dalam dokumen ketentuan umum.
+
+## F. Petunjuk Umum untuk pelaksanaan Validasi dan Verifikasi
+
+1. Validasi dan/atau Verifikasi dimulai ketika Verifikator telah mendapatkan otorisasi dari penanggung jawab/pelaksana untuk melakukan Validasi dan/atau Verifikasi.
+
+2. Validasi dan Verifikasi Aksi Mitigasi Perubahan Iklim dapat dilakukan oleh Verifikator yang sama.
+
+3. Validasi dan Verifikasi dapat dilakukan pada waktu bersamaan atau terpisah.
+
+4. Verifikator bertanggungjawab membentuk tim yang kompeten untuk melakukan Validasi dan Verifikasi Aksi Mitigasi Perubahan Iklim.
+
+5. Dalam melaksanakan Validasi dan Verifikasi Aksi Mitigasi Perubahan Iklim, Verifikator harus:
+
+a. mengikuti Pedoman V/V ini dan mengintegrasikannya ke dalam sistem manajemen mutu Verifikator;
+
+b. menerapkan keputusan-keputusan terbaru dari tim MRV;
+
+c. menilai ketepatan (*accuracy*), kehati-hatian (*conservativeness*), keterkaitan (*relevance*), kelengkapan (*completeness*), ketetapan (*consistency*), dan kejelasan (*transparency*) dari informasi yang diberikan oleh penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim;
+
+d. menentukan apakah informasi yang diberikan oleh penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim adalah akurat dan kredibel¹;
+
+e. menerapkan kriteria Validasi dan Verifikasi yang konsisten:
+
+1) dalam memenuhi ketentuan metodologi yang digunakan;
+
+2) atas aksi penurunan Emisi GRK yang memiliki karakteristik serupa misalnya yang menggunakan metodologi yang sama, teknologi yang serupa, atau wilayah lokasi yang sama; dan
+
+3) atas penilaian ahli;
+
+f. mendasarkan semua temuan dan kesimpulan pada bukti yang objektif dan melakukan semua kegiatan Validasi dan Verifikasi sesuai dengan aturan dan pedoman yang berlaku;
+
+g. tidak mengabaikan bukti yang dapat mengubah hasil Validasi dan Verifikasi;
+
+h. membuat laporan Validasi dan Verifikasi yang:
+
+1) menyajikan informasi secara faktual, netral, dan koheren;
+
+2) mendokumentasikan semua asumsi yang digunakan;
+
+3) memberikan referensi untuk semua informasi pendukung yang digunakan; dan
+
+4) mencatat perubahan-perubahan dalam pembuatan laporan;
+
+i. menjaga kerahasiaan semua informasi yang diperoleh atau dihasilkan selama proses Validasi atau Verifikasi; dan
+
+j. bila Verifikator menerapkan teknik sampel (*sampling*) dalam melakukan Validasi dan Verifikasi, maka teknik sampel yang digunakan Verifikator harus sejalan dengan "*standard for sampling and surveys for CDM project activities and programme of activities*" untuk Aksi Mitigasi Perubahan Iklim CDM skala besar².
+
+¹ Informasi dinilai kredibel bila otentik dan menimbulkan kepercayaan serta kesediaan untuk menerima bukti yang diajukan. Informasi dinilai akurat jika saat digunakan berulang-ulang selalu menghasilkan keluaran yang sama.
+
+² Standar tersebut dapat didapat dari website *Clean Development Mechanism* di alamat http://cdm.unfccc.int
+
+## G. Persyaratan Validasi
+
+1. Persyaratan Umum:
+
+a. Pendekatan Validasi:
+
+Dalam melaksanakan kegiatan Validasi, Verifikator dimaksud:
+
+1) menentukan apakah Aksi Mitigasi Perubahan Iklim yang diusulkan memenuhi ketentuan dari metodologi yang digunakan Pedoman V/V ini dan keputusan yang ditetapkan oleh tim MRV; dan
+
+2) menilai kelengkapan, pernyataan, dan asumsi dalam DRAM. Dalam melakukan penilaian ini, Verifikator dapat meminta informasi tambahan kepada penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim atau menggunakan informasi yang berasal dari pihak lain.
+
+b. Metode Validasi:
+
+1) Verifikator menilai informasi yang diberikan oleh penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim.
+
+2) Dalam menilai informasi, Verifikator menerapkan metode Validasi yang dijelaskan dalam pedoman V/V ini, termasuk namun tidak terbatas dengan:
+
+a) pengkajian dokumen;
+
+b) tindak lanjut yang dianggap perlu (misalnya kunjungan ke lokasi dan wawancara melalui telepon dan/atau email);
+
+c) merujuk Informasi Publik yang tersedia berkaitan dengan kegiatan atau teknologi yang serupa dengan Aksi Mitigasi Perubahan Iklim yang diusulkan.
+
+3) Dimana metode Validasi tidak ditentukan secara spesifik, maka Verifikator menerapkan teknik audit yang sesuai.
+
+c. PTK, PK, dan PTS
+
+1) Bila Verifikator mendapati hal yang memerlukan penjelasan, penelitian atau penjabaran lebih lanjut guna menentukan apakah Aksi Mitigasi Perubahan Iklim tersebut memenuhi persyaratan Validasi, Verifikator memastikan bahwa hal tersebut telah diidentifikasi, dirumuskan, didiskusikan dan disimpulkan dalam laporan Validasi secara seksama.
+
+2) Verifikator memberikan PTK, jika salah satu situasi berikut terjadi:
+
+a) penanggung jawab/pelaksana telah melakukan kesalahan dalam pembuatan DRAM;
+
+b) persyaratan Validasi yang berlaku sebagaimana dijelaskan dalam Pedoman V/V ini belum terpenuhi; dan
+
+c) terdapat risiko yang mengakibatkan penurunan emisi tidak dapat dipantau atau dihitung.
+
+3) Verifikator memberikan PK jika informasi yang diberikan penanggung jawab/pelaksana tidak mencukupi atau tidak cukup jelas untuk menentukan apakah persyaratan Validasi telah terpenuhi.
+
+4) Verifikator memberikan PTS guna mengidentifikasi masalah dalam pelaksanaan Aksi Mitigasi Perubahan Iklim yang memerlukan tindak lanjut saat Verifikasi Aksi Mitigasi Perubahan Iklim yang pertama. Verifikator tidak memberikan PTS untuk hal yang dapat diselesaikan sebelum Verifikasi pertama.
+
+5) Verifikator menyelesaikan atau menutup PTK dan PK, hanya jika penanggung jawab/pelaksana telah memperbaiki rancangan Aksi Mitigasi Perubahan Iklim, memperbaiki DRAM atau memberikan penjelasan tambahan atau bukti yang memadai. Jika hal ini tidak dilakukan penanggung jawab/pelaksana maka Verifikator tidak memberikan pendapat Validasi yang positif untuk Aksi Mitigasi Perubahan Iklim tersebut.
+
+6) Verifikator melaporkan semua PTK, PK, dan PTS dalam laporan Validasi. Pelaporan ini menjelaskan masalah yang diangkat, tanggapan yang diberikan oleh penanggung jawab/pelaksana, metode pemeriksaan kesesuaian tanggapan tersebut, dan rujukan terhadap perubahan yang terjadi dalam DRAM atau lampiran pendukungnya.
+
+2. Formulir DRAM
+
+| Kriteria Validasi | Metode Validasi | Kriteria Pelaporan |
+|---|---|---|
+| DRAM disusun menggunakan versi terakhir dari formulir DRAM yang telah disetujui tim MRV dan DRAM disusun sesuai dengan panduan yang berlaku. | Membandingkan format DRAM yang digunakan penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim dengan versi terakhir yang disetujui tim MRV. | Memberikan pernyataan atas kesesuaian antara DRAM yang disusun penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim dengan formulir dan panduan yang berlaku. |
+
+3. Deskripsi Aksi Mitigasi Perubahan Iklim
+
+| Kriteria Validasi | Metode Validasi | Kriteria Pelaporan |
+|---|---|---|
+| Dekripsi Aksi Mitigasi Perubahan Iklim yang disampaikan penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim dalam DRAM adalah tepat, lengkap, dan memberikan pemahaman yang cukup tentang Aksi Mitigasi Perubahan Iklim yang diusulkan. | Verifikator sebaiknya melakukan kunjungan ke lokasi Aksi Mitigasi Perubahan Iklim, bila Verifikator tidak melakukan inspeksi di lokasi Aksi Mitigasi Perubahan Iklim selama proses Validasi, maka alasan yang mendasari hal ini dijelaskan dalam laporan Validasi. Dalam kondisi tertentu, Verifikator dapat menerapkan teknik *sampling*. | a) menjelaskan proses yang dilakukan untuk menilai ketepatan dan kelengkapan deskripsi Aksi Mitigasi Perubahan Iklim;<br>b) memberikan pendapat atas ketepatan dan kelengkapan deskripsi Aksi Mitigasi Perubahan Iklim; dan<br>c) menjelaskan alasan/justifikasi jika kunjungan ke lokasi tidak dilakukan. |
+
+4. Penerapan Metodologi
+
+| Kriteria Validasi | Metode Validasi | Kriteria Pelaporan |
+|---|---|---|
+| Kelayakan Aksi Mitigasi Perubahan Iklim untuk menerapkan metodologi SPE-GRK yang dipilih dan bahwa metodologi yang digunakan merupakan versi yang terbaru yang sudah disetujui oleh pemerintah pada saat rancangan Aksi Mitigasi Perubahan Iklim dalam mekanisme SPE-GRK mulai divalidasi. | a) penilaian apakah metodologi diterapkan dengan benar dengan cara membandingkan dengan teks metodologi yang berlaku pada saat itu.<br>b) pemeriksaan apakah metodologi yang digunakan merupakan versi yang terbaru yang sudah disetujui oleh pemerintah pada saat rancangan Aksi Mitigasi Perubahan Iklim dalam mekanisme SPE-GRK mulai divalidasi. Jika DRAM tidak berdasarkan pada versi metodologi yang terbaru, Verifikator meminta penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim untuk memberikan DRAM yang telah diperbaiki sesuai dengan versi metodologi terbaru.<br>c) penentuan apakah Aksi Mitigasi Perubahan Iklim tersebut memenuhi setiap kriteria kelayakan untuk menerapkan metodologi yang digunakan. Hal ini dilakukan dengan memeriksa dokumen yang dirujuk dalam DRAM dan dengan meninjau informasi pembanding yang dianggap perlu untuk menegaskan bahwa Aksi Mitigasi Perubahan Iklim tersebut memenuhi kriteria kelayakan penerapan metodologi. | Untuk setiap kriteria kelayakan dalam hal metodologi yang digunakan, Verifikator menjelaskan langkah yang diambil untuk menilai kesahihan informasi yang digunakan dalam DRAM sebagai dasar pemenuhan kriteria kelayakan tersebut. |
+
+5. Sumber Emisi dan Perhitungan Penurunan Emisi
+
+| Kriteria Validasi | Metode Validasi | Kriteria Pelaporan |
+|---|---|---|
+| a) Relevansi semua sumber Emisi GRK dengan usulan Aksi Mitigasi Perubahan Iklim dan metodologi yang digunakan telah cukup diperhatikan guna perhitungan emisi Aksi Mitigasi Perubahan Iklim dan emisi *baseline*.<br>b) Kesesuaian nilai yang akan ditetapkan secara nilai yang ditetapkan di awal (*ex-ante*) untuk parameter pemantauan Aksi Mitigasi Perubahan Iklim sebagaimana dalam Lembar Pemantauan yang selanjutnya disingkat “LP”, jika ada. | a) Memastikan sumber dan jenis Emisi GRK berdasarkan bukti dokumen yang ada dan dapat dikuatkan dengan kunjungan ke lokasi.<br>b) Jika metodologi memungkinkan penanggung jawab/pelaksana untuk memilih penyertaan suatu sumber atau jenis GRK, maka Verifikator menentukan apakah pilihan penanggung jawab/pelaksana tersebut dapat dibenarkan. Verifikator menentukan kewajaran pilihan berdasarkan pertimbangan yang diberikan penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim dan dokumen pendukung yang disediakan serta dapat diperkuat oleh pengamatan langsung.<br>c) memastikan bahwa format lembar pemantauan tidak diubah-ubah dan telah diisi dengan baik.<br>d) jika nilai untuk parameter spesifik Aksi Mitigasi Perubahan Iklim ditetapkan secara *ex-ante*, Verifikator memastikan kesesuaian semua sumber data dan asumsi yang digunakan dan ketepatan perhitungan yang dilakukan. | a) Menerangkan bagaimana validasi sumber dan jenis Emisi GRK telah dilakukan dengan menjelaskan dokumen yang dikaji dan pengamatan yang dilakukan.<br>b) Memberikan pernyataan apakah sumber dan jenis Emisi GRK yang dipilih dapat dibenarkan. Bilamana Verifikator mendapati adanya sumber emisi yang akan terpengaruh secara signifikan dari pelaksanaan Aksi Mitigasi Perubahan Iklim yang diusulkan namun tidak dicakup oleh metodologi yang diterapkan maka Verifikator menginformasikan hal tersebut kepada tim MRV.<br>c) Menjelaskan langkah yang diambil untuk menentukan kesesuaian nilai *ex-ante* yang digunakan dalam lembar pemantauan dan cara/proses untuk memperoleh nilai tersebut dapat dijelaskan.<br>d) Verifikator memberikan pendapat apakah nilai tersebut dianggap wajar digunakan dalam konteks aksi mitigasi dalam mekanisme SPE-GRK yang diusulkan. |
+
+6. Analisis Mengenai Dampak Lingkungan
+
+| Kriteria Validasi | Metode Validasi | Kriteria Pelaporan |
+|---|---|---|
+| Penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim telah melakukan analisa dampak lingkungan, jika diwajibkan oleh Pemerintah Indonesia, sesuai dengan ketentuan peraturan perundang-undangan. | Mengkaji dokumen dan/atau informasi dari pejabat pemerintah setempat atau tenaga ahli yang kompeten terkait kepatuhan penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim terhadap peraturan terkait analisa dampak lingkungan. | Memberikan pendapat apakah berdasarkan indikasi yang ada penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim telah melakukan analisa dampak lingkungan sesuai dengan prosedur seperti yang dipersyaratkan oleh Pemerintah Indonesia. |
+
+7. Rencana Pemantauan
+
+| Kriteria Validasi | Metode Validasi | Kriteria Pelaporan |
+|---|---|---|
+| a) Rincian rencana pemantauan LP telah sesuai dengan metodologi yang telah disetujui dan format DRAM yang berlaku.<br>b) Titik-titik pemantauan untuk pengukuran telah sesuai serta apakah jenis peralatan yang akan digunakan untuk pemantauan juga telah sesuai, jika ada. | a) Untuk menilai kesesuaian rencana pemantauan dengan metodologi yang digunakan dan format DRAM yang berlaku, Verifikator melakukan kaji dokumen untuk mengidentifikasi parameter pemantauan yang dipersyaratkan oleh metodologi yang diterapkan;<br>b) Untuk menilai pelaksanaan rencana pemantauan, Verifikator menilai apakah:<br>1) struktur organisasi pemantauan yang dijelaskan dalam lembar pemantauan adalah memadai untuk rancangan Aksi Mitigasi Perubahan Iklim tersebut; dan<br>2) sarana pelaksanaan rencana pemantauan, termasuk cara pengelolaan data dan prosedur penjaminan dan pengendalian mutu, memadai untuk pelaporan dan verifikasi secara *ex-post*. | a) Menyatakan pendapat apakah parameter pemantauan serta sarana pemantauannya telah dijelaskan dalam DRAM secara memadai dengan menggunakan format yang berlaku dan memenuhi persyaratan metodologi.<br>b) Menyatakan pendapatnya pada kemampuan penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim untuk melaksanakan rencana pemantauan termasuk kelayakan struktur organisasi pemantauan yang digunakan. |
+
+8. Menghindari Pendaftaran Berganda
+
+| Kriteria Validasi | Metode Validasi | Kriteria Pelaporan |
+|---|---|---|
+| Aksi mitigasi Perubahan Iklim yang diusulkan tidak terdaftar dalam mekanisme kredit karbon³ lainnya. | a) Memeriksa pernyataan tertulis dari penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim bahwa Aksi Mitigasi Perubahan Iklim yang diusulkan tidak terdaftar di bawah mekanisme kredit karbon ataupun mekanisme Mitigasi Perubahan Iklim lainnya.<br>b) Sekurang-kurangnya melakukan pencarian di situs CDM, JCM dan VCS untuk memeriksa apakah Aksi Mitigasi Perubahan Iklim dengan teknologi dan lokasi yang sama telah terdaftar dalam mekanisme tersebut. Ketika Aksi Mitigasi Perubahan Iklim dengan teknologi dan lokasi yang sama ditemukan, Verifikator memastikan, melalui kajian dokumen dan/atau wawancara dengan penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim, apakah Aksi Mitigasi Perubahan Iklim yang diusulkan berbeda dari Aksi Mitigasi Perubahan Iklim yang terdaftar di bawah mekanisme tersebut. | Menyatakan pendapat tentang apakah Aksi Mitigasi Perubahan Iklim yang diusulkan terdaftar/tidak terdaftar di bawah mekanisme kredit karbon lainnya. |
+
+³ Mekanisme kredit karbon adalah mekanisme yang memberikan sertifikasi atas kegiatan mitigasi perubahan iklim dalam bentuk pemberian kredit atas hasil penurunan emisi yang telah diverifikasi, misalnya *Clean Development Mechanism* (CDM), *Joint Implementation* (JI), ataupun *Joint Crediting Mechanism* (JCM).
+
+9. Laporan Validasi
+
+a. Verifikator melaporkan hasil penilaiannya dalam laporan Validasi yang dilengkapi dengan tanggal pembuatan laporan.
+
+b. Verifikator menyatakan dalam laporan Validasinya salah satu kesimpulan akhir berikut ini:
+
+1) pendapat Validasi positif, apabila semua kriteria Validasi telah dipenuhi oleh penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim; atau
+
+2) pendapat Validasi negatif, dilengkapi dengan penjelasan mengapa Verifikator berpendapat bahwa Aksi Mitigasi Perubahan Iklim yang diusulkan tidak memenuhi persyaratan mekanisme SPE-GRK.
+
+c. Laporan Validasi memberikan gambaran umum tentang kesimpulan Validasi yang didapat dan proses Validasi yang digunakan oleh Verifikator. Semua temuan Validasi diidentifikasi dan diberikan dasar pertimbangannya.
+
+d. Dalam laporan validasi, Verifikator menyediakan:
+
+1) ringkasan proses Validasi dan kesimpulannya;
+
+2) semua pendekatan yang diterapkan, temuan dan kesimpulannya;
+
+3) tanggapan penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim untuk PTK dan PK, termasuk diskusi dan revisi yang dilakukan terhadap dokumen Aksi Mitigasi Perubahan Iklim;
+
+4) daftar personil yang diwawancarai dan dokumen yang ditinjau;
+
+5) rincian mengenai anggota tim Validasi, tenaga ahli teknis, peninjau yang terlibat, beserta peran masing-masing dalam kegiatan Validasi dan rincian tentang personil yang melakukan kunjungan ke lokasi Aksi Mitigasi Perubahan Iklim;
+
+6) informasi tentang sistem pengendalian mutu dalam tim dan dalam pelaksanaan proses validasi; atau
+
+7) Sertifikat kompetensi dan/atau *curriculum vitae* anggota tim Validasi, tenaga ahli teknis dan peninjau yang terlibat untuk Aksi Mitigasi Perubahan Iklim tersebut.
+
+e. Verifikator memberikan laporan validasi kepada penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim bersama dengan dokumen pendukungnya dan menginformasikan kesimpulan akhir Validasi kepada tim MRV.
+
+## H. Persyaratan Verifikasi
+
+1. Persyaratan Umum
+
+a. Pendekatan Validasi
+
+1) Kegiatan Verifikasi dilakukan Verifikator hanya atas Aksi Mitigasi Perubahan Iklim yang telah mendapat kesimpulan Validasi positif.
+
+2) Fokus utama kegiatan Verifikasi adalah pada penilaian aspek-aspek sebagai berikut:
+
+a) kriteria kelayakan yang ditetapkan dalam metodologi yang digunakan Aksi Mitigasi Perubahan Iklim telah dipenuhi dengan baik;
+
+b) data yang digunakan dalam lembar pemantauan merupakan akurat dan kredibel;
+
+c) pendaftaran ganda dapat dihindari; dan
+
+d) tidak ada perubahan pasca pendaftaran Aksi Mitigasi Perubahan Iklim yang mana akan menggugurkan kelayakan metodologi yang diterapkan.
+
+penilaian sebagaimana dalam paragraf 41 diatas dilakukan dengan peninjauan dokumen yang relevan dan/atau kunjungan lapangan. Disarankan untuk melakukan kunjungan lapangan untuk proses Verifikasi pertama.
+
+3) Selain dokumen lembar pemantauan, Verifikator memperhatikan:
+
+a) DRAM yang telah terdaftar, termasuk setiap perubahannya yang telah disetujui dan pendapat Validasi yang relevan;
+
+b) DRAM hasil Validasi dan pendapat Validasi yang relevan, dalam hal Validasi dan Verifikasi dilakukan secara simultan;
+
+c) laporan Validasi;
+
+d) laporan Verifikasi sebelumnya (jika ada);
+
+e) dokumen metodologi yang diterapkan;
+
+f) setiap informasi dan referensi lain yang relevan dengan penurunan emisi Aksi Mitigasi Perubahan Iklim (misalnya: laporan IPCC, data analisis laboratorium, dan peraturan perundang-undangan); dan
+
+g) pernyataan tertulis tentang tidak adanya pendaftaran ganda.
+
+4) Verifikator memperhatikan pula apakah penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim telah menindaklanjuti PTS yang di identifikasi selama Validasi atau Verifikasi sebelumnya (jika ada).
+
+b. Kualitas Bukti (*quality of evidence*)
+
+1) Ketika memeriksa penurunan emisi yang dilaporkan, Verifikator memastikan bahwa ada jejak audit (*audit trail*) yang terdiri dari bukti dan rekaman yang mendukung/tidak mendukung kesahihan nilai yang tercantum dalam lembar pemantauan, termasuk dokumen-dokumen rujukan dan informasi lainnya yang menjadi dasar perhitungan penurunan emisi.
+
+2) Dalam menilai jejak audit, Verifikator:
+
+a) memperhatikan apakah tersedia bukti yang cukup, baik dari segi frekuensi (periode waktu antar bukti) dan cakupan (dalam meliputi periode pemantauan secara penuh); dan
+
+b) memperhatikan sumber dan sifat bukti (eksternal atau internal, lisan atau tercatat, dan seterusnya).
+
+3) Verifikator hanya memverifikasi penurunan emisi yang berdasarkan bukti-bukti yang dapat diverifikasi.
+
+c. Metode Verifikasi
+
+1) Verifikator menilai informasi yang diberikan oleh penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim.
+
+2) Dalam menilai informasi, Verifikator menerapkan cara Verifikasi yang ditentukan dalam pedoman ini, namun tidak terbatas pada:
+
+a) peninjauan dokumen; dan
+
+b) peninjauan lapangan.
+
+3) Verifikator menerapkan teknik audit yang sesuai jika cara Verifikasi tidak ditentukan secara spesifik.
+
+d. PTK, PK, dan PTS.
+
+1) Verifikator mengidentifikasi, membahas dan menyimpulkan dalam laporan verifikasinya isu yang terkait dengan pemantauan, pelaksanaan dan pengoperasian Aksi Mitigasi Perubahan Iklim yang telah terdaftar/divalidasi yang dapat mempengaruhi kapasitas Aksi Mitigasi Perubahan Iklim untuk mencapai penurunan emisi atau mempengaruhi pemantauan dan pelaporan penurunan emisi.
+
+2) Verifikator memberikan PTK, jika salah satu situasi berikut terjadi:
+
+a) ketidaksesuaian dengan kriteria kelayakan dari metodologi SPE-GRK yang diterapkan dalam pelaksanaan Aksi Mitigasi Perubahan Iklim, atau jika bukti yang diberikan untuk membuktikan kesesuaian tidak cukup;
+
+b) perubahan atas pelaksanaan, pengoperasian dan pemantauan Aksi Mitigasi Perubahan Iklim yang telah terdaftar/divalidasi tidak didokumentasikan oleh penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim dengan sewajarnya. Khususnya perubahan yang dapat membuat metodologi SPE-GRK yang diterapkan tidak dapat digunakan;
+
+c) kesalahan dalam menerapkan asumsi, data atau perhitungan penurunan emisi yang akan berdampak pada jumlah penurunan emisi; atau
+
+d) masalah yang diidentifikasi dalam PTS selama Validasi atau Verifikasi sebelumnya belum terselesaikan oleh penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim.
+
+3) Verifikator memberikan PK, jika ada informasi yang tidak cukup dan kurang jelas untuk dapat menentukan apakah persyaratan dari metodologi dan DRAM telah dipenuhi.
+
+4) Semua PTK dan PK yang diberikan Verifikator selama proses Verifikasi diselesaikan sebelum penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim mengajukan permohonan penerbitan SPE-GRK.
+
+5) Verifikator memberikan PTS selama Verifikasi, jika tindakan pemantauan dan pelaporan membutuhkan perhatian dan/atau penyesuaian untuk periode Verifikasi berikutnya.
+
+6) Verifikator melaporkan semua PTK, PK dan PTS dalam laporan Verifikasi. Pelaporan ini dilakukan secara transparan yang memungkinkan pembaca untuk memahami masalah yang diangkat, tanggapan yang diberikan oleh penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim, cara memverifikasi tanggapan tersebut dan rujukan kepada perubahan apapun yang terjadi dalam lembar pemantauan atau lampiran pendukungnya Verifikator.
+
+e. Tingkat Keyakinan
+
+Verifikator menerapkan tingkat keyakinan (*level of assurance*) yang memadai untuk Verifikasi sesuai standar nasional Indonesia (SNI) ISO 14064-3: 2009.
+
+f. Materialitas:
+
+1) Verifikator menggunakan konsep materialitas untuk Verifikasi yang sesuai dengan Standar Nasional Indonesia (SNI) ISO 14064-3: 2009.
+
+2) Ambang materialitas untuk Verifikasi ditetapkan sebesar 5% (lima persen) dari jumlah penurunan emisi.
+
+3) Keseuaian pelaksanaan Aksi Mitigasi Perubahan Iklim dengan kriteria kelayakan dari metodologi yang diterapkan:
+
+| Kriteria Verifikasi | Metode Verifikasi | Kriteria Pelaporan |
+|---|---|---|
+| Kesesuaian Aksi Mitigasi Perubahan Iklim dan pengoperasiannya secara aktual dengan kriteria kelayakan dari metodologi yang diterapkan. | 1. Melakukan peninjauan lapangan untuk memastikan:<br>a) kesesuaian ciri fisik dari Aksi Mitigasi Perubahan Iklim; dan<br>b) penanggung jawab/ pelaksana Aksi Mitigasi Perubahan Iklim telah mengoperasikan Aksi Mitigasi Perubahan Iklim sesuai kriteria kelayakan dari metodologi yang diterapkan.<br>2. Jika kunjungan lapangan tidak dilakukan, Verifikator memberikan dasar pertimbangan atas keputusan tersebut. | Memberikan pendapat tentang kesesuaian dengan kriteria kelayakan dari metodologi yang diterapkan untuk setiap periode pemantauan. |
+
+4) Penilaian atas kesesuaian pelaksanaan Aksi Mitigasi Perubahan Iklim terhadap DRAM atau revisi DRAM yang telah disetujui:
+
+| Kriteria Verifikasi | Metode Verifikasi | Kriteria Pelaporan |
+|---|---|---|
+| Kondisi Aksi Mitigasi Perubahan Iklim dan pengoperasiannya secara aktual dibandingkan dengan DRAM yang telah terdaftar/ divalidasi atau revisinya yang telah disetujui. | 1. Melakukan peninjauan lapangan untuk memastikan:<br>a) kesesuaian ciri fisik dari Aksi Mitigasi Perubahan Iklim; dan<br>b) penanggung jawab/ pelaksana Aksi Mitigasi Perubahan Iklim mengoperasikan Aksi Mitigasi Perubahan Iklim sesuai dengan DRAM yang telah terdaftar/ divalidasi atau revisinya yang telah disetujui.<br>2. Jika kunjungan lapangan tidak dilakukan, Verifikator memberikan dasar pertimbangan atas keputusan tersebut. | Untuk setiap periode pemantauan, melaporkan perubahan/ penyimpangan dari DRAM yang telah terdaftar/ divalidasi atau revisinya yang telah disetujui, jika ada. |
+
+5) Kepatuhan terhadap ketentuan terkait kalibrasi alat dan koreksi nilai pengukuran:
+
+| Kriteria Verifikasi | Metode Verifikasi | Kriteria Pelaporan |
+|---|---|---|
+| a) Jika pemantauan parameter yang terkait dengan penurunan Emisi GRK, Aksi Mitigasi Perubahan Iklim dilakukan dengan peralatan pengukuran.<br>b) Verifikator menentukan apakah alat ukur telah dikalibrasi sesuai dengan rencana pemantauan dan apakah nilai pengukuran telah dikoreksi dengan benar, bilamana perlu, dalam rangka menghitung penurunan emisi sesuai dengan pedoman DRAM dan lembar pemantauan. | a) Menentukan apakah peralatan tersebut telah dikalibrasi sesuai dengan rencana pemantauan;<br>b) Jika peralatan pengukuran telah dikalibrasi sesuai dengan rencana pemantauan, Verifikator menentukan apakah nilai yang terukur telah dikoreksi dengan benar, bilamana perlu, untuk menghitung penurunan emisi sesuai dengan DRAM dan lembar pemantauan;<br>c) Jika peralatan pengukuran tidak dikalibrasi sesuai dengan rencana pemantauan, Verifikator menentukan apakah hasil pengukuran dengan kalibrasi yang tertunda boleh digunakan untuk menghitung penurunan emisi sesuai dengan DRAM dan lembar pemantauan⁴; dan<br>d) Dimana diperbolehkan penggunaan hasil pengukuran dengan kalibrasi yang tertunda sebagaimana huruf c, dan kalibrasi belum dilakukan pada saat Verifikasi, maka Verifikator meminta penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim untuk melakukan kalibrasi yang diperlukan, sebelum menyelesaikan Verifikasi.<br>e) Dalam kasus dimana Verifikator berpendapat bahwa tidak mungkin bagi penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim untuk melakukan kalibrasi sesuai frekuensi yang ditentukan oleh metodologi dan/atau rencana pemantauan yang diterapkan karena hal yang di luar kendali penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim, maka Verifikator meminta pertimbangan dari tim MRV. | Membuat daftar masing-masing parameter yang telah dipantau menggunakan peralatan pengukuran dan menyatakan apakah kalibrasi peralatan pengukuran dilakukan dengan benar sesuai dengan rencana pemantauan dan apakah nilai pengukuran telah secara tepat dikoreksi, bilamana perlu, sesuai dengan DRAM dan lembar pemantauan. |
+
+⁴ Lihat panduan khusus untuk kasus kalibrasi tertunda.
+
+6) Penilaian data dan perhitungan Emisi GRK:
+
+| Kriteria Verifikasi | Metode Verifikasi | Kriteria Pelaporan |
+|---|---|---|
+| Data dan perhitungan penurunan Emisi GRK yang dihasilkan oleh Aksi Mitigasi Perubahan Iklim dengan menerapkan metodologi SPE-GRK yang dipilih dan digunakan. | a) Memastikan lembar pemantauan yang sesuai dengan metodologi SPE-GRK yang diterapkan telah digunakan;<br>b) Memastikan tersedianya set data yang lengkap untuk periode pemantauan tertentu. Jika terdapat ketidaklengkapan data, Verifikator memberikan pendapat verifikasi negatif untuk rentang waktu dalam periode pemantauan dimana data tidak tersedia atau meminta pertimbangan dari tim MRV;<br>c) Memeriksa sumber informasi yang diberikan dalam lembar pemantauan seperti *log book*, inventori, catatan pembelian, hasil analisis laboratorium, dan sebagainya;<br>d) Memeriksa dasar pertimbangan setiap asumsi yang digunakan dalam perhitungan emisi telah dijelaskan dan dapat dibenarkan; dan<br>e) Memastikan faktor emisi, nilai-nilai *default*, dan nilai-nilai lainnya yang dirujuk telah diterapkan dengan benar. | a) Mengkonfirmasi bahwa lembar pemantauan yang sesuai dengan metodologi yang diterapkan telah digunakan;<br>b) Mengkonfirmasi bahwa satu set data untuk periode pemantauan tertentu adalah lengkap, atau bila sebagian data tidak tersedia, daftar tindakan yang diambil oleh Verifikator selaras dengan pertimbangan Tim MRV;<br>c) Menerangkan cara Verifikator memeriksa data yang dilaporkan; dan<br>d) Memberikan pendapat apakah asumsi, faktor emisi, nilai-nilai *default*, dan nilai-nilai rujukan lain yang digunakan dalam perhitungan dapat dibenarkan. |
+
+7) Menghindari pendaftaran berganda:
+
+| Kriteria Verifikasi | Metode Verifikasi | Kriteria Pelaporan |
+|---|---|---|
+| Aksi Mitigasi Perubahan Iklim tidak terdaftar dalam mekanisme kredit karbon lainnya. | a) Menerima dan memeriksa konfirmasi tertulis dari penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim bahwa Aksi Mitigasi Perubahan Iklim yang diusulkan ini tidak terdaftar di bawah mekanisme kredit karbon lainnya; dan<br>b) Melakukan pencarian di sekurang kurangnya *website* CDM, JCM dan VCS, untuk memeriksa apakah Aksi Mitigasi Perubahan Iklim dengan teknologi dan lokasi yang serupa telah terdaftar disana. Bila teknologi dan lokasi yang serupa ditemukan, Verifikator memastikan kembali, melalui tinjauan dokumen dan/atau wawancara dengan penanggung jawab/ pelaksana Aksi Mitigasi Perubahan Iklim, apakah Aksi Mitigasi Perubahan Iklim yang diusulkan berbeda dengan Aksi Mitigasi Perubahan Iklim yang terdaftar dalam mekanisme kredit karbon lainnya. | Memberikan pendapat tentang apakah Aksi Mitigasi Perubahan Iklim ini tidak terdaftar di bawah mekanisme kredit karbon lainnya. |
+
+8) Perubahan pasca pendaftaran:
+
+| Kriteria Verifikasi | Metode Verifikasi | Kriteria Pelaporan |
+|---|---|---|
+| Perubahan pada Aksi Mitigasi Perubahan Iklim yang terjadi pasca pendaftaran dalam mekanisme SPE-GRK yang dapat menggugurkan kelayakan penggunaan metodologi yang diterapkan untuk Aksi Mitigasi Perubahan Iklim tersebut. | Sejalan dengan penilaian kesesuaian sebagaimana poin 8.2 dan 8.3, Verifikator memeriksa apakah ada perubahan Aksi Mitigasi Perubahan Iklim sebagaimana dimaksud kriteria verifikasi.<br>Jika ada, Verifikator memberikan PTK dan meminta penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim untuk meminta persetujuan dari Tim MRV sehubungan dengan perubahan tersebut.<br>Selanjutnya, Verifikator meneruskan verifikasi sesuai pertimbangan dari tim MRV. | a) Dimana ditemukan perubahan Aksi Mitigasi Perubahan Iklim sebagaimana dimaksud kriteria verifikasi dan Tim MRV menyetujui perubahan tersebut, Verifikator menjelaskan dalam laporan verifikasi jenis perubahan yang terjadi dan bagaimana PTK yang diberikan telah diperhatikan oleh penanggung jawab/ pelaksana Aksi Mitigasi Perubahan Iklim.<br>b) Dimana ditemukan perubahan yang tidak menggugurkan kelayakan penggunaan metodologi yang diterapkan, Verifikator menjelaskan jenis perubahan yang terjadi dalam laporan Verifikasi. |
+
+g. Laporan Verifikasi
+
+1) Laporan Verifikasi memberikan gambaran umum mengenai kesimpulan hasil Verifikasi dan proses Verifikasi yang digunakan oleh Verifikator. Semua temuan dalam Verifikasi ditunjukkan dan dijelaskan.
+
+2) Verifikator melaporkan:
+
+a) ringkasan tentang proses dan ruang lingkup Verifikasi;
+
+b) ringkasan tentang hasil Verifikasi dan tingkat keyakinan yang diputuskan;
+
+c) rincian tentang anggota tim Verifikasi, tenaga ahli teknis, dan peninjau yang terlibat, serta peran masing-masing dalam kegiatan Verifikasi dan rincian personil yang melakukan peninjauan lapangan;
+
+d) temuan-temuan hasil dari tinjauan dokumen (*desk review*) dan tinjauan lapangan;
+
+e) semua temuan dan kesimpulan Verifikator jika:
+
+(i) Aksi Mitigasi Perubahan Iklim telah diimplementasikan dan dioperasikan sesuai dengan kriteria kelayakan dari metodologi SPE-GRK yang diterapkan;
+
+(ii) kelalaian atau kesalahan dari nilai yang dilaporkan dapat dianggap sebagai tidak material;
+
+(iii) alat ukur telah dikalibrasi sesuai dengan rencana pemantauan dan nilai-nilai hasil pengukuran telah dikoreksi sesuai dengan DRAM dan LP untuk parameter yang dipantau menggunakan opsi pengukuran;
+
+(iv) data dan perhitungan penurunan Emisi GRK telah dinilai kesesuaiannya untuk mendukung penurunan Emisi GRK yang diklaim; dan
+
+(v) Aksi Mitigasi Perubahan Iklim tidak terdaftar di bawah mekanisme kredit karbon lainnya;
+
+f) daftar parameter yang ditentukan dalam rencana pemantauan dan pernyataan tentang bagaimana nilai dalam LP telah diverifikasi;
+
+g) pernyataan temuan bila terdapat perubahan Aksi Mitigasi Perubahan Iklim dibanding DRAM terdaftar, dan tanggal persetujuan tim MRV atas perubahan tersebut (bila diperlukan);
+
+h) penilaian dan penyelesaian dari setiap PTK, PS atau PTS yang diberikan Verifikator untuk penanggung jawab/pelaksana Aksi Mitigasi Perubahan Iklim;
+
+i) penilaian tentang masalah yang tersisa dari periode Verifikasi sebelumnya (jika ada);
+
+j) kesimpulan tentang jumlah penurunan Emisi GRK yang telah dicapai dan diverifikasi; dan
+
+k) Verifikator menjelaskan semua dokumen pendukung Verifikasi dan memastikan dokumen tersebut tersedia untuk tim MRV, bila diminta.
+
+MENTERI LINGKUNGAN HIDUP DAN KEHUTANAN REPUBLIK INDONESIA,
+
+ttd.
+
+SITI NURBAYA

@@ -5,7 +5,7 @@ nomor: "Peraturan Menteri ATR/Kepala BPN Nomor 16 Tahun 2017"
 tahun: 2017
 judul: "Pedoman Pengembangan Kawasan Berorientasi Transit"
 status: "Berlaku"
-catatan: "Teks asli PDF, dirapikan Claude • Lampiran I–III (strategi pengembangan, kriteria teknis, dan perangkat penunjang kawasan TOD; hal 20–36, berisi diagram dan tabel) belum dimuat"
+catatan: "Teks asli PDF, dirapikan Claude • Lampiran I–III (strategi pengembangan, kriteria teknis, dan perangkat penunjang kawasan TOD; hal 20–36) disalin Claude Code dari PDF, belum dicocokkan manusia; ilustrasi ditandai [BAGAN], lihat PDF"
 sumber_pdf: "Permen ATR-BPN Nomor 16 Tahun 2017 - Pedoman Pengembangan Kawasan Berorientasi Transit.pdf"
 halaman: 36
 ---
@@ -489,3 +489,317 @@ ttd.
 WIDODO EKATJAHJANA
 
 BERITA NEGARA REPUBLIK INDONESIA TAHUN 2017 NOMOR 1408
+
+## LAMPIRAN
+
+**LAMPIRAN I**
+
+**PERATURAN MENTERI AGRARIA DAN TATA RUANG/**
+
+**KEPALA BADAN PERTANAHAN NASIONAL**
+
+**NOMOR     TAHUN 2017**
+
+**TENTANG**
+
+**PEDOMAN PENGEMBANGAN KAWASAN BERORIENTASI TRANSIT**
+
+**STRATEGI PENGEMBANGAN KAWASAN TOD**
+
+1. Pada kawasan sudah terbangun, pengembangan kawasan TOD dapat dilakukan dengan:
+
+a. Pembangunan kembali tanah atau ruang yang sudah terbangun (*redevelopment site*), yaitu peremajaan kawasan melalui tahapan perancangan kawasan TOD, perubahan struktur dan penambahan fungsi baru selaras dengan pengembangan kawasan TOD serta penataan lingkungan yang dilengkapi fasilitas transit atau fasilitas kawasan TOD dengan ketentuan pemanfaatan ruang sebagaimana diatur dalam pedoman ini. Dalam strategi ini, Pemerintah/pemerintah daerah dapat mengatur penguasaan tanah pada Kawasan TOD melalui konsolidasi tanah, bank tanah serta perangkat penunjang lainnya dengan memperhatikan peraturan perundangan dan kepentingan umum.
+
+[BAGAN halaman 20: Sebelum dan Sesudah pembangunan kembali tanah atau ruang yang sudah terbangun (redevelopment site)]
+
+b. Pembangunan pada tanah kosong di antara tanah terbangun (*infill development site*), yaitu pengembangan pada tanah kosong/terbengkalai di antara tanah terbangun pada radius pengembangan kawasan TOD. Strategi ini dilakukan melalui tahap:
+
+1) Pengembangan persil-persil tanah kosong di antara tanah terbangun dengan kegiatan dan intensitas pemanfaatan ruang yang selaras dengan Kawasan TOD; dan
+
+2) Penyesuaian kegiatan atau intensitas pemanfaatan ruang pada tanah terbangun sesuai dengan kriteria teknis kawasan TOD dengan penerapan perangkat penunjang kawasan TOD atau perangkat perwujudan rencana tata ruang lainnya.
+
+Strategi ini tidak menekankan penguasaan tanah oleh satu entitas, namun berkolaborasi dengan pemilik tanah yang ada, yang dapat ditetapkan dalam bentuk ketentuan pemanfaatan ruang dalam rencana tata ruang.
+
+[BAGAN halaman 21: Ilustrasi pembangunan pada tanah kosong di antara tanah terbangun (infill development site)]
+
+2. Pembangunan pada kawasan atau tanah yang belum terbangun (*new growth area*), yaitu pembukaan daerah-daerah baru yang luas dan umumnya terletak di daerah perbatasan pinggir kota (*periphery*). Strategi ini dilakukan dengan:
+
+a. mengembangkan sistem transit/transportasi masal primer/utamanya yang ditunjang dengan sistem sekunder dan feedernya; dan
+
+b. mengembangkan kawasan di sekitar simpul transit dengan menerapkan perangkat-perangkat penunjang perwujudan ruang.
+
+[BAGAN halaman 21: Ilustrasi pembangunan pada kawasan atau tanah yang belum terbangun (new growth area)]
+
+Pengembangan kawasan berorientasi transit (TOD) dapat dilakukan oleh masyarakat tanpa mengubah status kepemilikan tanah yang ada dan/atau dikembangkan oleh penyedia layanan angkutan massal berbasis rel sebagai transportasi utama kawasan TOD melalui penguasaan tanah dan pengelolaan kawasan sesuai dengan peraturan perundang-undangan.
+
+**LAMPIRAN II**
+
+**PERATURAN MENTERI AGRARIA DAN TATA RUANG/**
+
+**KEPALA BADAN PERTANAHAN NASIONAL**
+
+**NOMOR     TAHUN 2017**
+
+**TENTANG**
+
+**PEDOMAN PENGEMBANGAN KAWASAN BERORIENTASI TRANSIT**
+
+**KRITERIA TEKNIS KAWASAN TOD**
+
+1. Kriteria sistem transportasi dan sistem transit
+
+Pengembangan sistem transportasi massal merupakan prasyarat utama pengembangan kawasan TOD dan keberhasilan TOD dipengaruhi oleh jumlah pengguna transportasi massal pada simpul-simpul transit. Pengembangan sistem transportasi ini sangat penting untuk menciptakan pasar sebagai daya tarik kegiatan di sekitar simpul transit.
+
+Sistem transportasi massal meliputi moda transportasi massal berkapasitas tinggi, sedang dan rendah, baik pada jarak dekat maupun jarak sedang dan jauh serta *headway*. Sistem transportasi massal harus disertai dengan sistem transit atau sistem pergantian moda yang efisien dan lingkungan yang ramah untuk pejalan kaki. Prasyarat transportasi massal dalam pengembangan kawasan TOD minimal memiliki 1 (satu) moda transit jarak dekat dan 1 (satu) moda jarak jauh sebagaimana dapat dilihat pada Tabel II.1 berikut ini:
+
+Tabel. II.1 Prasyarat Transportasi Massal Dalam Pengembangan Kawasan TOD
+
+| Kriteria |  | TOD Kota-Pusat Pelayanan Kota | TOD Sub Kota-Sub Pusat Pelayanan Kota | TOD Lingkungan-Pusat Pelayanan Lingkungan |
+|---|---|---|---|---|
+| **Moda Transit** | **Jarak Dekat (dalam kota)** |  |  |  |
+|  | Mikrobus | √ | √ | √ |
+|  | Bus kota, BRT | √ | √ | √ |
+|  | A. LRT | √ | √ | √ |
+|  | B. *Heavy rail* (MRT) | √ | √ | - |
+|  | **Jarak Jauh (antar kota, antar provinsi)** |  |  |  |
+|  | A.LRT | √ | √ | √ |
+|  | B.*Heavy rail* (MRT): |  |  |  |
+|  | - Kereta cepat | √ | √ | - |
+|  | - Kereta Api | √ | √ | - |
+|  | - *Commuter line* | √ | √ | √ |
+|  | - Bus Ekspres (Bus Antar Kota/Provinsi) | √ | √ | - |
+| ***Headway*** |  | **< 5 menit** | **5-15 menit** | **15-30 menit** |
+
+2. Kriteria lingkungan kawasan TOD (400 m-800 m dari simpul transit)
+
+a. Pengembangan struktur ruang kawasan TOD.
+
+Struktur ruang kawasan TOD menunjukkan area kegiatan utama atau fasilitas yang harus tersedia dalam kawasan TOD. Struktur ruang kawasan TOD dan daerah di sekitarnya terbagi menjadi area-area sebagai berikut:
+
+1) Area publik
+
+Area fungsi publik dibutuhkan untuk memberi layanan bagi lingkungan kerja dan perumahan di dalam kawasan TOD dan kawasan di sekitarnya. Lokasinya berada pada jarak terdekat dengan simpul transit pada jangkauan ≤ 5 menit (radius 400 m) berjalan kaki. Kriteria pengembangannya adalah:
+
+▪ Karakter dari area ini diantaranya adalah ukuran dan pilihan bergantung pada jenis TOD, jumlah penduduk di lingkungan tersebut, simpul lokal dengan visibilitas tinggi, dekat dengan taman atau plaza.
+
+▪ Fasilitas yang harus ada pada area ini diantaranya taman atau plaza, dan fasilitas umum seperti perpustakaan, kantor polisi, pemadam kebakaran dll.
+
+2) Area komersial
+
+Area komersial merupakan komponen penting dalam merancang kawasan TOD. Area ini berada pada lokasi yang berada pada jangkauan ≤ 5 menit berjalan kaki (radius 400 m), dan paling dekat dengan fungsi transit. Kriteria pengembangannya adalah:
+
+▪ Ukuran dan lokasi sesuai dengan kondisi kawasan, berdekatan dengan simpul transit.
+
+▪ Dilengkapi dengan ruang terbuka hijau dan ruang terbuka non hijau dalam pengembangan.
+
+▪ Fasilitas yang ada umumnya berupa retail, perkantoran, supermarket, restoran, jasa, dan hiburan.
+
+▪ Pada simpul transit (stasiun) dimungkinkan dikembangkan fungsi campuran selama tidak mengganggu fungsi utamanya
+
+▪ Fungsi perumahan pada area ini dapat diintegrasikan dengan kegiatan komersial.
+
+3) Area Perumahan
+
+Area perumahan termasuk perumahan yang berada pada jarak perjalanan kaki dari area pusat komersial dan simpul transit. Area ini terletak di luar area inti komersial (perdagangan) dengan jangkauan ≤ 10 menit berjalan kaki (radius 800 m). Karakter dari area ini adalah:
+
+▪ Penyediaan beragam tipe hunian, harga, maupun kepadatan.
+
+▪ Kepadatan area perumahan sejalan dengan variasi tipe perumahan.
+
+▪ Dilengkapi dengan fasilitas penunjang kawasan perumahan termasuk di dalamnya ruang terbuka publik hijau maupun non hijau.
+
+[BAGAN halaman 24: Gambar II.1 Ilustrasi Struktur Ruang Kawasan TOD]
+
+Gambar II.1 Ilustrasi Struktur Ruang Kawasan TOD
+
+Pengembangan kawasan TOD harus memperhatikan dan terintegrasi dengan pengembangan area pendukungnya yang berada di luar kawasan perencanaan TOD. Kriteria pengembangan area pendukung kawasan TOD adalah sebagai berikut:
+
+▪ Merupakan area yang berada dalam radius 1500 meter hingga 5000 meter dari simpul transit;
+
+▪ Memiliki kepadatan kawasan yang lebih rendah dibandingkan dengan kawasan TOD;
+
+▪ Menyediakan akses langsung dan jalur sepeda menuju simpul transit dan area komersial dengan tidak terletak pada potongan sebidang jalan arteri;
+
+▪ Mempunyai akses menuju area/kawasan TOD dari segala arah;
+
+▪ Memiliki fungsi perumahan termasuk perumahan untuk masyarakat berpenghasilan rendah, sekolah umum, taman/plaza, fungsi bangkitan aktivitas perkantoran dengan intensitas rendah, dan area parkir; dan/atau
+
+▪ Memiliki fungsi yang bergantung pada kendaraan bermotor atau merupakan perkantoran dengan intensitas yang rendah.
+
+b. Kriteria teknis perancangan dan pemanfaatan ruang kawasan TOD
+
+Dalam perancangan, kawasan TOD harus mempertimbangkan lokasi transit, jaringan transit primer, transit sekunder dan *feeder* serta fasilitas penunjangnya. Kriteria teknis pengembangan kawasan TOD berdasarkan jenis TOD serta kriteria dan indikator kinerja kawasan TOD dapat dilihat pada Tabel II.2 dan Tabel II.3.
+
+1) TOD Kota sebagai Pusat Pelayanan Kota
+
+▪ Karakter pengembangan kawasan sebagai pusat perekonomian berfungsi primer dan budaya regional serta mempunyai skala pelayanan regional.
+
+▪ Dilayani setidaknya oleh 1 (satu) moda transit jarak dekat dan 1 (satu) moda transit jarak jauh berupa *heavy rail, light rail transit,* BRT, Bus Lokal/Bus Ekspres dengan frekuensi (*headway*) < 5 menit.
+
+▪ Kepadatan populasi > 750 jiwa/ha, pekerja > 200 jiwa/ha.
+
+▪ Intensitas pemanfaatan ruang tinggi dengan KLB > 5 sampai batas KLB setinggi-tingginya, dengan tetap tidak melampaui daya dukung lingkungan, KDB 80% dan kepadatan hunian 20-75 unit/1.000 m² dengan jumlah lantai lebih dari 11 lantai hingga 40 lantai atau lebih, *street frontage* minimal 90%.
+
+▪ Parkir kendaraan dan sepeda disediakan secara bersama dengan standar maksimum parkir hunian 1 parkir/unit; parkir retail/kantor 1 parkir/100 m²; dan maksimum parkir lantai dasar 10% dari luas kaveling.
+
+▪ Campuran dan keragaman pemanfaatan ruang adalah 20%-60% untuk perumahan dan 40%-80% untuk non perumahan (perumahan yang dikembangkan adalah hunian berimbang sebagai upaya mewujudkan keberagaman sosial dan ekonomi kawasan) dan minimal aktivitas yang signifikan di kawasan selama 18 jam.
+
+2) TOD Sub Kota sebagai Sub Pusat Pelayanan Kota
+
+▪ Karakter pengembangan kawasan sebagai pusat perekonomian, khususnya yang berfungsi sekunder dan budaya regional serta mempunyai skala pelayanan bagian kota sampai kota.
+
+▪ Dilayani setidaknya oleh 1 (satu) moda transit jarak dekat dan 1 (satu) jarak jauh berupa *heavy rail, light rail transit,* BRT, Bus Lokal/Bus Ekspres dengan frekuensi (*headway*) antara 5-15 menit.
+
+▪ Kepadatan populasi 450-1500 jiwa/ha, pekerja 40-200 jiwa/ha.
+
+▪ Intensitas pemanfaatan ruang sedang hingga tinggi dengan KLB 3-5, KDB 70% dan kepadatan hunian 12-38 unit/1.000 m2 dengan jumlah lantai lebih dari 3 hingga 15 lantai, minimal *street frontage* 80%.
+
+▪ Parkir kendaraan dan sepeda disediakan secara bersama dengan standar parkir maksimum parkir hunian 1.5 parkir/unit; parkir retail/kantor 2 parkir/100 m²; dan maksimum parkir lantai dasar 15% dari luas kaveling.
+
+▪ Campuran dan keragaman pemanfaatan ruang adalah 30%-60% untuk perumahan dan 40%-70% untuk non perumahan (perumahan yang dikembangkan adalah hunian berimbang) dan minimal aktivitas yang signifikan di kawasan selama 16 jam.
+
+3) TOD Lingkungan-Pusat Pelayanan Lingkungan
+
+▪ Karakter pengembangan kawasan sebagai pusat aktivitas ekonomi lokal dan komunitas lokal serta mempunyai skala pelayanan lingkungan.
+
+▪ Pemanfaatan ruang untuk hunian dominan dengan akses baik ke regional atau sub regional.
+
+▪ Dilayani setidaknya oleh 1 (satu) moda transit jarak dekat dan 1 (satu) moda transit jarak jauh berupa *light rail transit,* Bus Lokal/Bus Ekspres dengan frekuensi (*headway*) antara 15-30 menit. Pada beberapa kasus *commuter line* dapat melayani kawasan TOD.
+
+▪ Kepadatan populasi 350-1000 jiwa/ha, pekerja 12-40 jiwa/ha.
+
+▪ Intensitas pemanfaatan ruang sedang dengan KLB 2-3, KDB 70% dan kepadatan hunian 15-20 unit/1.000 m² dengan jumlah lantai lebih dari 3 hingga 8 lantai, minimal *street frontage* 70%.
+
+▪ Parkir kendaraan dan sepeda disediakan secara bersama dengan standar parkir maksimum parkir hunian 2 parkir/unit; parkir retail/kantor 3 parkir/100 m²; dan maksimum parkir lantai dasar 20% dari luas kaveling.
+
+▪ *Park and Ride* masih dimungkinkan.
+
+▪ Campuran dan keragaman pemanfaatan ruang adalah 60%-80% untuk perumahan dan 20%-40% untuk non perumahan (perumahan yang dikembangkan adalah hunian berimbang) dan minimal aktivitas yang signifikan di kawasan selama 14 jam.
+
+Tabel II.2 Kriteria Teknis Kawasan TOD Berdasarkan Jenis TOD dalam Rangka Penyusunan dan/atau Revisi Rencana Tata Ruang Daerah (RTRW/RDTR)
+
+| TIPOLOGI KAWASAN TOD | TOD Kota-Pusat Pelayanan Kota | TOD Sub Kota-Sub Pusat Pelayanan Kota | TOD Lingkungan-Pusat Pelayanan Lingkungan |
+|---|---|---|---|
+| Bentuk/Deliniasi kawasan | ▪ Kawasan dalam radius 400 meter - 800 meter dibatasi oleh batasan fisik (misalnya jalan, sungai dll) yang menunjukkan satu kesatuan karakteristik. ▪ Dalam kondisi tertentu, karena karakteristik lingkungan simpul transit, dapat berupa koridor. |  |  |
+| Karakter Pengembangan | Pusat perekonomian fungsi primer dan budaya regional | Pusat ekonomi khususnya untuk fungsi sekunder dan budaya regional. | ▪ Pusat aktivitas ekonomi lokal dan komunitas lokal ▪ Dominan hunian dengan akses baik ke regional atau subregional |
+| ***Campuran dan Keragaman Pemanfaatan Ruang*** |  |  |  |
+| Minimal aktivitas yang signifikan di kawasan | 18 Jam | 16 Jam | 14 Jam |
+| % perumahan : % Non-Perumahan | 20%-60% : 40%-80% (hunian yang dikembangkan adalah hunian berimbang) | 30%-60 % : 40%-70% (hunian yang dikembangkan adalah hunian berimbang) | 60%-80 % : 20%-40 % (hunian yang dikembangkan adalah hunian berimbang) |
+| Jenis kegiatan pemanfaatan ruang | Minimal 5 jenis: Campuran perumahan, komersial, perkantoran, budaya atau pusat hiburan, dan fasilitas publik lainnya baik dalam satu bangunan atau bangunan tersendiri dalam kawasan TOD | Minimal 4 jenis: Campuran perumahan, komersial, perkantoran, budaya baik dalam satu bangunan atau bangunan tersendiri dalam kawasan TOD | Minimal 2 jenis: Utamanya perumahan dengan fasilitas penunjang baik untuk penghuni maupun masyarakat yang menggunakan moda transportasi umum. |
+| Karakteristik komersial | Regional | Regional | Komunitas, lokal |
+| Tipe Hunian | Bangunan tinggi (*Highrise*), apartemen dengan ketinggian sedang (*midrise apartments*), dan kondominium | Ketinggian sedang (*Mid-rise*),ketinggian rendah (*low-rise*), sedikit bangunan tinggi (*high-rise*) dan *townhouse* | Ketinggian sedang (*Mid-rise*), ketinggian rendah (*low-rise*), *townhouse* |
+| Target Unit Hunian | 8.000-30.000 | 5. 000 – 15.000 | 2.500-10.000 |
+| Target Jumlah Pekerja | 40.000-150.000 | 5.000-30.000 | - |
+| ***Kepadatan*** |  |  |  |
+| Populasi | > 750 jiwa /ha | 450-1500 jiwa /ha | 350-1000 jiwa /ha |
+| Pekerja | > 200 /ha | 40-200 /ha | 12-40 /ha |
+| ***Intensitas Pemanfaatan Ruang*** |  |  |  |
+| KLB | > 5.0 (KLB tidak melampaui daya dukung lingkungan) | 3.0 - 5.0 | 2.0 – 3.0 |
+| Pola Kepadatan | Tinggi | Sedang - Tinggi | Sedang |
+| Minimum Kepadatan Hunian | Kepadatan hunian 20 - 75 unit/1.000 m² | Kepadatan hunian 12 - 38 unit/1000 m² | Kepadatan hunian 15 - 20 unit/1.000 m² |
+| Jumlah Lantai | > 11-40 atau lebih | > 3-15 | > 3-8 |
+| Maks. Tutupan tanah (*Land Coverage*), KDB bisa lebih kecil | 80 % (RTH privat minimal 10%) | 70% (RTH privat minimal 10%) | 70% (RTH privat minimal 10%) |
+| Minimal ‘*Street Frontage*’ | 90% | 80% | 70% |
+| ***Ruang Terbuka*** |  |  |  |
+| Tipologi Ruang Terbuka Minimal | Ruang terbuka regional (*Regional Open Space*), taman skala komunitas (*Community Scaled Park*) sesuai standar pelayanan. Area terbuka 10%-15% di luar RTH publik 20% kawasan pengembangan | Taman skala komunitas (*Community Scaled Park*), taman lingkungan (*Small Park*) sesuai standar pelayanan. Area terbuka 10%-15% di luar RTH publik 20% kawasan pengembangan | Taman skala komunitas (*Community Scaled Park*), taman lingkungan (*Small Park*) sesuai standar pelayanan dan plaza. Area terbuka 10%-15% di luar RTH publik 20% kawasan pengembangan |
+| ***Parkir (dibatasi jumlahnya)*** |  |  |  |
+| Maksimum Parkir Hunian | 1 parkir/unit | 1,5 parkir/unit | 2 parkir/unit |
+| Maksimum Parkir Retail/Kantor | 1 parkir/100 m² | 2 parkir /100 m² | 3 parkir/100 m² |
+| Maksimum Parkir Lt. Dasar | 10% Luas Kaveling | 15% Luas Kaveling | 20 % Luas Kaveling |
+| Pola parkir (*Shared/Single Use Parking*) | *Shared* (parkir bersama) | *Shared* (parkir bersama) | *Shared* (parkir bersama) |
+|  | Terdapat lahan parkir untuk sepeda yang luas, aman, nyaman, dan dekat dengan pintu masuk stasiun transit | Berada di belakang bangunan dan diperbolehkan *on street parking* tapi tidak boleh terletak antara jalan umum dan *façade* depan bangunan |  |
+| Park & Ride | Fasilitas *park and ride* masih dimungkinkan | Tidak | Ya |
+| ***Alokasi Ruang untuk Sistem Transit*** |  |  |  |
+| Ruang untuk pengembangan Moda Transit | *Heavy rail transit, light rail transit, BRT,* Bus Lokal, (ferry dimungkinkan) | *Heavy rail transit, light rail transit, BRT,* Bus Lokal (ferry dimungkinkan) | *Light rail transit, BRT,* Bus Lokal, *bus feeder* (pada beberapa kasus, *commuter line* dapat melayani kawasan TOD jenis ini) |
+| ***Pola Jaringan Jalan*** |  |  |  |
+| Dimensi Blok | 70-130 meter | 70-200 meter | 70 – 270 meter |
+| Pola Jaringan (● : Stasiun Transit; ⬌ : Transit Primer; ↔ : Transit Sekunder; <--> : *Feeder*; *High* Intensitas *Low*) | Rencana/perancangan kawasan TOD harus mengalokasikan ruang untuk pengembangan pola jaringan sistem transit yang terintegrasi [BAGAN halaman 29: pola jaringan TOD Kota] | Rencana/perancangan kawasan TOD harus mengalokasikan ruang untuk pengembangan pola jaringan sistem transit yang terintegrasi [BAGAN halaman 29: pola jaringan TOD Sub Kota] | Rencana/perancangan kawasan TOD harus mengalokasikan ruang untuk pengembangan pola jaringan sistem transit yang terintegrasi [BAGAN halaman 29: pola jaringan TOD Lingkungan] |
+| Aspek lain yang dipertimbangkan dalam Pengembangan | ▪ Mengintegrasikan fungsi hunian dan perkantoran baru dengan intensitas pemanfaatan ruang tinggi kedalam kondisi terbangun saat ini. ▪ Pengembangan lingkungan yang mengutamakan penggunaan moda transportasi tidak bermotor. | ▪ Mengintegrasikan hunian dengan intensitas tinggi kedalam hunian dan perkantoran terbangun. ▪ Pengembangan lingkungan yang mengutamakan penggunaan moda transportasi tidak bermotor. | ▪ Memperluas peluang retail skala lokal, meningkatkan hunian kepadatan tinggi. ▪ Pengembangan lingkungan yang mengutamakan penggunaan moda transportasi tidak bermotor. |
+
+Tabel II.3 Kriteria dan Indikator Kinerja Kawasan TOD
+
+| Kriteria | Indikator | Tolok Ukur |
+|---|---|---|
+| ***Pengembangan kawasan campuran dan kompak*** | Berbagai kegiatan dan aktivitas hadir saling berdekatan satu sama lainnya | Perumahan dan non perumahan digabung dalam blok yang sama atau berdekatan. Demikian pula stasiun dapat dikembangkan dengan fungsi campuran. |
+|  | Memiliki peruntukan campuran dan intensitas menengah hingga tinggi atau beragram peruntukan dalam kawasan TOD | ▪ **TOD Kota:** Minimal 5 jenis kegiatan terdiri atas campuran peruntukan dan/atau kegiatan perumahan, komersial, perkantoran, budaya atau pusat hiburan, dan fasilitas publik lainnya baik dalam satu bangunan atau bangunan tersendiri dalam kawasan TOD ▪ **TOD Sub Kota:** minimal 4 jenis kegiatan terdiri atas campuran peruntukan dan/atau kegiatan perumahan, komersial, perkantoran, budaya baik dalam satu bangunan atau bangunan tersendiri dalam kawasan TOD ▪ **TOD Lingkungan:** minimal 2 jenis kegiatan terdiri atas utamanya peruntukan dan/atau kegiatan perumahan dengan fasilitas penunjang baik untuk penghuni maupun masyarakat yang menggunakan moda transportasi umum. |
+|  |  | ▪ **TOD Kota:** Minimal KLB > 5, dengan tutupan tanah maksimum 80%. ▪ **TOD Sub Kota:** KLB antara 3-5, dengan tutupan tanah maksimum 70%. ▪ **TOD Lingkungan:** KLB antara 2-3, dengan tutupan tanah maksimum 70%. |
+|  | Tingkat kepadatan hunian rumah dan perkantoran mendukung operasi angkutan umum yang berkualitas dan aktivitas perekonomian lokal | ▪ Rata-rata tingkat kepadatan lebih tinggi dibandingkan dengan kondisi sekitar |
+|  | Keragaman sosial | ▪ Keragaman usia, suku, ras mendorong interaksi dan kegiatan yang lebih beragam dan kaya ▪ Keragaman fasilitas sosial |
+
+| Kriteria | Indikator | Tolok Ukur |
+|---|---|---|
+|  | Keragaman ekonomi | ▪ Keragaman aktivitas ekonomi<br>▪ Penyediaan hunian berimbang untuk mendukung aktivitas dalam kawasan |
+| ***Perancangan kawasan yang ramah bagi pengguna moda transportasi tidak bermotor (mempertimbangkan kemampuan berjalan dan bersepeda)*** | Infrastruktur pejalan kaki dan pesepeda tersedia dengan lengkap dan aman | Presentase panjang muka blok dengan jalur pejalan kaki yang aman dan dapat diakses pengguna kursi roda. |
+|  |  | Tersedia tempat parkir untuk sepeda yang mencukupi |
+|  | Pola Jaringan Jalan yang memberikan banyak alternatif bagi moda kendaraan tidak bermotor | ▪ Memiliki alternatif rute dan berpola *grid*<br>▪ Permeabilitas kawasan tinggi dan memungkinkan pejalan kaki menembus blok leluasa. |
+|  | Ukuran blok yang kompak | Ukuran blok sesuai dengan jarak 5 menit berjalan kaki, 70-130 meter untuk TOD Kota, 70-200 meter untuk TOD Sub Kota dan 70-270 meter untuk TOD Lingkungan. |
+|  | Lingkungan yang nyaman bagi pejalan kaki | Tersedia jalur pejalan kaki, konflik pejalan kaki minim, ketersediaan jalur penyeberangan, keselamatan penyeberangan, amenities pendukung, infrastruktur *diffable* |
+|  | Jalur pedestrian dan sepeda yang berkualitas | ▪ Jalur pejalan kaki dan sepeda terpisah dengan jalan raya<br>▪ Mengakomodasi *diffable*<br>▪ Dilengkapi dengan amenities/infrastruktur penunjang<br>▪ Didukung oleh pemanfaatan ruang lantai dasar bangunan yang aktif. |
+|  | Koneksi jalur pedestrian dan sepeda yang kontinyu atau tidak terputus dan terintegrasi | ▪ Trotoar kontinyu, mudah ditemukan dan terintegrasi<br>▪ Mengakomodasi *diffable* |
+| ***Kaveling dan Bangunan*** | Pagar | Tidak ada batas pagar antarkaveling atau pembatas ruang milik jalan yang memungkinkan pejalan leluasa memilih rute. |
+|  | Aktivitas dalam bangunan yang mendorong orang berjalan kaki | ▪ Penempatan kegiatan pada lantai 1 dan 2 yang aktif (misalnya komersial maupun fasilitas publik).<br>▪ Lantai dasar untuk ruang publik/akses tembus akan mendorong orang berjalan kaki.<br>▪ Pengembangan mezanin lantai 2 untuk pejalan kaki.<br>▪ Pengembangan penghubung antar bangunan untuk pejalan kaki. |
+| ***Fasilitas penunjang kehidupkan kawasan TOD/Public Realm*** | Penghubung stasiun dengan kawasan disekitarnya | Tersedia *sidewalk*, taman, plaza, dan *amenity* lainnya. |
+|  | Lingkungan disekitar area transit menjadi mudah untuk ditemukan | Petunjuk dan gerbang sebagai pengarah pengunjung untuk menuju stasiun. |
+|  |  | Desain kawasan dengan orientasi dan pola yang jelas. |
+|  | Ruang terbuka publik | Tersedianya ruang terbuka hijau dan ruang terbuka non hijau publik yang dapat berfungsi sosiologis (tempat berkumpul), ekologis (resapan air, menjaga iklim mikro dan resapan air), fasilitas penunjang untuk moda kendaraan |
+|  | *Landmark* pada bangunan utama | Terdapat ciri khas bangunan di sekitar kawasan transit yang dapat mendorong pusat aktivitas. |
+| **Taman Kota dan ruang terbuka** | Taman dan ruang terbuka yang terintegrasi dalam radius jalan kaki dari area transit | Tersedia taman atau ruang terbuka dalam radius 5 menit berjalan, 10-15% dari area TOD merupakan taman, mudah diakses dari lokasi transit |
+|  | Ruang terbuka di sekitar area transit harus ‘menarik’ dan dapat berfungsi optimal | ▪ Ruang terbuka harus mudah dicapai, nyaman, memiliki features yang atraktif.<br>▪ Terdapat pula retail atau *coffeshop* |
+| **Parkir** | Mendorong penggunaan moda tidak bermotor dan membatasi penggunaan kendaraan pribadi | ▪ Ketentuan pembatasan parkir (misalnya penyediaan parkir dengan jumlah terbatas, atau retribusi parkir yang lebih mahal).<br>▪ Tersedia tempat parkir dan penyimpanan yang aman<br>▪ Parkir bersama dan dibatasi. |
+|  | Terdapat manajemen parkir yang mendukung TOD | Tersedia tanah atau struktur parkir dengan luasan yang cukup dan mendukung *park and ride* untuk TOD Lingkungan. |
+
+LAMPIRAN III
+
+PERATURAN MENTERI AGRARIA DAN TATA RUANG/
+
+KEPALA BADAN PERTANAHAN NASIONAL
+
+NOMOR      TAHUN 2017
+
+TENTANG
+
+PEDOMAN PENGEMBANGAN KAWASAN BERORIENTASI TRANSIT
+
+**PERANGKAT PENUNJANG KAWASAN TOD**
+
+Dalam upaya mewujudkan pengembangan kawasan TOD sesuai yang diharapkan, pemerintah daerah dapat menetapkan beberapa perangkat sebagai berikut:
+
+1. Zona insentif/zona bonus atau *bonus zoning/incentive zoning*
+
+Zona insentif/Zona bonus merupakan suatu bentuk mekanisme kerjasama antara pemerintah lokal (kabupaten/kota) dengan pengembang (swasta) dalam mengembangkan kawasan/daerah yang berhubungan dengan kepentingan publik. Pada dasarnya perangkat ini merupakan pertukaran bersyarat antara pemerintah kabupen/kota dengan developer atau swasta. Pemerintah kabupaten/kota memberi izin kepada developer untuk membuat bangunan lebih besar dengan pertukaran berupa beberapa fasilitas publik. Bonus yang didapat developer adalah penambahan luas lantai bangunan melebihi batas maksimum pada peraturan zonasi pada kawasan yang ditetapkan sebagai Kawasan TOD.
+
+Kawasan TOD mempunyai nilai ekonomi yang tinggi, sehinggga kebutuhan pembangunan dengan intensitas tinggi diperlukan. Di sisi lain pemerintah membutuhkan pembiayaan dalam penyediaan fasilitas publik/fasilitas untuk kepentingan publik (misalnya arcade, plaza, pengatapan ruang pejalan dan lalu lintas kendaraan, ruang bongkar muat *off-street* untuk mengatasi kemacetan, membangun rumah untuk kelompok masyarakat berpendapatan rendah dll). Zona insentif/zona bonus dapat digunakan sebagai salah satu strategi pembiayaan dalam penyediaan fasilitas publik tersebut, baik di dalam kawasan TOD itu sendiri maupun fasilitas publik di luar kawasan TOD. Perangkat ini sebagai upaya internalisasi manfaat ekonomi yang diterima masyarakat atau sektor swasta karena penetapan dan pengembangan kawasan TOD.
+
+Penerapan zona insentif/zona bonus harus mempertimbangkan daya dukung lingkungan, kepentingan umum masyarakat banyak maupun prasarana pada kawasan TOD serta peraturan perundangan terkait.
+
+2. Pengalihan hak membangun atau *Transfer of Development Right (TDR)*
+
+Pengalihan hak membangun adalah suatu perangkat untuk mendorong pengalihan secara sukarela hak membangun (luas lantai) dari suatu tempat/kawasan yang ingin dipertahankan/dilindungi atau tidak optimal pembangunannya, yang disebut sebagai *sending areas* (area pengirim, umumnya pada kawasan cagar budaya, kawasan yang dijaga/dilindungi/dipreservasi, sehingga terbatas pembangunan/pengembangannya), menuju tempat/kawasan yang diharapkan untuk berkembang, yang disebut sebagai *receiving areas* (area penerima, yang dalam hal ini adalah Kawasan TOD). Pada program ini diharuskan adanya area pengirim dan penerima. Area pengirim dapat berasal dari dalam kawasan TOD yang tidak dibangun secara optimal atau dari luar kawasan TOD. TDR dapat diterapkan ketika terdapat kaveling yang bangunanya ditetapkan sebagai cagar budaya, kawasan yang dijaga perkembangannya/dilindungi/dipreservasi. TDR dapat menjadi perangkat pembiayaan untuk upaya perlindungan tersebut di atas, sehingga masyarakat yang kehilangan peluang ekonomi karena kebijakan rencana tata ruang (cagar budaya, RTH, LP2B dll) dapat tergantikan melalui perangkat ini.
+
+Dengan menggunakan TDR pemerintah kabupaten/kota dapat memperoleh pembangunan yang diinginkan dengan preservasi bangunan/kawasan yang bernilai atau mengoptimalkan intensitas pemanfaatan ruang dengan memberikan kelonggaran dari peraturan. TDR memungkinkan bagi pengembang/masyarakat yang menyetujui pengurangan penggunaan hak membangunnya dalam tanah tertentu untuk ditransfer kelebihan haknya ke tanah lain (Kawasan TOD) yang ingin dikembangkannya. Tanah lain tersebut dapat saja bersebelahan atau tidak dengan tanah awalnya. Dengan TDR, pemilik dari tanah yang mentransfer hak membangunnya (luas lantai) menerima kompensasi dari hasil penjualan hak membangun yang dapat dialihkan *(transferable development rights)*, sebagai imbalan atas pembatasan tanah mereka dari kemungkinan pembangunan di masa yang akan datang.
+
+TDR membutuhkan persyaratan dalam pelaksanaannya. Harus ada mekanisme yang mengatur hubungan antar pemilik tanah dan kesepakatan-kesepakatan yang dibuat juga dengan pemerintah daerah, serta kelembagaan yang baik untuk mengadministrasikan TDR, sehingga proses dan hasilnya tercatat, untuk menghindari masyarakat menjual/membeli hak membangunnya berkali-kali.
+
+3. Zona Pengenaan Fiskal Khusus atau *Fiscal Zoning*
+
+Pada satu atau beberapa blok kawasan berorientasi transit (TOD) dapat dikenakan zona fiskal (umumnya pada zona komersial atau hunian menengah ke atas). Pada zona ini dikenakan ketentuan/aturan yang berorientasi kepada peningkatan Pendapatan Asli Daerah (PAD), melalui tarif pajak atau retribusi yang jauh lebih tinggi dibandingkan blok kawasan TOD yang tidak dikenakan zona fiskal atau di luar kawasan TOD. Penerapan zona fiskal ini dapat digunakan sebagai perangkat disinsentif maupun insentif pada pemanfaatan ruang saat ini yang tidak selaras dengan prinsip-prinsip pengembangan kawasan berorientasi transit.
+
+a) sebagai perangkat disinsentif untuk pemanfaatan ruang yang ingin diubah sesuai dengan karakter pemanfaatan ruang kawasan TOD. Tarif fiskal yang tinggi memaksa pemilik tanah menyesuaikan kegiatan/pemanfaatan ruang yang sesuai dengan nilai ekonomi/fiskal yang diterapkan.
+
+b) sebagai perangkat insentif untuk pengembangan kegiatan pemanfaatan ruang yang sesuai kinerja kawasan TOD yang diharapkan seperti penyediaan hunian berimbang, penyediaan fasilitas untuk mendorong pemanfaatan moda transportasi tidak bermotor dan pejalan kaki dan sebagainya.
+
+4. Konsolidasi Tanah *(land consolidation)*
+
+Konsolidasi Tanah adalah penataan penguasaan, pemilikan, penggunaan dan pemanfaatan tanah sesuai rencana tata ruang, sekaligus menyediakan tanah untuk kepentingan umum baik pada tanah yang belum terbangun maupun yang sudah terbangun, infrastruktur dalam rangka meningkatkan kualitas lingkungan dan pemeliharaan sumberdaya alam dengan melibatkan partisipasi aktif masyarakat. Konsolidasi tanah non konvensional yang tidak hanya tanah (horisontal) tetapi juga ruang (vertikal) dapat diterapkan pada Kawasan TOD.
+
+5. Perangkat penunjang lainnya.
+
+Perangkat penunjang lainnya digunakan untuk mewujudkan kinerja kawasan TOD. Perangkat ini dapat berupa perangkat insentif maupun disinsentif untuk mengubah perilaku aktor pengembangan kawasan TOD untuk mewujudkan kinerja kawasan TOD yang diharapkan, maupun perangkat pembiayaan pembangunan maupun perangkat pengelolaan kawasan.
+
+Lampiran I sampai dengan Lampiran III merupakan bagian tidak terpisahkan/satu kesatuan dengan Peraturan Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional Nomor      Tahun 2017 tentang Pedoman Pengembangan Kawasan Berorientasi Transit.
+
+MENTERI AGRARIA DAN TATA RUANG/
+
+KEPALA BADAN PERTANAHAN NASIONAL,
+
+SOFYAN A. DJALIL
