@@ -5,7 +5,7 @@ nomor: "Peraturan Menteri ATR/Kepala BPN Nomor 16 Tahun 2017"
 tahun: 2017
 judul: "Pedoman Pengembangan Kawasan Berorientasi Transit"
 status: "Berlaku"
-catatan: "Teks asli PDF, dirapikan Claude • Lampiran I–III (strategi pengembangan, kriteria teknis, dan perangkat penunjang kawasan TOD; hal 20–36) disalin Claude Code dari PDF, belum dicocokkan manusia; ilustrasi ditandai [BAGAN], lihat PDF"
+catatan: "Teks asli PDF, dirapikan Claude • Lampiran I–III (strategi pengembangan, kriteria teknis, dan perangkat penunjang kawasan TOD; hal 20–36) disalin Claude Code dari PDF, belum dicocokkan manusia; ilustrasi dipasang sebagai potongan gambar PDF"
 sumber_pdf: "Permen ATR-BPN Nomor 16 Tahun 2017 - Pedoman Pengembangan Kawasan Berorientasi Transit.pdf"
 halaman: 36
 ---
@@ -510,7 +510,7 @@ BERITA NEGARA REPUBLIK INDONESIA TAHUN 2017 NOMOR 1408
 
 a. Pembangunan kembali tanah atau ruang yang sudah terbangun (*redevelopment site*), yaitu peremajaan kawasan melalui tahapan perancangan kawasan TOD, perubahan struktur dan penambahan fungsi baru selaras dengan pengembangan kawasan TOD serta penataan lingkungan yang dilengkapi fasilitas transit atau fasilitas kawasan TOD dengan ketentuan pemanfaatan ruang sebagaimana diatur dalam pedoman ini. Dalam strategi ini, Pemerintah/pemerintah daerah dapat mengatur penguasaan tanah pada Kawasan TOD melalui konsolidasi tanah, bank tanah serta perangkat penunjang lainnya dengan memperhatikan peraturan perundangan dan kepentingan umum.
 
-[BAGAN halaman 20: Sebelum dan Sesudah pembangunan kembali tanah atau ruang yang sudah terbangun (redevelopment site)]
+![Sebelum dan Sesudah pembangunan kembali tanah atau ruang yang sudah terbangun (redevelopment site)](assets/images/permen-atr-16-2017-bagan-20.png)
 
 b. Pembangunan pada tanah kosong di antara tanah terbangun (*infill development site*), yaitu pengembangan pada tanah kosong/terbengkalai di antara tanah terbangun pada radius pengembangan kawasan TOD. Strategi ini dilakukan melalui tahap:
 
@@ -520,7 +520,7 @@ b. Pembangunan pada tanah kosong di antara tanah terbangun (*infill development 
 
 Strategi ini tidak menekankan penguasaan tanah oleh satu entitas, namun berkolaborasi dengan pemilik tanah yang ada, yang dapat ditetapkan dalam bentuk ketentuan pemanfaatan ruang dalam rencana tata ruang.
 
-[BAGAN halaman 21: Ilustrasi pembangunan pada tanah kosong di antara tanah terbangun (infill development site)]
+![Ilustrasi pembangunan pada tanah kosong di antara tanah terbangun (infill development site)](assets/images/permen-atr-16-2017-bagan-21a.png)
 
 2. Pembangunan pada kawasan atau tanah yang belum terbangun (*new growth area*), yaitu pembukaan daerah-daerah baru yang luas dan umumnya terletak di daerah perbatasan pinggir kota (*periphery*). Strategi ini dilakukan dengan:
 
@@ -528,7 +528,7 @@ a. mengembangkan sistem transit/transportasi masal primer/utamanya yang ditunjan
 
 b. mengembangkan kawasan di sekitar simpul transit dengan menerapkan perangkat-perangkat penunjang perwujudan ruang.
 
-[BAGAN halaman 21: Ilustrasi pembangunan pada kawasan atau tanah yang belum terbangun (new growth area)]
+![Ilustrasi pembangunan pada kawasan atau tanah yang belum terbangun (new growth area)](assets/images/permen-atr-16-2017-bagan-21b.png)
 
 Pengembangan kawasan berorientasi transit (TOD) dapat dilakukan oleh masyarakat tanpa mengubah status kepemilikan tanah yang ada dan/atau dikembangkan oleh penyedia layanan angkutan massal berbasis rel sebagai transportasi utama kawasan TOD melalui penguasaan tanah dan pengelolaan kawasan sesuai dengan peraturan perundang-undangan.
 
@@ -608,7 +608,7 @@ Area perumahan termasuk perumahan yang berada pada jarak perjalanan kaki dari ar
 
 ▪ Dilengkapi dengan fasilitas penunjang kawasan perumahan termasuk di dalamnya ruang terbuka publik hijau maupun non hijau.
 
-[BAGAN halaman 24: Gambar II.1 Ilustrasi Struktur Ruang Kawasan TOD]
+![Gambar II.1 Ilustrasi Struktur Ruang Kawasan TOD](assets/images/permen-atr-16-2017-bagan-24.png)
 
 Gambar II.1 Ilustrasi Struktur Ruang Kawasan TOD
 
@@ -715,6 +715,8 @@ Tabel II.2 Kriteria Teknis Kawasan TOD Berdasarkan Jenis TOD dalam Rangka Penyus
 | Dimensi Blok | 70-130 meter | 70-200 meter | 70 – 270 meter |
 | Pola Jaringan (● : Stasiun Transit; ⬌ : Transit Primer; ↔ : Transit Sekunder; <--> : *Feeder*; *High* Intensitas *Low*) | Rencana/perancangan kawasan TOD harus mengalokasikan ruang untuk pengembangan pola jaringan sistem transit yang terintegrasi [BAGAN halaman 29: pola jaringan TOD Kota] | Rencana/perancangan kawasan TOD harus mengalokasikan ruang untuk pengembangan pola jaringan sistem transit yang terintegrasi [BAGAN halaman 29: pola jaringan TOD Sub Kota] | Rencana/perancangan kawasan TOD harus mengalokasikan ruang untuk pengembangan pola jaringan sistem transit yang terintegrasi [BAGAN halaman 29: pola jaringan TOD Lingkungan] |
 | Aspek lain yang dipertimbangkan dalam Pengembangan | ▪ Mengintegrasikan fungsi hunian dan perkantoran baru dengan intensitas pemanfaatan ruang tinggi kedalam kondisi terbangun saat ini. ▪ Pengembangan lingkungan yang mengutamakan penggunaan moda transportasi tidak bermotor. | ▪ Mengintegrasikan hunian dengan intensitas tinggi kedalam hunian dan perkantoran terbangun. ▪ Pengembangan lingkungan yang mengutamakan penggunaan moda transportasi tidak bermotor. | ▪ Memperluas peluang retail skala lokal, meningkatkan hunian kepadatan tinggi. ▪ Pengembangan lingkungan yang mengutamakan penggunaan moda transportasi tidak bermotor. |
+
+![Tabel II.2 (halaman L-10): pola jaringan jalan per tipologi kawasan TOD, dengan piktogram stasiun transit, transit primer, sekunder, dan feeder](assets/images/permen-atr-16-2017-bagan-29.png)
 
 Tabel II.3 Kriteria dan Indikator Kinerja Kawasan TOD
 
