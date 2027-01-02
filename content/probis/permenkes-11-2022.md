@@ -5,7 +5,7 @@ nomor: "Permenkes Nomor 11 Tahun 2022"
 tahun: 2022
 judul: "Pelayanan Kesehatan Penyakit Akibat Kerja"
 status: "Berlaku"
-catatan: "Batang tubuh dari teks PDF, dirapikan Claude; lampiran (pindaian) disalin dari gambar halaman oleh agy (Gemini) dan Claude. Tabel daftar diagnosis (hal. 25–54) dan formulir (hal. 66–73) belum dikonversi."
+catatan: "Batang tubuh dari teks PDF, dirapikan Claude; lampiran (pindaian) disalin dari gambar halaman oleh agy (Gemini) dan Claude. Tabel daftar diagnosis (hal. 25–54) dan formulir (hal. 66–73) disalin agy (Claude Sonnet) dari gambar halaman, belum dicocokkan manusia."
 sumber_pdf: "Permenkes Nomor 11 Tahun 2022 - Pelayanan Kesehatan Penyakit Akibat Kerja.pdf"
 halaman: 73
 ---
@@ -553,7 +553,155 @@ Penentuan akhir diagnosa penyakit akibat kerja pada dugaan penyakit akibat kerja
 
 ### D. Daftar Diagnosis Penyakit Akibat Kerja Yang Spesifik Pada Jenis Pekerjaan Tertentu
 
-*Tabel daftar diagnosis penyakit akibat kerja (halaman 25–54) belum dikonversi. Lihat PDF sumber.*
+D. Daftar Diagnosis Penyakit Akibat Kerja Yang Spesifik Pada Jenis Pekerjaan Tertentu
+
+**Kriteria 7 Langkah Diagnosis Penyakit Akibat Kerja**
+
+| No | Diagnosis Penyakit Akibat Kerja yang Spesifik Pada Jenis Pekerjaan Tertentu | Jenis Penyakit Akibat Kerja (Perpres Nomor 7 Tahun 2019) | Langkah 1: Diagnosis Klinis | Langkah 2: Pekerjaan | Langkah 3: Agen / Pajanan | Langkah 3: Tanda Patognomonik | Langkah 4: Lama Pajanan | Langkah 5: Faktor Individu | Langkah 6: Faktor Lain Di Luar Pekerjaan | Langkah 7: Diagnosis Okupasi (Penyakit Akibat Kerja) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1. | Tuberkulosis Paru Akibat Kerja<br>ICD :<br>A15,- + Y96<br>A16,- + Y96<br>A17,- + Y96<br>A18,- + Y96<br>A19,- + Y96 | Penyakit yang disebabkan oleh faktor biologi dan penyakit infeksi atau parasit: tuberkulosis | Tuberkulosis Paru | a. Tenaga kesehatan yang melayani pasien TB<br>b. Petugas laboratorium memeriksa spesimen pasien TB<br>c. Tenaga non kesehatan di fasilitas kesehatan yang kontak dengan pasien/ spesimen TB | Mycobacterium Tuberculosis dari manusia yang terinfeksi | Tidak ada | Minimal 1 bulan | Tidak ada | Tidak ada kontak dengan penderita TB di luar tempat kerja. | Tuberkulosis Paru Akibat Kerja |
+| 2. | Asma Akibat Kerja<br>ICD :<br>J45.9 + Y96 | Asma yang disebabkan oleh penyebab sensitisasi atau zat iritan yang dikenal dalam proses pekerjaan | Asma Bronchiale | a. Pekerja yang menggunakan polyurethane<br>b. Pembuat roti, kue dan makanan lain yang mengandung tepung<br>c. Pekerja pada pembuatan deterjen bubuk<br>d. Pekerja laundry terpajan deterjen bubuk<br>e. Pekerja meubel<br>f. Pedagang bunga | a. isosianat<br>b. tepung dan debu biji bijian<br>c. detergen bubuk yang mengandung enzym,<br>d. serbuk sari, | Gejala timbul setelah terpajan dan berkurang apabila menghindari pajanan | Tidak berpengaruh | Tidak ada riwayat asma atau alergi sebelumnya | Tidak ada alergen di luar pekerjaan yang dapat menyebabkan timbulnya asma | Asma Akibat Kerja |
+| 3. | Dermatitis kontak iritan akibat kerja<br>ICD :<br>L24.0 + Y96 (karena deterjen)<br>L24.1 + Y96 (karena minyak dan gemuk)<br>L24.2 + Y96 (karena pelarut)<br>L24.3 + Y96 (karena kosmetik)<br>L24.4 + Y96 (karena obat dengan kontak dengan kulit)<br>L24.5 + Y96 (karena produk kimia lain)<br>L24.6 + Y96 (karena makanan kena kulit)<br>L24.7 + Y96 (karena tanaman)<br>L24.8 + Y96 (karena agen lain) | Dermatosis kontak iritan yang disebabkan oleh zat iritan yang timbul dari aktivitas pekerjaan, tidak termasuk dalam penyebab lain | Dermatitis kontak iritan | a. Pekerjaan yang menggunakan bahan pajanan yang bersifat iritan seperti pekerja bangunan yang kontak dengan semen, penata rambut<br>b. Pekerja di lingkungan basah (wet workers) seperti nelayan, penjual ikan | a. sabun / deterjen,<br>b. pelarut,<br>c. minyak dan pelumas,<br>d. produk minyak bumi,<br>e. asam alkali,<br>f. garam logam,<br>g. semen<br>h. terak dan kaca wol atau bahan iritan lainnya. | Gejala berkurang apabila menghindari agen penyebab, morfologi lesi sesuai dengan pajanan pada area kontak | Tidak berpengaruh | Tidak ada | Tidak ada kontak dengan bahan iritan yang berada di luar tempat kerja | Dermatitis kontak iritan akibat kerja |
+| 4. | Dermatitis kontak alergi akibat kerja<br>ICD :<br>L23.0 + Y96 (karena logam)<br>L23.1 + Y96 (karena perekat)<br>L23.2 + Y96 (karena bahan kosmetik)<br>L23.3 + Y96 (karena obat kontak dengan kulit)<br>L23.4 + Y96 (karena pewarna)<br>L23.5 + Y96 (karena produk kimia lainnya)<br>L23.6 + Y96 (karena makanan kena kulit)<br>L23.7 + Y96 (karena tanaman)<br>L23.8 + Y96 (karena agen lain) | Dermatitis kontak alergika dan urtikaria yang disebabkan oleh faktor penyebab alergi lain yang timbul dari aktivitas pekerjaan yang tidak termasuk dalam penyebab lain | Dermatitis kontak alergi | a. Pekerja logam,<br>b. Pekerja pembuat sepatu<br>c. Penata rambut,<br>d. Pekerja tekstil di bagian pewarnaan<br>e. Penyadap karet<br>f. Pekerja yang menggunakan sarung tangan karet<br>g. Penyamak kulit<br>h. Pekerja sektor kesehatan | a. logam<br>b. perekat dan agen bonding<br>c. pewarna<br>d. pengawet tanaman dan pohon<br>e. produk karet<br>f. antiseptik<br>g. antibiotik | Area kontak sesuai pajanan, tidak langsung timbul setelah kontak | Tidak berpengaruh | Tidak ada | Tidak ada kontak dengan bahan pajanan di luar tempat kerja | Dermatitis kontak alergi akibat kerja |
+| 5. | Varicella Akibat Kerja<br>ICD :<br>B01.8 + Y96<br>B01.9 + Y96 | Penyakit yang disebabkan oleh faktor biologi lain di tempat kerja | Varicella zoster virus dari manusia | Tenaga kesehatan yang melayani pasien varicella | Virus varicella zoster | Tidak ada | Minimal 14 hari setelah kontak | Tidak ada | Tidak kontak dengan penderita varicella di luar tempat kerja. | Varicella Akibat Kerja |
+| 6. | Katarak Akibat Kerja<br>ICD :<br>H26.8 + Y96 | Penyakit yang disebabkan oleh radiasi optik, meliputi ultraviolet, radiasi elektromagnetik (visible light), infra merah, termasuk laser. | Katarak | a. Pekerja dengan pajanan radiasi pengion dari mesin x-ray<br>b. Teknisi radar dari microwave<br>c. Pekerja di reaktor nuklir,<br>d. Pandai besi,<br>e. Pekerja blower kaca<br>f. Pekerja lain terpajan infrared | a. Infrared,<br>b. Microwave<br>c. Radiasi pengion | Usia pekerja di bawah 40 tahun | Minimal 6 bulan setelah kontak. (rata-rata terpajan setiap hari kerja > 4 jam) | a. Tidak ada riwayat trauma mata sebelumnya,<br>b. Tidak ada riwayat DM sebelumnya, | Tidak ada aktivitas terpajan di luar pekerjaan. | Katarak Akibat Kerja |
+| 7. | Keratitis Akibat Kerja<br>ICD :<br>H16.1 + Y96 | Penyakit yang disebabkan oleh radiasi optik, meliputi ultraviolet, radiasi elektromagnetik (visible light), infra merah, termasuk laser | Photokeratitis | a. Welders (pekerja pengelasan)<br>b. Pekerja peleburan logam,<br>c. Pekerja glass blower,<br>d. Pekerja yang terpajan laser grade 3-4 (panjang gelombang 532 - 1064 nm)<br>e. Pekerja terpajan UV lainnya | Ultra Violet | Gejala timbul segera setelah terpajan exposure las | Timbul < 24 jam setelah terpajan | Tidak ada | Tidak ada | Keratitis Akibat Kerja |
+| 8. | Carpal Tunnel Syndrom Akibat Kerja<br>ICD :<br>G56.0 + Y96 | Carpal tunnel syndrome karena periode berkepanjangan dengan gerak repetitif yang mengerahkan tenaga, pekerjaan yang melibatkan getaran, posisi ekstrim pada pergelangan tangan | Carpal Tunnel Syndrom | a. Dokter gigi,<br>b. Pekerja dengan alat Jack Hammer,<br>c. Pekerja mengetik,<br>d. Pekerja pemotong daging (butcher),<br>e. Pekerja menggunakan gergaji (sawmill),<br>f. Pekerja perakitan (manufacture)<br>g. Pekerja pelinting rokok dengan tangan,<br>h. Pekerja pemain musik drum<br>i. Pekerja lainnya yang terpajan gerakan berulang (gerak repetitif), getaran, posisi ekstrim pada pergelangan tangan. | Gerakan berulang-ulang (gerak repetitif), pekerjaan yang melibatkan getaran, Posisi ekstrim pada pergelangan tangan terutama kombinasi dari risiko tersebut | Tidak ada | Minimal 8 bulan. (rata-rata terpajan setiap hari kerja > 4 jam) | • Tidak ada obesitas,<br>• Tidak ada kehamilan,<br>• Tidak ada riwayat dislipidemia, hipertensi, DM, Rheumatoid, Arthritis<br>• Tidak ada riwayat cidera pada pergelangan tangan. | Tidak ada aktivitas lain di luar pekerjaan yang dapat menyebabkan CTS seperti gerakan repetitif, pekerjaan yang melibatkan getaran, posisi ekstrim pada pergelangan tangan. | Carpal Tunnel Syndrom Akibat Kerja |
+| 9. | Rhinitis Akibat Kerja<br>ICD :<br>J30.3 + Y96 | Kelainan saluran pernafasan atas yang disebabkan oleh sensitisasi atau iritasi zat yang ada dalam proses pekerjaan | Rhinitis Alergi | a. Pekerja di pabrik semen,<br>b. Pekerja pabrik textile,<br>c. Pekerja pertambangan batu bara, | a. isosianat<br>b. tepung dan debu biji bijian<br>c. detergen bubuk yang mengandung enzym,<br>d. serbuk sari, | Gejala timbul setelah terpajan dan berkurang apabila menghindari pajanan. | Segera setelah terpajan | Tidak ada riwayat alergi sebelumnya | Tidak ada pajanan debu lain di luar pekerjaan. | Rhinitis Akibat Kerja |
+| 10. | Laringitis Akut Akibat Kerja<br>ICD :<br>J04.0 + Y96 | Penyakit saluran pernafasan lain di mana ada hubungan langsung antara pajanan faktor risiko yang muncul akibat aktivitas pekerjaan. | Laringitis Akut (overuse of voice laryngitis) | a. Penyanyi,<br>b. Presenter,<br>c. Pembaca berita,<br>d. Guru, dosen,<br>e. Pekerjaan lain yang menggunakan suara berlebihan. | Penggunaan pita suara berlebihan | Suara serak setelah penggunaan suara berlebihan saat bekerja. | Segera setelah penggunaan suara berlebihan | Tidak ada riwayat infeksi saluran pernafasan atas sebelumnya | Tidak ada | Laringitis Akut Akibat Kerja |
+| 11. | Tuli sensori neural akibat bising di tempat kerja (Noise Induced Hearing Loss)<br>ICD :<br>H90.3 + Y96 | Kerusakan pendengaran yang disebabkan oleh kebisingan | Efek kebisingan pada telinga bagian dalam | a. Pekerja drilling,<br>b. Pekerja bengkel,<br>c. Pengemudi alat berat,<br>d. Pekerja kamar mesin kapal,<br>e. Pekerja ruang mesin kompresor hiperbarik,<br>f. Teknisi pesawat,<br>g. Penerbang helicopter<br>h. Pekerja di landasan pesawat,<br>i. Tenaga kesehatan evaluasi medis udara,<br>j. Pandai besi,<br>k. Personil militer dan kepolisian yang menggunakan senjata api<br>l. Pekerjaan lainnya yang terpajan bising tinggi. | Bising berlebih | Pemeriksaan audiometri nada murni didapatkan tuli sensorineural pada frekuensi antara 3000 – 6000 Hz. | Terpajang bising berlebihan minimal 6 tahun. | a. Tidak ditemukan riwayat genetik pada telinga<br>b. Tidak ada riwayat minum obat (ototoksik)<br>c. Tidak ada riwayat infeksi telinga kronik<br>d. Tidak ada riwayat trauma kepala, trauma telinga | Tidak ada hobi mendengarkan musik keras, menembak, dan lain lain | Tuli sensori neural akibat bising di tempat kerja. |
+| 12. | Nyeri Punggung Bawah Akibat Kerja (Low Back Pain Akibat Kerja)<br>ICD :<br>M54.5 + Y96 | Penyakit otot dan kerangka lain | Nyeri Punggung Bawah Sederhana (Low Back Pain) | a. Perawat yang angkat angkut pasien<br>b. Pekerja kuli panggul<br>c. Pekerjaan dengan mengangkat beban berat lainnya | Mengangkat beban berat | Keluhan terjadi saat sedang bekerja atau segera setelah angkat angkut saat bekerja | Bersifat akut segera setelah terpajan (< 24 jam setelah terpajan). | a. Tidak ada riwayat trauma tulang punggung sebelumnya,<br>b. Tidak ada riwayat RA/OA pada tulang punggung sebelumnya. | Tidak ada aktivitas manual handling di luar pekerjaan. | Nyeri Punggung Bawah Akibat Kerja |
+| 13. | HNP Akibat Kerja<br>ICD :<br>M51.1 + Y96 | Penyakit otot dan kerangka lain | HNP | a. Perawat yang angkat angkut pasien,<br>b. Pekerja kuli panggul,<br>c. Pekerjaan dengan mengangkat beban berat lainnya. | Manual handling. | a. Keluhan terjadi saat sedang bekerja atau segera setelah angkat angkut saat bekerja<br>b. Hasil rontgen Lesi di L3, L4, L5 | Bersifat akut segera setelah terpajan (< 24 jam setelah terpajan) | a. Tidak ada riwayat trauma tulang punggung sebelumnya,<br>b. Tidak ada riwayat RA/OA pada tulang punggung sebelumnya. | Tidak ada aktivitas manual handling di luar pekerjaan. | HNP Akibat Kerja |
+| 14. | Otitic barotrauma akibat kerja<br>ICD :<br>T70.0 + Y96 | Penyakit yang disebabkan oleh udara bertekanan atau udara yang didekompresi | Aero otitic barotrauma | a. Penerbang<br>b. Awak kabin<br>c. Atlet dirgantara,<br>d. Pekerja penyelam,<br>e. Tenaga kesehatan pendamping ruang udara Hypobarik dan Hyperbarik (TOHB),<br>f. Pekerja di bawah tanah (Compressed Air Worker /CAW)<br>g. Tenaga kesehatan evakuasi medis udara | Perubahan tekanan | Tidak ada | Bersifat akut segera setelah terpajan | Tidak ada | Tidak ada | Otitic barotrauma akibat kerja |
+| 15. | Sinus barotrauma akibat kerja<br>ICD :<br>T70.1 + Y96 | Penyakit yang disebabkan oleh udara bertekanan atau udara yang didekompresi | Sinus barotrauma | a. Penerbang,<br>b. Awak kabin<br>c. Atlet dirgantara, penyelam,<br>d. Tenaga kesehatan pendamping ruang udara Hypobarik dan Hyperbarik (TOHB),<br>e. Pekerja di bawah tanah (Compressed Air Worker /CAW),<br>f. Tenaga kesehatan evakuasi medis udara | Perubahan tekanan | Tidak ada | Bersifat akut segera setelah terpajan | Tidak ada | Tidak ada | Sinus barotrauma akibat kerja |
+| 16. | Barotrauma Akibat Kerja (Mata, Saluran Cerna Saluran Napas, Kulit, Gigi)<br>ICD :<br>T70.2 + Y96 | Penyakit yang disebabkan oleh udara bertekanan atau udara yang didekompresi | Barotrauma (Mata, Saluran Cerna Saluran Napas, Kulit, Gigi) | a. Penerbang,<br>b. Awak kabin<br>c. Atlet dirgantara,<br>d. Penyelam,<br>e. Tenaga kesehatan pendamping ruang udara Hypobarik dan Hyperbarik (TOHB),<br>f. Pekerja di bawah tanah (Compressed Air Worker /CAW),<br>g. Tenaga kesehatan evakuasi medis udara | Perubahan tekanan | Tidak ada | Bersifat akut segera setelah terpajan | Tidak ada | Tidak ada | Barotrauma Akibat Kerja (Mata, Saluran Cerna Saluran Napas, Kulit, Gigi) |
+| 17. | Penyakit Dekompresi Akibat Kerja (Caisson Disease Akibat Kerja)<br>ICD :<br>T70.3 + Y96 | Penyakit yang disebabkan oleh udara bertekanan atau udara yang didekompresi | Penyakit Dekompresi (Caisson Disease) | a. Penerbang,<br>b. Awak kabin<br>c. Atlet dirgantara,<br>d. Penyelam,<br>e. Tenaga kesehatan pendamping ruang udara Hypobarik dan Hyperbarik (TOHB),<br>f. Pekerja di bawah tanah (Compressed Air Worker /CAW),<br>g. Tenaga kesehatan evakuasi medis udara | Perubahan tekanan | Tidak ada | Bersifat akut segera setelah terpajan | Tidak ada | Tidak ada | Penyakit Dekompresi Akibat Kerja (Caisson Disease Akibat Kerja) |
+| 18. | Hepatitis B Akibat Kerja<br>ICD :<br>B16.9 + Y96 | Penyakit yang disebabkan oleh faktor biologi dan penyakit infeksi atau parasit, virus hepatitis | Hepatitis B Akut | a. Tenaga kesehatan yang merawat pasien<br>b. Tenaga laboratorium | Virus Hepatitis B dari darah dan/ cairan tubuh yang terinfeksi | Pernah mengalami needle stick injury atau terkena benda tajam terkontaminasi pasien Hepatitis B | Kurang dari 6 bulan | Tidak ada riwayat Hepatitis B sebelumnya (Pemeriksaan sebelumnya negatif) | Tidak ada riwayat transfusi darah | Hepatitis B Akibat Kerja |
+| 19. | Hepatitis C Akibat Kerja<br>ICD :<br>B17.1 + Y96 | Penyakit yang disebabkan oleh faktor biologi dan penyakit infeksi atau parasit, virus hepatitis | Hepatitis C Akut | a. Tenaga kesehatan yang merawat pasien<br>b. Tenaga laboratorium | Virus Hepatitis C dari darah/ cairan tubuh yang terinfeksi | Pernah mengalami needle stick injury atau terkena benda tajam terkontaminasi pasien Hepatitis C | Kurang dari 6 bulan | Tidak ada riwayat Hepatitis C sebelumnya (Pemeriksaan sebelumnya negatif) | Tidak ada riwayat transfusi darah | Hepatitis C Akibat Kerja |
+| 20. | Mesothelioma Akibat Kerja<br>ICD :<br>C45.0 + Y96 | Penyakit kanker akibat kerja disebabkan oleh asbestos | Mesothelioma pleura | a. Pekerja pada industri asbes<br>b. Pekerja konstruksi<br>c. Pekerja bengkel otomotif | Asbes | Tidak ada | Masa laten > 15 tahun, durasi pajanan tidak berpengaruh | Tidak ada | Tidak ada riwayat menggunakan atap asbes di luar tempat kerja, Tidak tinggal di area sekitar industri asbes | Mesothelioma pleura Akibat Kerja |
+| 21. | Asbestosis Akibat Kerja<br>ICD :<br>J61 + Y96 | Pneumokoniosis yang disebabkan oleh debu mineral pembentuk jaringan parut asbestos | Pneumoconiosis karena asbes dan serat mineral lainnya / Asbestosis | a. Pekerja pada industri asbes,<br>b. Pekerja konstruksi,<br>c. Pekerja bengkel automotif, | Asbes | Pleural plaque | Masa laten > 15 tahun, durasi pajanan minimal 15 tahun | Tidak ada | Tidak ada riwayat menggunakan atap asbes di luar tempat kerja, Tidak tinggal di area sekitar industri asbes | Asbestosis Akibat Kerja |
+| 22. | COVID-19 Akibat Kerja | Faktor biologi lain di tempat kerja dimana ada hubungan langsung antara paparan faktor biologi yang muncul akibat aktivitas pekerjaan dengan penyakit yang dialami oleh pekerja, yang dapat dibuktikan secara ilmiah dengan menggunakan metode yang tepat. | COVID-19<br>a. Konfirmasi<br>b. Probable | a. Tenaga kesehatan yang melayani/merawat/kontak dengan pasien COVID-19 (konfirmasi/probable/suspek)<br>b. Tenaga kesehatan/petugas laboratorium yang memeriksa spesimen<br>c. pasien COVID-19 (konfirmasi/probable/suspek)<br>d. Tenaga non kesehatan di fasilitas kesehatan yang kontak dengan<br>e. pasien COVID-19 (mengantar pasien, membersihkan<br>f. ruangan di tempat perawatan pasien COVID-19 (konfirmasi/probable/suspek)<br>g. Tenaga kesehatan/tenaga non kesehatan yang melakukan tugas di luar area<br>h. fasilitas kesehatan dalam rangka penanganan<br>i. COVID-19 (petugas penyelidikan epidemiologi/tracing, petugas<br>j. ambulans, petugas pemulasaran jenazah dan lain-lain). | Coronavirus SARS-COV-2 yang bersumber dari pasien dan pengunjung fasyankes yang berstatus COVID-19 | - | Gejala muncul dalam < 14 hari sejak kontak dengan pasien COVID-19 atau kontak dengan spesimen pasien COVID-19 (pada kasus ekstrim dapat terjadi lebih dari 14 hari). | Tidak ada | a. Dalam kurun waktu < 14 hari sebelum sakit tidak ada keluarga satu rumah/kontak dengan kerabat dekat di luar tempat kerja yang berstatus COVID-19 (konfirmasi/probable/suspek), atau<br>b. Tidak ada riwayat bepergian ke luar negeri/daerah terjangkit dalam waktu < 14 hari sebelum sakit. | COVID-19 Akibat Kerja |
+
+Beberapa Contoh Penyakit yang Dapat Menjadi Dugaan Penyakit Akibat Kerja:
+
+1. Penyakit Yang Disebabkan Pajanan Faktor Yang Timbul Dari Aktivitas Pekerjaan
+
+a. Penyakit yang disebabkan oleh faktor biologi dan penyakit infeksi atau parasite
+
+| No. | Penyakit | Agen | Pekerjaan / Industri | Keterangan |
+|---|---|---|---|---|
+| 1. | Tuberkulosis paru<br><br>Tuberkulosis Nervous dan organ lain<br><br>Milier tuberculosis | Mycobacterium tuberculosis dari manusia yang terinfeksi | Pekerja kesehatan, Laboratorium medis | Tuberkulosis pada tenaga kesehatan namun belum memenuhi kriteria 7 langkah diagnosa penyakit akibat kerja yang spesifik pada pekerjaan tertentu. |
+| | | Mycobacterium bovis dari hewan yang terinfeksi | Pekerjaan rumah potong hewan, Pekerja hewan | Tuberkulosis bovis pada pekerja rumah potong hewan dan pekerjaan terkait hewan yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 2. | Anthrax | Bacillus anthracis dari produk hewani | Pertanian Peternakan Bekerja di rumah potong hewan, Pekerjaan terkait kedokteran hewan, Pekerjaan laboratorium binatang | Anthrax pada petani, peternak, pekerja rumah potong hewan, dokter hewan, petugas lab hewan yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja |
+| 3. | Brucellosis | Brucella spesies dari ternak | Pertanian Peternakan, Bekerja yang melibatkan hewan, Pekerjaan rumah potong hewan, Pekerjaan laboratorium hewan | Brucellosis pada petani, peternak, pekerja rumah potong hewan, petugas lab hewan yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 4. | Erysipeloid<br>Cutaneous erysipeloid | Erysipelothrix rhusiopathiae dari hewan yang terinfeksi | Pertanian dan peternakan pekerjaan rumah potong hewan, pekerjaan pengolahan daging dan pekerjaan lain yang melibatkan kontak dengan babi, sapi, unggas atau ikan. | Erysipeloid pada petani, peternak, pekerja rumah potong hewan, penjual daging yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 5. | Leptospirosis | Interrogans Leptospira dari hewan (terutama tikus), urin hewan atau tanah yang tercemar | Pertanian Peternakan Pekerjaan rumah potong hewan, Pekerjaan susu, Pekerjaan pengolahan daging, Bekerja dengan kontak dengan tanah yang terkontaminasi. | Leptospirosis pada petani, peternak, pekerja rumah potong hewan, penjual daging yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 6. | Tetanus | Clostridium tetani dari tanah, limbah atau hewan melalui luka yang dalam dan kotor | Pertanian dan kerja militer, pekerjaan konstruksi, pekerjaan mengelola limbah. | Tetanus pada petani, tentara, pekerjan konstruksi, pekerja pengelola limbah yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 7. | Rabies | Virus biasanya dari gigitan hewan liar atau domestic yang terinfeksi | Peternakan Pekerjaan yang melibatkan hewan, Pekerjaan laboratorium hewan, Pengelola hewan, Pekerja satwa liar | Rabies pada peternak, dokter hewan, petugas lab hewan, pekerja pengelola hewan, pekerja satwa liar yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 8. | Varicella | Varicella zoster virus dari manusia | Pekerja perawatan kesehatan | Varicella pada tenaga kesehatan namun belum memenuhi kriteria 7 langkah diagnosa penyakit akibat kerja yang spesifik pada pekerjaan tertentu. |
+| 9. | Campak | Virus dari manusia | Pekerja perawatan Kesehatan | Campak pada tenaga kesehatan yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 10. | Hepatitis B akut | Virus hepatitis B dari darah yang terinfeksi | Pekerja perawatan kesehatan Pekerjaan laboratorium | Hepatitis B akut pada tenaga kesehatan, petugas lab, namun belum memenuhi kriteria 7 langkah diagnosa penyakit akibat kerja yang spesifik pada pekerjaan tertentu. |
+| 11. | Hepatitis C akut | Virus hepatitis C dari darah yang terinfeksi | Perawatan kesehatan dan pekerjaan laboratorium. | Hepatitis virus C akut pada tenaga kesehatan, petugas lab yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 12. | Hepatitis E akut | Virus hepatitis E dari darah yangterinfeksi | Pekerja perawatan kesehatan Pekerjaan laboratorium | Hepatitis virus E akut pada tenaga kesehatan, petugas lab yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 13. | Penyakit Human immunodeficiency Virus (HIV) dan AIDS | Virus Human Immunodeficiency dari darah yang terinfeksi | Pekerja perawatan kesehatan Pekerjaan laboratorium | Penyakit HIV AIDS pada tenaga kesehatan, petugas lab yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 14. | Histoplasmosis | Histoplasma capsulatum dari tanah, burung atau kotoran kelelawar | Pekerja pertanian Bekerja dengan unggas Pekerjaan laboratorium | Histoplasmosis pada petani, pekerja unggas, petugas lab hewan yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 15. | Sporotrichosis | Schenkii Sporothrix dari sisa-sisa tanaman, pohon dan tanaman | Pertanian Tukang kebun Pekerja toko bunga | Sporotrichosis pada petani, pekerja unggas, petugas lab hewan yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 16. | Toksoplasmosis | Toxoplasma gondii dari kucing (atau burung, domba, kambing, babi, sapi dll) | Pertanian, pekerjaan melibatkan hewan, pekerjaan rumah potong hewan, toko hewan peliharaan | Toksoplasmosis pada Pertanian, pekerjaan melibatkan hewan, pekerjaan rumah potong hewan, toko |
+
+| No. | Penyakit | Agen | Pekerjaan / Industri | Keterangan |
+|---|---|---|---|---|
+|  |  |  |  | hewan peliharaan yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 17. | Schistosomiasis | Schistosoma spesies dari kontak dengan air yang terkontaminasi | Pertanian, pengairan (misalnya pembangunan bendungan, bekerja dengan kolam irigasi dan kanal) | Schistosomiasis pada pekerja di pertanian dan pengairan di daerah epdidemis yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 18. | a. Pneumonitis hipersensitif akibat debu organik<br>b. Farmer's Lung<br>c. Bagassosis<br>d. Bird pelamun' s Lung<br>e. Suberosis<br>f. Maltworker' s Lung<br>g. Jamur-pekerja' s Lung<br>h. Maple-kulit-stripper ' s Lung<br>i. Air-conditioner dan humidifier' s Lung<br>j. Pneumonitis hipersensitif akibat debu organik lainnya | Pneumonitis hipersensitif dapat disebabkan jamur dari sumber yang berbeda atau debu organik lainnya | Pekerjaan yang melibatkan pajanan jamur atau spora jamur | Pneumonitis hipersensitif pada pekerjaan yang melibatkan pajanan jamur atau spora jamur yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 19. | Granuloma disorder of skin and subcutaneus tissue (*swimmer elbow*) | Mycobacterium marinum | Nelayan penyelam | Granuloma (*swimmer elbow*) pada nelayan penyelam yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+
+b. Penyakit yang disebabkan faktor kimia
+
+| No | Penyakit | Agen | Pekerjaan / Industri | Keterangan |
+|---|---|---|---|---|
+| 1. | Anemia hemolitik non-autoimun | Arsenik hidrida (arsine)<br>Naftalin<br>Tributyl timah<br>Trinitrotoluena | Proses elektrolisis<br>Pengolahan mineral arsen<br>Industri kimia<br>Memproduksi dan menggunakan biosida<br>Industri bahan peledak. | Anemia hemolitik non-autoimun pada pekerja terpajan arsenik hidrida (arsine), naftalin, tributyl timah, trinitrotoluene yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 2. | Anemia aplastik karena agen eksternal | Benzene | Pekerjaan dengan pajanan benzena misalnya penggunaan pelarut mengandung benzene, industri minyak bumi, coke oven. | Anemia aplastik karena agen eksternal pada pekerja terpajan benzene dan radiasi pengion yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+|  |  | Radiasi pengion | Pekerjaan dengan pajanan radiasi pengion dari mesin x-ray, reaktor nuklir, pekerjaan yang melibatkan isotop | Anemia aplastik karena agen eksternal pada pekerja terpajan benzene dan radiasi pengion yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 3. | Anemia sideroplastik sekunder akibat obat dan toxin. | Timbal | Pertambangan timbal dan seng dan metalurgi, industri konstruksi, pipa, tanaman, pembuatan amunisi, pembuatan keramik atau kristal, pembuatan baterai berisi timbal, pengelesan dan pemotongan | Anemia sideroplastik sekunder akibat obat dan toxin pada pekerja terpajan timbal yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 4. | Agranulositosis | Benzene | Pekerjaan dengan pajanan benzena misalnya penggunaan pelarut mengandung benzene, industri minyak bumi, coke oven. | Agranulositosis pada pekerja terpajan benzene yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+|  |  | Radiasi pengion | Pekerjaan dengan pajanan radiasi pengion dari mesin x-ray, reaktor nuklir, pekerjaan yang melibatkan isotop. | Agranulositosis pada pekerja terpajan radiasi pengion yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 5. | Methaemoglobinaemia | Amino aromatik dan nitrocompounds | Industri Bahan peledak dan pewarna | Methaemoglobinaemia pada pekerja industri bahan peledak dan pewarna yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 6. | Parkinson sekunder karena penyebab eksternal lainnya | Mangan | Pertambangan dan pengolahan mangan, metalurgi, pembuatan baterai, pengelasan | Parkinson sekunder karena penyebab eksternal pada pekerja pertambangan dan pengolahan mangan, industri baterai, pekerja pengelasan yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 7. | Gangguan ekstrapiramidal lainnya | Merkuri dan senyawanya | Pekerja industri baterai, fungisida, pembuatan peralatan yang mengandung merkuri, penambang emas skala kecil. | Gangguan ekstrapiramidal lainnya pada pekerja industri baterai, fungisida, penembang emas skala kecil yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 8. | Polineuropati karena agen beracun lainnya | Arsen dan yang Senyawa Acrylamide, karbon disulfida, etilen oksida, N-Hexane dan Metil n, butil keton, Pb, merkuri, Organophosphorous.<br>Radiasi | Pertambangan arsen, peleburan tembaga, produksi dan penggunaan pestisida, herbisida dan insektisida yang mengandung arsen, tanning penyamakan, pembuatan kaca, industri plastic, Rayon manufaktur, dan karet. Pekerjaan laboratorium, pekerjaan melibatkan Etilena oksida, Penggunaan n-heksana atau metil n, pelarut butil keton | Polineuropati karena agen beracun lainnya pada pekerja pertambangan arsen, peleburan tembaga, produksi dan penggunaan pestisida, herbisida dan insektisida yang mengandung arsen, tanning penyamakan, pembuatan kaca, industri plastic, Rayon manufaktur, dan karet. Pekerjaan laboratorium, pekerjaan melibatkan Etilena oksida, Penggunaan n-heksana atau metil n, pelarut butil keton yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 9. | Ensefalopati toksik | Pb, merkuri, pelarut seperti toluene, xylene, styrene, pentane, white spirit, 1,1,2, trichlorethane | Pertambangan timah dan seng Industri konstruksi pipa, Pembuatan amunisi, Pembuatan keramik atau kristal, Pembuatan baterai mengandung timbal, pengelasan dan pemotongan, produksi elektrolit klorin, produksi baterai, pembuatan fungisida, industri merkuri, Pekerjaan dengan pajanan pelarut. | Ensefalopati toksik pada pekerja pertambangan timah dan seng, industri konstruksi, pipa, pembuatan amunisi, pembuatan keramik atau kristal, pembuatan baterai mengandung timbal, pengelasan dan pemotongan, produksi elektrolit klorin, produksi baterai, pembuatan fungisida, industri merkuri, Pekerjaan dengan pajanan pelarut yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja |
+| 10. | Konjungtivitis | Banyak alergen yang disebutkan dalam asma kerja dan rhinitis kerja juga dapat menyebabkan konjungtivitis kerja | Lihat asma kerja |  |
+| 11. | Tubulointerstitial dan tubular nefropati disebabkan oleh berat logam. | kadmium, karbon tetraklorida, trichloroethylene | Industri manufaktur pewarna/pigmen, baterai nikel-kadmium, elektro plating, industri plastic, dengan eksposur, pelarut yang mengandung hidrokarbon terhalogenasi | Tubulointerstitial dan tubular nefropati disebabkan oleh berat logam pada pekerja industri manufaktur pewarna/pigmen, baterai nikel-kadmium, elektro plating, industri plastic, dengan eksposur, pelarut yang mengandung hidrokarbon terhalogenasi yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 12. | Efek toksik dari tembakau dan nikotin (*Green Tobacco Sickness*) | Tembakau, nikotin | Petani tembakau, pekerja tepajan daun tembakau lainnya. | Efek toksik dari tembakau dan nikotin pada petani tembakau, pekerja terpajan daun tembakau lainnya yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+
+c. Penyakit yang disebabkan faktor fisika
+
+| No. | Penyakit | Agen | Pekerjaan / Industri | Keterangan |
+|---|---|---|---|---|
+| 1. | Noise induced hearing loss (NIHL) | kebisingan yang berlebihan | Berbagai industri dan pekerjaan | NIHL pada pekerja terpapar bising namun belum memenuhi kriteria 7 langkah diagnosa dalam penyakit akibat kerja yang spesifik pada pekerjaan tertentu. |
+| 2. | Sindrom mata kering | Kelembaban, suhu | Penerbang, pemandu lalu lintas udara | Sindrom mata kering pada penerbang. Pemandu lalu lintas udara yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 3. | Osteonecrosis in caisson disease | Tekanan udara tinggi | Penyelam, compressed air worker, attendance terapi oksigen hiperbarik. | Osteonecrosis in caisson disease pada penyelam, compressed air worker, attendance terapi oksigen hiperbarik yang memerlukan penetapan 7 langkah diagnosis penyakit akibat kerja. |
+| 4. | Toxic effect of carbon monoxide | Udara tekanan tinggi | Nelayan penyelam tradisional | Toxic effect of carbon monoxide pada nelayan penyelam tradisional |
+| 5. | Toxic effect of oxigen | Oksigen tekanan tinggi | Pekerja attendant terapi oksigen hiperbarik, penyelam sirkuit tertutup. | Toxic effect of oxygen pada pekerja attendant terapi oksigen hiperbarik, penyelam sirkuit tertutup |
+| 6. | Toxic effect of nitrogen | Udara tekanan tinggi | Penyelam, compressed air worker, pekerja attendant terapi oksigen hiperbarik | Toxic effect of nitrogen pada penyelam, compressed air worker, pekerja attendant terapi oksigen hiperbarik |
+| 7. | Malignan melanoma of skin | UV | Nelayan, petani | Malignan melanoma of skin pada nelayan, petani yang memerlukan penetapan 7 langkah diagnosis penyakit akibat kerja. |
+| 8. | Akut mieloblastik leukemia | Hidrocarbon aromatic | Anak buah kapal, nelayan, pekerja anjungan lepas kapal. | Akut mieloblastik leukemia pada anak buah kapal, nelayan, pekerja anjungan lepas kapal yang memerlukan penetapan 7 langkah diagnosis penyakit akibat kerja. |
+| 9. | Keratitis superfisial tanpa konjungtivitis (photokeratitis) | Radiasi UV | Pekerjaan dengan pajanan radiasi UV, seperti pengelasan, | Keratitis superfisial tanpa konjungtivitis (photokeratitis) pada pekerja pengelasan namun belum memenuhi kriteria 7 langkah diagnosa dalam penyakit akibat kerja yang spesifik pada pekerjaan tertentu. |
+| 10. | Katarak | Ultra Violet, Infrared, Microwave, Radiasi Pengion, TrinitrotoluenaNaftalin, Dinitrofenol, dinitro-kresol, Ethylene oxide | Teknisi microwave dan radar<br>Pekerjaan dengan pajanan radiasi pengion dari mesin x-ray,<br>Reaktor nuklir, pekerjaan yang melibatkan isotope<br>Pandai Besi,<br>Blower kaca,<br>Petani,<br>Nelayan<br>Pajanan laser industri explosives industri<br>Industri kimia<br>Bahan peledak, pewarna, herbisida dan pestisida industri Ethylene operator sterilisasi oksida | Katarak pada pekerja dengan pajanan radiasi pengion dari mesin x-ray, teknisi radar dan microwave, pekerja di reaktor nuklir, pandai besi, pekerja blower kaca, pekerja lain terpajan infrared namun belum memenuhi kriteria 7 langkah diagnosa penyakit akibat kerja yang spesifik pada pekerjaan tertentu. |
+| 11. | Nistagmus | Kegelapan/ pencahayaan kurang | Penambang | Nistagmus pada penambang. |
+
+2. Penyakit Berdasarkan Sistem Target Organ
+
+a. Penyakit saluran pernafasan
+
+| No. | Penyakit | Agen | Pekerjaan / Industri | Keterangan |
+|---|---|---|---|---|
+| 1. | Coalworker's pneumoconiosis | debu batu bara | Penambang batubara | Pneumoconiosis pada penambang batubara yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 2. | Pneumoconiosis karena asbes dan serat mineral lainnya (Asbestosis) | Asbes | Industri asbes dan pengguna, penambang asbes, (tambang misalnya asbes dan pertambangan, industri yang menggunakan produk asbes, pekerjaan isolasi, pekerjaan konstruksi, kerja galangan kapal, kerja di bengkel, pekerjaan yang melibatkan pemindahan bahan yang mengandung asbes. | Asbestosis pada pekerja pada industri terkait asbes, konstruksi, bengkel aotomotif di luar kriteria penyakit akibat kerja yang spesifik pada pekerjaan tertentu dan memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 3. | Pneumoconiosis akibat debu yang mengandung silika (Silikosis)<br>Pneumokoniosis akibat debu bedak | Talk<br>Silika | Pekerja pengolahan bedak, pertambangan silika, industri kosmetik, penggalian, pengecoran, pasir peledakan, pekerjaan konstruksi, pekerjaan yang melibatkan penggilingan, pengeboran atau terputusnya silika yang mengandung batu, keramik dan pembuatan kaca | Pneumoconiosis (silikosis) pada pekerja pengolahan bedak, keramik, kaca dan silika yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 4. | Pneumoconiosis karena debu anorganik lainnya.<br>• Aluminosis (paru-paru)<br>• Bauksit fibrosis (paru-paru) | Aluminium<br>Bauksit | Pembuatan dan pengolahan aluminium dan bauksit | Pneumokoniosis pada pekerja pembuatan dan pengolahan aluminium dan bauksit yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 5. | Asma | Isosianat, tepung dan debu biji-bijian Epitel dan ekskresi hewan, debu kayu, debu Tanaman, pewarna reaktif, Persulfates, Lateks (karet alam), | pekerjaan kimia, penyemprot lukisan, pembuatan busa poliuretan, penggunaan perekat polyurethane- , pertanian, pekerja laboratorium, tukang kayu, Pekerjaan dengan pajanan debu dari tanaman, pencelup Tekstil, penata rambut, pekerjaan perawatan kesehatan | Asma pada pekerja yang menggunakan polyurethane, pembuat roti, kue dan makanan lain yang mengandung tepung, pekerja pada pembuatan deterjen bubuk, pekerja laundry terpajan deterjen bubuk, pekerja meubel, pedagang bunga namun belum memenuhi kriteria 7 langkah diagnosa dalam penyakit akibat kerja yang spesifik pada pekerjaan tertentu. |
+| 6. | Bisinosis | Kapas, rami, dan debu sintetis cotton- debu rami, debu organik, seperti debu gandum, debu yang berasal dari hewan, jamur atau debu mikroba lainnya. | Pekerja industri kapas, Bekerja dengan pajanan debu organik (misalnya pekerja pertanian) | Bisinosis pada pekerja industri kapas, pekerja dengan pajanan debu organik yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+
+b. Penyakit kulit
+
+| No. | Penyakit | Agen | Pekerjaan / Industri | Keterangan |
+|---|---|---|---|---|
+| 1. | Urtikaria kontak | Lateks (karet alam) produk makanan (tepung, buah-buahan, sayuran, epitel hewan. | pekerja kesehatan, pembuatan produk makanan, pekerja laboratorium, agriculture. | Urtikaria kontak pada pekerja kesehatan, pembuatan produk makanan, pekerja laboratorium, agriculture yang memerlukan penetapan 7 langkah diagnosis penyakit akibat kerja. |
+| 2. | Radiodermatitis akut dan kronis. | Radiasi pengion | Pekerjaan dengan pajanan radiasi pengion dari mesin x-ray, reaktor nuklir Pekerjaan yang melibatkan isotop | Radiodermatitis akut dan kronis pada pekerja radiasi pengion yang memerlukan penetapan 7 langkah diagnosis penyakit akibat kerja. |
+| 3. | Acne | Chloracne: hidrokarbon aromatik terhalogenasi (misalnya Polychlorinated biphenyls, PCB)<br>Lainnya kimia diinduksi jerawat: Aspal, Creosote, Minyak, Grease, pitch, Tar | Industri Pestisida dan herbisida, bekerja dengan kondensor dan transformer, Penyulingan minyak, pekerjaan aspal | Acne pada pekerja menggunakan pestisida, herbisida, minyak dan aspal yang memerlukan penentuan 7 langkah penyakit akibat kerja. |
+| 4. | Dermatitis kontak alergi kelompok agen penyebab utama.<br>... karena logam<br>... karena perekat<br>... karena kosmetik<br>... karena obat kontak dengan kulit<br>... karena pewarna<br>... karena produk kimia lainnya<br>... karena makanan kena kulit<br>... karena tanaman, kecuali makanan<br>... karena agen lain | Antibiotik, Pengawet, Tanaman dan pohon, Antiseptik, produk karet, pewarna, Perekat dan agen bonding, Logam | Berbagai pekerjaan dalam pembuatan dan penggunaan dari masing-masing agen penyebab | Dermatitis kontak alergi pada pekerja logam, pembuat sepatu, penata rambut, tekstil di bagian pewarnaan, penyadap karet, pekerja yang menggunakan sarung tangan karet, penyamak kulit, pekerja sektor kesehatan namun belum memenuhi kriteria 7 langkah diagnosa dalam penyakit akibat kerja yang spesifik pada pekerjaan tertentu. |
+| 5. | Dermatitis kontak iritan kelompok agen penyebab utama.<br>... karena deterjen<br>... karena minyak dan gemuk<br>... karena pelarut<br>... karena kosmetik<br>... karena obat kontak dengan kulit<br>... karena produk kimia lainnya<br>... karena makanan kena kulit<br>... karena tanaman, kecuali makanan<br>... karena agen lain | Sabun / Deterjen, Pelarut, Minyak dan pelumas, produk minyak bumi, Asam,alkali, Semen, garam logam, terak dan kaca wol | Berbagai pekerjaan dalam pembuatan dan penggunaan dari masing-masing agen penyebab | Dermatitis kontak iritan pada pekerja yang menggunakan bahan yang bersifat iritan seperti pekerja bangunan kontak dengan semen [tidak terbaca], penata rambut, pekerja di lingkungan basah (*wet workers*) seperti nelayan, penjual ikan namun belum memenuhi kriteria 7 langkah diagnosa dalam penyakit akibat kerja yang spesifik pada pekerjaan tertentu. |
+
+c. Gangguan otot dan rangka
+
+| No. | Penyakit | Agen | Pekerjaan / Industri | Keterangan |
+|---|---|---|---|---|
+| 1. | Polineuropati lainnya | Getaran (misalnya tangan) | Pekerja menggunakan alat kerja yang bergetar | Polineuropati lainnya pada pekerja yang menggunakan alat kerja bergetar yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 2. | Carpal tunnel syndrome | Pekerjaan berulang-ulang, getaran dan postur ekstrim pergelangan tangan. terutama kombinasi dari risiko tersebut | Pekerjaan yang melibatkan gerakan berulang dan membutuhkan kekuatan, bekerja dengan alat yang menimbulkan getaran, pekerjaan melibatkan postur ekstrim pergelangan tangan, misalnya pengolah daging, unggas dan ikan, pekerja penggergajian, pekerja konstruksi | Carpal tunnel syndrome pada pekerja yang melibatkan gerakan berulang dan membutuhkan kekuatan, bekerja dengan alat yang menimbulkan getaran, pekerjaan melibatkan postur ekstrim pergelangan tangan, misalnya pengolah daging, unggas dan ikan, pekerja penggergajian, pekerja konstruksi yang belum memenuhi kriteria 7 langkah diagnosa penyakit akibat kerja yang spesifik pada pekerjaan tertentu. |
+| 3. | Raynaud's sindrom | Getaran | Lumberjacks, penebang kayu, penggiling, pengebor batu, pemotong batu, operator bor. | Raynaud's sindrom pada pekerja lumberjacks, penebang kayu, penggiling, pengebor batu, pemotong batu, operator bor yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 4. | Sinovitis dan tenosinovitis Radial styloid tenosynovitis (de Quervain) | Gerakan berulang, pengerahan tenaga dengan kekuatan dan postur ekstrim pergelangan tangan. Terutama kombinasi faktor-faktor risiko. | Pekerjaan yang melibatkan gerakan berulang dan membutuhkan kekuatan, bekerja dengan alat yang menimbulkan getaran, pekerjaan melibatkan postur ekstrim pergelangan tangan, misalnya pengolah daging, unggas dan ikan, pekerja penggergajian, pekerja konstruksi dan pertukangan, perakitan elektronik, pekerjaan tekstil | Sinovitis dan tenosinovitis Radial styloid tenosynovitis (de Quervain) pada pekerja yang menggunakan alat yang menimbulkan getaran dan postur ekstrim pergelangan tangan, misalnya pengolah daging, unggas dan ikan, pekerja penggergajian, konstruksi. perakitan elektronik, industri tekstil yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 5. | Medial epicondylitis<br>Lateral epicondylitis | Gerakan kerja menggunakan otot secara kuat dan berulang-ulang | Pekerja konstruksi installator, Tukang atap dan Tukang batu, Pemotong daging, Pengepakan, Pekerjaan lain yang melibatkan gerakan berulang dan kuat | Medial epicondylitis, lateral epicondilytis pada pekerja konstruksi, tukang batu, pemotong daging yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+
+d. Gangguan mental dan perilaku
+
+1) Gangguan stress pasca trauma
+
+2) Gangguan mental dan perilaku lain
+
+3. Penyakit Kanker Akibat Kerja
+
+| No. | Penyakit | Agen | Pekerjaan / Industri | Keterangan |
+|---|---|---|---|---|
+| 1. | Angiosarkoma hati | Vinil klorida, monomer | Pembuatan vinil klorida, Industri polimerisasi vinil klorida | Angiosarkoma hati pada pekerja pembuatan dan polimerisasi vinil klorida yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 2. | Karsinoma rongga hidung | Debu kayu, Senyawa Chromium (VI), Senyawa Nikel | Pembuat furniture kayu, Industri pelapisan logam, pembuatan kromium, pigmen/pewarna, Industri peleburan nikel, pemurnian baja, industri pembuatan baterai. | Karsinoma rongga hidung pada pekerja pembuat furniture kayu, industri pelapisan logam, pembuatan kromium, pembuatan pigmen /pewarna, peleburan nikel, pemurnian baja, industri pembuatan baterai yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 3. | Karsinoma laring | Asbestos | Industri asbes | Karsinoma laring pada pekerja industri asbes yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 4. | Karsinoma tulang dan tulang rawan artikular | Radiasi pengion | Pekerjaan dengan pajanan radiasi pengion dari mesin x-ray, reaktor nuklir, pekerjaan yang melibatkan isotop | Karsinoma tulang dan tulang rawan articular pada pekerja dengan pajanan radiasi pengion yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 5. | Karsinoma bronkus dan paru-paru | Asbes<br>Arsen dan Senyawa nya<br>Senyawa Chromium VI<br>Senyawa Nikel<br>Radon dan turunanya<br>Silica<br>Soots<br>Cadmium<br>Bis- (kloro- metil) eter<br>berilium | Industri asbes<br>Pertambangan arsen, peleburan tembaga, produksi dan penggunaan pestisida arsenik, herbisida dan insektisida,<br>Tanning, produsen kromium<br>Pelapisan logam pewarna / manufaktur pigmen nikel<br>Pengolahan bijih dan produk radioaktif, industri kedirgantaraan, industri nuklir.<br>Penambangan bawah tanah, Pertambangan, penggalian, pengecoran, peledakan pasir, pekerjaan konstruksi, pekerjaan yang melibatkan penggilingan, pengeboran atau terputusnya silika yang mengandung batu, keramik dan pembuatan kaca<br>Peleburan dan pemurnian, stainless steel<br>Produksi dan pembuatan baterai nikel-kadmium, pewarna dan pigmen manufaktur, cerobong asap menyapu, jalan paving, isolasi.<br>Industri kimia<br>Ekstraksi berilium dan metalurgi, | Karsinoma bronkus dan paru-paru pada pekerja industri asbes, arsen,tembaga, pestisida arsenik, herbisida, insektisida, tanning, kaca, kromium, nikel, kadmium, pelapisan/pewarnaan logam, nikel, baja, pembuatan baterai, radioaktif yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 6. | Karsinoma sel –squamous, non melanoma | Arsen<br>Sisa produk dari penyulingan batubara: jelaga, tar, pitch, minyak mineral<br>Radiasi pengion | Pertambangan arsen, peleburan tembaga, produksi dan penggunaan pestisida yang mengandung arsen, herbisida dan insektisida, penyamakan, pembuatan kaca<br>Manufaktur pewarna, cerobong asap menyapu, pekerja di trotoar jalan.<br>Pekerjaan dengan pajanan radiasi pengion dari mesin x-ray, reaktor nuklir, pekerjaan yang melibatkan isotop | Karsinoma sel –squamous, non melanoma pada pekerja pertambangan arsen, peleburan tembaga, produksi dan penggunaan pestisida yang mengandung arsen, herbisida dan insektisida, penyamakan, pembuatan kaca, manufaktur pewarna, cerobong asap menyapu, pekerja di trotoar jalan, pekerjaan dengan pajanan radiasi pengion dari mesin x-ray, reaktor nuklir, pekerjaan yang melibatkan isotop yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 7. | Mesothelioma | Asbestos | Industri asbes dan pengguna, penambang asbes, (tambang misalnya asbes dan pertambangan, industri yang menggunakan produk asbes, pekerjaan insulasi, pekerjaan konstruksi, kerja galangan kapal, kerja di bengkel, pekerjaan yang melibatkan pemindahan bahan yang mengandung asbes. | Mesothelioma pada pekerja asbes dan yang terkait asbes namun belum memenuhi kriteria 7 langkah diagnosa penyakit  akibat kerja yang spesifik pada pekerjaan tertentu. |
+| 8. | Karsinoma kandung kemih | Amina aromatic | Pekerja di industri karet dan pewarna. | Karsinoma kandung kemih pada pekerja di industri karet dan pewarnaan yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
+| 9. | Limfoid leukemia<br>Myeloid leukemia<br>Leukemia lain dari jenis sel tertentu | Radiasi pengion<br>Benzene | Pekerjaan dengan pajanan radiasi pengion dari mesin x-ray, reaktor nuklir, pekerjaan yang melibatkan isotop.<br>Pekerjaan dengan pajanan benzena, misalnya coke oven, penggunaan pelarut yang mengandung benzene. | Limfoid leukemia, Myeloid leukemia, Leukemia lain dari jenis sel tertentu pada pekerja yang terpajan radiasi pengion dan benzene yang memerlukan penentuan 7 langkah diagnosis penyakit akibat kerja. |
 
 ## BAB IV — TATALAKSANA DAN RUJUKAN PENYAKIT AKIBAT KERJA
 
@@ -786,4 +934,547 @@ ttd.
 
 BUDI G. SADIKIN
 
-*Formulir-formulir lampiran (halaman 66–73) belum dikonversi. Lihat PDF sumber.*
+Form A
+
+> **FORMULIR**
+>
+> **STATUS MEDIS PENYAKIT AKIBAT KERJA**
+>
+> | | |
+> |---|---|
+> | No. Rekam Medis: | Praktik Mandiri / Klinik / Puskesmas / RS : |
+> | Nama: | Jenis Kelamin: 1. Laki-laki 2. Perempuan |
+> | Alamat : | Tempat/tanggal lahir: |
+> | Pekerjaan: Nama Perusahaan: Jenis Industri: | Pendidikan (lingkari) 1. tamat SD 2. tamat SMP 3. tamat SMA 4. D3/ Akademi 5. S1 6. S2/S3 |
+>
+> Kepesertaan Jaminan : (lingkari)
+>
+> 1. BPJS Kesehatan
+>
+> 2. BPJS Ketenagakerjaan / Taspen/ ASABRI
+>
+> 3. Lainnya ....
+>
+> 4. Tidak ada
+>
+> **I.** DIAGNOSIS KLINIS - Langkah 1
+>
+> **A.** Anamnesis
+>
+> Keluhan utama
+>
+> (*termasuk keluhan yang masih dirasakan pada kunjungan ulangan,* harapan kekhawatiran, persepsi pasien mengenai keluhan/penyakit )
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> Riwayat penyakit, riwayat penyakit keluarga *(yang terkait)*
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> **B.** Temuan Klinis (pemeriksaan fisik, pemeriksaan penunjang, dan data obyektif lainnya)
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> **C.** Diagnosis Klinis
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> **D.** Diagnosis Diferensial (jika ada)
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> **II.** DIAGNOSIS OKUPASI
+>
+> **A.** Apakah Terdapat Pajanan Yang Dialami Pekerja di Tempat Kerja – Langkah 2
+>
+> **1.** Tuliskan secara rinci jenis pekerjaan saat ini dan pekerjaan dahulu (termasuk tempat kerja dan lama/masa kerja)
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> **2.** Uraian tugas/pekerjaan
+>
+> (cara /proses bekerja yang dianggap berisiko untuk terjadinya keluhan, bahan/material yang dipergunakan, Alat Pelindung Diri yang dipergunakan)
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> **3.** Pajanan / Hazard / Agen Yang Terkait dengan Diagnosis Klinis
+>
+> (*hazard* fisika, kimia, biologi, ergonomi dan psikososial yang dialami saat bekerja)
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> **B.** Apakah Ada Hubungan Antara Pajanan Dengan Diagnosis Klinis – Langkah 3
+>
+> (*evidence Based,* termasuk ditanyakan apakah keluhan berkurang saat libur atau keluhan bertambah setelah bekerja beberapa saat)
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> **C.** Apakah Besarnya Pajanan Cukup – Langkah 4
+>
+> (lama terpajan perhari, masa kerja, pemakaian alat pelindung diri, data lingkungan jika ada).
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> **D.** Apakah Ada Faktor Individu Yang Berperan – Langkah 5
+>
+> (singkirkan faktor individu yang menjadi faktor perancu)
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> **E.** Apakah Ada Faktor Lain di Luar Tempat Kerja – Langkah 6
+>
+> (singkirkan faktor lain di luar tempat kerja yang menjadi faktor perancu)
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> **F.** Diagnosis Penyakit Akibat Kerja – Langkah 7
+>
+> (ICD Penyakit Akibat Kerja)
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> I. TATALAKSANA
+>
+> **A.** Tatalaksana Medis
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> **B.** Tatalaksana Okupasi
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> **C.** Keterangan Rujuk (Jika dirujuk)
+>
+> ......................................................................................................
+>
+> ......................................................................................................
+>
+> Tanggal ...... Bulan ...... Tahun .........
+>
+> dr. ______________________________
+>
+> No. SIP.
+
+Form B
+
+> **SURAT KETERANGAN DOKTER**
+>
+> **Yang bertanda tangan di bawah ini,**
+>
+> Nama : dr.
+>
+> No.SIP :
+>
+> Fasyankes :
+>
+> **Adalah dokter yang menangani/merawat pasien,**
+>
+> Nama :
+>
+> Instansi Tempat Kerja/Perusahaan :
+>
+> Umur :
+>
+> NIK :
+>
+> No Kepesertaan : (BP. Jamsostek/Taspen/Asabri)\*
+>
+> Menyatakan bahwa pasien tersebut mengalami **PENYAKIT AKIBAT KERJA** dengan Diagnosa Penyakit Akibat Kerja ............................................................. atas dasar,
+>
+> **I.** **DIAGNOSIS KLINIS**
+>
+> (disertai hasil Lab/pemeriksaan penunjang mendukung diagnosis klinis)
+>
+> ..............................................................................................................
+>
+> ..............................................................................................................
+>
+> **II.** **PEKERJAAN**
+>
+> Uraian tugas/proses pekerjaan yang dianggap berisiko untuk terjadinya keluhan.
+>
+> ..............................................................................................................
+>
+> ..............................................................................................................
+>
+> ..............................................................................................................
+>
+> ..............................................................................................................
+>
+> **III.** **HUBUNGAN ANTARA PAJANAN/PEKERJAAN DENGAN DIAGNOSIS KLINIS**
+>
+> **A.** **Agen/Pajanan Yang Terkait dengan Diagnosis Klinis**
+>
+> ..............................................................................................................
+>
+> ..............................................................................................................
+>
+> **B.** **Lama/Besarnya Pajanan**
+>
+> (lama terpajan perhari, masa kerja, data lingkungan kerja jika ada)
+>
+> ..............................................................................................................
+>
+> ..............................................................................................................
+>
+> **IV.** **FAKTOR LAIN DI LUAR TEMPAT KERJA**
+>
+> **A.** **Faktor Individu**
+>
+> (Ada/tidak, faktor individu yang menjadi faktor perancu)
+>
+> ..............................................................................................................
+>
+> **B.** **Faktor Lain di Luar Tempat Kerja**
+>
+> (Ada/tidak, faktor lain di luar tempat kerja yang menjadi faktor perancu)
+>
+> ..............................................................................................................
+>
+> **V.** **TATALAKSANA**
+>
+> ▪ Tatalaksana Medis
+>
+> ..............................................................................................................
+>
+> ..............................................................................................................
+>
+> ▪ Tatalaksana Okupasi
+>
+> ..............................................................................................................
+>
+> ..............................................................................................................
+>
+> **VI.** **TINDAK LANJUT**
+>
+> Rujuk/Tidak\* (\*pilih salah satu)
+>
+> Tanggal ...... Bulan ...... Tahun .........
+>
+> dr. ______________________________
+>
+> No. SIP.
+>
+> \* Pilih salah satu
+
+Form C
+
+> Yth Pimpinan Instansi/Perusahaan ...................................
+>
+> di Tempat
+>
+> **SURAT REKOMENDASI DOKTER**
+>
+> **Yang bertanda tangan di bawah ini,**
+>
+> Nama : dr.
+>
+> No.SIP :
+>
+> Fasyankes :
+>
+> **Adalah dokter yang menangani/merawat pasien,**
+>
+> Nama :
+>
+> Umur :
+>
+> Instansi Tempat Kerja/Perusahaan :
+>
+> NIK :
+>
+> No Kepesertaan : (BP. Jamsostek/Taspen/Asabri)\*
+>
+> Menyatakan bahwa pasien tersebut mengalami **PENYAKIT AKIBAT KERJA** yang berkaitan dengan pajanan di tempat kerja berupa ..................................................., sehingga direkomendasikan agar,
+>
+> A. Bagi pasien
+>
+> B. Bagi Tempat Kerja
+>
+> Tanggal ...... Bulan ...... Tahun .........
+>
+> dr. ______________________________
+>
+> No. SIP.
+>
+> \*pilih salah satu
+
+Form D
+
+**FORMULIR LAPORAN TRIWULAN KESEHATAN PEKERJA**
+
+(Maret, Juni, September, Desember)
+
+Fasyankes :................................................
+
+Kecamatan :................................................
+
+Kabupaten/Kota :................................................
+
+Provinsi :................................................
+
+Bulan Pelaporan :................................................
+
+| No | Uraian | Jumlah Kasus\* | Jumlah Kunjungan | Keterangan\*\* |
+|---|---|---|---|---|
+| A | Kasus penyakit akibat kerja yang spesifik pada pekerjaan tertentu ; | | | |
+| | 1. TB Paru Akibat Kerja | | | |
+| | 2. Asma Akibat Kerja | | | |
+| | 3. Dermatitis kontak iritan akibat kerja | | | |
+| | 4. Dermatitis kontak alergi akibat kerja | | | |
+| | 5. Varicella Akibat Kerja | | | |
+| | 6. Carpal Tunnel Syndrom Akibat Kerja | | | |
+| | 7. Low Back Pain Akibat Kerja | | | |
+| | 8. Katarak Akibat Kerja | | | |
+| | 9. Keratitis Akibat Kerja | | | |
+| | 10. Rhinitis Akibat Kerja | | | |
+| | 11. Laringitis Akut Akivat Kerja | | | |
+| | 12. Tuli sensori neural akibat bising di tempat kerja. | | | |
+| | 13. HNP Akibat Kerja | | | |
+| | 14. Otitic barotrauma akibat kerja | | | |
+| | 15. Sinus barotrauma akibat kerja | | | |
+| | 16. Barotrauma Akibat Kerja | | | |
+| | 17. Penyakit Dekompresi Akibat Kerja | | | |
+| | 18. Hepatitis B Akibat kerja | | | |
+| | 19. Hepatitis C Akibat kerja | | | |
+| | 20. Mesothelioma Akibat Kerja | | | |
+| | 21. Asbestosis Akibat Kerja | | | |
+| | 22. COVID-19 Akibat Kerja | | | |
+| | 23. Penyakit Akibat Kerja Lainnya | | | |
+| | TOTAL | | | |
+| B | Kasus diduga penyakit akibat kerja | | | |
+| C | Kasus kecelakaan kerja | | | |
+| | 1. Kecelakaan kerja di jalan raya | | | |
+| | 2. Kecelakaan kerja bukan di jalan raya | | | |
+| | a. Cedera Kepala | | | |
+| | b. Cedera Ekstremitas Atas | | | |
+| | c. Cedera Ekstremitas Bawah | | | |
+| | d. Lainnya | | | |
+| | TOTAL | | | |
+| | 3. *Needle Stick Injury* | | | |
+
+\* kasus baru
+
+\*\* Jika diperlukan keterangan nama tempat kerja
+
+Mengetahui,
+
+Pimpinan Fasyankes
+
+Nama ....................................
+
+Tanggal ......, Bulan .........., Tahun ..........
+
+Pengelola program/data
+
+Nama ........................................
+
+Tembusan (bagi FKTP selain Puskesmas) :
+
+1. Puskesmas ................................... (wilayah setempat)
+
+Form E
+
+**FORMULIR LAPORAN TRIWULAN KESEHATAN PEKERJA**
+
+(Maret, Juni, September, Desember)
+
+Dinas Kesehatan Kab/Kota :................................................
+
+Provinsi :................................................
+
+Bulan Pelaporan :................................................
+
+| No | Uraian | Jumlah Kasus\* | Jumlah Kunjungan | Keterangan\*\* |
+|---|---|---|---|---|
+| A | Kasus penyakit akibat kerja yang spesifik pada pekerjaan tertentu ; | | | |
+| | 1. TB Paru Akibat Kerja | | | |
+| | 2. Asma Akibat Kerja | | | |
+| | 3. Dermatitis kontak iritan akibat kerja | | | |
+| | 4. Dermatitis kontak alergi akibat kerja | | | |
+| | 5. Varicella Akibat Kerja | | | |
+| | 6. Carpal Tunnel Syndrom Akibat Kerja | | | |
+| | 7. Low Back Pain Akibat Kerja | | | |
+| | 8. Katarak Akibat Kerja | | | |
+| | 9. Keratitis Akibat Kerja | | | |
+| | 10. Rhinitis Akibat Kerja | | | |
+| | 11. Laringitis Akut Akivat Kerja | | | |
+| | 12. Tuli sensori neural akibat bising di tempat kerja. | | | |
+| | 13. HNP Akibat Kerja | | | |
+| | 14. Otitic barotrauma akibat kerja | | | |
+| | 15. Sinus barotrauma akibat kerja | | | |
+| | 16. Barotrauma Akibat Kerja | | | |
+| | 17. Penyakit Dekompresi Akibat Kerja | | | |
+| | 18. Hepatitis B Akibat kerja | | | |
+| | 19. Hepatitis C Akibat kerja | | | |
+| | 20. Mesothelioma Akibat Kerja | | | |
+| | 21. Asbestosis Akibat Kerja | | | |
+| | 22. COVID-19 Akibat Kerja | | | |
+| | 23. Penyakit Akibat Kerja Lainnya | | | |
+| | TOTAL | | | |
+| B | Kasus diduga penyakit akibat kerja | | | |
+| C | Kasus kecelakaan kerja | | | |
+| | 1. Kecelakaan kerja di jalan raya | | | |
+| | 2. Kecelakaan kerja bukan di jalan raya | | | |
+| | a. Cedera Kepala | | | |
+| | b. Cedera Ekstremitas Atas | | | |
+| | c. Cedera Ekstremitas Bawah | | | |
+| | d. Lainnya | | | |
+| | TOTAL | | | |
+| | 3. *Needle Stick Injury* | | | |
+
+\* kasus baru
+
+\*\* Jika diperlukan keterangan nama tempat kerja
+
+Mengetahui,
+
+Kepala Dinas Kesehatan Kab/Kota
+
+Nama ....................................
+
+Tanggal ......, Bulan .........., Tahun ..........
+
+Pengelola program/data
+
+Nama ........................................
+
+Tembusan :
+
+1. Dinas Ketenagakerjaan Kab/Kota ...........................
+
+Form F
+
+**FORMULIR LAPORAN TRIWULAN KESEHATAN PEKERJA**
+
+(Maret, Juni, September, Desember)
+
+Dinas Kesehatan Provinsi :................................................
+
+Bulan Pelaporan :................................................
+
+| No | Uraian | Jumlah Kasus\* | Jumlah Kunjungan | Keterangan\*\* |
+|---|---|---|---|---|
+| A | Kasus penyakit akibat kerja yang spesifik pada pekerjaan tertentu ; | | | |
+| | 1. TB Paru Akibat Kerja | | | |
+| | 2. Asma Akibat Kerja | | | |
+| | 3. Dermatitis kontak iritan akibat kerja | | | |
+| | 4. Dermatitis kontak alergi akibat kerja | | | |
+| | 5. Varicella Akibat Kerja | | | |
+| | 6. Carpal Tunnel Syndrom Akibat Kerja | | | |
+| | 7. Low Back Pain Akibat Kerja | | | |
+| | 8. Katarak Akibat Kerja | | | |
+| | 9. Keratitis Akibat Kerja | | | |
+| | 10. Rhinitis Akibat Kerja | | | |
+| | 11. Laringitis Akut Akivat Kerja | | | |
+| | 12. Tuli sensori neural akibat bising di tempat kerja. | | | |
+| | 13. HNP Akibat Kerja | | | |
+| | 14. Otitic barotrauma akibat kerja | | | |
+| | 15. Sinus barotrauma akibat kerja | | | |
+| | 16. Barotrauma Akibat Kerja | | | |
+| | 17. Penyakit Dekompresi Akibat Kerja | | | |
+| | 18. Hepatitis B Akibat kerja | | | |
+| | 19. Hepatitis C Akibat kerja | | | |
+| | 20. Mesothelioma Akibat Kerja | | | |
+| | 21. Asbestosis Akibat Kerja | | | |
+| | 22. COVID-19 Akibat Kerja | | | |
+| | 23. Penyakit Akibat Kerja Lainnya | | | |
+| | TOTAL | | | |
+| B | Kasus diduga penyakit akibat kerja | | | |
+| C | Kasus kecelakaan kerja | | | |
+| | 1. Kecelakaan kerja di jalan raya | | | |
+| | 2. Kecelakaan kerja bukan di jalan raya | | | |
+| | a. Cedera Kepala | | | |
+| | b. Cedera Ekstremitas Atas | | | |
+| | c. Cedera Ekstremitas Bawah | | | |
+| | d. Lainnya | | | |
+| | TOTAL | | | |
+| | 3. *Needle Stick Injury* | | | |
+
+\* kasus baru
+
+\*\* Jika diperlukan keterangan nama tempat kerja
+
+Mengetahui,
+
+Kepala Dinas Kesehatan Provinsi
+
+Nama ....................................
+
+Tanggal ......, Bulan .........., Tahun ..........
+
+Pengelola program/data
+
+Nama ........................................
+
+Tembusan :
+
+1. Dinas Ketenagakerjaan Provinsi ...........................
