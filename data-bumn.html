@@ -11,28 +11,29 @@ body{font:15px/1.5 "DM Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,R
 header{position:sticky;top:0;z-index:50;background:var(--tosca);color:#fff}
 header .in{padding:11px 24px;display:flex;justify-content:space-between;gap:16px;align-items:center}
 header b{font-size:15.5px}header small{opacity:.85;font-size:12.5px;margin-left:10px}
-header a{color:#fff;font-size:13.5px;border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:6px 12px;text-decoration:none;white-space:nowrap}
+header a{color:#fff;font-size:13.5px;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;text-decoration:none;white-space:nowrap}
 main{padding:22px 24px 70px}
 h1{font-size:25px;line-height:1.25}
 .sub{color:var(--sub);margin-top:6px;max-width:110ch;font-size:14px}
 .sub a{color:var(--tosca2)}
 .ring{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.st{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 16px;min-width:120px}
+.st{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:10px 16px;min-width:120px}
 .st b{display:block;font-size:22px;color:var(--tosca);line-height:1.2}
 .st span{font-size:12.5px;color:var(--sub)}
 .alat{position:sticky;top:48px;z-index:40;background:var(--bg);padding:12px 0 10px;margin-top:10px;border-bottom:1px solid var(--border)}
 .baris{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .baris+.baris{margin-top:8px}
 .lbl{font-size:12px;font-weight:700;color:var(--sub);text-transform:uppercase;letter-spacing:.04em;margin-right:2px}
-input[type=search]{font:inherit;font-size:14px;padding:8px 12px;border:1px solid var(--border);border-radius:9px;width:min(440px,100%);background:#fff}
+input[type=search]{font:inherit;font-size:14px;padding:8px 14px;border:1px solid var(--border);border-radius:999px;width:min(440px,100%);background:#fff}
 input[type=search]:focus{outline:2px solid var(--aksen);border-color:transparent}
 .chip{font:inherit;font-size:13px;border:1px solid var(--border);background:#fff;color:var(--sub);border-radius:999px;padding:3px 11px;cursor:pointer;white-space:nowrap}
 .chip i{font-style:normal;opacity:.7;margin-left:4px}
 .chip.on{background:var(--tosca);border-color:var(--tosca);color:#fff}
-.btn{font:inherit;font-size:13px;border:1px solid var(--tosca);background:#fff;color:var(--tosca);border-radius:8px;padding:5px 12px;cursor:pointer}
+.btn{font:inherit;font-size:13px;border:1px solid var(--tosca);background:#fff;color:var(--tosca);border-radius:999px;padding:5px 12px;cursor:pointer}
 .btn:hover{background:var(--muted)}
 .info{font-size:13px;color:var(--sub);margin-left:auto}
-.kartu{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow-x:auto;margin-top:14px}
+.kartu{background:var(--surface);border:1px solid var(--border);border-radius:18px;overflow:hidden;margin-top:14px}
+.kartu .gulir{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th{background:var(--tosca);color:#fff;text-align:left;padding:9px 11px;font-size:12.5px;white-space:nowrap;position:sticky;top:0;cursor:pointer;user-select:none}
 th.ns{cursor:default}
@@ -52,7 +53,7 @@ td.no{color:var(--sub);text-align:right;width:1%}
 .op.y{color:var(--kuning)}
 .al{font-size:12.5px;color:var(--sub);min-width:220px}
 .num{text-align:right;white-space:nowrap}
-.ank{font:inherit;font-size:13px;border:1px solid var(--border);background:#fff;border-radius:7px;padding:2px 9px;cursor:pointer;white-space:nowrap;color:var(--tosca)}
+.ank{font:inherit;font-size:13px;border:1px solid var(--border);background:#fff;border-radius:999px;padding:2px 9px;cursor:pointer;white-space:nowrap;color:var(--tosca)}
 .ank:hover{border-color:var(--tosca)}
 .ank[disabled]{color:#9db3b0;cursor:default;border-color:#e5efee}
 tr.pohon td{background:#fafdfc;padding:10px 14px 14px 40px}
@@ -64,6 +65,24 @@ tr.pohon td{background:#fafdfc;padding:10px 14px 14px 40px}
 .ph .rg{font-size:12px;color:var(--sub);margin-bottom:6px}
 mark{background:#ffe98a;border-radius:2px;padding:0 1px}
 .kosong{padding:26px;text-align:center;color:var(--sub)}
+.petak{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin-top:22px}
+.pk{font:inherit;color:inherit;text-align:left;background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:18px 18px 16px;cursor:pointer;display:flex;flex-direction:column;gap:6px;transition:transform .12s,box-shadow .12s,border-color .12s}
+.pk:hover{transform:translateY(-2px);border-color:var(--aksen);box-shadow:0 8px 22px rgba(10,107,102,.12)}
+.pk .ik{width:52px;height:52px;border-radius:16px;background:var(--muted);display:grid;place-items:center;font-size:28px}
+.pk .nm2{font-weight:700;font-size:15.5px;line-height:1.3;margin-top:4px}
+.pk .jm{font-size:26px;font-weight:700;color:var(--tosca);line-height:1.1}
+.pk .jm small{font-size:13px;font-weight:500;color:var(--sub);margin-left:4px}
+.pk .rn{font-size:12.5px;color:var(--sub)}
+.pk.semua{background:var(--tosca);border-color:var(--tosca);color:#fff}
+.pk.semua .ik{background:rgba(255,255,255,.18)}.pk.semua .jm,.pk.semua .rn,.pk.semua .jm small{color:#fff}
+.judulk{display:flex;align-items:center;gap:12px;margin-top:6px}
+.judulk .ik{width:46px;height:46px;border-radius:14px;background:var(--muted);display:grid;place-items:center;font-size:25px}
+.judulk h2{font-size:21px}
+.judulk .kd{font-size:13px}
+.kembali{font:inherit;font-size:13.5px;border:1px solid var(--border);background:#fff;color:var(--tosca);border-radius:999px;padding:5px 14px;cursor:pointer}
+.kembali:hover{border-color:var(--tosca)}
+[hidden]{display:none!important}
+.tanpa-kl th:nth-child(3),.tanpa-kl tr.b td:nth-child(3){display:none}
 .cat{font-size:12.5px;color:var(--sub);margin-top:14px;max-width:120ch}
 @media (max-width:760px){
   header .in,main{padding-left:12px;padding-right:12px}
@@ -85,20 +104,24 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
   <p class="sub" id="sub"></p>
   <div class="ring" id="ring"></div>
 
+  <section id="v-petak">
+    <div class="baris" style="margin-top:20px"><input type="search" id="cariG" placeholder="Cari BUMN atau anak usaha di semua klaster… ( / )" autocomplete="off" /></div>
+    <div class="petak" id="petak"></div>
+  </section>
+
+  <section id="v-tabel" hidden>
   <div class="alat">
+    <div class="baris" style="margin-bottom:8px"><button class="kembali" id="kembali">← Semua klaster</button><div class="judulk" id="judulk" style="margin:0"></div></div>
     <div class="baris">
       <input type="search" id="cari" placeholder="Cari BUMN, singkatan, kode, atau anak usaha… ( / )" autocomplete="off" />
       <span class="lbl" style="margin-left:6px">Kepemilikan</span>
       <span id="f-kp"></span>
-      <span class="lbl" style="margin-left:6px">Status</span>
-      <span id="f-op"></span>
       <button class="btn" id="csv" title="Unduh tabel yang sedang tampil sebagai CSV">⬇ CSV</button>
       <button class="btn" id="bukaSemua">Buka semua anak usaha</button>
     </div>
-    <div class="baris"><span class="lbl">Klaster</span><span id="f-kl" class="baris" style="margin:0"></span></div>
   </div>
 
-  <div class="kartu">
+  <div class="kartu"><div class="gulir">
     <table>
       <thead><tr>
         <th data-k="no" class="ns">No.</th>
@@ -107,14 +130,14 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
         <th data-k="kp">Kepemilikan Pemerintah<span class="ar"></span></th>
         <th data-k="holding">Induk Holding<span class="ar"></span></th>
         <th data-k="saham" title="Persentase saham pemegang saham pengendali langsung">Saham<span class="ar"></span></th>
-        <th data-k="status">Status Operasi<span class="ar"></span></th>
         <th data-k="anak" title="Jumlah seluruh entitas turunan (anak, cucu, cicit, dst.)">Anak Usaha<span class="ar"></span></th>
         <th data-k="alamat" class="ns">Alamat Kantor Pusat</th>
       </tr></thead>
       <tbody id="tb"></tbody>
     </table>
-  </div>
+  </div></div>
   <p class="cat" id="cat"></p>
+  </section>
 </main>
 <script src="data/bumn.js?v=20270102-1"></script>
 <script>
@@ -131,7 +154,6 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fmt = n => n == null ? '—' : (n % 1 ? n.toLocaleString('id', { maximumFractionDigits: 2 }) : n) + '%';
   const KP = e => e.kp || 'Lainnya';
-  const OPS = ['Operasi', 'Belum Beroperasi', 'Berhenti Operasi', 'Proses Likuidasi', 'Likuidasi'];
 
   const B = E.filter(e => e.bumn).map(e => {
     const t = turunan(e);
@@ -142,20 +164,47 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
 
   // Ringkasan
   const jml = f => B.filter(f).length;
-  document.getElementById('sub').innerHTML = `Seluruh BUMN menurut portal <a href="${esc(D.sumber)}" target="_blank" rel="noopener">Data dan Informasi BUMN</a> (data.bumn.go.id), diambil ${new Date(D.diambil).toLocaleDateString('id', { day: 'numeric', month: 'long', year: 'numeric' })}, digabung dalam satu tabel: jumlah entitas, BUMN induk, dan 12 klaster industri. Klik tombol <b>Anak Usaha</b> untuk melihat pohon anak, cucu, dan cicit perusahaannya.`;
+  document.getElementById('sub').innerHTML = `Seluruh BUMN menurut portal <a href="${esc(D.sumber)}" target="_blank" rel="noopener">Data dan Informasi BUMN</a> (data.bumn.go.id), diambil ${new Date(D.diambil).toLocaleDateString('id', { day: 'numeric', month: 'long', year: 'numeric' })}, digabung dalam satu tabel: jumlah entitas, BUMN induk, dan 12 klaster industri. Pilih klaster untuk membuka tabelnya; klik tombol <b>Anak Usaha</b> untuk melihat pohon anak, cucu, dan cicit perusahaannya.`;
   const ring = [[B.length, 'BUMN'], [jml(b => b.e.kp === 'Induk'), 'BUMN Induk'], [jml(b => b.e.kp === 'Minoritas'), 'Kepemilikan minoritas'], [jml(b => !b.e.kp), 'Tanpa kategori'], [D.klaster.length, 'Klaster industri'], [E.length.toLocaleString('id'), 'Entitas dalam grup']];
   document.getElementById('ring').innerHTML = ring.map(([n, l]) => `<div class="st"><b>${n}</b><span>${l}</span></div>`).join('');
 
   // Keadaan
-  const S = { cari: '', kp: '', op: '', kl: '', k: 'nama', arah: 1, buka: new Set() };
+  const S = { cari: '', kp: '', op: '', kl: null, k: 'nama', arah: 1, buka: new Set() };
+  const SEMUA = '__semua', TANPA = '(Tanpa klaster)';
+  const IKON = { 'Industri Pangan dan Pupuk': '🌾', 'Industri Kesehatan': '🏥', 'Industri Perkebunan dan Kehutanan': '🌳', 'Industri Manufaktur': '🏭', 'Industri Energi, Minyak dan Gas': '⛽', 'Industri Mineral dan Batubara': '⛏️', 'Jasa Keuangan': '🏦', 'Jasa Asuransi dan Dana Pensiun': '🛡️', 'Jasa Telekomunikasi dan Media': '📡', 'Jasa Infrastruktur': '🏗️', 'Jasa Pariwisata dan Pendukung': '✈️', 'Jasa Logistik': '🚢', [TANPA]: '📦', [SEMUA]: '📋' };
+  const klOf = b => b.e.klaster || TANPA;
+  function petak() {
+    const daftar = [SEMUA, ...D.klaster, TANPA];
+    document.getElementById('petak').innerHTML = daftar.map(k => {
+      const isi = k === SEMUA ? B : B.filter(b => klOf(b) === k);
+      if (!isi.length) return '';
+      const ind = isi.filter(b => b.e.kp === 'Induk').length, mi = isi.filter(b => b.e.kp === 'Minoritas').length;
+      const ent = isi.reduce((s, b) => s + 1 + b.anak, 0);
+      return `<button class="pk${k === SEMUA ? ' semua' : ''}" data-k="${esc(k)}"><span class="ik">${IKON[k] || '🏢'}</span><span class="nm2">${esc(k === SEMUA ? 'Semua BUMN' : k.replace(/^Industri /, 'Bidang Industri ').replace(/^Jasa /, 'Bidang Jasa '))}</span><span class="jm">${isi.length}<small>BUMN</small></span><span class="rn">${ind} induk · ${mi} minoritas · ${ent.toLocaleString('id')} entitas grup</span></button>`;
+    }).join('');
+  }
+  function bukaKlaster(k, dariHash) {
+    S.kl = k; S.kp = ''; S.buka.clear();
+    document.getElementById('v-petak').hidden = k != null;
+    document.getElementById('v-tabel').hidden = k == null;
+    if (k != null) {
+      const nama = k === SEMUA ? 'Semua BUMN' : k.replace(/^Industri /, 'Bidang Industri ').replace(/^Jasa /, 'Bidang Jasa ');
+      document.getElementById('judulk').innerHTML = `<span class="ik">${IKON[k] || '🏢'}</span><div><h2>${esc(nama)}</h2><div class="kd" id="jmlk"></div></div>`;
+      gambar();
+    }
+    if (!dariHash) history.pushState(null, '', k == null ? location.pathname : '#' + encodeURIComponent(k));
+    window.scrollTo(0, 0);
+  }
+  document.getElementById('petak').onclick = ev => { const b = ev.target.closest('.pk'); if (b) bukaKlaster(b.dataset.k); };
+  document.getElementById('kembali').onclick = () => { cari.value = ''; S.cari = ''; bukaKlaster(null); };
+  window.addEventListener('popstate', () => { const h = decodeURIComponent(location.hash.slice(1)); bukaKlaster(h || null, true); });
   const chipSet = (el, items, key) => {
     document.getElementById(el).innerHTML = items.map(([v, l, n]) => `<button class="chip${S[key] === v ? ' on' : ''}" data-v="${esc(v)}">${esc(l)}${n != null ? `<i>${n}</i>` : ''}</button>`).join(' ');
     document.getElementById(el).onclick = ev => { const b = ev.target.closest('.chip'); if (!b) return; S[key] = S[key] === b.dataset.v ? '' : b.dataset.v; gambar(); };
   };
   const filterDasar = (kecuali) => B.filter(b =>
     (kecuali === 'kp' || !S.kp || KP(b.e) === S.kp) &&
-    (kecuali === 'op' || !S.op || b.e.status === S.op) &&
-    (kecuali === 'kl' || !S.kl || (b.e.klaster || '(Tanpa klaster)') === S.kl));
+    (S.kl == null || S.kl === SEMUA || klOf(b) === S.kl));
 
   function cocok(b) {
     const q = S.cari.trim().toLowerCase();
@@ -176,23 +225,20 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
   function gambar() {
     const kpItems = [['Induk', 'Induk'], ['Minoritas', 'Minoritas'], ['Lainnya', 'Tanpa kategori']].map(([v, l]) => [v, l, filterDasar('kp').filter(b => KP(b.e) === v).length]);
     chipSet('f-kp', kpItems, 'kp');
-    chipSet('f-op', OPS.map(o => [o, o, filterDasar('op').filter(b => b.e.status === o).length]).filter(x => x[2] || S.op === x[0]), 'op');
-    const klN = [...D.klaster, '(Tanpa klaster)'].map(k => [k, k.replace(/^(Industri|Jasa) /, '$1 '), filterDasar('kl').filter(b => (b.e.klaster || '(Tanpa klaster)') === k).length]);
-    chipSet('f-kl', klN, 'kl');
 
     const rows = filterDasar().map(b => ({ b, c: cocok(b) })).filter(x => x.c.ya);
-    const val = x => ({ nama: x.b.e.nama, klaster: x.b.e.klaster || '~', kp: KP(x.b.e), holding: x.b.holding || '~', saham: x.b.e.saham ?? -1, status: x.b.e.status, anak: x.b.anak }[S.k]);
+    const val = x => ({ nama: x.b.e.nama, klaster: x.b.e.klaster || '~', kp: KP(x.b.e), holding: x.b.holding || '~', saham: x.b.e.saham ?? -1, anak: x.b.anak }[S.k]);
     rows.sort((x, y) => { const a = val(x), c = val(y); return (typeof a === 'number' ? a - c : String(a).localeCompare(String(c), 'id')) * S.arah || x.b.e.nama.localeCompare(y.b.e.nama, 'id'); });
     tampil = rows;
     document.querySelectorAll('th[data-k]').forEach(th => { const ar = th.querySelector('.ar'); if (ar) ar.textContent = th.dataset.k === S.k ? (S.arah > 0 ? '▲' : '▼') : '↕'; });
 
+    document.querySelector('table').classList.toggle('tanpa-kl', S.kl !== SEMUA && !S.cari.trim());
     const tb = document.getElementById('tb');
-    if (!rows.length) { tb.innerHTML = '<tr><td colspan="9" class="kosong">Tidak ada BUMN yang cocok.</td></tr>'; return; }
+    if (!rows.length) { tb.innerHTML = '<tr><td colspan="8" class="kosong">Tidak ada BUMN yang cocok.</td></tr>'; return; }
     tb.innerHTML = rows.map((x, i) => {
       const e = x.b.e, q = !!S.cari.trim();
       const buka = S.buka.has(e.id) || (q && x.c.anak.length > 0);
       const kp = e.kp === 'Induk' ? '<span class="bd in">Induk</span>' : e.kp === 'Minoritas' ? '<span class="bd mi">Minoritas</span>' : '<span class="kd">—</span>';
-      const opK = /Likuidasi|Berhenti/.test(e.status) ? ' x' : /Belum/.test(e.status) ? ' y' : '';
       let html = `<tr class="b${buka ? ' buka' : ''}">
         <td class="no" data-l="No.">${i + 1}</td>
         <td data-l="BUMN"><span class="nm">${tanda(e.nama)}</span>${e.tbk ? '<span class="bd tbk">Tbk</span>' : ''}<div class="kd">${tanda(e.singkat)}${e.singkat && e.kode ? ' · ' : ''}${tanda(e.kode)}</div></td>
@@ -200,19 +246,19 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
         <td data-l="Kepemilikan Pemerintah">${kp}</td>
         <td data-l="Induk Holding">${x.b.holding ? tanda(x.b.holding) : '<span class="kd">—</span>'}</td>
         <td class="num" data-l="Saham">${fmt(e.saham)}</td>
-        <td data-l="Status Operasi"><span class="op${opK}">${esc(e.status || '—')}</span></td>
         <td data-l="Anak Usaha"><button class="ank" data-id="${e.id}" ${x.b.anak ? '' : 'disabled'}>${x.b.anak ? (buka ? '▾ ' : '▸ ') + x.b.anak : '0'}</button></td>
         <td class="al" data-l="Alamat">${esc(e.alamat || '—')}</td></tr>`;
       if (buka && x.b.anak) {
         const cocokSet = new Set(x.c.anak);
         const lv = {}; x.b.t.forEach(([c]) => { lv[c.kb || 'Lainnya'] = (lv[c.kb || 'Lainnya'] || 0) + 1; });
-        html += `<tr class="pohon"><td colspan="9"><div class="ph"><div class="rg">${Object.entries(lv).map(([k, n]) => `${esc(k)} ${n}`).join(' · ')}${x.b.anggota.length ? ` · anggota holding (BUMN, lihat barisnya sendiri): ${x.b.anggota.map(esc).join(', ')}` : ''}${q && cocokSet.size ? ` · <b>${cocokSet.size} cocok pencarian</b>` : ''}</div>` +
-          x.b.t.map(([c, d], j) => `<div class="n"${q && cocokSet.size && !cocokSet.has(j) ? ' style="opacity:.55"' : ''}><span class="g">${'   '.repeat(d)}└</span><span class="t">${tanda(c.nama)}${c.tbk ? '<span class="bd tbk">Tbk</span>' : ''} <span class="kd">${esc(c.kb)}${c.kode ? ' · ' + esc(c.kode) : ''}</span></span><span class="m">${fmt(c.saham)} · <span class="op${/Likuidasi|Berhenti/.test(c.status) ? ' x' : /Belum/.test(c.status) ? ' y' : ''}">${esc(c.status || '—')}</span></span></div>`).join('') +
+        html += `<tr class="pohon"><td colspan="8"><div class="ph"><div class="rg">${Object.entries(lv).map(([k, n]) => `${esc(k)} ${n}`).join(' · ')}${x.b.anggota.length ? ` · anggota holding (BUMN, lihat barisnya sendiri): ${x.b.anggota.map(esc).join(', ')}` : ''}${q && cocokSet.size ? ` · <b>${cocokSet.size} cocok pencarian</b>` : ''}</div>` +
+          x.b.t.map(([c, d], j) => `<div class="n"${q && cocokSet.size && !cocokSet.has(j) ? ' style="opacity:.55"' : ''}><span class="g">${'   '.repeat(d)}└</span><span class="t">${tanda(c.nama)}${c.tbk ? '<span class="bd tbk">Tbk</span>' : ''} <span class="kd">${esc(c.kb)}${c.kode ? ' · ' + esc(c.kode) : ''}</span></span><span class="m">${fmt(c.saham)}</span></div>`).join('') +
           `</div></td></tr>`;
       }
       return html;
     }).join('');
     const ent = rows.reduce((s, x) => s + 1 + x.b.anak, 0);
+    const jk = document.getElementById('jmlk'); if (jk) jk.textContent = `${rows.length} BUMN · ${ent.toLocaleString('id')} entitas termasuk anak usaha`;
     document.getElementById('cat').innerHTML = `Menampilkan <b>${rows.length}</b> dari ${B.length} BUMN (${ent.toLocaleString('id')} entitas termasuk anak usaha). ` +
       `<b>Kepemilikan Pemerintah</b>: <i>Induk</i> = BUMN yang sahamnya dimiliki negara secara langsung sebagai pengendali; <i>Minoritas</i> = BUMN yang mayoritas sahamnya sudah dialihkan ke holding, negara memegang saham minoritas (Seri A Dwiwarna). ` +
       `<b>Induk Holding</b> diisi bila BUMN itu berada di bawah BUMN induk lain. <b>Saham</b> = persentase saham pemegang saham pengendali langsung. Data mengikuti sumber apa adanya, termasuk klaster yang kosong.`;
@@ -228,7 +274,10 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
   });
   const cari = document.getElementById('cari');
   let tm; cari.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(() => { S.cari = cari.value; gambar(); }, 150); });
-  document.addEventListener('keydown', ev => { if (ev.key === '/' && document.activeElement !== cari) { ev.preventDefault(); cari.focus(); } });
+  const cariG = document.getElementById('cariG');
+  cariG.addEventListener('keydown', ev => { if (ev.key === 'Enter' && cariG.value.trim()) { cari.value = cariG.value; S.cari = cariG.value; cariG.value = ''; bukaKlaster(SEMUA); S.cari = cari.value; gambar(); } });
+  cariG.addEventListener('input', () => { if (cariG.value.trim().length >= 2) { const v = cariG.value; cariG.value = ''; bukaKlaster(SEMUA); cari.value = v; S.cari = v; gambar(); cari.focus(); } });
+  document.addEventListener('keydown', ev => { const t = document.getElementById('v-tabel').hidden ? cariG : cari; if (ev.key === '/' && document.activeElement !== t) { ev.preventDefault(); t.focus(); } });
   document.getElementById('bukaSemua').onclick = ev => {
     const semua = tampil.every(x => !x.b.anak || S.buka.has(x.b.e.id));
     tampil.forEach(x => { if (x.b.anak) semua ? S.buka.delete(x.b.e.id) : S.buka.add(x.b.e.id); });
@@ -236,11 +285,13 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
   };
   document.getElementById('csv').onclick = () => {
     const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
-    const baris = [['No', 'BUMN', 'Singkatan', 'Kode', 'Klaster', 'Kepemilikan Pemerintah', 'Induk Holding', 'Saham (%)', 'Status Operasi', 'Jumlah Anak Usaha', 'Alamat'].map(q).join(',')];
-    tampil.forEach((x, i) => { const e = x.b.e; baris.push([i + 1, e.nama, e.singkat, e.kode, e.klaster, e.kp, x.b.holding, e.saham, e.status, x.b.anak, e.alamat].map(q).join(',')); });
-    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + baris.join('\n')], { type: 'text/csv' })); a.download = `data-bumn-${D.diambil}.csv`; a.click();
+    const baris = [['No', 'BUMN', 'Singkatan', 'Kode', 'Klaster', 'Kepemilikan Pemerintah', 'Induk Holding', 'Saham (%)', 'Jumlah Anak Usaha', 'Alamat'].map(q).join(',')];
+    tampil.forEach((x, i) => { const e = x.b.e; baris.push([i + 1, e.nama, e.singkat, e.kode, e.klaster, e.kp, x.b.holding, e.saham, x.b.anak, e.alamat].map(q).join(',')); });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + baris.join('\n')], { type: 'text/csv' })); a.download = `data-bumn-${S.kl === SEMUA ? 'semua' : (S.kl || 'semua').toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${D.diambil}.csv`; a.click();
   };
-  gambar();
+  petak();
+  const h0 = decodeURIComponent(location.hash.slice(1));
+  if (h0) bukaKlaster(h0, true);
 })();
 </script>
 </body>
