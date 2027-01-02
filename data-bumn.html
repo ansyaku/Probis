@@ -181,7 +181,7 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
       if (!isi.length) return '';
       const ind = isi.filter(b => b.e.kp === 'Induk').length, mi = isi.filter(b => b.e.kp === 'Minoritas').length;
       const ent = isi.reduce((s, b) => s + 1 + b.anak, 0);
-      return `<button class="pk${k === SEMUA ? ' semua' : ''}" data-k="${esc(k)}"><span class="ik">${IKON[k] || '🏢'}</span><span class="nm2">${esc(k === SEMUA ? 'Semua BUMN' : k)}</span><span class="jm">${isi.length}<small>BUMN</small></span><span class="rn">${ind} induk · ${mi} minoritas · ${ent.toLocaleString('id')} entitas grup</span></button>`;
+      return `<button class="pk${k === SEMUA ? ' semua' : ''}" data-k="${esc(k)}"><span class="ik">${IKON[k] || '🏢'}</span><span class="nm2">${esc(k === SEMUA ? 'Semua BUMN' : k)}</span><span class="jm">${isi.length}<small>BUMN</small></span><span class="rn">${ind} induk<br>${mi} minoritas<br>${ent.toLocaleString('id')} entitas grup</span></button>`;
     }).join('');
   }
   function bukaKlaster(k, dariHash) {
