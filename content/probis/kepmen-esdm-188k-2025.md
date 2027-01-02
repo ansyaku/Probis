@@ -5,7 +5,7 @@ nomor: "Kepmen ESDM Nomor 188.K/TL.03/MEM.L/2025"
 tahun: 2025
 judul: "Pengesahan Rencana Usaha Penyediaan Tenaga Listrik PT PLN (Persero) Tahun 2025 sampai dengan Tahun 2034"
 status: "Berlaku"
-catatan: "RUPTL PLN 2025–2034. Halaman pindaian batang tubuh (1 dan 6) disalin Claude; lampiran dari teks asli PDF, konversi Python belum dikoreksi. Grafik, peta, dan diagram tidak termuat, lihat PDF."
+catatan: "RUPTL PLN 2025–2034. Halaman pindaian batang tubuh (1 dan 6) disalin Claude; lampiran (hal 7–1253) dari teks asli PDF, konversi Python belum dikoreksi. Grafik, peta, dan diagram tidak termuat, lihat PDF."
 sumber_pdf: "Kepmen ESDM Nomor 188.K-TL.03-MEM.L Tahun 2025 - Pengesahan RUPTL PT PLN (Persero) Tahun 2025 sampai dengan Tahun 2034.pdf"
 halaman: 1253
 ---

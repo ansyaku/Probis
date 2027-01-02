@@ -5,7 +5,7 @@ nomor: "Permenhub Nomor PM 30 Tahun 2021"
 tahun: 2021
 judul: "Standar Pelayanan Minimal Penumpang Angkutan Udara"
 status: "Berlaku"
-catatan: "Disusun ulang dari PDF pindaian (OCR ulang), dirapikan Claude; belum dicocokkan per halaman"
+catatan: "Disusun ulang dari PDF pindaian (OCR ulang), dirapikan Claude; belum dicocokkan per halaman. Lampiran (hal 19–61: standar pelayanan, format evaluasi, SOP, dan maklumat pelayanan) belum disalin; lihat PDF."
 sumber_pdf: "Permenhub Nomor PM 30 Tahun 2021 - Standar Pelayanan Minimal Penumpang Angkutan Udara.pdf"
 halaman: 61
 ---
@@ -508,4 +508,4 @@ WIDODO EKATJAHJANA
 
 BERITA NEGARA REPUBLIK INDONESIA TAHUN 2021 NOMOR 565
 
-*Lampiran berupa format standar operasional prosedur pelayanan dan maklumat pelayanan tidak disalin; lihat PDF asli.*
+*Lampiran (hal 19–61: standar pelayanan, format evaluasi, format standar operasional prosedur pelayanan, dan maklumat pelayanan) tidak disalin; lihat PDF asli.*

@@ -5,7 +5,7 @@ nomor: "Peraturan Menteri ATR/Kepala BPN Nomor 16 Tahun 2017"
 tahun: 2017
 judul: "Pedoman Pengembangan Kawasan Berorientasi Transit"
 status: "Berlaku"
-catatan: "Teks asli PDF, dirapikan Claude • Lampiran I–III (strategi pengembangan, kriteria teknis, dan perangkat penunjang kawasan TOD; 17 hal berisi diagram dan tabel) belum dimuat"
+catatan: "Teks asli PDF, dirapikan Claude • Lampiran I–III (strategi pengembangan, kriteria teknis, dan perangkat penunjang kawasan TOD; hal 20–36, berisi diagram dan tabel) belum dimuat"
 sumber_pdf: "Permen ATR-BPN Nomor 16 Tahun 2017 - Pedoman Pengembangan Kawasan Berorientasi Transit.pdf"
 halaman: 36
 ---

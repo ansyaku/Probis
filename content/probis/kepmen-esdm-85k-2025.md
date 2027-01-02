@@ -5,7 +5,7 @@ nomor: "Kepmen ESDM Nomor 85.K/TL.01/MEM.L/2025"
 tahun: 2025
 judul: "Rencana Umum Ketenagalistrikan Nasional"
 status: "Berlaku"
-catatan: "Batang tubuh (pindaian, 4 hal) disalin Claude dari gambar; lampiran RUKN dari teks asli PDF, konversi Python belum dikoreksi. Grafik dan peta tidak termuat, lihat PDF."
+catatan: "Batang tubuh (pindaian, 4 hal) disalin Claude dari gambar; lampiran RUKN (hal 5–248) dari teks asli PDF, konversi Python belum dikoreksi. Grafik dan peta tidak termuat, lihat PDF."
 sumber_pdf: "Kepmen ESDM Nomor 85.K-TL.01-MEM.L Tahun 2025 - Rencana Umum Ketenagalistrikan Nasional.pdf"
 halaman: 248
 ---

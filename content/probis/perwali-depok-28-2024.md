@@ -5,7 +5,7 @@ nomor: "Perwali Kota Depok Nomor 28 Tahun 2024"
 tahun: 2024
 judul: "Tata Cara Pemungutan Pajak Air Tanah"
 status: "Berlaku"
-catatan: "Teks asli PDF (dokumen digital), dirapikan oleh Claude. Naskah asli tidak memuat BAB III (penomoran BAB langsung dari II ke IV). Formulir lampiran tidak dikonversi; lihat PDF."
+catatan: "Teks asli PDF (dokumen digital), dirapikan oleh Claude. Naskah asli tidak memuat BAB III (penomoran BAB langsung dari II ke IV). Formulir lampiran (hal 23–25) tidak dikonversi; lihat PDF."
 sumber_pdf: "Perwali Kota Depok Nomor 28 Tahun 2024 - Tata Cara Pemungutan Pajak Air Tanah.pdf"
 halaman: 25
 ---

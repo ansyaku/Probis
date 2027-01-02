@@ -5,7 +5,7 @@ nomor: "Permendagri Nomor 76 Tahun 2020"
 tahun: 2020
 judul: "Perangkat Pembaca dan Penulis serta Perangkat Pembaca KTP Elektronik"
 status: "Berlaku"
-catatan: "Teks asli PDF, dirapikan Claude; halaman tanda tangan dari OCR; lampiran spesifikasi teknis belum dikonversi."
+catatan: "Teks asli PDF, dirapikan Claude; halaman tanda tangan dari OCR; lampiran spesifikasi teknis (hal 24–56) belum dikonversi."
 sumber_pdf: "Permendagri Nomor 76 Tahun 2020 - Perangkat Pembaca dan Penulis serta Perangkat Pembaca KTP Elektronik.pdf"
 halaman: 56
 ---

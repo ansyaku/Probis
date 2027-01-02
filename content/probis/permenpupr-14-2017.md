@@ -5,7 +5,7 @@ nomor: "Permen PUPR Nomor 14-PRT-M-2017"
 tahun: 2017
 judul: "Persyaratan Kemudahan Bangunan Gedung"
 status: "Berlaku"
-catatan: "Teks asli PDF (konversi Python), dirapikan Claude. Lampiran I–IV (gambar teknis dan tabel) belum dikonversi"
+catatan: "Teks asli PDF (konversi Python), dirapikan Claude. Lampiran I–IV (gambar teknis dan tabel; 144 halaman dalam 4 PDF terpisah) belum dikonversi"
 sumber_pdf: "Permen PUPR Nomor 14-PRT-M-2017 - Persyaratan Kemudahan Bangunan Gedung.pdf"
 halaman: 36
 ---

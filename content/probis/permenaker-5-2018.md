@@ -5,7 +5,7 @@ nomor: "Permenaker Nomor 5 Tahun 2018"
 tahun: 2018
 judul: "Keselamatan dan Kesehatan Kerja Lingkungan Kerja"
 status: "Berlaku"
-catatan: "Mencabut Peraturan Menteri Perburuhan 7/1964, Permenakertrans PER.13/MEN/X/2011, dan SE Menakertrans SE.01/MEN/1978. Naskah PDF hasil pindaian; batang tubuh di-OCR dengan Tesseract dan dikoreksi sebagian. Lampiran (204 hal.) belum dikonversi."
+catatan: "Mencabut Peraturan Menteri Perburuhan 7/1964, Permenakertrans PER.13/MEN/X/2011, dan SE Menakertrans SE.01/MEN/1978. Naskah PDF hasil pindaian; batang tubuh di-OCR dengan Tesseract dan dikoreksi sebagian. Lampiran (hal 55–258) belum dikonversi."
 sumber_pdf: "Permenaker Nomor 5 Tahun 2018 - Keselamatan dan Kesehatan Kerja Lingkungan Kerja.pdf"
 halaman: 258
 ---

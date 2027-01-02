@@ -5,7 +5,7 @@ nomor: "Perwali Kota Depok Nomor 43 Tahun 2024"
 tahun: 2024
 judul: "Tata Cara Pelaporan Pejabat Pembuat Akta Tanah-Notaris dalam Pembuatan Akta Perolehan Hak atas Tanah dan/atau Bangunan"
 status: "Berlaku"
-catatan: "Teks asli PDF (dokumen digital), dirapikan oleh Claude. Formulir lampiran tidak dikonversi; lihat PDF."
+catatan: "Teks asli PDF (dokumen digital), dirapikan oleh Claude. Formulir lampiran (hal 8) tidak dikonversi; lihat PDF."
 sumber_pdf: "Perwali Kota Depok Nomor 43 Tahun 2024 - Tata Cara Pelaporan Pejabat Pembuat Akta Tanah-Notaris dalam Pembuatan Akta Perolehan Hak atas Tanah dan-atau Bangunan.pdf"
 halaman: 8
 ---

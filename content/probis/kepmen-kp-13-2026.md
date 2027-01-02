@@ -5,7 +5,7 @@ nomor: "Kepmen KP Nomor 13 Tahun 2026"
 tahun: 2026
 judul: "Dokumen Perencanaan Pengelolaan Hasil Sedimentasi di Laut"
 status: "Berlaku"
-catatan: "Batang tubuh dari teks asli PDF (konversi Python); lampiran dikonversi Python, belum dikoreksi agy. Lampiran (724 hal) dimuat teksnya saja; peta dan gambar tidak dimuat karena terlalu besar, lihat PDF."
+catatan: "Batang tubuh dari teks asli PDF (konversi Python); lampiran dikonversi Python, belum dikoreksi agy. Lampiran (hal 4–727) dimuat teksnya saja; peta dan gambar tidak dimuat karena terlalu besar, lihat PDF."
 sumber_pdf: "Kepmen KP Nomor 13 Tahun 2026 - Dokumen Perencanaan Pengelolaan Hasil Sedimentasi di Laut.pdf"
 halaman: 727
 ---
