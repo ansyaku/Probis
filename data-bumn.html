@@ -160,7 +160,10 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
     const t = turunan(e);
     const p = byId.get(e.induk);
     const anggota = (anak.get(e.id) || []).filter(c => c.bumn).map(c => c.nama);
-    return { e, t, anggota, holding: p && p.bumn ? p.nama : (p ? p.nama : ''), anak: t.length, cariTeks: [e.nama, e.singkat, e.kode, e.klaster, p && p.nama].join(' ').toLowerCase(), cariAnak: t.map(([c]) => (c.nama + ' ' + c.singkat + ' ' + c.kode).toLowerCase()) };
+    // Klaster kosong di sumber: ikut klaster induk holding terdekat yang punya klaster.
+    let kl = e.klaster, warisan = false;
+    for (let q = byId.get(e.induk), n = 0; !kl && q && n < 10; q = byId.get(q.induk), n++) if (q.klaster) { kl = q.klaster; warisan = true; }
+    return { e, t, anggota, kl, warisan, holding: p && p.bumn ? p.nama : (p ? p.nama : ''), anak: t.length, cariTeks: [e.nama, e.singkat, e.kode, kl, p && p.nama].join(' ').toLowerCase(), cariAnak: t.map(([c]) => (c.nama + ' ' + c.singkat + ' ' + c.kode).toLowerCase()) };
   });
 
   // Ringkasan
@@ -173,7 +176,7 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
   const S = { cari: '', kp: '', op: '', kl: null, k: 'nama', arah: 1, buka: new Set() };
   const SEMUA = '__semua', TANPA = '(Tanpa klaster)';
   const IKON = { 'Industri Pangan dan Pupuk': '🌾', 'Industri Kesehatan': '🏥', 'Industri Perkebunan dan Kehutanan': '🌳', 'Industri Manufaktur': '🏭', 'Industri Energi, Minyak dan Gas': '⛽', 'Industri Mineral dan Batubara': '⛏️', 'Jasa Keuangan': '🏦', 'Jasa Asuransi dan Dana Pensiun': '🛡️', 'Jasa Telekomunikasi dan Media': '📡', 'Jasa Infrastruktur': '🏗️', 'Jasa Pariwisata dan Pendukung': '✈️', 'Jasa Logistik': '🚢', [TANPA]: '📦', [SEMUA]: '📋' };
-  const klOf = b => b.e.klaster || TANPA;
+  const klOf = b => b.kl || TANPA;
   const pendek = k => k.replace(/^(Industri|Jasa) /, '');
   function petak() {
     const daftar = [SEMUA, ...D.klaster, TANPA];
@@ -229,7 +232,7 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
     chipSet('f-kp', kpItems, 'kp');
 
     const rows = filterDasar().map(b => ({ b, c: cocok(b) })).filter(x => x.c.ya);
-    const val = x => ({ nama: x.b.e.nama, klaster: x.b.e.klaster || '~', kp: KP(x.b.e), holding: x.b.holding || '~', saham: x.b.e.saham ?? -1, anak: x.b.anak }[S.k]);
+    const val = x => ({ nama: x.b.e.nama, klaster: x.b.kl || '~', kp: KP(x.b.e), holding: x.b.holding || '~', saham: x.b.e.saham ?? -1, anak: x.b.anak }[S.k]);
     rows.sort((x, y) => { const a = val(x), c = val(y); return (typeof a === 'number' ? a - c : String(a).localeCompare(String(c), 'id')) * S.arah || x.b.e.nama.localeCompare(y.b.e.nama, 'id'); });
     tampil = rows;
     document.querySelectorAll('th[data-k]').forEach(th => { const ar = th.querySelector('.ar'); if (ar) ar.textContent = th.dataset.k === S.k ? (S.arah > 0 ? '▲' : '▼') : '↕'; });
@@ -244,7 +247,7 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
       let html = `<tr class="b${buka ? ' buka' : ''}">
         <td class="no" data-l="No.">${i + 1}</td>
         <td data-l="BUMN"><span class="nm">${tanda(e.nama)}</span>${e.tbk ? '<span class="bd tbk">Tbk</span>' : ''}<div class="kd">${tanda(e.singkat)}${e.singkat && e.kode ? ' · ' : ''}${tanda(e.kode)}</div></td>
-        <td data-l="Klaster">${e.klaster ? tanda(pendek(e.klaster)) : '<span class="kd">—</span>'}</td>
+        <td data-l="Klaster">${x.b.kl ? tanda(pendek(x.b.kl)) + (x.b.warisan ? ' <span class="kd" title="Klaster kosong di sumber; mengikuti klaster induk holding">(ikut induk)</span>' : '') : '<span class="kd">—</span>'}</td>
         <td data-l="Kepemilikan Pemerintah">${kp}</td>
         <td data-l="Induk Holding">${x.b.holding ? tanda(x.b.holding) : '<span class="kd">—</span>'}</td>
         <td class="num" data-l="Saham">${fmt(e.saham)}</td>
@@ -263,7 +266,7 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
     const jk = document.getElementById('jmlk'); if (jk) jk.textContent = `${rows.length} BUMN · ${ent.toLocaleString('id')} entitas termasuk anak usaha`;
     document.getElementById('cat').innerHTML = `Menampilkan <b>${rows.length}</b> dari ${B.length} BUMN (${ent.toLocaleString('id')} entitas termasuk anak usaha). ` +
       `<b>Kepemilikan Pemerintah</b>: <i>Induk</i> = BUMN yang sahamnya dimiliki negara secara langsung sebagai pengendali; <i>Minoritas</i> = BUMN yang mayoritas sahamnya sudah dialihkan ke holding, negara memegang saham minoritas (Seri A Dwiwarna). ` +
-      `<b>Induk Holding</b> diisi bila BUMN itu berada di bawah BUMN induk lain. <b>Saham</b> = persentase saham pemegang saham pengendali langsung. Data mengikuti sumber apa adanya, termasuk klaster yang kosong.`;
+      `<b>Induk Holding</b> diisi bila BUMN itu berada di bawah BUMN induk lain. <b>Saham</b> = persentase saham pemegang saham pengendali langsung. Klaster mengikuti sumber; BUMN yang klasternya kosong di sumber dimasukkan ke klaster induk holdingnya (ditandai <i>ikut induk</i>).`;
   }
 
   document.getElementById('tb').addEventListener('click', ev => {
@@ -288,7 +291,7 @@ mark{background:#ffe98a;border-radius:2px;padding:0 1px}
   document.getElementById('csv').onclick = () => {
     const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
     const baris = [['No', 'BUMN', 'Singkatan', 'Kode', 'Klaster', 'Kepemilikan Pemerintah', 'Induk Holding', 'Saham (%)', 'Jumlah Anak Usaha', 'Alamat'].map(q).join(',')];
-    tampil.forEach((x, i) => { const e = x.b.e; baris.push([i + 1, e.nama, e.singkat, e.kode, e.klaster, e.kp, x.b.holding, e.saham, x.b.anak, e.alamat].map(q).join(',')); });
+    tampil.forEach((x, i) => { const e = x.b.e; baris.push([i + 1, e.nama, e.singkat, e.kode, x.b.kl, e.kp, x.b.holding, e.saham, x.b.anak, e.alamat].map(q).join(',')); });
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + baris.join('\n')], { type: 'text/csv' })); a.download = `data-bumn-${S.kl === SEMUA ? 'semua' : (S.kl || 'semua').toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${D.diambil}.csv`; a.click();
   };
   petak();
