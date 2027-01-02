@@ -2910,7 +2910,7 @@ KEBIJAKAN DAN PENGATURAN IMPOR
 
 **A. Alur Penerbitan, Perubahan, atau Perpanjangan Perizinan Berusaha di Bidang Impor Tanpa Syarat Laporan Hasil Verifikasi, Rekomendasi, Pertimbangan Teknis/Non Teknis, dan/atau Neraca Komoditas, atau Alur Penerbitan, Perubahan, atau Perpanjangan Perizinan Berusaha di Bidang Impor Dengan Syarat Laporan Hasil Verifikasi, Rekomendasi, dan/atau Pertimbangan Teknis/Non Teknis yang Belum Terintegrasi Dengan SINSW**
 
-[BAGAN halaman 106-108: Alur Penerbitan, Perubahan, atau Perpanjangan Perizinan Berusaha di Bidang Impor Tanpa Syarat Laporan Hasil Verifikasi, Rekomendasi, Pertimbangan Teknis/Non Teknis, dan/atau Neraca Komoditas, atau Alur Penerbitan, Perubahan, atau Perpanjangan Perizinan Berusaha di Bidang Impor Dengan Syarat Laporan Hasil Verifikasi, Rekomendasi, dan/atau Pertimbangan Teknis/Non Teknis yang Belum Terintegrasi Dengan SINSW]
+![-108: Alur Penerbitan, Perubahan, atau Perpanjangan Perizinan Berusaha di Bidang Impor Tanpa Syarat Laporan Hasil Verifikasi, Rekomendasi, Pertimbangan Teknis/Non Teknis, dan/atau Neraca Komoditas, atau Alur Penerbitan, Perubahan, atau Perpanjangan Perizinan Berusaha di Bidang Impor Dengan Syarat Laporan Hasil Verifikasi, Rekomendasi, dan/atau Pertimbangan Teknis/Non Teknis yang Belum Terintegrasi Dengan SINSW](assets/images/permendag-16-2025-bagan-106.png)
 
 | No | Kegiatan | Pelaksana/Sistem | Persyaratan | Output | Keterangan |
 |---|---|---|---|---|---|
@@ -2938,7 +2938,7 @@ KEBIJAKAN DAN PENGATURAN IMPOR
 
 **B. Alur Penerbitan, Perubahan, atau Perpanjangan Perizinan Berusaha di Bidang Impor Dengan Syarat Laporan Hasil Verifikasi, Rekomendasi, dan/atau Pertimbangan Teknis/Non Teknis yang Terintegrasi Dengan SINSW, Tanpa Neraca Komoditas**
 
-[BAGAN halaman 109-111: Alur Penerbitan, Perubahan, atau Perpanjangan Perizinan Berusaha di Bidang Impor Dengan Syarat Laporan Hasil Verifikasi, Rekomendasi, dan/atau Pertimbangan Teknis/Non Teknis yang Terintegrasi Dengan SINSW, Tanpa Neraca Komoditas]
+![-111: Alur Penerbitan, Perubahan, atau Perpanjangan Perizinan Berusaha di Bidang Impor Dengan Syarat Laporan Hasil Verifikasi, Rekomendasi, dan/atau Pertimbangan Teknis/Non Teknis yang Terintegrasi Dengan SINSW, Tanpa Neraca Komoditas](assets/images/permendag-16-2025-bagan-109.png)
 
 | No | Kegiatan | Pelaksana/Sistem | Persyaratan | Output | Keterangan |
 |---|---|---|---|---|---|
@@ -2968,7 +2968,7 @@ KEBIJAKAN DAN PENGATURAN IMPOR
 
 **C. Alur Penerbitan, Perubahan, atau Perpanjangan Perizinan Berusaha di Bidang Impor dengan Neraca Komoditas**
 
-[BAGAN halaman 112-113: Alur Penerbitan, Perubahan, atau Perpanjangan Perizinan Berusaha di Bidang Impor dengan Neraca Komoditas]
+![-113: Alur Penerbitan, Perubahan, atau Perpanjangan Perizinan Berusaha di Bidang Impor dengan Neraca Komoditas](assets/images/permendag-16-2025-bagan-112.png)
 
 | No | Kegiatan | Pelaksana/Sistem | Persyaratan | Output | Keterangan |
 |---|---|---|---|---|---|
@@ -2999,7 +2999,7 @@ KEBIJAKAN DAN PENGATURAN IMPOR
 
 **A. Alur Penerbitan atau Perubahan Surat Keterangan Untuk Barang Yang Dikecualikan Impornya Tanpa Syarat Data, Rekomendasi, dan/atau Pertimbangan Teknis/Non Teknis**
 
-[BAGAN halaman 114: Alur Penerbitan atau Perubahan Surat Keterangan Untuk Barang Yang Dikecualikan Impornya Tanpa Syarat Data, Rekomendasi, dan/atau Pertimbangan Teknis/Non Teknis]
+![Alur Penerbitan atau Perubahan Surat Keterangan Untuk Barang Yang Dikecualikan Impornya Tanpa Syarat Data, Rekomendasi, dan/atau Pertimbangan Teknis/Non Teknis](assets/images/permendag-16-2025-bagan-114.png)
 
 | No | Kegiatan | Pelaksana/Sistem | Persyaratan | Output | Keterangan |
 |---|---|---|---|---|---|
@@ -3024,7 +3024,7 @@ KEBIJAKAN DAN PENGATURAN IMPOR
 | 16 | Menerima hasil keputusan permohonan Surat Keterangan untuk barang yang dikecualikan Impornya. | | Keputusan: Diterima (Tidak → 15; Ya → 17) | | Hasil keputusan permohonan Surat Keterangan untuk barang yang dikecualikan Impornya. | | |
 | 17 | Menerima dan/atau mengunduh di akun Importir atau media lain yang dipilih, hasil keputusan permohonan Surat Keterangan untuk barang yang dikecualikan Impornya. | Selesai | | | Hasil keputusan permohonan Surat Keterangan untuk barang yang dikecualikan Impornya. | | |
 
-[BAGAN halaman 115: Lanjutan Bagan Alur Pelaksana/Sistem Langkah 10–17]
+![Lanjutan Bagan Alur Pelaksana/Sistem Langkah 10–17](assets/images/permendag-16-2025-bagan-115.png)
 
 ### B. Alur Penerbitan atau Perubahan Surat Keterangan Untuk Barang Yang Dikecualikan Impornya Dengan Syarat Data, Rekomendasi, Pertimbangan Teknis/Non Teknis yang Belum Terintegrasi Dengan SINSW
 
@@ -3048,7 +3048,7 @@ KEBIJAKAN DAN PENGATURAN IMPOR
 | 16 | Menerima hasil keputusan permohonan Surat Keterangan untuk barang yang dikecualikan Impornya. | | Keputusan: Diterima (Tidak → 15; Ya → 17) | | Hasil keputusan permohonan Surat Keterangan untuk barang yang dikecualikan Impornya. | | |
 | 17 | Menerima dan/atau mengunduh di akun Importir atau media lain yang dipilih, hasil keputusan permohonan Surat Keterangan untuk barang yang dikecualikan Impornya. | Selesai | | | Hasil keputusan permohonan Surat Keterangan untuk barang yang dikecualikan Impornya. | | |
 
-[BAGAN halaman 116-117: Alur Penerbitan atau Perubahan Surat Keterangan Untuk Barang Yang Dikecualikan Impornya Dengan Syarat Data, Rekomendasi, Pertimbangan Teknis/Non Teknis yang Belum Terintegrasi Dengan SINSW]
+![-117: Alur Penerbitan atau Perubahan Surat Keterangan Untuk Barang Yang Dikecualikan Impornya Dengan Syarat Data, Rekomendasi, Pertimbangan Teknis/Non Teknis yang Belum Terintegrasi Dengan SINSW](assets/images/permendag-16-2025-bagan-116.png)
 
 ### C. Alur Penerbitan atau Perubahan Surat Keterangan Untuk Barang Yang Dikecualikan Impornya Dengan Syarat Data, Rekomendasi, dan/atau Pertimbangan Teknis/Non Teknis yang Terintegrasi Dengan SINSW
 
@@ -3074,7 +3074,7 @@ KEBIJAKAN DAN PENGATURAN IMPOR
 | 18 | Menerima hasil keputusan permohonan Surat Keterangan untuk barang yang dikecualikan Impornya. | | Keputusan: Diterima (Tidak → 17; Ya → 19) | | | Hasil keputusan permohonan Surat Keterangan untuk barang yang dikecualikan Impornya. | | |
 | 19 | Menerima dan/atau mengunduh di akun Importir atau media lain yang dipilih, hasil keputusan permohonan Surat Keterangan untuk barang yang dikecualikan Impornya. | Selesai | | | | Hasil keputusan permohonan Surat Keterangan untuk barang yang dikecualikan Impornya. | | |
 
-[BAGAN halaman 118-119: Alur Penerbitan atau Perubahan Surat Keterangan Untuk Barang Yang Dikecualikan Impornya Dengan Syarat Data, Rekomendasi, dan/atau Pertimbangan Teknis/Non Teknis yang Terintegrasi Dengan SINSW]
+![-119: Alur Penerbitan atau Perubahan Surat Keterangan Untuk Barang Yang Dikecualikan Impornya Dengan Syarat Data, Rekomendasi, dan/atau Pertimbangan Teknis/Non Teknis yang Terintegrasi Dengan SINSW](assets/images/permendag-16-2025-bagan-118.png)
 
 MENTERI PERDAGANGAN REPUBLIK INDONESIA,
 

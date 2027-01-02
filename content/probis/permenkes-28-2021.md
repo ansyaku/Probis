@@ -161,7 +161,7 @@ Penyakit infeksi adalah penyakit yang ditimbulkan oleh mikroorganisme yang merup
 
 Diagnosis infeksi bakteri ditegakkan berdasarkan anamnesis, gejala dan tanda klinis, serta hasil pemeriksaan penunjang seperti pemeriksaan darah lengkap, serologi, biomarker infeksi, pemeriksaan radiologi, dan mikrobiologi sesuai dengan ketersediaan fasilitas setempat.
 
-[BAGAN halaman 8: Gambar 1. Algoritma Pengelolaan Pasien dengan Demam]
+![Gambar 1. Algoritma Pengelolaan Pasien dengan Demam](assets/images/permenkes-28-2021-bagan-8.png)
 
 Catatan: infeksi jamur dan parasit tidak dibahas di pedoman ini.
 
@@ -179,7 +179,7 @@ Penegakan diagnosis sepsis diawali dengan adanya infeksi atau kecurigaan terhada
 
 a. Algoritma Skrining pada Kecurigaan Sepsis dan Syok Sepsis
 
-[BAGAN halaman 10: Algoritma Skrining pada Kecurigaan Sepsis dan Syok Sepsis]
+![Algoritma Skrining pada Kecurigaan Sepsis dan Syok Sepsis](assets/images/permenkes-28-2021-bagan-10.png)
 
 Modifikasi dari: Singer et al, 2016
 

@@ -7905,11 +7905,11 @@ NIP. ………………………
 
 Halaman Muka Akta
 
-[BAGAN halaman 156: Spesifikasi Catatan Pinggir Akta Pencatatan Sipil — Halaman Muka Akta (kotak CATATAN PINGGIR berukuran 7 cm x 3 cm dengan QR Code)]
+![Spesifikasi Catatan Pinggir Akta Pencatatan Sipil — Halaman Muka Akta (kotak CATATAN PINGGIR berukuran 7 cm x 3 cm dengan QR Code)](assets/images/satu-permendagri-109-2019-bagan-156.png)
 
 *Catatan Pinggir Pada Akta Pencatatan Sipil, Dalam Bentuk QR Code*
 
-[BAGAN halaman 157: Catatan Pinggir Pada Akta Pencatatan Sipil, Dalam Bentuk QR Code]
+![Catatan Pinggir Pada Akta Pencatatan Sipil, Dalam Bentuk QR Code](assets/images/satu-permendagri-109-2019-bagan-157.png)
 
 *Hasil Scan QR Code*
 
@@ -8199,11 +8199,11 @@ f. Jarak antara 2 (dua) garis yang terdapat dalam garis lingkaran dalam maksimal
 
 4. Bentuk Stempel Jabatan Pejabat Pencatatan Sipil
 
-[BAGAN halaman 162: Bentuk Stempel Jabatan Pejabat Pencatatan Sipil]
+![Bentuk Stempel Jabatan Pejabat Pencatatan Sipil](assets/images/satu-permendagri-109-2019-bagan-162.png)
 
 1. Contoh stempel jabatan Pejabat Pencatatan Sipil pada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota.
 
-[BAGAN halaman 163: Contoh stempel jabatan Pejabat Pencatatan Sipil pada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota]
+![Contoh stempel jabatan Pejabat Pencatatan Sipil pada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota](assets/images/satu-permendagri-109-2019-bagan-163-1.png)
 
 X : DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL.
 XX : NAMA KABUPATEN/KOTA
@@ -8211,13 +8211,13 @@ XXX : PEJABAT PENCATATAN SIPIL
 
 2. Contoh stempel jabatan Pejabat Pencatatan Sipil pada Konsulat Jenderal/Konsulat Republik Indonesia
 
-[BAGAN halaman 163: Contoh stempel jabatan Pejabat Pencatatan Sipil pada UPT Instansi Pelaksana]
+![Contoh stempel jabatan Pejabat Pencatatan Sipil pada UPT Instansi Pelaksana](assets/images/satu-permendagri-109-2019-bagan-163-2.png)
 
 X : UPT INSTANSI PELAKSANA
 XX : NAMA UPT INSTANSI PELAKSANA
 XXX : PEJABAT PENCATATAN SIPIL UPT INSTANSI PELAKSANA
 
-[BAGAN halaman 163: Contoh stempel jabatan Pejabat Pencatatan Sipil pada Konsulat Jenderal/Konsulat Republik Indonesia]
+**Contoh stempel jabatan Pejabat Pencatatan Sipil pada Konsulat Jenderal/Konsulat Republik Indonesia**
 
 X : KONSULAT JENDERAL/KONSULAT
 XX : REPUBLIK INDONESIA
@@ -13908,11 +13908,11 @@ f. Jarak antara 2 (dua) garis yang terdapat dalam garis lingkaran dalam maksimal
 
 4. Bentuk Stempel Jabatan Pejabat Pencatatan Sipil
 
-[BAGAN halaman 142: Bentuk Stempel Jabatan Pejabat Pencatatan Sipil]
+![Bentuk Stempel Jabatan Pejabat Pencatatan Sipil](assets/images/satu-permendagri-109-2019-bagan-142.png)
 
 1. Contoh stempel jabatan Pejabat Pencatatan Sipil pada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota.
 
-[BAGAN halaman 143: Contoh stempel jabatan Pejabat Pencatatan Sipil pada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota]
+![Contoh stempel jabatan Pejabat Pencatatan Sipil pada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota](assets/images/satu-permendagri-109-2019-bagan-143-1.png)
 
 X : DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL
 
@@ -13922,7 +13922,7 @@ XXX : PEJABAT PENCATATAN SIPIL
 
 2. Contoh stempel jabatan Pejabat Pencatatan Sipil pada Konsulat Jenderal/Konsulat Republik Indonesia
 
-[BAGAN halaman 143: Contoh stempel jabatan Pejabat Pencatatan Sipil pada UPT Instansi Pelaksana]
+![Contoh stempel jabatan Pejabat Pencatatan Sipil pada UPT Instansi Pelaksana](assets/images/satu-permendagri-109-2019-bagan-143-2.png)
 
 X : UPT INSTANSI PELAKSANA
 
@@ -13930,7 +13930,7 @@ XX : NAMA UPT INSTANSI PELAKSANA
 
 XXX : PEJABAT PENCATATAN SIPIL UPT INSTANSI PELAKSANA
 
-[BAGAN halaman 143: Contoh stempel jabatan Pejabat Pencatatan Sipil pada Konsulat Jenderal/Konsulat Republik Indonesia]
+![Contoh stempel jabatan Pejabat Pencatatan Sipil pada Konsulat Jenderal/Konsulat Republik Indonesia](assets/images/satu-permendagri-109-2019-bagan-143-3.png)
 
 X : KONSULAT JENDERAL/KONSULAT
 

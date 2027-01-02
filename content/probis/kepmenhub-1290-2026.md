@@ -885,11 +885,11 @@ a. Batas-batas di sekitar penempatan Doppler Very High Frequency Omni Range/ Dis
 
 Luas tanah: 200 m x 200 m
 
-[BAGAN halaman 27: Luas tanah dan lokasi perletakan VOR/DME]
+![Luas tanah dan lokasi perletakan VOR/DME](assets/images/kepmenhub-1290-2026-bagan-27.png)
 
 2) Persyaratan batas ketinggian di sekitar VOR/DME
 
-[BAGAN halaman 27: Persyaratan batas ketinggian di sekitar VOR/DME]
+**Persyaratan batas ketinggian di sekitar VOR/DME**
 
 3) Persyaratan Bangunan dan Benda Tumbuh
 
@@ -915,11 +915,11 @@ b. Batas-batas di sekitar penempatan Instrumen Landing System (ILS-Localizer)
 
 Luas tanah: 600 m × 220 m
 
-[BAGAN halaman 28: Luas tanah dan lokasi perletakan ILS-Localizer]
+![Luas tanah dan lokasi perletakan ILS-Localizer](assets/images/kepmenhub-1290-2026-bagan-28.png)
 
 2) Persyaratan batas ketinggian di sekitar ILS-Localizer
 
-[BAGAN halaman 28: Persyaratan batas ketinggian di sekitar ILS-Localizer]
+**Persyaratan batas ketinggian di sekitar ILS-Localizer**
 
 3) Persyaratan bangunan dan benda tumbuh
 
@@ -937,11 +937,11 @@ c. Batas-batas di sekitar penempatan Instrumen Landing System (ILS-Glide Path)
 
 Luas tanah = 600 m x 220 m
 
-[BAGAN halaman 29: Luas tanah dan Lokasi Perletakan ILS-Glide Path]
+![Luas tanah dan Lokasi Perletakan ILS-Glide Path](assets/images/kepmenhub-1290-2026-bagan-29.png)
 
 2) Persyaratan batas-batas ketinggian di sekitar ILS-Glide Path
 
-[BAGAN halaman 29: Persyaratan batas-batas ketinggian di sekitar ILS-Glide Path]
+**Persyaratan batas-batas ketinggian di sekitar ILS-Glide Path**
 
 3) Persyaratan bangunan dan benda tumbuh
 
@@ -959,11 +959,11 @@ d. Batas-batas di sekitar penempatan Instrumen Landing System (ILS-Middle Marker
 
 Luas tanah = 10 m x 10 m
 
-[BAGAN halaman 29: Luas tanah dan lokasi perletakan ILS-Middle Marker]
+**Luas tanah dan lokasi perletakan ILS-Middle Marker**
 
 2) Persyaratan batas-batas ketinggian di sekitar ILS - Middle Marker
 
-[BAGAN halaman 30: Persyaratan batas-batas ketinggian di sekitar ILS - Middle Marker]
+![Persyaratan batas-batas ketinggian di sekitar ILS - Middle Marker](assets/images/kepmenhub-1290-2026-bagan-30.png)
 
 3) Persyaratan bangunan dan benda tumbuh
 
@@ -977,11 +977,11 @@ e. Batas-batas di sekitar penempatan Radio Detection And Ranging (RADAR)
 
 Luas tanah: 100 m x 100 m
 
-[BAGAN halaman 30: Luas tanah dan lokasi perletakan RADAR]
+**Luas tanah dan lokasi perletakan RADAR**
 
 2) Persyaratan batas-batas ketinggian di sekitar RADAR
 
-[BAGAN halaman 30: Persyaratan batas-batas ketinggian di sekitar RADAR]
+**Persyaratan batas-batas ketinggian di sekitar RADAR**
 
 3) Persyaratan bangunan dan benda tumbuh
 
@@ -1235,27 +1235,27 @@ c. Penggunaan Tanah Pada Kawasan Kebisingan Tingkat III
 
 5. Batas Kawasan Kebisingan sebagaimana dimaksud pada sub bagian VIII angka 1, angka 2 dan angka 3 tercantum pada Lampiran Gambar Nomor 11 yang merupakan bagian tidak terpisahkan dari Keputusan Menteri ini.
 
-[BAGAN halaman 38: Lampiran Gambar Nomor 01 (Lembar 01/11) — Eksisting Bandar Udara]
+![Lampiran Gambar Nomor 01 (Lembar 01/11) — Eksisting Bandar Udara](assets/images/kepmenhub-1290-2026-bagan-38.png)
 
-[BAGAN halaman 39: Lampiran Gambar Nomor 02 (Lembar 02/11) — Layout Rencana Induk Bandar Udara]
+![Lampiran Gambar Nomor 02 (Lembar 02/11) — Layout Rencana Induk Bandar Udara](assets/images/kepmenhub-1290-2026-bagan-39.png)
 
-[BAGAN halaman 40: Lampiran Gambar Nomor 03 (Lembar 03/11) — Tata Letak Sisi Darat 1 Rencana Induk Bandar Udara]
+![Lampiran Gambar Nomor 03 (Lembar 03/11) — Tata Letak Sisi Darat 1 Rencana Induk Bandar Udara](assets/images/kepmenhub-1290-2026-bagan-40.png)
 
-[BAGAN halaman 41: Lampiran Gambar Nomor 04 (Lembar 04/11) — Tata Letak Sisi Darat 2 Rencana Induk Bandar Udara]
+![Lampiran Gambar Nomor 04 (Lembar 04/11) — Tata Letak Sisi Darat 2 Rencana Induk Bandar Udara](assets/images/kepmenhub-1290-2026-bagan-41.png)
 
-[BAGAN halaman 42: Lampiran Gambar Nomor 05 (Lembar 05/11) — Tata Letak Sisi Darat 3 Rencana Induk Bandar Udara]
+![Lampiran Gambar Nomor 05 (Lembar 05/11) — Tata Letak Sisi Darat 3 Rencana Induk Bandar Udara](assets/images/kepmenhub-1290-2026-bagan-42.png)
 
-[BAGAN halaman 43: Lampiran Gambar Nomor 06 (Lembar 06/11) — Kebutuhan Lahan Bandar Udara]
+![Lampiran Gambar Nomor 06 (Lembar 06/11) — Kebutuhan Lahan Bandar Udara](assets/images/kepmenhub-1290-2026-bagan-43.png)
 
-[BAGAN halaman 44: Lampiran Gambar Nomor 07 (Lembar 07/11) — Daerah Lingkungan Kerja]
+![Lampiran Gambar Nomor 07 (Lembar 07/11) — Daerah Lingkungan Kerja](assets/images/kepmenhub-1290-2026-bagan-44.png)
 
-[BAGAN halaman 45: Lampiran Gambar Nomor 08 (Lembar 08/11) — Daerah Lingkungan Kepentingan]
+![Lampiran Gambar Nomor 08 (Lembar 08/11) — Daerah Lingkungan Kepentingan](assets/images/kepmenhub-1290-2026-bagan-45.png)
 
-[BAGAN halaman 46: Lampiran Gambar Nomor 09 (Lembar 09/11) — Kawasan Keselamatan Operasi Penerbangan]
+![Lampiran Gambar Nomor 09 (Lembar 09/11) — Kawasan Keselamatan Operasi Penerbangan](assets/images/kepmenhub-1290-2026-bagan-46.png)
 
-[BAGAN halaman 47: Lampiran Gambar Nomor 10 (Lembar 10/11) — Potongan Memanjang dan Melintang Kawasan Keselamatan Operasi Penerbangan]
+![Lampiran Gambar Nomor 10 (Lembar 10/11) — Potongan Memanjang dan Melintang Kawasan Keselamatan Operasi Penerbangan](assets/images/kepmenhub-1290-2026-bagan-47.png)
 
-[BAGAN halaman 48: Lampiran Gambar Nomor 11 (Lembar 11/11) — Batas Kawasan Kebisingan]
+![Lampiran Gambar Nomor 11 (Lembar 11/11) — Batas Kawasan Kebisingan](assets/images/kepmenhub-1290-2026-bagan-48.png)
 
 MENTERI PERHUBUNGAN REPUBLIK INDONESIA,
 

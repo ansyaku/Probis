@@ -516,7 +516,7 @@ Salah satu upaya untuk meningkatkan pemanfaatan EBT adalah dengan mengalihkan su
 
 Subsidi energi sangat membebani APBN. Dalam 12 tahun terakhir sejak tahun 2004 hingga tahun 2015, subsidi energi mencapai Rp. 2.182 triliun sebagaimana dapat terlihat pada Gambar 1. Namun demikian, dengan diterapkannya kebijakan penyesuaian harga BBM dan listrik yang lebih berkeadilan, maka pada tahun 2015, subsidi energi mengalami penurunan menjadi Rp. 119,1 triliun dibandingkan tahun 2014 sebesar Rp. 341,8 triliun. Besarnya subsidi dipengaruhi oleh dinamika harga minyak dan LPG di pasar dunia.
 
-[BAGAN halaman 23: Gambar 1. Subsidi Energi Tahun 2004–2015]
+![Gambar 1. Subsidi Energi Tahun 2004–2015](assets/images/perpres-22-2017-bagan-23.png)
 
 Satuan: Rp Triliun
 
@@ -541,7 +541,7 @@ Potensi EBT seperti panas bumi, air, bioenergi, sinar matahari dan angin/bayu sa
 
 Pada tahun 2015 porsi energi fosil dalam bauran energi nasional sebesar 95%, sedangkan EBT hanya sebesar 5% sebagaimana terlihat pada Gambar 2.
 
-[BAGAN halaman 24: Gambar 2. Bauran Energi Tahun 2015]
+![Gambar 2. Bauran Energi Tahun 2015](assets/images/perpres-22-2017-bagan-24.png)
 
 Sumber Data: *Unaudited*
 
@@ -549,7 +549,7 @@ Sumber Data: *Unaudited*
 
 Pada tahun 2015 porsi EBT dalam bauran energi nasional di sektor kelistrikan juga masih rendah, yaitu sebesar 10,5% dari total produksi. Sebagian besar energi yang digunakan pada pembangkit listrik adalah batubara sebesar 56,1% kemudian diikuti oleh gas bumi sebesar 24,9% dan BBM sebesar 8,6% sebagaimana dapat dilihat pada Gambar 3.
 
-[BAGAN halaman 25: Gambar 3. Bauran Produksi Listrik Energi Tahun 2010-2015]
+![Gambar 3. Bauran Produksi Listrik Energi Tahun 2010-2015](assets/images/perpres-22-2017-bagan-25.png)
 
 Catatan:
 
@@ -814,7 +814,7 @@ flowchart TD
 
 Dengan mengacu pada sasaran yang terdapat pada KEN, dilakukan pemodelan dengan hasil sebagaimana ditampilkan pada Gambar 5.
 
-[BAGAN halaman 38: Gambar 5. Hasil Pemodelan Kebutuhan dan Pasokan Energi Tahun 2025]
+![Gambar 5. Hasil Pemodelan Kebutuhan dan Pasokan Energi Tahun 2025](assets/images/perpres-22-2017-bagan-38.png)
 
 | Pasokan | MTOE | % |
 |---|---|---|
@@ -861,7 +861,7 @@ Hasil pemodelan untuk bauran energi primer pada tahun 2025 sudah sesuai dengan K
 
 Adapun untuk tahun 2050, proyeksi kebutuhan energi final mencapai 641,5 MTOE dan pasokan energi primer mencapai 1.012,3 MTOE. Rincian bauran energi primer, energi final, dan sektor pengguna pada tahun 2050 dapat dilihat pada Gambar 6.
 
-[BAGAN halaman 39: Gambar 6. Hasil Pemodelan Kebutuhan dan Pasokan Energi Tahun 2050]
+![Gambar 6. Hasil Pemodelan Kebutuhan dan Pasokan Energi Tahun 2050](assets/images/perpres-22-2017-bagan-39.png)
 
 | Pasokan | MTOE | % |
 |---|---|---|
@@ -906,13 +906,13 @@ Seperti halnya pada hasil pemodelan tahun 2025, sektor pengguna energi final ter
 
 Sektor pembangkit listrik diproyeksikan akan menjadi penyumbang emisi terbesar, diikuti oleh sektor industri dan sektor transportasi. Proyeksi emisi GRK pada tahun 2025 sebesar 893 juta ton CO2eq dan tahun 2050 sebesar 1.950 juta ton CO2eq, sebagaimana dapat dilihat pada Gambar 7.
 
-[BAGAN halaman 40: Gambar 7. Emisi Gas Rumah Kaca Tahun 2015–2050]
+![Gambar 7. Emisi Gas Rumah Kaca Tahun 2015–2050](assets/images/perpres-22-2017-bagan-40.png)
 
 **Gambar 7. Emisi Gas Rumah Kaca Tahun 2015–2050**
 
 Hasil pemodelan pencapaian sasaran KEN akan memberikan dampak penurunan GRK secara signifikan apabila dibandingkan dengan *Business as Usual* (BAU). Penurunan emisi GRK tahun 2025 sebesar 34,8% dan pada tahun 2050 sebesar 58,3%, sebagaimana dapat dilihat pada Gambar 8.
 
-[BAGAN halaman 41: Gambar 8. Penurunan Emisi Gas Rumah Kaca Tahun 2015–2050]
+![Gambar 8. Penurunan Emisi Gas Rumah Kaca Tahun 2015–2050](assets/images/perpres-22-2017-bagan-41.png)
 
 Satuan: Mton CO2 eq
 
@@ -940,7 +940,7 @@ Proyeksi konservasi energi dilakukan pada semua sektor pengguna melalui:
 
 Upaya konservasi energi pada sektor pengguna menunjukkan adanya potensi efisiensi sekitar 52,3 MTOE di tahun 2025, yang setara dengan efisiensi 17,4% terhadap BAU. Sedangkan di tahun 2050, potensi efisiensi diperkirakan sebesar 407,6 MTOE, atau setara dengan efisiensi 38,9% terhadap BAU. Proyeksi konservasi energi dapat dilihat pada Gambar 9.
 
-[BAGAN halaman 42: Gambar 9. Konservasi Energi pada Sisi Kebutuhan Tahun 2015–2050]
+![Gambar 9. Konservasi Energi pada Sisi Kebutuhan Tahun 2015–2050](assets/images/perpres-22-2017-bagan-42.png)
 
 Satuan: MTOE
 
@@ -959,7 +959,7 @@ Elastisitas energi merupakan rasio pertumbuhan konsumsi energi final dengan pert
 
 Sesuai dengan target KEN bahwa elastisitas energi harus di bawah satu mulai tahun 2025, maka elastisitas energi pada tahun 2025 diproyeksikan sebesar 0,84. Secara bertahap elastisitas energi akan menurun dari tahun ke tahun, dan pada tahun 2050 target elastisitas energi menjadi sebesar 0,46 yang menunjukkan penggunaan energi nasional akan semakin efisien, sebagaimana dapat dilihat pada Gambar 10.
 
-[BAGAN halaman 43: Gambar 10. Elastisitas Energi Tahun 2015-2050]
+![Gambar 10. Elastisitas Energi Tahun 2015-2050](assets/images/perpres-22-2017-bagan-43.png)
 
 | Skenario | 2015 | 2020 | 2025 | 2030 | 2035 | 2040 | 2045 | 2050 |
 |---|---|---|---|---|---|---|---|---|
@@ -1187,13 +1187,13 @@ Apabila minyak bumi tersebut telah diolah sepenuhnya menjadi BBM, maka volume pa
 
 Kebutuhan BBM terus meningkat tiap tahun meskipun telah dilakukan pengendalian konsumsi dan diversifikasi BBM ke bahan bakar lain. Saat ini porsi impor BBM sekitar 52% dan akan dikurangi secara bertahap hingga tidak ada lagi impor BBM pada tahun 2025. Upaya tersebut dilakukan dengan peningkatan kapasitas kilang melalui pembangunan kilang baru dan revitalisasi kilang yang ada (*Refinery Development Master Plan*/RDMP) serta diversifikasi ke bahan bakar lain. Kebutuhan BBM dan produksi BBM oleh kilang nasional dapat dilihat pada Gambar 12.
 
-[BAGAN halaman 52: Gambar 12. Hasil Pemodelan Kebutuhan BBM Tahun 2015–2050]
+![Gambar 12. Hasil Pemodelan Kebutuhan BBM Tahun 2015–2050](assets/images/perpres-22-2017-bagan-52.png)
 
 Peningkatan kapasitas kilang minyak berdampak pada peningkatan impor minyak mentah, jika kemampuan produksi lapangan minyak bumi dalam negeri semakin menurun. Peningkatan impor minyak mentah tersebut tetap mempunyai nilai strategis berupa peningkatan nilai tambah ekonomi dan lapangan kerja jika dibandingkan dengan impor BBM.
 
 Impor minyak mentah yang meningkat dapat berkurang jika seluruh produksi minyak mentah dalam negeri digunakan untuk kebutuhan dalam negeri. Apalagi jika badan usaha migas milik negara yang mengusahakan blok migas di luar negeri membawa minyak mentahnya ke dalam negeri. Dalam Gambar 13 dapat dilihat perbandingan antara pasokan minyak mentah domestik dan impor minyak mentah dengan asumsi setelah tahun 2025, Pemerintah terus mengupayakan peningkatan kapasitas kilang sesuai dengan kebutuhan dalam negeri. Perbandingan ini telah memperhitungkan dampak diversifikasi ke bahan bakar lain.
 
-[BAGAN halaman 53: Gambar 13. Pasokan Minyak Mentah Domestik dan Impor Minyak Mentah untuk Kilang Minyak Tahun 2015–2050]
+![Gambar 13. Pasokan Minyak Mentah Domestik dan Impor Minyak Mentah untuk Kilang Minyak Tahun 2015–2050](assets/images/perpres-22-2017-bagan-53.png)
 
 Kebutuhan minyak mentah untuk kilang domestik tahun 2025 mencapai sekitar 2,2 juta BOPD dan meningkat menjadi 4,6 juta BOPD tahun 2050, sebagaimana dapat dilihat di Tabel 13.
 
@@ -1209,7 +1209,7 @@ Satuan: Ribu bopd
 
 Kecenderungan produksi minyak bumi domestik diperkirakan menurun karena tambahan produksi dari lapangan baru belum dapat mengimbangi penurunan produksi dari lapangan lama dengan tingkat penurunan produksi (*production decline rate*) rata-rata sekitar 6% per tahun. Tambahan produksi diperkirakan akan diperoleh dari penemuan cadangan baru dan kegiatan *Enhanced Oil Recovery* (EOR), dengan asumsi: (a) pada tahun 2016 Rasio Pemulihan Cadangan (*Reserve Replacement Ratio* (RRR)) mencapai 60% dan terus meningkat hingga mencapai 100% pada tahun 2025; (b) dalam jangka waktu 5 tahun, 6,4% dari setiap penemuan cadangan baru dapat diproduksikan dengan tetap mempertimbangkan tingkat penurunan sebesar 10%; dan (c) kegiatan EOR mulai produksi tahun 2020 dengan jumlah cadangan yang bisa dipulihkan (*recovery*) sampai tahun 2050 sebesar 2,5 miliar barel dengan asumsi penurunan produksi sebesar 10%. Profil produksi minyak nasional dapat dilihat pada Gambar 14.
 
-[BAGAN halaman 55: Gambar 14. Profil Produksi Minyak Bumi Tahun 2015–2050]
+![Gambar 14. Profil Produksi Minyak Bumi Tahun 2015–2050](assets/images/perpres-22-2017-bagan-55.png)
 
 Produksi minyak tersebut dimanfaatkan untuk kilang dalam negeri dan ekspor. Porsi ekspor direncanakan akan berkurang hingga sekitar 15% pada tahun 2030. Porsi ekspor minyak bumi dan pemanfaatan untuk kebutuhan dalam negeri dapat dilihat di Tabel 14.
 
@@ -1466,7 +1466,7 @@ Satuan: MMSCFD
 
 Profil produksi gas bumi nasional juga dapat dilihat pada Gambar 16.
 
-[BAGAN halaman 63: Gambar 16. Profil Produksi Gas Bumi Tahun 2015–2050]
+![Gambar 16. Profil Produksi Gas Bumi Tahun 2015–2050](assets/images/perpres-22-2017-bagan-63.png)
 
 2. Impor gas alam (*natural gas*) atau potensi produksi dari tambahan temuan cadangan, dengan mempertimbangkan adanya potensi defisit gas mulai tahun 2020 sekitar 401,8 MMSCFD dan semakin meningkat sampai dengan tahun 2050 sebesar 20.201,0 MMSCFD.
 
@@ -1486,13 +1486,13 @@ Catatan:
 
 \*) Tidak termasuk kebutuhan impor LPG
 
-[BAGAN halaman 64: Gambar 17. Kebutuhan dan Rencana Pasokan Gas Bumi Tahun 2015–2050]
+![Gambar 17. Kebutuhan dan Rencana Pasokan Gas Bumi Tahun 2015–2050](assets/images/perpres-22-2017-bagan-64.png)
 
 Energi primer gas bumi juga mencakup kebutuhan LPG yang dipenuhi dari produksi kilang LPG dan impor LPG. Produksi LPG dalam negeri relatif tidak mengalami peningkatan akibat keterbatasan bahan baku LPG, sehingga lebih dari 50% pasokan LPG domestik saat ini dipenuhi dari impor.
 
 Kebutuhan LPG tahun 2025 diproyeksikan sebesar 9,5 juta ton dan tahun 2050 sebesar 13,2 juta ton, apabila tidak dilakukan kebijakan terkait pengurangan impor. Kebutuhan LPG dan skenario pengurangan impor LPG melalui pengembangan jaringan gas kota, DME, dan tabung ANG secara lebih detail dapat dilihat pada Gambar 18.
 
-[BAGAN halaman 65: Gambar 18. Hasil Pemodelan Kebutuhan dan Pasokan LPG Tahun 2015–2050]
+![Gambar 18. Hasil Pemodelan Kebutuhan dan Pasokan LPG Tahun 2015–2050](assets/images/perpres-22-2017-bagan-65.png)
 
 Pemodelan kebutuhan dan pasokan LPG beserta produk lainnya secara rinci dapat dilihat pada Tabel 22.
 
@@ -1676,7 +1676,7 @@ Adapun pasokan batubara untuk kebutuhan domestik pada tahun 2025 dan 2050 dalam 
 
 Kebutuhan batubara domestik akan meningkat tiap tahun seiring dengan peningkatan kebutuhan domestik untuk bahan bakar pembangkit listrik dan sektor industri. Produksi batubara tahun 2015 mencapai sekitar 461,6 juta ton dan mulai tahun 2019 akan dikendalikan maksimal sebesar 400 juta ton kecuali kebutuhan domestik melebihi 400 juta ton. Ekspor batubara akan dihentikan paling lambat pada tahun 2046 saat kebutuhan domestik mencapai lebih dari 400 juta ton. Profil kebutuhan dan produksi batubara dapat dilihat pada Gambar 20.
 
-[BAGAN halaman 71: Gambar 20. Hasil Pemodelan Kebutuhan dan Produksi Batubara Domestik dan Ekspor]
+![Gambar 20. Hasil Pemodelan Kebutuhan dan Produksi Batubara Domestik dan Ekspor](assets/images/perpres-22-2017-bagan-71.png)
 
 Secara lebih rinci, angka produksi batubara yang mencakup pemenuhan kebutuhan domestik dan ekspor dapat dilihat pada Tabel 29.
 
@@ -2321,7 +2321,7 @@ Total Kapasitas Terpasang per Tahun (Satuan: MW)
 
 Peta potensi surya dapat dilihat pada Gambar 22 di bawah ini.
 
-[BAGAN halaman 89: Gambar 22. Peta Potensi Surya]
+![Gambar 22. Peta Potensi Surya](assets/images/perpres-22-2017-bagan-89.png)
 
 Adapun potensi teknis surya per provinsi dapat dilihat pada Tabel 44.
 
@@ -2424,7 +2424,7 @@ Total Kapasitas Terpasang per Tahun (Satuan: MW)
 
 Peta potensi bayu dapat dilihat pada Gambar 23 di bawah ini.
 
-[BAGAN halaman 91: Gambar 23. Peta Potensi Bayu]
+![Gambar 23. Peta Potensi Bayu](assets/images/perpres-22-2017-bagan-91.png)
 
 Adapun potensi bayu dengan kecepatan ≥ 4 m/s dapat di lihat pada Tabel 46 di bawah ini.
 
@@ -2563,7 +2563,7 @@ Catatan: \*) sesuai KEN, target rasio elektrifikasi tahun 2020 mendekati 100%
 
 Dalam KEN, sasaran utama pemenuhan penyediaan pembangkit tenaga listrik tahun 2025 sebesar 115 GW dan tahun 2050 sekitar 430 GW. Dari hasil perhitungan pemodelan, penyediaan pembangkit listrik tahun 2025 diperkirakan sebesar 135 GW dan tahun 2050 diperkirakan sebesar 443 GW. Hal ini berarti penyediaan energi listrik menjadi lebih tinggi dari sasaran KEN. Meningkatnya kapasitas terpasang pembangkit tersebut disebabkan penyesuaian indikator faktor kapasitas (*capacity factor*) per jenis pembangkit, khususnya pembangkit listrik EBT. Proyeksi pembangunan tenaga listrik dapat dilihat pada Gambar 24.
 
-[BAGAN halaman 96: Gambar 24. Hasil Pemodelan Penyediaan Kapasitas Pembangkit Listrik Tahun 2015–2050]
+![Gambar 24. Hasil Pemodelan Penyediaan Kapasitas Pembangkit Listrik Tahun 2015–2050](assets/images/perpres-22-2017-bagan-96.png)
 
 Porsi energi fosil dalam penyediaan kapasitas pembangkit listrik terus dikurangi. Berdasarkan kapasitas terpasang pembangkit listrik, porsi pembangkit fosil pada tahun 2015 sekitar 85,7% dan akan diturunkan menjadi 66,7% pada tahun 2025 dan 62,2% pada tahun 2050, sebagaimana dapat dilihat pada Tabel 50.
 

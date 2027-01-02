@@ -278,7 +278,7 @@ TENTANG PENETAPAN WILAYAH LAUT YANG SANGAT SENSITIF (PARTICULARLY SENSITIVE SEA 
 
 **PETA WILAYAH LAUT YANG SANGAT SENSITIF (PARTICULARLY SENSITIVE SEA AREA) DI SELAT LOMBOK**
 
-[BAGAN halaman 8: Peta Wilayah Laut yang Sangat Sensitif (Particularly Sensitive Sea Area) di Selat Lombok]
+![Peta Wilayah Laut yang Sangat Sensitif (Particularly Sensitive Sea Area) di Selat Lombok](assets/images/kepmenhub-36-2025-bagan-8.png)
 
 MENTERI PERHUBUNGAN
 

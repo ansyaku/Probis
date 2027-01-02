@@ -874,11 +874,11 @@ c. Teknologi ultraviolet invisible full colour spectrum design.
 
 G. Desain blangko KTP-el untuk warga negara Indonesia:
 
-[BAGAN halaman 31: Desain blangko KTP-el untuk warga negara Indonesia]
+![Desain blangko KTP-el untuk warga negara Indonesia](assets/images/permendagri-72-2022-bagan-31-1.png)
 
 H. Desain blangko KTP-el untuk warga negara asing:
 
-[BAGAN halaman 31: Desain blangko KTP-el untuk warga negara asing]
+![Desain blangko KTP-el untuk warga negara asing](assets/images/permendagri-72-2022-bagan-31-2.png)
 
 Keterangan:
 

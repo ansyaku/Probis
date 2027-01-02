@@ -1490,7 +1490,7 @@ Skema kerja sama *Tailor Made Training* antara lain:
 
 Tata kelola penyelenggaraan *Tailor Made Training* sebagaimana berikut:
 
-[BAGAN halaman 40: Tata kelola penyelenggaraan Tailor Made Training]
+![Tata kelola penyelenggaraan Tailor Made Training](assets/images/permenaker-6-2025-bagan-40.png)
 
 Lembaga pengusul menyampaikan surat permohonan (proposal) kepada pimpinan penyelenggara Pelatihan Vokasi. Dalam hal pelatihan *Mobile Training Unit* (MTU), surat permohonan ditembuskan/disampaikan kepada dinas yang membidangi urusan pemerintahan ketenagakerjaan di provinsi/kabupaten/kota setempat. Lembaga pengusul antara lain perusahaan, usaha mikro kecil menengah (UMKM), kementerian/lembaga/badan pemerintah, pemerintah daerah, pemerintah desa, lembaga swadaya masyarakat, organisasi internasional, kelompok masyarakat, lembaga pelatihan kerja, Badan Usaha Milik Negara (BUMN), Badan Usaha Milik Daerah (BUMD), Badan Usaha Milik Desa (BUMDes), penyelenggara pelatihan/pendidikan, yayasan keagamaan, lembaga riset, serikat pekerja/buruh, dan lembaga perbankan/pendanaan/keuangan (lembaga pengusul tidak termasuk individu).
 

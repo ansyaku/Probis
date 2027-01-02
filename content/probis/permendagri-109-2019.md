@@ -6291,11 +6291,11 @@ f. Jarak antara 2 (dua) garis yang terdapat dalam garis lingkaran dalam maksimal
 
 4. Bentuk Stempel Jabatan Pejabat Pencatatan Sipil
 
-[BAGAN halaman 142: Bentuk Stempel Jabatan Pejabat Pencatatan Sipil]
+![Bentuk Stempel Jabatan Pejabat Pencatatan Sipil](assets/images/permendagri-109-2019-bagan-142.png)
 
 1. Contoh stempel jabatan Pejabat Pencatatan Sipil pada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota.
 
-[BAGAN halaman 143: Contoh stempel jabatan Pejabat Pencatatan Sipil pada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota]
+![Contoh stempel jabatan Pejabat Pencatatan Sipil pada Dinas Kependudukan dan Pencatatan Sipil kabupaten/kota](assets/images/permendagri-109-2019-bagan-143-1.png)
 
 X : DINAS KEPENDUDUKAN DAN PENCATATAN SIPIL
 
@@ -6305,7 +6305,7 @@ XXX : PEJABAT PENCATATAN SIPIL
 
 2. Contoh stempel jabatan Pejabat Pencatatan Sipil pada Konsulat Jenderal/Konsulat Republik Indonesia
 
-[BAGAN halaman 143: Contoh stempel jabatan Pejabat Pencatatan Sipil pada UPT Instansi Pelaksana]
+![Contoh stempel jabatan Pejabat Pencatatan Sipil pada UPT Instansi Pelaksana](assets/images/permendagri-109-2019-bagan-143-2.png)
 
 X : UPT INSTANSI PELAKSANA
 
@@ -6313,7 +6313,7 @@ XX : NAMA UPT INSTANSI PELAKSANA
 
 XXX : PEJABAT PENCATATAN SIPIL UPT INSTANSI PELAKSANA
 
-[BAGAN halaman 143: Contoh stempel jabatan Pejabat Pencatatan Sipil pada Konsulat Jenderal/Konsulat Republik Indonesia]
+![Contoh stempel jabatan Pejabat Pencatatan Sipil pada Konsulat Jenderal/Konsulat Republik Indonesia](assets/images/permendagri-109-2019-bagan-143-3.png)
 
 X : KONSULAT JENDERAL/KONSULAT
 

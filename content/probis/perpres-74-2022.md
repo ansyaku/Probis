@@ -2610,7 +2610,7 @@ Arahan kebijakan pembangunan Kawasan Industri terbagi atas 2 (dua) yaitu: 1) Pem
 | 26 | Takalar | Kec. Mangarabombang<br>Kab. Takalar<br>Sulawesi Selatan | Logam (Nonferrous Metal Recycling) | PT Kawasan Berikat Nusantara |
 | 27 | Sumbawa Barat | Kec. Sekongkang<br>Kab. Sumbawa Barat<br>Nusa Tenggara Barat | Smelter Tembaga | PT Amman Mineral |
 
-[BAGAN halaman 207: Gambar 8.3. Persebaran Kawasan Industri Prioritas RPJMN 2020-2024]
+*[Gambar 8.3. Persebaran Kawasan Industri Prioritas RPJMN 2020-2024: lihat PDF]*
 
 Pada periode 2014-2019 dari 14 Kawasan Industri (KI) prioritas yang didorong pengembangannya, terealisasi 8 KI yang beroperasi dan di periode 2020-2024 ini terdapat 19 KI baru yang didorong untuk beroperasi (Tabel 8.3.3)
 

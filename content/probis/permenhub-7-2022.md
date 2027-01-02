@@ -7056,7 +7056,7 @@ a. Untuk kepentingan operasi suatu jalur kereta api harus memiliki pengaturan ru
 
 b. Ruang bebas adalah ruang di atas jalan rel yang senantiasa harus bebas dari segala rintangan dan benda penghalang. Ruang ini disediakan untuk lalu lintas rangkaian kereta api. Ukuran ruang bebas untuk jalur tunggal dan jalur ganda, baik pada bagian lintas yang lurus maupun yang melengkung sebagaimana pada gambar 2.1.
 
-[BAGAN halaman 211: Gambar 2.1 Ruang Bebas untuk Kereta Api Kecepatan Tinggi (satuan: mm)]
+![Gambar 2.1 Ruang Bebas untuk Kereta Api Kecepatan Tinggi (satuan: mm)](assets/images/permenhub-7-2022-bagan-211.png)
 
 **Gambar 2.1 Ruang Bebas untuk Kereta Api Kecepatan Tinggi (satuan: mm)**
 
@@ -7090,7 +7090,7 @@ h : peninggian rel luar (mm).
 
 Pelebaran sesuai pada Gambar A-1 meliputi pelebaran pada area lengkung penuh, lengkung peralihan, dan lurusan.
 
-[BAGAN halaman 212: Gambar A-1 Metode Pelebaran Ruang Bebas pada Lengkung]
+![Gambar A-1 Metode Pelebaran Ruang Bebas pada Lengkung](assets/images/permenhub-7-2022-bagan-212.png)
 
 **Gambar A-1 Metode Pelebaran Ruang Bebas pada Lengkung**
 
@@ -7132,7 +7132,7 @@ Keterangan:
 
 Pelebaran sesuai pada Gambar A-2 meliputi pelebaran pada area lengkung penuh, lengkung peralihan, dan sebagian lurusan.
 
-[BAGAN halaman 213: Gambar A-2 Metode Pelebaran Ruang Bebas pada Lengkung (dua sisi)]
+![Gambar A-2 Metode Pelebaran Ruang Bebas pada Lengkung (dua sisi)](assets/images/permenhub-7-2022-bagan-213.png)
 
 **Gambar A-2 Metode Pelebaran Ruang Bebas pada Lengkung (dua sisi)**
 
@@ -7192,7 +7192,7 @@ a. Lebar jalan rel adalah jarak terpendek antara kedua kepala rel yang diukur da
 
 b. Lebar jalan rel kereta api kecepatan tinggi merupakan jarak kedua sisi kepala rel yang diukur pada 16 mm dibawah permukaan teratas rel, seperti ditunjukkan pada Gambar 3.1.
 
-[BAGAN halaman 215: Gambar 3.1. Metode Pengukuran Lebar Jalan Rel (w)]
+![Gambar 3.1. Metode Pengukuran Lebar Jalan Rel (w)](assets/images/permenhub-7-2022-bagan-215.png)
 
 **Gambar 3.1. Metode Pengukuran Lebar Jalan Rel (*w*)**
 
@@ -7794,9 +7794,9 @@ Keterangan:
 
 ***n*** : konstanta (2-5)
 
-[BAGAN halaman 230: Gambar 3.1a. Pertemuan antara Timbunan dan Abutment Jembatan (potongan memanjang)]
+![Gambar 3.1a. Pertemuan antara Timbunan dan Abutment Jembatan (potongan memanjang)](assets/images/permenhub-7-2022-bagan-230-1.png)
 
-[BAGAN halaman 230: Gambar 3.1b. Pertemuan antara Timbunan dan Abutment Jembatan (potongan melintang)]
+![Gambar 3.1b. Pertemuan antara Timbunan dan Abutment Jembatan (potongan melintang)](assets/images/permenhub-7-2022-bagan-230-2.png)
 
 (2) Material lapisan atas badan jalan pada bagian transisi yang dicampur dengan semen 5%, harus sesuai dengan persyaratan lapis atas badan jalan. Batu pecah yang dicampur dengan semen 3% harus diisikan ke lapisan trapesium terbalik di bagian bawah lapisan atas badan jalan.
 
@@ -7822,9 +7822,9 @@ b. Pertemuan antara timbunan dan struktur peralihan (*struktur underpass*, *box 
 
 2) Ketika ketebalan material pengisi untuk bagian atas struktur tidak lebih besar dari 1 m, batu pecah lapisan atas badan jalan bagian atas struktur yang melintang dengan panjang L= 20 m pada kedua sisi struktur yang melintang harus dicampur dengan semen sebesar 5%, seperti yang ditunjukkan pada **Gambar 3.2b**.
 
-[BAGAN halaman 231: Gambar 3.2b (Pertemuan antara timbunan dan struktur peralihan)]
+![Gambar 3.2b (Pertemuan antara timbunan dan struktur peralihan)](assets/images/permenhub-7-2022-bagan-231.png)
 
-[BAGAN halaman 232: Gambar 3.2a. Bagian Transisi Antara Timbunan dan Struktur (potongan memanjang)]
+![Gambar 3.2a. Bagian Transisi Antara Timbunan dan Struktur (potongan memanjang)](assets/images/permenhub-7-2022-bagan-232-1.png)
 
 **Gambar 3.2a. Bagian Transisi Antara Timbunan dan Struktur (potongan memanjang)**
 
@@ -7836,11 +7836,11 @@ a) Bila pertemuan antara timbunan dan galian merupakan batuan keras, maka terase
 
 **Gambar 3.3 Bagian Transisi Untuk Galian Tanah Keras dan Timbunan**
 
-[BAGAN halaman 232: Gambar 3.3 Bagian Transisi Untuk Galian Tanah Keras dan Timbunan]
+![Gambar 3.3 Bagian Transisi Untuk Galian Tanah Keras dan Timbunan](assets/images/permenhub-7-2022-bagan-232-2.png)
 
 b) Ketika pertemuan antara timbunan dan galian adalah batuan lunak atau tanah, terasering harus digali sepanjang permukaan tanah asli dengan arah membujur. Kedalaman masing-masing terasering tidak kurang dari 1 m dan tinggi teras sekitar 0,6 m seperti yang ditunjukkan pada Gambar 3.4.
 
-[BAGAN halaman 233: Gambar 3.4 Bagian Transisi Antar Galian Batuan Lunak atau Tanah dan Timbunan]
+![Gambar 3.4 Bagian Transisi Antar Galian Batuan Lunak atau Tanah dan Timbunan](assets/images/permenhub-7-2022-bagan-233.png)
 
 **Gambar 3.4 Bagian Transisi Antar Galian Batuan Lunak atau Tanah dan Timbunan**
 
@@ -7884,31 +7884,31 @@ b. Ukuran penampang melintang kereta api kecepatan tinggi dalam konstruksi denga
 
 **Gambar B-1 Penampang Melintang Jalan Rel Dengan Balas di Jalur Tunggal Pada Timbunan Untuk Kereta Api Kecepatan Tinggi**
 
-[BAGAN halaman 234: Gambar B-1 Penampang Melintang Jalan Rel Dengan Balas di Jalur Tunggal Pada Timbunan Untuk Kereta Api Kecepatan Tinggi]
+![Gambar B-1 Penampang Melintang Jalan Rel Dengan Balas di Jalur Tunggal Pada Timbunan Untuk Kereta Api Kecepatan Tinggi](assets/images/permenhub-7-2022-bagan-234-1.png)
 
 **Gambar B-2 Penampang Melintang Jalan Rel Dengan Balas di Jalur Ganda (*Double Track*) Pada Timbunan Untuk Kereta Api Kecepatan Tinggi**
 
-[BAGAN halaman 234: Gambar B-3 Penampang Melintang Jalan Rel Dengan Balas di Jalur Ganda Pada Galian (Batuan Keras) Untuk Kereta Api Kecepatan Tinggi]
+![Gambar B-3 Penampang Melintang Jalan Rel Dengan Balas di Jalur Ganda Pada Galian (Batuan Keras) Untuk Kereta Api Kecepatan Tinggi](assets/images/permenhub-7-2022-bagan-234-2.png)
 
 **Gambar B-3 Penampang Melintang Jalan Rel Dengan Balas di Jalur Ganda Pada Galian (Batuan Keras) Untuk Kereta Api Kecepatan Tinggi**
 
-[BAGAN halaman 235: Gambar B-4 Penampang Melintang Jalan Rel Dengan Balas di Jalur Ganda Pada Galian (Non Batuan Keras) Untuk Kereta Api Kecepatan Tinggi]
+![Gambar B-4 Penampang Melintang Jalan Rel Dengan Balas di Jalur Ganda Pada Galian (Non Batuan Keras) Untuk Kereta Api Kecepatan Tinggi](assets/images/permenhub-7-2022-bagan-235-1.png)
 
 **Gambar B-4 Penampang Melintang Jalan Rel Dengan Balas di Jalur Ganda Pada Galian (Non Batuan Keras) Untuk Kereta Api Kecepatan Tinggi**
 
-[BAGAN halaman 235: Gambar B-5 Penampang Melintang Jalan Rel Tanpa Balas di Jalur Tunggal Pada Timbunan Untuk Kereta Api Kecepatan Tinggi]
+![Gambar B-5 Penampang Melintang Jalan Rel Tanpa Balas di Jalur Tunggal Pada Timbunan Untuk Kereta Api Kecepatan Tinggi](assets/images/permenhub-7-2022-bagan-235-2.png)
 
 **Gambar B-5 Penampang Melintang Jalan Rel Tanpa Balas di Jalur Tunggal Pada Timbunan Untuk Kereta Api Kecepatan Tinggi**
 
-[BAGAN halaman 236: Gambar B-6 Penampang Melintang Jalan Rel Tanpa Balas di Jalur Ganda Pada Timbunan Untuk Jalur Ganda Untuk Kereta Api Kecepatan Tinggi]
+![Gambar B-6 Penampang Melintang Jalan Rel Tanpa Balas di Jalur Ganda Pada Timbunan Untuk Jalur Ganda Untuk Kereta Api Kecepatan Tinggi](assets/images/permenhub-7-2022-bagan-236-1.png)
 
 **Gambar B-6 Penampang Melintang Jalan Rel Tanpa Balas di Jalur Ganda Pada Timbunan Untuk Jalur Ganda Untuk Kereta Api Kecepatan Tinggi**
 
-[BAGAN halaman 236: Gambar B-7 Penampang Melintang Jalan Rel Tanpa Balas di Jalur Ganda Pada Galian (Batuan Keras) Untuk Kereta Api Kecepatan Tinggi]
+![Gambar B-7 Penampang Melintang Jalan Rel Tanpa Balas di Jalur Ganda Pada Galian (Batuan Keras) Untuk Kereta Api Kecepatan Tinggi](assets/images/permenhub-7-2022-bagan-236-2.png)
 
 **Gambar B-7 Penampang Melintang Jalan Rel Tanpa Balas di Jalur Ganda Pada Galian (Batuan Keras) Untuk Kereta Api Kecepatan Tinggi**
 
-[BAGAN halaman 237: Gambar B-8 Penampang Melintang Jalan Rel Tanpa Balas di Jalur Ganda Pada Galian (Bukan Batuan Keras) Untuk Kereta Api Kecepatan Tinggi]
+![Gambar B-8 Penampang Melintang Jalan Rel Tanpa Balas di Jalur Ganda Pada Galian (Bukan Batuan Keras) Untuk Kereta Api Kecepatan Tinggi](assets/images/permenhub-7-2022-bagan-237.png)
 
 **Gambar B-8 Penampang Melintang Jalan Rel Tanpa Balas di Jalur Ganda Pada Galian (Bukan Batuan Keras) Untuk Kereta Api Kecepatan Tinggi**
 
@@ -8184,19 +8184,19 @@ e) Ada dua tipe balas, yaitu tipe balas *super grade* untuk jalur utama dengan k
 
 4) Ketika *ballastless* pada badan jalan, *concrete base* harus dipasang pada lapisan atas badan jalan. Pada *section* jembatan *concrete base* harus dipasang pada permukaan dek jembatan yang menghubungkan ke jembatan melalui *embedded steel bar* dengan *sleeve* atau *embedded steel bar*. Untuk terowongan dengan *invert*, *concrete base* harus dipasang pada posisi *invert* sebagai lapisan pengisi, untuk terowongan tanpa *invert*, harus dipasang menyatu dengan *tunnel base*.
 
-[BAGAN halaman 244: Gambar 3.5 Komponen Ballastless]
+![Gambar 3.5 Komponen Ballastless](assets/images/permenhub-7-2022-bagan-244-1.png)
 
-[BAGAN halaman 244: Gambar 3.6 Ballastless pada At-grade (Jalur Lurus)]
+![Gambar 3.6 Ballastless pada At-grade (Jalur Lurus)](assets/images/permenhub-7-2022-bagan-244-2.png)
 
-[BAGAN halaman 244: Gambar 3.7 Ballastless pada At-grade (Lengkung)]
+![Gambar 3.7 Ballastless pada At-grade (Lengkung)](assets/images/permenhub-7-2022-bagan-244-3.png)
 
-[BAGAN halaman 245: Gambar 3.8 Ballastless pada Jembatan (Jalur Lurus)]
+![Gambar 3.8 Ballastless pada Jembatan (Jalur Lurus)](assets/images/permenhub-7-2022-bagan-245-1.png)
 
-[BAGAN halaman 245: Gambar 3.9 Ballastless pada Jembatan (Lengkung)]
+![Gambar 3.9 Ballastless pada Jembatan (Lengkung)](assets/images/permenhub-7-2022-bagan-245-2.png)
 
-[BAGAN halaman 245: Gambar 3.10 Ballastless pada Terowongan (Jalur Lurus)]
+![Gambar 3.10 Ballastless pada Terowongan (Jalur Lurus)](assets/images/permenhub-7-2022-bagan-245-3.png)
 
-[BAGAN halaman 245: Gambar 3. Ballastless pada Terowongan (Lengkung)]
+![Gambar 3. Ballastless pada Terowongan (Lengkung)](assets/images/permenhub-7-2022-bagan-245-4.png)
 
 **2.4. Bantalan**
 
@@ -8284,7 +8284,7 @@ d) *Slab track* dengan lebar 2500 mm dan ketebalan 200 mm. Panjang *track slab* 
 
 e) *Slab track* terhubung ke *self-compacting concrete layer* dengan menggunakan tulangan baja.
 
-[BAGAN halaman 247: Gambar 3.12 Slab Track]
+![Gambar 3.12 Slab Track](assets/images/permenhub-7-2022-bagan-247.png)
 
 **2.5. Sistem Penambat**
 
@@ -8351,9 +8351,9 @@ d. Rel harus memenuhi persyaratan:
 
 e. Penampang rel harus memenuhi ketentuan dimensi rel seperti pada Gambar 3.5 dan Gambar 3.6 berikut:
 
-[BAGAN halaman 249: Gambar 3.5 Dimensi Tipe Rel 60 kg/m]
+![Gambar 3.5 Dimensi Tipe Rel 60 kg/m](assets/images/permenhub-7-2022-bagan-249.png)
 
-[BAGAN halaman 250: Gambar 3.6 Dimensi Tipe Rel 50 kg/m]
+![Gambar 3.6 Dimensi Tipe Rel 50 kg/m](assets/images/permenhub-7-2022-bagan-250.png)
 
 **2.7. Wesel**
 
@@ -8373,7 +8373,7 @@ b. Wesel terdiri atas komponen - komponen sebagaimana dijelaskan di Gambar 3.7:
 
 6) Sistem penggerak (*Switch*).
 
-[BAGAN halaman 251: Gambar 3.7 Komponen Wesel]
+![Gambar 3.7 Komponen Wesel](assets/images/permenhub-7-2022-bagan-251.png)
 
 Keterangan: α = sudut jarum, [tidak terbaca] = sudut rel lidah wesel
 
@@ -8651,13 +8651,13 @@ b) Setelah tergelincir, jika kereta berada secara penuh di luar jalur tapi tetap
 
 **Gambar 3.17 Kondisi Beban Tergelincir 1**
 
-[BAGAN halaman 258: Gambar 3.18 Kondisi Beban Tergelincir 2]
+![Gambar 3.18 Kondisi Beban Tergelincir 2](assets/images/permenhub-7-2022-bagan-258-1.png)
 
 h. Beban aerodinamis
 
 a) Untuk kereta api kecepatan tinggi, gaya aerodinamik pada struktur atau komponen yang dihasilkan dari lewatnya kereta, dijelaskan di Gambar 3.19.
 
-[BAGAN halaman 258: Gambar 3.19 Efek Aerodinamis pada Kereta Api Kecepatan Tinggi]
+![Gambar 3.19 Efek Aerodinamis pada Kereta Api Kecepatan Tinggi](assets/images/permenhub-7-2022-bagan-258-2.png)
 
 b) Sedangkan untuk gaya aerodinamis horizontal qv harus dihitung sesuai rumus berikut ini.
 
@@ -8855,7 +8855,7 @@ b) Pada daerah yang rawan longsor, batuan yang mudah runtuh, atau lapisan yang m
 
 | Kemiringan tanah 1 : m | Jalur | Kelas Batuan III | IV batu | IV tanah | V | Skema |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 : 0,75 | Jalur tunggal | 3,0 | \* | \* | \* | [BAGAN halaman 264: Skema] |
+| 1 : 0,75 | Jalur tunggal | 3,0 | \* | \* | \* | Skema (lihat gambar di bawah tabel) |
 | 1 : 1 | Jalur tunggal | \* | 3,0 | 5,0 | 12,0 |  |
 |  | Jalur ganda | 3,0 | 8,0 | \* | \* |  |
 | 1 : 1,25 | Jalur ganda | \* | \* | 10,0 | \* |  |
@@ -8865,6 +8865,9 @@ b) Pada daerah yang rawan longsor, batuan yang mudah runtuh, atau lapisan yang m
 |  | Jalur ganda | \* | 6,0 | 8,0 | 17,0 |  |
 | 1 : 2,5 | Jalur tunggal | \* | \* | 3,0 | 6,0 |  |
 |  | Jalur ganda | \* | \* | 7,0 | 14,0 |  |
+
+![Skema](assets/images/permenhub-7-2022-bagan-264.png)
+
 
 Keterangan :
 
@@ -8878,7 +8881,7 @@ Keterangan :
 
 | Kemiringan tanah 1 : m | Jalur | Kelas Batuan III | IV batu | IV tanah | V | Skema |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 : 0,75 | Jalur tunggal | 3,0 | \* | \* | \* | [BAGAN halaman 265: Skema] |
+| 1 : 0,75 | Jalur tunggal | 3,0 | \* | \* | \* | Skema (lihat gambar di bawah tabel) |
 | 1 : 1 | Jalur tunggal | \* | 3,0 | 5,0 | 12,0 |  |
 |  | Jalur ganda | 3,0 | 8,0 | \* | \* |  |
 | 1 : 1,25 | Jalur ganda | \* | \* | 10,0 | \* |  |
@@ -8888,6 +8891,9 @@ Keterangan :
 |  | Jalur ganda | \* | 6,0 | 8,0 | 17,0 |  |
 | 1 : 2,5 | Jalur tunggal | \* | \* | 3,0 | 6,0 |  |
 |  | Jalur ganda | \* | \* | 7,0 | 14,0 |  |
+
+![Skema](assets/images/permenhub-7-2022-bagan-265.png)
+
 
 Keterangan :
 
@@ -8969,9 +8975,9 @@ c. Penampang melintang terowongan untuk kereta api kecepatan tinggi
 
 2) Untuk kecepatan 300-350 km/jam, luas penampang bersih efektif dari terowongan (*effective area of the tunnel clearance*) untuk jalur ganda adalah ≥ 100 m² dan untuk jalur tunggal adalah ≥ 70 m².
 
-[BAGAN halaman 267: Gambar 3.20 Penampang Melintang Terowongan Jalur Ganda untuk Kereta Berkecepatan 250 km/jam]
+![Gambar 3.20 Penampang Melintang Terowongan Jalur Ganda untuk Kereta Berkecepatan 250 km/jam](assets/images/permenhub-7-2022-bagan-267-1.png)
 
-[BAGAN halaman 267: Gambar 3.21 Penampang Melintang Terowongan Jalur Ganda untuk Kereta Berkecepatan 300 dan atau 350 km/jam]
+![Gambar 3.21 Penampang Melintang Terowongan Jalur Ganda untuk Kereta Berkecepatan 300 dan atau 350 km/jam](assets/images/permenhub-7-2022-bagan-267-2.png)
 
 **3.2 Geometri terowongan**
 
@@ -9183,7 +9189,7 @@ d. Kekuatan dari dinding beton tanpa tulangan ≥ C30, sedangkan untuk pelapis u
 
 e. Untuk pelapis primer (*primary lining*) di batuan sekitar pada Kelas IV- Kelas VI, harus menggunakan pelapis dari beton bertulang, sedangkan untuk pelapis dasar di batuan sekitar pada Kelas I – Kelas III, digunakan lapis beton tanpa tulangan dan boleh fiber dicampurkan.
 
-[BAGAN halaman 271: Gambar 3.22 Invert, Primary dan Secondary Lining Terowongan]
+![Gambar 3.22 Invert, Primary dan Secondary Lining Terowongan](assets/images/permenhub-7-2022-bagan-271.png)
 
 **4.8. Fasilitas Pendukung Terowongan**
 
@@ -9880,7 +9886,7 @@ b. Dilengkapi dengan garis batas aman peron:
 
 3. Peron jalur siding (kedatangan/keberangkatan), minimal 1000 mm dari sisi tepi luar ke as peron.
 
-[BAGAN halaman 292: Gambar 2. Profil Ruang Bebas di Stasiun dan Posisi Garis Batas Aman Peron (Safety Line)]
+![Gambar 2. Profil Ruang Bebas di Stasiun dan Posisi Garis Batas Aman Peron (Safety Line)](assets/images/permenhub-7-2022-bagan-292.png)
 
 **3. PERSYARATAN TEKNIS PERALATAN PERSINYALAN KERETA API KECEPATAN TINGGI**
 
@@ -16637,7 +16643,7 @@ b. Uji kebisingan dilakukan dengan menggunakan alat ukur kebisingan.
 > | | | | | | | | |
 > | Standar | | | | | | | |
 >
-> [BAGAN halaman 410: Dimensi sarana (tampak samping dan tampak depan) dengan ukuran A, B, C, D, E]
+> ![Dimensi sarana (tampak samping dan tampak depan) dengan ukuran A, B, C, D, E](assets/images/permenhub-7-2022-bagan-410.png)
 >
 > Tata cara pengujian:
 >
@@ -16694,7 +16700,7 @@ b. Uji kebisingan dilakukan dengan menggunakan alat ukur kebisingan.
 > | | 7 | | | | | |
 > | | 8 | | | | | |
 >
-> [BAGAN halaman 411: Posisi roda dan pengukuran perangkat roda]
+> ![Posisi roda dan pengukuran perangkat roda](assets/images/permenhub-7-2022-bagan-411.png)
 
 > UJI STATIS
 >
@@ -16760,7 +16766,7 @@ b. Uji kebisingan dilakukan dengan menggunakan alat ukur kebisingan.
 > | | | 7 | | 8 | | | |
 > | | | STANDAR TOTAL BERAT (KG) | | | | | |
 >
-> [BAGAN halaman 413: Posisi roda 1 sampai 8]
+> ![Posisi roda 1 sampai 8](assets/images/permenhub-7-2022-bagan-413.png)
 >
 > Tata cara pengujian :
 >
@@ -16840,7 +16846,7 @@ b. Uji kebisingan dilakukan dengan menggunakan alat ukur kebisingan.
 > | | | 7 | | | |
 > | | | 8 | | | |
 >
-> [BAGAN halaman 415: Posisi gandar dan roda]
+> ![Posisi gandar dan roda](assets/images/permenhub-7-2022-bagan-415.png)
 >
 > Catatan :
 >
@@ -17339,7 +17345,7 @@ b. Uji kebisingan dilakukan dengan menggunakan alat ukur kebisingan.
 >
 > Catatan : Posisi pembacaan
 >
-> [BAGAN halaman 429: Posisi pembacaan]
+> ![Posisi pembacaan](assets/images/permenhub-7-2022-bagan-429.png)
 >
 > b. Gearbox
 >
@@ -17633,7 +17639,7 @@ b. Uji kebisingan dilakukan dengan menggunakan alat ukur kebisingan.
 > | | 7 | | | | | |
 > | | 8 | | | | | |
 >
-> [BAGAN halaman 438: Gambar gandar dan roda dengan nomor roda serta ukuran a dan r]
+> ![Gambar gandar dan roda dengan nomor roda serta ukuran a dan r](assets/images/permenhub-7-2022-bagan-438.png)
 
 > UJI STATIS
 >
@@ -17705,7 +17711,7 @@ b. Uji kebisingan dilakukan dengan menggunakan alat ukur kebisingan.
 > | | | 7 | | | |
 > | | | 8 | | | |
 >
-> [BAGAN halaman 440: Posisi nomor gandar dan keping roda pada bogie]
+> ![Posisi nomor gandar dan keping roda pada bogie](assets/images/permenhub-7-2022-bagan-440.png)
 >
 > Catatan :
 >
@@ -18175,7 +18181,7 @@ b. Uji kebisingan dilakukan dengan menggunakan alat ukur kebisingan.
 >
 > Catatan : Posisi pembacaan
 >
-> [BAGAN halaman 453: Posisi pembacaan]
+> ![Posisi pembacaan](assets/images/permenhub-7-2022-bagan-453.png)
 >
 > b. Gearbox
 >
@@ -18435,7 +18441,7 @@ b. Uji kebisingan dilakukan dengan menggunakan alat ukur kebisingan.
 > |  |  |  |  |  |  |  |  |
 > | Standar |  |  |  |  |  |  |  |
 >
-> [BAGAN halaman 461: Dimensi sarana (A, B, C, D, E)]
+> ![Dimensi sarana (A, B, C, D, E)](assets/images/permenhub-7-2022-bagan-461.png)
 >
 > Tata cara pengujian:
 >
@@ -18495,7 +18501,7 @@ b. Uji kebisingan dilakukan dengan menggunakan alat ukur kebisingan.
 > |  | 7 |  |  |  |  |  |
 > |  | 8 |  |  |  |  |  |
 >
-> [BAGAN halaman 462: Posisi roda dan gandar]
+> ![Posisi roda dan gandar](assets/images/permenhub-7-2022-bagan-462.png)
 
 > UJI STATIS
 >
@@ -18563,7 +18569,7 @@ b. Uji kebisingan dilakukan dengan menggunakan alat ukur kebisingan.
 > |  |  | 7 |  | 8 |  |  |  |
 > |  |  | STANDAR TOTAL BERAT (KG) |  |  |  |  |  |
 >
-> [BAGAN halaman 464: Posisi roda 1 sampai 8]
+> ![Posisi roda 1 sampai 8](assets/images/permenhub-7-2022-bagan-464.png)
 >
 > Tata cara pengujian :
 >
@@ -18647,7 +18653,7 @@ b. Uji kebisingan dilakukan dengan menggunakan alat ukur kebisingan.
 > |  |  | 7 |  |  |  |
 > |  |  | 8 |  |  |  |
 >
-> [BAGAN halaman 466: Posisi gandar dan keping roda]
+> ![Posisi gandar dan keping roda](assets/images/permenhub-7-2022-bagan-466.png)
 >
 > Catatan :
 >
@@ -19152,7 +19158,7 @@ b. Uji kebisingan dilakukan dengan menggunakan alat ukur kebisingan.
 >
 > Catatan : Posisi pembacaan
 >
-> [BAGAN halaman 480: Posisi pembacaan]
+> ![Posisi pembacaan](assets/images/permenhub-7-2022-bagan-480.png)
 >
 > b. Gearbox
 >
@@ -19658,7 +19664,7 @@ BUDI KARYA SUMADI
 
 ## 1. CONTOH LOG BOOK (BUKU CATATAN)
 
-[BAGAN halaman 522: Contoh Log Book (Buku Catatan)]
+![Contoh Log Book (Buku Catatan)](assets/images/permenhub-7-2022-bagan-522.png)
 
 Keterangan :
 
@@ -19724,9 +19730,9 @@ Tampak Depan :
 
 ### A. Buku Sertifikat
 
-[BAGAN halaman 523: Buku Sertifikat]
+![Buku Sertifikat](assets/images/permenhub-7-2022-bagan-523.png)
 
-[BAGAN halaman 524: Buku Sertifikat]
+![Buku Sertifikat](assets/images/permenhub-7-2022-bagan-524.png)
 
 Keterangan:
 
@@ -19780,7 +19786,7 @@ w. jenis sarana atau prasarana yang dioperasikan.
 
 ### B. Tanda Pengenal
 
-[BAGAN halaman 526: Tanda Pengenal (Bagian Depan dan Bagian Belakang)]
+![Tanda Pengenal (Bagian Depan dan Bagian Belakang)](assets/images/permenhub-7-2022-bagan-526.png)
 
 Keterangan:
 
