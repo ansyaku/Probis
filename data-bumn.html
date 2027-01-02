@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Data BUMN</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<style>
+:root{--bg:#f2f9f8;--surface:#fff;--muted:#e9f4f2;--border:#d3e6e3;--text:#12302e;--sub:#506b68;--tosca:#0a6b66;--tosca2:#0c827b;--aksen:#17a398;--kuning:#8a6a1d;--kuningbg:#fdf8ec;--kuningbd:#ecdcb4;--merah:#a33a2c;--merahbg:#fcefed}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.5 "DM Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+header{position:sticky;top:0;z-index:50;background:var(--tosca);color:#fff}
+header .in{padding:11px 24px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+header b{font-size:15.5px}header small{opacity:.85;font-size:12.5px;margin-left:10px}
+header a{color:#fff;font-size:13.5px;border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:6px 12px;text-decoration:none;white-space:nowrap}
+main{padding:22px 24px 70px}
+h1{font-size:25px;line-height:1.25}
+.sub{color:var(--sub);margin-top:6px;max-width:110ch;font-size:14px}
+.sub a{color:var(--tosca2)}
+.ring{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.st{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 16px;min-width:120px}
+.st b{display:block;font-size:22px;color:var(--tosca);line-height:1.2}
+.st span{font-size:12.5px;color:var(--sub)}
+.alat{position:sticky;top:48px;z-index:40;background:var(--bg);padding:12px 0 10px;margin-top:10px;border-bottom:1px solid var(--border)}
+.baris{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.baris+.baris{margin-top:8px}
+.lbl{font-size:12px;font-weight:700;color:var(--sub);text-transform:uppercase;letter-spacing:.04em;margin-right:2px}
+input[type=search]{font:inherit;font-size:14px;padding:8px 12px;border:1px solid var(--border);border-radius:9px;width:min(440px,100%);background:#fff}
+input[type=search]:focus{outline:2px solid var(--aksen);border-color:transparent}
+.chip{font:inherit;font-size:13px;border:1px solid var(--border);background:#fff;color:var(--sub);border-radius:999px;padding:3px 11px;cursor:pointer;white-space:nowrap}
+.chip i{font-style:normal;opacity:.7;margin-left:4px}
+.chip.on{background:var(--tosca);border-color:var(--tosca);color:#fff}
+.btn{font:inherit;font-size:13px;border:1px solid var(--tosca);background:#fff;color:var(--tosca);border-radius:8px;padding:5px 12px;cursor:pointer}
+.btn:hover{background:var(--muted)}
+.info{font-size:13px;color:var(--sub);margin-left:auto}
+.kartu{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow-x:auto;margin-top:14px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{background:var(--tosca);color:#fff;text-align:left;padding:9px 11px;font-size:12.5px;white-space:nowrap;position:sticky;top:0;cursor:pointer;user-select:none}
+th.ns{cursor:default}
+th .ar{opacity:.55;margin-left:3px}
+td{padding:9px 11px;border-top:1px solid #e5efee;vertical-align:top}
+tr.b:hover{background:#f7fbfa}
+tr.b.buka{background:#eef7f5}
+td.no{color:var(--sub);text-align:right;width:1%}
+.nm{font-weight:700}
+.kd{font-size:12px;color:var(--sub)}
+.bd{display:inline-block;font-size:11px;font-weight:700;border-radius:5px;padding:0 6px;margin-left:5px;vertical-align:1px}
+.bd.tbk{color:#1f6e3c;background:#e8f6ee;border:1px solid #bfe3cc}
+.bd.in{color:var(--tosca);background:var(--muted);border:1px solid var(--border)}
+.bd.mi{color:var(--kuning);background:var(--kuningbg);border:1px solid var(--kuningbd)}
+.op{font-size:12.5px;white-space:nowrap}
+.op.x{color:var(--merah)}
+.op.y{color:var(--kuning)}
+.al{font-size:12.5px;color:var(--sub);min-width:220px}
+.num{text-align:right;white-space:nowrap}
+.ank{font:inherit;font-size:13px;border:1px solid var(--border);background:#fff;border-radius:7px;padding:2px 9px;cursor:pointer;white-space:nowrap;color:var(--tosca)}
+.ank:hover{border-color:var(--tosca)}
+.ank[disabled]{color:#9db3b0;cursor:default;border-color:#e5efee}
+tr.pohon td{background:#fafdfc;padding:10px 14px 14px 40px}
+.ph{font-size:13.5px}
+.ph .n{display:flex;gap:8px;align-items:baseline;padding:3px 0;border-bottom:1px dashed #e5efee}
+.ph .n .g{color:#9db3b0;font-family:ui-monospace,Menlo,monospace;white-space:pre}
+.ph .n .t{flex:1}
+.ph .n .m{font-size:12px;color:var(--sub);white-space:nowrap}
+.ph .rg{font-size:12px;color:var(--sub);margin-bottom:6px}
+mark{background:#ffe98a;border-radius:2px;padding:0 1px}
+.kosong{padding:26px;text-align:center;color:var(--sub)}
+.cat{font-size:12.5px;color:var(--sub);margin-top:14px;max-width:120ch}
+@media (max-width:760px){
+  header .in,main{padding-left:12px;padding-right:12px}
+  .alat{top:46px}
+  table,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  tr.b{border-top:1px solid var(--border);padding:8px 0}
+  td{border:0;padding:3px 12px}
+  td[data-l]::before{content:attr(data-l);display:block;font-size:11px;color:var(--sub);text-transform:uppercase;letter-spacing:.03em}
+  td.no{text-align:left}
+  tr.pohon td{padding-left:14px}
+}
+</style>
+</head>
+<body>
+<header><div class="in"><div><b>🏢 Data BUMN</b><small>Klaster, kepemilikan, dan anak usaha</small></div><a href="index.html">← Pustaka</a></div></header>
+<main>
+  <h1>Daftar BUMN dan Grup Usahanya</h1>
+  <p class="sub" id="sub"></p>
+  <div class="ring" id="ring"></div>
+
+  <div class="alat">
+    <div class="baris">
+      <input type="search" id="cari" placeholder="Cari BUMN, singkatan, kode, atau anak usaha… ( / )" autocomplete="off" />
+      <span class="lbl" style="margin-left:6px">Kepemilikan</span>
+      <span id="f-kp"></span>
+      <span class="lbl" style="margin-left:6px">Status</span>
+      <span id="f-op"></span>
+      <button class="btn" id="csv" title="Unduh tabel yang sedang tampil sebagai CSV">⬇ CSV</button>
+      <button class="btn" id="bukaSemua">Buka semua anak usaha</button>
+    </div>
+    <div class="baris"><span class="lbl">Klaster</span><span id="f-kl" class="baris" style="margin:0"></span></div>
+  </div>
+
+  <div class="kartu">
+    <table>
+      <thead><tr>
+        <th data-k="no" class="ns">No.</th>
+        <th data-k="nama">BUMN<span class="ar"></span></th>
+        <th data-k="klaster">Klaster<span class="ar"></span></th>
+        <th data-k="kp">Kepemilikan Pemerintah<span class="ar"></span></th>
+        <th data-k="holding">Induk Holding<span class="ar"></span></th>
+        <th data-k="saham" title="Persentase saham pemegang saham pengendali langsung">Saham<span class="ar"></span></th>
+        <th data-k="status">Status Operasi<span class="ar"></span></th>
+        <th data-k="anak" title="Jumlah seluruh entitas turunan (anak, cucu, cicit, dst.)">Anak Usaha<span class="ar"></span></th>
+        <th data-k="alamat" class="ns">Alamat Kantor Pusat</th>
+      </tr></thead>
+      <tbody id="tb"></tbody>
+    </table>
+  </div>
+  <p class="cat" id="cat"></p>
+</main>
+<script src="data/bumn.js?v=20270102-1"></script>
+<script>
+(() => {
+  // Kunci portal: laman ini ikut layar kunci index.html.
+  if (sessionStorage.getItem('probis_unlocked') !== '1') { location.replace('index.html'); return; }
+
+  const D = window.BUMN_DATA, E = D.entitas;
+  const byId = new Map(E.map(e => [e.id, e]));
+  const anak = new Map();
+  E.forEach(e => { if (e.induk != null && byId.has(e.induk)) { if (!anak.has(e.induk)) anak.set(e.induk, []); anak.get(e.induk).push(e); } });
+  anak.forEach(a => a.sort((x, y) => x.nama.localeCompare(y.nama, 'id')));
+  const turunan = e => { const out = []; const jalan = (p, d) => (anak.get(p.id) || []).forEach(c => { if (c.bumn) return; out.push([c, d]); jalan(c, d + 1); }); jalan(e, 0); return out; };
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const fmt = n => n == null ? '—' : (n % 1 ? n.toLocaleString('id', { maximumFractionDigits: 2 }) : n) + '%';
+  const KP = e => e.kp || 'Lainnya';
+  const OPS = ['Operasi', 'Belum Beroperasi', 'Berhenti Operasi', 'Proses Likuidasi', 'Likuidasi'];
+
+  const B = E.filter(e => e.bumn).map(e => {
+    const t = turunan(e);
+    const p = byId.get(e.induk);
+    const anggota = (anak.get(e.id) || []).filter(c => c.bumn).map(c => c.nama);
+    return { e, t, anggota, holding: p && p.bumn ? p.nama : (p ? p.nama : ''), anak: t.length, cariTeks: [e.nama, e.singkat, e.kode, e.klaster, p && p.nama].join(' ').toLowerCase(), cariAnak: t.map(([c]) => (c.nama + ' ' + c.singkat + ' ' + c.kode).toLowerCase()) };
+  });
+
+  // Ringkasan
+  const jml = f => B.filter(f).length;
+  document.getElementById('sub').innerHTML = `Seluruh BUMN menurut portal <a href="${esc(D.sumber)}" target="_blank" rel="noopener">Data dan Informasi BUMN</a> (data.bumn.go.id), diambil ${new Date(D.diambil).toLocaleDateString('id', { day: 'numeric', month: 'long', year: 'numeric' })}, digabung dalam satu tabel: jumlah entitas, BUMN induk, dan 12 klaster industri. Klik tombol <b>Anak Usaha</b> untuk melihat pohon anak, cucu, dan cicit perusahaannya.`;
+  const ring = [[B.length, 'BUMN'], [jml(b => b.e.kp === 'Induk'), 'BUMN Induk'], [jml(b => b.e.kp === 'Minoritas'), 'Kepemilikan minoritas'], [jml(b => !b.e.kp), 'Tanpa kategori'], [D.klaster.length, 'Klaster industri'], [E.length.toLocaleString('id'), 'Entitas dalam grup']];
+  document.getElementById('ring').innerHTML = ring.map(([n, l]) => `<div class="st"><b>${n}</b><span>${l}</span></div>`).join('');
+
+  // Keadaan
+  const S = { cari: '', kp: '', op: '', kl: '', k: 'nama', arah: 1, buka: new Set() };
+  const chipSet = (el, items, key) => {
+    document.getElementById(el).innerHTML = items.map(([v, l, n]) => `<button class="chip${S[key] === v ? ' on' : ''}" data-v="${esc(v)}">${esc(l)}${n != null ? `<i>${n}</i>` : ''}</button>`).join(' ');
+    document.getElementById(el).onclick = ev => { const b = ev.target.closest('.chip'); if (!b) return; S[key] = S[key] === b.dataset.v ? '' : b.dataset.v; gambar(); };
+  };
+  const filterDasar = (kecuali) => B.filter(b =>
+    (kecuali === 'kp' || !S.kp || KP(b.e) === S.kp) &&
+    (kecuali === 'op' || !S.op || b.e.status === S.op) &&
+    (kecuali === 'kl' || !S.kl || (b.e.klaster || '(Tanpa klaster)') === S.kl));
+
+  function cocok(b) {
+    const q = S.cari.trim().toLowerCase();
+    if (!q) return { ya: true, anak: [] };
+    const kata = q.split(/\s+/);
+    const diri = kata.every(w => b.cariTeks.includes(w));
+    const anakCocok = b.cariAnak.map((s, i) => kata.every(w => s.includes(w)) ? i : -1).filter(i => i >= 0);
+    return { ya: diri || anakCocok.length > 0, anak: anakCocok, diri };
+  }
+  const tanda = s => {
+    const q = S.cari.trim(); if (!q) return esc(s);
+    let h = esc(s);
+    q.split(/\s+/).filter(Boolean).forEach(w => { h = h.replace(new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/&/g, '&amp;') + ')', 'gi'), '<mark>$1</mark>'); });
+    return h;
+  };
+
+  let tampil = [];
+  function gambar() {
+    const kpItems = [['Induk', 'Induk'], ['Minoritas', 'Minoritas'], ['Lainnya', 'Tanpa kategori']].map(([v, l]) => [v, l, filterDasar('kp').filter(b => KP(b.e) === v).length]);
+    chipSet('f-kp', kpItems, 'kp');
+    chipSet('f-op', OPS.map(o => [o, o, filterDasar('op').filter(b => b.e.status === o).length]).filter(x => x[2] || S.op === x[0]), 'op');
+    const klN = [...D.klaster, '(Tanpa klaster)'].map(k => [k, k.replace(/^(Industri|Jasa) /, '$1 '), filterDasar('kl').filter(b => (b.e.klaster || '(Tanpa klaster)') === k).length]);
+    chipSet('f-kl', klN, 'kl');
+
+    const rows = filterDasar().map(b => ({ b, c: cocok(b) })).filter(x => x.c.ya);
+    const val = x => ({ nama: x.b.e.nama, klaster: x.b.e.klaster || '~', kp: KP(x.b.e), holding: x.b.holding || '~', saham: x.b.e.saham ?? -1, status: x.b.e.status, anak: x.b.anak }[S.k]);
+    rows.sort((x, y) => { const a = val(x), c = val(y); return (typeof a === 'number' ? a - c : String(a).localeCompare(String(c), 'id')) * S.arah || x.b.e.nama.localeCompare(y.b.e.nama, 'id'); });
+    tampil = rows;
+    document.querySelectorAll('th[data-k]').forEach(th => { const ar = th.querySelector('.ar'); if (ar) ar.textContent = th.dataset.k === S.k ? (S.arah > 0 ? '▲' : '▼') : '↕'; });
+
+    const tb = document.getElementById('tb');
+    if (!rows.length) { tb.innerHTML = '<tr><td colspan="9" class="kosong">Tidak ada BUMN yang cocok.</td></tr>'; return; }
+    tb.innerHTML = rows.map((x, i) => {
+      const e = x.b.e, q = !!S.cari.trim();
+      const buka = S.buka.has(e.id) || (q && x.c.anak.length > 0);
+      const kp = e.kp === 'Induk' ? '<span class="bd in">Induk</span>' : e.kp === 'Minoritas' ? '<span class="bd mi">Minoritas</span>' : '<span class="kd">—</span>';
+      const opK = /Likuidasi|Berhenti/.test(e.status) ? ' x' : /Belum/.test(e.status) ? ' y' : '';
+      let html = `<tr class="b${buka ? ' buka' : ''}">
+        <td class="no" data-l="No.">${i + 1}</td>
+        <td data-l="BUMN"><span class="nm">${tanda(e.nama)}</span>${e.tbk ? '<span class="bd tbk">Tbk</span>' : ''}<div class="kd">${tanda(e.singkat)}${e.singkat && e.kode ? ' · ' : ''}${tanda(e.kode)}</div></td>
+        <td data-l="Klaster">${e.klaster ? tanda(e.klaster) : '<span class="kd">—</span>'}</td>
+        <td data-l="Kepemilikan Pemerintah">${kp}</td>
+        <td data-l="Induk Holding">${x.b.holding ? tanda(x.b.holding) : '<span class="kd">—</span>'}</td>
+        <td class="num" data-l="Saham">${fmt(e.saham)}</td>
+        <td data-l="Status Operasi"><span class="op${opK}">${esc(e.status || '—')}</span></td>
+        <td data-l="Anak Usaha"><button class="ank" data-id="${e.id}" ${x.b.anak ? '' : 'disabled'}>${x.b.anak ? (buka ? '▾ ' : '▸ ') + x.b.anak : '0'}</button></td>
+        <td class="al" data-l="Alamat">${esc(e.alamat || '—')}</td></tr>`;
+      if (buka && x.b.anak) {
+        const cocokSet = new Set(x.c.anak);
+        const lv = {}; x.b.t.forEach(([c]) => { lv[c.kb || 'Lainnya'] = (lv[c.kb || 'Lainnya'] || 0) + 1; });
+        html += `<tr class="pohon"><td colspan="9"><div class="ph"><div class="rg">${Object.entries(lv).map(([k, n]) => `${esc(k)} ${n}`).join(' · ')}${x.b.anggota.length ? ` · anggota holding (BUMN, lihat barisnya sendiri): ${x.b.anggota.map(esc).join(', ')}` : ''}${q && cocokSet.size ? ` · <b>${cocokSet.size} cocok pencarian</b>` : ''}</div>` +
+          x.b.t.map(([c, d], j) => `<div class="n"${q && cocokSet.size && !cocokSet.has(j) ? ' style="opacity:.55"' : ''}><span class="g">${'   '.repeat(d)}└</span><span class="t">${tanda(c.nama)}${c.tbk ? '<span class="bd tbk">Tbk</span>' : ''} <span class="kd">${esc(c.kb)}${c.kode ? ' · ' + esc(c.kode) : ''}</span></span><span class="m">${fmt(c.saham)} · <span class="op${/Likuidasi|Berhenti/.test(c.status) ? ' x' : /Belum/.test(c.status) ? ' y' : ''}">${esc(c.status || '—')}</span></span></div>`).join('') +
+          `</div></td></tr>`;
+      }
+      return html;
+    }).join('');
+    const ent = rows.reduce((s, x) => s + 1 + x.b.anak, 0);
+    document.getElementById('cat').innerHTML = `Menampilkan <b>${rows.length}</b> dari ${B.length} BUMN (${ent.toLocaleString('id')} entitas termasuk anak usaha). ` +
+      `<b>Kepemilikan Pemerintah</b>: <i>Induk</i> = BUMN yang sahamnya dimiliki negara secara langsung sebagai pengendali; <i>Minoritas</i> = BUMN yang mayoritas sahamnya sudah dialihkan ke holding, negara memegang saham minoritas (Seri A Dwiwarna). ` +
+      `<b>Induk Holding</b> diisi bila BUMN itu berada di bawah BUMN induk lain. <b>Saham</b> = persentase saham pemegang saham pengendali langsung. Data mengikuti sumber apa adanya, termasuk klaster yang kosong.`;
+  }
+
+  document.getElementById('tb').addEventListener('click', ev => {
+    const b = ev.target.closest('.ank'); if (!b || b.disabled) return;
+    const id = +b.dataset.id; S.buka.has(id) ? S.buka.delete(id) : S.buka.add(id); gambar();
+  });
+  document.querySelector('thead').addEventListener('click', ev => {
+    const th = ev.target.closest('th'); if (!th || th.classList.contains('ns')) return;
+    const k = th.dataset.k; S.arah = S.k === k ? -S.arah : (k === 'anak' || k === 'saham' ? -1 : 1); S.k = k; gambar();
+  });
+  const cari = document.getElementById('cari');
+  let tm; cari.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(() => { S.cari = cari.value; gambar(); }, 150); });
+  document.addEventListener('keydown', ev => { if (ev.key === '/' && document.activeElement !== cari) { ev.preventDefault(); cari.focus(); } });
+  document.getElementById('bukaSemua').onclick = ev => {
+    const semua = tampil.every(x => !x.b.anak || S.buka.has(x.b.e.id));
+    tampil.forEach(x => { if (x.b.anak) semua ? S.buka.delete(x.b.e.id) : S.buka.add(x.b.e.id); });
+    ev.target.textContent = semua ? 'Buka semua anak usaha' : 'Tutup semua anak usaha'; gambar();
+  };
+  document.getElementById('csv').onclick = () => {
+    const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+    const baris = [['No', 'BUMN', 'Singkatan', 'Kode', 'Klaster', 'Kepemilikan Pemerintah', 'Induk Holding', 'Saham (%)', 'Status Operasi', 'Jumlah Anak Usaha', 'Alamat'].map(q).join(',')];
+    tampil.forEach((x, i) => { const e = x.b.e; baris.push([i + 1, e.nama, e.singkat, e.kode, e.klaster, e.kp, x.b.holding, e.saham, e.status, x.b.anak, e.alamat].map(q).join(',')); });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + baris.join('\n')], { type: 'text/csv' })); a.download = `data-bumn-${D.diambil}.csv`; a.click();
+  };
+  gambar();
+})();
+</script>
+</body>
+</html>
