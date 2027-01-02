@@ -5,7 +5,7 @@ nomor: "Perbup Kabupaten Karo Nomor 1 Tahun 2025"
 tahun: 2025
 judul: "Tata Cara Pemungutan Pajak Daerah"
 status: "Berlaku"
-catatan: "Melaksanakan Perda Karo 1/2024 tentang PDRD; mencabut Perbup Karo 12/2011, 29/2012, 7/2013, 9/2013, dan 12/2019. Naskah hasil pindaian: teks dari lapisan OCR PDF, dirapikan oleh Claude dan sebagian halaman dicocokkan dengan gambar; lampiran formulir (hal. 138–182) tidak dikonversi, lihat PDF."
+catatan: "Melaksanakan Perda Karo 1/2024 tentang PDRD; mencabut Perbup Karo 12/2011, 29/2012, 7/2013, 9/2013, dan 12/2019. Naskah hasil pindaian: teks dari lapisan OCR PDF, dirapikan oleh Claude dan sebagian halaman dicocokkan dengan gambar; lampiran formulir (hal. 138–182) disalin agy, Codex, dan Claude Code dari PDF, belum dicocokkan manusia."
 sumber_pdf: "Perbup Kabupaten Karo Nomor 1 Tahun 2025 - Tata Cara Pemungutan Pajak Daerah.pdf"
 halaman: 182
 ---
@@ -5801,4 +5801,3067 @@ ttd.
 
 ## LAMPIRAN
 
-*Lampiran Peraturan Bupati ini (hal. 138–182 PDF) berisi formulir pemungutan pajak daerah beserta tata cara pengisiannya (SPOP/LSPOP, SPTPD, SKPD, STPD, SKPDLB, dan lainnya). Formulir tidak dikonversi; silakan lihat PDF.*
+**PERATURAN BUPATI KARO**
+
+**NOMOR : 01 TAHUN 2025**
+
+**TENTANG**
+
+**TATA CARA PEMUNGUTAN PAJAK DAERAH**
+
+**DOKUMEN PEMUNGUTAN PAJAK DAERAH**
+
+**A. SPOP DAN LSPOP**
+
+1. SPOP
+
+> **PEMERINTAH KABUPATEN KARO**
+>
+> **BADAN PENDAPATAN DAERAH**
+>
+> **SURAT PEMBERITAHUAN OBJEK PAJAK**
+>
+> No Formulir □□ □□□□ □□□
+>
+> Selain yang diisi oleh Petugas (bagian yang diarsir), diisi oleh Wajib Pajak
+>
+> Beri tanda silang pada kolom yang sesuai
+>
+> 1. JENIS TRANSAKSI □ 1. Perekaman Data □ 2. Pemutakhiran Data □ 3. Penghapusan Data
+>
+> | | PR | KAB | KEC | KEL/DES | BLOK | NO URUT | KODE |
+> |---|---|---|---|---|---|---|---|
+> | 2. NOP | □□ | □□ | □□□ | □□□ | □□□ | □□□□ | □ |
+> | 3. NOP BERSAMA | □□ | □□ | □□□ | □□□ | □□□ | □□□□ | □ |
+>
+> **A. INFORMASI TAMBAHAN UNTUK DATA BARU**
+>
+> 4. NOP ASAL □□ □□ □□□ □□□ □□□ □□□□ □
+>
+> 5. NO SPPT LAMA □□□□
+>
+> **B. DATA LETAK OBJEK PAJAK**
+>
+> 6. NAMA JALAN □□□□□□□□□□□□□□□□□□□□□□□□□□□□□□
+>
+> 7. BLOK / KAV / NOMOR □□□□□□□□□□□□
+>
+> 8. KELURAHAN /DESA □□□□□□□□□□□□□□□□□□□□□□□□□
+>
+> 9. RW □□
+>
+> 10. RT □□□
+>
+> **C. DATA SUBJEK PAJAK**
+>
+> 11. STATUS □ 1. Pemilik   2. Penyewa   3. Pengelola   4. Pemakai   5. Sengketa
+>
+> 12. PEKERJAAN   1. PNS\*)   2. ABRI\*)   3. Pensiunan\*)   4. Badan   5. Lainnya
+>
+> 13. NAMA SUBJEK PAJAK □□□□□□□□□□□□□□□□□□□□□□□□□□□□□□
+>
+> 14. NPWP □□□□□□□□□□□
+>
+> 15. NAMA JALAN □□□□□□□□□□□□□□□□□□□□□□□□□□□□□□
+>
+> 16. BLOK / KAV / NOMOR □□□□□□□□□□□□
+>
+> 17. KELURAHAN/DESA □□□□□□□□□□□□□□□□□□□□□□□□□
+>
+> 18. RW □□
+>
+> 19. RT □□□
+>
+> 20. KABUPATEN / KOTAMADYA – KODE POS □□□□□□□□□□□□□□□□□□□□□□□□□□□□□□
+>
+> 21. NOMOR KTP □□□□□□□□□□□□□□□□□□□□□□□□□
+>
+> **D. DATA TANAH**
+>
+> 22. LUAS TANAH □□□□□□□□□□
+>
+> 23. ZONA NILAI TANAH □□
+>
+> 24. JENIS TANAH □ 1. Tanah + Bangunan □ 2. Kavling Siap Bangun □ 3. Tanah Kosong □ 4. Fasilitas Umum
+>
+> Catatan: \*) yang penghasilannya semata-mata berasal dari gaji atau uang pensiunan
+>
+> dilanjutkan dihalaman berikutnya
+>
+> **E. DATA BANGUNAN**
+>
+> 25. JUMLAH BANGUNAN □□□
+>
+> **F. PERNYATAAN SUBJEK PAJAK**
+>
+> Saya menyatakan bahwa informasi yang telah saya berikan dalam formulir ini termasuk lampirannya adalah benar, jelas dan lengkap menurut keadaan yang sebenarnya, sesuai dengan Pasal 9 ayat (2) Undang-undang No.12 Tahun 1985.
+>
+> | 26. NAMA SUBJEK PAJAK/ KUASANYA | 27. TANGGAL | 28. TANDA TANGAN |
+> |---|---|---|
+> | .................... | .................... | .................... |
+>
+> Dalam hal bertindak selaku kuasa, Surat Kuasa harap dilampirkan
+>
+> Dalam hal Subjek Pajak mendaftarkan sendiri Objek Pajak, supaya menggambarkan Sket/ Denah Lokasi Objek Pajak
+>
+> Batas waktu pengembalian SPOP 30 (tiga puluh) hari sejak diterima oleh Subjek Pajak sesuai Pasal 9 ayat (2) UU No. 12 Tahun 1985
+>
+> **G. IDENTITAS PENDATA/PEJABAT YANG BERWENANG**
+>
+> | PETUGAS PENDATA | MENGETAHUI PEJABAT YANG BERWENANG |
+> |---|---|
+> | 29. TANGGAL (TGL/BLN/THN) □□ / □□ / □□ | 29. TANGGAL (TGL/BLN/THN) □□ / □□ / □□ |
+> | 30. TANDA TANGAN | 30. TANDA TANGAN |
+> | 31. NAMA JELAS .................... | 31. NAMA JELAS |
+> | 32. NIP □□□□□□□□□ | 32. NIP □□□□□□□□□ |
+
+**SKET / DENAH LOKASI OBJEK PAJAK**
+
+>  
+
+**KETERANGAN :**
+
+Gambarkan sket/ denah lokasi objek pajak (tanpa skala), yang dihubungkan dengan jalan raya/ jalan protokol, jalan lingkungan dan lain-lain, yang mudah diketahui oleh umum.
+
+Sebutkan batas-batas pemilikan sebelah utara, Selatan, timur dan barat
+
+**Contoh Penggambaran**
+
+```
+         │    │
+─────────┘    └──────────────────────
+               Jl. Letnan Mumah Purba
+─────────┐    ┌──────┬────┬─────────┐
+         │    │ Karno│████│   Ali   │
+         │    │      │████├─────────┤
+                      ▀▀▀▀│  Saidi  │
+                     Burhan
+```
+
+**a. Tata Cara Pengisian SPOP Untuk Subjek Pajak**
+
+1. Jenis Transaksi : Diisi oleh petugas
+
+2. NOP : Diisi oleh petugas
+
+**A. INFORMASI TAMABAHAN UNTUK DATA BARU**
+
+3. NOP Bersama : Diisi oleh petugas
+
+4. NOP Asal : Diisi oleh petugas
+
+5. No. SPPT Lama :
+
+**B. DATA LETAK OBJEK PAJAK**
+
+7. Nama Jalan : Diisi nama jalan alamat Objek Pajak
+
+8. Kelurahan/ Desa : Diisi nama Kelurahan/ Desa alamat Objek Pajak.
+
+9. RT : Diisi nama RT alamat Objek Pajak.
+
+10. RW : Diisi nama RW alamat Objek Pajak.
+
+**C. DATA SUBJEK PAJAK**
+
+11. STATUS : Berilah tanda silang (X) sesuai dengan keadaan yang sebenarnya pada saat formulir diisi
+
+12. PEKERJAAN : Berilah tanda silang (X) sesuai dengan keadaan yang sebenarnya pada saat formulir diisi
+
+13. NAMA SUBJEK PAJAK : Diisi dengan lengkap, Gelar, Titel, Pangkat dan yang sejenis
+
+14. NPWP : Diisi dengan Nomor Pokok Wajib Pajak (NPWP)
+
+15. NAMA JALAN : Diisi nama jalan/alamat subjek pajak sesuai petunjuk huruf B
+
+16. BLOK/KAV/NOMOR : Diisi blok/kav/nomor dimana subjek pajak tinggal
+
+17. KELURAHAN/DESA : Diisi nama Kelurahan/Desa dimana subjek pajak tinggal
+
+18. RW : Diisi RW dimana subjek pajak tinggal
+
+19. RT : Diisi RT dimana subjek pajak tinggal
+
+20. KABUPATEN/KOTA : Diisi nama Kabupaten/Kota dimana subjek pajak tinggal
+
+21. NOMOR KTP : Diisi dengan nomor KTP dari subjek pajak tinggal
+
+**D. DATA TANAH**
+
+22. LUAS TANAH (M2) : Diisi dengan luas tanah objek pajak yang dimiliki atau dimanfaatkan
+
+23. ZONA NILAI TANAH : Diisi Oleh Petugas
+
+24 JENIS TANAH : Berilah tanda silang (X) sesuai dengan pemanfaatan tanah pada kolom yang tersedia
+
+**E. DATA BANGUNAN**
+
+25. JUMLAH BANGUNAN : Isilah dengan jumlah bangunan yang ada pada objek pajak (bidang tanah) yang bersangkutan. Setiap bangunan, adanya harus dirinci ke dalam satu lampiran SPOP
+
+**F. PERNYATAAN SUBJEK PAJAK**
+
+26. NAMA SUBJEK PAJAK/ KUASANYA : Diisi diatas garis yang disediakan
+
+27. TANGGAL : Diisi diatas garis yang disediakan
+
+28. TANDA TANGAN : Diisi diatas garis yang disediakan
+
+**G. IDENTITAS PENDATA/ PEJABAT YANG BERWENANG**
+
+29. TANGGAL (TGL/BLN/THN) : Diisi Oleh Petugas
+
+30. TANDA TANGAN : Diisi Oleh Petugas
+
+31. NAMA JELAS : Diisi Oleh Petugas
+
+32 NIP : Diisi Oleh Petugas
+
+33. DENAH LOKASI OBJEK PAJAK : Diisi/ digambar oleh Subjek Pajak jika Subjek Pajak mendaftarkan objek pajaknya.
+
+Apabilakegiatan pendataan dilakukan, Sket/Denahlokasiobjek pajak tidak perludiisi/ digambar
+
+2. LSPOP
+
+> **LAMPIRAN SURAT PEMBERITAHUAN OBJEK PAJAK**
+>
+> No. formulir □□ □□□□ □□□
+>
+> 1. JENIS TRANSAKSI □ 1. Perekaman Data □ 2. Pemutakhiran Data □ 3. Penghapusan Data □ 4. Penilaian Individu
+>
+> | | PR | DT II | KEC | KEL/DES | BLOK | NO URUT | KODE |
+> |---|---|---|---|---|---|---|---|
+> | 2. NOP | □□ | □□ | □□□ | □□□ | □□□ | □□□□ | □ |
+>
+> 3. JUMLAH BNG □□□
+>
+> 4. BANGUNAN KE □□□
+>
+> **A. RINCIAN DATA BANGUNAN**
+>
+> 5. JNS PENGGUNAAN BANGUNAN
+>
+> | □ 1. Perumahan | □ 2. Perkantoran Swasta | □ 3. Pabrik |
+> |---|---|---|
+> | □ 4. Toko/Apotik/Pasar/Ruko | □ 5. Rumah Sakit/Klinik | □ 6. Olah Raga/Rekreasi |
+> | □ 7. Hotel/Wisma | □ 8. Bengkel/Gudang/Pertanian | □ 9. Gedung Pemerintah |
+> | □ 10. Lain-lain | □ 11. Bng Tidak Kena Pajak | □ 12. Bangunan Parkir |
+> | □ 13. Apartemen | □ 14. Pompa Bensin | □ 15. Tangki Minyak |
+> | □ 16. Gedung Sekolah | | |
+>
+> 6. LUAS BANGUNAN (M2) □□□□□□□□□□
+>
+> 7. JUMLAH LANTAI □□
+>
+> 8. THN DIBANGUN □□□□
+>
+> 9. THN DIRENOVASI □□□□
+>
+> 10. DAYA LISTRIK TERPASANG (WATT) □□□□□□□□□□
+>
+> 11. KONDISI PADA UMUMNYA □ 1. Sangat Baik □ 2. Baik □ 3. Sedang □ 4. Jelek
+>
+> 12. KONSTRUKSI □ 1. Baja □ 2. Beton □ 3. Batu Bata □ 4. Kayu
+>
+> 13. ATAP □ 1. Decrabon/Beton/Gtg Glazur □ 2. Gtg Beton/Aluminium □ 3. Gtg Biasa/Sirap □ 4. Asbes □ 5. Seng
+>
+> 14. DINDING □ 1. Kaca/Aluminium □ 2. Beton □ 3. Batu Bata/Conblok □ 4. Kayu □ 5. Seng □ 6. Tidak Ada
+>
+> 15. LANTAI □ 1. Marmer □ 2. Keramik □ 3. Teraso □ 4. Ubin PC/Papan □ 5. Semen
+>
+> 16. LANGIT-LANGIT □ 1. Akustik/Jati □ 2. Triplek/Asbes Bambu □ 3. Tidak Ada
+>
+> **B. FASILITAS**
+>
+> 17. JUMLAH AC □□ Split □□ Window
+>
+> 18. AC Sentral □ 1. Ada □ 2. Tdk Ada
+>
+> 19. LUAS KOLAM RENANG (M2) □□□□ □ 1. Diplester □ 2. Dengan Pelapis
+>
+> 20. LUAS PERKERASAN HALAMAN (M2)
+>
+> □□□□□ Ringan   □□□□□ Berat
+>
+> □□□□□ Sedang   □□□□□ Dengan Penutup Lantai
+>
+> | 21. JUMLAH LAPANGAN TENIS | DGN LAMPU | TNP LAMPU |
+> |---|---|---|
+> | Beton | □□ | □□ |
+> | Aspal | □□ | □□ |
+> | Tanah Liat/Rumput | □□ | □□ |
+>
+> 22. JUMLAH LIFT □□ Penumpang □□ Kapsul □□ Barang
+>
+> 23. JUMLAH TANGGA BERJALAN
+>
+> Lbr < 0,80 M □□
+>
+> Lbr > 0,80 M □□
+>
+> 24. PANJANG PAGAR (M) □□□□
+>
+> BAHAN PAGAR □ 1. Baja/Besi □ 2. Bata/Batako
+>
+> 25. PEMADAM KEBAKARAN
+>
+> □ 1. Hydrant □ 1. Ada □ 2. Tidak ada
+>
+> □ 2. Sprinkler □ 1. Ada □ 2. Tidak ada
+>
+> □ 3. Fire Al. □ 1. Ada □ 2. Tidak ada
+>
+> 26. JML.SALURAN PES.PABX □□□□
+>
+> 27. KEDALAMAN SUMUR ARTESIS (M) □□□□
+>
+> **C. DATA TAMBAHAN UNTUK JPB = 3 / 8**
+>
+> □ PABRIK/BENGKEL/GUDANG/PERTANIAN (JPB=3/8)
+>
+> 28. TINGGI KOLOM (M) □□
+>
+> 29. LEBAR BENTANG (M) □□
+>
+> 30. DAYA DUKUNG LANTAI (Kg/M2) □□□□
+>
+> 31. KELILING DINDING (M) □□□□
+>
+> 32. LUAS MEZZANINE (M2) □□□□
+>
+> **D. DATA TAMBAHAN UNTUK BANGUNAN NON-STANDARD**
+>
+> □ PERKANTORAN SWASTA / GEDUNG PEMERINTAH (JPB=2/9)
+>
+> 33. KELAS BANGUNAN □ 1. Kelas 1 □ 2. Kelas 2 □ 3. Kelas 3 □ 4. Kelas 4
+>
+> TOKO/APOTIK/PASAR/RUKO (JPB=4)
+>
+> 34. KELAS BANGUNAN □ 1. Kelas 1 □ 2. Kelas 2 □ 3. Kelas 3
+>
+> □ RUMAH SAKIT/ KLINIK (JPB=5)
+>
+> 35. KELAS BANGUNAN □ 1. Kelas 1 □ 2. Kelas 2 □ 3. Kelas 3 □ 4. Kelas 4
+>
+> 36. LUAS KMR DNG AC SENTRAL (M2) □□□□□
+>
+> 37. LS RUANG LAIN DNG AC SENTRAL (M2) □□□□□
+>
+> OLAHRAGA / REKREASI (JPB=6)
+>
+> 38. KELAS BANGUNAN □ 1. Kelas 1 □ 2. Kelas 2
+>
+> □ HOTEL / WISMA (JPB=7)
+>
+> 39. JENIS HOTEL □ 1. Non-Resort □ 2. Resort
+>
+> 40. JML BINTANG □ 1. Bintang 5 □ 2. Bintang 4 □ 3. Bintang 3 □ 4. Bintang 1-2 □ 5. Non Bintang
+>
+> 41. JUMLAH KAMAR □□□□
+>
+> 42. LUAS KMR DNG AC SENTRAL (M2) □□□□□
+>
+> 43. LS RUANG LAIN DNG AC SENTRAL (M2) □□□□□
+>
+> □ BANGUNAN PARKIR (JPB=12)
+>
+> 44. TIPE BANGUNAN □ 1. Tipe 4 □ 2. Tipe 3 □ 3. Tipe 2 □ 4. Tipe 1
+>
+> □ APARTEMEN (JPB=13)
+>
+> 45. KELAS BANGUNAN □ 1. Kelas 1 □ 2. Kelas 2 □ 3. Kelas 3 □ 4. Kelas 4
+>
+> 46. JML APARTEMEN □□□□□
+>
+> 47. LUAS APT DNG AC SENTRAL (M2) □□□□□
+>
+> 48. LS RUANG LAIN DNG AC SENTRAL (M2) □□□□□
+>
+> □ TANGKI MINYAK (JPB=15)
+>
+> 49. KAPASITAS TANGKI (M3) □□□□□
+>
+> 50. LETAK TANGKI □ 1. Di Atas Tanah □ 2. Di Bawah Tanah
+>
+> □ GEDUNG SEKOLAH (JPB=16)
+>
+> 51. KELAS BANGUNAN □ 1. Kelas 1 □ 2. Kelas 2
+>
+> **E. PENILAIAN INDIVIDUAL ( x 1000 Rp)**
+>
+> 52. NILAI SISTEM □□□□□□□□□□
+>
+> 53. NILAI INDIVIDUAL □□□□□□□□□□
+>
+> **F. IDENTITAS PENDATA / PEJABAT YANG BERWENANG**
+>
+> | PETUGAS PENDATA | MENGETAHUI PEJABAT YANG BERWENANG |
+> |---|---|
+> | 54. TGL KUNJUNG KEMBALI □□ / □□ / □□ | |
+> | 55. TGL PENDATAAN □□ / □□ / □□ | 59. TGL PENELITIAN □□ / □□ / □□ |
+> | 56. TANDA TANGAN | 60. TANDA TANGAN |
+> | 57. NAMA JELAS .................... | 61. NAMA JELAS |
+> | 58. NIP □□□□□□□□ | 62. NIP □□□□□□□□ |
+
+**Tata Cara Pengisian Lampiran SPOP (UNTUK PETUGAS)**
+
+1. Jenis Transaksi : Diisi oleh petugas
+
+2. NOP : Diisi oleh petugas
+
+3. Jumlah Bangunan : Diisi oleh petugas
+
+4. Bangunan Ke : Diisi oleh petugas
+
+**A. RINCIAN DATA BANGUNAN**
+
+5. Jenis Penggunaan Bangunan (JPB) : Berilah tanda silang (x) sesuai dengan pemanfaatan bangunan saat ini. Apabila penggunaan satu bangunan lebih dari satu jenis, masing-masing penggunaan bangunan menggunakan 1 (satu) lembar lampiran SPOP sesuai dengan JPB-nya.
+
+Contoh:
+
+Lantai basement untuk parkir (JPB = 12)
+
+Lantai 1-6 untuk perkantoran (JPB = 2)
+
+Lantai 7 dan seterusnya untuk apartemen (JPB = 13)
+
+6. Luas Bangunan : Isilah jumlah luas lantai bangunan termasuk teras, balkon dan bangunan tambahan lainnya.
+
+7. Jumlah Lantai : Isilah jumlah lantai yang ada.
+
+8. Tahun Dibangun : Cukup Jelas.
+
+9. Tahun Direnovasi : Isilah dengan tahun terakhir yang direnovasi.
+
+10. Daya Listrik Terpasang watt : Isilah daya listrik sesuai yang tertera dalam rekening.
+
+11. Kondisi Pada Umumnya : Cukup Jelas.
+
+12. Konstruksi : Cukup Jelas.
+
+13. Atap : Berilah tanda silang (x) sesuai dengan bahan yang digunakan. Jika bahan yang digunakan lebih dari satu jenis, pilih/cantumkan bahan yang utama/dominan.
+
+14. Dinding : Berilah tanda silang (x) sesuai dengan bahan yang digunakan. Jika bahan yang digunakan lebih dari satu jenis, pilih/cantumkan bahan yang utama/dominan.
+
+15. Lantai : Berilah tanda silang (x) sesuai dengan bahan yang digunakan. Jika bahan yang digunakan lebih dari satu jenis, pilih/cantumkan bahan yang utama/dominan.
+
+16. Langit-langit : Berilah tanda silang (x) sesuai dengan bahan yang digunakan. Jika bahan yang digunakan lebih dari satu jenis, pilih/cantumkan bahan yang utama/dominan.
+
+**B. FASILITAS**
+
+17. Jumlah AC : Cukup jelas
+
+18. AC Sentral : Cukup jelas
+
+19. Luas kolam renang : Cukup jelas
+
+20. Luas perkerasan halaman : Isilah luas perkerasan halaman sesuai dengan typenya.
+
+Konstruksi ringan : Tebal rata-rata 6 cm, biasanya menggunakan beton ringan.
+
+Konstruksi sedang : Tebal rata-rata 10 cm, untuk parkir mobil pribadi, biasanya menggunakan beton, aspal atau paving block.
+
+Konstruksi berat : Tebal rata-rata lebih dari 10 cm, menggunakan beton dilapis aspal, untuk halaman pabrik/industri.
+
+Penutup lantai misalnya : dengan keramik, dll.
+
+21. Jumlah lapangan tennis : Cukup jelas
+
+22. Jumlah lift : Cukup jelas
+
+23. Jumlah tangga berjalan : Cukup jelas
+
+24. Panjang pagar, bahan pagar : Cukup jelas
+
+25. Pemadam kebakaran : Cukup jelas
+
+26. Jumlah/sal. Pesawat PABX : Isilah sesuai dengan jumlah saluran telepon (extension) yang dihubungkan dengan PABX.
+
+27. Kedalaman sumur artesis : Cukup jelas.
+
+**C. DATA TAMBAHAN UNTUK JPB = 3/8**
+
+28. Tinggi kolom : Diisi dengan tinggi kolom bangunan
+
+29. Lebar bentang : Diisi dengan lebar bentang bangunan
+
+Contoh:
+
+```
+      /\                         /\    /\    /\
+    /    \                     /    \/    \/    \
+  /        \  ↕ tinggi kolom   │     │     │     │
+  │        │  │                │     │     │     │
+ ─┴─      ─┴─ ↕               ─┴─   ─┴─   ─┴─   ─┴─
+  ├────────┤                   ├─────┤
+ lebar bentang               lebar bentang
+```
+
+30. Daya dukung lantai : Diisi daya dukung lantai
+
+31. Keliling dinding : Keliling dinding = 2 x (panjang + lebar)
+
+32. Luas Mezzanine : Mezzanine atau lantai antara adalah lantai tambahan yang terletak di dalam bangunan dengan ketinggian 2 – 3 m dari lantai, dan biasanya digunakan untuk kantor atau tempat penyimpanan barang.
+
+```
+       /\
+     /    \
+   /│       \
+  │ │        │
+  ├─┘────────┼──── Mezzanine
+ ─┴─        ─┴─
+```
+
+**D. DATA TAMBAHAN UNTUK BANGUNAN NON-STANDARD PERKANTORAN SWASTA/GEDUNG PEMERINTAH (JPB = 2/9)**
+
+33. Kelas bangunan : Diisi kelas bangunan
+
+**TOKO/APOTIK/PASAR/RUKO (JPB = 4)**
+
+34. Kelas bangunan : Diisi kelas bangunan
+
+**RUMAH SAKIT/KLINIK (JPB = 5)**
+
+35. Kelas bangunan : Diisi kelas bangunan
+
+36. Luas kamar dengan AC Central : Untuk mendapatkan luas, caranya dengan mengalikan jumlah umumnya kamar dengan luas sesuai type masing-masing.
+
+37. Luas Ruangan Lain dengan AC sentral : Diisi dengan luas ruangan selain kamar, termasuk ruang kantor dan ruangan-ruangan yang lain.
+
+**OLAHRAGA/REKREASI (JPB = 6)**
+
+38. Kelas bangunan : Diisi kelas bangunan
+
+**HOTEL/RESTORAN/WISMA (JPB = 7)**
+
+39. Jenis hotel : Non resort adalah jenis hotel yang biasanya terdapat di dalam kota dan aktifitas penghuni umumnya dalam rangka bisnis.
+
+Contoh : Hotel Indonesia – Jakarta, Hotel Simpang – Surabaya, Hotel Tiara – Medan.
+
+Resort adalah jenis hotel yang lokasinya di daerah-daerah tempat wisata dan aktifitas penghuninya adalah dalam rangka liburan.
+
+Contoh : Hotel Nusa Dua – Bali, Hotel Parapat – Danau Toba, Hotel Senggigi – Lombok.
+
+40. Jumlah Bintang : Diisi sesuai dengan klasifikasi hotel.
+
+41. Jumlah Kamar : Diisi dengan jumlah seluruh kamar dari semua type.
+
+42. Luas Kamar dengan AC Sentral : Untuk mendapatkan luas caranya dengan mengalikan jumlah kamar dengan luas sesuai type masing-masing. Ukuran kamar umumnya standard.
+
+43. Luas Ruangan Lain dengan AC sentral : Diisi dengan ruangan lain selain kamar, termasuk ruang pertemuan, lobby dan restaurant.
+
+**BANGUNAN PARKIR (JPB = 12)**
+
+44. Type Bangunan : Diisi type bangunan.
+
+**APARTEMEN/KONDOMINIUM (JPB = 13)**
+
+45. Kelas Bangunan : Diisi kelas bangunan
+
+46. Jumlah Apartemen : Diisi sesuai dengan jumlah unit-unit apartemen yang ada (bukan jemlah gedung).
+
+47. Luas Apartemen dengan AC Sentral : Untuk mendapatkan luas, caranya dengan mengalikan jumlah unit apartemen dengan luas sesuai type masing-masing. Ukuran unit apartemen umumnya standard.
+
+48. Luas Ruangan Lain dengan AC Sentral : Diisi dengan luas ruangan lain selain kamar, termasuk ruang pertemuan, lobby dan restaurant.
+
+**TANGKI MINYAK (JPB = 15)**
+
+49. Kapasitas Tangki : Diisi sesuai dengan kapasitas tangki yang ada (pengisian kapasitas agar disesuaikan dengan keadaan di lapangan).
+
+50. Letak tangki : Cukup jelas
+
+**GEDUNG SEKOLAH (JPB = 16)**
+
+51. Kelas Bangunan : Diisi kelas bangunan.
+
+**E. PENILAIAN INDIVIDUAL**
+
+52. Nilai Sistem : Nilai hasil perhitungan komputer
+
+53. Nilai Individual : Kolom ini diisi untuk objek pajak yang dinilainya dihitung dengan menggunakan penilaian individual.
+
+**F. IDENTITAS PENDATA/PEJABAT YANG BERWENANG**
+
+Nomor 54 s/d 62 : Cukup jelas.
+
+**B. SSPD**
+
+1. SSPD
+
+> **Badan Pendapatan Daerah Kabupaten Karo**
+>
+> **SSPD**
+>
+> **( SURAT SETORAN PAJAK DAERAH )**
+>
+> MASA PAJAK BULAN : ................................
+>
+> MASA PAJAK TAHUN : ................................
+>
+> NOMOR BUKTI :
+>
+> Bendahara Penerima Badan Pendapatan Daerah Kabupaten Karo Telah Menerima Uang
+>
+> Sebesar : Rp. ..........................................................................................
+>
+> Dengan huruf : ................................................................................................
+>
+> Dari
+>
+> Nama : ................................................................................................
+>
+> NPWPD : ................................................................................................
+>
+> Alamat : ................................................................................................
+>
+> ................................................................................................
+>
+> Jenis Pajak : ................................................................................................
+>
+> Sebagai Pembayaran : ................................................................................................
+>
+> ................................................................................................
+>
+> | NO | KODE REKENING | JUMLAH (Rp) |
+> |---|---|---|
+> | | | |
+> | | JUMLAH | |
+>
+> Tanggal Diterima Uang :
+>
+> | Mengetahui, | |
+> |---|---|
+> | Penerima | Pembayar/Penyetor |
+> | .................................................... | .................................................... |
+>
+> Lembar Asli (Putih) : Untuk Pembayar/Penyetor/Pihak Ketiga
+>
+> Kuning : BAPENDA Kabupaten Karo
+>
+> Merah : Untuk Bendahara Penerima/Bendahara Pembantu
+>
+> Biru : Arsip
+
+**Tata Cara Pengisian :**
+
+**A. Umum**
+
+1. Formulir SSPD digunakan sebagai sarana atau media pembayaran yang dilakukan oleh wajib pajak atas pungutan pajak daerah yang dikenakan.
+
+2. Formulir dicetak rangkap 4 (empat)
+
+Lembar ke-1 : untuk Pembayaran/Penyetoran/Pihak Ketiga
+
+Lembar ke-2 : untuk Bapenda Kabupaten Karo
+
+Lembar ke-3 : untuk Bendahara Penerima/Bendahara Pembantu
+
+Lembar ke-4 : untuk Arsip
+
+3. Ukuran kertas : dicetak (*print-out*) dalam kertas folio ukuran 8,5" x 13"
+
+**B. Petunjuk Pengisian**
+
+1. Pengisian Judul
+
+Tanda Bukti : Diisi bukti pembayaran sesuai nomor registrasi
+
+2. Pengisian Pembayaran
+
+Rp. ......................... : Diisi besarnya jumlah uang yang telah diterima
+
+Dengan Huruf ............................. : Diisi dengan huruf jumlah uang yang diterima
+
+Nama : Diisi nama wajib pajak/usaha yang bersangkutan
+
+NPWPD : Diisi Nomor Pokok Wajib Pajak Daerah
+
+Alamat : Diisi alamat wajib pajak daerah/usaha yang bersangkutan
+
+Sebagai pembayaran : Diisi uraian pembayaran yang memuatkan nama jenis pungutan pajak daerah dan masa pembayarannya
+
+3. Pengisian Tabel Kode Rekening dan Jumlahnya
+
+Kolom 1 diisi kode rekening sesuai jenis pungutan pajak daerah
+
+Kolom 2 diisi jumlah pembayaran yang disetor
+
+4. Pengisian Pengesahan
+
+Tanggal Diterima uang : Diisi tanggal diterima bayar
+
+Pembayar/Penyetor : Diisi nama pembayar atau penyetor Wajib Pajak
+
+Bendahara Penerima : Diisi nama penerima dari Perangkat Daerah bersangkutan
+
+2. SSPD BPHTB
+
+> BADAN PENDAPATAN DAERAH KABUPATEN KARO
+>
+> **SURAT SETORAN PAJAK DAERAH**
+>
+> **BEA PEROLEHAN HAK ATAS TANAH DAN BANGUNAN**
+>
+> **( S S P D – B P H T B )**
+>
+> **BERFUNGSI SEBAGAI SURAT PEMBERITAHUAN OBJEK PAJAK PAJAK BUMI DAN BANGUNAN (SPOP PBB)**
+>
+> **Lembar 1**
+>
+> Untuk Wajib Pajak sebagai bukti pembayaran
+>
+> A.
+>
+> 1. Nama Wajib Pajak: □□□□□□□□□□□□□□□□□□□□□□□□□□□□□□
+>
+> 2. NPWP: ............................................................
+>
+> 3. Alamat Wajib Pajak: ............................................................
+>
+> 4. Kelurahan/Desa: ........................
+>
+> 5. RT/RW: ........................
+>
+> 6. Kecamatan: ........................
+>
+> 7. Kabupaten/Kota: ........................
+>
+> 8. No. Telp:
+>
+> B.
+>
+> 1. Nomor Objek Pajak (NOP) PBB: □□ □□ □□□ □□□ □□□ □□□□ □
+>
+> 2. Letak tanah dan atau bangunan: ............................................................
+>
+> 3. Kelurahan/Desa: ........................
+>
+> 4. RT/RW: ........................
+>
+> 5. Kecamatan: ........................
+>
+> 6. Kabupaten/Kota: ........................
+>
+> **Penghitungan NJOP PBB:**
+>
+> | Uraian | Luas (Diisi luas tanah dan atau bangunan yang haknya diperoleh) | NJOP PBB / m² (Diisi berdasarkan SPPT PBB tahun terjadinya perolehan hak / Tahun ............) | Luas x NJOP PBB / m² |
+> |---|---|---|---|
+> | Tanah ( bumi ) | 7 ............ m² | 9 Rp........................ | 11 Rp................ angka 7 x angka 9 |
+> | Bangunan | 8 ............ m² | 10 Rp........................ | 12 Rp................ angka 8 x angka 10 |
+> | | | NJOP PBB: | 13 Rp ............ angka 11 + angka 12 |
+>
+> 14. Harga transaksi / Nilai pasar: Rp ........................
+>
+> 15. Jenis perolehan hak atas tanah dan atau bangunan: □□
+>
+> 16. Nomor Sertifikat : ............................................................
+>
+> **C. PENGHITUNGAN BPHTB** ( Hanya diisi berdasarkan penghitungan Wajib Pajak ) Dalam Rupiah
+>
+> | Nilai Perolehan Objek Pajak ( NPOP ) *Memperhatikan nilai pada B.13 dan B.14* | | 1 | ▶ |
+> |---|---|---|---|
+> | Nilai Perolehan Objek Pajak Tidak Kena Pajak ( NPOPTKP ) | | 2 | ▶ |
+> | Nilai Perolehan Objek Pajak Kena Pajak ( NPOPKP ) | angka 1 – angka 2 | 3 | ▶ |
+> | Bea Perolehan Hak atas Tanah dan Bangunan yang terutang | 5% x angka 3 | 4 | ▶ |
+>
+> **D. Jumlah Setoran berdasarkan:**
+>
+> ☐ a. Penghitungan Wajib Pajak
+>
+> ☐ b. STPD BPHTB / SKBKB / SKBKBT *) Nomor: ........................ Tanggal: ........................
+>
+> ☐ c. Pengurangan dihitung sendiri karena: □□
+>
+> ☐ d.
+>
+> JUMLAH YANG DISETORKAN (dengan angka)
+>
+> Rp ........................
+>
+> Dengan huruf: ............................................................
+>
+> *) Coret yang tidak perlu
+>
+> | ................ Tgl ...............: WAJIB PAJAK / PENYETOR | MENGETAHUI; PPAT/NOTARIS | DITERIMA OLEH; TEMPAT PEMBAYARAN BPHTB Tanggal .......................: | Telah Diverifikasi: BADAN PENDAPATAN DAERAH KABUPATEN KARO |
+> |---|---|---|---|
+> | Nama lengkap, dan tanda tangan | Nama lengkap, stempel, dan tanda tangan | Nama lengkap, stempel, dan tanda tangan | Nama lengkap, stempel, dan tanda tangan |
+>
+> Hanya diisi oleh petugas Bapenda
+>
+> Nomor Dokumen: □□ □□ □□□□ □□□□ □□□
+>
+> NOP PBB baru: □□ □□ □□□ □□□ □□□ □□□□ □
+
+**Tata Cara Pengisian SSPD BPHTB**
+
+Huruf A : Diisi dengan data WP.
+
+Angka 1 sampai dengan angka 8
+
+Huruf B : Diisi data dan jenis perolehan hak atas tanah dan/ atau bangunan.
+
+Angka 1 Diisi dengan NOP yang tercantum dalam SPPT PBB-P2 atas tanah dan/atau bangunan yang bersangkutan.
+
+Angka 2 sampai dengan angka 6 Diisi dengan letak tanah dan/atau bangunan yang haknya diperoleh.
+
+Angka 7 sampai dengan angka 13 Merupakan tabel untuk perhitungan NJOP PBB-P2 atas tanah dan/ atau bangunan yang haknya diperoleh.
+
+Kolom angka 9 dan 10 Disebutkan Tahun SPPT PBB-P2 saat terjadinya perolehan. Dalam hal NJOP PBB-P2 belum ditetapkan/ belum ada SPPT PBB-P2 angka 9 dan angka 10 diisi berdasarkan surat keterangan NJOP PBB yang diterbitkan oleh Bapenda meliputi letak tanah dan bangunan atas permohonan WP.
+
+Angka 14 Diisi dengan harga transaksi yang terjadi/harga transaksi yang tercantum dalam Risalah Lelang/ nilai pasar objek tersebut.
+
+Angka 15 Diisi dengan kode jenis perolehan hak atas tanah dan bangunan sebagai berikut:
+
+| Jenis Perolehan | Kode |
+|---|---|
+| Jual Beli | 01 |
+| Tukar Menukar | 02 |
+| Hibah | 03 |
+| Hibah Wasiat | 04 |
+| Waris | 05 |
+| Pemasukan dalam Perseroan atau Badan Hukum Lain | 06 |
+| Pemisahan hak yang mengakibatkan peralihan | 07 |
+| Penunjukan pembeli dalam lelang | 08 |
+| Pelaksanaan putusan hakim yang mempunyai kekuatan hukum tetap | 09 |
+| Penggabungan usaha | 10 |
+| Peleburan usaha | 11 |
+| Pemekaran usaha | 12 |
+| Hadiah | 13 |
+
+Huruf C : Diisi dengan akumulasi atas nilai-nilai perolehan hak yang pernah diperoleh sebelumnya untuk mendukung angka ini, dapat digunakan lembar tambahan untuk menunjukkan detail perhitungan.
+
+Angka 1 NPOP : diisi dengan harga transaksi/nilai pasar objek pajak sebagaimana huruf B angka 14. Namun dalam hal NPOP tersebut tidak diketahui atau lebih rendah dari NJOP PBB maka NPOP diisi dengan NJOP PBB sebagaimana huruf B angka 13. Dalam hal WP yang bersangkutan pernah menerima peralihan hak, maka angka NPOP harus mempertimbangkan akumulasi ini , jika akumulasi sebelumnya belum pernah dikenai BPHTB maka NPOP dihitung sebagai penjumlahan dengan akumulasi ini.
+
+Angka 2 :Diisi sesuai dengan besarnya NPOPTKP.
+
+Angka 3 : Cukup jelas.
+
+Angka 4 : Diisi dengan hasil perkalian antara NPOPKP (angka 3) dengan tarif pajak sebesar 5 %.
+
+Huruf D : Diisi dengan penghitungan BPHTB oleh WP
+
+Dalam hal SSPD BPHTB digunakan untuk setoran berdasarkan STPB / SKBKB/ SKBKBT sebagaimana huruf D.b atau berdasarkan huruf D.d huruf C tidak perlu diisi.
+
+: Diisi dengan memberi tanda " X " pada kotak yang sesuai dengan dasar seorang WP melakukan setoran pajak
+
+Huruf a. Jika setoran akan dilakukan sebagaimana huruf C
+
+Huruf b. Jika setoran dilakukan tidak menggunakan perhitungan di huruf C, tetapi menggunakan STPD BPHTB, Surat Ketetapan Bea Perolehan Hak atas Tanah dan Bangunan Kurang Bayar (SKBKB), atau Surat Ketetapan Bea Perolehan Hak atas Tanah dan Bangunan Kurang Bayar Tambahan (SKBKBT).
+
+Huruf c. Jika WP memenuhi syarat tertentu untuk mendapatkan pengurangan dari jumlah yang seharusnya ada di huruf C. Diisi dengan persentase sesuai ketentuanyang berlaku.
+
+Huruf d. Jika terdapat dasar/ketentuan lain selain huruf a, huruf b, dan huruf c, seperti setoran berdasarkan SK Pembetulan/SK Keberatan/Putusan Banding/putusan lain yang menyebabkan jumlah pajak yang harus dibayar berbeda dengan yang tertera di Huruf C.
+
+Bagian Jumlah Pajak yang Disetor diisi memperhatikan Huruf D-4 dan pilihan pada Huruf E.
+
+- Jika D-a dipilih, maka jumlah setoran menggunakan D-4.
+- Jika D-b dipilih, maka jumlah setoran sejumlah nilai yang dinyatakan di D-b.
+- Jika D-c dipilih, maka jumlah setoran menggunakan D-4 dikalikan dengan prosentase yang dinyatakan di D-c.
+- Jika D-d dipilih, maka jumlah setoran sejumlah nilai yang dinyatakan di D-d.
+
+Jumlah setoran tersebut diisi dengan angka (dalam kotak) dan huruf (pada bagian yang diarsir).
+
+**C. SKPD**
+
+> BADAN PENDAPATAN DAERAH KABUPATEN KARO
+>
+> **SKPD**
+>
+> **( SURAT KETETAPAN PAJAK DAERAH )**
+>
+> ............................................................
+>
+> Masa Pajak : ........................................
+>
+> Tahun Pajak : ........................................
+>
+> NOMOR URUT :
+>
+> NPWPD : ............................................................
+>
+> NAMA : ............................................................
+>
+> ALAMAT : ............................................................
+>
+> Tanggal Jatuh Tempo : ............................................................
+>
+> | NO | KODE REKENING | URAIAN PAJAK DAERAH | JUMLAH (Rp.) |
+> |---|---|---|---|
+> | | | | |
+> | | | **Jumlah Ketetapan Pokok Pajak** | |
+> | | | Jumlah Sanksi :<br>a. Bunga<br>b. Kenaikan | |
+> | | | **Jumlah Keseluruhan** | |
+>
+> Terbilang :
+>
+> PERHATIAN :
+>
+> 1. Pembayaran melalui Bendahara Penerima Badan Pendapatan Daerah Kabupaten Karo.
+>
+> 2. Terlambat membayar dari Tanggal Jatuh Tempo, dikenakan sanksi administrasi sesuai dengan ketentuan Perundang-undangan.
+>
+> Kabanjahe, ......................20.....
+>
+> ................................................
+>
+> NIP...........................................
+>
+> Gunting disini
+>
+> No.SKPD : ..............
+>
+> NPWPD :
+>
+> Nama :
+>
+> Alamat :
+>
+> ..............................20.....
+>
+> Yang menerima,
+>
+> (........................................)
+
+**Tata Cara Pengisian :**
+
+A. Umum
+
+1. Formulir SKPD digunakan sebagai sarana atau media untuk menerbitkan surat ketetapan pajak daerah oleh pejabat yang ditunjuk terhadap wajib pajak yang terdapat hutang pajak sesuai dengan masa pajak yang bersangkutan.
+
+2. Formulir dicetak rangkap 2 (dua)
+
+- Lembar ke-1 : untuk Wajib Pajak yang bersangkutan
+- Lembar ke-2 : untuk Perangkat Daerah
+
+3. Ukuran kertas : dicetak (*print-out*) dalam kertas folio ukuran 8,5” x 13”
+
+B. Petunjuk Pengisian
+
+1. Pengisian Judul
+
+Nomor : Diisi nomor penerbitan ketetapan pajak daerah
+
+Masa Pajak : Diisi masa pajak yang bersangkutan
+
+Tahun Pajak : Diisi tahun pajak
+
+2. Pengisian Identitas Wajib Pajak
+
+NPWPD : Diisi Nomor Pokok Wajib Pajak Daerah
+
+Nama : Diisi nama wajib pajak yang dikenakan ketetapan pajak daerah
+
+Alamat : Diisi alamat wajib pajak
+
+Tanggal Jatuh Tempo : Diisi tanggal jatuh tempo pembayaran ketetapan pajak daerah
+
+3. Pengisian Ketetapan Pajak Daerah dan Jumlahnya
+
+- Kolom 1 diisi nomor
+- Kolom 2 diisi kode rekening sesuai jenis pungutan pajak daerah
+- Kolom 3 diisi uraian pajak daerah
+- Kolom 4 diisi jumlah besarnya ketetapan pajak daerah
+
+Terbilang : Diisi dengan bilang atau huruf besarnya ketetapan pajak daerah
+
+4. Pengisian Pengesahan
+
+Kabanjahe, .................20...... : Diisi tempat, hari, bulan dan dan tahun dikeluarkan Surat Ketetapan Pajak Daerah
+
+Kepala Perangkat Daerah : Diisi kepala Perangkat Daerah
+
+............................................ : Diisi nama pejabat
+
+NIP...................................... : Diisi NIP
+
+5. Tanda Terima
+
+No.SKPD : Diisi No.SKPD
+
+NPWPD : Diisi sesuai huruf B angka 2
+
+Nama : Diisi sesuai huruf B angka 2
+
+Alamat : Diisi sesuai huruf B angka 2
+
+...................20..... : Diisi lokasi, tanggal, bulan dan tahun
+
+(.........................) : Diisi nama dan tandatangan penerima
+
+**D. Perhitungan Nilai Sewa Reklame**
+
+| NO. | JENIS REKLAME | NILAI DASAR (RP) | LOKASI PENEMPATAN Kelas 1 | LOKASI PENEMPATAN Kelas 2 | SATUAN |
+|---|---|---|---|---|---|
+| 1. | **Jenis Reklame Elektronik** | | | | |
+|  | Megatron | 65.000 | 1,75 | 1,50 | Per Meter Per Hari |
+|  | Videotron | 55.000 | 1,75 | 1,50 | Per Meter Per Hari |
+|  | LED (Large Electronic Display) | 75.000 | 1,75 | 1,50 | Per Meter Per Hari |
+| 2. | **Jenis Papan Reklame** | | | | |
+|  | Billboard | 5.000 | 1,75 | 1,50 | Per Meter Per Hari |
+|  | Mini Billboard (Ukuran Max. 6 M²) | 4.000 | 1,75 | 1,50 | Per Meter Per Hari |
+|  | Baliho | 3.500 | 1,75 | 1,50 | Per Meter Per Hari |
+|  | Neon Box /Shop Sign/Neon Sign - (Out Door) | 5.000 | 1,75 | 1,50 | Per Meter Per Hari |
+|  | Neon Box/Shop Sign/Neon Sign - (In Door) | 4.000 | 1,75 | 1,50 | Per Meter Per Hari |
+|  | Reklame Papan Nama Toko/Perusahaan (Ada Sponsor) | 3.000 | 1,75 | 1,50 | Per Meter Per Hari |
+|  | Reklame Papan Nama Toko/Perusahaan (Tanpa Sponsor) | 1.500 | 1,75 | 1,50 | Per Meter Per Hari |
+| 3. | **Jenis Reklame Selebaran** | 1.500 | 1,75 | 1,50 | Per Lembar Per Hari |
+| 4. | **Jenis Reklame Kain** | | | | |
+|  | Spanduk | 3.500 | 1,75 | 1,50 | Per Meter Per Hari |
+|  | Sun Screen | 2.500 | 1,75 | 1,50 | Per Meter Per Hari |
+|  | Vertical Banner | 4.000 | 1,75 | 1,50 | Per Meter Per Hari |
+|  | Umbul-Umbul | 3.000 | 1,75 | 1,50 | Per Meter Per Hari |
+| 5 | **Jenis Reklame Berjalan** | | | | |
+|  | Bus Seller/Mobil Berjalan | 10.000 | 1,75 | 1,50 | Per Meter Per Hari |
+| 6 | **Jenis Reklame Peragaan** | 25.000 | 1,75 | 1,50 | Per Hari |
+| 7 | **Jenis Reklame Apung:** | | | | |
+|  | Permanen | 10.000 | 1,75 | 1,50 | Per Hari |
+|  | Tidak Permanen | 100.000 | 1,75 | 1,50 | Per Hari |
+| 8 | **Jenis Reklame Udara** | 1.000.000 | 1,75 | 1,50 | Per Hari |
+| 9 | **Jenis Reklame Melekat** | | | | |
+|  | Stiker | 4.000 | 1,75 | 1,50 | Per Lembar Per Hari |
+|  | Branding (Luar Bangunan) | 3.000 | 1,75 | 1,50 | Per Meter Per Hari |
+|  | Wall Painting (Dalam Bangunan) | 2.000 | 1,75 | 1,50 | Per Meter Per Hari |
+| 10 | **Jenis Reklame Suara** | 150.000 | 1,75 | 1,50 | Per Hari |
+| 11 | **Reklame Film/Slide** | 8.500 | 1,75 | 1,50 | Per menit |
+
+**E. SPTPD**
+
+1. SPTPD PBJT :
+
+a. PBJT ATAS MAKANAN DAN/ATAU MINUMAN
+
+> BADAN PENDAPATAN DAERAH KABUPATEN KARO
+>
+> **SPTPD**
+>
+> **(SURAT PEMBERITAHUAN PAJAK DAERAH)**
+>
+> **PBJT ATAS MAKANAN DAN/ATAU MINUMAN**
+>
+> ☐ Masa Pajak ........................................20..........
+>
+> ☐ Pembetulan Masa Pajak ............20.......ke.......
+>
+> NO.SPTPD :
+>
+> **PERHATIAN :**
+>
+> 1. Harap diisi dalam rangkap 2 (dua) ditulis dengan huruf CETAK
+>
+> 2. Beri nomor pada kotak yang tersedia untuk jawaban yang diberikan
+>
+> 3. Setelah diisi dan di tandatangani, harap diserahkan kepada BAPENDA paling lama 15 (lima belas) hari kerja setelah berakhirnya masa pajak
+>
+> 4. Keterlambatan penyerahan dari tanggal tersebut diatas akan dikenakan sanksi administrasi sesuai ketentuan Peraturan Perundang-undangan.
+>
+> **A. IDENTITAS WAJIB PAJAK**
+>
+> 1. NPWPD :
+>
+> 2. NAMA PEMILIK :
+>
+> 3. ALAMAT :                         No.Tlp.
+>
+> 4. MERK USAHA :                       JENIS USAHA :
+>
+> 5. GOLONGAN RESTORAN : □□
+>
+> 01 Restoran, 02 Pub/Bar, 03 Cafe, 04 Rumah Makan, 05 Kedai Kopi, 06 Kantin, 07 Pujasera, 08 Lain-lain
+>
+> 6. RESTORAN DAN DATA PENGUNJUNG
+>
+> | No | Jumlah Meja | Jumlah Kursi | Jumlah Pengunjung rata-rata per hari |
+> |---|---|---|---|
+> | 1. | | | |
+> | 2. | | | |
+> | 3. | | | |
+>
+> Diisi berdasarkan masa pajak bulan pelaporan
+>
+> 7. MENGGUNAKAN KAS REGISTER 1. ☐ Ya 2. ☐ Tidak
+>
+> 8. MENGADAKAN PEMBUKUAN/PENCATATAN 1. ☐ Ya 2. ☐ Tidak
+>
+> 9. JUMLAH KARYAWAN a) Tetap : ...... Org b) Tidak Tetap : ...... Org
+>
+> **B. OMZET DAN PAJAK TERUTANG**
+>
+> | Omzet dan Pajak Terutang | Pembetulan (P) | Dasar Pengenaan Pajak (DPP) Bulan ini | Dasar Pengenaan Pajak (DPP) s.d. Bulan ini |
+> |---|---|---|---|
+> | 1. Omzet Penjualan | | | |
+> | 2. Tarif PBJT atas Makanan dan/atau Minuman : 10% | | | |
+> | 3. Pajak Terutang : 10% x Omzet Bulan ini | | | |
+>
+> **C. LAMPIRAN**
+>
+> 1. ☐ Surat Setoran Pajak Daerah (SSPD)
+>
+> 2. ☐ Faktur Bill Restoran Masa Pajak Bersangkutan
+>
+> 3. ☐ Surat Kuasa Khusus Pengurusan
+>
+> 4. ☐ Rekapitulasi Penjualan/Omzet
+>
+> 5. ☐ ........................
+>
+> **D. PERNYATAAN**
+>
+> Dengan menyadari sepenuhnya akan segala akibat termasuk sanksi-sanksi sesuai dengan ketentuan perundang-undangan yang berlaku, saya menyatakan bahwa apa yang telah saya beritahukan diatas beserta lampiran-lampirannya adalah benar, lengkap, jelas dan tidak bersyarat.
+>
+> ☐ Wajib Pajak
+>
+> ☐ Kuasa
+>
+> ........................................20........
+>
+> ( Wajib Pajak/Penanggung Pajak/Kuasa )
+>
+> (................................................)
+>
+> **E. DIISI OLEH DINAS**
+>
+> | DITERIMA | DICATAT | DIEDIT | DIREKAM | RIK.SEDERHANA | RIK.LENGKAP | BERKAS |
+> |---|---|---|---|---|---|---|
+> | | | | | | | |
+>
+> ☐ Tepat Waktu ☐ Terlambat
+>
+> Gunting disini
+>
+> **TANDA TERIMA**
+>
+> NO. SPTPD : ................
+>
+> NPWPD :
+>
+> Nama :
+>
+> Alamat :
+>
+> Diterima Oleh BAPENDA Kab. Karo
+>
+> Tanggal,............................20........
+>
+> (................................................)
+>
+> ........................................20........
+>
+> ( Wajib Pajak/Penanggung Pajak/Kuasa )
+>
+> (................................................)
+
+**Tata Cara Pengisian :**
+
+A. Umum
+
+1. Formulir SPTPD PBJT atas Makanan dan/atau Minuman digunakan sebagai sarana atau media penyampaian Surat Pemberitahuan Pajak Daerah PBJT atas Makanan dan/atau Minuman dari Wajib Pajak kepada Satuan Kerja Perangkat Daerah yang melakukan pemungutan Pajak Daerah.
+
+2. Formulir dicetak rangkap 2 (dua)
+
+- Lembar ke-1 : untuk Wajib Pajak yang bersangkutan
+- Lembar ke-2 : untuk Perangkat Daerah
+
+3. Ukuran kertas : dicetak (*print-out*) dalam kertas folio ukuran 8,5” x 13”
+
+B. Petunjuk Pengisian
+
+1. Pengisian Judul
+
+Masa Pajak : Diisi bulan dan tahun masa pajak yang dilaporkan
+
+Pembetulan Masa Pajak : Diisi pembetulan PBJT atas Makanan dan/atau Minuman Tahun dan pembetulan ke berapa
+
+2. Pengisian Identitas Wajib Pajak
+
+NPWPD : Diisi Nomor Pokok Wajib Pajak Daerah
+
+Nama Pemilik : Diisi nama pemilik restoran yang bersangkutan
+
+Alamat : Diisi alamat restoran
+
+Telepon : Diisi telepon restoran atau handphone penanggungjawab restoran
+
+Merk Usaha : Diisi nama restoran/rumah makan/cafe/pub/bar/kedai kopi/atau/pujasera/kafetaria/kantin/warung dan sejenisnya
+
+Jenis Usaha : Diisi jenis usaha berdasarkan dokumen perizinan
+
+Golongan Restoran : Diisi klasifikasi restoran berdasarkan kode angka
+
+Restoran dan Data Pengunjung :
+
+- Kolom 1 diisi jumlah meja
+- Kolom 2 diisi jumlah kursi
+- Kolom 3 diisi jumlah pengunjung rata-rata perhari
+
+Menggunakan Kas Register : Diisi dengan silang “Ya atau Tidak”
+
+Mengadakan Pembukan/Pencatatan : Diisi dengan silang “Ya atau Tidak”
+
+Jumlah Karyawan : Diisi jumlah karyawan tetap dan tidak tetap
+
+3. Pengisian Omzet dan Pajak Terutang
+
+- Baris 1 diisi omzet penjualan bulan ini dan sampai bulan lalu
+- Baris 2 diisi besaran tarif PBJT atas Makanan dan/atau Minuman
+- Baris 3 diisi pajak terutang dengan tarif PBJT atas Makanan dan/atau Minuman dikali omzet bulan ini
+
+4. Pengisian Lampiran
+
+Formulir SSPD : Diisi dengan ceklist/silang
+
+Faktur Bill Restoran Masa Pajak Bersangkutan : Diisi dengan ceklist/silang
+
+Surat Kuasa Khusus Pengurusan : Diisi dengan ceklist/silang
+
+Rekapitulasi Penjualan /Omzet : Diisi dengan ceklist/silang
+
+5. Pengisian Pernyataan
+
+Kabanjahe : Diisi tanggal, bulan dan tahun
+
+.................................... : Diisi tandatangan, nama dan stempel/cap perusahanan jika ada
+
+Wajib Pajak : Diisi dengan ceklist/silang
+
+Kuasa : Diisi dengan ceklist/silang
+
+6. Pengisian Diisi oleh Dinas
+
+Diterima, Dicatat, Diedit, Direkam, Rik Sederhana, Rik Lengkap dan Berkas : Diisi dengan paraf dan tanggal/bulan/tahun oleh petugas
+
+Tepat Waktu : Diisi dengan ceklist/silang
+
+Terlambat : Diisi dengan ceklist/silang
+
+7. Tanda Terima
+
+No.SPTPD : Diisi No.SPTPD
+
+NPWPD : Diisi sesuai huruf B angka 2
+
+Nama : Diisi sesuai huruf B angka 2
+
+Alamat : Diisi sesuai huruf B angka 2
+
+...................20..... : Diisi lokasi, tanggal, bulan dan tahun
+
+(.........................) : Diisi nama dan tandatangan penerima
+
+b. PBJT ATAS TENAGA LISTRIK
+
+> BADAN PENDAPATAN DAERAH KABUPATEN KARO
+>
+> **SPTPD**
+>
+> **( SURAT PEMBERITAHUAN PAJAK DAERAH )**
+>
+> **PBJT ATAS TENAGA LISTRIK**
+>
+> ☐ Masa Pajak ........................................20..........
+>
+> ☐ Pembetulan Masa Pajak ............20.......ke.......
+>
+> FORMULIR
+>
+> NO.SPTPD :
+>
+> **PERHATIAN :**
+>
+> 1. Harap diisi dalam rangkap 2 (dua) ditulis dengan huruf CETAK
+>
+> 2. Beri nomor pada kotak yang tersedia untuk jawaban yang diberikan
+>
+> 3. Setelah diisi dan di tandatangani, harap diserahkan kepada BAPENDA paling lama 15 (lima belas) hari kerja setelah berakhirnya masa pajak
+>
+> 4. Keterlambatan penyerahan dari tanggal tersebut diatas akan dikenakan sanksi administrasi sesuai ketentuan Peraturan Perundang-undangan.
+>
+> **A. IDENTITAS WAJIB PAJAK**
+>
+> 1. NPWPD :
+>
+> 2. NAMA WAJIB PAJAK/WAJIB PUNGUT :
+>
+> 3. ALAMAT :                         No.Tlp.........................
+>
+> 4. KANTOR :
+>
+> **B. PERHITUNGAN TARIF PBJT ATAS TENAGA LISTRIK**
+>
+> | No. | Golongan | Jumlah Pelanggan | Dasar Pengenaan Pajak | Tarif | Pajak Terutang |
+> |---|---|---|---|---|---|
+> | 1. | a. Golongan Industri | | | | |
+> | | b. Pertambangan | | | | |
+> | | c. Minyak Bumi dan Gas Alam | | | | |
+> | 2. | Rumah Tangga | | | | |
+> | 3. | Bisnis | | | | |
+> | 4. | Sosial dan Pemerintah | | | | |
+> | 5. | Tenaga Listrik Dihasilkan Sendiri | | | | |
+> | | JUMLAH PAJAK TERUTANG | | | | |
+>
+> **C. LAMPIRAN**
+>
+> 1. ☐ Surat Setoran Pajak Daerah (SSPD)
+>
+> 2. ☐ Laporan Penerimaan PBJT atas Tenaga Listrik
+>
+> 3. ☐ Surat Kuasa Khusus Pengurusan
+>
+> 4. ☐ Rekapitulasi Rekening Listrik Pelanggan
+>
+> 5. ........................
+>
+> **D. PERNYATAAN**
+>
+> Dengan menyadari sepenuhnya akan segala akibat termasuk sanksi-sanksi sesuai dengan ketentuan perundang-undangan yang berlaku, saya atau yang saya beri kuasa menyatakan bahwa apa yang telah diberitahukan kepada kami tersebut diatas beserta lampiran-lampirannya adalah benar, lengkap, jelas dan tidak bersyarat.
+>
+> ☐ Wajib Pajak
+>
+> ☐ Kuasa
+>
+> ........................................20........
+>
+> ( Wajib Pajak/Penanggung Pajak/Kuasa )
+>
+> (................................................)
+>
+> **E. DIISI OLEH DINAS**
+>
+> | DITERIMA | DICATAT | DIEDIT | DIREKAM | RIK.SEDERHANA | RIK.LENGKAP | BERKAS |
+> |---|---|---|---|---|---|---|
+> | | | | | | | |
+>
+> ☐ Tepat Waktu ☐ Terlambat
+>
+> Gunting disini
+>
+> **TANDA TERIMA**
+>
+> No.SPTPD : ................
+>
+> NPWPD :
+>
+> Nama :
+>
+> Alamat :
+>
+> Diterima oleh BAPENDA Kab. Karo
+>
+> Tanggal,............................20........
+>
+> (................................................)
+>
+> Wajib Pajak/Wajib Pungut/Kuasa
+>
+> (................................................)
+
+**Tata Cara Pengisian :**
+
+A. Umum
+
+1. Formulir SPTPD PBJT atas Tenaga Listrik digunakan sebagai sarana atau media penyampaian Surat Pemberitahuan Masa Pajak PBJT atas Tenaga Listrik (SPTPD) dari Wajib Pajak kepada Satuan Kerja Perangkat Daerah yang melakukan pemungutan Pajak Daerah.
+
+2. Formulir dicetak rangkap 2 (dua)
+
+- Lembar ke-1 : untuk Wajib Pajak yang bersangkutan
+- Lembar ke-2 : untuk Perangkat Daerah
+
+3. Ukuran kertas : dicetak (*print-out*) dalam kertas folio ukuran 8,5” x 13”
+
+B. Petunjuk Pengisian
+
+1. Pengisian Judul
+
+Masa Pajak : Diisi bulan dan tahun masa pajak yang dilaporkan
+
+Pembetulan Masa Pajak : Diisi Pembetulan Pajak Tenaga Listrik Tahun dan pembetulan ke berapa
+
+2. Pengisian Identitas Wajib Pajak
+
+NPWPD : Diisi Nomor Pokok Wajib Pajak Daerah
+
+Nama Wajib Pajak/Wajib Pungut : Diisi nama pemilik yang bersangkutan
+
+Alamat : Diisi alamat
+
+Telepon : Diisi telepon atau handphone penanggungjawab
+
+Kantor : Diisi Instansi Wajib Pungut
+
+3. Pengisian Perhitungan Tarif PBJT Atas Tenaga Listrik
+
+Golongan : Diisi Golongan PBJT atas Tenaga Listrik
+
+Jumlah Pelanggan : Diisi Jumlah Pelanggan Pengguna PBJT atas Tenaga Listrik
+
+Dasar Pengenaan Pajak : Diisi Besaran Tarif PBJT atas Tenaga Listrik
+
+Pajak Terutang : Diisi Jumlah Pajak Terutang dengan Dasar Pengenaan Pajak dikali Tarif
+
+4. Pengisian Lampiran
+
+Formulir SSPD : Diisi dengan ceklist/silang
+
+Laporan Penerimaan PBJT atas Tenaga Listrik : Diisi dengan ceklist/silang
+
+Surat Kuasa Khusus Pengurus SPT : Diisi dengan ceklist/silang
+
+Rekapitulasi Rekening Listrik pelanggan : Diisi dengan ceklist/silang
+
+5. Pengisian Pernyataan
+
+Kabanjahe : Diisi tanggal, bulan dan tahun
+
+.................................... : Diisi tandatangan, nama dan stempel/cap perusahanan jika ada
+
+Wajib Pajak/Wajib Pungut : Diisi dengan ceklist/silang
+
+Kuasa : Diisi dengan ceklist/silang
+
+6. Pengisian Diisi oleh Dinas
+
+Diterima, Dicatat, Diedit, Direkam, Rik Sederhana, Rik Lengkap dan Berkas : Diisi dengan paraf dan tanggal/bulan/tahun oleh petugas
+
+Tepat Waktu : Diisi dengan ceklist/silang
+
+Terlambat : Diisi dengan ceklist/silang
+
+7. Tanda Terima
+
+No.SPTPD : Diisi No.SPTPD
+
+NPWPD : Diisi sesuai huruf B angka 2
+
+Nama : Diisi sesuai huruf B angka 2
+
+Alamat : Diisi sesuai huruf B angka 2
+
+...................20..... : Diisi lokasi, tanggal, bulan dan tahun
+
+(.........................) : Diisi nama dan tandatangan penerima
+
+c. PBJT ATAS JASA PERHOTELAN
+
+> BADAN PENDAPATAN DAERAH KABUPATEN KARO
+>
+> **SPTPD**
+>
+> **( SURAT PEMBERITAHUAN PAJAK DAERAH )**
+>
+> **PBJT ATAS JASA PERHOTELAN**
+>
+> ☐ Masa Pajak ........................................20..........
+>
+> ☐ Pembetulan Masa Pajak ............20.......ke.......
+>
+> FORMULIR
+>
+> NO. SPTPD :
+>
+> **PERHATIAN :**
+>
+> 1. Harap diisi dalam rangkap 2 (dua) ditulis dengan huruf CETAK
+>
+> 2. Beri nomor pada kotak yang tersedia untuk jawaban yang diberikan
+>
+> 3. Setelah diisi dan di tandatangani, harap diserahkan kepada BAPENDA paling lama 15 (lima belas) hari kerja setelah berakhirnya masa pajak
+>
+> 4. Keterlambatan penyerahan dari tanggal tersebut diatas akan dikenakan sanksi administrasi sesuai ketentuan Peraturan Perundang-undangan.
+>
+> **A. IDENTITAS WAJIB PAJAK**
+>
+> 1. NPWPD :
+>
+> 2. NAMA PEMILIK :
+>
+> 3. ALAMAT :                         No.Tlp.
+>
+> 4. MERK USAHA :                       JENIS USAHA :
+>
+> 5. GOLONGAN HOTEL : □□
+>
+> 01 Bintang 5, 02 Bintang 4, 03 Bintang 3, 04 Bintang 2, 05 Bintang 1, 06 Melati 3, 07 Melati 2, 08 Melati 1, 09 Motel, 10 Losmen, 11 Rumah Kos, 12 Lain-lain
+>
+> 6. TARIF DAN JUMLAH KAMAR HOTEL SERTA SEJENISNYA
+>
+> | No | Golongan Kamar | Tarif | Jumlah | Jasa Penunjang | Fasilitas Olahraga dan Hiburan |
+> |---|---|---|---|---|---|
+> | 1. | | | | | |
+> | 2. | | | | | |
+> | 3. | | | | | |
+> | 4. | | | | | |
+> | 5. | | | | | |
+>
+> Diisi berdasarkan masa pajak bulan pelaporan
+>
+> 7. MENGGUNAKAN KAS REGISTER ☐ 1. Ya ☐ 2. Tidak
+>
+> 8. MENGADAKAN PEMBUKUAN/PENCATATAN ☐ 1. Ya ☐ 2. Tidak
+>
+> 9. JUMLAH KARYAWAN a) Tetap : ...... Org b) Tidak Tetap : ...... Org
+>
+> **B. OMZET DAN PAJAK TERUTANG**
+>
+> | Omzet dan Pajak Terutang | Pembetulan (P) | Dasar Pengenaan Pajak (DPP) Bulan ini | Dasar Pengenaan Pajak (DPP) s.d. Bulan ini |
+> |---|---|---|---|
+> | 1. Omzet Penjualan | | | |
+> | 2. Tarif PBJT atas Jasa Perhotelan : 10% | | | |
+> | 3. Pajak Terutang : 10% x Omzet Bulan ini | | | |
+>
+> **C. LAMPIRAN**
+>
+> 1. ☐ Surat Seteron Pajak Daerah (SSPD)
+>
+> 2. ☐ Faktur Bill Hotel Masa Pajak Bersangkutan
+>
+> 3. ☐ Surat Kuasa Khusus Pengurusan
+>
+> 4. ☐ Rekapitulasi Penjualan /Omzet
+>
+> 5. ☐ ........................
+>
+> **D. PERNYATAAN**
+>
+> Dengan menyadari sepenuhnya akan segala akibat termasuk sanksi-sanksi sesuai dengan ketentuan perundang-undangan yang berlaku, saya menyatakan bahwa apa yang telah saya beritahukan diatas beserta lampiran-lampirannya adalah benar, lengkap, jelas dan tidak bersyarat.
+>
+> ☐ Wajib Pajak
+>
+> ☐ Kuasa
+>
+> ........................................20........
+>
+> ( Wajib Pajak/Penanggung Pajak/Kuasa )
+>
+> (................................................)
+>
+> **E. DIISI OLEH DINAS**
+>
+> | DITERIMA | DICATAT | DIEDIT | DIREKAM | RIK.SEDERHANA | RIK.LENGKAP | BERKAS |
+> |---|---|---|---|---|---|---|
+> | | | | | | | |
+>
+> ☐ Tepat Waktu ☐ Terlambat
+>
+> Gunting disini
+>
+> **TANDA TERIMA**
+>
+> No.SPTPD : ................
+>
+> NPWPD :
+>
+> Nama :
+>
+> Alamat :
+>
+> Diterima Oleh BAPENDA Kab. Karo
+>
+> Tanggal,............................20........
+>
+> (................................................)
+>
+> ........................................20..
+>
+> ( Wajib Pajak/Penanggung Pajak/Kuasa )
+>
+> (................................................)
+
+**Tata Cara Pengisian :**
+
+**a. Umum**
+
+1. Formulir SPTPD PBJT atas Jasa Perhotelan digunakan sebagai sarana atau media penyampaian Surat Pemberitahuan Pajak Daerah PBJT atas Jasa Perhotelan dari Wajib Pajak kepada Satuan Kerja Perangkat Daerah yang melakukan pemungutan Pajak Daerah.
+
+2. Formulir dicetak rangkap 2 (dua)
+
+Lembar ke-1 : untuk Wajib Pajak yang bersangkutan
+
+Lembar ke-2 : untuk Perangkat Daerah
+
+3. Ukuran kertas : dicetak (*print-out*) dalam kertas folio ukuran 8,5” x 13”
+
+**b. Petunjuk Pengisian**
+
+1. Pengisian Judul
+
+Masa Pajak : Diisi bulan dan tahun masa pajak yang dilaporkan
+
+Pembetulan Masa Pajak : Diisi Pembetulan PBJT atas Jasa Perhotelan Tahun dan pembetulan ke berapa
+
+2. Pengisian Identitas Wajib Pajak
+
+NPWPD : Diisi Nomor Pokok Wajib Pajak Daerah
+
+Nama Pemilik : Diisi nama pemilik hotel yang bersangkutan
+
+Alamat : Diisi alamat hotel
+
+Telepon : Diisi telepon hotel atau handphone penanggungjawab hotel
+
+Merk Usaha : Diisi nama hotel/wisma/rumah kos atau penginapan lainnya
+
+Jenis Usaha : Diisi jenis usaha berdasarkan dokumen perizinan
+
+Golongan Hotel : Diisi klasifikasikan hotel berdasarkan kode angka
+
+Tarif dan Jumlah Kamar&sejenisnya :
+
+Kolom 1 diisi jenis kamar
+
+Kolom 2 diisi tarif kamar
+
+Kolom 3 diisi jumlah kamar
+
+Kolom 4 diisi jasa penunjang (telpon, fax, laundry dan fasilitas lainnya)
+
+Kolom 5 diisi fasilitas olahraga dan hiburan (spa, *massage*, pusat kebugaran, karaoke, pub dan lainnya)
+
+Menggunakan Kas Register : Diisi dengan silang “Ya atau Tidak”
+
+Mengadakan Pembukan/Pencatatan : Diisi dengan silang “Ya atau Tidak”
+
+Jumlah Karyawan : Diisi jumlah karyawan tetap dan tidak tetap
+
+3. Pengisian Omzet dan Pajak Terutang
+
+Baris 1 diisi omzet penjualan bulan ini dan sampai bulan lalu
+
+Baris 2 diisi besaran tarif pajak hotel
+
+Baris 3 diisi pajak terutang dengan tarif pajak hotel dikali omzet bulan ini
+
+4. Pengisian Lampiran
+
+Formulir SSPD : Diisi dengan ceklist/silang
+
+Faktur Bill Hotel Masa Pajak Bersangkutan : Diisi dengan ceklist/silang
+
+Surat Kuasa Khusus Pengurusan : Diisi dengan ceklist/silang
+
+Rekapitulasi Penjualan/Omzet : Diisi dengan ceklist/silang
+
+5. Pengisian Pernyataan
+
+Kabanjahe : Diisi tanggal, bulan dan tahun
+
+.................................... : Diisi tandatangan, nama dan stempel/cap perusahaan jika ada
+
+Wajib Pajak : Diisi dengan ceklist/silang
+
+Kuasa : Diisi dengan ceklist/silang
+
+6. Pengisian Diisi oleh Dinas
+
+Diterima, Dicatat, Diedit, Direkam, Rik Sederhana, Rik Lengkap dan Berkas : Diisi dengan paraf dan tanggal/bulan/tahun oleh petugas
+
+Tepat Waktu : Diisi dengan ceklist/silang
+
+Terlambat : Diisi dengan ceklist/silang
+
+7. Tanda Terima
+
+No.SPTPD : Diisi No.SPTPD
+
+NP WPD : Diisi sesuai huruf B angka 2
+
+Nama : Diisi sesuai huruf B angka 2
+
+Alamat : Diisi sesuai huruf B angka 2
+
+...................20..... : Diisi lokasi, tanggal, bulan dan tahun
+
+(.........................) : Diisi nama dan tandatangan penerima
+
+**d. SPTPD PBJT ATAS JASA PARKIR**
+
+> **SPTPD**
+>
+> **( SURAT PEMBERITAHUAN PAJAK DAERAH )**
+>
+> **PBJT ATAS JASA PARKIR**
+>
+> ☐ Masa Pajak ....................................20.................
+>
+> ☐ Pembetulan Masa Pajak ............20.........ke........
+>
+> FORMULIR DPD-07
+>
+> **PERHATIAN :**
+>
+> 1. Harap diisi dalam rangkap 2 (dua) ditulis dengan huruf CETAK
+>
+> 2. Beri nomor pada kotak yang tersedia untuk jawaban yang diberikan
+>
+> 3. Setelah diisi dan di tandatangani, harap diserahkan kepada BAPENDA paling lama 15 (lima belas) hari kerja setelah berakhirnya masa pajak
+>
+> 4. Keterlambatan penyerahan dari tanggal tersebut diatas akan dikenakan sanksi administrasi sesuai ketentuan Peraturan Perundang-undangan.
+>
+> **A. IDENTITAS WAJIB PAJAK**
+>
+> 1. NPWPD :
+>
+> 2. NAMA PEMILIK :
+>
+> 3. ALAMAT :                        No.Tlp.
+>
+> 4. MERK USAHA :                    JENIS USAHA :
+>
+> **B. DATA OBJEK PAJAK PARKIR**
+>
+> | No. | Jenis Tempat Parkir | Jenis Kendaraan | Tarif Parkir | Jumlah Pembayaran |
+> | --- | --- | --- | --- | --- |
+> | 1. | ☐☐ | ☐ | .......... | Rp. ............................ |
+> | 2. | ☐☐ | ☐ | .......... | Rp. ............................ |
+> | 3. | ☐☐ | ☐ | .......... | Rp. ............................ |
+> | 4. | ☐☐ | ☐ | .......... | Rp. ............................ |
+>
+> Keterangan : Jenis Tempat Parkir
+>
+> 01 Tempat Pokok Usaha
+>
+> 02 Tempat Penitipan Kenderaan
+>
+> 03 Tempat Parkir Lainnya
+>
+> Jenis Kenderaan:
+>
+> 1. Kenderaan Roda empat
+>
+> 2. Kenderaan Roda 2
+>
+> 3. Kenderaan Lainnya
+>
+> **C. OMZET DAN PAJAK TERUTANG**
+>
+> | Omzet dan Pajak Terutang | Pembetulan (P) | Dasar Pengenaan Pajak (DPP) | |
+> | --- | --- | --- | --- |
+> | | | Bulan ini | s.d. Bulan ini |
+> | 1. Omzet Penjualan | | | |
+> | 2. Tarif Pajak Daerah : 10% | | | |
+> | 3. Pajak Terutang : 10% x Omzet Bulan ini | | | |
+>
+> **D. PERNYATAAN**
+>
+> Dengan menyadari sepenuhnya akan segala akibat termasuk sanksi-sanksi sesuai dengan ketentuan perundang-undangan yang berlaku, saya menyatakan bahwa apa yang telah saya beritahukan diatas beserta lampiran-lampirannya adalah benar, lengkap, jelas dan tidak bersyarat.
+>
+> ☐ Wajib Pajak
+>
+> ☐ Kuasa
+>
+> Kabanjahe, ......................20.....
+>
+> ........................
+>
+> (Cap perusahaan jika ada)
+>
+> **E. DIISI OLEH DINAS**
+>
+> | DITERIMA | DICATAT | DIEDIT | DIREKAM | RIK.SEDERHANA | RIK.LENGKAP | BERKAS |
+> | --- | --- | --- | --- | --- | --- | --- |
+> | | | | | | | |
+>
+> ☐ Tepat Waktu     ☐ Terlambat
+>
+> Gunting disini
+>
+> No.SPTPD : ..............
+>
+> NPWPD :
+>
+> Nama :
+>
+> Alamat :
+>
+> ..........................20.......
+>
+> Yang Menerima
+>
+> (....................................)
+
+**Tata Cara Pengisian:**
+
+**A. Umum**
+
+1. Formulir SPTPD PBJT atas Jasa Parkir digunakan sebagai sarana atau media penyampaian Surat Pemberitahuan Pajak Daerah PBJT atas Jasa Parkir dari Wajib Pajak kepada Satuan Kerja Perangkat Daerah yang melakukan pemungutan Pajak Daerah.
+
+2. Formulir dicetak rangkap 2 (dua)
+
+Lembar ke-1 : untuk Wajib Pajak yang bersangkutan
+
+Lembar ke-2 : untuk Perangkat Daerah
+
+3. Ukuran kertas : dicetak (*print-out*) dalam kertas folio ukuran 8,5” x 13”
+
+**B. Petunjuk Pengisian**
+
+1. Pengisian Judul
+
+Masa Pajak : Diisi bulan dan tahun masa pajak yang dilaporkan
+
+Pembetulan Masa Pajak : Diisi Pembetulan PBJT atas Jasa Parkir Tahun dan pembetulan ke berapa
+
+2. Pengisian Identitas Wajib Pajak
+
+NPWPD : Diisi Nomor Pokok Wajib Pajak Daerah
+
+Nama Pemilik : Diisi nama pemilik parkir yang bersangkutan
+
+Alamat : Diisi alamat parkir
+
+Telepon : Diisi telepon parkir atau handphone penanggungjawab parkir
+
+Merk Usaha : Diisi nama parkir
+
+Jenis Usaha : Diisi jenis usaha berdasarkan dokumen perizinan
+
+Data Objek PBJT atas Jasa Parkir :
+
+Kolom 1 diisi jenis tempat parkir
+
+Kolom 2 diisi jenis kendaraan
+
+Kolom 3 diisi tarif parkir
+
+Kolom 4 diisi jumlah pembayaran
+
+3. Pengisian Omzet dan Pajak Terutang
+
+Baris 1 diisi omzet penjualan bulan ini dan sampai bulan lalu
+
+Baris 2 diisi besaran tarif PBJT atas Jasa Parkir
+
+Baris 3 diisi pajak terutang dengan tarif PBJT atas Jasa Parkir parkir dikali omzet bulan ini
+
+4. Pengisian Pernyataan
+
+Kabanjahe : Diisi tanggal, bulan dan tahun
+
+.................................... : Diisi tandatangan, nama dan stempel/cap perusahaan jika ada
+
+Wajib Pajak : Diisi dengan ceklist/silang
+
+Kuasa : Diisi dengan ceklist/silang
+
+5. Pengisian Diisi oleh Dinas
+
+Diterima, Dicatat, Diedit, Direkam, Rik Sederhana, Rik Lengkap dan Berkas : Diisi dengan paraf dan tanggal/bulan/tahun oleh petugas
+
+Tepat Waktu : Diisi dengan ceklist/silang
+
+Terlambat : Diisi dengan ceklist/silang
+
+6. Tanda Terima
+
+No.SPTPD : Diisi No.SPTPD
+
+NP WPD : Diisi sesuai huruf B angka 2
+
+Nama : Diisi sesuai huruf B angka 2
+
+Alamat : Diisi sesuai huruf B angka 2
+
+...................20..... : Diisi lokasi, tanggal, bulan dan tahun
+
+(.........................) : Diisi nama dan tandatangan penerima
+
+**e. SPTPD PBJT ATAS JASA KESENIAN DAN HIBURAN**
+
+> **SPTPD**
+>
+> **( SURAT PEMBERITAHUAN PAJAK DAERAH )**
+>
+> **PBJT ATAS JASA KESENIAN DAN HIBURAN**
+>
+> ☐ Masa Pajak ....................................20.................
+>
+> ☐ Pembetulan Masa Pajak ............20.........ke........
+>
+> FORMULIR
+>
+> NO.SPTPD :
+>
+> **PERHATIAN :**
+>
+> 1. Harap diisi dalam rangkap 2 (dua) ditulis dengan huruf CETAK
+>
+> 2. Beri nomor pada kotak yang tersedia untuk jawaban yang diberikan
+>
+> 3. Setelah diisi dan di tandatangani, harap diserahkan kepada BAPENDA paling lama 15 (lima belas) hari kerja setelah berakhirnya masa pajak
+>
+> 4. Keterlambatan penyerahan dari tanggal tersebut diatas akan dikenakan sanksi administrasi sesuai ketentuan Peraturan Perundang-undangan.
+>
+> **A. IDENTITAS WAJIB PAJAK**
+>
+> 1. NPWPD :
+>
+> 2. NAMA PEMILIK :
+>
+> 3. ALAMAT :                        No Tlp
+>
+> 4. MERK USAHA :                    JENIS USAHA :
+>
+> **B. DATA KESENIAN DAN HIBURAN YANG DISELENGGARAKAN**
+>
+> 5. DATA JASA KESENIAN DAN HIBURAN :
+>
+> Uraian Data Kesenian dan Hiburan :
+>
+> ..................................................................................................................................................................
+>
+> ..................................................................................................................................................................
+>
+> 6. MENGGUNAKAN KAS REGISTER     ☐ 1. Ya     ☐ 2. Tidak
+>
+> 7. MENGADAKAN PEMBUKUAN/PENCATATAN     ☐ 1. Ya     ☐ 2. Tidak
+>
+> 8. JUMLAH KARYAWAN     a) Tetap : ...... Org     b) Tidak Tetap : ...... Org
+>
+> **C. OMZET DAN PAJAK TERUTANG**
+>
+> | Omzet dan Pajak Terutang | Pembetulan (P) | Dasar Pengenaan Pajak (DPP) | |
+> | --- | --- | --- | --- |
+> | | | Bulan ini | s.d. Bulan ini |
+> | 1. Omzet Penjualan | | | |
+> | 2. Tarif PBJT atas Jasa Kesenian dan Hiburan : ........% | | | |
+> | 3. Pajak Terutang : (1 x 2) | | | |
+>
+> **D. LAMPIRAN**
+>
+> 1. ☐ Surat Setoran Pajak Daerah (SSPD)
+>
+> 2. ☐ Faktur Bill Hiburan Masa Pajak Bersangkutan
+>
+> 3. ☐ Surat Kuasa Khusus Pengurusan
+>
+> 4. ☐ Rekapitulasi Penjualan/Omzet
+>
+> 5. ☐ .................
+>
+> **E. PERNYATAAN**
+>
+> Dengan menyadari sepenuhnya akan segala akibat termasuk sanksi-sanksi sesuai dengan ketentuan perundang-undangan yang berlaku, saya menyatakan bahwa apa yang telah saya beritahukan diatas beserta lampiran-lampirannya adalah benar, lengkap, jelas dan tidak bersyarat.
+>
+> ☐ Wajib Pajak
+>
+> ☐ Kuasa
+>
+> .....................................20.......
+>
+> ( Wajib Pajak/Penanggung Pajak/Kuasa )
+>
+> ( ............................................... )
+>
+> **F. DIISI OLEH DINAS**
+>
+> | DITERIMA | DICATAT | DIEDIT | DIREKAM | RIK.SEDERHAN | RIK.LENGKAP | BERKAS |
+> | --- | --- | --- | --- | --- | --- | --- |
+> | | | | | | | |
+>
+> ☐ Tepat Waktu     ☐ Terlambat
+>
+> Gunting disini
+>
+> **TANDA TERIMA**
+>
+> No.SPTPD : ..............
+>
+> NPWPD :
+>
+> Nama :
+>
+> Alamat :
+>
+> Diterima oleh BAPENDA Kab. Karo
+>
+> Tanggal,...............................20........
+>
+> ( ....................................................)
+>
+> ........................................20........
+>
+> ( Wajib Pajak/Penanggung Pajak/Kuasa )
+>
+> ( .................................................)
+
+**Tata Cara Pengisian :**
+
+**A. Umum**
+
+1. Formulir SPTPD PBJT atas Jasa Kesenian dan Hiburan digunakan sebagai sarana atau media penyampaian Surat Pemberitahuan Pajak Daerah PBJT atas Jasa Kesenian dan Hiburan dari Wajib Pajak kepada Satuan Kerja Perangkat Daerah yang melakukan pemungutan Pajak Daerah.
+
+2. Formulir dicetak rangkap 2 (dua)
+
+Lembar ke-1 : untuk Wajib Pajak yang bersangkutan
+
+Lembar ke-2 : untuk Perangkat Daerah
+
+3. Ukuran kertas : dicetak (*print-out*) dalam kertas folio ukuran 8,5” x 13”
+
+**B. Petunjuk Pengisian**
+
+1. Pengisian Judul
+
+Masa Pajak : Diisi bulan dan tahun masa pajak yang dilaporkan
+
+Pembetulan Masa Pajak : Diisi Pembetulan PBJT atas Jasa Kesenian dan Hiburan Tahun dan pembetulan ke berapa
+
+2. Pengisian Identitas Wajib Pajak
+
+NPWPD : Diisi Nomor Pokok Wajib Pajak Daerah
+
+Nama Pemilik : Diisi nama pemilik hiburan yang bersangkutan
+
+Alamat : Diisi alamat hiburan
+
+Telepon : Diisi telepon pemilik hiburan atau handphone penanggungjawab hiburan
+
+Merk Usaha : Diisi nama usaha hiburan/penyelenggaran hiburan
+
+Jenis Usaha : Diisi jenis usaha berdasarkan dokumen perizinan
+
+Data Hiburan : Diisi jenis hiburan
+
+Uraian Data Hiburan : Diisi Uraian Data Hiburan
+
+Diisi Jenis Pelayanan Hiburan
+
+3. Pengisian Omzet dan Pajak Terutang
+
+Baris 1 diisi omzet penjualan bulan ini dan sampai bulan lalu
+
+Baris 2 diisi besaran tarif PBJT atas Jasa Kesenian dan Hiburan
+
+Baris 3 diisi pajak terutang dengan tarif PBJT atas Jasa Kesenian dan Hiburan dikali omzet bulan ini
+
+4. Pengisian Lampiran
+
+Formulir SSPD : Diisi dengan ceklist/silang
+
+Faktur Bill Hiburan Masa Pajak Bersangkutan : Diisi dengan ceklist/silang
+
+Surat Kuasa Khusus Pengurusan : Diisi dengan ceklist/silang
+
+Rekapitulasi Penjualan/Omzet : Diisi dengan ceklist/silang
+
+5. Pengisian Pernyataan
+
+Kabanjahe : Diisi tanggal, bulan dan tahun
+
+.................................... : Diisi tandatangan, nama dan stempel/cap perusahaan jika ada
+
+Wajib Pajak : Diisi dengan ceklist/silang
+
+Kuasa : Diisi dengan ceklist/silang
+
+6. Pengisian Diisi oleh Dinas
+
+Diterima, Dicatat, Diedit, Direkam, Rik Sederhana, Rik Lengkap dan Berkas : Diisi dengan paraf dan tanggal/bulan/tahun oleh petugas
+
+Tepat Waktu : Diisi dengan ceklist/silang
+
+Terlambat : Diisi dengan ceklist/silang
+
+7. Tanda Terima
+
+No.SPTPD : Diisi No.SPTPD
+
+NP WPD : Diisi sesuai huruf B angka 2
+
+Nama : Diisi sesuai huruf B angka 2
+
+Alamat : Diisi sesuai huruf B angka 2
+
+...................20..... : Diisi lokasi, tanggal, bulan dan tahun
+
+(.........................) : Diisi nama dan tandatangan penerima
+
+**2. SPTPD PAJAK MINERAL BUKAN LOGAM DAN BATUAN**
+
+> **SPTPD**
+>
+> **( SURAT PEMBERITAHUAN PAJAK DAERAH )**
+>
+> **PAJAK MINERAL BUKAN LOGAM DAN BATUAN**
+>
+> ☐ Masa Pajak ....................................20.................
+>
+> ☐ Pembetulan Masa Pajak ............20.........ke........
+>
+> NO. FORMULIR
+>
+> Kepada Yth.
+>
+> Kepala Badan Pendapatan Daerah Kabupaten Karo
+>
+> di
+>
+> Kabanjahe
+>
+> **PERHATIAN :**
+>
+> 1. Harap diisi dalam rangkap 2 (dua) ditulis dengan huruf CETAK
+>
+> 2. Setelah diisi dan di tandatangani, harap diserahkan kepada BAPENDA paling lama 15 (lima belas) hari kerja setelah berakhirnya masa pajak
+>
+> 3. Keterlambatan penyerahan dari tanggal tersebut diatas akan dikenakan sanksi administrasi sesuai ketentuan Peraturan Perundang-undangan.
+>
+> **IDENTITAS WAJIB PAJAK**
+>
+> NPWPD :
+>
+> Nama Wajib Pajak :
+>
+> Alamat :
+>
+> Telepon :
+>
+> Alamat Objek Pajak :
+>
+> Merk Usaha :
+>
+> Jenis Usaha :
+>
+> **DIISI OLEH WP/PENAGGUNG PAJAK/KUASA**
+>
+> Untuk Pembayaran : Pajak Mineral Bukan Logam dan Batuan
+>
+> Masa Pajak : Tgl.                    s/d Tgl.
+>
+> Keterangan :
+>
+> Rincian Pengambilan / Pemanfaatan
+>
+> | No | Bahan Galian | Volume (M3) | Tarif/M3 25% x Harga Dasar | Pajak (Rp) |
+> | --- | --- | --- | --- | --- |
+> | a | b | c | d | c x d |
+> | 1 | | | | |
+> | 2 | | | | |
+> | 3 | | | | |
+> | 4 | | | | |
+> | | Jumlah (Rp) | | | |
+>
+> Total Pajak Yang Harus Dibayar (Rp) \* :
+>
+> Demikian formulir ini diisi dengan sebenar-benarnya dan apabila terdapat ketidakbenaran dalam memenuhi kewajiban pengisian SPTPD ini, saya bersedia dikenakan sanksi sesuai dengan Peraturan Daerah yang berlaku.
+>
+> ..................................20..........
+>
+> WP/Pemegang Pajak/Pelapor,
+>
+> Nama Jelas
+>
+> \* Diisi oleh petugas yang menerima
+
+**Tata Cara Pengisian :**
+
+**A. Umum**
+
+1. Formulir SPTPD Pajak Mineral Bukan Logam dan Batuan digunakan sebagai sarana atau media penyampaian Surat Pemberitahuan Pajak Mineral Bukan Logam dan Batuan dari Wajib Pajak kepada Satuan Kerja Perangkat Daerah yang melakukan pemungutan Pajak Daerah.
+
+2. Formulir dicetak rangkap 2 (dua)
+
+Lembar ke-1 : untuk Wajib Pajak yang bersangkutan
+
+Lembar ke-2 : untuk Perangkat Daerah
+
+3 Ukuran kertas : dicetak (*print-out*) dalam kertas folio ukuran 8,5” x 13”
+
+**B. Petunjuk Pengisian**
+
+1. Pengisian Judul
+
+Masa Pajak : Diisi bulan dan tahun masa pajak yang dilaporkan
+
+Pembetulan Masa Pajak : Diisi Pembetulan Pajak Mineral Bukan Logam dan Batuan Tahun dan pembetulan ke berapa
+
+2. Pengisian Identitas Wajib Pajak
+
+NPWPD : Diisi Nomor Pokok Wajib Pajak Daerah
+
+Nama Pemilik : Diisi nama pemilik yang bersangkutan
+
+Alamat : Diisi alamat Subjek dan Objek Pajak
+
+Telepon : Diisi telepon Subjek atau handphone penanggungjawab
+
+Merk Usaha : Diisi nama usaha
+
+Jenis Usaha : Diisi jenis usaha berdasarkan dokumen perizinan
+
+3. Pengisian Pembayaran Pajak Mineral Bukan Logam dan Batuan
+
+Bahan Galian : Diisi Jenis Mineral Bukan Logam dan Batuan
+
+Volume : Diisi Volume Mineral Bukan Logam dan Batuan
+
+Tarif/M3 : Diisi Besaran Tarif Pajak
+
+Pajak : Diisi Volume dikali Tarif
+
+4. Total Pajak yang harus dibayar : Diisi dengan jumlah pajak yang harus dibayar
+
+5. Pengisian Pernyataan
+
+Kabanjahe : Diisi tanggal, bulan dan tahun
+
+........................ : Diisi tandatangan, nama dan stempel/cap perusahaan jika ada
+
+Wajib Pajak/Pemegang Pajak/ Pelapor : Coret Salah Satu
+
+**F. STPD**
+
+> **STPD**
+>
+> **(SURAT TAGIHAN PAJAK DAERAH)**
+>
+> ..........................................................................
+>
+> Masa Pajak : ...............................................
+>
+> Tahun Pajak : .............................................
+>
+> NOMOR URUT :
+>
+> NPWPD : ........................................................
+>
+> NAMA : ........................................................
+>
+> ALAMAT : ........................................................
+>
+> Tanggal Jatuh Tempo : ........................................................
+>
+> 1. Berdasarkan Peraturan Daerah Kabupaten Karo Nomor 01 Tahun 2024, telah dilakukan penelitian dan/atau pemeriksaan atau keterangan lain atas pelaksanaan kewajiban :
+>
+> Kode Rekening : ................................. s/d ...................................
+>
+> Uraian Rekening : .....................................
+>
+> 2. Dari penelitian dan atau pemeriksaan tersebut diatas, penghitungan jumlah yang masih harus dibayar adalah sebagai berikut :
+>
+> 1. Pajak yang kurang dibayar     Rp. ...........................
+>
+> 2. Sanksi Administrasi
+>
+> a. Bunga     Rp. ...........................
+>
+> b. Denda     Rp. ...........................
+>
+> 3. Jumlah yang masih harus dibayar (1+2a+2b)     Rp. ...........................
+>
+> Terbilang :
+>
+> **PERHATIAN :**
+>
+> 1. Harap penyetoran dilakukan melalui Bendahara Penerima atau Kas Daerah dengan menggunakan Surat Setoran Pajak Daerah (SSPD) atau Tanda Bukti Pembayaran (TBP).
+>
+> 2. Apabila STPD ini tidak atau kurang dibayar setelah lewat waktu paling lama 1 (satu) bulan sejak STPD ini diterima dikenakan sanksi administrasi sesuai ketentuan Perundang-undangan.
+>
+> Kabanjahe, ......................20.....
+>
+> ..............................................
+>
+> NIP.............................................
+>
+> Gunting disini
+>
+> No.STPD : ..............
+>
+> NPWPD :
+>
+> Nama :
+>
+> Alamat :
+>
+> .....................20....
+>
+> Yang Menerima
+>
+> (.................................)
+
+**Tata Cara Pengisian :**
+
+**A. Umum**
+
+1. Formulir STPD digunakan sebagai sarana atau media untuk menerbitkan surat tagihan pajak daerah atas tunggakan terhadap jenis pajak tertentu
+
+2. Formulir dicetak rangkap 2 (dua)
+
+Lembar ke-1 : untuk Wajib Pajak yang bersangkutan
+
+Lembar ke-2 : untuk Perangkat Daerah
+
+3. Ukuran kertas : dicetak (*print-out*) dalam kertas folio ukuran 8,5” x 13”
+
+**B. Petunjuk Pengisian**
+
+1. Pengisian Judul
+
+Nomor : Diisi nomor penerbitan tagihan pajak daerah
+
+Masa Pajak : Diisi masa pajak yang bersangkutan
+
+Tahun Pajak : Diisi tahun pajak
+
+2. Pengisian Identitas Wajib Pajak
+
+NPWPD : Diisi Nomor Pokok Wajib Pajak Daerah
+
+Nama : Diisi nama wajib pajak yang dikenakan tagihan pajak daerah
+
+Alamat : Diisi alamat wajib pajak
+
+Tanggal Jatuh Tempo : Diisi tanggal jatuh tempo pembayaran tagihan pajak daerah
+
+3. Pengisian Tagihan Pajak Daerah dan Jumlahnya
+
+Kode Rekening : Diisi jenis kode rekening yang ditagih
+
+Uraian Rekening : Diisi uraian jenis rekening yang ditagih
+
+Pajak yang kurang dibayar : Diisi besarnya jumlah pajak yang kurang dibayar
+
+Sanksi Administrasi
+
+Bunga : Diisi besarnya bunga yang dikenakan dalam tagihan
+
+Denda : Diisi besarnya denda yang dikenakan
+
+Jumlah yang masih harus dibayar : Diisi jumlah yang masih harus dibayar atau disetor
+
+Terbilang : Diisi dengan bilang atau huruf besarnya ketetapan pajak daerah
+
+4. Pengisian Pengesahan
+
+Kabanjahe, .................20...... : Diisi tempat, hari, bulan dan dan tahun dikeluarkan Surat Ketetapan Pajak Daerah
+
+Kepala Perangkat Daerah : Diisi kepala Perangkat Daerah
+
+............................................ : Diisi nama pejabat
+
+NIP...................................... : Diisi NIP
+
+5. Tanda Terima
+
+No.SKPD : Diisi No.STPD
+
+NP WPD : Diisi sesuai huruf B angka 2
+
+Nama : Diisi sesuai huruf B angka 2
+
+Alamat : Diisi sesuai huruf B angka 2
+
+...................20..... : Diisi lokasi, tanggal, bulan dan tahun
+
+(.........................) : Diisi nama dan tandatangan penerima
+
+**G. HARGA STANDAR PRODUKSI MBLB**
+
+| No | Jenis Komoditas Tambang | Harga Patokan Per M³ di Lokasi Tambang |
+| --- | --- | ---: |
+| 1. | Asbes | 37.600 |
+| 2. | Batu Gamping | 96.000 |
+| 3. | Batu Apung | 40.000 |
+| 4. | Bentonit | 40.000 |
+| 5. | Dolomit | 96.000 |
+| 6. | Feldpar | 36.000 |
+| 7 | Garam Batu (Halite) | 16.000 |
+| 8. | Grafit | 40.000 |
+| 9. | Granit | 120.000 |
+| 10. | Andesit | 80.000 |
+| 11. | Gipsum | 28.000 |
+| 12. | Kalsit | 25.000 |
+| 13 | Kaolin | 60.000 |
+| 14 | Leusit | 42.400 |
+| 15 | Magnesit | 42.400 |
+| 16 | Mika | 40.000 |
+| 17 | Marmer | 200.000 |
+| 18 | Obsidian | 18.400 |
+| 19 | Oker | 28.000 |
+| 20 | Pasir | 40.000 |
+| 21 | Kerikil Sungai | 25.000 |
+| 22 | Perlit | 19.200 |
+| 23 | Fosfat | 16.000 |
+| 24 | Talk | 42.400 |
+| 25 | Tanah Serap (Fuller Earth) | 12.500 |
+| 16 | Tanah Diatome | 28.800 |
+| 17 | Tanah Liat | 24.000 |
+| 18 | Tawas | 26.400 |
+| 19 | Tras | 8.000 |
+| 30 | Yarosit | 42.400 |
+| 31 | Zeolit | 28.000 |
+| 32 | Basal | 34.400 |
+| 33 | Batu Kali | 96.000 |
+| 34 | Batu Gunung Kuari Besar | 96.000 |
+| 35 | Tanah Urug | 15.000 |
+| 36 | Pasir Pasang | 40.000 |
+| 37 | Pasir Urug | 25.000 |
+| 38 | Kerikil Galian dari bukit | 40.000 |
+| 39 | Belerang | 150.000 |
+
+**H. SKPDKB**
+
+> **SKPDKB**
+>
+> **( SURAT KETETAPAN PAJAK DAERAH KURANG BAYAR**
+>
+> ☐ Nomor .......................................................
+>
+> ☐ Jenis Pajak ................................................
+>
+> NO.URUT
+>
+> NPWPD : ........................................................
+>
+> NAMA : ........................................................
+>
+> ALAMAT : ........................................................
+>
+> Tanggal Jatuh Tempo : ........................................................
+>
+> **KETETAPAN PAJAK DAERAH**
+>
+> Masa Pajak : ..................................... s/d ........................................
+>
+> Uraian Rekening : .....................................
+>
+> 1. Pajak Terhutang .............................
+>
+> 2. Kredit Pajak (2a+2b+2c+2d) .............................
+>
+> a. Pajak yang telah disetor ...........................
+>
+> b. Kompensasi Kelebihan Masa Lalu ...........................
+>
+> c. Lain-lain ...........................
+>
+> d. STP (Pokok) ...........................
+>
+> 3. Pajak Kurang/Lebih Bayar (1-2) .............................
+>
+> 4. Tambahan Pajak (4a+4b+4c) .............................
+>
+> a. Bunga ...........................
+>
+> b. Kenaikan ...........................
+>
+> c. Lain-lain ...........................
+>
+> 5. Jumlah yang masih harus dibayar .............................
+>
+> Catatan Tambahan :
+>
+> Terbilang :
+>
+> **PERHATIAN :**
+>
+> 1. Harap penyetoran dilakukan melalui Bendahara Penerima atau Kas Daerah dengan menggunakan Surat Setoran Pajak Daerah (SSPD) atau Tanda Bukti Pembayaran (TBP).
+>
+> 2. Apabila SKPDKB ini tidak atau kurang dibayar setelah setelah lewat waktu paling lama 1 (satu) bulan sejak SKPDKB ini diterima dikenakan sanksi administrasi sesuai ketentuan peraturan Perundang-undangan.
+>
+> Kabanjahe, ......................20.....
+>
+> Kepala Perangkat Daerah
+>
+> ..............................................
+>
+> NIP.............................................
+>
+> Gunting disini
+>
+> No.SKPDKB : ..............
+>
+> NPWPD :
+>
+> Nama :
+>
+> Alamat :
+>
+> .....................20....
+>
+> Yang Menerima
+>
+> (.................................)
+
+**Tata Cara Pengisian:**
+
+**A. Umum**
+
+1. Formulir SKPDKB digunakan sebagai sarana atau media untuk menyampaikan ketetapan kurang bayar dari Wajib Pajak kepada Satuan Kerja Perangkat Daerah yang melakukan pemungutan Pajak Daerah setelah dilakukan pemeriksaan atau perbuatan lainnya.
+
+2. Formulir dicetak rangkap 2 (dua)
+
+Lembar ke-1 : untuk Wajib Pajak yang bersangkutan
+
+Lembar ke-2 : untuk Perangkat Daerah
+
+3. Ukuran kertas : dicetak (*print-out*) dalam kertas folio ukuran 8,5” x 13”
+
+**B. Petunjuk Pengisian**
+
+1. Pengisian Judul
+
+Nomor : Diisi nomor penerbitan ketetapan pajak daerah kurang bayar
+
+Jenis Pajak : Diisi jenis pajak yang diterbitkan ketetapan pajak daerah kurang bayar
+
+2. Pengisian Identitas Wajib Pajak
+
+NPWPD : Diisi Nomor Pokok Wajib Pajak Daerah
+
+Nama : Diisi nama wajib pajak yang dikenakan ketetapan pajak kurang bayar
+
+Alamat : Diisi alamat wajib pajak
+
+Tanggal Jatuh Tempo : Diisi tanggal jatuh tempo pembayaran ketetapan pajak kurang bayar.
+
+3. Pengisian Ketetapan Pajak Daerah Kurang Bayar
+
+Masa Pajak : Diisi masa pajak kurang bayar
+
+Uraian Rekening : Diisi kode rekening jenis pajak yang dikenakan kurang bayar
+
+Pajak Terutang : Diisi pajak terutang
+
+Kredit Pajak : Diisi penjumlahan dari pajak yang telah disetor, kompensasi kelebihan masa lalu, lain-lain dan STP (Pokok)
+
+Pajak yang telah disetor : Diisi pajak yang telah disetor
+
+Kompensasi Kelebihan Masa Lalu : Diisi kompensasi kelebihan Masa lalu
+
+Lain-Lain : Diisi besarnya lain-lain
+
+STP (Pokok) : Diisi besarnya STP (Pokok)
+
+Pajak Kurang/Lebih dibayar : Diisi jumlah pajak kurang atau Lebih bayar
+
+Tambahan Pajak : Diisi penjumlahan bunga, kenaikan dan lain-lain
+
+Bunga : Diisi besarnya jumlah bunga
+
+Kenaikan : Diisi besarnya jumlah kenaikan
+
+Lain-lain : Diisi besarnya jumlah lain-lain
+
+Jumlah yang masih harus dibayar : Diisi jumlah yang masih harus Dibayar
+
+Catatan Tambahan : Diisi catatan tambahan
+
+Terbilang : Diisi dengan bilang atau huruf besarnya ketetapan kurang bayar
+
+4. Pengisian Pengesahan
+
+Kabanjahe, .................20...... : Diisi tempat, hari, bulan dan dan tahun dikeluarkan Surat Ketetapan Pajak Daerah Kurang Bayar
+
+Kepala Perangkat Daerah : Diisi Kepala Perangkat Daerah
+
+............................................ : Diisi nama pejabat
+
+NIP...................................... : Diisi NIP
+
+5. Tanda Terima
+
+No.SKPDKB : Diisi No.SKPDKB
+
+NP WPD : Diisi sesuai huruf B angka 2
+
+Nama : Diisi sesuai huruf B angka 2
+
+Alamat : Diisi sesuai huruf B angka 2
+
+...................20..... : Diisi lokasi, tanggal, bulan dan tahun
+
+(..........................) : Diisi nama dan tandatangan penerima
+
+**I. SKPDKBT**
+
+> | BADAN PENDAPATAN DAERAH KABUPATEN KARO | SKPDKBT ( SURAT KETETAPAN PAJAK DAERAH KURANG BAYAR TAMBAHAN ) | NO.URUT |
+> |---|---|---|
+> | | ☐ Nomor ......................................................<br>☐ Jenis Pajak ............................................... | |
+>
+> NPWPD : ........................................................................................
+>
+> NAMA : ........................................................................................
+>
+> ALAMAT : ........................................................................................
+>
+> Tanggal Jatuh Tempo : ........................................................................................
+>
+> **KETETAPAN PAJAK DAERAH**
+>
+> Masa Pajak : ..................................... s/d ........................................
+>
+> Uraian Rekening : .....................................
+>
+> 1. Pajak Terhutang .............................
+>
+> 2. Kredit Pajak (2a+2b+2c+2d) .............................
+>
+> a. Pajak yang telah disetor ...........................
+>
+> b. Kompensasi Kelebihan Masa Lalu ...........................
+>
+> c. Lain-lain ...........................
+>
+> d. STP (Pokok) ...........................
+>
+> 3. Pajak Kurang/Lebih Bayar (1-2) .............................
+>
+> 4. Tambahan Pajak (4a+4b+4c) .............................
+>
+> a. Bunga ...........................
+>
+> b. Kenaikan ...........................
+>
+> c. Lain-lain ...........................
+>
+> 5. Jumlah yang masih harus dibayar .............................
+>
+> Catatan Tambahan :
+>
+> Terbilang :
+>
+> **PERHATIAN :**
+>
+> 1. Harap penyetoran dilakukan melalui Bendahara Penerima atau Kas Daerah dengan menggunakan Surat Setoran Pajak Daerah (SSPD) atau Tanda Bukti Pembayaran (TBP).
+>
+> 2. Apabila SKPDKBT ini tidak atau kurang dibayar setelah setelah lewat waktu paling lama 1 (satu) bulan sejak SKPDKBT ini diterima dikenakan sanksi administrasi sesuai dengan ketentuan peraturan Perundang-undangan.
+>
+> Kabanjahe, ...................... 20.....
+>
+> Kepala Perangkat Daerah
+>
+> .................................
+>
+> NIP...............................
+>
+> Gunting disini
+>
+> No.SKPDKBT : ..............
+>
+> NPWPD :
+>
+> Nama :
+>
+> Alamat :
+>
+> .....................20....
+>
+> Yang Menerima
+>
+> (..........................)
+
+**Tata Cara Pengisian:**
+
+**A. Umum**
+
+1. Formulir SKPDKBT digunakan sebagai sarana atau media untuk menyampaikan ketetapan kurang bayar tambahan dari Wajib Pajak kepada Satuan Kerja Perangkat Daerah yang melakukan pemungutan Pajak Daerah setelah dilakukan pemeriksaan atau perbuatan lainnya.
+
+2. Formulir dicetak rangkap 2 (dua)
+
+Lembar ke-1 : untuk Wajib Pajak yang bersangkutan
+
+Lembar ke-2 : untuk Perangkat Daerah
+
+3. Ukuran kertas : dicetak (*print-out*) dalam kertas folio ukuran 8,5” x 13”
+
+**B. Petunjuk Pengisian**
+
+1. Pengisian Judul
+
+Nomor : Diisi nomor penerbitan ketetapan pajak daerah kurang bayar tambahan
+
+Jenis Pajak : Diisi jenis pajak yang diterbitkan ketetapan pajak daerah kurang bayar tambahan
+
+2. Pengisian Identitas Wajib Pajak
+
+NPWPD : Diisi Nomor Pokok Wajib Pajak Daerah
+
+Nama : Diisi nama wajib pajak yang dikenakan ketetapan pajak kurang bayar tambahan
+
+Alamat : Diisi alamat wajib pajak
+
+Tanggal Jatuh Tempo : Diisi tanggal jatuh tempo pembayaran ketetapan pajak kurang bayar tambahan.
+
+3. Pengisian Ketetapan Pajak Daerah Kurang Bayar
+
+Masa Pajak : Diisi masa pajak kurang bayar tambahan
+
+Uraian Rekening : Diisi kode rekening jenis pajak yang dikenakan kurang bayar tambahan
+
+Pajak Terutang : Diisi pajak terutang
+
+Kredit Pajak : Diisi penjumlahan dari pajak yang telah disetor, kompensasi kelebihan masa lalu, lain-lain dan STP (Pokok)
+
+Pajak yang telah disetor : Diisi pajak yang telah disetor
+
+Kompensasi Kelebihan Masa Lalu : Diisi kompensasi kelebihan Masa lalu
+
+Lain-Lain : Diisi besarnya lain-lain
+
+STP (Pokok) : Diisi besarnya STP (Pokok)
+
+Pajak Kurang/Lebih dibayar : Diisi jumlah pajak kurang atau Lebih bayar
+
+Tambahan Pajak : Diisi penjumlahan bunga, kenaikan dan lain-lain
+
+Bunga : Diisi besarnya jumlah bunga
+
+Kenaikan : Diisi besarnya jumlah kenaikan
+
+Lain-lain : Diisi besarnya jumlah lain-lain
+
+Jumlah yang masih harus dibayar : Diisi jumlah yang masih harus Dibayar
+
+Catatan Tambahan : Diisi catatan tambahan
+
+Terbilang : Diisi dengan bilang atau huruf besarnya ketetapan kurang bayar tambahan
+
+4. Pengisian Pengesahan
+
+Kabanjahe, .................20...... : Diisi tempat, hari, bulan dan dan tahun dikeluarkan Surat Ketetapan Pajak Daerah Kurang Bayar tambahan
+
+Kepala Perangkat Daerah : Diisi kepala Perangkat Daerah
+
+............................................ : Diisi nama pejabat
+
+NIP...................................... : Diisi NIP
+
+5. Tanda Terima
+
+No.SKPDKBT : Diisi No.SKPDKBT
+
+NP WPD : Diisi sesuai huruf B angka 2
+
+Nama : Diisi sesuai huruf B angka 2
+
+Alamat : Diisi sesuai huruf B angka 2
+
+...................20..... : Diisi lokasi, tanggal, bulan dan tahun
+
+(..........................) : Diisi nama dan tandatangan penerima
+
+**J. SKPDN**
+
+> | BADAN PENDAPATAN DAERAH KABUPATEN KARO | SKPDN ( SURAT KETETAPAN PAJAK DAERAH NIHIL ) | NO.URUT |
+> |---|---|---|
+> | | Nomor : ..............Tahun:<br>Jenis Pajak : ................................. | |
+>
+> NPWPD : ........................................................................................
+>
+> NAMA : ........................................................................................
+>
+> ALAMAT : ........................................................................................
+>
+> Tanggal Jatuh Tempo : ........................................................................................
+>
+> I. Berdasarkan Pasal 130 Peraturan Daerah Kabupaten Karo Nomor 01 Tahun 2024 tentang Pajak Daerah Dan Retribusi Daerah telah dilakukan pemeriksaan atau keterangan lain atas pelaksanaan kewajiban
+>
+> | No | Rekening Pajak | Masa Pajak | Dasar Pengenaan (Rp) | Pajak Terhutang (Rp) |
+> |---|---|---|---|---|
+> | | | | Rp | Rp |
+> | | | Jumlah | Rp | Rp |
+>
+> II. Dari pemeriksaan atau keterangan lain tersebut diatas, perhitungan jumlah yang masih harus dibayar adalah sebagai berikut :
+>
+> 1. Dasar Pengenaan Rp.............................
+>
+> 2. Pajak Terhutang Rp.............................
+>
+> 3. Kredit Pajak
+>
+> a. Pajak yang telah disetor Rp...........................
+>
+> b. Kompensasi Kelebihan Masa Lalu Rp...........................
+>
+> c. Lain-lain Rp...........................
+>
+> d. Jumlah yang dapat dikreditkan (a+b+c) Rp.............................
+>
+> 4. Tambahan Pajak (4a+4b) Rp.............................
+>
+> a. Bunga Rp...........................
+>
+> b. Kenaikan Rp...........................
+>
+> 5. Jumlah yang masih harus dibayar Rp.......NIHIL......................
+>
+> Catatan Tambahan :
+>
+> Terbilang :
+>
+> Kabanjahe, ...................... 20.....
+>
+> Kepala Perangkat Daerah
+>
+> .................................
+>
+> NIP...............................
+>
+> Gunting disini
+>
+> No.SKPDN : ..............
+>
+> NPWPD :
+>
+> Nama :
+>
+> Alamat :
+>
+> .....................20....
+>
+> Yang Menerima
+>
+> (..........................)
+
+**Tata Cara Pengisian:**
+
+**A. Umum**
+
+1. Formulir SKPDN digunakan sebagai sarana atau media untuk menyampaikan ketetapan NIHIL dari Wajib Pajak kepada Satuan Kerja Perangkat Daerah yang melakukan pemungutan Pajak Daerah setelah dilakukan pemeriksaan atau perbuatan lainnya.
+
+2. Formulir dicetak rangkap 2 (dua)
+
+Lembar ke-1 : untuk Wajib Pajak yang bersangkutan
+
+Lembar ke-2 : untuk Perangkat Daerah
+
+3. Ukuran kertas : dicetak (*print-out*) dalam kertas folio ukuran 8,5” x 13”
+
+**B. Petunjuk Pengisian**
+
+1. Pengisian Judul
+
+Nomor : Diisi nomor penerbitan ketetapan pajak daerah nihil
+
+Jenis Pajak : Diisi jenis pajak yang diterbitkan ketetapan pajak daerah nihil
+
+2. Pengisian Identitas Wajib Pajak
+
+NPWPD : Diisi Nomor Pokok Wajib Pajak Daerah
+
+Nama : Diisi nama wajib pajak yang dikenakan ketetapan pajak nihil
+
+Alamat : Diisi alamat wajib pajak
+
+Tanggal Jatuh Tempo : Diisi tanggal jatuh tempo pembayaran ketetapan pajak nihil
+
+3. Pengisian Ketetapan Pajak Daerah Nihil
+
+Masa Pajak : Diisi masa pajak nihil
+
+Uraian Rekening : Diisi kode rekening jenis pajak nihil
+
+Pajak Terutang : Diisi pajak terutang
+
+Kredit Pajak : Diisi penjumlahan dari pajak yang telah disetor, kompensasi kelebihan masa lalu, lain-lain dan STP (Pokok)
+
+Pajak yang telah disetor : Diisi pajak yang telah disetor
+
+Kompensasi Kelebihan Masa Lalu : Diisi kompensasi kelebihan Masa lalu
+
+Lain-Lain : Diisi besarnya lain-lain
+
+Pajak Kurang/Lebih dibayar : Diisi jumlah pajak kurang atau Lebih bayar
+
+Tambahan Pajak : Diisi penjumlahan bunga, kenaikan dan lain-lain
+
+Bunga : Diisi besarnya jumlah bunga
+
+Kenaikan : Diisi besarnya jumlah kenaikan
+
+Jumlah yang masih harus dibayar : Diisi Nihil
+
+Catatan Tambahan : Diisi catatan tambahan
+
+Terbilang : Diisi dengan bilang atau huruf besarnya ketetapan nihil
+
+4. Pengisian Pengesahan
+
+Kabanjahe, .................20...... : Diisi tempat, hari, bulan dan dan tahun dikeluarkan Surat Ketetapan Pajak Daerah Nihil
+
+Kepala Perangkat Daerah : Diisi kepala Perangkat Daerah
+
+............................................ : Diisi nama pejabat
+
+NIP...................................... : Diisi NIP
+
+5. Tanda Terima
+
+No.SKPDN : Diisi No.SKPDN
+
+NPWPD : Diisi sesuai huruf B angka 2
+
+Nama : Diisi sesuai huruf B angka 2
+
+Alamat : Diisi sesuai huruf B angka 2
+
+...................20..... : Diisi lokasi, tanggal, bulan dan tahun
+
+(..........................) : Diisi nama dan tandatangan penerima
+
+**K. SKPDLB**
+
+> | BADAN PENDAPATAN DAERAH KABUPATEN KARO | SKPDLB ( SURAT KETETAPAN PAJAK DAERAH LEBIH BAYAR ) | NO.URUT |
+> |---|---|---|
+> | | Nomor : ..............Tahun:<br>Jenis Pajak : ................................. | |
+>
+> NPWPD : ........................................................................................
+>
+> NAMA : ........................................................................................
+>
+> ALAMAT : ........................................................................................
+>
+> Tanggal Jatuh Tempo : ........................................................................................
+>
+> I. Berdasarkan Pasal 130 Peraturan Daerah Kabupaten Karo Nomor 01 Tahun 2024 tentang Pajak Daerah Dan Retribusi Daerah telah dilakukan pemeriksaan atau keterangan lain atas pelaksanaan kewajiban
+>
+> | No | Rekening Pajak | Masa Pajak | Dasar Pengenaan (Rp) | Pajak Terhutang (Rp) |
+> |---|---|---|---|---|
+> | | | | Rp | Rp |
+> | | | Jumlah | Rp | Rp |
+>
+> II. Dari pemeriksaan atau keterangan lain tersebut diatas, perhitungan jumlah yang masih harus dibayar adalah sebagai berikut :
+>
+> 1. Dasar Pengenaan Rp.............................
+>
+> 2. Pajak Terhutang Rp.............................
+>
+> 3. Kredit Pajak
+>
+> a. Pajak yang telah disetor Rp...........................
+>
+> b. Kompensasi Kelebihan Masa Lalu Rp...........................
+>
+> c. Lain-lain Rp...........................
+>
+> d. Jumlah yang dapat dikreditkan (a+b+c) Rp.............................
+>
+> 4. Jumlah kekurangan pembayaran pokok pajak (2-3d) Rp.............................
+>
+> 5. Sanksi Administrasi
+>
+> a. Bunga Rp...........................
+>
+> b. Kenaikan Rp...........................
+>
+> c. Jumlah Sanksi Administrasi (a+b) Rp.............................
+>
+> 6. Jumlah Lebih Bayar Yang Seharusnya Tidak Terutang Rp.............................
+>
+> Catatan Tambahan :
+>
+> Terbilang :
+>
+> Kabanjahe, ...................... 20.....
+>
+> Kepala Perangkat Daerah
+>
+> .................................
+>
+> NIP...............................
+>
+> Gunting disini
+>
+> No.SKPDLB : ..............
+>
+> NPWPD :
+>
+> Nama :
+>
+> Alamat :
+>
+> .....................20....
+>
+> Yang Menerima
+>
+> (..........................)
+
+**Tata Cara Pengisian:**
+
+**A. Umum**
+
+1. Formulir SKPDLB digunakan sebagai sarana atau media untuk menyampaikan ketetapan Pajak Daerah lebih Bayar dari Wajib Pajak kepada Satuan Kerja Perangkat Daerah yang melakukan pemungutan Pajak Daerah setelah dilakukan pemeriksaan atau perbuatan lainnya.
+
+2. Formulir dicetak rangkap 2 (dua)
+
+Lembar ke-1 : untuk Wajib Pajak yang bersangkutan
+
+Lembar ke-2 : untuk Perangkat Daerah
+
+3. Ukuran kertas : dicetak (*print-out*) dalam kertas folio ukuran 8,5” x 13”
+
+**B. Petunjuk Pengisian**
+
+1. Pengisian Judul
+
+Nomor : Diisi nomor penerbitan ketetapan pajak daerah lebih bayar
+
+Jenis Pajak : Diisi jenis pajak yang diterbitkan ketetapan pajak daerah lebih bayar
+
+2. Pengisian Identitas Wajib Pajak
+
+NPWPD : Diisi Nomor Pokok Wajib Pajak Daerah
+
+Nama : Diisi nama wajib pajak yang dikenakan ketetapan pajak lebih bayar
+
+Alamat : Diisi alamat wajib pajak
+
+Tanggal Jatuh Tempo : Diisi tanggal jatuh tempo pembayaran ketetapan pajak lebih bayar.
+
+3. Pengisian Ketetapan Pajak Daerah Lebih Bayar
+
+Masa Pajak : Diisi masa pajak lebih bayar
+
+Uraian Rekening : Diisi kode rekening jenis pajak yang dikenakan lebih bayar
+
+Pajak Terutang : Diisi pajak terutang
+
+Kredit Pajak : Diisi penjumlahan dari pajak yang telah disetor, kompensasi kelebihan masa lalu, lain-lain dan STP (Pokok)
+
+Pajak yang telah disetor : Diisi pajak yang telah disetor
+
+Kompensasi Kelebihan Masa Lalu : Diisi kompensasi kelebihan Masa lalu
+
+Lain-Lain : Diisi besarnya lain-lain
+
+Pajak Kurang/Lebih dibayar : Diisi jumlah pajak kurang atau Lebih bayar
+
+Sanksi Administrasi : Diisi penjumlahan bunga, kenaikan dan lain-lain
+
+Bunga : Diisi besarnya jumlah bunga
+
+Kenaikan : Diisi besarnya jumlah kenaikan
+
+Lain-lain : Diisi besarnya jumlah lain-lain
+
+Jumlah Lebih Bayar Yang seharusnya Tidak terutang : Diisi jumlah lebih bayar yang seharusnya tidak terutang
+
+Catatan Tambahan : Diisi catatan tambahan
+
+Terbilang : Diisi dengan bilang atau huruf besarnya ketetapan lebih bayar
+
+4. Pengisian Pengesahan
+
+Kabanjahe, .................20...... : Diisi tempat, hari, bulan dan dan tahun dikeluarkan Surat Ketetapan Pajak Daerah Lebih Bayar
+
+Kepala Perangkat Daerah : Diisi kepala Perangkat Daerah
+
+............................................ : Diisi nama pejabat
+
+NIP...................................... : Diisi NIP
+
+5. Tanda Terima
+
+No.SKPDLB : Diisi No.SKPDLB
+
+NPWPD : Diisi sesuai huruf B angka 2
+
+Nama : Diisi sesuai huruf B angka 2
+
+Alamat : Diisi sesuai huruf B angka 2
+
+...................20..... : Diisi lokasi, tanggal, bulan dan tahun
+
+(..........................) : Diisi nama dan tandatangan penerima
+
+BUPATI KARO,
+
+CORY SRIWATY SEBAYANG
