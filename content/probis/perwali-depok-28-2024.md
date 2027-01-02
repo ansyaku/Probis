@@ -5,7 +5,7 @@ nomor: "Perwali Kota Depok Nomor 28 Tahun 2024"
 tahun: 2024
 judul: "Tata Cara Pemungutan Pajak Air Tanah"
 status: "Berlaku"
-catatan: "Teks asli PDF (dokumen digital), dirapikan oleh Claude. Naskah asli tidak memuat BAB III (penomoran BAB langsung dari II ke IV). Formulir lampiran (hal 23–25) tidak dikonversi; lihat PDF."
+catatan: "Teks asli PDF (dokumen digital), dirapikan oleh Claude. Naskah asli tidak memuat BAB III (penomoran BAB langsung dari II ke IV). Formulir lampiran (hal 23–25) disalin Codex dari PDF, belum dicocokkan manusia."
 sumber_pdf: "Perwali Kota Depok Nomor 28 Tahun 2024 - Tata Cara Pemungutan Pajak Air Tanah.pdf"
 halaman: 25
 ---
@@ -711,7 +711,246 @@ ttd.
 
 LAMPIRAN PERATURAN WALI KOTA DEPOK NOMOR 28 TAHUN 2024 TENTANG TATA CARA PEMUNGUTAN PAJAK AIR TANAH
 
-*(Formulir lampiran — Surat Ketetapan Pajak Daerah, Formulir Pendaftaran Wajib Pajak Daerah, dan Formulir Pendaftaran Objek Pajak Air Tanah — tidak dikonversi; lihat PDF hal. 23–25.)*
+**LAMPIRAN PERATURAN WALI KOTA DEPOK**
+
+**NOMOR 28 TAHUN 2024**
+
+**TENTANG**
+
+**TATA CARA PEMUNGUTAN PAJAK AIR TANAH**
+
+**SURAT KETETAPAN PAJAK DAERAH**
+
+> | KOP NASKAH DINAS PERANGKAT DAERAH | SURAT KETETAPAN PAJAK DAERAH<br>PAJAK AIR TANAH<br>TAHUN .......... | NO.KOHIR: ....................<br>NO.BAYAR: .................... |
+> | --- | --- | --- |
+>
+> NAMA : ................................................................
+>
+> ALAMAT : ................................................................
+>
+> NPWPD : ................................
+>
+> TANGGAL JATUH TEMPO : ................................
+>
+> | NO | KODE REKENING | URAIAN | JUMLAH (Rp.) |
+> | --- | --- | --- | --- |
+> | 1. | .............. | PAJAK AIR TANAH.<br><br>NPA: ....................<br>VOLUME: ....................<br><br>TARIF: ...............<br><br>MASA PAJAK: .................... s.d ....................... | .............. |
+> | JUMLAH KETETAPAN | | | .............. |
+>
+> DENGAN HURUF : ................................................................
+>
+> **PERHATIAN**
+>
+> 1. Harap Penyetoran dilakukan pada Kas Daerah melalui Bank yang ditunjuk atau melalui transaksi elektronik
+>
+> 2. Apabila SKPD ini tidak atau kurang dibayar lewat waktu (tanggal jatuh tempo) dikenakan sanksi administrasi berupa bunga 1% per bulan
+>
+> DEPOK, ....................
+>
+> a.n KEPALA DINAS ............................
+>
+> KEPALA SEKSI ....................
+>
+> ........................................
+>
+> NIP. ................................
+>
+
+MODEL :
+
+> **TANDA TERIMA**
+>
+> NO.KOHIR : ..................
+>
+> NPWPD : ................................
+>
+> NAMA : ........................................................
+>
+> ALAMAT : ........................................................................
+>
+> DEPOK, ....................
+>
+> Yang Menerima
+>
+> (....................................)
+
+**FORMULIR PENDAFTARAN**
+
+> | KOP NASKAH DINAS PERANGKAT DAERAH | FORMULIR PENDAFTARAN WAJIB PAJAK DAERAH |
+> | --- | --- |
+>
+> Nomor : ....................................................
+>
+> Lampiran : ....................................................
+>
+> Hal : Pendaftaran Wajib Pajak Daerah
+>
+> Kepada
+>
+> Yth. ............................................................
+>
+> Jalan ....................................................
+>
+> di –
+>
+> ....................................................
+>
+> **PERHATIAN**
+>
+> 1. Harap diisi dan ditulis dengan huruf cetak, benar, dan lengkap
+>
+> 2. Setelah Formulir Perdaftaran ini diisi dan ditandatangani agar diserahkan kembali paling lambat 7 (tujuh) hari setelah surat ini diterima dan disampaikan kepada Badan Keuangan Daerah (BKD) Kota Depok, Jl. Margonda Raya No.54, Pancoran Mas, Depok 16431.
+>
+> **KETERANGAN BADAN USAHA / PERORANGAN**
+>
+> 1. Nama (Badan Usaha/Perorangan) : ................................................................................
+>
+> (untuk badan usaha melampirkan fotocopy akte pendirian)
+>
+> 2. NPWP (melampirkan fotocopy) : □□□□□□□□□□□□□□□□
+>
+> 3. NIK / KTP (melampirkan fotocopy) : □□□□□□□□□□□□□□□□
+>
+> 4. Alamat (melampirkan fotocopy Surat Keterangan Domisili) :
+>
+> Jalan ................................................................................................
+>
+> ........................................................ RT / RW □□□ / □□□
+>
+> Kelurahan ........................................ Kecamatan ........................................
+>
+> Kabupaten/Kota ........................................ Kode Pos □□□□□
+>
+> Provinsi ........................................................
+>
+> No. Telp./Fax/HP □□□□□□□□□□□□□
+>
+> E-mail ........................................................
+>
+> **KETERANGAN PEMILIK / PENGELOLA**
+>
+> 1. Nama (Pemilik/Pengelola) : ................................................................................
+>
+> 2. Pekerjaan/Jabatan : ................................................................................
+>
+> 3. NIK / KTP (melampirkan fotocopy) : □□□□□□□□□□□□□□□□
+>
+> 4. Alamat Tempat Tinggal :
+>
+> Jalan ................................................................................................
+>
+> ........................................................ RT / RW □□□ / □□□
+>
+> Kelurahan ........................................ Kecamatan ........................................
+>
+> Kabupaten/Kota ........................................ Kode Pos □□□□□
+>
+> Provinsi ........................................................
+>
+> No. Telp./Fax/HP □□□□□□□□□□□□□
+>
+> E-mail ........................................................
+>
+> | PERNYATAAN PEMILIK / PENGELOLA | Dengan ini menyatakan apa yang telah kami beritahukan tersebut diatas beserta lampiran-lampirannya adalah benar, lengkap dan jelas. Apabila ternyata tidak benar, maka kami bersedia menerima sanksi sesuai dengan peraturan perundang-undangan yang berlaku. | ....................., ...........................20.....<br><br>_____________________________<br>Nama Jelas |
+> | --- | --- | --- |
+
+> | KOP NASKAH DINAS PERANGKAT DAERAH | FORMULIR PENDAFTARAN OBJEK PAJAK AIR TANAH |
+> | --- | --- |
+>
+> **DIISI OLEH PETUGAS**
+>
+> NPWPD yang diberikan berdasarkan nomor kode berikut:
+>
+> | PROVINSI | KOTA | NO.URUT |
+> | --- | --- | --- |
+> | □□ | □□ | □□□□□ |
+>
+> ....................., ...........................20.....
+>
+> .............................
+>
+> NIP
+>
+> Nomor : ....................................................
+>
+> Lampiran : ....................................................
+>
+> Hal : Pendaftaran Objek Pajak Air Tanah
+>
+> Kepada
+>
+> Yth. ............................................................
+>
+> Jalan ....................................................
+>
+> di –
+>
+> ....................................................
+>
+> **PERHATIAN**
+>
+> 1. Harap diisi dan ditulis dengan huruf cetak, benar, dan lengkap
+>
+> 2. Setelah Formulir Perdaftaran ini diisi dan ditandatangani agar diserahkan kembali paling lambat 7 (tujuh) hari setelah surat ini diterima dan disampaikan kepada Badan Keuangan Daerah (BKD) Kota Depok, Jl. Margonda Raya No.54, Pancoran Mas, Depok 16431.
+>
+> **KETERANGAN OBJEK USAHA**
+>
+> 1. Nama Objek Usaha/Merk : ................................................................................
+>
+> 2. Alamat (melampirkan fotocopy Surat Keterangan Domisili) :
+>
+> Jalan ................................................................................................
+>
+> ........................................................ RT / RW □□□ / □□□
+>
+> Kelurahan ........................................ Kecamatan ........................................
+>
+> Kabupaten/Kota ........................................ Kode Pos □□□□□
+>
+> Provinsi ........................................................
+>
+> No. Telp./Fax/HP □□□□□□□□□□□□□
+>
+> E-mail ........................................................
+>
+> 3. Surat Ijin yang dimiliki(melampirkan fotocopy)
+>
+> a. ........................................ Nomor ............................ Tanggal ......................
+>
+> b. ........................................ Nomor ............................ Tanggal ......................
+>
+> c. ........................................ Nomor ............................ Tanggal ......................
+>
+> 4. Kategori Jenis Usaha : ..................................
+>
+> a. Jumlah sumur : ..................................
+>
+> b. Jumlah mesin air : ..................................
+>
+> c. Jumlah meter air : ..................................
+>
+> | PERNYATAAN PEMILIK / PENGELOLA | Dengan ini menyatakan apa yang telah kami beritahukan tersebut diatas beserta lampiran-lampirannya adalah benar, lengkap dan jelas. Apabila ternyata tidak benar, maka kami bersedia menerima sanksi sesuai dengan peraturan perundang-undangan yang berlaku. | ....................., ...........................20.....<br><br>_____________________________<br>Nama Jelas |
+> | --- | --- | --- |
+>
+> **DIISI OLEH PETUGAS**
+>
+> NOPD yang diberikan berdasarkan nomor kode berikut:
+>
+> | Kecamatan | Kelurahan | Jenis Pajak | Jenis Usaha | No.Urut |
+> | --- | --- | --- | --- | --- |
+> | □□□ | □□□ | □□ | □□ | □□□ |
+>
+> ....................., ...........................20.....
+>
+> .............................
+>
+> NIP
+
+WALI KOTA DEPOK,
+
+ttd.
+
+MOHAMMAD IDRIS
 
 **WALI KOTA DEPOK,**
 

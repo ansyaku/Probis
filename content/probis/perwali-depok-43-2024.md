@@ -5,7 +5,7 @@ nomor: "Perwali Kota Depok Nomor 43 Tahun 2024"
 tahun: 2024
 judul: "Tata Cara Pelaporan Pejabat Pembuat Akta Tanah-Notaris dalam Pembuatan Akta Perolehan Hak atas Tanah dan/atau Bangunan"
 status: "Berlaku"
-catatan: "Teks asli PDF (dokumen digital), dirapikan oleh Claude. Formulir lampiran (hal 8) tidak dikonversi; lihat PDF."
+catatan: "Teks asli PDF (dokumen digital), dirapikan oleh Claude. Formulir lampiran (hal 8) disalin Codex dari PDF, belum dicocokkan manusia."
 sumber_pdf: "Perwali Kota Depok Nomor 43 Tahun 2024 - Tata Cara Pelaporan Pejabat Pembuat Akta Tanah-Notaris dalam Pembuatan Akta Perolehan Hak atas Tanah dan-atau Bangunan.pdf"
 halaman: 8
 ---
@@ -221,7 +221,73 @@ LAMPIRAN PERATURAN WALI KOTA DEPOK NOMOR 43 TAHUN 2024 TENTANG TATA CARA PELAPOR
 
 **SURAT TAGIHAN PAJAK**
 
-*(Formulir Surat Tagihan Pajak Badan Keuangan Daerah Kota Depok tidak dikonversi; lihat PDF hal. 8.)*
+**LAMPIRAN**
+
+**PERATURAN WALI KOTA DEPOK**
+
+**NOMOR 43 TAHUN 2024**
+
+**TENTANG**
+
+**TATA CARA PELAPORAN PEJABAT PEMBUAT AKTA TANAH/NOTARIS DALAM PEMBUATAN AKTA PEROLEHAN HAK ATAS TANAH DAN/ATAU BANGUNAN**
+
+**SURAT TAGIHAN PAJAK**
+
+> PEMERINTAH KOTA DEPOK
+>
+> BADAN KEUANGAN DAERAH
+>
+> JL. MARGONDA RAYA NO 54 DEPOK JAWA BARAT TELP. 021-77217366 FAX. 021-77217367
+>
+> SURAT TAGIHAN PAJAK
+>
+> Nomor : ............................................................................................................
+>
+> Tanggal Penerbitan : ............................................................................................................
+>
+> UNTUK OBJEK PAJAK
+>
+> Kota : ............................................................................................................
+>
+> Kecamatan : ............................................................................................................
+>
+> Kelurahan : ............................................................................................................
+>
+> Alamat : ............................................................................................................
+>
+> NOP : ............................................................................................................
+>
+> TAHUN .........
+>
+> Nama dan Alamat Subjek Pajak
+>
+> .......................................
+>
+> ..................................
+>
+> ......................
+>
+> ...........................................
+>
+> | Tahun Pajak | Tgl Jatuh Tempo | Pajak Terhutang (Rp.) | Sanksi Adm | Jml s.d Hari Ini |
+> |---|---|---|---|---|
+> | ........ | ................................... | ............................. | ............................ | ............................ |
+> | ........ | .................................. | ............................ | ............................ | ............................ |
+> | ........ | .................................. | ............................ | ............................ | ............................ |
+> | ........ | .................................. | ............................ | ............................ | ............................ |
+> | Jumlah Total | | ............................ | ............................ | ............................ |
+>
+> Depok, .........................
+>
+> an. Kepala Badan Keuangan Daerah
+>
+> Kepala Bidang Pajak Daerah II
+
+WALI KOTA DEPOK,
+
+ttd.
+
+MOHAMMAD IDRIS
 
 **WALI KOTA DEPOK,**
 
