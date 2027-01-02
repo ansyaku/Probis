@@ -5,7 +5,7 @@ nomor: "Permen Agraria-KBPN Nomor 3 Tahun 1997"
 tahun: 1997
 judul: "Ketentuan Pelaksanaan PP Nomor 24 Tahun 1997 tentang Pendaftaran Tanah"
 status: "Berlaku"
-catatan: "Teks asli PDF (konversi Python), dirapikan Claude. Lampiran blangko dan daftar isian belum dikonversi"
+catatan: "Teks asli PDF (konversi Python), dirapikan Claude. Lampiran blangko, daftar isian, dan akta (hal 69–356) di-OCR Tesseract lalu disalin agy, Codex, dan Claude Code, belum dicocokkan manusia; gambar teknis dipasang sebagai potongan PDF"
 sumber_pdf: "Permen Agraria-KBPN Nomor 3 Tahun 1997 - Ketentuan Pelaksanaan PP Nomor 24 Tahun 1997 tentang Pendaftaran Tanah.pdf"
 halaman: 356
 ---
@@ -2948,4 +2948,8216 @@ IR. SONI HARSONO
 
 ## LAMPIRAN
 
-*Lampiran (bentuk blangko, daftar isian, dan akta, ±288 halaman) belum dikonversi. Lihat PDF sumber.*
+**LAMPIRAN**
+
+**PERATURAN MENTERI NEGARA AGRARIA/KEPALA BADAN PERTANAHAN NASIONAL**
+
+**NOMOR 3 TAHUN 1997**
+
+**TENTANG**
+
+**KETENTUAN PELAKSANAAN PERATURAN PEMERINTAH NOMOR 24 TAHUN 1997**
+
+**TENTANG**
+
+**PENDAFTARAN TANAH**
+
+Lampiran 1.
+
+![GAMBAR KONSTRUKSI DAN TATA CARA PEMASANGAN TITIK DASAR TEKNIK ORDE 2](assets/images/permen-atr-3-1997-bagan-70.png)
+
+[tidak terbaca]
+
+Tablet kuningan
+
+Warna Biru
+
+Permukaan Tanah
+
+> Ukuran dalam cm.
+>
+> Diameter besi beton = 1,2 cm.
+>
+> Campuran beton = 1 : 2 : 3
+
+![GAMBAR KONSTRUKSI DAN TATA CARA PEMASANGAN TITIK DASAR TEKNIK ORDE 3](assets/images/permen-atr-3-1997-bagan-71.png)
+
+Tablet kuningan
+
+Warna Biru
+
+Permukaan Tanah
+
+> Ukuran dalam cm.
+>
+> Diameter besi beton = 0,8 cm.
+>
+> Campuran beton = 1 : 2 : 3
+
+![GAMBAR KONSTRUKSI DAN TATA CARA PEMASANGAN TITIK DASAR TEKNIK ORDE 4 (UNTUK DAERAH TERBUKA)](assets/images/permen-atr-3-1997-bagan-72.png)
+
+Tablet kuningan
+
+Warna Biru
+
+Permukaan Tanah
+
+> Ukuran dalam cm.
+>
+> Diameter besi beton = 0,6 cm.
+>
+> Campuran beton = 1 : 2 : 3
+
+![GAMBAR KONSTRUKSI DAN TATA CARA PEMASANGAN TITIK DASAR TEKNIK ORDE 4 (UNTUK DAERAH PADAT, ALTERNATIF - 1)](assets/images/permen-atr-3-1997-bagan-73.png)
+
+Tablet kuningan
+
+Permukaan Tanah
+
+> Ukuran dalam cm.
+>
+> Diameter besi beton = 0,6 cm.
+>
+> Campuran beton = 1 : 2 : 3
+
+![GAMBAR KONSTRUKSI DAN TATA CARA PEMASANGAN TITIK DASAR TEKNIK ORDE 4 (UNTUK DAERAH PADAT, ALTERNATIF -2)](assets/images/permen-atr-3-1997-bagan-74.png)
+
+TITIK DASAR TEKNIK
+
+101
+
++
+
+[tidak terbaca]
+
+BADAN PERTANAHAN NASIONAL
+
+4 cm
+
+Bahan kuningan
+
+10 cm
+
+![GAMBAR KONSTRUKSI DAN TATA CARA PEMASANGAN TITIK DASAR TEKNIK ORDE 4 (MENGGUNAKAN TUGU INSTANSI LAIN, ALTERNATIF - 3)](assets/images/permen-atr-3-1997-bagan-75.png)
+
+Tugu Instansi Lain
+
+Keterangan :
+
+Untuk penomoran, di lapangan sesuai dengan aslinya. Pada deskripsi tugu diberi nomer tambahan sesuai aturan.
+
+Contoh : Tugu DTK (Dinas Tata Kota) dengan nomer DTK-205, pada deskripsi tugu ditulis : DTK-205/101
+
+Lampiran 2
+
+**KODE PROPINSI DAN KABUPATEN UNTUK PENOMORAN TITIK DASAR ORDE 2,DAN ORDE 3 BADAN PERTANAHAN NASIONAL**
+
+| ORDE II | | ORDE III | |
+|---|---|---|---|
+| DAERAH TINGKAT I | KODE | DAERAH TINGKAT II | KODE |
+| (1) | (2) | (3) | (4) |
+| DAERAH ISTIMEWA ACEH | 01 xxx | KODYA BANDA ACEH | 01. 01 xxx |
+|  |  | KODYA SABANG | 01. 02 xxx |
+|  |  | KAB. ACEH BESAR | 01. 03 xxx |
+|  |  | KAB. ACEH BARAT | 01. 04 xxx |
+|  |  | KAB. ACEH SELATAN | 01. 05 xxx |
+|  |  | KAB. PIDIE | 01. 06 xxx |
+|  |  | KAB. ACEH UTARA | 01. 07 xxx |
+|  |  | KAB. ACEH TIMUR | 01. 08 xxx |
+|  |  | KAB. ACEH TENGAH | 01. 09 xxx |
+|  |  | KAB. ACEH TENGGARA | 01. 10 xxx |
+| SUMATERA UTARA | 02 xxx | KODYA MEDAN | 02. 01 xxx |
+|  |  | KAB. LANGKAT | 02. 02 xxx |
+|  |  | KAB. PEMATANG SIANTAR | 02. 03 xxx |
+|  |  | KAB. DELI SERDANG | 02. 04 xxx |
+|  |  | KAB. DAIRI | 02. 05 xxx |
+|  |  | KAB. KARO | 02. 06 xxx |
+|  |  | KAB. ASAHAN | 02. 07 xxx |
+|  |  | KAB. TANJUNG BALAI | 02. 08 xxx |
+|  |  | KAB. SIMALUNGUN | 02. 09 xxx |
+|  |  | KAB. TAPANULI SELATAN | 02. 10 xxx |
+|  |  | KAB. NIAS | 02. 11 xxx |
+|  |  | KAB. LABUHAN BATU | 02. 12 xxx |
+|  |  | KAB. SIBOLGA | 02. 13 xxx |
+|  |  | KAB. TAPANULI TENGAH | 02. 14 xxx |
+|  |  | KAB. TAPANULI UTARA | 02. 15 xxx |
+|  |  | KAB. TEBING TINGGI | 02. 16 xxx |
+|  |  | KAB. BINJAI | 02. 17 xxx |
+| SUMATERA BARAT | 03 xxx | KODYA PADANG | 03. 01 xxx |
+|  |  | KODYA BUKITTINGGI | 03. 02 xxx |
+|  |  | KODYA PADANG PANJANG | 03. 03 xxx |
+|  |  | KAB. AGAM | 03. 04 xxx |
+|  |  | KAB. LIMAPULUHKOTA | 03. 05 xxx |
+|  |  | KAB. PAYAKUMBUH | 03. 06 xxx |
+|  |  | KAB. PASAMAN | 03. 07 xxx |
+|  |  | KAB. SOLOK | 03. 08 xxx |
+|  |  | KAB. TANAH DATAR | 03. 09 xxx |
+|  |  | KAB. SAWAHLUNTO | 03. 10 xxx |
+|  |  | KAB. PADANG PARIAMAN | 03. 11 xxx |
+|  |  | KODYA SOLOK | 03. 12 xxx |
+|  |  | KODYA SAWAH LUNTO | 03. 13 xxx |
+|  |  | KAB. PESISIR SELATAN | 03. 14 xxx |
+| SUMATERA SELATAN | 04 xxx | KODYA PALEMBANG | 04. 01 xxx |
+|  |  | KODYA PANGKAL PINANG | 04. 02 xxx |
+|  |  | KAB. BELITUNG | 04. 03 xxx |
+|  |  | KAB. BANGKA | 04. 04 xxx |
+|  |  | KAB. LAHAT | 04. 05 xxx |
+|  |  | KAB. MUARA ENIM | 04. 06 xxx |
+|  |  | KAB. OGAN KOMERING ILIR | 04. 07 xxx |
+|  |  | KAB. OGAN KOMERING ULU | 04. 08 xxx |
+|  |  | KAB. MUSI BANYUASIN | 04. 09 xxx |
+|  |  | KAB. MUSI RAWAS | 04. 10 xxx |
+|  |  | KODYA LUBUK LINGGAU | 04. 11 xxx |
+| RIAU | 05 xxx | KODYA PAKANBARU | 05. 01 xxx |
+|  |  | KAB. BENGKALIS | 05. 02 xxx |
+|  |  | KAB. INDRAGIRI ULU | 05. 03 xxx |
+|  |  | KAB. INDRAGIRI ILIR | 05. 04 xxx |
+|  |  | KAB. KAMPAR | 05. 05 xxx |
+|  |  | KAB. KEPULAUAN RIAU | 05. 06 xxx |
+|  |  | KODYA BATAM | 05. 07 xxx |
+|  |  | KAB. RIAU KEPULAUAN | 05. 08 xxx |
+
+XXX - nomor titik
+
+| ORDE II | | ORDE III | |
+|---|---|---|---|
+| DAERAH TINGKAT I | KODE | DAERAH TINGKAT II | KODE |
+| (1) | (2) | (3) | (4) |
+| JAMBI | 06 xxx | KODYA JAMBI | 06. 01 xxx |
+|  |  | KAB. BATANGHARI | 06. 02 xxx |
+|  |  | KAB. BUNGO TEBO | 06. 03 xxx |
+|  |  | KAB. SAROLANGUN BANGKO | 06. 04 xxx |
+|  |  | KAB. KERINCI | 06. 05 xxx |
+|  |  | KAB. TANJUNG JABUNG | 06. 06 xxx |
+| BENGKULU | 07 xxx | KODYA BENGKULU | 07. 01 xxx |
+|  |  | KAB. BENGKULU UTARA | 07. 02 xxx |
+|  |  | KAB. BENGKULU SELATAN | 07. 03 xxx |
+|  |  | KAB. REJANG LEBONG | 07. 04 xxx |
+| LAMPUNG | 08 xxx | KODYA BANDAR LAMPUNG | 08. 01 xxx |
+|  |  | KAB. LAMPUNG SELATAN | 08. 02 xxx |
+|  |  | KAB. LAMPUNG TENGAH | 08. 03 xxx |
+|  |  | KAB. LAMPUNG UTARA | 08. 04 xxx |
+|  |  | KAB. LAMPUNG BARAT | 08. 05 xxx |
+| DKI JAKARTA | 09 xxx | KODYA JAKARTA PUSAT | 09. 01 xxx |
+|  |  | KODYA JAKARTA SELATAN | 09. 02 xxx |
+|  |  | KODYA JAKARTA BARAT | 09. 03 xxx |
+|  |  | KODYA JAKARTA TIMUR | 09. 04 xxx |
+|  |  | KODYA JAKARTA UTARA | 09. 05 xxx |
+| JAWA BARAT | 10 xxx | KODYA BANDUNG | 10. 01 xxx |
+|  |  | KAB. LEBAK | 10. 02 xxx |
+|  |  | KAB. PANDEGLANG | 10. 03 xxx |
+|  |  | KAB. TANGERANG | 10. 04 xxx |
+|  |  | KAB. BEKASI | 10. 05 xxx |
+|  |  | KAB. KARAWANG | 10. 06 xxx |
+|  |  | KAB. PURWAKARTA | 10. 07 xxx |
+|  |  | KAB. SUBANG | 10. 08 xxx |
+|  |  | KAB. BOGOR | 10. 09 xxx |
+|  |  | KAB. SUKABUMI | 10. 10 xxx |
+|  |  | KAB. CIANJUR | 10. 11 xxx |
+
+XXX - nomor titik
+
+| ORDE II | | ORDE III | |
+|---|---|---|---|
+| DAERAH TINGKAT I | KODE | DAERAH TINGKAT II | KODE |
+| (1) | (2) | (3) | (4) |
+| JAWA BARAT | 10 xxx | KAB. BANDUNG | 10. 12 xxx |
+|  |  | KAB. SUMEDANG | 10. 13 xxx |
+|  |  | KAB. GARUT | 10. 14 xxx |
+|  |  | KAB. TASIKMALAYA | 10. 15 xxx |
+|  |  | KAB. CIAMIS | 10. 16 xxx |
+|  |  | KAB. CIREBON | 10. 17 xxx |
+|  |  | KAB. KUNINGAN | 10. 18 xxx |
+|  |  | KAB. MAJALENGKA | 10. 19 xxx |
+|  |  | KAB. INDRAMAYU | 10. 20 xxx |
+|  |  | KODYA TANGERANG | 10. 21 xxx |
+|  |  | KODYA BOGOR | 10. 22 xxx |
+|  |  | KODYA SUKABUMI | 10. 23 xxx |
+|  |  | KAB. SERANG | 10. 24 xxx |
+|  |  | KODYA CIREBON | 10. 25 xxx |
+| JAWA TENGAH | 11 xxx | KODYA SEMARANG | 11. 01 xxx |
+|  |  | KAB. SURAKARTA | 11. 02 xxx |
+|  |  | KAB. SALATIGA | 11. 03 xxx |
+|  |  | KAB. MAGELANG | 11. 04 xxx |
+|  |  | KAB. PEKALONGAN | 11. 05 xxx |
+|  |  | KAB. TEGAL | 11. 06 xxx |
+|  |  | KAB. KENDAL | 11. 07 xxx |
+|  |  | KAB. DEMAK | 11. 08 xxx |
+|  |  | KAB. GROBOGAN | 11. 09 xxx |
+|  |  | KAB. KUDUS | 11. 10 xxx |
+|  |  | KAB. PATI | 11. 11 xxx |
+|  |  | KAB. BLORA | 11. 12 xxx |
+|  |  | KAB. REMBANG | 11. 13 xxx |
+|  |  | KAB. JEPARA | 11. 14 xxx |
+|  |  | KAB. SUKOHARJO | 11. 15 xxx |
+|  |  | KAB. BOYOLALI | 11. 16 xxx |
+|  |  | KAB. KARANGANYAR | 11. 17 xxx |
+|  |  | KAB. KLATEN | 11. 18 xxx |
+|  |  | KAB. SRAGEN | 11. 19 xxx |
+|  |  | KAB. WONOGIRI | 11. 20 xxx |
+|  |  | KAB. KEBUMEN | 11. 21 xxx |
+|  |  | KAB. TEMANGGUNG | 11. 22 xxx |
+|  |  | KAB. WONOSOBO | 11. 23 xxx |
+|  |  | KAB. PURWOREJO | 11. 24 xxx |
+|  |  | KAB. BANYUMAS | 11. 25 xxx |
+|  |  | KAB. BANJARNEGARA | 11. 26 xxx |
+|  |  | KAB. PURBALINGGA | 11. 27 xxx |
+|  |  | KAB. CILACAP | 11. 28 xxx |
+|  |  | KAB. BATANG | 11. 29 xxx |
+|  |  | KAB. BREBES | 11. 30 xxx |
+|  |  | KAB. PEMALANG | 11. 31 xxx |
+|  |  | KAB. SEMARANG | 11. 32 xxx |
+|  |  | KODYA MAGELANG | 11. 33 xxx |
+|  |  | KODYA PEKALONGAN | 11. 34 xxx |
+|  |  | KODYA TEGAL | 11. 35 xxx |
+| D.I. YOGYAKARTA | 13 xxx | KODYA YOGYAKARTA | 13. 01 xxx |
+|  |  | KAB. GUNUNGKIDUL | 13. 02 xxx |
+|  |  | KAB. KULON PROGO | 13. 03 xxx |
+|  |  | KAB. SLEMAN | 13. 04 xxx |
+|  |  | KAB. BANTUL | 13. 05 xxx |
+| JAWA TIMUR | 12 xxx | KODYA SURABAYA | 12. 01 xxx |
+|  |  | KAB. MOJOKERTO | 12. 02 xxx |
+|  |  | KAB. MADIUN | 12. 03 xxx |
+|  |  | KAB. KEDIRI | 12. 04 xxx |
+|  |  | KAB. BLITAR | 12. 05 xxx |
+|  |  | KAB. MALANG | 12. 06 xxx |
+|  |  | KAB. PASURUAN | 12. 07 xxx |
+|  |  | KAB. PROBOLINGGO | 12. 08 xxx |
+|  |  | KAB. GRESIK | 12. 09 xxx |
+|  |  | KAB. SIDOARJO | 12. 10 xxx |
+|  |  | KAB. JOMBANG | 12. 11 xxx |
+|  |  | KAB. BANGKALAN | 12. 12 xxx |
+
+XXX - nomor titik
+
+| ORDE II | | ORDE III | |
+|---|---|---|---|
+| DAERAH TINGKAT I | KODE | DAERAH TINGKAT II | KODE |
+| (1) | (2) | (3) | (4) |
+| JAWA TIMUR | 12 xxx | KAB. SAMPANG | 12. 13 xxx |
+|  |  | KAB. SUMENEP | 12. 14 xxx |
+|  |  | KAB. PAMEKASAN | 12. 15 xxx |
+|  |  | KAB. BOJONEGORO | 12. 16 xxx |
+|  |  | KAB. TUBAN | 12. 17 xxx |
+|  |  | KAB. LAMONGAN | 12. 18 xxx |
+|  |  | KAB. NGAWI | 12. 19 xxx |
+|  |  | KAB. MAGETAN | 12. 20 xxx |
+|  |  | KAB. PONOROGO | 12. 21 xxx |
+|  |  | KAB. PACITAN | 12. 22 xxx |
+|  |  | KAB. NGANJUK | 12. 23 xxx |
+|  |  | KAB. TULUNGAGUNG | 12. 24 xxx |
+|  |  | KAB. TRENGGALEK | 12. 25 xxx |
+|  |  | KAB. LUMAJANG | 12. 26 xxx |
+|  |  | KAB. JEMBER | 12. 27 xxx |
+|  |  | KAB. SITUBONDO. | 12. 28 xxx |
+|  |  | KAB. BONDOWOSO | 12. 29 xxx |
+|  |  | KAB. BANYUWANGI | 12. 30 xxx |
+|  |  | KODYA MOJOKERTO | 12. 31 xxx |
+|  |  | KODYA MADIUN | 12. 32 xxx |
+|  |  | KODYA KEDIRI | 12. 33 xxx |
+|  |  | KODYA BLITAR | 12. 34 xxx |
+|  |  | KODYA MALANG | 12. 35 xxx |
+|  |  | KODYA PASURUAN | 12. 36 xxx |
+|  |  | KODYA PROBOLINGGO | 12. 37 xxx |
+| KALIMANTAN BARAT | 14 xxx | KODYA PONTIANAK | 14. 01 xxx |
+|  |  | KAB. SAMBAS | 14. 02 xxx |
+|  |  | KAB. SANGGAU | 14. 03 xxx |
+|  |  | KAB. SINTANG | 14. 04 xxx |
+|  |  | KAB. KAPUAS HULU | 14. 05 xxx |
+|  |  | KAB. KETAPANG | 14. 06 xxx |
+|  |  | KAB. PONTIANAK | 14. 07 xxx |
+
+XXX - nomor titik
+
+| ORDE II | | ORDE III | |
+|---|---|---|---|
+| DAERAH TINGKAT I | KODE | DAERAH TINGKAT II | KODE |
+| (1) | (2) | (3) | (4) |
+| KALIMANTAN TENGAH | 15 xxx | KODYA PALANGKARYA | 15. 01 xxx |
+|  |  | KAB. KAPUAS | 15. 02 xxx |
+|  |  | KAB. BARITO SELATAN | 15. 03 xxx |
+|  |  | KAB. BARITO UTARA | 15. 04 xxx |
+|  |  | KAB. KOTAWARINGIN TIMUR | 15. 05 xxx |
+|  |  | KAB. KOTAWARINGIN BARAT | 15. 06 xxx |
+|  |  | KAB. GUNUNG MAS | 15. 07 xxx |
+|  |  | KAB. BARITO TIMUR | 15. 08 xxx |
+| KALIMANTAN TIMUR | 16 xxx | KODYA SAMARINDA | 16. 01 xxx |
+|  |  | KODYA BALIKPAPAN | 16. 02 xxx |
+|  |  | KAB. KUTAI | 16. 03 xxx |
+|  |  | KAB. PASIR | 16. 04 xxx |
+|  |  | KAB. BERAU | 16. 05 xxx |
+|  |  | KAB. BULUNGAN | 16. 06 xxx |
+| KALIMANTAN SELATAN | 17 xxx | KODYA BANJARMASIN | 17. 01 xxx |
+|  |  | KAB. TAPIN | 17. 02 xxx |
+|  |  | KAB. HULU SUNGAI SELATAN | 17. 03 xxx |
+|  |  | KAB. HULU SUNGAI TENGAH | 17. 04 xxx |
+|  |  | KAB. HULU SUNGAI UTARA | 17. 05 xxx |
+|  |  | KAB. TABALONG | 17. 06 xxx |
+|  |  | KAB. TANAH LAUT | 17. 07 xxx |
+|  |  | KAB. BARITO KUALA | 17. 08 xxx |
+|  |  | KAB. KOTA BARU | 17. 09 xxx |
+|  |  | KAB. BANJAR | 17. 10 xxx |
+| SULAWESI UTARA | 18 xxx | KODYA MANADO | 18. 01 xxx |
+|  |  | KAB. GORONTALO | 18. 02 xxx |
+|  |  | KAB. MINAHASA | 18. 03 xxx |
+|  |  | KAB. BOLAANG MONGONDOW | 18. 04 xxx |
+|  |  | KAB. SANGIHE TALAUD | 18. 05 xxx |
+|  |  | KODYA BITUNG | 18. 06 xxx |
+|  |  | KODYA GORONTALO | 18. 07 xxx |
+
+XXX - nomor titik
+
+| ORDE II | | ORDE III | |
+|---|---|---|---|
+| DAERAH TINGKAT I | KODE | DAERAH TINGKAT II | KODE |
+| (1) | (2) | (3) | (4) |
+| SULAWESI TENGAH | 19 xxx | KAB. DONGGALA | 19. 01 xxx |
+|  |  | KAB. BUOL TOLI-TOLI | 19. 02 xxx |
+|  |  | KAB. BANGGAI | 19. 03 xxx |
+|  |  | KAB. POSO | 19. 04 xxx |
+| SULAWESI SELATAN | 20 xxx | KODYA UJUNG PANDANG | 20. 01 xxx |
+|  |  | KAB. GOWA | 20. 02 xxx |
+|  |  | KAB. TAKALAR | 20. 03 xxx |
+|  |  | KAB. JENEPONTO | 20. 04 xxx |
+|  |  | KAB. MAROS | 20. 05 xxx |
+|  |  | KAB. PANGKAJENE KEPULAUAN | 20. 06 xxx |
+|  |  | KAB. BARRU | 20. 07 xxx |
+|  |  | KAB. LUWU | 20. 08 xxx |
+|  |  | KAB. TANAH TORAJA | 20. 09 xxx |
+|  |  | KAB. MAJENE | 20. 10 xxx |
+|  |  | KAB. SOPPENG | 20. 11 xxx |
+|  |  | KAB. SINJAI | 20. 12 xxx |
+|  |  | KAB. POLMAS | 20. 13 xxx |
+|  |  | KAB. MAMUJU | 20. 14 xxx |
+|  |  | KAB. SELAYAR | 20. 15 xxx |
+|  |  | KAB. BONE | 20. 16 xxx |
+|  |  | KAB. WAJO | 20. 17 xxx |
+|  |  | KAB. PARE-PARE | 20. 18 xxx |
+|  |  | KAB. PINRANG | 20. 19 xxx |
+|  |  | KAB. SIDRAP | 20. 20 xxx |
+|  |  | KAB. ENREKANG | 20. 21 xxx |
+|  |  | KAB. BANTAENG | 20. 22 xxx |
+|  |  | KAB. BULUKUMBA | 20. 23 xxx |
+| SULAWESI TENGGARA | 21 xxx | KAB. KENDARI | 21. 01 xxx |
+|  |  | KAB. KOLAKA | 21. 02 xxx |
+|  |  | KAB. BUTON | 21. 03 xxx |
+|  |  | KAB. MUNA | 21. 04 xxx |
+
+| ORDE II | | ORDE III | |
+|---|---|---|---|
+| DAERAH TINGKAT I | KODE | DAERAH TINGKAT II | KODE |
+| (1) | (2) | (3) | (4) |
+| BALI | 22 xxx | KODYA DENPASAR | 22. 01 xxx |
+|  |  | KAB. TABANAN | 22. 02 xxx |
+|  |  | KAB. BADUNG | 22. 03 xxx |
+|  |  | KAB. BULELENG | 22. 04 xxx |
+|  |  | KAB. GIANYAR | 22. 05 xxx |
+|  |  | KAB. KLUNGKUNG | 22. 06 xxx |
+|  |  | KAB. BANGLI | 22. 07 xxx |
+|  |  | KAB. KARANGASEM | 22. 08 xxx |
+|  |  | KAB. JEMBRANA | 22. 09 xxx |
+| NUSA TENGGARA BARAT | 23 xxx | KAB. LOMBOK BARAT | 23. 01 xxx |
+|  |  | KAB. LOMBOK TENGAH | 23. 02 xxx |
+|  |  | KAB. LOMBOK TIMUR | 23. 03 xxx |
+|  |  | KAB. SUMBAWA BESAR | 23. 04 xxx |
+|  |  | KAB. BIMA | 23. 05 xxx |
+|  |  | KAB. DOMPU | 23. 06 xxx |
+|  |  | KODYA MATARAM | 23. 07 xxx |
+| NUSA TENGGARA TIMUR | 24 xxx | KAB. KUPANG | 24. 01 xxx |
+|  |  | KAB. TIMOR TENGAH SELATAN | 24. 02 xxx |
+|  |  | KAB. TIMOR TENGAH UTARA | 24. 03 xxx |
+|  |  | KAB. BELU | 24. 04 xxx |
+|  |  | KAB. ALOR | 24. 05 xxx |
+|  |  | KAB. FLORES TIMUR | 24. 06 xxx |
+|  |  | KAB. SIKKA | 24. 07 xxx |
+|  |  | KAB. ENDE | 24. 08 xxx |
+|  |  | KAB. NGADA | 24. 09 xxx |
+|  |  | KAB. MANGGARAI | 24. 10 xxx |
+|  |  | KAB. SUMBA TIMUR | 24. 11 xxx |
+|  |  | KAB. SUMBA BARAT | 24. 12 xxx |
+| MALUKU | 25 xxx | KODYA AMBON | 25. 01 xxx |
+|  |  | KAB. MALUKU TENGGARA | 25. 02 xxx |
+|  |  | KAB. MALUKU UTARA | 25. 03 xxx |
+|  |  | KAB. HALMAHERA TENGAH | 25. 04 xxx |
+|  |  | KAB. MALUKU TENGAH | 25. 05 xxx |
+
+XXX - nomor titik
+
+| ORDE II | | ORDE III | |
+|---|---|---|---|
+| DAERAH TINGKAT I | KODE | DAERAH TINGKAT II | KODE |
+| (1) | (2) | (3) | (4) |
+| IRIAN JAYA | 26 xxx | KAB. JAYAPURA | 26. 01 xxx |
+|  |  | KAB. PANIAI | 26. 02 xxx |
+|  |  | KAB. JAYAWIJAYA | 26. 03 xxx |
+|  |  | KAB. MANOKWARI | 26. 04 xxx |
+|  |  | KAB. MERAUKE | 26. 05 xxx |
+|  |  | KAB. SORONG | 26. 06 xxx |
+|  |  | KAB. YAPEN WAROPEN | 26. 07 xxx |
+|  |  | KAB. FAK-FAK | 26. 08 xxx |
+|  |  | KAB. BIAK NUMFOR | 26. 09 xxx |
+| TIMOR - TIMUR | 27 xxx | KAB. DILI | 27. 01 xxx |
+|  |  | KAB. AMBENO | 27. 02 xxx |
+|  |  | KAB. AINARO | 27. 03 xxx |
+|  |  | KAB. BOBONARO | 27. 04 xxx |
+|  |  | KAB. BAUCAU | 27. 05 xxx |
+|  |  | KAB. ERMERA | 27. 06 xxx |
+|  |  | KAB. LAUTEN | 27. 07 xxx |
+|  |  | KAB. VOVALIMA | 27. 08 xxx |
+|  |  | KAB. LIQUICA | 27. 09 xxx |
+|  |  | KAB. AILEU | 27. 10 xxx |
+|  |  | KAB. VIQUEQUE | 27. 11 xxx |
+|  |  | KAB. MANUFAHI | 27. 12 xxx |
+|  |  | KAB. MANATUTO | 27. 13 xxx |
+
+Lampiran 3
+
+**SIMBOL TITIK DASAR TEKNIK**
+
+1. Titik Dasar Teknik Orde 0 dan Orde 1 ■ 3 mm. 3 mm.
+
+2. Titik Dasar Teknik Orde 2 ▲ 3 mm. 3 mm. 3 mm.
+
+3. Titik Dasar Teknik Orde 3 △ 3 mm. 3 mm. 3 mm.
+
+4. Titik Dasar Teknik Orde 4 Nasional ● Diameter = 3 mm.
+
+5. Titik Dasar Teknik Orde 4 Lokal ○ Diameter = 3 mm.
+
+6. Titik Dasar Teknik Hasil Perapatan □ 3 mm. 3 mm.
+
+Lampiran 4
+
+**SIMBOL KARTOGRAFI**
+
+**PADA PETA DASAR PENDAFTARAN**
+
+**SKALA 1 : 1000**
+
+![SIMBOL KARTOGRAFI PADA PETA DASAR PENDAFTARAN SKALA 1 : 1000](../gambar/lam-permen-atr-3-1997__081-092-087.png)
+
+**LEGENDA**
+
+**BATAS ADMINISTRASI**
+
+Batas Kelurahan/Desa
+
+Batas Kecamatan
+
+Batas Kabupaten/Kodya/Kotip
+
+Batas Propinsi
+
+Batas Negara
+
+**BATAS FISIK**
+
+Batas Persil
+
+PT Pagar Tembok
+
+PBS Pagar Besi
+
+PK Pagar Kawat
+
+PB Pagar Bambu
+
+PH Pagar Hidup
+
+**BANGUNAN**
+
+Bangunan Beratap
+
+Bangunan Tidak Beratap
+
+Bangunan Bertingkat
+
+**JALAN**
+
+Jalan Aspal / Beton
+
+Jalan Tanah
+
+Jalan Setapak
+
+**REL**
+
+Rel Kereta Api
+
+Rel Lori
+
+**JEMBATAN**
+
+Jembatan Beton
+
+Jembatan Besi
+
+Jembatan Kayu
+
+**PERTANIAN**
+
+S Sawah
+
+Ld Ladang
+
+Tb Tembok
+
+**PERKEBUNAN**
+
+Kelapa, Kelapa Sawit, Sagu
+
+Karet, Kina, Kopi
+
+Coklat, Lada, Cengkeh
+
+Tembakau, Tebu, Teh
+
+Jati, Pinus
+
+Alang-alang
+
+Belukar, Hutan
+
+**PERAIRAN**
+
+Sungai
+
+Dam
+
+Saluran Irigasi
+
+Saluran / Selokan
+
+Tanggul
+
+Galian / Cekungan
+
+Rawa-rawa
+
+Pasir
+
+Laut Garis Pantai
+
+**JARINGAN**
+
+TL Tiang Listrik
+
+TT Tiang Telepon
+
+Menara Transmisi
+
+Pipa
+
+**TITIK TETAP**
+
+■ Titik Dasar Teknik Orde 0 Atau Orde 1
+
+▲ Titik Dasar Teknik Orde 2
+
+△ Titik Dasar Teknik Orde 3
+
+● Titik Dasar Teknik Orde 4
+
+○ Titik Dasar Teknik Orde 4 (lokal)
+
+30.5 Tinggi Titik Tanah
+
+**KONTUR**
+
+Interval Kontur 2 meter
+
+Interval Kontur 10 meter
+
+Lampiran 4
+
+**SIMBOL KARTOGRAFI**
+
+**PADA PETA DASAR PENDAFTARAN**
+
+**SKALA 1 : 2500**
+
+![SIMBOL KARTOGRAFI PADA PETA DASAR PENDAFTARAN SKALA 1 : 2500](../gambar/lam-permen-atr-3-1997__081-092-088.png)
+
+**LEGENDA**
+
+**BATAS ADMINISTRASI**
+
+Batas Kelurahan/Desa
+
+Batas Kecamatan
+
+Batas Kabupaten/Kodya/Kotip
+
+Batas Propinsi
+
+Batas Negara
+
+**BATAS FISIK**
+
+Batas Persil
+
+PT Pagar Tembok
+
+PBS Pagar Besi
+
+PK Pagar Kawat
+
+PB Pagar Bambu
+
+PH Pagar Hidup
+
+**BANGUNAN**
+
+Bangunan Beratap
+
+Bangunan Tidak Beratap
+
+Bangunan Bertingkat
+
+**JALAN**
+
+Jalan Aspal / Beton
+
+Jalan Tanah
+
+Jalan Setapak
+
+**REL**
+
+Rel Kereta Api
+
+Rel Lori
+
+**JEMBATAN**
+
+Jembatan Beton
+
+Jembatan Besi
+
+Jembatan Kayu
+
+**PERTANIAN**
+
+S Sawah
+
+Ld Ladang
+
+Tb Tambak
+
+**PERKEBUNAN**
+
+Kelapa, Kelapa Sawit, Sagu
+
+Karet, Kina, Kopi
+
+Coklat, Lada, Cengkeh
+
+Tembakau, Tebu, Teh
+
+Jati, Pinus
+
+Alang-alang
+
+Belukar, Hutan
+
+**PERAIRAN**
+
+Sungai
+
+Dam
+
+Saluran Irigasi
+
+Saluran di Perumahan
+
+Saluran di Perumahan
+
+Tanggul
+
+Galian / Cekungan
+
+Rawa-rawa
+
+Pasir
+
+LAUT JAWA Garis Pantai
+
+**JARINGAN**
+
+TL Tiang Listrik
+
+TT Tiang Telepon
+
+Menara Transmisi
+
+Pipa
+
+**TITIK TETAP**
+
+■ Titik Dasar Teknik Orde 0 Atau Orde 1
+
+▲ Titik Dasar Teknik Orde 2
+
+△ Titik Dasar Teknik Orde 3
+
+● Titik Dasar Teknik Orde 4
+
+○ Titik Dasar Teknik Orde 4 (lokal)
+
+35.5 Tinggi Titik Tanah
+
+**KONTUR**
+
+Interval Kontur 2 meter
+
+Interval Kontur 10 meter
+
+Lampiran 4
+
+**SIMBOL KARTOGRAFI**
+
+**PADA PETA DASAR PENDAFTARAN**
+
+**SKALA 1 : 10000**
+
+![SIMBOL KARTOGRAFI PADA PETA DASAR PENDAFTARAN SKALA 1 : 10000](../gambar/lam-permen-atr-3-1997__081-092-089.png)
+
+**BATAS ADMINISTRASI :**
+
+Batas Desa / Kelurahan
+
+Batas Kecamatan
+
+Batas Kabupaten/Kodya/Kotip
+
+Batas Propinsi
+
+Batas Negara
+
+**BATAS FISIK DAN BANGUNAN :**
+
+Batas Bidang Tanah
+
+Bangunan
+
+Bangunan Bertingkat
+
+**JALAN, REL K.A. DAN JEMBATAN**
+
+Jalan Aspal
+
+Jalan Tanah
+
+Jalan Setapak
+
+Rel Kereta Api
+
+Rel Lori
+
+Jembatan Beton
+
+Jembatan Besi
+
+**PERAIRAN DAN VEGETASI :**
+
+Sungai
+
+Anak sungai/Saluran
+
+Rawa
+
+belukar, Hutan, Pinus
+
+Jati, Karet, Kina
+
+Coklat, Lada, Cengkeh
+
+Kelapa, Sawit, sagu
+
+Tembakau, Tebu, Teh
+
+Kopi, Alang-alang
+
+**TITIK DAN BENDA TETAP :**
+
+■ Titik Dasar Teknik Orde 0 dan 1
+
+▲ Titik Dasar Teknik Orde 2
+
+△ Titik Dasar Teknik Orde 3
+
+● Titik Dasar Teknik Orde 4
+
+○ Titik Dasar Teknik Orde 4 (Lokal)
+
+□ Titik Dasar Teknik Perapatan
+
+Lampiran 4
+
+**SIMBOL KARTOGRAFI**
+
+**PADA PETA DASAR PENDAFTARAN**
+
+**PETA FOTO**
+
+![SIMBOL KARTOGRAFI PADA PETA DASAR PENDAFTARAN PETA FOTO](../gambar/lam-permen-atr-3-1997__081-092-090.png)
+
+**BATAS ADMINISTRASI**
+
+Batas Desa / Kelurahan
+
+Batas Kecamatan
+
+Batas Kabupaten/Kodya/Kotip
+
+Batas Propinsi
+
+Batas Negara
+
+**TITIK TETAP**
+
+■ Titik Dasar Teknik Orde 0 dan orde 1
+
+▲ Titik Dasar Teknik Orde 2
+
+△ Titik Dasar Teknik Orde 3
+
+● Titik Dasar Teknik Orde 4
+
+○ Titik Dasar Teknik Orde 4 (lokal)
+
+Lampiran 5
+
+![SISTEM PENOMORAN ZONE TM-3° NOMOR 46.2 s/d 54.1](assets/images/permen-atr-3-1997-bagan-91.png)
+
+Lampiran 6
+
+![SISTEM PENOMORAN PETA SKALA (1 : 10.000) DALAM SATU ZONE TM-3 ZONE 48.2](assets/images/permen-atr-3-1997-bagan-92.png)
+
+Lampiran 7
+
+**PEMBAGIAN LEMBAR PETA SKALA 1 : 10.000 MENJADI 1 : 2.500 DAN 1 : 1.000**
+
+![PEMBAGIAN LEMBAR PETA SKALA 1 : 10.000 MENJADI 1 : 2.500 DAN 1 : 1.000](../gambar/lam-permen-atr-3-1997__093-104-093.png)
+
+| 13 | 14 | 15 | 16 |
+|---|---|---|---|
+| 09 | 10 | 11 | 12 |
+| 05 | 7 8 9<br>4 5 6<br>1 2 3 | 07 | 08 |
+| 01 | 02 | 03 | 04 |
+
+[tidak terbaca]
+
+ZONE UTM = [tidak terbaca] = 48
+
+ZONE TM = [tidak terbaca] = 48.2
+
+1 : 10.000 = [tidak terbaca]
+
+1 : 2.500 = [tidak terbaca]
+
+1 : 1.000 = [tidak terbaca]
+
+Lampiran 8
+
+**SIMBOL KARTOGRAFI PADA PETA PENDAFTARAN SKALA 1 : 1.000 dan SKALA 1 : 2.500**
+
+![SIMBOL KARTOGRAFI PADA PETA PENDAFTARAN SKALA 1 : 1.000 dan SKALA 1 : 2.500](../gambar/lam-permen-atr-3-1997__093-104-094.png)
+
+**BATAS ADMINISTRASI :**
+
+Batas Desa/ Batas Kelurahan.
+
+Batas Kecamatan
+
+Batas Kabupaten/ Kodya/ Kotip
+
+Batas Propinsi
+
+Batas Negara
+
+**BATAS FISIK DAN BANGUNAN :**
+
+Batas Bidang Tanah
+
+Bangunan
+
+Bangunan Bertingkat
+
+**JALAN , REL K.A, DAN JEMBATAN :**
+
+Jalan Aspal/Beton
+
+Jalan Tanah
+
+Jalan Setapak
+
+Rel. Kereta Api
+
+Rel Lori
+
+Jembatan Beton
+
+Jembatan Besi
+
+**PERAIRAN :**
+
+Sungai/ Anak Sungai
+
+Saluran Irigasi Teknis
+
+Saluran Air/ Parit
+
+**TITIK DAN BENDA TETAP :**
+
+Titik Dasar Teknik Orde 0 dan 1
+
+Titik Dasar Teknik Orde 2
+
+Titik Dasar Teknik Orde 3
+
+Titik Dasar Teknik Orde 4
+
+Titik Dasar Teknik Orde 4 (Lokal)
+
+Titik Dasar Teknik Perapatan
+
+Tiang Listrik
+
+Tiang Telephon
+
+**SIMBOL KARTOGRAFI PADA PETA PENDAFTARAN SKALA 1 : 10.000**
+
+![SIMBOL KARTOGRAFI PADA PETA PENDAFTARAN SKALA 1 : 10.000](../gambar/lam-permen-atr-3-1997__093-104-095.png)
+
+**BATAS ADMINISTRASI :**
+
+Batas Desa/ Batas Kelurahan.
+
+Batas Kecamatan
+
+Batas Kabupaten/ Kodya/ Kotip
+
+Batas Propinsi
+
+Batas Negara
+
+**BATAS FISIK DAN BANGUNAN :**
+
+Batas Bidang Tanah
+
+Bangunan
+
+Bangunan Bertingkat
+
+**JALAN , REL K.A, DAN JEMBATAN :**
+
+Jalan Aspal/Beton
+
+Jalan Tanah
+
+Jalan Setapak
+
+Rel. Kereta Api
+
+Rel Lori
+
+Jembatan Beton
+
+Jembatan Besi
+
+**PERAIRAN :**
+
+Sungai/ Anak Sungai
+
+Saluran Irigasi Teknis
+
+Saluran Air/ Parit
+
+**PERAIRAN DAN VEGETASI :**
+
+Sungai
+
+Anak Sungai/ Selokan
+
+Rawa
+
+Belukar, Hutan, Pinus.
+
+Jati, Karet, Kina
+
+Coklat, Lada, Cengkeh
+
+Kelapa, Sawit, Sagu
+
+Tembakau, Tebu, Teh
+
+Kopi, Alang-alang
+
+**TITIK DAN BENDA TETAP :**
+
+Titik Dasar Teknik Orde 0 dan 1
+
+Titik Dasar Teknik Orde 2
+
+Titik Dasar Teknik Orde 3
+
+Titik Dasar Teknik Orde 4
+
+Titik Dasar Teknik Orde 4 (Lokal)
+
+Titik Dasar Teknik Perapatan
+
+**SIMBOL KARTOGRAFI PADA PETA PENDAFTARAN SKALA 1 : 10.000**
+
+![SIMBOL KARTOGRAFI PADA PETA PENDAFTARAN SKALA 1 : 10.000](../gambar/lam-permen-atr-3-1997__093-104-096.png)
+
+**BATAS ADMINISTRASI :**
+
+Batas Desa/ Batas Kelurahan.
+
+Batas Kecamatan
+
+Batas Kabupaten/ Kodya/ Kotip
+
+Batas Propinsi
+
+Batas Negara
+
+**BATAS FISIK DAN BANGUNAN :**
+
+Batas Bidang Tanah
+
+Bangunan
+
+Bangunan Bertingkat
+
+**JALAN , REL K.A, DAN JEMBATAN :**
+
+Jalan Aspal/Beton
+
+Jalan Tanah
+
+Jalan Setapak
+
+Rel. Kereta Api
+
+Rel Lori
+
+Jembatan Beton
+
+Jembatan Besi
+
+**PERAIRAN :**
+
+Sungai/ Anak Sungai
+
+Saluran Irigasi Teknis
+
+Saluran Air/ Parit
+
+**PERAIRAN DAN VEGETASI :**
+
+Sungai
+
+Anak Sungai/ Selokan
+
+Rawa
+
+Belukar, Hutan, Pinus.
+
+Jati, Karet, Kina
+
+Coklat, Lada, Cengkeh
+
+Kelapa, Sawit, Sagu
+
+Tembakau, Tebu, Teh
+
+Kopi, Alang-alang
+
+**TITIK DAN BENDA TETAP :**
+
+Titik Dasar Teknik Orde 0 dan 1
+
+Titik Dasar Teknik Orde 2
+
+Titik Dasar Teknik Orde 3
+
+Titik Dasar Teknik Orde 4
+
+Titik Dasar Teknik Orde 4 (Lokal)
+
+Titik Dasar Teknik Perapatan
+
+Lampiran 9
+
+**Pembagian dan Penomoran Lembar Peta Pendaftaran Pada Sistem Lokal**
+
+![Pembagian dan Penomoran Lembar Peta Pendaftaran Pada Sistem Lokal](../gambar/lam-permen-atr-3-1997__093-104-097.png)
+
+Kecamatan :                 Desa/Kel :
+
+| 02 | 13 | 14 | 15 | 16 |
+|---|---|---|---|---|
+| | 09 | 10 | 11 | 12 |
+| 01 | 05 | 06 | 7 8 9<br>4 [tidak terbaca] 6<br>1 2 3 | 08 |
+| | 01 | 02 | 03 | 04 |
+| | 01 | | 02 | |
+
+Nomor Lembar : ppppp
+
+**PETA DASAR LOKAL**
+
+Skala : .............
+
+**Legenda :**
+
+• Titik Dasar Teknik Orde 4 Lokal
+
+Batas Administrasi.
+
+**Keterangan :**
+
+ppppp Nomor/nama peta dasar lokal
+
+Instansi pembuat
+
+Keterangan : □ Skala 1 : 10.000 □ Skala 1 : 2.500 □ Skala 1 : 1.000
+
+Lampiran 10
+
+**BERITA ACARA**
+
+**PENGANGKATAN SUMPAH PANITIA ADJUDIKASI DAN SATGAS PENGUMPUL DATA YURIDIS DALAM LINGKUNGAN BADAN PERTANAHAN NASIONAL**
+
+**A. AGAMA ISLAM**
+
+Pada hari ini ...............tanggal.........tahun seribu sembilan ratus sembilan puluh .......saya dengan Keputusan Kepala Badan Pertanahan Nasional tanggal .............., 199..... Nomor SK...................diangkat sebagai ..............telah mengucap sumpah sebagai berikut :
+
+“DEMI ALLAH SAYA BERSUMPAH”
+
+• Bahwa saya, untuk diangkat pada jabatan ini, baik langsung maupun tidak langsung dengan rupa atau dalih apapun juga, tidak memberi atau menyanggupi akan sesuatu kepada siapapun juga;
+
+• Bahwa saya akan setia dan taat kepada Negara Republik Indonesia;
+
+• Bahwa saya akan memegang rahasia sesuatu yang menurut sifatnya atau menurut perintah harus saya rahasiakan;
+
+• Bahwa saya tidak akan menerima hadiah atau sesuatu pemberian berupa apa saja dari siapapun juga, yang saya tahu atau patut dapat mengira, bahwa ia mempunyai hal yang bersangkutan dengan jabatan atau pekerjaan saya;
+
+• Bahwa dalam menjalankan jabatan atau pekerjaan saya, saya senantiasa akan lebih mementingkan kepentingan Negara dari pada kepentingan saya sendiri, seseorang atau golongan;
+
+• Bahwa saya senantiasa akan menjunjung tinggi kehormatan Negara, Pemerintah dan Jabatan yang dipercaya kepada saya;
+
+• Bahwa saya akan bekerja dengan jujur, tertib, cermat dan semangat untuk kepentingan Negara.
+
+SUMPAH DIUCAPKAN DIHADAPAN KEPALA KANTOR PERTANAHAN KABUPATEN/KOTAMADYA  
+........................
+
+(..................)
+
+YANG MENGUCAPKAN SUMPAH
+
+(...................)
+
+YANG MENGUKUHKAN SUMPAH  
+ROKHANIAWAN,
+
+(....................)
+
+**B. AGAMA KRISTEN PROTESTAN**
+
+Pada hari ini ...............tanggal.........tahun seribu sembilan ratus sembilan puluh .......saya dengan Keputusan Kepala Badan Pertanahan Nasional tanggal .............., 199..... Nomor SK...................diangkat sebagai ..............telah mengucap sumpah sebagai berikut :
+
+“DEMI ALLAH SAYA BERSUMPAH”
+
+• Bahwa saya, untuk diangkat pada jabatan ini, baik langsung maupun tidak langsung dengan rupa atau dalih apapun juga, tidak memberi atau menyanggupi akan sesuatu kepada siapapun juga;
+
+• Bahwa saya akan setia dan taat kepada Negara Republik Indonesia;
+
+• Bahwa saya akan memegang rahasia sesuatu yang menurut sifatnya atau menurut perintah harus saya rahasiakan;
+
+• Bahwa saya tidak akan menerima hadiah atau sesuatu pemberian berupa apa saja dari siapapun juga, yang saya tahu atau patut dapat mengira, bahwa ia mempunyai hal yang bersangkutan dengan jabatan atau pekerjaan saya;
+
+• Bahwa dalam menjalankan jabatan atau pekerjaan saya, saya senantiasa akan lebih mementingkan kepentingan Negara dari pada kepentingan saya sendiri, seseorang atau golongan;
+
+• Bahwa saya senantiasa akan menjunjung tinggi kehormatan Negara, Pemerintah dan Jabatan yang dipercaya kepada saya;
+
+• Bahwa saya akan bekerja dengan jujur, tertib, cermat dan semangat untuk kepentingan Negara.
+
+• “Kiranyan Tuhan menolong saya”.
+
+SUMPAH DIUCAPKAN DIHADAPAN KEPALA KANTOR PERTANAHAN KABUPATEN/KOTAMADYA  
+........................
+
+(..................)
+
+YANG MENGUCAPKAN SUMPAH
+
+(...................)
+
+YANG MENGUKUHKAN SUMPAH  
+ROKHANIAWAN,
+
+(....................)
+
+**C. AGAMA KRISTEN KATOLIK**
+
+Pada hari ini ...............tanggal.........tahun seribu sembilan ratus sembilan puluh .......saya dengan Keputusan Kepala Badan Pertanahan Nasional tanggal .............., 199..... Nomor SK...................diangkat sebagai ..............telah mengucap janji sebagai berikut :
+
+“DEMI ALLAH, SAYA BERJANJI”
+
+• Bahwa saya, untuk diangkat pada jabatan ini, baik langsung maupun tidak langsung dengan rupa atau dalih apapun juga, tidak memberi atau menyanggupi akan sesuatu kepada siapapun juga;
+
+• Bahwa saya akan setia dan taat kepada Negara Republik Indonesia;
+
+• Bahwa saya akan memegang rahasia sesuatu yang menurut sifatnya atau menurut perintah harus saya rahasiakan;
+
+• Bahwa saya tidak akan menerima hadiah atau sesuatu pemberian berupa apa saja dari siapapun juga, yang saya tahu atau patut dapat mengira, bahwa ia mempunyai hal yang bersangkutan dengan jabatan atau pekerjaan saya;
+
+• Bahwa dalam menjalankan jabatan atau pekerjaan saya, saya senantiasa akan lebih mementingkan kepentingan Negara dari pada kepentingan saya sendiri, seseorang atau golongan;
+
+• Bahwa saya senantiasa akan menjunjung tinggi kehormatan Negara, Pemerintah dan Jabatan yang dipercaya kepada saya;
+
+• Bahwa saya akan bekerja dengan jujur, tertib, cermat dan semangat untuk kepentingan Negara.
+
+• “Semoga Tuhan menolong saya”.
+
+SUMPAH DIUCAPKAN DIHADAPAN KEPALA KANTOR PERTANAHAN KABUPATEN/KOTAMADYA  
+........................
+
+(..................)
+
+YANG MENGANGKAT JANJI
+
+(...................)
+
+YANG MENGUKUHKAN SUMPAH  
+ROKHANIAWAN,
+
+(....................)
+
+**D. AGAMA HINDU**
+
+Pada hari ini ...............tanggal.........tahun seribu sembilan ratus sembilan puluh .......saya dengan Keputusan Kepala Badan Pertanahan Nasional tanggal .............., 199..... Nomor SK...................diangkat sebagai ..............telah mengucap sumpah sebagai berikut :
+
+“OM ATAH PARAMAWISESA, SAYA BERSUMPAH”
+
+• Bahwa saya, untuk diangkat pada jabatan ini, baik langsung maupun tidak langsung dengan rupa atau dalih apapun juga, tidak memberi atau menyanggupi akan sesuatu kepada siapapun juga;
+
+• Bahwa saya akan setia dan taat kepada Negara Republik Indonesia;
+
+• Bahwa saya akan memegang rahasia sesuatu yang menurut sifatnya atau menurut perintah harus saya rahasiakan;
+
+• Bahwa saya tidak akan menerima hadiah atau sesuatu pemberian berupa apa saja dari siapapun juga, yang saya tahu atau patut dapat mengira, bahwa ia mempunyai hal yang bersangkutan dengan jabatan atau pekerjaan saya;
+
+• Bahwa dalam menjalankan jabatan atau pekerjaan saya, saya senantiasa akan lebih mementingkan kepentingan Negara dari pada kepentingan saya sendiri, seseorang atau golongan;
+
+• Bahwa saya senantiasa akan menjunjung tinggi kehormatan Negara, Pemerintah dan Jabatan yang dipercaya kepada saya;
+
+• Bahwa saya akan bekerja dengan jujur, tertib, cermat dan semangat untuk kepentingan Negara.
+
+SUMPAH DIUCAPKAN DIHADAPAN KEPALA KANTOR PERTANAHAN KABUPATEN/KOTAMADYA  
+........................
+
+(..................)
+
+YANG MENGUCAPKAN SUMPAH
+
+(...................)
+
+YANG MENGUKUHKAN SUMPAH  
+ROKHANIAWAN,
+
+(....................)
+
+**E. AGAMA BUDHA**
+
+Pada hari ini ...............tanggal.........tahun seribu sembilan ratus sembilan puluh .......saya dengan Keputusan Kepala Badan Pertanahan Nasional tanggal .............., 199..... Nomor SK...................diangkat sebagai ..............telah mengucap sumpah sebagai berikut :
+
+“DEMI SANG HYANG ADI BUDHA, SAYA BERSUMPAH”
+
+• Bahwa saya, untuk diangkat pada jabatan ini, baik langsung maupun tidak langsung dengan rupa atau dalih apapun juga, tidak memberi atau menyanggupi akan sesuatu kepada siapapun juga;
+
+• Bahwa saya akan setia dan taat kepada Negara Republik Indonesia;
+
+• Bahwa saya akan memegang rahasia sesuatu yang menurut sifatnya atau menurut perintah harus saya rahasiakan;
+
+• Bahwa saya tidak akan menerima hadiah atau sesuatu pemberian berupa apa saja dari siapapun juga, yang saya tahu atau patut dapat mengira, bahwa ia mempunyai hal yang bersangkutan dengan jabatan atau pekerjaan saya;
+
+• Bahwa dalam menjalankan jabatan atau pekerjaan saya, saya senantiasa akan lebih mementingkan kepentingan Negara dari pada kepentingan saya sendiri, seseorang atau golongan;
+
+• Bahwa saya senantiasa akan menjunjung tinggi kehormatan Negara, Pemerintah dan Jabatan yang dipercaya kepada saya;
+
+• Bahwa saya akan bekerja dengan jujur, tertib, cermat dan semangat untuk kepentingan Negara.
+
+SUMPAH DIUCAPKAN DIHADAPAN KEPALA KANTOR PERTANAHAN KABUPATEN/KOTAMADYA  
+........................
+
+(..................)
+
+YANG MENGUCAPKAN SUMPAH
+
+(...................)
+
+YANG MENGUKUHKAN SUMPAH  
+ROKHANIAWAN,
+
+(....................)
+
+**F. KEPERCAYAAN KEPADA TUHAN YANG MAHA ESA**
+
+Pada hari ini ...............tanggal.........tahun seribu sembilan ratus sembilan puluh .......saya dengan Keputusan Kepala Badan Pertanahan Nasional tanggal .............., 199..... Nomor SK...................diangkat sebagai ..............telah mengucap sumpah sebagai berikut :
+
+“DEMI TUHAN YANG MAHA ESA, SAYA MENYATAKAN DAN BERJANJI DENGAN SUNGGUH-SUNGGUH”
+
+• Bahwa saya, untuk diangkat pada jabatan ini, baik langsung maupun tidak langsung dengan rupa atau dalih apapun juga, tidak memberi atau menyanggupi akan sesuatu kepada siapapun juga;
+
+• Bahwa saya akan setia dan taat kepada Negara Republik Indonesia;
+
+• Bahwa saya akan memegang rahasia sesuatu yang menurut sifatnya atau menurut perintah harus saya rahasiakan;
+
+• Bahwa saya tidak akan menerima hadiah atau sesuatu pemberian berupa apa saja dari siapapun juga, yang saya tahu atau patut dapat mengira, bahwa ia mempunyai hal yang bersangkutan dengan jabatan atau pekerjaan saya;
+
+• Bahwa dalam menjalankan jabatan atau pekerjaan saya, saya senantiasa akan lebih mementingkan kepentingan Negara dari pada kepentingan saya sendiri, seseorang atau golongan;
+
+• Bahwa saya senantiasa akan menjunjung tinggi kehormatan Negara, Pemerintah dan Jabatan yang dipercaya kepada saya;
+
+• Bahwa saya akan bekerja dengan jujur, tertib, cermat dan semangat untuk kepentingan Negara.
+
+SUMPAH DIUCAPKAN DIHADAPAN KEPALA KANTOR PERTANAHAN KABUPATEN/KOTAMADYA  
+........................
+
+(..................)
+
+YANG MENGANGKAT JANJI
+
+(...................)
+
+YANG MENGUKUHKAN SUMPAH  
+ROKHANIAWAN,
+
+(....................)
+
+Lampiran 11
+
+**SURAT PENYATAAN PENGUASAAN FISIK BIDANG TANAH (SISTEMATIK)**
+
+Yang bertanda tangan dibawah ini :
+
+N a m a : ........................................................  
+U m u r : ........................................................  
+Pekerjaan : ........................................................  
+Nomor KTP : ........................................................  
+Alamat : ........................................................
+
+Dengan ini menyatakan bahwa saya dengan itikad baik telah menguasai sebidang tanah yang terletak di :
+
+Jalan : ........................................................  
+RT/RW : ........................................................  
+Desa/Kelurahan : ........................................................  
+Kab/Kodya : ........................................................  
+NIB : ........................................................  
+Status Tanah : ........................................................  
+Dipergunakan Untuk : ........................................................
+
+Batas-batas tanah :
+
+Sebelah Utara : ........................................................  
+Sebelah Timur : ........................................................  
+Sebelah Selatan : ........................................................  
+Sebelah Barat : ........................................................
+
+Bidang tanah tersebut saya peroleh dari .......................... sejak tahun .......................yang sampai saat ini saya kuasai secara terus menerus, tidak dijadikan/menjadi jaminan sesuatu hutang dan tidak dalam sengketa dengan saksi oleh:
+
+1. Nama : ........................................................  
+Umur : ........................................................  
+Pekerjaan : ........................................................  
+Alamat : ........................................................
+
+2. Nama : ........................................................  
+Umur : ........................................................  
+Pekerjaan : ........................................................  
+Alamat : ........................................................
+
+Surat pernyataan ini saya buat dengan sebenarnya dengan penuh tanggung jawab dan saya bersedia untuk mengangkat sumpah bila diperlukan. Apabila ternyata penyataan ini tidak benar saya bersedia dituntut dihadapan pihak-pihak yang berwenang.
+
+..................., ......................
+
+Saksi-saksi :
+
+1. .......................... (...................)
+
+2. ........................... (.................)
+
+Yang membuat penyataan,
+
+..............................
+
+Lampiran 12
+
+> **BADAN PERTANAHAN NASIONAL**
+>
+> KANTOR PERTANAHAN ................................
+>
+> Jl. ..........................................................
+>
+> Telp. .......................................................
+>
+> Nomor :
+>
+> Lampiran :
+>
+> Perihal : Penyelesaian terhadap keberatan pengumuman data fisik dan data yuridis.
+>
+> ..............,..........
+>
+> Kepada Yth :
+>
+> Sdr. ...............\*)
+>
+> Di ....................
+>
+> Sehubungan dengan keberatan Saudara terhadap pengumuman data fisik dan data yuridis yang kami umumkan dengan pengumunan :
+>
+> Nomor : ........................................................
+>
+> Tanggal : ........................................................
+>
+> Tempat : ........................................................
+>
+> Memenuhi ketentuan Pasal 27 ayat (3) PP 24/1997 dengan ini kami beritahukan bahwa upaya penyelesaian secara musyawarah untuk mufakat terhadap keberatan yang Saudara sampaikan tidak dapat dicapai, selanjutnya kami persilahkan kepada Saudara untuk mengajukan gugatan mengenai keberatan Saudara terhadap data fisik dan atau data yuridis tersebut melalui Pengadilan Negeri setempat.
+>
+> Demikian untuk menjadi maklum.
+>
+> Kepala Kantor Pertanahan
+>
+> Ketua Panitia Adjudikasi
+>
+> ..........................
+>
+> ...........................
+>
+> NIP.
+>
+> Tembusan : \*\*)
+>
+> .................................................
+>
+> \*) Ditujukan kepada yang mengajukan keberatan
+>
+> \*\*) Ditujukan kepada pemohon yang meminta pendaftaran haknya.
+
+Lampiran 13
+
+> Kepada Yth :
+>
+> Sdr.Kepala Kantor Pertanahan
+>
+> Kabupaten/Kotamadya............
+>
+> Di ...........................
+>
+> Dengan Hormat,
+>
+> Yang bertanda tangan dibawah ini :
+>
+> Nama : ........................................................
+>
+> Umur : ........................................................
+>
+> Pekerjaan : ........................................................
+>
+> Nomor KTP : ........................................................
+>
+> Alamat : ........................................................
+>
+> Dalam hal ini bertindak untuk dan atas nama diri sendiri/selaku kuasa dari :
+>
+> Nama : ........................................................
+>
+> Umur : ........................................................
+>
+> Pekerjaan : ........................................................
+>
+> Nomor KTP : ........................................................
+>
+> Alamat : ........................................................
+>
+> Berdasarkan surat kuasa Nomor ................... tanggal ................, dengan ini mengajukan permohonan :
+>
+> 1. Pengukuran
+>
+> 2. Konversi/Pendaftaran Hak
+>
+> 3. Pendaftaran Hak Milik Sarusun
+>
+> 4. Pendaftaran Tanah Wakaf
+>
+> 5. Pendaftaran Peralihan Hak
+>
+> 6. Pendaftaran pemindahan Hak
+>
+> 7. Pendaftaran Perubahan Hak
+>
+> 8. Pemecahan/Penggabungan
+>
+> 9. Pendaftaran Hak Tanggungan
+>
+> 10. Roya atas Hak Tanggungan
+>
+> 11. Penerbitan Sertipikat pengganti
+>
+> 12. Surat keterangan Pendaftaran Tanah
+>
+> 13. Pengecekan Sertipikat
+>
+> 14. Pencatatan ...............
+>
+> Atas bidang tanah hak/tanah negara :
+>
+> Terletak di ........................................................................
+>
+> Desa/Kelurahan...................................................................
+>
+> Kecamatan ........................................................................
+>
+> Kabupaten/Kotamadya...........................................................
+>
+> Nomor Hak ........................................................................
+>
+> Untuk melengkapi permohonan dimaksud, bersama ini kami lampirkan :
+>
+> 1. ...................................................................................
+>
+> 2. ...................................................................................
+>
+> 3. ...................................................................................
+>
+> 4. ...................................................................................
+>
+> Hormat Kami,
+>
+> .........................
+
+Lampiran 14
+
+> **SURAT PENYATAAN PENGUASAAN FISIK BIDANG TANAH (SPORADIK)**
+>
+> Yang bertanda tangan dibawah ini :
+>
+> Nama : ........................................................
+>
+> Umur : ........................................................
+>
+> Pekerjaan : ........................................................
+>
+> Nomor KTP : ........................................................
+>
+> Alamat : ........................................................
+>
+> Dengan ini menyatakan bahwa saya dengan itikad baik telah menguasai sebidang tanah yang terletak di :
+>
+> Jalan : ........................................................
+>
+> RT/RW : ........................................................
+>
+> Desa/Kelurahan : ........................................................
+>
+> Kab/Kodya : ........................................................
+>
+> NIB : ........................................................
+>
+> Status Tanah : ........................................................
+>
+> Dipergunakan Untuk: ........................................................
+>
+> Batas-batas tanah :
+>
+> Sebelah Utara : ........................................................
+>
+> Sebelah Timur : ........................................................
+>
+> Sebelah Selatan : ........................................................
+>
+> Sebelah Barat : ........................................................
+>
+> Bidang tanah tersebut saya peroleh dari .......................... sejak tahun .......................yang sampai saat ini saya kuasai secara terus menerus, tidak dijadikan/menjadi jaminan sesuatu hutang dan tidak dalam sengketa.
+>
+> Surat pernyataan ini saya buat dengan sebenarnya dengan penuh tanggung jawab dan saya bersedia untuk mengangkat sumpah bila diperlukan. Apabila ternyata penyataan ini tidak benar saya bersedia dituntut dihadapan pihak-pihak yang berwenang.
+>
+> dengan saksi oleh :
+>
+> 1. Nama : ........................................................
+>
+> Umur : ........................................................
+>
+> Pekerjaan : ........................................................
+>
+> Alamat : ........................................................
+>
+> 2. Nama : ........................................................
+>
+> Umur : ........................................................
+>
+> Pekerjaan : ........................................................
+>
+> Alamat : ........................................................
+>
+> ....................., ..................
+>
+> Yang membuat peryataan,
+>
+> ..............................
+>
+> Saksi-saksi :
+>
+> 1. ........................ (...................)
+>
+> 2. ........................ (...................)
+>
+> Mengetahui
+>
+> Kepala Desa/Kelurahan
+>
+> ........................
+
+Lampiran 15
+
+> **BADAN PERTANAHAN NASIONAL**
+>
+> KANTOR PERTANAHAN ................................
+>
+> Jl. ..........................................................
+>
+> Telp. .......................................................
+>
+> Nomor :
+>
+> Lampiran :
+>
+> Perihal : Pemberitahuan akan dilaksanakannya Penetapan batas bidang.
+>
+> ..............,..........
+>
+> Kepada Yth :
+>
+> Sdr. ...............\*)
+>
+> Di ....................
+>
+> Sehubungan dengan adanya permohonan pendaftaran hak atas tanah yang terletak di :
+>
+> Jalan : ........................................................
+>
+> RT/RW : ........................................................
+>
+> Desa/Kelurahan : ........................................................
+>
+> Kecamatan : ........................................................
+>
+> Kab/Kodya : ........................................................
+>
+> Memenuhi ketentuan Pasal 19 ayat (2) Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah Jo Pasal 20 Peraturan Menteri Agraria Nomor ........... Tanggal ............... tentang pengukuran dan pemetaan untuk penyelenggaraan pendaftaran tanah, kami harapkan kehadiran Saudara untuk menghadiri penetapan batas dan pengukuran bidang tanah diatas pada tanggal .................
+>
+> Jika dalam waktu 10 (sepuluh) hari sesudah tanggal tersebut Saudara tidak hadir, maka kami akan melakukan penetapan batas dan pengukuran bidang tanah tersebut tanpa kehadiran Saudara sebagai pemilik yang berbatasan.
+>
+> Demikian untuk menjadi perhatian.
+>
+> ............................................
+>
+> An. Kepala Kantor Pertanahan
+>
+> .............................................
+>
+> Kepala Seksi
+>
+> Pengukuran dan Pendaftaran Tanah
+>
+> .........................................
+>
+> NIP
+
+Lampiran 16
+
+> **AKTA JUAL BELI**
+>
+> No :............./.............. <sup>1)</sup>
+>
+> Lembar Pertama/Kedua <sup>2)</sup>
+>
+> Pada hari ini, tanggal (          ) bulan tahun (                              ) <sup>3)</sup> hadir dihadapan saya <sup>4)</sup> yang berdasarkan Surat Keputusan tanggal nomor <sup>5)</sup> diangkat/ditunjuk sebagai Pejabat Pembuat Akta Tanah, yang selanjutnya disebut PPAT, yang dimaksud dalam Pasal 7 Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah, dengan daerah kerja . <sup>6)</sup> dan berkantor di . <sup>7)</sup> dengan dihadiri saksi-saksi yang saya kenal dan akan disebut pada bagian akhir akta ini : <sup>8)</sup>
+>
+> ......
+>
+> Para penghadap dikenal oleh saya/Penghadap . Saya kenal dan yang lain diperkenalkan olehnya kepada saya/Para penghadap diperkenalkan kepada saya oleh saksi pengenal yang akan disebutkan pada akhir akta ini <sup>9)</sup>
+>
+> Pihak Pertama menerangkan dengan ini menjual kepada Pihak Kedua dan Pihak Kedua menerangkan dengan ini membeli dari Pihak Pertama :
+>
+> . Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai : <sup>10)</sup> Nomor <sup>10a)</sup> atas sebidang tanah sebagaimana diuraikan dalam Surat Ukur/Gambar Situasi tanggal Nomor 10b)seluas M2( meter persegi) <sup>10c</sup> Dengan Nomor Identifikasi Bidang Tanah (NIB) <sup>10d</sup>
+>
+> • Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai : <sup>11)</sup> Atas sebagian tanah Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai Nomor <sup>11a)</sup> Dengan Nomor Identifikasi Bidang Tanah (NIB) <sup>11b</sup>, yaitu seluas kurang lebih m2 ( . meter persegi) <sup>11c)</sup>, dengan batas-batas :...................<sup>11d)</sup>
+>
+> .....
+>
+> Sebagaimana diuraikan dalam Surat Ukur/peta tanggal Nomor yang dilampirkan pada akta ini <sup>11e)</sup> :...............
+>
+> • Hak Milik atas sebidang tanah : ..............................................<sup>12)</sup>
+>
+> Persil Nomor Blok Kohir Nomor <sup>12a)</sup>
+>
+> Seluas kurang lebih m2 ( . meter persegi) <sup>12b)</sup>, dengan batas-batas :........<sup>12c)</sup>
+>
+> .....
+>
+> sebagaimana diuraikan dalam peta tanggal Nomor yang dilampirkan pada akhir akta ini <sup>12d)</sup>. beradasarkan alat-alat bukti berupa : <sup>12e)</sup>
+>
+> ....
+>
+> • Hak Milik Atas Satuan Rumah Susun : <sup>13)</sup>
+>
+> Nomor <sup>13a)</sup>
+>
+> \- terletak di : <sup>14)</sup>
+>
+> \- Propinsi :
+>
+> \- Kabupaten/Kotamadya :
+>
+> \- Kecamatan :
+>
+> \- Desa/Kelurahan :
+>
+> \- Jalan :
+>
+> Jual beli ini meliputi pula : <sup>15)</sup>
+>
+> ......
+>
+> selanjutnya semua yang diuraikan di atas dalam akta ini disebut “Obyek Jual Beli”.
+>
+> Pihak Pertama dan Pihak Kedua menerangkan bahwa :
+>
+> a. Jual beli ini dilakukan dengan harga . . <sup>16)</sup>
+>
+> b. Pihak Pertama mengaku telah menerima sepenuhnya uang tersebut di atas dari Pihak Kedua dan untuk penerimaan uang tersebut akta ini berlaku pula sebagai tanda terima yang sah (kwitansi).
+>
+> c. Jual beli ini dilakukan dengan syarat-syarat sebagai berikut :
+>
+> ### Pasal 1
+>
+> Mulai hari ini obyek jual beli yang diuraikan dalam akta ini telah menjadi milik Pihak Kedua dan karenanya segala keuntungan yang didapat dari, dan segala kerugian/beban atas obyek jual beli tersebut di atas menjadi hak/beban pihak kedua.
+>
+> ### Pasal 2
+>
+> Pihak Pertama menjamin, bahwa obyek jual beli tersebut di atas tidak tersangkut dalam suatu sengketa, bebas dari sitaan, tidak terikat sebagai jaminan untuk sesuatu utang yang tidak tercatat dalam sertipikat, dan bebas dari beban-beban lainnya yang berupa apapun.
+>
+> ### Pasal 3
+>
+> Mengenai jual beli ini telah diperoleh izin pemindahan dari . tanggal Nomor <sup>17)</sup>
+>
+> ### Pasal 4
+>
+> Pihak Kedua dengan ini menyatakan bahwa dengan jual beli ini kepemilikan tanahnya tidak melebihi ketentuan maksimum penguasaan tanah menurut ketentuan perundang-undangan yang berlaku sebagaimana tercantum dalam pernyataan tanggal....... <sup>18)</sup>
+>
+> ### Pasal 5 <sup>19)</sup>
+>
+> Dalam hal terdapat perbedaan luas tanah yang menjadi obyek jual beli dalam akta ini dengan hasil pengukuran oleh instansi Badan Pertanahan Nasional, maka para pihak akan menerima hasil pengukuran instansi Badan Pertanahan nasional tersebut dengan tidak memperhitungkan kembali harga jual beli dan tidak akan saling mengadakan gugatan.
+>
+> ### Pasal ........ <sup>20)</sup>
+>
+> ......
+>
+> ### Pasal <sup>21)</sup>
+>
+> Kedua belah pihak dalam hal ini dengan segala akibatnya memilih tempat kediaman hukum yang umum dan tidak berubah pada Kantor Panitera Pengadilan Negeri <sup>22)</sup>
+>
+> ### Pasal ........ <sup>23)</sup>
+>
+> Biaya pembuatan akta ini, uang saksi dan segala biaya peralihan hak ini dibayar oleh <sup>24)</sup>
+>
+> Akhirnya hadir juga di hadapan saya, dengan dihadiri oleh saksi-saksi yang sama dan akan disebutkan pada akhir akta ini : <sup>25)</sup> ....... yang menerangkan telah mengetahui apa yang diuraikan di atas dan menyetujui jual beli dalam akta ini.
+>
+> Demikianlah akta ini dibuat dihadapan para pihak dan : <sup>26)</sup> ..... sebagai saksi-saksi, dan setalah dibacakan serta dijelaskan, maka sebagai bukti kebenaran pernyataan yang dikemukakan oleh Pihak Pertama dan Pihak Kedua tersebut di atas, akta ini ditandatangani/cap ibu jari <sup>27)</sup> oleh Pihak Pertama, Pihak Kedua, para saksi dan saya, PPAT, sebanyak 2 (dua) rangkap asli, yaitu 1 (satu) rangkap lembar pertama disimpan di kantor saya, dan 1 (satu) rangkap lembar kedua disampaikan kepada Kepala Kantor Pertanahan Kabupaten/Kotamdya <sup>28)</sup> untuk keperluan pendaftaran peralihan hak akibat jual beli dalam akta ini.
+>
+> Pihak Pertama
+>
+> .................................
+>
+> Pihak Kedua
+>
+> .............................. <sup>29)</sup>
+>
+> Persetujuan ...................
+>
+> (                                        ) <sup>30)</sup>
+>
+> Saksi
+>
+> .................................
+>
+> Saksi
+>
+> .................................
+>
+> Pejabat Pembuat Akta Tanah
+>
+> ..................... <sup>32)</sup>
+
+**PEDOMAN PENGISIAN FORMULIR AKTA JUAL BELI**
+
+**I. Umum**
+
+1. Tiap akta hanya digunakan untuk pembuktian jual beli hak atas satu bidang tanah atau sebagian dari satu bidang tanah, satu Hak Milik Atas Satuan Rumah Susun, atau satu bagian dari hak bersama yang sudah terdaftar tersendiri. Akta asli dibuat 2 rangkap, yaitu lembar pertama 1 rangkap disimpan oleh PPAT dan lembar kedua 1 rankap dikirim ke Kantor Pertanahan untuk keperluan pendaftaran peralihan hak, dan kepada para pihak diberikan salinnnya yang bermaterai cukup yang masing-masing ditanda tangani oleh para piak, para saksi dan PPAT. Salinan yang hanya ditanda tangani oleh PPAT dibuat secukupnya menurut keperluan.
+
+2. Tempat/bagian formulir akta yang sudah disediakan yang tidak dipergunakan harus dicoret/ditutup dengan garis penuh. Kata-kata yang tidak diperlukan dicoret.
+
+3. Penggantian dan perbaikan kata yang dicoret dan tambahan kata-kata yang diperlukan dapat dilakukan di ruang kosong (margin) lembaran akta dan disahkan dengan paraf para penandatangan akta. Penambahan kalimat dapat pula dilakukan pada lembar kertas yang ditambahkan pada akta, dengan mencantumkan nomor akta di setiap halaman tambahan tersebut.
+
+4. Walaupun menurut pasal 31 ayat (2) Undang-undang No.1/1974 tetang Perkawinan, masing-masing pihak baik suami maupun istri, berhak (cakap) untuk melakukan perbuatan hukum, tetapi hendaklah PPAT memperhatikan dengan sungguh-sungguh jika obyek jual beli tersebut merupakan harta campur suami istri. Menurut ketentuan dalam pasal 36 ayat (1) Undang-undang tersebut, suami atau
+
+istri masing-masing berhak menandatangankannya, tetapi saling memerlukan persetujuan satu sama lain. Persetujuan ini dapat diberikan tertulis dan dilekatkan pada akta yang disimpan oleh PPAT atau secara lisan dengan bersama-sama menghadap PPAT.
+
+**II. Pengisian ruang akta yang diberi nomor**
+
+1. Disediakan untuk mengisi nomor urut akta dalam tahun berjalan, sedangkan di belakang garis miring (/) tahun pembuatan akta.
+
+2. Coret sesuai keperluan.
+
+3. Diisi hari, tanggal, bulan, dan tahun pembuatan aktanya.
+
+4. Diisi nama lengkap PPAT.'
+
+5. Diisi dengan dasar hukum kewenangan PPAT. Untuk itu diisikan jabatan dari pejabat yang mengeluarkan keputusan pengangkatan/penunjukan PPAT yan bersangkutan, dan nomor serta tanggalnya.
+
+6. Sebutkan daerah kerja PPAT sesuai pengangkatan, sedangkan bagi PPAT Sementara (Camat, Kepala Desa yang karena jabatannya ditunjuk untuk melaksanakan tugas Pejabat Pembuat Akta Tanah), wilayah kerjanya adalah wilayah Kecamatan atau Desanya.
+
+7. Diisi alamat lengkap letak kantor PPAT.
+
+8. Disediakan untuk komparisi, yang memuat juga kapasitas dan kewenangan para pihak dalam pembuatan akta yang bersangkutan. Identitas para pihak harus diperhatikan dengan sungguh-sungguh, demikian pula surat-surat/dasar hukum yang menjadi landasan tindakan hukumnya. Sebutkan tanda pengenal atau identitas dirinya (Kartu Tanda Penduduk, Paspor, dsb). Sebutkan juga persetujuan/izin yang dinyatakan tertulis yang menyangkut kapasitas dan kewenangan yang bersangkutan, apabila hal tersebut diperlukan menurut ketentuan yang berlaku.
+
+Keterangan mengenai Penjual/Pihak Pertama :
+
+a. Diisi : nama lengkap sesuai dengan yang tercantum di dalam dokumen yang dijadikan bukti hak atau di dalam bukti identitasnya dengan tidak mengggunakan singkatan termasuk gelarnya, tanggal lahir (kalau tidak diketahui cantumkan umurnya dengan menyebutkan bahwa tanggal lahirnya tidak diketahui), kewarganegaraan, pekerjaan, tempat tinggal, dan keterangan lain yang dianggap perlu.
+
+b. Jika penghadap bukan pemilik obyek jual beli dan hanya bertindak selaku kuasa/dalam jabatan dari orang/badan hukum/instansi yang diwakilinya, maka kualitas/dasar hukum dari tindakannya harus disebutkan secara jelas;
+
+Surat kuasa yang tidak otentik harus dilekatkan/dijahitkan pada akta yang yang disimpan oleh PPAT dan harus disebutkan dalam aktanya.
+
+Demikian pula nama-nama orang/badan hukum/instansi yang diwakilinya diuraikan secara lengkap;
+
+c. Apabila pemilik obyek jual beli tidak cakap melakukan perbuatan hukum, maka bagi mereka yang warga Negara Indonesia diwakili oleh wali/pengampu, dan bagi mereka yang tunduk pada hukum Perdata Barat diperlukan juga persetujuan Pengadilan Negeri setempat.
+
+d. Sebutkan persetujuan yang diperlukan, misalnya persetujuan istri/suami mengenai harta campur.
+
+Kemudian ditutup pada garis baru dengan :
+
+“selaku Penjual, selanjutnya disebut Pihak Pertama”.
+
+Keterangan mengenai Pembeli/Pihak Kedua :
+
+Cara pengisian sama dengan yang dijelaskan untuk Penjual/Pihak Pertama di atas.
+
+Kemudian ditutup pada garis baru dengan :
+
+“selaku Pembeli, selanjutnya disebut Pihak Kedua”
+
+9. Bagian ini disediakan untuk pernyataan bahwa PPAT mengenal para penghadap, baik karena sudah kenal sebelumnya, maupun diperkenalkan oleh salah satu yang hadir (penghadap atau saksi).
+
+Dalam hal para penghadap dikenal oleh PPAT, maka bagian kalimat sesudah “dikenal oleh saya/” dicoret.
+
+Dalam hal hanya satu penghadap dikenal PPAT dan yang lainnya diperkenalkan kepadanya oleh penghadap tersebut, maka bagian kalimat sebelum “Penghadap ...” dan sesudah “olehnya kepada saya” dihapus.
+
+Dalam hal para penghadap tidak ada yang dikenal oleh PPAT, maka diperlukan saksi yang mengenal salah satu penghadap dan bagian kalimat sebelum “Para penghadap diperkenalkan keapda saya” dihapus.
+
+**10 s/d 13 : Uraian mengenai obyek jual beli dalam nomor 10 s/d harus dipilih salah satu. Bagian yang tidak dipilih dicoret.**
+
+10. Bagian ini diisi apabila yang dijualbelikan adalah hak atas tanah yang sudah terdaftar. Coret sesuai keperluan. Apabila yang diperjualbelikan berupa sebagian dari suatu hak bersama yang sudah disertipikatkan secara tersendiri, maka di depan nama hak disisipkan kata-kata “satu per x”, di mana “x” merupakan bagian hak bersama yang dipunyai penjual sebagaimana tersebut dalam sertipikatnya.
+
+10a. Diisi nomor hak atas tanah sebagaimana tercantum dalam sertipikat.
+
+10b. Diisi tanggal dan Nomor Gambar Situasi atau Surat Ukur dalam sertipikat yang bersangkutan.
+
+10c. Diisi angka luas tanah sebagaimana tercantum dalam sertipikat.
+
+10d. Diisi NIB, apabila NIB teresbut sudah ada dan tercantum dalam sertipikat.
+
+11. Bagian ini diisi apabila yang dijualbelikan adalah hak atas sebagian dari bidang tanah yang terdaftar. Coret sesuai keperluan.
+
+11a. Diisi nomor hak atas tanah sebagaimana tercantum dalam sertipikat.
+
+11b. Diisi NIB tanah asal, apabila NIB itu sudah ada dan tercantum dalam sertipikat.
+
+11c. Diisi luas bidang tanah yang dijualbelikan haknya (yang merupakan sebagian saja dari tanah hak yang bersangkutan).
+
+11d. Diisi batas-batas bidang tanah yang haknya dijualbelikan.
+
+11e. Diisi dengan identifikasi dari gambar bidang tanah yang haknya dijualbelikan berupa surat ukur (kalau sudah dibuat), atau berupa peta yang dibuat di atas kertas tersendiri yang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak, para saksi dan PPAT yang bersangkutan dan dilampirkan pada akta.
+
+12. Bagian ini diisi apabilayang dijualbelikan adalah Hak Milik yang belum terdaftar (bekas Hak Milik Adat)
+
+12a. Diisi dengan identitas tanah yang bersangkutan, yaitu nomor persil, blok dan nomor kohir. Nomor ini dapat diambilkan dari nomor Surat Pajak Bumi (petuk/girik/kekitir/leter C/verponding Indonesia/segel) dan surat bukti hak milik adat lainnya.
+
+12b. Diisi dengan luas tanah yang haknya dijualbelikan.
+
+12c. Diisi dengan penyebutan batas-batas tanah yang haknya dijualbelikan. Penyebutan batas-batas ini dapat dilengkapi dengan satu peta yang dibuat di kertas tersendiri yang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak, para saksi, dan PPAT yang bersangkutan.
+
+12d. Diisi dengan identitas peta yang dimaksud angka 12c.
+
+12e. Diisi alat bukti kepemilikan Hak Atas Tanah-nya sesuai dengan ketentuan dalam PP.24 Tahun 1997 dan peraturan pelaksanaannya.
+
+13. Bagian ini diisi apabila yang dijualbelikan adalah Hak Milik Atas Satuan Rumah Susun.
+
+13a. Diisi dengan nomor Hak Milik Atas Satuan Rumah Susun sebagaimana tercantum dalam sertipikat.
+
+14. Diisi dengan letak tanah atau Satuan Rumah Susun yang bersangkutan.
+
+15. Diisi jika penjualan tanah tersebut meliputi juga bangunan dan tanaman yang ada di atasnya. Disebutkan secara jelas keterangan mengenai bangunan dan tanaman tersebut. Jika ada ijin bangunan, sebutkan tanggal dan nomornya.
+
+16. Diisi harga jual beli, dengan angka dan huruf (dalam rupiah).
+
+17. Diisi pejabat pemberi ijin tanggal dan nomor keputusan, apabila ijin tersebut diperlukan menurut ketentuan yang berlaku. Dicoret apabila ijin tersebut tidak diperlukan. Nomor pasal-pasal berikutnya disesuaikan.
+
+18. Diisi tanggal pernyataan sebagaimana diisyaratkan dalam Pasal 95 Peraturan Menteri Negara Agraria/Kepala Badan Pertanahan Nasional Nomor 3 Tahun 1997.
+
+19. Pasal ini mengenai tanah yang disebut dalam nomor petunjuk 11c dan 12b. Wajib dicantumkan apa yang diperjanjikan para pihak jika luas tanah yang disebutkan dalam akta ini secara “kurang lebih” ternyata berbeda dengan hasil pengukuran oleh Badan Pertanahan Nasional.
+
+20. Disediakan untuk menambah syarat-syarat jual beli jika dipandang perlu, asalkan tidak bertentangan dengan ketentuan peraturan perundang-undangan yang berlaku dan sifat jual beli tanah sebagai perbuatan hukum pemindahan hak yang terang dan tunai. Apabila diperlukan pasalnya dapat ditambah.
+
+21. Nomor pasal disesuaikan.
+
+22. Untuk pemilihan domisili, lazimnya diKantor Panitera Pengadilan Negeri di Kabupaten/Kotamadya dari wilayah yang sama dengan Kantor Pertanahan tempat terdaftarnya hak atas tanah yang bersangkutan.
+
+23. Nomor Pasal disesuaikan.
+
+24. Untuk menjelaskan atas beban siapa segala biaya pembuatan akta ini, uang saksi dan sebagainya.
+
+25. Diisi dengan nama dan identitas orang yang diperlukan persetujuannya untuk memenuhi kapasitas dan kewenangan Pihak Pertama, apabila orang tersebut hadir untuk memberikan persetujuan itu. Dalam hal persetujuan diperoleh secara tertulis, pencantumannya dilakukan di komparisi. Lihat Petunjuk Isian Nomor 8 dan Petunjuk Umum angka 4.
+
+26. Untuk menguraikan secara lengkap keterangan mengenai para saksi : nama, umur, kewarganegaraan, pekerjaan dan tempat tinggal.
+
+27. Cap ibu jari yang dimaksud ialah ibu jari tangan kiri.
+
+28. Diisi dengan Kantor Pertanahan yang berwenang melakukan pendaftaran mengenai tanah yang bersangkutan.
+
+29. Diisi nama lengkap, tanda tangan dan materai sesuai ketentuan yang berlaku.
+
+30. Diisi kalau diperlukan dengan menyebutkan kapasitas pihak yang menyetujui (missal “suami” atau “istri”), dan nama lengkap serta tanda tangan.
+
+31. Diisi nama lengkap dan tanda tangan.
+
+32. Diisi dengan nama lengkap, tanda tangan dan cap jabatan, PPAT.
+
+Lampiran 17
+
+> **AKTA TUKAR MENUKAR**
+>
+> **No : ........../.........** 1)
+>
+> *Lembar Pertama/Kedua* 2)
+>
+> Pada hari ini,  tanggal(  ) bulan  tahun  (  ) 3) hadir di hadapan saya  4) yang berdasar Surat Keputusan .  tanggal  nomor  5) Diangkat/ditunjuk sebagai Pejabat Pembuat Akta Tanah, yang selanjutnya disebut PPAT, yang dimaksud dalam Pasal 7 Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah, dengan daerah kerja .  6) dan berkantor di .  7) dengan dihadiri oleh saksi-saksi yang saya kenal dan akan disebut pada bagian akhir akta ini : -------- 8)
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> Para penghadap dikenal oleh saya/Penghadap .  saya kenal dan yang lain diperkenalkan olehnya kepada saya/Para penghadap diperkenalkan kepada saya oleh saksi pengenal yang akan disebutkan pada akhir akta ini. ------------------------------------- 9)
+>
+> Para penghadap dengan akta ini menerangkan, bahwa mereka telah mengadakan tukar menukar : ------------------------------------
+>
+> Satu/............ hak atas tanah dan Hak Milik Atas Satuan Rumah Susun----------------------------------------------------------------------------------------------------------------------------------------- 10) kepunyaan Pihak pertama, yaitu : -------------------------------------
+>
+> • Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai : ---------------------- 11) Nomor  11a) atas sebidang tanah sebagaimana diuraikan dalam Surat Ukur/Gambar Situasi tanggal  No  11b) seluas  M² (  meter persegi) 11c) dengan Nomor Identifikasi Bidang Tanah (NIB) :  11d)
+>
+> – terletak di : ------------------------------------------------- 11e)
+>
+> – Propinsi :
+>
+> – Kabupaten/Kotamadya :
+>
+> – Kecamatan :
+>
+> – Desa/Kelurahan :
+>
+> – Jalan :
+>
+> • Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai : --------- 12) atas sebagian tanah Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai Nomor  12a) dengan Nomor Identifikasi Bidang tanah (NIB)12b) yaitu seluas kurang lebih  M2  .(  meter persegi) 12c), dengan batas-batas : -------12d)
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> sebagaimana diuraikan dalam Surat Ukur/peta tanggal  Nomor  yang dilampirkan pada akta ini 12e). ---------------------
+>
+> – terletak di : -------------------------------------------------------- 12f)
+>
+> – Propinsi :
+>
+> – Kabupaten/Kotamadya :
+>
+> – Kecamatan :
+>
+> – Desa/Kelurahan :
+>
+> – Jalan :
+>
+> • Hak Milik atas sebidang tanah : ---------------------------- 13) Persil Nomor  Blok  Kohir Nomor  13a) seluas kurang lebih  M² (  eter persegi) 13b), dengan batas-batas : --------------------------- 13c)
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> sebagaimana diuraikan dalam peta tanggal  Nomor  yang dilampirkan pada akhir akta ini 13d).------ beradasarkan alat-alat bukti berupa : -------------------- 13e)
+>
+> .
+>
+> .
+>
+> .
+>
+> – terletak di : -------------------------------------------------- 13f)
+>
+> – Propinsi :
+>
+> – Kabupaten/Kotamadya :
+>
+> – Kecamatan :
+>
+> – Desa/Kelurahan :
+>
+> – Jalan :
+>
+> • Hak Milik Atas Satuan Rumah Susun : ----------------- 14) Nomor  14a)
+>
+> – terletak di : ------------------------------------------------- 14b)
+>
+> – Propinsi :
+>
+> – Kabupaten/Kotamadya :
+>
+> – Kecamatan :
+>
+> – Desa/Kelurahan :
+>
+> – Jalan :
+>
+> • Hak  15)
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> ------------------------------- dengan : ----------------------------------
+>
+> Satu/............ hak atas tanah dan Hak Milik Atas Satuan Rumah Susun 16) kepunyaan Pihak Kedua, yaitu : ------------------
+>
+> • Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai : ------------------------ 17) Nomor  17a) atas sebidang tanah sebagaimana diuraikan dalam Surat Ukur/Gambar Situasi tanggal  Nomor  17b) seluas  M² (  meter persegi)17c) dengan Nomor Identifikasi Bidang Tanah (NIB)  17d)
+>
+> – terletak di : -------------------------------------------------- 17e)
+>
+> – Propinsi :
+>
+> – Kabupaten/Kotamadya :
+>
+> – Kecamatan :
+>
+> – Desa/Kelurahan :
+>
+> – Jalan :
+>
+> • Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai : 18) atas sebagian tanah Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai Nomor  18a) dengan Nomor Identifikasi Bidang tanah (NIB)18b) yaitu seluas kurang lebih  M2 (  meter persegi) 18c), dengan batas-batas : ---------18d)
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> .
+>
+> sebagaimana diuraikan dalam Surat Ukur/peta tanggal  Nomor  yang dilampirkan pada akhir akta ini 18e).-------
+>
+> – terletak di : ------------------------------------------------- 18f)
+>
+> – Propinsi :
+>
+> – Kabupaten/Kotamadya :
+>
+> – Kecamatan :
+>
+> – Desa/Kelurahan :
+>
+> – Jalan :
+>
+> • Hak Milik atas sebidang tanah : --------------------------- 19) Persil Nomor  Blok  Kohir Nomor  19a)
+
+> seluas kurang lebih ...... M² (...... .meter persegi) 19b), dengan batas-batas : ............... 19c)
+>
+> .....
+>
+> sebagaimana diuraikan dalam peta tanggal ...... Nomor ...... yang dilampirkan pada akhir akta ini 19d). beradasarkan alat-alat bukti berupa : ............................................................ 19e)
+>
+> ...
+>
+> terletak di : ........................................................ 19f)
+>
+> Propinsi :
+>
+> Kabupaten/Kotamadya :
+>
+> Kecamatan :
+>
+> Desa/Kelurahan :
+>
+> Jalan :
+>
+> • Hak Milik Atas Satuan Rumah Susun : ................. 20)
+>
+> Nomor ...... 20a)
+>
+> terletak di : ....................................................... 20b)
+>
+> Propinsi :
+>
+> Kabupaten/Kotamadya :
+>
+> Kecamatan :
+>
+> Desa/Kelurahan :
+>
+> Jalan :
+>
+> • Hak ...... 21)
+>
+> .......
+>
+> Tukar menukar ini meliputi pula : ....................................... 22)
+>
+> ......
+>
+> selanjutnya semua yang diuraikan di atas dalam akta ini disebut “Obyek Tukar Menukar”.
+>
+> Selanjutnya para penghadap menerangkan :
+>
+> a. bahwa tukar menukar ini telah terjadi dengan tambahan berupa uang yang dibayarkan oleh Pihak Pertama kepada Pihak Kedua sebanyak ...... 23),
+>
+> b. bahwa tambahan uang tersebut di atas telah diterima penuh oleh Pihak Kedua, dan untuk penerimaan itu akta ini berlaku pula sebagai tanda penerimaannya;
+>
+> c. bahwa tukar menukar ini dilakukan dengan syarat-syarat seperti berikut :
+>
+> ### Pasal 1
+>
+> Mulai hari ini para penghadap masing-masing telah menerima penyerahan obyek tukar menukar sebagai penukaran dari hak kepunyaannya semula dan segala keuntungan yang didapat dari dan segala kerugian/beban atas obyek tukar menukar tersebut menjadi hak/beban pihak yang menerimanya masing-masing.
+>
+> ### Pasal 2
+>
+> -Kedua pihak satu sama lain saling menjaminkan bahwa obyek tukar menukar tersebut tidak tesangkut dalam suatu sengketa, bebas dari sitaan, tidak terikat sebagai jaminan untuk sesuatu utang yang tidak tercatat dalam sertipikat, dan bebas dari beban-beban lainnya berupa apapun.
+>
+> ### Pasal 3
+>
+> Mengenai tukar menukar ini telah diperoleh ijin pemindahan hak dari ...... tanggal ...... Nomor ...... 24)
+>
+> ### Pasal 4
+>
+> Pihak Kedua dengan ini menyatakan bahwa dengan tukar menukar ini, kepemilikannya tidak melebihi ketentuan maksimum penguasaan tanah menurut ketentuan perundang-undangan yang berlaku sebagaimana tercantum dalam pernyataan tanggal ...... 25)
+>
+> ### Pasal ...... 26)
+>
+> Dalam hal terdapat perbedaan luas tanah yang menjadi obyek tukar menukar dalam akta ini dengan hasil pengukuran oleh instansi Badan Pertanahan Nasional, maka para pihak akan menerima hasil pengukuran instansi Badan Pertanahan Nasional tersebut dengan tidak memperhitungkan kembali nilai tukar menukar dan tidak akan saling mengadakan gugatan.
+>
+> ### Pasal ...... 27)
+>
+> ......
+>
+> ### Pasal ...... 28)
+>
+> Kedua belah pihak dalam hal ini dengan segala akibatnya memilih tempat kediaman hukum yang umum dan tidak berubah pada Kantor Panitera Pengadilan Negeri ...... 29)
+>
+> ### Pasal ...... 30)
+>
+> Biaya pembuatan akta ini, uang saksi dan segala biaya mengenai peralihan hak dibayar oleh kedua pihak masing-masing untuk separoh bagian. 31)
+>
+> Akhirnya hadir juga di hadapan saya, dengan dihadiri oleh saksi-saksi yang sama dan akan disebutkan pada akhir akta ini : .... 32)
+>
+> .....
+>
+> yang menerangkan telah mengetahui apa yang diuraikan di atas dan menyetujui tukar menukar dalam akta ini.
+>
+> Demikianlah akta ini dibuat dihadapan para pihak dan : ............. 33)
+>
+> ......
+>
+> sebagai saksi-saksi dan setalah dibacakan serta dijelaskan, maka sebagai bukti kebenaran pernyataan yang dikemukakan oleh Pihak Pertama dan Pihak Kedua tersebut di atas, akta ini ditandatangani/cap ibu jari 34) oleh Pihak Pertama, Pihak Kedua, para saksi dan saya, PPAT, sebanyak ...... (......) 35) rangkap terdiri dari 1 (satu) rangkap lembar pertama disimpan di kantor saya, dan ...... (......) 36) rangkap lembar kedua disampaikan kepada Kepala Kantor Pertanahan Kabupaten/Kotamadya ...... 37) untuk keperluan pendaftaran peralihan hak akibat tukar menukar dalam akta ini.
+>
+> | Pihak Pertama | Pihak Kedua |
+> | --- | --- |
+> | ................................. | ................................. 38) |
+> | Persetujuan ................... | Persetujuan ................... |
+> | ................................. | ................................. 39) |
+> | Saksi | Saksi |
+> | ................................. | ................................. 40) |
+>
+> Pejabat Pembuat Akta Tanah
+>
+> ............... 41)
+
+**PEDOMAN PENGISIAN FORMULIR AKTA TUKAR MENUKAR**
+
+**III. Umum**
+
+1 Tiap akta dapat digunakan untuk pembuktian tukar menukar beberapa hak atas tanah atau Hak Milik Atas Satuan Rumah Susun. Akta asli terdiri dari lembar pertama dan lembar kedua. Lembar pertama dibuat 1 rangkap dan disimpan oleh PPAT dan lembar kedua dibuat sebanyak hak atas tanah atau Hak Milik atas Satuan Rumah Susun yang dipertukarkan dan dikirim ke Kantor Pertanahan yang wilayah kerjanya meliputi letak tanah atau Satuan Rumah Susun yang bersangkutan untuk keperluan pendaftaran peralihan hak. Kepada para pihak diberikan salinnnya yang bermaterai cukup yang masing-masing ditanda tangani oleh para pihak, para saksi dan PPAT. Salinan yang hanya ditanda tangani oleh PPAT dibuat secukupnya menurut keperluan.
+
+2. Tempat/bagian formulir akta yang sudah disediakan yang tidak dipergunakan harus dicoret/ditutup dengan garis penuh. Kata-kata yang tidak diperlukan dicoret.
+
+3. Penggantian dan perbaikan kata yang dicoret dan tambahan kata-kata yang diperlukan dapat dilakukan di ruang kosong (margin) lembaran akta, penambahan kalimat dapat pula dilakukan pada lembar kertas yang ditambahkan pada akta apabila hal itu diperlukan.
+
+4. Walaupun menurut pasal 31 ayat (2) Undang-undang No.1/1974 tetang Perkawinan, masing-masing pihak baik suami maupun istri, berhak (cakap) untuk melakukan perbuatan hukum, tetapi hendaklah PPAT memperhatikan dengan sungguh-sungguh jika obyek tukar menukar tersebut merupakan harta campur suami istri. Menurut ketentuan dalam pasal 36 ayat (1) Undang-undang tersebut, suami atau istri masing-masing berhak memindahtangankannya, tetapi saling memerlukan persetujuan satu sama lain. Persetujuan ini dapat diberikan secara tertulis dan dilekatkan pada akta yang disimpan oleh PPAT atau secara lisan dengan bersama-sama menghadap PPAT.
+
+**IV. Pengisian ruang akta yang diberi nomor**
+
+1. Disediakan untuk mengisi nomor urut akta dalam tahun berjalan, sedangkan dibelakang garis miring (/) tahun pembuatan akta.
+
+2. Coret sesuai keperluan.
+
+3. Diisi hari, tanggal, bulan, dan tahun pembuatan aktanya.
+
+4. Diisi nama lengkap PPAT.’
+
+5. Diisi dengan dasar hukum kewenangan PPAT. Untuk itu diisikan jabatan dari pejabat yang mengeluarkan keputusan pengangkatan/penunjukan PPAT yang bersangkutan, dan nomor serta tanggalnya.
+
+6. Sebutkan daerah kerja PPAT sesuai pengangkatan, sedangkan bagi PPAT Sementara (Camat, Kepala Desa yang karena jabatannya ditunjuk untuk melaksanakan tugas Pejabat Pembuat Akta Tanah), wilayah kerjanya adalah wilayah Kecamatan atau Desanya.
+
+7. Diisi alamat lengkap letak kantor PPAT.
+
+8. Disediakan untuk komparisi, yang memuat juga kapasitas dan kewenangan para pihak dalam pembuatan akta yang bersangkutan. Identitas para pihak harus diperhatikan dengan sungguh-sungguh, demikian pula surat-surat/dasar hukum yang menjadi landasan tindakan hukumnya. Sebutkan tanda pengenal atau identitas dirinya (Kartu Tanda Penduduk, Paspor, dsb). Sebutkan juga persetujuan/izin yang dinyatakan tertulis yang menyangkut kapasitas dan kewenangan yang bersangkutan, apabila hal tersebut diperlukan menurut ketentuan yang berlaku.
+
+Keterangan mengenai Pihak Pertama :
+
+a. Diisi : nama lengkap sesuai dengan yang tercantum di dalam dokumen yang dijadikan bukti hak atau di dalam bukti identitasnya dengan tidak mengggunakan singkatan termasuk gelarnya, tanggal lahir (kalau tidak diketahui cantumkan umurnya dengan menyebutkan bahwa tanggal lahirnya tidak diketahui), kewarganegaraan, pekerjaan, tempat tinggal, dan keterangan lain yang dianggap perlu.
+
+b. Jika penghadap bukan pemilik obyek tukar menukar dan hanya bertindak selaku kuasa/dalam jabatan dari orang/badan hukum/instansi yang diwakilinya, maka kualitas/dasar hukum dari tindakannya harus disebutkan secara jelas;
+
+Surat kuasa yang tidak otentik harus dilekatkan/dijahitkan pada akta yang yang disimpan oleh PPAT dan harus disebutkan dalam aktanya.
+
+Demikian pula nama-nama orang/badan hukum/instansi yang diwakilinya diuraikan secara lengkap;
+
+c. Apabila pemilik obyek tukar menukar tidak cakap melakukan perbuatan hukum, maka bagi mereka yang warga negara Indonesia diwakili oleh wali/pengampu, dan bagi mereka yang tunduk pada hukum Perdata Barat diperlukan juga persetujuan Pengadilan Negeri setempat.
+
+d. Sebutkan persetujuan yang diperlukan, misalnya persetujuan istri/suami mengenai harta campur.
+
+Kemudian ditutup pada garis baru dengan :
+
+“selaku Pihak Pertama”.
+
+Keterangan mengenai Pihak Kedua :
+
+Cara pengisian sama dengan yang dijelaskan untuk Pihak Pertama di atas.
+
+Kemudian ditutup pada garis baru dengan :
+
+“selaku Pihak Kedua”
+
+9 Bagian ini disediakan untuk pernyataan bahwa PPAT mengenal para penghadap, baik karena sudah kenal sebelumnya, maupun diperkenalkan oleh salah satu yang hadir (penghadap atau saksi).
+
+Dalam hal para penghadap dikenal PPAT maka bagian kalimat sesudah “dikenal oleh saya /” dicoret.
+
+Dalam hal hanya satu penghadap yang dikenal PPAT dan yang lainnya diperkenalkan kepadanya oleh penghadap tersebut, maka bagian kalimat sebelum “penghadap.....” dan sesudah “Olehnya kepada saya” dihapus.
+
+Dalam hal para penghadap tidak ada yang dikenal oleh PPAT, maka diperlukan saksi yang mengenal salah satu penghadap dan bagian kalimat sebelum “Para penghadap diperkenalkan kepada saya” dihapus.
+
+10. Diisi dan dicoret seperlunya untuk menunjukkan jumlah dan jenis hak Pihak Pertama yang dijadikan obyek tukar menukar.
+
+**11 s/d 15 disediakan untuk menguraikan rincian dari setiap hak Pihak pertama yang dipertukarkan :**
+
+11. Bagian ini diisi apabila hak Pihak yang dipertukarkan meliputi hak atas tanah yang sudah terdaftar. Coret sesuai keperluan. Apabila yang dipertukarkan berupa sebagian dari suatu hak bersama yang sudah disertipikatkan secara tersendiri, maka di depan nama hak disisipkan kata-kata “satu per x”, di mana “x” merupakan bagian hak bersama yang dipunyai Pihak Pertama sebagaimana tersebut dalam sertipikatnya.
+
+11a. Diisi nomor hak atas tanah sebagaimana tercantum dalam sertipikat.
+
+11b. Diisi tanggal dan Nomor Gambar Situasi atau Surat Ukur dalam sertipikat yang bersangkutan.
+
+11c. Diisi angka luas tanah sebagaimana tercantum dalam sertipikat.
+
+11d. Diisi NIB, apabila NIB tersebut sudah ada dan tercantum dalam sertipikat.
+
+11e. Diisi letak tanah sebagaimana tercantum dalam sertipikat. Apabila nama jalan tidak tercantum dalam sertipikat, maka ruang untuk nama jalan dikosongkan.
+
+12. Bagian ini diisi apabila hak Pihak Pertama yang dipertukarkan meliputi hak atas sebagian dari bidang tanah yang sudah terdaftar.
+
+12a. Diisi nomor hak atas tanah sebagaimana tercantum dalam sertipikat.
+
+12b. Diisi NIB tanah asal, apabila NIB itu sudah ada dan tercantum dalam sertipikat.
+
+12c. Diisi luas bidang tanah yang haknya dipertukarkan (yang merupakan sebagian saja dari tanah hak yang bersangkutan).
+
+12d. Diisi batas-batas bidang tanah yang haknya dipertukarkan.
+
+12e. Diisi dengan identifikasi dari gambar bidang tanah yang haknya dipertukarkan berupa surat ukur (kalau sudah dibuat), atau berupa peta yang dibuat di atas kertas tersendiri yang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak, para saksi dan PPAT yang bersangkutan dan dilampirkan pada akta.
+
+12f. Diisi letak tanah yang haknya dipertukarkan
+
+13. Bagian ini diisi apabila hak Pihak Pertama yang dipertukarkan meliputi Hak Milik yang belum terdaftar (bekas Hak Milik adat).
+
+13a. Diisi dengan identitas tanah yang bersangkutan, yaitu nomor persil, blok dan nomor kohir. Nomor ini dapat diambilkan dari nomor Surat Pajak Bumi (petuk/girik/kekitir/leter C/verponding Indonesia/segel) dan surat bukti hak milik adat lainnya.
+
+13b. Diisi dengan luas tanah yang haknya dipertukarkan.
+
+13c. Diisi dengan penyebutan batas-batas tanah yang bersangkutan. Penyebutan batas-batas ini dapat dilengkapi dengan satu peta yang dibuat di kertas tersendiri, yang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak, para saksi, dan PPAT yang bersangkutan.
+
+13d. Diisi dengan identitas peta yang dimaksud angka 13c.
+
+13e. Diisi alat bukti kepemilikan Hak Atas Tanah-nya sesuai dengan ketentuan dalam PP 24 Tahun 1997 dan peraturan pelaksanaannya.
+
+13f. Diisi dengan letak tanah yang bersangkutan.
+
+14. Bagian ini diisi apabila Pihak Pertama yang dipertukarkan meliputi Hak Milik Atas Satuan Rumah Susun.
+
+14a. Diisi dengan nomor Hak Milik Atas Satuan Rumah Susun sebagaimana tercantum dalam sertipikat.
+
+14b. Diisi dengan letak Satuan Rumah Susun yang bersangkutan.
+
+15. Diisi apabila diperlukan, yaitu apabila hak Pihak Pertama yang dipertukarkan meliputi 2 hak atau lebih yang jenisnya sama, sehingga ruang untuk menguraikannnya (nomor 11 s/d 14) sudah terisi. Apabila masih ada hak lain kepunyaan Pihak Pertama yang akan dipertukarkan dalam akta ini, maka penyebutannya dapat ditambahkan dengan kertas tersendiri yang ditambahkan pada lembaran akta.
+
+**16 s/d 21 Disediakan untuk menunjukkan jumlah dan jenis hak Pihak kedua yang dipertukarkan dan untuk menguraikan rincian hak atau hak-hak tersebut. Pengisiannya seperti pengisian nomor 10 s/d 15.**
+
+22. Diisi jika tukar menukar hak meliputi juga bangunan dan tanaman yang ada di atas tanah. Disebutkan secara jelas keterangan mengenai tanaman dan bangunan tersebut.
+
+23. Apabila nilai obyek tukar menukar kepunyaan Pihak Kedua lebih besar dari pada kepunyaan pihak Pertama dan untuk penukaran tersebut diperlukan tambahan berupa uang, maka diisi jumlah uang tambahan tersebut.
+
+24. Apabila untuk pemindahan hak yang dipertukarkan diperlukan izin menurut ketentuan yang berlaku, maka ruang ini diisi pejabat pemberi izin serta tanggal dan nomor izinnya. Dicoret apabila izin tersebut tidak diperlukan. Nomor pasal-pasal berikutnya disesuaikan.
+
+25. Diisi tanggal Pernyataan sebagaimana disyaratkan dalam pasal 95 Peraturan Menteri Negara Agraria/Kepala Badan Pertanahan Nasional Nomor 3 tahun 1997.
+
+26. Pasal ini mengenai tanah yang disebut dalam nomor petunjuk 12c, 13b, 18c, dan 19b. wajib dicantumkan apa yang diperjanjikan para pihak jika luas tanah yang disebutkan dalam akta ini secara “kurang lebih” ternyata berbeda dengan hasil pengukuran oleh Badan Pertanahan Nasional.
+
+27. Disediakan untuk menambah syarat-syarat tukar menukar jika dipandang perlu, asalkan tidak bertentangan dengan ketentuan peraturan perundang-undangan yang berlaku.
+
+28. Nomor pasal disesuaikan.
+
+29. Untuk pemilihan domisili, lazimnya di Kantor Panitera Pengadilan Negeri di Kabupaten/Kotamadya yang wilayah kerjanya meliputi daerah kerja PPAT yang bersangkutan.
+
+30. Nomor pasal disesuaikan.
+
+31. Untuk menjelaskan atas beban siapa segala biaya pembuatan akta ini, uang saksi dan sebagainya.
+
+32. Diisi dengan nama dan identitas orang yang diperlukan persetujuannya untuk memenuhi kapasitas dan kewenangan para pihak, apabila orang tersebut hadir untuk memberikan persetujuan itu. Dalam hal persetuan diperoleh secara tertulis, pencantumannya dilakukan di Komparisi. Lihat petunjuk Isisan nomor 8 dan Petunjuk Umum angka 4.
+
+33. Untuk menguraikan secara lengkap keterangan mengenai para saksi : nama, umur, kewarganegaraan, pekerjaan dan tempat tinggal.
+
+34. Cap ibu jari yang dimaksud ialah ibu jari tangan kiri.
+
+35. Diisi banyaknya rangkap akta asli yang dibuat. Akta asli terdiri dari lembar pertama yang dibuat 1 rangkap dan disimpan di Kantor PPAT, dan lembar kedua yang dibuat sebanyak hak yang dipertukarkan yang disampaikan kepada Kepala Kantor Pertanahan Kabupaten/Kotamadya letak tanah atau rumah susun yang haknya dipertukarkan untuk keperluan pendaftaran peralihan hak.
+
+36. Diisi banyaknya akta asli lembar kedua yang dibuat.
+
+37. Diisi dengan Kantor Pertanahan atau Kantor-kantor Pertanahan yang berwenang melakukan pendaftaran peralihan hak atas tanah atau Hak Milik atas Satuan Rumah Susun yang dipertukarkan.
+
+38. Diisi nama lengkap, tanda tangan dan materai sesuai ketentuan yang berlaku.
+
+39. Diisi kalau diperlukan dengan menyebutkan kapasitas pihak yang menyetujui (misalnya “suami” atau “istri”), dan nama lengkap serta tanda tangan.
+
+40. Diisi nama lengkap dan tanda tangan.
+
+41. Diisi dengan nama lengkap, tanda tangan dan cap jabatan PPAT.
+
+Lampiran 18
+
+> **AKTA HIBAH**
+>
+> **No : ........../.........** 1)
+>
+> *Lembar Pertama/Kedua* 2)
+>
+> Pada hari ini, .......... tanggal ( .......... ) bulan .......... Tahun .......... ( .......... ) 3) hadir di hadapan saya .......... 4) yang berdasar Surat Keputusan .......... tanggal .......... nomor .......... 5) diangkat/ditunjuk sebagai Pejabat Pembuat Akta Tanah, yang selanjutnya disebut PPAT, yang dimaksud dalam Pasal 7 Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah, dengan daerah kerja .......... 6) dan berkantor di .......... 7) dengan dihadiri oleh saksi-saksi yang saya kenal dan akan disebut pada bagian akhir akta ini : .......... 8)
+>
+> .................................
+>
+> Para penghadap dikenal oleh saya/Penghadap .......... saya kenal dan yang lain diperkenalkan olehnya kepada saya/Para penghadap diperkenalkan kepada saya oleh saksi pengenal yang akan disebutkan pada akhir akta ini. .......... 9)
+>
+> Pihak Pertama menerangkan dengan ini menghibahkan kepada Pihak Kedua, dan Pihak Kedua menerangkan dengan ini menerima hibah dari Pihak Pertama yaitu : ..........................
+>
+> • Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai : .......... 10) Nomor .......... 10a) atas sebidang tanah sebagaimana diuraikan dalam Surat Ukur/Gambar Situasi tanggal .......... Nomor .......... 10b) seluas .......... M² ( .......... meter persegi) 10c) dengan Nomor Identifikasi Bidang Tanah (NIB) .......... 10d)
+>
+> • Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai : .......... 11) atas sebagian tanah Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai Nomor .......... 11a) dengan Nomor Identifikasi Bidang tanah (NIB) 11b) yaitu seluas kurang lebih .......... M2 ( .......... meter persegi) 11c), dengan batas-batas : .......... 11d)
+>
+> .................................
+>
+> sebagaimana diuraikan dalam Surat Ukur/peta tanggal .......... Nomor .......... yang dilampirkan pada akhir akta ini 11e).
+>
+> • Hak Milik atas sebidang tanah : .......... 12) Persil Nomor .......... Blok .......... Kohir Nomor .......... 12a) seluas kurang lebih .......... M² ( .......... meter persegi) 12b), dengan batas-batas : .......... 12c)
+>
+> .................................
+>
+> sebagaimana diuraikan dalam peta tanggal .......... Nomor .......... yang dilampirkan pada akhir akta ini 12d). beradasarkan alat-alat bukti berupa : .......... 12e)
+>
+> .................................
+>
+> • Hak Milik Atas Satuan Rumah Susun : .......... 13) Nomor .......... 13a)
+>
+> terletak di : .......... 14)
+>
+> Propinsi :
+>
+> Kabupaten/Kotamadya :
+>
+> Kecamatan :
+>
+> Desa/Kelurahan :
+>
+> Jalan :
+>
+> Hibah ini meliputi pula : .......... 15)
+>
+> .................................
+>
+> selanjutnya semua yang diuraikan di atas dalam akta ini disebut “Obyek Hibah”.
+>
+> Pihak Pertama dan Pihak Kedua menerangkan bahwa hibah ini dilakukan dengan syarat-syarat sebagai berikut :
+>
+> ### Pasal 1
+>
+> Mulai hari ini obyek hibah yang diuraikan dalam akta ini telah menjadi milik Pihak Kedua dan karenanya segala keuntungan yang didapat dari, dan segala kerugian/beban atas obyek hibah tersebut diatas menjadi hak/beban Pihak Kedua.
+>
+> ### Pasal 2
+>
+> Obyek hibah tersebut diterima oleh Pihak Kedua menurut keadaannya sebagaimana didapatinya pada hari ini dan Pihak Kedua dengan ini menyatakan tidak akan mengadakan segala tuntutan mengenai kerusakan dan/atau cacat yang tampak dan/atau tidak tampak.
+>
+> ### Pasal 3
+>
+> Mengenai hibah ini telah diperoleh ijin pemindahan hak dari .......... tanggal .......... Nomor .......... 16)
+>
+> ### Pasal 4
+>
+> Pihak Kedua dengan ini menyatakan bahwa dengan hibah ini kepemilikan tanahnya tidak melebihi ketentuan maksimum penguasaan tanah menurut ketentuan perundang-undangan yang berlaku sebagaimana tercantum dalam pernyataan tanggal .......... 17)
+>
+> ### Pasal 5 18)
+>
+> Dalam hal terdapat perbedaan luas tanah yang menjadi obyek hibah dalam akta ini dengan hasil pengukuran oleh instansi Badan Pertanahan Nasional, maka para pihak akan menerima hasil pengukuran instansi Badan Pertanahan Nasional tersebut.
+>
+> ### Pasal .......... 19)
+>
+> .................................
+>
+> ### Pasal .......... 20)
+>
+> Kedua belah pihak dalam hal ini dengan segala akibatnya memilih tempat kediaman hukum yang umum dan tidak berubah pada Kantor Panitera Pengadilan Negeri .......... 21)
+>
+> ### Pasal .......... 22)
+>
+> Biaya pembuatan akta ini, uang saksi dan segala biaya peralihan hak ini dibayar oleh .......... 23)
+>
+> Akhirnya hadir juga di hadapan saya, dengan dihadiri oleh saksi-saksi yang sama dan akan disebutkan pada akhir akta ini : .......... 24)
+>
+> .................................
+>
+> yang menerangkan telah mengetahui apa yang diuraikan di atas dan menyetujui hibah dalam akta ini.
+>
+> Demikianlah akta ini dibuat dihadapan para pihak dan : .......... 25)
+>
+> .................................
+>
+> sebagai saksi-saksi dan setalah dibacakan serta dijelaskan, maka sebagai bukti kebenaran pernyataan yang dikemukakan oleh Pihak Pertama dan Pihak Kedua tersebut di atas, akta ini ditandatangani/cap ibu jari 26) oleh Pihak Pertama, Pihak Kedua, para saksi dan saya, PPAT, sebanyak 2 (dua) rangkap asli, yaitu 1 (satu) rangkap lembar pertama disimpan di kantor saya, dan 1(satu) rangkap lembar kedua disampaikan kepada Kepala Kantor Pertanahan Kabupaten/Kotamadya .......... 27) untuk keperluan pendaftaran peralihan hak akibat hibah dalam akta ini.
+>
+> Pihak Pertama                      Pihak Kedua
+>
+> .................................                      ...................... 28)
+>
+> Persetujuan ................. 29)
+>
+> .................................
+>
+> Saksi                      Saksi
+>
+> .................................                      ................................. 30)
+>
+> Pejabat Pembuat Akta Tanah
+>
+> .............................. 31)
+
+**PEDOMAN PENGISIAN FORMULIR AKTA HIBAH**
+
+**I. Umum**
+
+1. Tiap akta hanya digunakan untuk pembuktian hibah hak atas satu bidang tanah atau sebagian dari satu bidang tanah, satu Hak Milik Atas Satuan Rumah Susun, atau satu bagian dari hak bersama yang sudah terdaftar tersendiri. Akta asli dibuat 2 rangkap, yaitu lembar pertama dibuat 1 rangkap disimpan oleh PPAT dan lembar kedua 1 rangkap dikirim ke Kantor Pertanahan untuk keperluan pendaftaran peralihan hak, dan kepada para pihak diberikan salinannya yang bermaterai cukup yang masing-masing ditanda tangani oleh para pihak, para saksi dan PPAT. Salinan yang hanya ditanda tangani oleh PPAT dibuat secukupnya menurut keperluan.
+
+2. Tempat/bagian formulir akta yang sudah disediakan yang tidak dipergunakan harus dicoret/ditutup dengan garis penuh. Kata-kata yang tidak diperlukan dicoret.
+
+3. Penggantian dan perbaikan kata yang dicoret dan tambahan kata-kata yang diperlukan dapat dilakukan di ruang kosong (margin) lembaran akta dan disahkan dengan paraf para penandatangan akta. Penambahan kalimat dapat pula dilakukan pada lembar kertas yang ditambahkan pada akta, dengan mencantumkan nomor akta disetiap halaman tambahan tersebut.
+
+4. Walaupun menurut pasal 31 ayat (2) Undang-undang No.1/1974 tetang Perkawinan, masing-masing pihak baik suami maupun istri, berhak (cakap) untuk melakukan perbuatan hukum, tetapi hendaklah PPAT memperhatikan dengan sungguh-sungguh jika obyek hibah tersebut merupakan harta bersama suami istri. Menurut ketentuan dalam pasal 36 ayat (1) Undang-undang tersebut, suami atau istri masing-masing berhak memindahtangankannya, tetapi saling memerlukan persetujuan satu sama lain. Persetujuan ini dapat diberikan secara tertulis dan dilekatkan pada akta yang disimpan oleh PPAT atau secara lisan dengan bersama-sama menghadap PPAT. 
+
+**II. Pengisian ruang akta yang diberi nomor**
+
+1. Disediakan untuk mengisi nomor urut akta dalam tahun berjalan, sedangkan dibelakang garis miring (/)tahun pembuatan akta.
+
+2. Coret sesuai keperluan.
+
+3. Diisi hari, tanggal, bulan, dan tahun pembuatan aktanya.
+
+4. Diisi nama lengkap PPAT.
+
+5. Diisi dengan dasar hukum kewenangan PPAT. Untuk itu diisikan jabatan dari pejabat yang mengeluarkan keputusan pengangkatan/penunjukan PPAT yang bersangkutan, dan nomor serta tanggalnya.
+
+6. Sebutkan daerah kerja PPAT sesuai pengangkatan, sedangkan bagi PPAT Sementara (Camat, Kepala Desa yang karena jabatannya ditunjuk untuk melaksanakan tugas Pejabat Pembuat Akta Tanah), wilayah kerjanya adalah wilayah Kecamatan atau Desanya.
+
+7. Diisi alamat lengakap letak kantor PPAT.
+
+8. Disediakan untuk komparisi, yang memuat juga kapasitas dan kewenangan para pihak dalam pembuatan akta yang bersangkutan. Identitas para pihak harus diperhatikan dengan sungguh-sungguh, demikian pula surat-surat/dasar okum yang menjadi landasan tindakan hukumnya. Sebutkan tanda pengenal atau identitas dirinya (Kartu Tanda Penduduk, Paspor, dsb). Sebutkan juga persetujuan/izin yang dinyatakan tertulis yang menyangkut kapasitas dan kewenangan yang bersangkutan, apabila hal tersebut diperlukan menurut ketentuan yang berlaku.
+
+Keterangan mengenai Pihak Pertama :
+
+a. Diisi : nama lengkap sesuai dengan yang tercantum di dalam dokumen yang dijadikan bukti hak atau di dalam bukti identitasnya dengan tidak menggunakan singkatan termasuk gelarnya, tanggal lahir (kalau tidak diketahui cantumkan umurnya dengan menyebutkan bahwa tanggal lahirnya tidak diketahui), kewarganegaraan, pekerjaan, tempat tinggal, dan keterangan lain yang dianggap perlu.
+
+b. Jika penghadap bukan pemilik obyek hibah beli dan hanya bertindak selaku kuasa/dalam jabatan dari orang/badan hukum/instansi yang diwakilinya, maka kualitas/dasar hukum dari tindakannya harus disebutkan secara jelas;
+
+Surat kuasa yang tidak otentik harus dilekatkan/dijahitkan pada akta yang yang disimpan oleh PPAT dan harus disebutkan dalam aktanya.
+
+Demikian pula nama-nama orang/badan okum/instansi yang diwakilinya diuraikan secara lengkap;
+
+c. Apabila pemilik obyek hibah tidak cakap melakukan perbuatan hukum, maka bagi mereka yang warga negara Indonesia diwakili oleh wali/pengampu, dan bagi mereka yang tunduk pada hukum Perdata Barat diperlukan juga persetujuan Pengadilan Negeri setempat.
+
+d. Sebutkan persetujuan yang diperlukan, misalnya persetujuan istri/suami mengenai harta campur.
+
+Kemudian ditutup pada garis baru dengan :
+
+“selaku Pemberi Hibah, selanjutnya disebut Pihak Pertama”.
+
+Keterangan mengenai Penerima Hibah/Pihak Kedua :
+
+Cara pengisian sama dengan yang dijelaskan untuk Pemberi Hibah/Pihak Pertama di atas.
+
+Kemudian ditutup pada garis baru dengan :
+
+“selaku Penerima Hibah, selanjutnya Pihak Kedua”.
+
+9. Bagian ini disediakan untuk pernyataan bahwa PPAT mengenal para penghadap, baik karena sudah kenal sebelumnya, maupun diperkenalkan oleh salah satu yang hadir (penghadap atau saksi).
+
+Dalam hal para penghadap dikenal oleh PPAT, maka bagian kalimat sesudah “dikenal oleh saya /” dicoret.
+
+Dalam hal hanya satu penghadap yang dikenal PPAT dan yang lainnya diperkenalkan kepadanya oleh penghadap tersebut, maka bagian kalimat sebelum “penghadap.....” dan sesudah “olehnya kepada saya” dihapus.
+
+Dalam hal para penghadap tidak ada yang dikenal oleh PPAT, maka diperlukan saksi yang mengenal salah satu penghadap dan bagian kalimat sebelum “Para penghadap diperkenalkan kepada saya” dihapus.
+
+**10 s/d 13 : Uraian mengenai obyek hibah dalam nomor 10 s/d 13 harus dipilih salah satu. Bagian yang tidak dipilih dicoret.**
+
+10. Bagian ini diisi apabila yang dihibahkan adalah hak atas tanah yang sudah terdaftar. Coret sesuai keperluan.
+
+Apabila yang dihibahkan berupa sebagian dari suatu hak bersama yang sudah disertipikatkan secara tersendiri, maka di depan nama hak disisipkan kata-kata “satu per x”, di mana “x” merupakan bagian hak bersama yang
+
+dipunyai Penjual sebagaimana tersebut dalam sertipikatnya.
+
+10a. Diisi nomor hak atas tanah sebagaimana tercantum dalam sertipikat.
+
+10b. Diisi tanggal dan Nomor Gambar Situasi atau Surat Ukur dalam sertipikat yang bersangkutan.
+
+10c. Diisi angka luas tanah sebagaimana tercantum dalam sertipikat.
+
+10d. Diisi NIB, apabila NIB tersebut sudah ada dan tercantum dalam sertipikat.
+
+11. Bagian ini diisi apabila yang dihibahkan adalah hak atas sebagian dari bidang tanah yang sudah terdaftar. Coret sesuai keperluan.
+
+11a. Diisi nomor hak atas tanah sebagaimana tercantum dalam sertipikat.
+
+11b. Diisi NIB tanah asal, apabila NIB itu sudah ada dan tercantum dalam sertipikat.
+
+11c. Diisi luas bidang tanah yang haknya dihibahkan (yang merupakan sebagian saja dari tanah hak yang bersangkutan).
+
+11d. Diisi batas-batas bidang tanah yang haknya dihibahkan.
+
+11e. Diisi dengan identifikasi dari gambar bidang tanah yang haknya dihibahkan berupa surat ukur (kalau sudah dibuat), atau berupa peta yang dibuat di atas kertas tersendiri yang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak, para saksi dan PPAT yang bersangkutan dan dilampirkan pada akta.
+
+12. Bagian ini diisi apabila yang dihibahkan adalah Hak Milik yang belum terdaftar (bekas Hak Milik adat).
+
+12a. Diisi dengan identitas tanah yang bersangkutan, yaitu nomor persil, blok dan nomor kohir. Nomor ini dapat diambilkan dari nomor Surat Pajak Bumi (petuk/girik/kekitir/leter C/verponding Indonesia/segel) dan surat bukti hak milik adat lainnya.
+
+12b. Diisi dengan luas tanah yang haknya dihibahkan.
+
+12c. Diisi dengan penyebutan batas-batas yang haknya dihibahkan. Penyebutan batas-batas ini dapat dilengkapi dengan satu peta yang dibuat di kertas tersendiri, yang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak, para saksi, dan PPAT yang bersangkutan.
+
+12d. Diisi dengan identitas peta yang dimaksud angka 12c.
+
+12e. Diisi alat bukti kepemilikan Hak Atas Tanah-nya sesuai dengan ketentuan dalam PP 24 Tahun 1997 dan peraturan pelaksanaannya.
+
+13. Bagian ini diisi apabila yang dihibahkan adalah Hak Milik Atas Satuan Rumah Susun.
+
+13a. Diisi dengan nomor Hak Milik Atas Satuan Rumah Susun sebagaimana tercantum dalam sertipikat.
+
+14. Diisi dengan letak tanah atau Satuan Rumah Susun yang bersangkutan.
+
+15. Diisi jika hibah tersebut meliputi juga bangunan dan tanaman yang ada di atas tanah. Disebutkan secara jelas keterangan mengenai bangunan dan tanaman tersebut. Jika ada izin bangunan, sebutkan tanggal dan nomornya.
+
+16. Diisi pejabat pemberi ijin tanggal dan nomor keputusan, apabila izin tersebut diperlukan menurut ketentuan yang berlaku. Dicoret apabila izin tersebut tidak diperlukan. Nomor pasal-pasal berikutnya disesuaikan .
+
+17. Diisi tanggal Pernyataan sebagaimana disyaratkan dalam pasal 95 Peraturan Menteri Negara Agraria/Kepala Badan Pertanahan Nasional Nomor 3 tahun 1997.
+
+18. Pasal ini mengenai tanah yang disebut dalam nomor petunjuk 11c dan 12b. Wajib dicantumkan apa yang diperjanjikan para pihak jika luas tanah yang disebutkan dalam akta ini secara “kurang lebih” ternyata berbeda dengan hasil pengukuran oleh Badan Pertanahan Nasional.
+
+19. Disediakan untuk menambah syarat-syarat hibah jika dipandang perlu, asalkan tidak bertentangan dengan ketentuan peraturan perundang-undangan yang berlaku. Apabila diperlukan pasalnya dapat ditambah.
+
+20. Nomor pasal disesuaikan.
+
+21. Untuk pemilihan domisili, lazimnya di Kantor Panitera Pengadilan Negeri di Kabupaten/Kotamadya dari wilayah yang sama dengan Kantor Pertanahan tempat terdaftarnya hak atas tanah yang bersangkutan.
+
+22. Nomor pasal disesuaikan.
+
+23. Untuk menjelaskan atas beban siapa segala biaya pembuatan akta ini, uang saksi dan sebagainya.
+
+24. Diisi dengan nama dan identitas orang yang diperlukan persetujuannya untuk memenuhi kapasitas dan kewenangan Pihak Pertama, apabila orang tersebut hadir untuk memberikan persetujuan itu. Dalam hal persetuan diperoleh secara tertulis, pencantumannya dilakukan di Komparisi. Lihat petunjuk Isian nomor 8 dan Petunjuk Umum angka 4.
+
+25. Untuk menguraikan secara lengkap keterangan mengenai para saksi : nama, umur, kewarganegaraan, pekerjaan dan tempat tinggal.
+
+26. Cap ibu jari yang dimaksud ialah ibu jari tangan kiri.
+
+27. Diisi dengan Kantor Pertanahan yang berwenang melakukan pendaftaran mengenai hak yang dihibahkan.
+
+28. Diisi nama lengkap, tanda tangan dan materai sesuai ketentuan yang berlaku.
+
+29. Diisi kalau diperlukan dengan menyebutkan kapasitas pihak yang menyetujui (misalnya “suami” atau “istri”), dan nama lengkap serta tanda tangan.
+
+30. Diisi nama lengkap dan tanda tangan.
+
+31. Diisi dengan nama lengkap, tanda tangan dan cap jabatan PPAT.
+
+Lampiran 19
+
+> **AKTA PEMASUKAN KE DALAM PERUSAHAAN**
+>
+> **No : ........../.........** 1)
+>
+> *Lembar Pertama/Kedua* 2)
+>
+> Pada hari ini, .......... tanggal( .......... ) bulan .......... Tahun .......... ( .......... ) 3)
+>
+> hadir di hadapan saya .......... 4)
+>
+> yang berdasar Surat Keputusan .......... tanggal .......... nomor .......... 5) diangkat/ditunjuk sebagai Pejabat Pembuat Akta Tanah, yang selanjutnya disebut PPAT, yang dimaksud dalam Pasal 7 Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah, dengan daerah kerja .......... 6) dan berkantor di .......... 7) dengan dihadiri oleh saksi-saksi yang saya kenal dan akan disebut pada bagian akhir akta ini : .... 8)
+>
+> ..............................
+>
+> Para penghadap dikenal oleh saya/Penghadap .......... saya kenal dan yang lain diperkenalkan olehnya kepada saya/Para penghadap diperkenalkan kepada saya oleh saksi pengenal yang akan disebutkan pada akhir akta ini. 9)
+>
+> Pihak Pertama menerangkan dengan ini memasukkan sebagai penyertaan ke dalam Perseroan Terbatas .......... 10), dan Pihak Kedua menerangkan dengan ini menerima penyertaan Pihak Pertama tersebut, yaitu berupa :
+>
+> • Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai : .......... 11) Nomor .......... 11a) atas sebidang tanah sebagaimana diuraikan dalam Surat Ukur/Gambar Situasi tanggal .......... Nomor .......... 11b) seluas .......... M² ( .......... meter persegi) 11c) dengan Nomor Identifikasi Bidang Tanah (NIB) .......... 11d)
+>
+> terletak di : .......... 11e)
+>
+> Propinsi :
+>
+> Kabupaten/Kotamadya :
+>
+> Kecamatan :
+>
+> Desa/Kelurahan :
+>
+> Jalan :
+>
+> • Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai : .......... 12) atas sebagian tanah Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai Nomor .......... 12a) dengan Nomor Identifikasi Bidang tanah (NIB) 12b), yaitu seluas kurang lebih .......... M2 ( .......... meter persegi) 12c), dengan batas-batas : .......... 12d)
+>
+> ..............................
+>
+> sebagaimana diuraikan dalam Surat Ukur/peta tanggal .......... Nomor .......... yang dilampirkan pada akta ini 12e)
+>
+> terletak di : .......... 12f)
+>
+> Propinsi :
+>
+> Kabupaten/Kotamadya :
+>
+> Kecamatan :
+>
+> Desa/Kelurahan :
+>
+> Jalan :
+>
+> • Hak Milik atas sebidang tanah : .......... 13) Persil Nomor .......... Blok .......... Kohir Nomor .......... 13a) seluas kurang lebih .......... m² ( .......... meter persegi) 13b), dengan batas-batas : .......... 13c)
+>
+> ..............................
+>
+> sebagaimana diuraikan dalam peta tanggal .......... Nomor .......... yang dilampirkan pada akhir akta ini 13d).
+>
+> beradasarkan alat-alat bukti berupa : .......... 13e)
+>
+> ..............................
+>
+> terletak di : .......... 13f)
+>
+> Propinsi :
+>
+> Kabupaten/Kotamadya :
+>
+> Kecamatan :
+>
+> Desa/Kelurahan :
+>
+> Jalan :
+>
+> • Hak Milik Atas Satuan Rumah Susun : .......... 14) Nomor .......... 14a)
+>
+> terletak di : .......... 14b)
+>
+> Propinsi :
+>
+> Kabupaten/Kotamadya :
+>
+> Kecamatan :
+>
+> Desa/Kelurahan :
+>
+> Jalan :
+>
+> • Hak .......... 15)
+>
+> ..............................
+>
+> Pemasukan ke dalam perusahaan ini meliputi pula : .......... 16)
+>
+> ..............................
+>
+> selanjutnya semua yang diuraikan di atas dalam akta ini disebut “Obyek Pemasukan ke dalam Perusahaan”.
+>
+> Pihak Pertama dan Pihak Kedua menerangkan bahwa:
+>
+> a. untuk pemasukan ke dalam perusahaan ini Pihak Pertama menerima sebagai penggantinya .......... ( .......... ) saham Perseroan Terbatas .......... , semuanya dengan harga nominal Rp. .......... ( .......... ) 17);
+>
+> b. akta ini berlaku sebagai tanda penerimaan saham tersebut;
+>
+> c. pemasukan ke dalam perusahaan ini dilakukan dengan syarat-syarat sebagai berikut :
+>
+> ### Pasal 1
+>
+> Mulai hari ini obyek pemasukan ke dalam perusahaan yang diuraikan dalam akta ini telah menjadi milik Pihak Kedua dan karenanya segala keuntungan yang didapat dari, dan segala kerugian/beban atas obyek pemasukan ke dalam perusahaan tersebut diatas menjadi hak/beban Pihak Kedua.
+>
+> ### Pasal 2
+>
+> Pihak Pertama menjamin, bahwa obyek pemasukan ke dalam perusahaan tersbut di atas tidak tersangkut dalam sengketa, bebas dari sitaan, tidak terikat sebagai jaminan untuk sesuatu utang yang tidak tercatat dalam sertipikat, dan bebas dari beban-beban lainnya yang berupa apapun.
+>
+> ### Pasal 3
+>
+> Mengenai pemasukan ke dalam perusahaan ini telah diperoleh ijin pemindahan hak dari .......... tanggal .......... Nomor .......... 18)
+>
+> ### Pasal 4 19)
+>
+> Dalam hal terdapat perbedaan luas tanah yang menjadi obyek pemasukan ke dalam perusahaan dalam akta ini dengan hasil pengukuran oleh instansi Badan Pertanahan Nasional, maka para pihak akan menerima hasil pengukuran instansi Badan Pertanahan Nasional tersebut dengan tidak memperhitungkan kembali saham sebagai pengganti pemasukan ke dalam perusahaan dalam akta ini dan tidak akan saling mengadakan gugatan.
+>
+> ### Pasal .......... 20)
+>
+> ..............................
+>
+> ### Pasal .......... 21)
+>
+> Kedua belah pihak dalam hal ini dengan segala akibatnya memilih tempat kediaman hukum yang umum dan tidak berubah pada Kantor Panitera Pengadilan Negeri .......... 22)
+>
+> ### Pasal .......... 23)
+>
+> Biaya pembuatan akta ini, uang saksi dan segala biaya peralihan hak ini dibayar oleh .......... 24)
+>
+> Akhirnya hadir juga di hadapan saya, dengan dihadiri oleh saksi-saksi yang sama dan akan disebutkan pada akhir akta ini : .......... 25)
+>
+> ..............................
+>
+> yang menerangkan telah mengetahui apa yang diuraikan di atas dan menyetujui pemasukan ke dalam perusahaan dalam akta ini
+>
+> Demikianlah akta ini dibuat dihadapan para pihak dan : .......... 26)
+>
+> ..............................
+>
+> sebagai saksi-saksi dan setelah dibacakan serta dijelaskan, maka sebagai bukti kebenaran pernyataan yang dikemukakan oleh Pihak Pertama dan Pihak Kedua tersebut di atas, akta ini ditandatangani/cap ibu jari 27) oleh Pihak Pertama, Pihak Kedua, para saksi dan saya, PPAT, sebanyak .......... ( .......... ) 28) rangkap asli terdiri dari 1 (satu) rangkap lembar pertama disimpan di kantor saya, dan ( .......... ) 29) rangkap lembar kedua disampaikan kepada Kepala Kantor Pertanahan Kabupaten/Kotamadya .......... 30) untuk keperluan pendaftaran peralihan hak akibat pemasukan ke dalam perusahaan dalam akta ini.
+>
+> Pihak Pertama .................................
+>
+> Pihak Kedua ................................. 31)
+>
+> Persetujuan ..................
+>
+> ................................. 32)
+>
+> Saksi .................................
+>
+> Saksi ................................. 33)
+>
+> Pejabat Pembuat Akta Tanah
+>
+> ................................. 34)
+
+**PEDOMAN PENGISIAN**
+
+**FORMULIR AKTA PEMASUKAN KE DALAM PERUSAHAAN**
+
+**I. Umum**
+
+1. Tiap akta dapat digunakan untuk pembuktian pemasukan ke dalam perusahaan beberapa hak atas tanah atau Hak Milik Atas Satuan Rumah Susun. Akta asli terdiri dari lembar pertama dan lembar kedua. Lembar pertama dibuat 1 rangkap dan disimpan oleh PPAT dan lembar kedua dibuat sebanyak hak atas tanah atau Hak Milik atas Satuan Rumah Susun yang dipertukarkan dan dikirim ke Kantor Pertanahan yang wilayah kerjanya meliputi letak tanah atau Satuan Rumah Susun yang bersangkutan untuk keperluan pendaftaran peralihan hak. Kepada para pihak diberikan salinannya yang bermeterai cukup yang masing-masing ditandatangani oleh para pihak, para saksi dan PPAT. Salinan yang hanya ditandatangani oleh PPAT dibuat secukupnya menurut keperluan.
+
+2. Tempat/bagian formulir akta yang sudah disediakan yang tidak dipergunakan harus dicoret/ditutup dengan garis penuh. Kata-kata yang tidak diperlukan dicoret.
+
+3. Penggantian dan perbaikan kata yang dicoret dan tambahan kata-kata yang diperlukan dapat dilakukan di ruang kosong (margin) lembaran akta, dan penambahan kalimat dapat pula dilakukan pada lembar kertas yang ditambahkan pada akta apabila hal itu diperlukan.
+
+4. Walaupun menurut pasal 31 ayat (2) Undang-undang No.1/1974 tetang Perkawinan, masing-masing pihak baik suami maupun istri, berhak (cakap) untuk melakukan perbuatan hukum, tetapi hendaklah PPAT memperhatikan dengan sungguh-sungguh jika obyek pemasukan ke dalam
+
+perusahaan tersebut merupakan harta campur suami istri. Menurut ketentuan dalam pasal 36 ayat (1) Undang-undang tersebut, suami atau istri masing-masing berhak memindahtangankannya, tetapi saling memerlukan persetujuan satu sama lain. Persetujuan ini dapat diberikan tertulis dan dilekatkan pada akta yang disimpan oleh PPAT atau secara lisan dengan bersama-sama menghadap PPAT.
+
+**II. Pengisian ruang akta yang diberi nomor**
+
+1. Disediakan untuk mengisi nomor urut akta dalam tahun berjalan, sedangkan di belakang garis miring (/) tahun pembuatan akta.
+
+2. Coret sesuai keperluan.
+
+3. Diisi hari, tanggal, bulan, dan tahun pembuatan aktanya.
+
+4. Diisi nama lengkap PPAT.
+
+5. Diisi dengan dasar hukum kewenangan PPAT. Untuk itu diisikan jabatan dari pejabat yang mengeluarkan keputusan pengangkatan/penunjukan PPAT yan bersangkutan, dan nomor serta tanggalnya.
+
+6. Sebutkan daerah kerja PPAT sesuai pengangkatan, sedangkan bagi PPAT Sementara (Camat, Kepala Desa yang karena jabatannya ditunjuk untuk melaksanakan tugas Pejabat Pembuat Akta Tanah), wilayah kerjanya adalah wilayah Kecamatan atau Desanya;
+
+7. Diisi alamat lengkap letak kantor PPAT.
+
+8. Disediakan untuk komparisi, yang memuat juga kapasitas dan kewenangan para pihak dalam pembuatan akta yang bersangkutan. Identitas para pihak harus diperhatikan dengan sungguh-sungguh, demikian pula surat-surat/dasar hukum yang menjadi landasan tindakan hukumnya. Sebutkan tanda pengenal atau identitas dirinya (Kartu Tanda Penduduk, Paspor, dsb). Sebutkan juga persetujuan/izin yang dinyatakan tertulis yang menyangkut kapasitas dan kewenangan yang bersangkutan, apabila hal tersebut diperlukan menurut ketentuan yang berlaku.
+
+Keterangan mengenai Penjual/Pihak Pertama :
+
+a. Diisi : nama lengkap sesuai dengan yang tercantum di dalam dokumen yang dijadikan bukti hak atau di dalam bukti identitasnya dengan tidak mengggunakan singkatan termasuk gelarnya, tanggal lahir (kalau tidak diketahui cantumkan umurnya dengan menyebutkan bahwa tanggal lahirnya tidak diketahui), kewarganegaraan, pekerjaan, tempat tinggal, dan keterangan lain yang dianggap perlu.
+
+b. Jika penghadap bukan pemilik obyek pemasukan ke dalam perusahaan dan hanya bertindak selaku kuasa/dalam jabatan dari orang/badan hukum/instansi yang diwakilinya, maka kualitas kualitas/dasar hukum dari tindakannya harus disebutkan secara jelas;
+
+Surat kuasa yang tidak otentik harus dilekatkan/dijahitkan pada akta yang yang disimpan oleh PPAT dan harus disebutkan dalam aktanya.
+
+Demikian pula nama-nama orang/badan hukum/instansi yang diwakilinya diuraikan secara lengkap;
+
+c. Apabila pemilik obyek pemasukan ke dalam perusahaan tidak cakap melakukan perbuatan hukum, maka bagi mereka yang warga Negara Indonesia diwakili oleh wali/pengampu, dan bagi mereka yang tunduk pada hukum Perdata Barat diperlukan juga persetujuan Pengadilan Negeri setempat.
+
+d. Sebutkan persetujuan yang diperlukan, misalnya persetujuan istri/suami mengenai harta campur.
+
+Kemudian ditutup pada garis baru dengan :
+
+“selaku Pihak Pertama”.
+
+Keterangan mengenai Pihak Kedua :
+
+Cara pengisian sama dengan yang dijelaskan untuk Pihak Pertama di atas.
+
+Kemudian ditutup pada garis baru dengan :
+
+“selaku Pihak Kedua”
+
+9. Bagian ini disediakan untuk pernyataan bahwa PPAT mengenal para penghadap, baik karena sudah kenal sebelumnya, maupun diperkenalkan oleh salah satu yang hadir (penghadap atau saksi).
+
+Dalam hal para penghadap dikenal PPAT, maka bagian kalimat sesudah “dikenal oleh saya/” dicoret.
+
+Dalam hal hanya satu penghadap yang dikenal PPAT dan yang lainnya diperkenalkan kepadanya oleh penghadap tersebut, maka bagian kalimat sebelum “Penghadap ......” dan sesudah “olehnya kepada saya” dihapus.
+
+Dalam hal para penghadap tidak ada yang dikenal oleh PPAT, maka diperlukan saksi yang mengenal salah satu penghadap dan bagian kalimat sebelum “Para penghadap diperkenalkan kepada saya” dihapus.
+
+10. Diisi dengan nama Perseroan Terbatas yang modalnya akan ditambah dengan pemasukan ke dalam perusahaan dalam akta ini.
+
+11. Bagian ini diisi apabila hak Pihak Pertama yang dimasukkan ke dalam perusahaan meliputi hak atas tanah yang sudah terdaftar. Coret sesuai keperluan. Apabila yang dimasukkan ke dalam perusahaan berupa sebagian dari suatu hak bersama yang sudah disertipikatkan secara tersendiri, maka di depan nama hak disisipkan kata-kata “Satu per x”, dimana “x” merupakan bagian hak bersama yang dipunyai Pihak Pertama sebagaimana tersebut dalam sertipikatnya.
+
+11a. Diisi nomor hak atas tanah sebagaimana tercantum dalam sertipikat.
+
+11b. Diisi tanggal dan Nomor Gambar Situasi atau Surat Ukur dalam sertipikat yang bersangkutan.
+
+11c. Diisi angka luas tanah sebagaimana tercantum dalam sertipikat.
+
+11d. Diisi NIB, apabila NIB tersebut sudah ada dan tercantum dalam sertipikat.
+
+11e. Diisi letak tanah sebagaimana tercanum dalam sertipikat. Apabila nama jalan tidak tercantum dalam sertipikat, maka ruang untuk nama jalan dikosongkan.
+
+12. Bagian ini diisi apabila hak Pihak Pertama yang dimasukkan ke dalam perusahaan meliputi hak atas sebagian dari bidang tanah yang sudah terdaftar. Coret sesuai keperluan.
+
+12a. Diisi nomor hak atas tanah sebagaimana tercantum dalam sertipikat.
+
+12b. Diisi NIB tanah asal, apabila NIB itu sudah ada dan tercantum dalam sertipikat.
+
+12c. Diisi luas bidang tanah yang haknya dimasukkan ke dalam perusahaan (yang merupakan sebagaian saja dari tanah hak yang bersangkutan).
+
+12d. Diisi batas-batas bidang tanah yang haknya dimasukkan ke dalam perusahaan.
+
+12e. Diisi dengan identifikasi dari gambar bidang tanah yang haknya dimasukkan ke dalam perusahaan, berupa surat ukur (kalau sudah dibuat), atau berupa peta yang dibuat di atas kertas tersendiri yang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak, para saksi dan PPAT yang bersangkutan dan dilampirkan pada akta.
+
+12f. Diisi letak tanah yang haknya dimasukkan ke dalam perusahaan.
+
+13. Bagian ini diisi apabila hak Pihak pertama yang dimasukkan ke dalam perusahaan meliputi Hak Milik yang belum terdaftar (bekas Hak Milik Adat).
+
+13a. Diisi dengan identitas tanah yang bersangkutan, yaitu nomor persil, blok dan nomor kohir. Nomor ini dapat diambilkan dari nomor Surat Pajak Bumi (petuk/girik/kekitir/leter C/verponding Indonesia/segel) dan surat bukti hak milik adat lainnya.
+
+13b. Diisi dengan luas tanah yang haknya dimasukkan ke dalam perusahaan.
+
+13c. Diisi dengan penyebutan batas-batas tanah yang bersangkutan. Penyebutan batas-batas ini dapat dilengkapi dengan satu peta yang dibuat di kertas tersendiri, yang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak, para saksi, dan PPAT yang bersangkutan.
+
+13d. Diisi dengan identitas peta yang dimaksud angka 13c.
+
+13e. Diisi alat bukti kepemilikan Hak Atas Tanah-nya sesuai dengan ketentuan dalam PP.24 Tahun 1997 dan peraturan pelaksanaannya.
+
+13f. Diisi dengan letak tanah yang bersangkutan.
+
+14. Bagian ini diisi apabila hak Pihak Pertama yang dimasukkan ke dalam perusahaan meliputi Hak Milik Atas Satuan Rumah Susun.
+
+14a. Diisi dengan nomor Hak Milik Atas Satuan Rumah Susun sebagaimana tercantum dalam sertipikat.
+
+14b. Diisi dengan letak Satuan Rumah susun yang bersangkutan.
+
+15. Diisi apabila diperlukan, yatu apabila hak Pihak Pertama yang dimasukkan ke dalam perusahaan meliputi 2 hak atau lebih yang jenisnya sama, sehingga ruang untuk menguraikannya (nomor 11 s/d 14) sudah terisi.
+
+16. Diisi jika pemasukan ke dalam perusahaan meliputi juga bangunan dan tanaman yang ada diatas tanah. Disebutkan secara jelas keterangan mengenai tanaman dan bangunan tersebut.
+
+17. Diisi dengan jumlah dan nilai nominal saham yang diperoleh Pihak Pertama dari penyertaannya berupa pemasukan ke dalam perusahaan dalam akta ini.
+
+18. Apabila untuk pemindahan hak yang dimasukkan ke dalam perusahaan diperlukan izin menurut ketentuan yang berlaku, maka ruang ini diisi pejabat pemberi izin serta tanggal dan nomor izinnya. Dicoret apabila izin tersebut tidak diperlukan. Nomor pasal-pasal berikutnya disesuaikan.
+
+19. Pasal ini mengenai tanah yang disebut dalam nomor petunjuk 12c dan 13b. Wajib dicantumkan apa yang diperjanjikan para pihak jika luas tanah yang disebutkan dalam akta ini secara “kurang lebih” ternyata berbeda dengan hasil pengukuran oleh Badan Pertanahan Nasional.
+
+20. Disediakan untuk menambah syarat-syarat pemasukan ke dalam perusahaan jika dipandang perlu, asalkan tidak bertentangan dengan ketentuan peraturan perundang-undangan yang berlaku. Apabila diperlukan pasalnya dapat ditambah.
+
+21. Nomor pasal disesuaikan.
+
+22. Untuk pemilihan domisili, lazimnya di Kantor Panitera Pengadilan Negeri di Kabupaten/Kotamadya yang wilayah kerjanya meliputi daerah kerja PPAT yang bersangkutan.
+
+23. Nomor pasal disesuaikan.
+
+24. Untuk menjelaskan atas beban siapa segala biaya pembuatan akta ini, uang saksi dan sebagainya.
+
+25. Diisi dengan nama dan identitas orang yang diperlukan persetujuannya untuk memenuhi kapasitas dan kewenangan Pihak Pertama, apabila orang tersebut hadir untuk memberikan persetujuan itu. Dalam hal persetujuan diperoleh secara tertulis, pencantumannya dilakukan di Komparisi. Lihat Petunjuk isian nomor 8 dan Petunjuk Umum angka 4.
+
+26. Untuk menguraikan secara lengkap keterangan mengenai para saksi : nama, umur, kewarganegaraan, pekerjaan dan tempat tinggal.
+
+27. Cap ibu jari yang dimaksud ialah ibu jari tangan kiri.
+
+28. Diisi banyaknya rangkap akta asli yang dibuat. Akta asli terdiri dari lembar pertama yang dibuat 1 rangkap dan disimpan di Kantor PPAT, dan lembar kedua yang dibuat sebanyak hak yang dimasukkan ke dalam perusahaan yang disampaikan kepada Kepala Kantor Pertanahan Kabupaten/Kotamadya letak tanah atau rumah susun yang haknya dimasukkan ke dalam perusahaan untuk keperluan pendaftaran peralihan hak.
+
+29. Diisi banyaknya akta asli lembar kedua yang dibuat.
+
+30. Diisi dengan Kantor Pertanahan atau Kantor-kantor Pertanahan yang berwenang melakukan pendaftaran peralihan hak atas tanah atau Hak Milik atas Satuan Rumah Susun yang dimasukkan ke dalam perusahaan.
+
+31. Diisi nama lengkap, tanda tangan dan materai sesuai ketentuan yang berlaku.
+
+32. Diisi kalau diperlukan dengan menyebutkan kapasitas pihak yang menyetujui (misalnya “suami” atau “isteri”), dan nama lengkap serta tanda tangan.
+
+33. Diisi nama lengkap dan tanda tangan.
+
+34. Diisi dengan nama lengkap, tanda tangan dan cap jabatan PPAT.
+
+*Lampiran 20*
+
+> **AKTA PEMBAGIAN HAK BERSAMA**
+>
+> **No : ........../.........** 1)
+>
+> *Lembar Pertama/Kedua* 2)
+>
+> Pada hari ini, .......... tanggal( .......... ) bulan .......... tahun .......... ( .......... ) 3) hadir di hadapan saya .......... 4) yang berdasar Surat Keputusan .......... tanggal .......... nomor .......... 5) diangkat/ditunjuk sebagai Pejabat Pembuat Akta Tanah, yang selanjutnya disebut PPAT, yang dimaksud dalam Pasal 7 Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah, dengan daerah kerja .......... 6) dan berkantor di .......... 7) dengan dihadiri oleh saksi-saksi yang saya kenal dan akan disebut pada bagian akhir akta ini : ---- 8)
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> Para penghadap dikenal oleh saya/Penghadap .......... saya kenal dan yang lain diperkenalkan olehnya kepada saya/Para penghadap diperkenalkan kepada saya oleh saksi pengenal yang akan disebutkan pada akhir akta ini.-------------------------------------------------------------------------- 9)
+>
+> Para pihak menerangkan bahwa mereka bersama-sama adalah pemegang hak dibawah ini : --------------------------------------------------
+>
+> • Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai : --10)
+>
+> Nomor .......... 10a) atas sebidang tanah sebagaimana diuraikan dalam Surat Ukur/Gambar Situasi tanggal .......... Nomor .......... 10b) seluas .......... M² ( .......... meter persegi) 10c) dengan Nomor Identifikasi Bidang Tanah (NIB) .......... 10d)
+>
+> terletak di : ---------------------------------------------------------- 10e)
+>
+> - Propinsi :
+>
+> - Kabupaten/Kotamadya :
+>
+> - Kecamatan :
+>
+> - Desa/Kelurahan :
+>
+> - Jalan :
+>
+> • Hak Milik atas sebidang tanah : ----------------------------------- 11)
+>
+> Persil Nomor .......... Blok .......... Kohir Nomor .......... 11a) seluas kurang lebih .......... M² ( .......... meter persegi) 11b), dengan batas-batas : --------- 11c)
+>
+> ..........
+>
+> ..........
+>
+> sebagaimana diuraikan dalam peta tanggal .......... Nomor .......... yang dilampirkan pada akhir akta ini 11d). ------
+>
+> berdasarkan alat-alat bukti berupa : ----------------------------- 11e)
+>
+> ..........
+>
+> ..........
+>
+> terletak di : ----------------------------------------------------------- 11f)
+>
+> - Propinsi :
+>
+> - Kabupaten/Kotamadya :
+>
+> - Kecamatan :
+>
+> - Desa/Kelurahan :
+>
+> - Jalan :
+>
+> • Hak Milik Atas Satuan Rumah Susun ------------------------------ 12)
+>
+> Nomor .......... 12a)
+>
+> terletak di :------------------------------------------------------------ 12b)
+>
+> - Propinsi :
+>
+> - Kabupaten/Kotamadya :
+>
+> - Kecamatan :
+>
+> - Desa/Kelurahan :
+>
+> - Jalan :
+>
+> • Hak .......... 13)
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> selanjutnya dalam akta ini disebut “hak bersama”. -----------------------
+>
+> Para pihak selanjutnya menerangkan bahwa mereka telah sepakat untuk mengakhiri pemilikan bersama atas hak bersama tersebut, dan untuk itu dengan ini menyepakati pembagian hak bersama tersebut sebagai berikut : --------------------------
+>
+> a. Pihak Pertama memperoleh dan menjadi pemegang tunggal dari : ----- 14)
+>
+> - Hak .......... 14a) sebagaimana diuraikan di atas;
+>
+> - Hak .......... 14b) atas sebagian tanah Hak .......... 14c) sebagaimana diuraikan di atas, yaitu seluas kurang lebih .......... M2 ( .......... meter persegi) 14d) dengan batas-batas :
+>
+> ..........
+>
+> ..........
+>
+> sebagaimana diuraikan dalam peta tanggal .......... Nomor .......... yang dilampirkan pada akta ini 14e). ------------
+>
+> b. Pihak Kedua memperoleh dan menjadi pemegang tunggal dari : 15)
+>
+> - Hak .......... 15a) sebagaimana diuraikan di atas;
+>
+> - Hak .......... 15b) atas sebagian tanah Hak .......... 15c) sebagaimana diuraikan di atas, yaitu seluas kurang lebih .......... M2 ( .......... meter persegi) 15d) dengan batas-batas :
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> sebagaimana diuraikan dalam peta tanggal .......... Nomor .......... yang dilampirkan pada akta ini 15e). -------------
+>
+> c. Pihak Ketiga memperoleh dan menjadi pemegang tunggal dari :------------ 16)
+>
+> - Hak .......... 16a) sebagaimana diuraikan di atas;
+>
+> - Hak .......... 16b) atas sebagian tanah Hak .......... 16c) sebagaimana diuraikan di atas, yaitu seluas kurang lebih .......... M2 ( .......... meter persegi) 16d) dengan batas-batas :
+>
+> ..........
+>
+> ..........
+>
+> ..........
+
+> sebagaimana diuraikan dalam peta tanggal ............... Nomor ............... yang dilampirkan pada akta ini 16e).
+>
+> Pembagian hak bersama di atas juga meliputi : 17)
+>
+> . . . . . .
+>
+> Selanjutnya para pihak menerangkan bahwa :
+>
+> a. dalam pembagian hak bersama ini tidak terdapat kelebihan nilai yang diperoleh oleh salah satu pihak 18a)
+>
+> para pihak melepaskan haknya atas kelebihan nilai yang diperoleh oleh pihak yang memperoleh hak sebagaimana diuraikan di atas 18b)
+>
+> karena memperoleh kelebihan nilai dalam pembagian hak bersama ini, maka Pihak ............... membayar uang tunai sejumlah Rp. ............... (............... . ...............) kepada Pihak ............... dan untuk pembayaran tersebut akta ini berlaku pula sebagai tanda penerimaan yang sah (kwitansi) 18c)
+>
+> b. pembagian hak bersama ini dilakuakn dengan syarat-syarat lebih lanjut sebagai berikut :
+>
+> ### Pasal 1
+>
+> Mulai hari ini hak yang diuraikan dalam akta ini telah menjadi milik masing-masing pihak yang memperolehnya dan karenanya segala keuntungan yang didapat dari, dan segala kerugian/beban atas hak tersebut diatas menjadi hak/beban pihak yang memperoleh hak tersebut.
+>
+> ### Pasal 2
+>
+> Hak tersebut diterima oleh masing-masing pihak yang memperolehnya menurut keadaannya sebagaimana didapatinya pada hari ini dan masing-masing pihak dengan ini menyatakan tidak akan mengadakan segala tuntutan mengenai kerusakan dan/atau cacat yang tampak dan/atau tidak tampak.
+>
+> ### Pasal 3
+>
+> Para pihak yang memperoleh hak dalam pembagian hak bersama ini dengan ini menyatakan bahwa dengan pembagian hak bersama ini kepemilikan tanahnya tidak melebihi ketentuan maksimum penguasaan tanah menurut ketentuan perundang-undangan yang berlaku sebagaimana tercantum dalam penyertaannya tanggal ............... 19)
+>
+> ### Pasal 4 20)
+>
+> Dalam hal terdapat perbedaan luas tanah yang diuraikan dalam pembagian hak bersama ini dengan hasil pengukuran oleh instansi Badan Pertanahan Nasional, maka para pihak akan menerima hasil pengukuran instansi Badan Pertanahan Nasional tersebut.
+>
+> ### Pasal .... 21)
+>
+> . . . . . .
+>
+> ### Pasal .... 22)
+>
+> Para pihak dalam hal ini dengan segala akibatnya memilih tempat kediaman hukum yang umum dan tidak berubah pada Kantor Panitera Pengadilan Negeri ............... 23)
+>
+> ### Pasal .... 24)
+>
+> Biaya pembuatan akta ini, uang saksi dan segala biaya mengenai peralihan hak ini dibayar oleh ............... 25)
+>
+> Akhirnya hadir juga di hadapan saya, dengan dihadiri oleh saksi-saksi yang sama dan akan disebutkan pada akhir akta ini : 26)
+>
+> . . . . . . .
+>
+> yang menerangkan telah mengetahui apa yang diuraikan di atas dan menyetujui pembagian harta bersama dalam akta ini.
+>
+> Demikianlah akta ini dibuat dihadapan para pihak dan : 27)
+>
+> . . . . . . .
+>
+> sebagai saksi-saksi dan setalah dibacakan serta dijelaskan, maka sebagai bukti kebenaran pernyataan yang dikemukakan oleh para pihak tersebut di atas, akta ini ditandatangani/cap ibu jari 28) oleh Pihak Pertama, Pihak Kedua, Pihak Ketiga, Pihak ............... 29), para saksi dan saya PPAT, sebanyak (...............)30) rangkap terdiri dari 1 (satu) rangkap lembar pertama disimpan di kantor saya, PPAT, dan (...............)31) rangkap lembar kedua disampaikan kepada Kepala Kantor Pertanahan Kabupaten/Kotamadya ............... 32) . . untuk keperluan pendaftaran peralihan hak akibat pembagian hak bersama dalam akta ini.
+>
+> | Pihak Pertama | Pihak Kedua | Pihak Ketiga |
+> | --- | --- | --- |
+> | ........................... | ........................... | ........................... 33) |
+> | Persetujuan ................... | Persetujuan ................... | Persetujuan ................... |
+> | ........................... | ........................... | ........................... 34) |
+> | Saksi | | Saksi |
+> | ........................... | | ........................... 35) |
+>
+> Pejabat Pembuat Akta Tanah
+>
+> ........................... 36)
+
+**PEDOMAN PENGISIAN**
+
+**FORMULIR AKTA PEMBAGIAN HAK BERSAMA**
+
+**I. Umum**
+
+1. Tiap akta dapat digunakan untuk pembuktian pembagian beberapa hak bersama atas tanah atau Hak Milik Atas Satuan Rumah Susun. Akta asli terdiri dari lembar pertama dan lembar kedua. Lembar pertama dibuat 1 rangkap dan disimpan oleh PPAT dan lembar kedua dibuat sebanyak hak atas tanah atau Hak Milik atas satuan Rumah Susun yang ditetapkan pembagiannya dan dikirim ke Kantor Pertanahan yang wilayah kerjanya meliputi letak tanah atau Satuan Rumah Susun yang bersangkutan untuk keperluan pendaftaran peralihan hak. Kepada para pihak diberikan salinannya yang bermaterai cukup yang masing-masing ditanda tangani oleh para pihak, para saksi dan PPAT. Salinan yang hanya ditanda tangani oleh PPAT dibuat secukupnya menurut keperluan.
+
+2. Dalam mengisi formulir akta ini dicoret yang tidak perlu.
+
+3. Penggantian dan perbaikan kata yang dicoret dan tambahan kata-kata yang diperlukan dapat dilakukan di ruang kosong (margin) lembaran akta, dan Penambahan kalimat dapat pula dilakukan pada lembar kertas yang ditambahkan pada akta apabila hal itu diperlukan.
+
+4. Walaupun menurut pasal 31 ayat (2) Undang-undang No.1/1974 tetang Perkawinan, masing-masing pihak baik suami maupun istri, berhak (cakap) untuk melakukan perbuatan hukum, tetapi hendaklah PPAT memperhatikan dengan sungguh-sungguh jika pemegang hak bersama mempunyai isteri/suami sehingga yang bersangkutan mempunyai hak bersama tersebut sebagai harta sungguh-sungguh, demikian pula surat-surat/dasar hukum yang menjadi landasan tindakan hukumnya. Sebutkan tanda pengenal atau identitas dirinya (Kartu Tanda Penduduk, Paspor dsb). Sebutkan juga persetujuan/ijin yang dinyatakan tertulis yang menyangkut kapasita dan kewenangan yang bersangkutan, apabila hal tersebut diperlukan menurut ketentuan yang berlaku.
+
+a. Diisi : nama lengkap sesuai dengan yang tercantum di dalam dokumen yang dijadikan bukti hak atau di dalam bukti identitasnya dengan tidak mengggunakan singkatan termasuk gelarnya, tanggal lahir (kalau tidak diketahui cantumkan umurnya dengan menyebutkan bahwa tanggal lahirnya tidak diketahui), kewarganegaraan, pekerjaan, tempat tinggal, dan keterangan lain yang dianggap perlu.
+
+b. Jika penghadap bukan pemegang hak bersama dan hanya bertindak selaku kuasa/dalam jabatan dari orang/badan hukum/instansi yang diwakilinya, maka kualitas kualitas/dasar hukum dari tindakannya harus disebutkan secara jelas;
+
+Surat kuasa yang tidak otentik harus dilekatkan/dijahitkan pada akta yang yang disimpan oleh PPAT dan harus disebutkan dalam aktanya.
+
+Demikian pula nama-nama orang/badan hukum/instansi yang diwakilinya diuraikan secara lengkap;
+
+c. Apabila pemegang hak bersama tidak cakap melakukan perbuatan hukum, maka bagi mereka yang warga Negara Indonesia diwakili oleh wali/pengampu, dan bagi mereka yang tunduk pada hukum Perdata Barat diperlukan juga persetujuan Pengadilan Negeri setempat.
+
+d. Sebutkan persetujuan yang diperlukan, misalnya persetujuan istri/suami mengenai harta campur.
+
+Kemudian ditutup pada garis baru yang menyebutkan kapasitas penghadap/pemegang hak bersama, dengan kalimat :
+
+campur suami istri. Menurut ketentuan dalam pasal 36 ayat (1) Undang-undang tersebut, suami atau istri masing-masing berhak memindahtangankannya, tetapi saling memerlukan persetujuan. Persetujuan ini dapat diberikan secara tertulis dan dilekatkan pada akta yang disimpan oleh PPAT atau secara lisan dengan bersama-sama menghadap PPAT.
+
+**II. Pengisian ruang akta yang diberi nomor**
+
+1. Disediakan untuk mengisi nomor urut akta dalam tahun berjalan, sedangkan dibelakang garis miring (/) tahun pembuatan akta.
+
+2. Coret sesuai keperluan.
+
+3. Diisi hari, tanggal, bulan, dan tahun pembuatan aktanya.
+
+4. Diisi nama lengkap PPAT.
+
+5. Diisi dengan dasar hukum kewenangan PPAT. Untuk itu diisikan jabatan dari pejabat yang mengeluarkan keputusan pengangkatan/penunjukan PPAT yang bersangkutan, dan nomor serta tanggalnya.
+
+6. Sebutkan daerah kerja PPAT sesuai pengangkatan, sedangkan bagi PPAT Sementara (Camat, Kepala Desa yang karena jabatannya ditunjuk untuk melaksanakan tugas Pejabat Pembuat Akta Tanah), wilayah kerjanya adalah wilayah Kecamatan atau Desanya.
+
+7. Diisi alamat lengkap letak kantor PPAT.
+
+8. Disediakan untuk komparisi, yang memuat juga kapasitas dan kewenangan para pihak dalam pembuatan akta yang bersangkutan. Identitas para pihak harus diperhatikan dengan sungguh-sungguh, demikian pula surat-surat/dasar hukum yang menjadi landasan tindakan hukumnya. Sebutkan tanda pengenal atau identitas dirinya (Kartu Tanda Penduduk, Paspor, dsb). Sebutkan tanda pengenal atau identitas dirinya (Kartu Tanda Penduduk, Paspor dsb). Sebutkan juga persetujuan/izin yang dinyatakan tertulis yang menyangkut kapasitas dan kewenangan yang bersangkutan, apabila hal tersebut diperlukan menurut ketentuan yang berlaku.
+
+Keterangan mengenai para pihak :
+
+a. Diisi : nama lengkap sesuai dengan yang tercantum di dalam dokumen yang dijadikan bukti hak atau di dalam bukti identitasnya dengan tidak menggunakan singkatan termasuk gelarnya, tanggal lahir (kalau tidak diketahui cantumkan umurnya dengan menyebutkan bahwa tanggal lahirnya tidak diketahui), kewarganegaraan, pekerjaan tempat tinggal, dan keterangan lain yang dianggap perlu.
+
+b. Jika penghadap bukan pemegang hak bersama dan hanya bertindak selaku kuasa/dalam jabatan dari orang/badan hukum/instansi yang diwakilinya, maka kualitas/dasar hukum dari tindakkannya harus disebutkan secara jelas;
+
+Surat kuasa yang tidak otentik harus dilekatkan/dijahitkan pada akta yang disimpan oleh PPAT dan harus disebutkan dalam aktanya.
+
+Demikian pula nama-nama orang/badan hukum/instansi yang diwakilinya diuraikan secara lengkap.
+
+c. Apabila pemegang hak bersama tidak cakap melakukan perbuatan hukum, maka bagi mereka yang tunduk pada Hukum Perdata Barat diperlukan juga persetujuan Pengadilan Negeri setempat.
+
+d. Sebutkan persetujuan yang dieprlukan, misalnya persetujuan istri/suami mengenai harta campur.
+
+Kemudian ditutup pada garis baru yang menyebutkan kapasitas penghadap/pemegang hak bersama, dengan kalimat: “selaku Pihak Pertama”, selaku Pihak Kedua”, “selaku Pihak Ketiga” dan seterusnya sebanyak para pemegang hak bersama.
+
+9. Bagian ini disediakan untuk pernyataan bahwa PPAT mengenal para penghadap, baik karena sudah kenal sebelumnya, maupun diperkenalkan oleh salah satu yang hadir (penghadap atau saksi).
+
+Dalam hal para penghadap dikenal oleh PPAT, maka bagian kalimat sesudah “dikenal oleh saya /” dicoret.
+
+Dalam hal hanya satu penghadap yang dikenal PPAT dan yang lainnya diperkenalkan kepadanya oleh penghadap tersebut, maka bagian kalimat sebelum “penghadap.....” dan sesudah “olehnya kepada saya” dihapus.
+
+Dalam hal para penghadap tidak ada yang dikenal oleh PPAT, maka diperlukan saksi yang mengenal salah satu penghadap dan bagian kalimat sebelum “Para penghadap diperkenalkan kepada saya” dihapus.
+
+**10 s/d 13 disediakan untuk menguraikan rincian dari hak-hak bersama yang akan ditetapkan pembagiannya dengan akta ini :**
+
+10. Bagian ini diisi apabila hak bersama yang akan ditetapkan pembagiannya meliputi hak atas tanah yang sudah terdaftar. Coret sesuai keperluan.
+
+10a. Diisi nomor hak atas tanah sebagaimana tercantum dalam sertipikat.
+
+10b. Diisi tanggal dan Nomor Gambar Situasi atau Surat Ukur dalam sertipikat yang bersangkutan.
+
+10c. Diisi angka luas tanah sebagaimana tercantum dalam sertipikat.
+
+10d. Diisi NIB, apabila NIB tersebut sudah ada dan tercantum dalam sertipikat.
+
+10e. Diisi letak tanah sebagaimana tercantum dalam sertipikat. Apabila nama jalan tidak tercantum dalam seripikat, maka ruang untuk nama jalan dikosongkan.
+
+11. Bagian ini diisi apabila hak bersama yang akan ditetapkan pembagiannya meliputi Hak Milik yang belum terdaftar.
+
+11a. Diisi dengan identitas tanah yang bersangkutan, yaitu nomor persil, blok dan nomor kohir. Nomor ini dapat diambilkan dari nomor Surat Pajak Bumi (petuk/girik/kekitir/leter C/verponding Indonesia/segel) dan surat bukti hak milik adat lainnya.
+
+11b. Diisi dengan luas tanah yang haknya dipunyai bersama.
+
+11c. Diisi dengan penyebutan batas-batas tanah yang bersangkutan. Penyebutan batas-batas ini dapat dilengkapi dengan satu peta yang dibuat di kertas tersendiri, yang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak, para saksi, dan PPAT yang bersangkutan.
+
+11d. Diisi dengan identitas peta yang dimaksud angka diatas.
+
+11e. Diisi alat bukti kepemilikan Hak Atas Tanah-nya sesuai dengan ketentuan dalam PP 24 Tahun 1997 dan peraturan pelaksanaannya.
+
+11f. Diisi dengan letak tanah yang bersangkutan.
+
+12. Bagian ini diisi apabila hak bersama yang akan ditetapkan pembagiannya meliputi Hak Milik Atas Satuan Rumah Susun.
+
+12a. Diisi dengan nomor Hak Milik Atas Satuan Rumah Susun sebagaimana tercantum dalam sertipikat.
+
+12b. Diisi dengan letak tanah atau Satuan Rumah Susun yang bersangkutan.
+
+13. Diisi apabila diperlukan, yaitu apabila hak bersama yang akan ditetapkan pembagiannya meliputi 2 hak atau lebih yang jenisnya sama, sehingga ruang untuk menguraikannya (nomor 10 s/d 12) sudah terisi. Apabila masih ada hak bersama yang akan ditetapkan pembagiannya dalam akta ini, maka penyebutan dapat ditambahkan dengan kertas tersendiri yang ditambahkan pada lembaran akta.
+
+**14 s/d 16 : disediakan untuk memuat pembagian hak bersama menjadi hak dari pihak-pihak yang disepakati. Apabila hak tersebut berupa hak atas tanah, maka dalam pembagian hak bersama dapat disepakati pemecahan bidang tanah yang kemudian ditentukan masing-masing bidang menjadi hak siapa. Apabila masih ada pihak lain yang disepakati untuk menjadi pemilik tunggal hak bersama, maka penyebutannya dapat dilakukan pada lembar/kertas yang ditambahkan pada lembar akta ini.**
+
+14. Bagian ini dimaksudkan untuk menyebutkan hak yang semula merupakan hak bersama yang disepakati untuk diberikan kepada pemegang hak bersama yang di dalam Komparisi disebut sebagai Pihak Pertama. Dicoret dan ditambah seperlunya.
+
+Nomor 14a diisi apabila yang diberikan kepada Pihak Pertama adalah hak atas tanah atau Hak Milik Atas Satuan Rumah Susun, yang diuraikan dalam Nomor 10, 11, 12, atau 13.
+
+Nomor 14b s/d 14e diisi apabila yang diberikan kepada Pihak Pertama adalah hak atas sebagian tanah yang diuraikan dalam Nomor 10, 11, 12, atau 13 dst. (ada pemecahan bidang tanah).
+
+14a. Diisi dengan jenis dan identitas/nomor hak bersama yang sudah disebut di bagian atas (Nomor 10, 11, 12, 13).
+
+14b. Diisi dengan jenis hak yang bersangkutan.
+
+14c. Diisi dengan jenis dan identitas/nomor hak bersama yang bidang tanahnya dipecah dan hak atas sebagian tanah tersebut diberikan kepada Pihak Pertama.
+
+14d. Diisi dengan luas tanah yang haknya diberikan kepada Pihak Pertama.
+
+14e. Diisi dengan peta yang melukiskan bidang tanah yang haknya diberikan kepada Pihak Pertama.
+
+15. Bagian ini dimaksudkan untuk menyebutkan hak yang semula merupakan hak bersama yang disepakati untuk diberikan kepada pemegang hak bersama yang didalam komparisi disebut sebagai Pihak Kedua. Dicoret dan ditambah seperlunya.
+
+15a s/d 15e : Pengisiannya sama seperti pengisian nomor 14a s/d 14e.
+
+16. Bagian ini dimaksudkan untuk menyebutkan hak yang semula merupakan hak bersama yang disepakati untuk diberikan kepada pemegang hak bersama yang di dalam Komparisi disebut sebagai Pihak Ketiga. Dicoret dan ditambah seperlunya.
+
+16a s/d 16e : Pengisiannya sama seperti pengisian nomor 14a s/d 14e.
+
+17. Diisi jika pembagian hak bersama meliputi juga bangunan dan tanaman yang ada di atas tanah. Disebutkan secara jelas keterangan mengenai tanaman dan bangunan tersebut.
+
+18a s/d 18c : Dimaksudkan untuk menyebutkan ketentuan mengenai kelebihan nilai yang diperoleh oleh salah satu pihak yang menerima hak bersama, apabila ada. Dipilih salah satu dan yang lain dicoret, serta diisi seperlunya.
+
+19. Diisi tanggal pernyataan sebagaimana disyaratkan dalam pasal 95 Peraturan Menteri Agraria/Kepala Badan Pertanahan Nasional Nomor 3 Tahun 1997.
+
+20. Pasal ini mengenai tanah yang luasnya di dalam akta disebut dengan “kurang lebih”. Dalam hal demikian apabila ternyata kemudian berbeda dengan hasil pengukuran oleh Badan Pertanahan Nasional, maka yang berlaku adalah hasil pengukuran Badan Pertanahan Nasional.
+
+21. Disediakan untuk menambah syarat-syarat pembagian hak bersama jika dipandang perlu, asalkan tidak bertentangan dengan ketentuan peraturan perundang-undangan yang berlaku.
+
+22. Nomor pasal disesuaikan.
+
+23. Untuk pemilihan domisili, lazimnya di Kantor Panitera Pengadilan Negeri di Kabupaten/Kotamadya yang wilayah kerjanya meliputi daerah kerja PPAT yang bersangkutan.
+
+24. Nomor pasal disesuaikan.
+
+25. Untuk menjelaskan atas beban siapa segala biaya pembuatan akta ini, uang saksi dan sebagainya.
+
+26. Diisi dengan nama dan identitas orang yang diperlukan persetujuannya untuk memenuhi kapasitas dan kewenangan Pihak Pertama, apabila orang tersebut hadir untuk memberikan persetujuan itu. Dalam hal persetujuan diperoleh secara tertulis, pencantumannya dilakukan di Komparisi. Lihat petunjuk Isian nomor 8 dan Petunjuk Umum angka 4.
+
+27. Untuk menguraikan secara lengkap keterangan mengenai para saksi : nama, umur, kewarganegaraan, pekerjaan dan tempat tinggal.
+
+28. Cap ibu jari yang dimaksud ialah ibu jari tangan kiri.
+
+29. Dicoret dan ditambah seperlunya sesuai dengan banyaknya pemegang hak bersama
+
+30. Diisi banyaknya rangkap akta asli yang dibuat. Akta asli terdiri dari lembar pertama yang dibuat 1 rangkap dan disimpan di Kantor PPAT, dan lembar kedua yang dibuat sebanyak hak bersama yang ditetapkan pembagian yang disampaikan kepada Kepala Kantor Pertanahan Kabupaten/Kotamadya letak tanah atau rumah susun yang bersangkutan untuk keperluan pendaftaran peralihan hak.
+
+31. Diisi banyaknya akta asli lembar kedua yang dibuat.
+
+32. Diisi dengan Kantor Pertanahan atau Kantor-Kantor Pertanahan yang berwenang melakukan pendaftaran peralihan hak atas tanah atau Hak Milik Atas Satuan Rumah Susun yang ditetapkan pembagiannya.
+
+33. Diisi nama lengkap, tanda tangan dan materai sesuai ketentuan yang berlaku. Penyebutan para pihak disesuaikan dengan banyaknya pemegang hak bersama yang menjadi pihak dalam akta ini.
+
+34. Diisi kalau diperlukan dengan menyebutkan kapasitas pihak yang menyetujui (misalnya “suami” atau “istri”), dan nama lengkap serta tanda tangan.
+
+35. Diisi nama lengkap dan tanda tangan.
+
+36. Diisi dengan nama lengkap, tanda tangan dan cap jabatan PPAT.
+
+Lampiran 21
+
+**AKTA PEMBERIAN HAK TANGGUNGAN**
+
+(
+
+**No : ........../.........** 1)
+
+*Lembar Pertama/Kedua* 2)
+
+Pada hari ini, .... tanggal (....) bulan .... tahun ....) 3) hadir di hadapan saya .... 4) yang berdasarkan Surat Keputusan .... tanggal .... nomor .... 5) diangkat/ditunjuk sebagai Pejabat Pembuat Akta Tanah, yang selanjutnya disebut PPAT, yang dimaksud dalam Pasal 7 Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah, dengan daerah kerja .... 6) dan berkantor di .... 7) dengan dihadiri oleh saksi-saksi yang saya kenal dan akan disebut pada bagian akhir akta ini :
+
+I. 1. .... 8) Pemegang hak atas tanah/Hak Milik Atas Satuan Rumah Susun yang akan dibebani Hak Tanggungan, selanjutnya disebutkan Pemegang Hak;
+
+2. .... 9) pemilik .... 10)
+
+selaku Pemberi Hak Tanggungan, untuk selanjutnya disebut Pihak Pertama.
+
+II .... 11) selaku Penerima Hak Tanggungan, yang setelah Hak Tanggungan yang bersangkutan didaftar pada Kantor Pertanahan setempat akan bertindak sebagai Pemegang Hak Tanggungan, untuk selanjutnya disebut Pihak Kedua.
+
+Para penghadap dikenal oleh saya/Penghadap .... saya kenal dan yang lain diperkenalkan olehnya kepada saya/Para penghadap diperkenalkan kepada saya oleh saksi pengenal yang akan disebutkan pada akhir akta ini. 12)
+
+Para pihak menerangkan :
+
+• bahwa oleh Pihak Kedua dan .... 13) selaku Debitor, telah dibuat dan ditanda-tangani perjanjian utang-piutang yang dibuktikan dengan :
+
+– Akta tanggal .... nomor .... dibuat dihadapan .... 14) yang salinan resminya diperlihatkan kepada saya;
+
+– Akta di bawah tangan yang bermeterai cukup, dibuat di .... tanggal .... nomor .... 15) yang aslinya diperlihatkan kepada saya;
+
+• bahwa untuk menjamin pelunasan utang Debitor sejumlah Rp .... (....) 16) /sejumlah uang yang dapat ditentukan di kemudian hari berdasarkan perjanjian utang-piutang tersebut di atas dan penambahan, perubahan, perpanjangan serta pembaruannya (selanjutnya disebut perjanjian utang-piutang) sampai sejumlah Nilai Tanggungan sebesar Rp. .... (....), 17) oleh Pihak Pertama diberikan dengan akta ini kepada dan untuk kepentingan Pihak Kedua, yang dengan ini menyatakan menerimanya, Hak Tanggungan yang diatur dalam Undang Undang Hak Tanggungan dan peraturan-peraturan pelaksanaannya atas Obyek/Obyek-obyek 18) berupa (....) hak atas tanah/Hak Milik Atas Satuan Rumah Susun 19) yang diuraikan di bawah ini :
+
+• Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai : .... 20) Nomor .... 20a) atas sebidang tanah sebagaimana diuraikan dalam Surat Ukur/Gambar Situasi tanggal .... No .... 20b) seluas .... M² (.... meter persegi) 20c) dengan Nomor Identifikasi Bidang Tanah (NIB) .... 20d) terletak di : .... 20e)
+
+– Propinsi : ....
+
+– Kabupaten/Kotamadya : ....
+
+– Kecamatan : ....
+
+– Desa/Kelurahan : ....
+
+– Jalan : ....
+
+yang diperoleh oleh Pemegang Hak berdasarkan : .... 20f)
+
+• Hak Milik/Hak Guna Bangunan/Hak Pakai : .... 21) atas sebagian tanah Hak Milik/Hak Guna Bangunan/Hak Pakai Nomor .... 21a) dengan Nomor Identifikasi Bidang Tanah (NIB) .... 21b), yaitu seluas kurang .... M²(.... meter persegi) 21c) dengan batas-batas : .... 21d) sebagaimana diuraikan dalam Surat Ukur/peta tanggal .... Nomor .... yang dilampirkan pada akta ini 21e). terletak di : .... 21f)
+
+– Propinsi : ....
+
+– Kabupaten/Kotamadya : ....
+
+– Kecamatan : ....
+
+– Desa/Kelurahan : ....
+
+– Jalan : ....
+
+yang diperoleh oleh Pemegang Hak berdasarkan : .... 21g) ....
+
+• Hak Milik atas sebidang tanah : .... 22) Persil Nomor .... Blok .... Kohir No .... 22a) seluas kurang lebih .... M² (.... meter persegi) 22b), dengan batas-batas : .... 22c) .... sebagaimana diuraikan dalam peta tanggal .... Nomor .... yang dilampirkan pada akhir akta ini 22d). terletak di : .... 22f)
+
+– Propinsi : ....
+
+– Kabupaten/Kotamadya : ....
+
+– Kecamatan : ....
+
+– Desa/Kelurahan : ....
+
+– Jalan : ....
+
+berdasarkan alat-alat bukti berupa : .... 22e) ....
+
+• Hak Milik Atas Satuan Rumah Susun : .... 23) Nomor .... 23a) terletak di : .... 23b)
+
+– Propinsi : ....
+
+– Kabupaten/Kotamadya : ....
+
+– Kecamatan : ....
+
+– Desa/Kelurahan : ....
+
+– Jalan : ....
+
+yang diperoleh oleh Pemegang Hak berdasarkan : .... 23c) ....
+
+• Hak .... 24) ....
+
+Sertipikat dan bukti pemilikan 25) yang disebutkan di atas diserahkan kepada saya, PPAT, untuk keperluan pendaftaran hak, pendaftaran peralihan hak, dan pendaftaran Hak Tanggungan 26) yang diberikan dengan akta ini;
+
+Pemberian Hak Tanggungan tersebut di atas meliputi juga : .... 27) ....
+
+Untuk selanjutnya hak atas tanah/Hak Milik atas Satuan Rumah Susun dan benda-benda lain tersebut di atas disebut sebagai Obyek Hak Tanggungan yang oleh Pihak Pertama dinyatakan sebagai miliknya.
+
+Para pihak dalam kedudukannya sebagaimana tersebut di atas menerangkan, bahwa pemberian Hak Tanggungan tersebut disetujui dan diperjanjikan dengan ketentuan-ketentuan sebagai berikut :
+
+### Pasal 1
+
+Pihak Pertama menjamin bahwa semua Obyek Hak Tanggungan tersebut di atas, betul milik Pihak Pertama, tidak tersangkut dalam suatu sengketa, bebas dari sitaan dan bebas pula dari beban-beban apapun yang tidak tercatat.
+
+### Pasal 2
+
+Hak Tanggungan tersebut di atas diberikan oleh Pihak Pertama dan diterima oleh Pihak Kedua dengan janji-janji yang disepakati oleh kedua belah pihak sebagaimana diuraikan di bawah ini : 28)
+
+• Debitor dapat melakukan pelunasan utang yang dijaminkan dengan Hak Tanggungan di atas, dengan cara angsuran yang besarnya sama dengan nilai masing-masing hak atas tanah yang merupakan bagian dari Obyek Hak Tanggungan tersebut, sehingga kemudian Hak Tanggungan itu hanya membebani sisa Obyek Hak Tanggungan untuk menjaminkan sisa utang yang belum dilunasi ;
+
+– Obyek Hak tanggungan .... dengan nilai Rp. .... (....)
+
+– Obyek Hak tanggungan .... dengan nilai Rp. .... (....)
+
+– Obyek Hak tanggungan .... dengan nilai Rp. .... (....) 29)
+
+• Dalam hal Obyek Hak Tanggungan kemudian dipecah sehingga Hak Tanggungan membebani beberapa hak atas tanah, Debitor dapat melakukan pelunasan utang yang dijamin dengan Hak Tanggungan dengan cara angsuran yang besarnya sama dengan nilai masing-masing hak atas tanah tersebut, yang akan dibebaskan dari Hak Tangungan, sehingga kemudian Hak Tanggungan itu hanya membebani sisa Obyek Hak Tanggungan untuk menjamin sisa utang yang belum dilunasi. Nilai masing-masing hak atas tanah tersebut akan ditentukan berdasarkan kesepakatan antara Pihak Pertama dengan Pihak Kedua ; 30)
+
+• Pihak Pertama tidak akan menyewakan kepada pihak lain obyek Hak Tanggungan tanpa persetujuan tertulis terlebih dahulu dari Pihak Kedua, termasuk menentukan atau mengubah jangka waktu sewa dan/atau menerima uang sewa dimuka jika disetujui disewakan atau sudah disewakan ; 31)
+
+• Pihak Pertama tidak akan mengubah atau merombak semua bentuk atau tata susunan Obyek Hak Tanggungan, termasuk mengubah sifat dan tujuan kegunaannya baik seluruhnya maupun sebagian, tanpa persetujuan tertulis terlebih dahulu dari Pihak Kedua ; 32)
+
+• Dalam hal Debitor sungguh-sungguh cidera janji, Pihak Kedua oleh Pihak Pertama dengan akta ini diberi dan menyatakan menerima kewenangan, dan untuk itu kuasa, untuk mengelola Obyek Hak Tanggungan berdasarkan Penetapan Ketua Pengadilan Negeri yang daerah hukumnya meliputi letak Obyek Hak Tanggungan yang bersangkutan ; 33)
+
+• Jika Debitor tidak memenuhi kewajiban untuk melunasi utangnya, berdasarkan perjanjian utang-piutang tersebut di atas, oleh Pihak Pertama, Pihak Kedua selalu Pemegang Hak Tanggungan Peringkat Pertama dengan akta ini diberi dan menyatakan menerima kewenangan, dan untuk itu kuasa, untuk tanpa persetujuan terlebih dahulu dari Pihak Pertama :
+
+a. menjual atau suruh mejual dihadapan umum secara lelang Obyek Hak Tanggungan baik seluruhnya maupun sebagian-sebagian ;
+
+b. mengatur dan menetapkan waktu, tempat, cara dan syarat-syarat penjualan ;
+
+c. menerima uang penjualan, menandatangani dan menyerahkan kwitansi ;
+
+d. menyerahkan apa yang dijual itu kepada pembeli yang bersangkutan ;
+
+e. mengambil dari uang hasil penjualan itu seluruhnya atau sebagian untuk melunasi utang Debitor tersebut di atas ; dan
+
+f. melakukan hal-hal lain yang menurut Undang-Undang dan peraturan hukum yang berlaku diharuskan atau menurut pendapat Pihak Kedua perlu dilakukan dalam rangka melaksanakan kuasa tersebut. 34)
+
+• Pihak Kedua sebagai pemegang Hak Tanggungan Pertama atas Obyek Hak Tanggungan tidak akan membersihkan Hak Tanggungan tersebut kecuali dengan persetujuan dari Pemegang Hak Tanggungan Kedua dan seterusnya, walaupun sudah dieksekusi untuk pelunasan piutang Pemegang Hak Tanggungan Pertama ; 35)
+
+• Tanpa persetujuan tertulis terlebih dahulu dari Pihak Kedua, Pihak Pertama tidak akan melepaskan haknya atas obyek Hak Tanggungan atau mengalihkannya secara apapun untuk kepentingan Pihak Ketiga ; 36)
+
+• Dalam hal Obyek Hak Tanggungan dilepaskan haknya oleh Pihak Pertama atau dicabut haknya untuk kepentingan umum, sehingga hak Pihak Pertama atas Obyek Hak Tanggungan berakhir, Pihak Kedua dengan akta ini oleh Pihak Pertama diberi dan menyatakan menerima kewenangan, dan untuk itu kuasa, untuk menuntut atau menagih dan menerima uang ganti rugi dan/atau segala sesuatu yang karena itu dapat ditagih dari Pemerintah dan/atau Pihak Ketiga lainnya, untuk itu menandatangani dan menyerahkan tanda penerimaan uang dan melakukan tindakan-tindakan yang perlu dan berguna serta dipandang baik oleh Pihak Kedua serta selanjutnya mengambil seluruh atau sebagian uang ganti rugi dan lain-lainnya tersebut guna pelunasan piutangnya. 37)
+
+• Pihak Pertama akan mengasuransikan Obyek hak Tanggungan terhadap bahaya-bahaya kebakaran dan malapetaka lain yang dianggap perlu oleh Pihak Kedua dengan syarat-syarat untuk suatu jumlah pertanggungan yang dipandang cukup oleh Pihak Kedua pada perusahaan asuransi yang ditunjuk oleh Pihak kedua, dengan ketentuan surat polis asuransi yang bersangkutan akan disimpan oleh Pihak Kedua dan Pihak Pertama akan membayar premi pada waktu dan sebagaimana mestinya; Dalam hal terjadi kerugian karena kebakaran atau malapetaka lain atas Obyek Hak Tanggungan Pihak Kedua dengan akta ini diberi dan menyatakan menerima kewenangan, dan untuk itu kuasa, untuk menerima seluruh atau sebagian uang ganti kerugian asuransi yang bersangkutan sebagi pelunasan utang Debitor ; 38)
+
+• Pihak Kedua dengan akta ini diberi dan menyatakan menerima kewenangan, dan untuk itu kuasa, untuk, atas biaya Pihak Pertama, melakukan tindakan yang diperlukan untuk menjaga dan mempertahankan serta menyelamatkan Obyek Hak Tanggungan, jika hal itu diperlukan untuk pelaksanaan eksekusi atau untuk mencegah menjadi hapusnya atau dibatalkannya hak atas Obyek Hak Tanggungan karena tidak dipenuhinya atau dilanggar ketentuan Undang-undang serta jika diperlukan mengurus perpanjangan jangka waktu dan pembaruan hak atas tanah yang menjadi Obyek Hak Tanggungan; 39)
+
+• Jika Pihak Kedua mempergunakan kekuasannya untuk menjual Obyek Hak Tanggungan, Pihak Pertama akan memberikan kesempatan kepada yang berkepentingan untuk melihat Obyek Hak Tanggungan yang bersangkutan pada waktu yang ditentukan
+
+oleh Pihak Kedua dan segera mengosongkan atau suruh mengosongkan dan menyerahkan obyek Hak Tanggungan tersebut kepada Pihak Kedua atau pihak yang ditunjuk oleh Pihak Kedua agar selajutnya dapat menggunakan dalam arti kata yang seluas-luasnya ; 40)
+
+• Sertipikat tanda bukti hak atas tanah yang menjadi Obyek Hak Tanggungan akan diserahkan oleh Pihak Pertama kepada Pihak Kedua untuk disimpan dan dipergunakan oleh Pihak Kedua dalam melaksanakan hak-haknya sebagai pemegang Hak Tanggungan dan untuk itu Pihak Pertama dengan akta ini memberikan kuasa kepada Pihak Kedua untuk menerima sertipikat tersebut dari Kantor Pertanahan setelah Hak Tanggungan ini didaftar ; 41)
+
+• ...... 42)
+
+### Pasal 3
+
+Untuk melaksanakan janji-janji dan ketentuan-ketentuan sebagaimana diuraikan dalam pasal 2, Pihak Pertama dengan akta ini memberikan kuasa kepada Pihak Kedua, yang menyatakan menerimanya untuk menghadap di hadapan pejabat-pejabat pada instansi yang berwenang, memberikan keterangan, menandatangani formulir/surat, menerima segala surat berharga dan lain surat serta membayar semua biaya dan menerima segala uang pembayaran serta melakukan segala tindakan yang perlu dan berguna untuk melaksanakan janji-janji dan ketentuan-ketentuan tersebut.
+
+### Pasal 4
+
+Para pihak dalam hal-hal mengenai Hak Tanggungan tersebut di atas dengan segala akibatnya memilih domisili pada 43)
+
+### Pasal 5
+
+Biaya pembuatan akta ini, uang saksi dan segala biaya mengenai pembebanan Hak Tanggungan tersebut di atas dibayar oleh 44)
+
+Akhirnya hadir juga di hadapan saya, dengan dihadiri oleh saksi-saksi yang sama dan akan disebutkan pada akhir akta ini : 45) ...... yang menerangkan telah mengetahui apa yang diuraikan di atas dan menyetujui pemberian Hak Tanggungan dalam akta ini.
+
+Demikianlah akta ini dibuat dihadapan para pihak dan : ........ 46) sebagai saksi-saksi dan setelah dibacakan serta dijelaskan, maka sebagai bukti kebenaran pernyataan yang dikemukakan oleh Pihak Pertama dan Pihak Kedua tersebut di atas, akta ini ditandatangani oleh Pihak Pertama, Pihak Kedua, para saksi dan saya PPAT, sebanyak 2 (dua) lembar in original, satu lembar disimpan di kantor saya, sedang lembar lainnya disampaikan kepada Kepala Kantor Pertanahan Kabupaten/Kotamadya . 47) untuk keperluan pendaftaran Hak Tanggungan yang diberikan dengan akta ini.
+
+Pihak Pertama　　　　　　　　　　　　Pihak Kedua
+
+...........................　　　...........................　　　........................... 48)
+
+Persetujuan　　　　　　　　　Persetujuan
+
+...................　　　　　　　　...................
+
+...........................　　　........................... 49)
+
+Saksi　　　　　　　　　　　　Saksi
+
+...........................　　　........................... 50)
+
+Pejabat Pembuat Akta Tanah
+
+........................... 51)
+
+**PEDOMAN PENGISIAN**
+
+**FORMULIR AKTA PEMBERIAN HAK TANGGUNGAN**
+
+**I. Umum**
+
+1. Tiap akta dapat digunakan untuk pembuktian pemberian Hak Tanggungan atas satu atau beberapa hak atas tanah dan atau Hak Milik Atas Satuan Rumah Susun **yang terletak di dalam wilayah kerja satu Kantor Pertanahan** untuk menjamin satu utang. Akta asli terdiri dari lembar pertama dan lembar kedua. Lembar pertama dibuat 1 rangkap dan disimpan oleh PPAT dan lembar kedua dibuat sebanyak hak atas tanah atau Hak Milik atas Satuan Rumah Susun yang dibebani Hak Tanggungan dan dikirim ke Kantor Pertanahan yang wilayah kerjanya meliputi letak tanah atau Satuan Rumah Susun yang bersangkutan untuk keperluan pendaftaran Hak Tanggungan. Kepada para pihak diberikan salinannya yang bermaterai cukup yang masing-masing ditanda tangani oleh para pihak, para saksi dan PPAT. Salinan yang hanya ditanda tangani oleh PPAT dibuat secukupnya menurut keperluan.
+
+2. Untuk pembuatan Salinan Akta Pemberian Hak Tanggungan yang akan dilakukan oleh Kepala Kantor Pertanahan Kabupaten/Kotamadya setempat, naskahnya disiapkan dan diparaf oleh PPAT yang bersangkutan, dan disampaikan kepada Kepala Kantor Pertanahan sesuai ketentuan dalam ayat (1) Pasal 114, 15, 116, dan 117 Peraturan Menteri Agraria/Kepala Badan Pertanahan Nasional Nomor 3 Tahun 1997.
+
+3. Tempat/bagian formulir akta yang sudah disediakan yang tidak dipergunakan harus dicoret/ditutup dengan garis penuh. Kata-kata yang tidak diperlukan dicoret.
+
+4. Penggantian dan perbaikan kata yang dicoret dan tambahan kata-kata yang diperlukan dapat dilakukan di ruang kosong (margin) lembaran akta dan di sahkan dengan paraf para penandatangan akta. Penambahan kalimat dapat pula dilakukan pada lembar kertas yang ditambahkan pada akta, dengan mencantumkan nomor akta disetiap halaman tambahan tersebut.
+
+5. Walaupun menurut pasal 31 ayat (2) Undang-undang No.1/1974 tentang Perkawinan, masing-masing pihak baik suami maupun istri, berhak (cakap) untuk melakukan perbuatan hukum, tetapi hendaklah PPAT memperhatikan dengan sungguh-sungguh jika obyek Hak Tanggungan tersebut merupakan harta campur suami istri. Menurut ketentuan dalam pasal 36 ayat (1) Undang-undang tersebut, suami atau istri masing-masing berhak memindahtangankannya, tetapi saling memerlukan persetujuan satu sama lain. Persetujuan ini dapat diberikan secara tertulis dan dilekatkan pada akta yang disimpan oleh PPAT atau secara lisan dengan bersama-sama menghadap PPAT.
+
+**II. Pengisian ruang akta yang diberi nomor**
+
+1. Disediakan untuk mengisi nomor urut akta dalam tahun berjalan, sedangkan dibelakang garis miring (/) tahun pembuatan akta.
+
+2. Coret sesuai keperluan.
+
+3. Diisi hari, tanggal, bulan dan tahun pembuatan aktanya.
+
+4. Diisi nama lengkap PPAT.
+
+5. Diisi dengan dasar hukum kewenangan PPAT. Untuk itu diisikan jabatan dari perjabat yang mengeluarkan keputusan pengangkatan/penunjukkan PPAT yang bersangkutan, dan nomor serta tanggalnya.
+
+6. Sebutkan daerah kerja PPAT sesuai pengangkatan, sedangkan bagi PPAT Sementara (Camat, Kepala Desa yang karena jabatannya ditunjuk untuk melaksanakan tugas Pejabat Pembuat Akta Tanah), wilayah kerjanya adalah wilayah Kecamatan atau Desanya.
+
+7. Diisi alamat lengkap letak Kantor PPAT.
+
+8. Disediakan untuk komparisi, yang memuat juga kapasitas dan kewenangan pemegang hak atas tanah/Hak Milik Atas Satuan Rumah Susun selaku Pihak Pertama (Pemberi Hak Tanggungan). Penyebutan identitas pemegang Hak harus diperhatikan dengan sungguh-sungguh, demikian pula surat-surat/dasar hukum yang menjadi landasan perbuatan hukumnya. Sebutkan juga tanda pengenal atau identitas dirinya (Kartu Tanda Penduduk atau Paspor). Sebutkanjuga persetujuan/ijin yang dinyatakan tertulis yang menyangkut kapasitas dan kewenangan Pemegang Hak atas obyek Hak Tanggungan, misalnya persetujuan istri mengenai harta campur, ijin Pengadilan dalam hal perwalian di bawah umur.
+
+9. Disediakan juga untuk komparisi. Hanya diisi apabila pemilik benda-benda yang berkaitan dengan tanahyang ikut menjadi Obyek Hak Tanggungan bukan Pemegang Hak termaksud dalam isian angka 8, sehingga menurut ketentuan Pasal 4 ayat (5) Undang-undang Hak Tanggungan, pemilik benda tersebut menjadi Pemberi Hak Tanggungan bersama-sama dengan Pemegang Hak. Harus diperhatikan hal-hal seperti yang disebut dalam petunjuk nomor 8.
+
+10. Diisi rincian benda-benda yang berkaitan dengan tanah yang akan dijadikan objek Hak Tanggungan yang pemiliknya bukan pemegang hak atas tanah.
+
+11. Disediakan juga untuk komparisi, yang memuat juga kapasitas dan kewenangan Pihak Kedua. Harus diperhatikan hal-hal seperti disebut dalam petunjuk nomor 8.
+
+12. Bagian ini disediakan untuk pernyataan bahwa PPAT mengenal para penghadap, baik karena sudah kenal sebelumnya, maupun diperkenalkan oleh salah satu yang hadir (penghadap atau saksi).
+
+Dalam hal para penghadap dikenal oleh PPAT, maka bagian kalimat sesudah “dikenal oleh saya/” dicoret.
+
+Dalam hal hanya satu penghadap yang dikenal PPATdan yang lainnya diperkenalkan kepadanya oleh penghadap tersebut, maka bagian kalimat sebelum “Penghadap....”dan sesudah “olehnya kepada saya” dihapus.
+
+Dalam hal para penghadap tidak ada yang dikenal oleh PAT, maka diperlukan saksi yang mengenal salah satu penghadap dan bagian kalimat sebelum “Para penghadap diperkenalkan kepada saya”dihapus
+
+13. Diisi nama dan identitas Debitor dengan lengkap.
+
+14. Diisi dengan tanggal, nomor akta perjanjian utang-piutang, dan nama serta tempat kedudukan Notaris yang membuatnya. Dicoret jika perjanjian utang piutang dibuat di bawah tangan.
+
+15. Diisi dengan tanggal, tempat dibuat dan nomor (kalau ada) dari akta perjanjian utang-piutang yang dibuat di bawah tangan. Dicoret jika perjanjian utang piutang dibuat dengan akta Notaris.
+
+16. Diisi dengan angka dan huruf dengan mencoret bagian kalimat sesudahnya yang berbunyi “/sejumlah uang yang dapat ditentukan di kemudian hari”, apabila jumlah utang sudah ditentukan dengan pasti (fixed loan). Dicoret apabila jumlah utang tidak ditentukan dengan jumlah (angka) tertentu yang pasti dalam perjanjian.
+
+17. Diisi dengan angka dan huruf.
+
+18. Dicoret salah satu dari kata-kata “objek”/”objek-objek”.
+
+19. Diisi banyaknya objek Hak Tanggungan dengan angka dan huruf. Coret seperlunya menurut hak yang menjadi obyek Hak Tanggungan.
+
+20. Bagian ini diisi apabila hak yang dibebani Hak Tanggungan meliputi hak atas tanah yang sudah terdaftar. Coret sesuai keperluan. Apabila yang dibebani Hak Tanggungan berupa sebagian dari suatu hak bersama yang sudah disertipikatkan secara tersendiri, maka di depan nama hak disisipkan kata-kata “Satu per x”, dimana “x” merupakan bagian hak bersama yang dibebani Hak Tanggungan
+
+20a. Diisi nomor hak atas tanah sebagaimana tercantum dalam sertipikat.
+
+20b. Diisitanggal dan nomor Gambar Situasi atau Surat Ukur dalam sertipikat yang bersangkutan.
+
+20c. Diisi angka luas tanah sebagaimana tercantum dalam sertipikat.
+
+20d. Diisi NIB, apabila NIB tersebut sudah ada dan tercantum dalam sertipikat.
+
+20e. Diisi letak tanah sebagaimana tercantum dalam sertipikat. Apabila nama jalan tidak tercantum dalam sertipikat, maka ruang untuk nama jalan dikosongkan.
+
+20f. Hanya diisi apabila hak atas tanah sudah dipunyai oleh Pemegang Hak, tetapi belum terdaftar atas namanya. Dirinci dasar perolehan hak tersebut, misalnya tanggal dan nomor akta jual beli.
+
+21. Bagian ini diisi apabila hak yang dibebani Hak Tanggungan meliputi hak atas sebagian dari bidang tanah yang sudah terdaftar. Coret sesuai keperluan.
+
+21a. Diisi nomor hak atas tanah sebagaimana tercantum dalam sertipikat.
+
+21b. Diisi NIB tanah asal, apabila NIB itu sudah ada dan tercantum dalam sertipikat.
+
+21c. Diisi luas bidang tanah yang haknya dibebani Hak Tanggungan (yang merupakan sebagian saja dari tanah hak yang bersangkutan).
+
+21d. Diisi batas-batas bidang tanah yang haknya dibebani Hak Tanggungan.
+
+21e. Diisi dengan identifikasi dari gambar bidang tanah yang haknya dibebani Hak Tanggungan, berupa surat ukur (kalau sudah dibuat), atau berupa peta yang dibuat di atas kertas tersendiri yang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak, para saksi dan PPAT yang bersangkutan dan dilampirkan pada akta.
+
+21f. Diisi letak tanah yang haknya dibebani Hak Tanggungan.
+
+21g. Hanya diisi apabila hak atas tanah sudah dipunyai oleh Pemegang Hak, tetapi belum terdaftar atas namanya. Dirinci dasar perolehan hak tersebut, misalnya tanggal dan nomor akta jula beli.
+
+22. Bagian ini diisi apabila hak yang dibebani Hak Tanggungan meliputi Hak Milik yang belum terdaftar (bekas Hak Milik Adat).
+
+22a. Diisi dengan identitas yang bersangkutan, yaitu nomor persil, blok dan nomor kohir. Nomor ini dapat diambilkan dari nomor Surat Pajak Bumi (petuk/girik/kekitir/leter C/verponding Indonesia/segel) dan surat bukti hak milik adat lainnya.
+
+22b. Diisi dengan luas tanah yang dibebani Hak Tanggungan.
+
+22c. Diisi dengan penyebutan batas-batas tanah yang bersangkutan. Penyebutan batas-batas ini dapat dilengkapi dengan satu peta yang dibuat di kertas tersendiri, yang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak, para saksi dan PPAT yang bersangkutan.
+
+22d. Diisi dengan identitas peta yang dimaksud angka 19c.
+
+22e. Diisi alat bukti kepemilikan Hak Atas Tanah-nya sesuai dengan ketentuan dalam PP 24 Tahun 1997 dan peraturan pelaksanaannya, termasuk bukti perolehan hak atas nama pihak pertama.
+
+22f. Diisi dengan letak tanah yang bersangkutan.
+
+23. Bagian ini diisi apabila hak yang dibebani Hak Tanggungan meliputi Hak milik Atas satuan Rumah Susun.
+
+23a. Diisi dengan nomor Hak Milik Atas Satuan Rumah Susun sebagaimana tercantum dalam sertipikat.
+
+23b. Diisi dengan letak Satuan Rumah susun yang bersangkutan.
+
+23c. Hanya diisi apabila Hak Milik atas Satuan Rumah Susun sudah dipunyai oleh Pemegang Hak, tetapi belum terdaftar atas namanya. Dirinci dasar perolehan hak tersebut, misalnya tanggal dan nomor akta jual beli.
+
+24. Diisi apabila diperlukan, yaitu apabila hak yang dibebani Hak Tanggungan meliputi 2 hak atau lebih yang jenisnya sama, sehingga ruang untuk menguraikannya (nomor 20 s/d 23) sudah terisi.
+
+25. Coret dan tambah seperlunya, tergantung dari dokumen pemilikan hak yang diserahkan.
+
+26. Coret seperlunya menurut kegiatan pendaftaran yang perlu dikerjakan, misalnya, apabila sertipikat hak atas tanah/Hak Milik Atas Satuan Rumah Susun sudah terdaftar atas nama Pihak Pertama, coret kata-kata yang berbunyi “pendaftaran hak, pendaftaran peralihan hak, dan”, apabila hak yang dibebani Hak Tanggungan belum terdaftar (Hak Milik Adat) dan bukti-buktinya sudah atas nama Pihak Pertama, coret kata-kata “pendaftaran peralihan hak”.
+
+27. Diisi penunjukan benda-benda lain yang berkaitan dengan tanah yang ikut dibebani Hak Tanggungan,baik yang milik Pemegang Hak maupun yang milik orang lain sebagaimana dimaksud dalam petunjuk nomor 9 dan 10.
+
+28 s/d 41 Coret yang tidak diperlukan/disepakati.
+
+42. Disii apabila ada janji-jani lain yang disepakati.
+
+43. untuk pemilihan domisili, lazimnya dipilih domisili Kantor Pengadilan Negeri Kabupaten/Kotamadya dari wilayah yang sama dengan Kantor Pertanahan tempat didaftarkannya Hak Tanggungan yang bersangkutan.
+
+44. Diisi atas beban siapa semua biaya yang timbul dari pembuatan akta pemberian Hak Tanggungan, uang saksi dan sebagainya.
+
+45. Diisi dengan nama dan identitas orang yang diperlukan persetujuannya untuk memenuhi kapasitas dan kewenangan Pihak Pertama, apabila orang tersebut hadir untuk memberikan persetujuan itu. Dalam hal persetujuan diperoleh secara tertulis, pencantumannya dilakukan di Komparisi. Lihat petunjuk nomor 8 dan 9 , dan petunjuk Umum angka 5.
+
+46. Diisi dengan nama dan identitas saksi-saksi.
+
+47. Diisi dengan nama Kantor Pertanahan tempat pendaftaran Hak Tanggungan yang bersangkutan
+
+48. Diisi nama lengkap, tanda tangan dan materai sesuai ketentuan yang berlaku.
+
+49. Diisi kalau diperlukan dengan menyebutkan kapasitas pihak yang menyetujui (misalnya “suami” atau “isteri”), dan nama lengkap serta tanda tangan.
+
+50. Diisi nama lengkap dan tanda tangan.
+
+51. Diisi dengan nama lengkap, tanda tangan dan cap jabatan PPAT.
+
+*Lampiran 22*
+
+> **AKTA PEMBERIAN HAK GUNA BANGUNAN/HAK PAKAI 1) ATAS TANAH HAK MILIK**
+>
+> **No : ........../.........** 2)
+>
+> *Lembar Pertama/Kedua* 3)
+>
+> Pada hari ini, .......... tanggal (..........) bulan .......... tahun (..........) 4) hadir di hadapan saya .......... 5) yang berdasarkan Surat Keputusan .......... tanggal .......... omor .......... 6) diangkat/ditunjuk sebagai Pejabat Pembuat Akta Tanah, yang selanjutnya disebut PPAT, yang dimaksud dalam Pasal 7 Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah, dengan daerah kerja .......... 7) dan berkantor di .......... 8) dengan dihadiri oleh saksi-saksi yang saya kenal dan akan disebut pada bagian akhir akta ini : 9)
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> Para penghadap dikenal oleh saya/Penghadap .......... saya kenal dan yang lain diperkenalkan olehnya kepada saya/Para penghadap diperkenalkan kepada saya oleh saksi pengenal yang akan disebutkan pada akhir akta ini. 10)
+>
+> Pihak pertama terlebih dahulu menerangkan bahwa pihaknya adalah pemegang Hak Milik Nomor .......... 11) atas sebidang tanah sebagaimana diuraikan dalam Surat Ukur/Gambar Situasi tanggal .......... Nomor .......... 12) seluas .......... M² (..........) meter persegi) 13) dengan Nomor Identifikasi Bangunan(NIB) .......... 14) terletak di : 15)
+>
+> Propinsi : ..........
+>
+> Kabupaten/Kotamadya : ..........
+>
+> Kecamatan : ..........
+>
+> Desa/Kelurahan : ..........
+>
+> Jalan : ..........
+>
+> Selanjutnya Pihak Pertama menerangkan dengan ini memberikan Hak Guna Bangunan/Hak Pakai kepada Pihak Kedua dan Pihak Kedua menerangkan dengan ini menerima pemberian Hak Guna Bangunan/Hak Pakai dari Pihak Pertama, yaitu :
+>
+> atas seluruh tanah Hak Milik Nomor : .......... 16) sebagaimana diuraikan di atas;
+>
+> atas sebagian dari tanah Hak Milik Nomor : .......... 17) yaitu seluas lebih kurang .......... m² (.......... meter persegi) 17a) dengan batas-batas sebagai berikut :
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> sebagaimana diuraikan dalam Surat Ukur/Peta tanggal .......... Nomor .......... yang dilampirkan pada akta ini 17c).
+>
+> selanjutnya dalam akta ini disebut “Obyek Pemberian Hak”.
+>
+> Pihak Pertama dan Pihak Kedua menerangkan bahwa :
+>
+> a. pemberian hak ini dilakukan dengan imbalan sebesar Rp. .......... (..........) 18)
+>
+> b. Pihak Pertama mengaku telah menerima sepenuhnya uang tersebut di atas dari Pihak kedua dan untuk penerimaan uang tersebut akta ini berlaku pula sebagai tanda penerimaan yang sah (kwitansi).
+>
+> c. Pemberian hak ini dilakukan dengan syarat-syarat sebagai berikut :
+>
+> ### Pasal 1
+>
+> (1) Hak Guna Bangunan/Hak Pakai ini diberikan untuk jangka waktu .......... (..........) tahun, dan berakhir pada tanggal .......... 19)
+>
+> (2) Hak Guna Bangunan/Hak Pakai ini memberikan hak kepada Pihak Kedua khusus untuk mendirikan dan mempunyai bangunan .......... berupa .......... 20) di atas tanah yang menjadi Obyek Pemberian Hak sampai berakhirnya jangka waktu hak yang diuraikan di atas.
+>
+> (3) Hak Guna Bangunan/Hak Pakai ini tetap membebani Hak Milik yang bersangkutan walaupun Hak Milik itu telah itu telah beralih atau dialihkan oleh Pihak Pertama kepada pihak lain, dan Pihak Kedua tetap dapat melaksanakan haknya sampai jangka waktu Hak Guna Banguan/Hak Pakai ini habis.
+>
+> (4) Dalam melaksanakan Hak Guna Banguan/Hak Pakai ini Pihak Kedua tidak diperbolehkan menghilangkan tanda-tanda batas Obyek Pemberian Hak dan tidak diperbolehkan membangun bangunan yang melintasi batas Obyek Pemberian Hak.
+>
+> (5) Dalam melaksanakan pembangunan Pihak Kedua wajib memenuhi segala ketentuan peraturan perundang-perundangan mengenai pendirian bangunan dan rencana tata ruang wilayah dan wajib memiliki ijin-ijin yang syaratkan.
+>
+> (6) Pelanggaran ketentuan perundang-undangan yang berlaku menjadi tanggung jawab Pihak Kedua sendiri.
+>
+> (7) Pihak Kedua akan memelihara dan mengelola bangunan termasuk benda-benda serta sarananya dengan sebaik-baiknya dan apabila ternyata ditelantarkan maka Pihak Kedua akan menyerahkan dan memberi kuasa kepada Pihak Pertama untuk mengelola dan memeliharanya hingga jangka waktu pemberian hak yang diberikan dengan akta ini berakhir.
+>
+> (8) Pihak kedua tidak diperkenankan untuk mengagunkan atau menjual dengan cara apapun juga Hak Guna Banguan/Hak Pakaiyang diberikan dengan akta ini dan/atau bangunan yang ada di atas tanah yang diberikan dengan Hak Guna Bangunan/Hak Pakai tersebut tanpa terlebih dahulu memperoleh persetujuan tertulis dari Pihak Pertama
+>
+> (9) Pihak Kedua wajib :
+>
+> a. mengosongkan bangunan yang ada di atas Obyek Pemberian Hak dan menyerahkannya kepada Pihak Pertama berikut benda-benda lain serta sarananya, tanpa pembayaran ganti rugi berupa apapun juga, atau
+>
+> b. membongkar bangunan yang ada di atas Obyek Pemberian Hak dan menyerahkan kembali Obyek Pemberian Hak tersebut kepada Pihak Pertama seperti keadaan semula.
+>
+> ### Pasal 2
+>
+> Mulai hari ini Obyek Pemberia Hak yang diuraikan dalam akta ini, oleh Pihak Kedua telah dapat digunakan untuk keperluan sebagaimana dimaksud dalam Pasal 1 dan karenanya segala keuntungan yang didapat dari, dan segala kerugian/beban atas Obyek Pemberian Hak tersebut di atas menjadi hak/beban Pihak Kedua.
+>
+> ### Pasal 3
+>
+> Pihak Pertama menjamin, bahwa Obyek Pemberian Hak tidak tersangkut dalam suatu sengketa, bebas dari sitaan, tidak terikat sebagai jaminan untuk sesuatu utang yang tidak tercatat dalam sertipikat, dan bebas dari beban-beban lainnya yang berupa apapun.
+>
+> ### Pasal 4
+>
+> Dalam hal terdapat perbedaan luas tanah yang menjadi Obyek Pemberian Hak dalam akta ini dengan hasil pengukuran oleh instansi Badan Pertanahan Nasional, maka para pihak akan menerima hasil pengukuran instansi Badan Pertanahan Nasional tersebut dan tidak memperhitungkan kembali imbalan yang telah diberikan oleh Pihak Kedua kepada Pihak Pertama.
+>
+> ### Pasal .......... 21)
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> ### Pasal .......... 22)
+>
+> Kedua belah pihak dalam hal ini dengan segala akibatnya memilih tempat kediaman hukum yang umum dan tidak berubah pada Kantor Panitera Pengadilan Negeri .......... 23)
+>
+> ### Pasal .......... 24)
+>
+> Biaya pembuatan akta ini, uang saksi dan segala biaya mengenai pendaftaran hak ini di bayar oleh .......... 25)
+>
+> Demikianlah akta ini dibuat dihadapan para pihak dan :
+>
+> ..........
+>
+> ..........
+>
+> ..........
+>
+> .......... 26)
+>
+> sebagai saksi-saksi dn setelah dibacakan serta dijelaskan, maka sebagai bukti kebenaran pernyataan yang dikemukaan oleh Pihak Pertama dan Pihak Kedua tersebut di atas, akta ini ditandatangani/cap ibu jari 27) oleh Pihak Pertama, Pihak Kedua, para saksi dan saya, PPAT, sebanyak 2 (dua) rangkap asli, yaitu 1 (satu) rangkap lembar pertama disimpan di kantor saya, dan 1 (satu) rangkap lembar kedua disampaikan kepada Kepala Kantor Pertanahan Kabupaten/Kotamadya .......... 28) untuk keperluan Pendaftaran Hak Guna Bangunan/Hak Pakai yang diberikan dengan akta ini.
+>
+> Pihak Pertama
+>
+> ...........................
+>
+> Pihak Kedua
+>
+> .............................. 29)
+>
+> Saksi
+>
+> ...........................
+>
+> Saksi
+>
+> ............................... 30)
+>
+> Pejabat Pembuat Akta Tanah
+>
+> ........................... 31)
+
+**PEDOMAN PENGISIAN**
+
+**FORMULIR AKTA PEMBERIAN HAK GUNA BANGUNAN/HAK PAKAI ATAS TANAH HAK MILIK**
+
+**I. Umum**
+
+1. Tiap akta hanya digunakan untuk pembuktian pemberian satu Hak guna Bangunan/Hak Pakai atas tanah Hak Milik. Akta asli dibuat 2 rangkap, yaitu lembar pertama 1 rangkap disimpan oleh PPAT dan lembar kedua 1 rangkap dikirim ke Kantor Pertanahan untuk keperluan pendaftaran Hak Guna Bangunan/Hak Pakai yang bersangkutan, dan kepada para pihak diberikan salinannya yang bermaterai cukup yang masing-masingditanda tangani oleh para pihak, para saksi dan PPAT. Salinan yang hanya ditanda tangani oleh PPAT dibuat secukupnya menurut keperluan.
+
+2. Tempat/bagian formulir akta yang sudah disediakan yang tidak dipergunakan harus dicoret/ditutup dengan garis penu. Kata-kata yang tidak diperlukan dicoret.
+
+3. Penggantian dan perbaikan kata yang dicoret dan tambahan kata-kata yang diperlukan dapat dilakukan di ruang kosong (margin) lembaran akta dan disahkan dengan paraf para penandatangan akta. Penambahan kalimat dapat pula dilakukan pada lembar kertas yang ditambahkan pada akta, dengan mencantumkan nomor akta disetiap halaman tambahan tersebut.
+
+**II. Pengisian ruang akta yang diberi nomor**
+
+1. Coret yang tidak perlu sesuai jenis hak yang akan diberikan dengan akta ini. Selanjutnya dalam akta ini apabila ditemukan kata-kata “Hak Guna Bangunan/Hak Pakai” supaya dicoret yang tidak diperlukan.
+
+2. Disediakan untuk mengisi nomor urut akta dalam tahun berjalan, sedangkan dibelakang garis miring (/) tahun pembuatan akta.
+
+3. Coret sesuai keperluan.
+
+4. Diisi hari, tanggal, bulan dan tahun pembuatan aktanya.
+
+5. Diisi nama lengkap PPAT.
+
+6. Diisi dengan dasar hukum kewenangan PPAT. Untuk itu diisikan jabatan dari pejabat yang mengeluarkan keputusan pengangkatan/penunjukan PPAT yang bersangkutan, dan nomor serta tanggalnya.
+
+7. Sebutkan daerah kerja PPAT sesuai pengangkatan, sedangkan bagi PPAT Sementara (Camat, Kepala Desa karena jabatannya menjadi Pejabat Pembuat Akta Tanah), wilayah kerjanya adalah wilayah Kecamatan atau Desanya.
+
+8. Diisi alamat lengkap letak Kantor PPAT.
+
+9. Disediakan untuk komparisi, yang memuat juga kapasitas dan kewenangan para penghadap sebagai pihak dalam perbuatan hukum pemberian Hak Guna Bangunan/Hak Pakai atas tanah Hak Milik yang bersangkutan. Penyebutan identitas para penghadap harus diperhatikan dengan sungguh-sungguh, demikian pula surat-surat/dasar hukum yang menjadi landasan tindakan hukumnya. Sebutkan juga tanda pengenal atau identitas dirinya (kartu Tanda Penduduk, Paspor dsb). Sebutkanjuga persetujuan/ijin yang dinyatakan tertulis yang menyangkut kapasitas dan kewenangan yang bersangkutan, apabila hal tersebut diperlukan menurut ketentuan yang berlaku.
+
+Keterangan mengenai Pihak Pertama:
+
+a. Diisi : nama lengkap sesuai dengan dokumen yang dijadikan bukti sebagai pemegang hak atau dalam bukti identitasnya (tidak boleh disingkat termasuk gelarnya) dan nama kecil (jika ada), umur, kewarganegaraan, pekerjaan, tempat tinggal.
+
+b. Jika penghadap bukan pemegang Hak Milik yang akan dibebani dengan Hak Guna Bangunan/Hak Pakai dan hanya bertindak selaku kuasa/dalam jabatan dari orang/badan hukum yang diwakilinya, maka kualitas/dasar hukum dari tindakannya harus disebutkan secara jelas;
+
+Surat kuasa yang tidak otentik harus dilekatkan/dijahitkan pada akta yang disimpan oleh PPAT dan harus disebutkan dalam aktanya.
+
+Demikian pula nama-nama orang/badan hukum yang diwakilinya diuraikan secara lengkap.
+
+c. Apabila pemegang Hak Milik tidak cakap melakukan tindakan hukum, maka bagi mereka yang warga Negara Indonesia diwakili oleh wali/pengampu, dan bagi mereka yang tunduk pada hukum Perdata Barat diperlukan juga persetujuan Pengadilan Negeri setempat.
+
+Kemudian ditutup pada garis baru dengan : “selaku pemberi hak, selanjutnya disebut Pihak Pertama”.
+
+Keterangan mengenai Pihak Kedua :
+
+Pihak Kedua adalah pihak yang akan menerima Hak Guna Bangunan/Hak Pakai. Cara pengisian secara mutatis mutandis sama dengan yang dijelaskan untuk Pihak Pertama di atas.
+
+Kemudian ditutup pada garis baru dengan : “selaku penerima hak, selanjutnya disebut Pihak Kedua”.
+
+10. Bagian ini disediakan untuk pernyataan bahwa PPAT mengenal para penghadap, baik karena sudah kenal sebelumnya, maupun diperkenalkan oleh salah satu yang hadir (penghadap atau saksi).
+
+Dalam hal para penghadap dikenal oleh PPAT, maka bagian kalimat sesudah “dikenal oleh saya/”dicoret.
+
+Dalam hal hanya satu penghadap yang dikenal PPAT dan yang lainnyadiperkenalkan kepadanya oleh penghadap tersebut, maka bagian kalimat sebelum “Penghadap...” dan sesudah “olehnya kepada saya”dihapus.
+
+Dalam hal para penghadap tidak ada yang dikenal oleh PPAT, maka diperlukan saksi yang mengenal salah satu penghadap dan bagian kalimat sebelum “Para penghadap diperkenalkan kepada saya” dihapus.
+
+11. Diisi nomor Hak Milik yang tercatat atas nama Pihak Pertama sebagaimana tercantum dalam sertipikat Hak Milik.
+
+12. Diisi tanggal dan Nomor Gambar Situasi atau Surat Ukur dalam sertipikat yang bersangkutan.
+
+13. Diisi angka luas tanah sebagaimana tercantum dalam sertipikat.
+
+14. Diisi NIB, apabila NIB tersebut sudah ada dan tercantum dalam sertipikat.
+
+15. Diisi letak tanah sebagaimana tercantum dalam sertipikat. Apabila nama jalan tidak tercantum dalam sertipikat, maka ruang untuk nama jalan dikosongkan.
+
+16. Bagian ini diisi dengan nomor Hak Milik yang telah disebut sebelumnya (Nomor 11), apabila yang dibebani dengan Hak Guna Bangunan/Hak Pakai adalah seluruh bidang tanah Hak milik. Dicoret apabila yang dibebani Hak Guna Bangunan/Hak Pakai hanya sebagian dari bidang tanah Hak Milik tersebut.
+
+17 s/d 17c Bagian ini diisi apabila yang dibebani Hak Guna Bangunan/Hak Pakai hanya sebagian dari tanah Hak Milik yang telah disebutkan diatas (Nomor 11). Apabila yang dibebani seluruh tanah Hak Milik maka bagian ini dicoret (dari kata “atas sebagian dari” sampai dengan “dilampirkan pad akta ini”).
+
+Apabila diisi pengisiannya adalah sbb :
+
+17. Diisi dengan nomor Hak Milik yang sudah disebut diatas (Nomor 11)
+
+17a. Diisi dengan luas tanah yang akan diberikan dengan Hak Guna Bangunan/Hak Pakai dengan angka dan huruf.
+
+17b. Diisi dengan uraian mengenai batas-batas tanah yang diberikan dengan Hak Guna Bangunan/Pakai.
+
+17c. Diisi dengan identifikasi dari gambar bidang tanah yang diberikan dengan Hak Guna Bangunan/Hak Pakai, berupa surat ukur (kalau sudah dibuat), atau berupa peta yang dibuat di atas kertas tersendiriyang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak, para saksi dan PPAT yang bersangkutan dan dilampirkan pada akta.
+
+18. Diisi dengan imbalan yang disepakati untuk pemberian Hak Guna Bangunan/Hak Pakai dalam akta ini. Ditulis dengan angka dan huruf dalam rupiah.
+
+19. Diisi dengan jangka waktu Hak Guna Bangunan/Hak Pakai dengan menyebutkan lamanya jangka waktu tersebut dan tanggal berakhirnya.
+
+20. Diisi dengan jenis bangunan yang boleh dibangun dengan landasan hukum Hak Guna Bangunan/Hak Pakai yang diberikan dengan kata ini, misalnya rumah tinggal, toko, bangunan perkantoran dsb.
+
+21. Disediakan untuk menambah syarat-syarat pemberian Hak Guna Bangunan/Hak Pakai jika dipandang perlu. Apabila diperlukan pasalnya dapat ditambah.
+
+22. Nomor pasal disesuaikan.
+
+23. Untuk pemilihan domisili, lazimnya di Kantor Panitera Pengadilan Negeri di Kabu:paten/Kotamadya dari wilayah yang sama dengan Kantor Pertanahan tempat terdaftarnya hak atas tanah yang bersangkutan.
+
+24. Nomor pasal disesuaikan.
+
+25. Untuk menjelaskan atas beban siapa segala biaya pembuatan akta ini, uang saksi dan sebagainya.
+
+26. Untuk menguraikan secara lengkap keterangan mengenai para saksi : nama, umur, kewarganegaraan, pekerjaan dan tempat tinggal.
+
+27. Cap ibu jari yang dimaksud ialah ibu jari tangan kiri.
+
+28. Diisi dengan Kantor Pertanahan yang berwenang melakukan pendaftaran mengenai tanah yang bersangkutan.
+
+29. Diisi nama lengkap, tanda tangan dan materai sesuai ketentuan yang berlaku.
+
+30. Diisi nama lengkap dan tanda tangan
+
+31. Diisi dengan nama lengkap, tanda tangan dan cap jabatan PPAT.
+
+Lampiran 23
+
+> **SURAT KUASA MEMBERIKAN HAK TANGGUNGAN**
+>
+> **No : ........../.........** 1)
+>
+> *Lembar Pertama/Kedua* 2)
+>
+> Pada hari ini, .......... tanggal (..........) bulan .......... tahun .......... (..........) 3) hadir di hadapan saya .......... 4) yang berdasarkan Surat Keputusan .......... tanggal .......... 5) nomor .......... diangkat/ditunjuk sebagai Pejabat Pembuat Akta Tanah/Notaris, dengan daerah kerja .......... 6) dan berkantor di .......... 7) dengan dihadiri oleh saksi-saksi yang saya kenal dan akan disebut pada bagian akhir akta ini :
+>
+> I. 1. .......... 8) Pemegang hak atas tanah/Hak Milik Atas Satuan Rumah Susun yang akan dijadikan obyek Hak Tanggungan, Pemegang Hak;
+>
+> 2. .......... 9) pemilik .......... 10)
+>
+> selanjutnya disebut Pemberi Kuasa.
+>
+> II .......... 11)
+>
+> selanjutnya disebut Penerima Kuasa.
+>
+> Para penghadap dikenal oleh saya/Penghadap .......... saya kenal dan yang lain diperkenalkan olehnya kepada saya/Para penghadap diperkenalkan kepada saya oleh saksi pengenal yang akan disebutkan pada akhir akta ini. 12)
+>
+> Pemberi Kuasa menerangkan dengan ini memberi kuasa kepada Penerima Kuasa :
+>
+> **K H U S U S**
+>
+> untuk membebankan Hak Tanggungan guna menjamin pelunasan utang .......... 13) selaku Debitor, sejumlah Rp. .......... (..........)/14) sejumlah uang yangdapat ditentukan dikemudian hari berdasarkan perjanjian utang-piutang yang ditandatangani oleh Debitor/Pemberi Kuasa dengan : .......... 15) selaku Kreditor dan dibuktikan dengan : .......... 16) yang surat asli/salinan resminya diperlihatkan kepada saya dan penambahan, perubahan, perpanjangan, serta pembaharuannya yang mungkin diadakan kemudian, sampai sejumlah Nilai Tanggungan sebesar Rp. .......... (..........) 17)atas obyek Hak Tanggungan berupa .......... (..........) hak atas tanah/Hak Milik Atas Satuan Rumah Susun 18) yang diuraikan dibawah ini :
+>
+> • Hak Milik/Hak Guna Usaha/Hak Guna Bangunan/Hak Pakai : .......... 19) Nomor .......... 19a) atas sebidang tanah sebagaimana diuraikan dalam Surat Ukur/Gambar Situasi tanggal .......... Nomor .......... 19b) seluas .......... M²(.......... meter persegi) 19c) dengan Nomor Identifikasi Bidang Tanah (NIB) .......... 19d) terletak di : .......... 19e)
+>
+> – Propinsi : ..........
+>
+> – Kabupaten/Kotamadya : ..........
+>
+> – Kecamatan : ..........
+>
+> – Desa/Kelurahan : ..........
+>
+> – Jalan : ..........
+>
+> yang diperoleh oleh Pemegang Hak berdasarkan : .......... 19f)
+>
+> ..........
+>
+> • Hak Milik/Hak Guna Bangunan/Hak Pakai : .......... 20) atas sebagian tanah Hak Milik/Hak Guna Bangunan/Hak Pakai Nomor .......... 20a) dengan Nomor Identifikasi Bidang Tanah (NIB) .......... 20b), yaitu seluas kurang lebih .......... M² (.......... meter persegi) 20c) dengan batas-batas : .......... 20d)
+>
+> ..........
+>
+> sebagaimana diuraikan dalam Surat Ukur/peta tanggal .......... Nomor .......... yang dilampirkan pada akta ini 20e).
+>
+> terletak di : .......... 20f)
+>
+> – Propinsi : ..........
+>
+> – Kabupaten/Kotamadya : ..........
+>
+> – Kecamatan : ..........
+>
+> – Desa/Kelurahan : ..........
+>
+> – Jalan : ..........
+>
+> yang diperoleh oleh Pemegang Hak berdasarkan : .......... 20g)
+>
+> ..........
+>
+> • Hak Milik atas sebidang tanah : .......... 21) Persil Nomor .......... Blok .......... Kohir Nomor .......... 21a) seluas kurang lebih .......... M² (.......... meter persegi)21b), dengan batas-batas : .......... 21c)
+>
+> ..........
+>
+> sebagaimana diuraikan dalam peta tanggal .......... Nomor .......... yang dilampirkan pada akhir akta ini 21d).
+>
+> terletak di : .......... 21f)
+>
+> – Propinsi : ..........
+>
+> – Kabupaten/Kotamadya : ..........
+>
+> – Kecamatan : ..........
+>
+> – Desa/Kelurahan : ..........
+>
+> – Jalan : ..........
+>
+> berdasarkan alat-alat bukti berupa : .......... 21e)
+>
+> ..........
+>
+> • Hak Milik Atas Satuan Rumah Susun : .......... 22) Nomor .......... 22a) terletak di : .......... 22b)
+>
+> – Propinsi : ..........
+>
+> – Kabupaten/Kotamadya : ..........
+>
+> – Kecamatan : ..........
+>
+> – Desa/Kelurahan : ..........
+>
+> – Jalan : ..........
+>
+> yang diperoleh oleh Pemegang Hak berdasarkan : .......... 22c)
+>
+> ..........
+>
+> • Hak .......... 23)
+>
+> Sertipikat dan bukti pemilikan 24) yang disebutkan di atas diserahkan kepada saya, PPAT, untuk keperluan pembuatan Surat Kuasa Membebankan Hak Tanggungan ini;
+>
+> Obyek Hak Tanggungan ini meliputi pula : .......... 25)
+>
+> Kuasa untuk membebankan hak Tanggungan ini meliputi kuasa untuk menghadap dimana perlu, memberikan keterangan-keterangan serta memperlihatkan dan menyerahkan surat-surat yang diminta, membuat/minta dibuatkan serta menandatangani Akta Pemberian Hak Tanggungan serta surat-surat lain yang diperlukan, memilih domisili, memberi pernyataan bahwa Obyek Hak Tanggungan betul milik Pemberi Kuasa, tidak tersangkut dalam sengketa, bebas dari sitaan dan dari beban-beban apapun, mendaftarkan Hak Tanggungan tersebut, memberikan dan menyetujui syarat-syarat atau aturan-aturan serta janji-janji yang disetujui oleh Pemberi Kuasa dalam Akta Pemberian Hak Tanggungan tersebut, sebagai berikut :
+>
+> • Janji bahwa pelunasan utang yang dijaminkan dapat dilakukan dengan cara angsuran yang besarnya sama dengan nilai masing-masing hak atas tanah yang merupakan bagian dari obyek Hak Tanggungan yang akan disebut di bawah ini, dan yang akan dibebaskan dari Hak Tanggungan tersebut, sehingga kemudian Hak Tanggungan itu hanya membebani sisa obyek Hak Tanggungan untuk menjamin sisa utang yang belum dilunasi;
+>
+> – Obyek Hak Tanggungan .......... dengan nilai Rp. .......... (..........)
+>
+> – Obyek Hak Tanggungan .......... dengan nilai Rp. .......... (..........)
+>
+> – Obyek Hak Tanggungan .......... dengan nilai Rp. .......... (..........) 26)
+>
+> • Janji bahwa dalam hal Obyek Hak Tanggungan kemudian dipecah sehingga Hak Tanggungan membebani beberapa hak atas tanah, Debitor dapat melakukan pelunasan utang yang dijamin dengan Hak Tanggungan dengan cara angsuran yang besarnya sama dengan nilai masing-masing hak atas tanah tersebut, yang akan dibebaskan dari Hak Tanggungan, sehingga kemudian Hak Tanggungan itu hanya membebani sisa Obyek Hak Tanggungan untuk menjamin sisa utang yang belum dilunasi. Nilai masing-masing hak atas tanah tersebut akan ditentukan berdasarkan kesepakatan antara Pihak Pertama dengan Pihak Kedua; 27)
+>
+> • Janji yang membatasi kewenangan pemberi Hak Tanggungan untuk menyewakan objek Hak Tanggungan dan/atau menentukan atau mengubah jangka waktu sewa dan/atau menerima uang sewa di muka, kecuali dengan persetujuan tertulis lebih dahulu dari pemegang Hak Tanggungan; 28)
+>
+> • Janji yang membatasi kewenangan pemberi Hak Tanggungan untuk mengubah bentuk atau tata susunan obyek Hak Tanggungan, kecuali dengan persetujuan tertulis lebih dahulu dari pemegang Hak Tanggungan; 29)
+>
+> • Janji yang memberikan kewenangan kepada pemegang Hak Tanggungan untuk mengelola obyek Hak Tanggungan berdasarkan penetapan Ketua Pengadilan Negeri yang daerah hukumnya meliputi letak Obyek Hak Tanggungan apabila Debitor sungguh-sungguh cidera janji; 30)
+>
+> • Janji yang memberikan kewenangan kepada pemegang Hak Tanggungan untuk menyelamatkan obyek Hak Tanggungan, jika hal itu diperlukan untuk pelaksanaan eksekusi atau untuk mencegah menjadi hapusnya atau dibatalkannya hak yang menjadi Obyek Hak Tanggungan karena tidak dipenuhi atau dilanggarnya ketentuan undang-undang, serta kewenangan untuk mengajukan permohonan memperpanjang jangka waktu dan/atau memperbarui Hak atas tanah yang menjadi Obyek Hak Tanggungan; 31)
+>
+> • Janji bahwa pemegang Hak Tanggungan pertama mempunyai hak untuk menjual atas kekuasaan sendiri Obyek Hak Tanggungan apabila Debitor cidera janji; 32)
+>
+> • Janji yang diberikan oleh pemegang Hak Tanggungan pertama bahwa Obyek Hak Tanggungan tidak akan dibersihkan dari Hak Tanggungan ; 33)
+>
+> • Janji bahwa pemberi Hak Tanggungan tidak akan melepaskan haknya atas Obyek Hak Tanggungan tanpa persetujuan tertulis lebih dahulu dari pemegang Hak Tanggungan; 34)
+>
+> • Janji bahwa pemegang Hak Tanggungan akan memperoleh seluruh atau sebagian dari ganti rugi yang diterima pemberi Hak Tanggungan untuk pelunasan piutangnya apabila Obyek Hak Tanggungan dilepaskan dilepaskan haknya oleh pemberi Hak Tanggungan atau dicabut haknya untuk kepentingan umum; 35)
+>
+> • Janji bahwa pemegang Hak Tanggungan akan memperoleh seluruh atau sebagian dari uang asuransi yang diterima pemberi Hak Tanggungan untuk pelunasan piutangnya, jika Obyek Hak Tanggungan diasuransikan; 36)
+>
+> • Janji bahwa pemberi Hak Tanggungan akan mengosongkan Obyek Hak Tanggungan pada waktu eksekusi Hak Tanggungan; 37)
+>
+> • Janji bahwa sertipikat hak atas tanah yang telah dibubuhi catatan pembebanan Hak Tanggungan diserahkan kepada dan untuk disimpan Pemegang Hak Tanggungan; 38)
+>
+> • ..........
+>
+> dan untuk pelaksanaan janji-janji tersebut memberikan kuasa yang diperlukan kepada Pemegang Hak Tanggungan di dalam Akta Pemberian Hak Tanggungan.
+>
+> Kuasa yang diberikan dengan akta ini tidak dapat ditarik kembali dan tidak berakhir karena sebab apapun kecuali oleh karena telah dilaksanakan pembuatan Akta Pemberian Hak Tanggungan selambat-lambatnya tanggal .......... (..........) serta pendaftarannya atau karena tanggal tersebut telah terlampaui tanpa dilaksanakan pembuatan Akta Pemberian Hak Tanggungan. 40)
+>
+> Akhirnya hadir juga dihadapan saya, dengan dihadiri oleh saksi-saksi yang sama dan akan disebutkan pada akhir akta ini : 41)
+>
+> ..........
+>
+> yang menerangkan telah mengetahui apa yang diuraikan di atas dan menyetujui kuasa yang diberika dalam akta ini.
+>
+> Demikianlah akta ini dibuat di hadapan para pihak dan : 42)
+>
+> ..........
+>
+> sebagai saksi-saksi, dan setelah dibacakan serta dijelaskan, maka sebagai bukti kebenaran pernyataan yang dikemukakan oleh Pemberi Kuasa dan Penerima Kuasa tersebut di atas, akta ini ditandatangani oleh Pemberi Kuasa, Penerima Kuasa, para saksi dan saya, Pejabat Pembuat Akta Tanah/Notaris sebanyak 2 (dua) rangkap asli terdiri dari 1 (satu) rangkap lembar pertama disimpan di kantor saya, dan 1 (satu) rangkap lembar kedua disampaikan kepada Penerima Kuasa untuk dipergunakan sebagai dasar penandatanganan Akta Pemberian Hak Tanggungan yang bersangkutan.
+>
+> Pemberi Kuasa　　　　 　　　　Penerima Kuasa
+>
+> ...........................　　 ...........................　　 ........................... 43)
+>
+> Persetujuan　　　　　　　 Persetujuan
+>
+> ...................　　　　 ...................
+>
+> ...........................　　 ........................... 44)
+>
+> Saksi　　　　　　　　　　 Saksi
+>
+> ...........................　　 ........................... 45)
+>
+> Pejabat Pembuat Akta Tanah/Notaris
+>
+> ........................... 46)
+
+**PEDOMAN PENGISIAN FORMULIR**
+
+**SURAT KUASA MEMBEBANKAN HAK TANGGUNGAN**
+
+**I. Umum**
+
+1. Tiap surat kuasa membebankan Hak Tanggungan digunakan untuk pembuktian pemberian kuasa untuk membebankan satu Hak Tanggungan dengan Obyek Hak Tanggungan yang dapat lebih dari satu hak atas tanah atau Hak Milik atas satuan Rumah Susn akan tetapi harus terletak dalam satu wilayah Kabupaten atau Kotamadya. Akta asli dibuat 2 rangkap, yaitu lembar pertama 1 rangkap disimpan oleh PPAT/Notaris dan lembar kedua 1 rangkap diserahkan kepada pemegang kuasa untuk keperluan pembuatan Akta Pemberian Hak Tanggungan, dan kepada pemberi kuasa diberikan salinannya yang bermaterai cukup yang masing-masing ditanda tangani oleh para pihak, para saksi dan PPAT/Notaris. Salinan yang hanya ditanda tangani oleh PPAT/Notaris dibuat secukupnya menurut keperluan.
+
+2. Tempat/bagian formulir akta yang sudah disediakan yang tidak dipergunakan harus dicoret/ditutup dengan garis penuh. Kata-kata yang tidak diperlukan dicoret.
+
+3. Penggantian dan perbaikan kata yang dicoret dan tambahan kata-kata yang diperlukan dapat dilakukan di ruang kosong (margin) lembaran akta dan disahkan dengan paraf para penandatanganan akta. Penambahan kalimat dapat pula dilakukan pada lembar kertas yang ditambahkan pada akta, dengan mencantumkan nomor akta disetiap halaman tambahan tersebut.
+
+4. Walaupun menurut pasal 31 ayat (2) Undang-undang No.1/1974 tentang Perkawinan, masing-masing pihak baik suami mapun istri, berhak (cakap) untuk melakukan perbuatan hukum, tetapi hendaklah PPAT/notaris
+
+memperhatikan dengan sungguh-sungguh jika obyek Hak Tanggungan tersebut merupakan harta campur suami istri. Menurut ketentuan dalam pasal 36 ayat (1) Undang-undang tersebut, suami atau istri masing-masing berhak memindahtangankannya, tetapi saling memerlukan persetujuan satu sama lain. Persetujuan ini dapat diberikan secara tertulis dan dilekatkan pada akta yang disimpan oleh PPAT/Notaris atau secara lisan dengan bersama-sama menghadap PPAT/Notaris.
+
+**II. Pengisian ruang akta yang diberi nomor**
+
+1. Disediakan untuk mengisi nomor urut akta dalam tahun berjalan, sedangkan dibelakang garis miring (/) tahun pembuatan akta.
+
+2. Coret sesuai keperluan.
+
+3. Diisi hari, tanggal, nulan dan tahun pembuatan aktanya.
+
+4. Diisi nama lengkap PPAT/Notaris.
+
+5. Diisi dengan dasar hukum kewenangan PPAT/Notaris. Untuk itu diisikan jabatan dari pejabat yang mengeluarkan kerputusan pengangkatan/penunjukan PPAT/Notaris yang bersangkutan, dan nomor serta tanggalnya.
+
+6. Sebutkan daerah kerja PPAT sesuai pengangkatan, sedangkan bagi PPAT Sementara (Camat, Kepada Desa yang karena jabatannya ditunjuk untuk melaksanakan tugas Pejabat Pembuat Akta Tanah), wilayah kerjanya adalah wilayah Kecamatan atau Desanya. Untuk itu Notaris tidak perlu diisi.
+
+7. Diisi alamat lengkap letak Kantor PPAT/Notaris.
+
+8. Disediakan untuk komparisi, yang memuat juga kapasitas dan kewenangan pihak pemegang hak atas tanah/Hak Milik Atas Satuan Rumah Susun selaku pemberi kuasa. Penyebutan identitas Pemegang harus diperhatikan dengan sungguh-sungguh, demikian pula surat-surat/dasar hukum yang menjadi landasan tindakan hukumnya. Sebutkan juga tanda pengenal atau identitas dirinya (Kartu Tanda Penduduk atau Paspor). Sebutkan juga persetujuan/izin yang dinyatakan secara tertulis yang menyangkut kapasitas dan kewenangan Pemegang Hak atas hak yang akan dijadikan Objek Hak Tanggungan, misalnya persetujuan istri mengenai harta campur, ijin Pengadilan dalam hal perwalian dibawah umur.
+
+9. Disediakan juga untuk komparisi. Hanya diisi apabila pemilik benda-benda yang berkaitan dengan tanah yang ikut akan dijadikan objek Hak Tanggungan bukan Pemegang Hak termaksud dalam isian angka 8, sehingga menurut ketentuan Pasal 4 ayat (5) Undang-undang Hak Tanggungan, pemilik benda tersebut akan menjadi Pemberi Hak Tanggungan bersama-sama dengan Pemegang Hak. Harus diperhatikan hal-hal seperti yang disebut dalam petunjuk nomor 8.
+
+10. Diisi rincian benda-benda yang berkaitan dengan tanah yang akan dijadikan objek Hak Tanggungan.
+
+11. Disediakan juga untuk komparisi, yang memuat juga kapasitas dan kewenangan pihak Penerima Kuasa. Harus diperhatikan hal-hal seperti yang disebut dalam petunjuk nomor 8.
+
+12. Bagian ini disediakan untuk pernyataan bahwa PPAT/Notaris mengenal para penghadap, baik karena sudah kenal sebelumnya, maupun diperkenalkan oleh salah satu yang hadir (penghadap atau saksi).
+
+Dalam hal para penghadap dikenal oleh PPAT/Notaris, maka bagian kalimat sesudah “dikenal oleh saya/”dicoret.
+
+Dalam hal hanya satu penghadap yang dikenal PPAT/Notaris dan yang lainnya diperkenalkan kepadanya oleh penghadap tersebut,maka bagiankalimat sebelum “Penghadap....” dan sesudah “olehnya kepada saya” dihapus.
+
+Dalam hal para penghadap tidak ada yang dikenal oleh PPAT/Notaris, maka diperlukan saksi yang mengenal salah satu penghadap dan bagian kaliman sebelum “Para penghadap diperkenalkan kepada saya” dihapus.
+
+13. Diisi nama dan identitas Debitor dengan lengkap.
+
+14. Diisi dengan angka dan huruf dan dengan mencoret bagian kalimat sesudahnya yang berbunyi “sejumlah uang yang dapat ditentukan dikemudain hari”, apabila jumlah utang sudah ditentukan dengan pasti (fixed loan). Dicoret apabila jumlah utang tidak ditentukan dengan jumlah (angka) tertentu yang pasti dalam perjanjian.
+
+15. Diisi dengan nama dan identitas Kreditor dengan lengkap.
+
+16. Diisi dengan tanggal, nomor akta perjanjian utang-piutang, dan nama serta tempat kedudukan Notaris yang membuatnya, atau tanggal, tempat dibuat dan nomor (kalau ada) dari akta perjanjian utang-piutang yang dibuat dibawah tangan.
+
+17. Diisi dengan angka dan huruf.
+
+18. Diisi banyaknya objek Hak Tanggungan dengan angka dan huruf. Coret seperlunya menurut hak yang akan dijadikan Objek Hak Tanggungan.
+
+19. Bagian ini diisi apabila hak yang akan dijadikan Objek Hak Tanggungan meliputi hak atas tanah yang sudah terdaftar. Coret sesuai keperluan. Apabila yang dibebani Hak Tanggungan berupa sebagian dari suatu hak bersama yang sudah disertipikatkan secara tersendiri, maka di depan nama hak disisipkankata-kata “Satu per x”, dimana “x” merupakan bagian hak bersama yang dibebani Hak Tanggungan.
+
+19a. Diisi nomor hak atas tanah sebagaimana tercantum dalam sertipikat.
+
+19b. Diisi tanggal, dan Nomor Gambar Situasi atau Surat Ukur dalam sertipikat yang bersangkutan.
+
+19c. Diisi angka luas tanah sebagaimana tercantum dalam sertipikat.
+
+19d. Diisi NIB, apabila NIB tersebut sudah ada dan tercantum dalam sertipikat.
+
+19e. Diisi letak tanah sebagaimana tercantum dalam sertipikat. Apabila nama jalan tidak tercantum daslam sertipikat, maka ruang untuk namajalan dikosongkan.
+
+19f. Hanya diisi apabila hak atas tanah sudah dipunyai oleh Pemegang Hak, tetapi belum terdaftar atas namanya. Dirinci dasar perolehan hak tersebut, misalnya tanggal dan nomor akta jual beli.
+
+20. Bagian ini diisi apabila hak yang akan dijadikan objek Hak Tanggungan meliputi hak atas sebagian dari bidang tanah yang sudah terdaftar dan bagian tersebut belum dipisahkan. Coret sesuai keprluan.
+
+20a. Diisi nomor hak atas tanah sebagaimana tercantum dalam sertipikat.
+
+20b. Diisi NIB tanah asal, apabila NIB itu sudah ada dan tercantum dalam sertipikat.
+
+20c. Diisi luas bidang tanah yanghaknya akan dijadikan Objek Hak Tanggungan (yang merupakan sebagian saja dari tanah hak yang bersangkutan).
+
+21d. Diisi batas-batas bidang tanah yang haknya akan dijadikan Objek Hak Tanggungan.
+
+20e. Diisi dengan identifikasi dari gambar bidang tanah yang haknya akan dijadikan Objek Hak Tanggungan, berupa surat ukur (kalau sudah dibuat), atau berupa peta yang dibuat di atas tanah kertas tersendiri yang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak, para saksi dan PPAT/Notaris yang bersangkutan dan dilampirkan pada akta.
+
+20f. Diisi letak tanah yang haknya akan dijadikan Objek hak Tanggungan.
+
+20g. Hanya diisi apabila hak atas tanah sudah dipunyai oleh Pemegang Hak, tetapi belum terdaftar atas namanya. Dirinci dasar perolehan hak tersebut, misalnya tanggal dan nomor akta jual beli.
+
+21. Bagian ini diisi apabila hak yang akan dijadikan Objek Hak Tanggungan meliputi Hak Milik yang belum terdaftar (bekas Hak milik Adat).
+
+21a. Diisi dengan identitas tanah yang bersangkutan, yaitu nomor persi, blok dan nomor kohir. Nomor ini dapat diambilkan dari nomor Surat Pajak Bumi (petuk/girik/kekitir/leter C/Verponding Indonesia/segel) dan surat bukti hak milik adat lainnya.
+
+21b. Diisi dengan luas tanah yang akan dijadikan Objek Hak Tanggungan.
+
+21c. Diisi dengan penyebutan batas-batas tanah yang bersangkutan. Penyebutan batas-batas ini dapat dilengkapi dengan satu Peta yang dibuat di kertas tersendiri, yang dilengkapi materai secukupnya, dan ditandatangani oleh para pihak,para saksi dan PPAT yang bersangkutan.
+
+21d. Diisi dengan identitas peta yang dimaksud angka 21c.
+
+21e. Diisi alat bukti kepemilikan Hak Atas Tanah-nya sesuai dengan ketentuan dalam PP 24 Tahun 1997 dasn peraturan pelaksanaannya, termasuk bukti perolehan hak atas nama Pemberi Kuasa.
+
+21f. Diisi dengan letak tanah yang bersangkutan.
+
+22. Bagian ini diisi apabila hak yang akan dijadikan Hak Tanggungan meliputi Hak Milik Atas Satuan Rumah Susun.
+
+22a. Diisi dengan nomor Hak Milik Atas Satuan Rumah Susun sebagaimana tercantum dalam sertipikat.
+
+22b. Diisi dengan letak Satuan Rumah Susun yang bersangkutan.
+
+22c. Hanya diisi apabila Hak Milik Atas Satuan Rumah Susun sudah dipunyai oleh Pemegang Hak, tetapi belum terdaftar atas namanya. Dirinci dasar perolehan hak tersebut, misalnya tanggal dan nomor akta jual beli.
+
+23. Diisi apabila diperlukan, yaitu apabila hak yang akan dijadikan Objek Hak Tanggungan meliputi 2 hak atau lebih yang jenisnya sama, sehingga ruang untuk menguraikannya (nomor 19 s/d 22) sudah terisi.
+
+24. Coret dan tambah seperlunya, tergantung dari dokumen pemilikanhak yang diperlihatkan.
+
+25. Diisi penunjukan benda-benda lain yang berkaitan dengan tanah yang akan dijadikan objek Hak Tanggungan, baik yang milik pemegang hak atas tanah maupun yang milik orang lain sebagaimana dimaksud dalam petunjuk nomor 9 dan 10.
+
+26 s/d 38 coret yang tidak diperlukan/disepakati.
+
+39. Diisi apabila ada janji-janji lain yang disepakati.
+
+40. Diisi sesuai ketentuan dalam Pasal 15 ayat (3), (4), dan (5) Undang-undang Hak Tanggungan.
+
+41. Diisi dengan nama dan identitas yang diperlukan persetujuannya untuk memenuhi kapasitas dan kewenangan Pemberi Kuasa, apabila orang tersebut hadir untuk memberikan persetujuan itu. Dalam hal persetujuan diperoleh secara tertulis, pencantumannya dilakukan di Komparisi. Lihat Petunjuk Isian nomor 8 dan 9, dan Petunjuk Umum angka 4.
+
+42. Diisi dengan nama dan identitas saksi-saksi.
+
+43. Diisi nama lengkap, tanda tangan dan materai sesuai ketentuan yang berlaku.
+
+44. Diisi kalau diperlukan dengan menyebutkan kapasitas pihak yang menyetujui (misalnya “suami” atau “isteri”), dan nama lengkap serta tanda tangan.
+
+45. Diisi nama lengkap dan tanda tangan.
+
+46. Diisi dengan nama lengkap, tanda tangan dan cap jabatan PPAT/Notaris.
+
+**Lampiran 24**
+
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **KANTOR PERTANAHAN**
+>
+> ......................................................
+>
+> Jl. ..................................................................
+>
+> Telp.............................................
+>
+> Nomor :
+>
+> Lampiran : 1 (satu) berkas
+>
+> Perihal : Penolakan Permohonan Pendaftaran Pemindahan/Peralihan Hak dan Pembebanan Hak
+>
+> ................., ................
+>
+> Kepada Yth :
+>
+> Sdr. ...........................
+>
+> Di ......................
+>
+> Menunjuk surat pernyataan Saudara tanggal .............. Nomor ............. Tentang permohonan ....................... atas bidang tanah yang terletak di :
+>
+> Jalan ..............................................................................................
+>
+> RT/RW.............................................................................................
+>
+> Desa/Kelurahan...............................................................................
+>
+> Kecamatan......................................................................................
+>
+> Kabupaten/Kotamadya...................................................................
+>
+> Jenis dan Nomor Hak......................................................................
+>
+> Memenuhi ketentuan Pasal 45 ayat (2) Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah, dengan ini diberitahukan bahwa permohonan tersebut tidak dapat dipenuhi karena :
+>
+> .......................................................................................................
+>
+> ........................................................................................................
+>
+> .......................................................................................................
+>
+> Berkenaan dengan hal tersebut, terlampir dikirimkan kembali berkas Saudara.
+>
+> ........................,.................................
+>
+> Kepala Kantor Pertanahan
+>
+> .....................................
+>
+> ................................
+>
+> Nip.
+>
+> Tembusan disampaikan kepada Yth.
+>
+> Sdr.PPAT/Kepala Kantor Lelang ......................
+
+**Lampiran 25**
+
+> **SURAT PERNYATAAN DI BAWAH SUMPAH/JANJI**
+>
+> Yang bertanda tangan dibawah ini, saya :
+>
+> Nama : .......................................................................................
+>
+> Umur : .......................................................................................
+>
+> Pekerjaan : .......................................................................................
+>
+> Nomor KTP : .......................................................................................
+>
+> Alamat : .......................................................................................
+>
+> Pada hari ini, .......................... tanggal ................. tahun ..................................................
+>
+> Saya dihadapan Kepala kantor Pertanahan ........................................
+>
+> Dengan ini mengucapkan sumpah/janji sebagai berikut :
+>
+> “..............................................................”\*)
+>
+> 1. Bahwa saya mempunyai sebidang tanah dengan Sertipikat Hak ............... Nomor ................... Seluas ........................., terletak di :
+>
+> Jalan ...........................................................................................................................
+>
+> RT/RW.........................................................................................................................
+>
+> Desa/Kelurahan..........................................................................................................
+>
+> Kecamatan..................................................................................................................
+>
+> Kabupaten/Kotamadya..............................................................................................
+>
+> 2. Bahwa saya sampai saat ini tidak menyimpan dan tidak mengetahui dimana Sertipikat tersebut berada.
+>
+> 3. Bahwa apabila sertipikat yang hilang tersebut telah diketemukan saya akan mengembalikan kepada Kantor Pertanahan.
+>
+> 4. Bahwa apa yang saya ucapkan tersebut diatas adalah benar dan apabila ternyata pernyataan ini tidak benar saya sanggup dituntut di pengadilan dan saya bersedia menerima laknat dari tuhan yang Maha Esa.
+>
+> Demikian sarat pernyataan ini saya buat dengan sesungguhnya tanpa ada paksaan dari siapapun.
+>
+> Sumpah diucapkan dihadapan
+>
+> Kepala Kantor Pertanahan/
+>
+> Kepala Seksi Pengukuran dan Pendaftaran Tanah
+>
+> .................................
+>
+> ...............................
+>
+> Nip.
+>
+> ........................, ......................
+>
+> Yang mengucapkan sumpah
+>
+> .........................................
+
+**Lampiran 26**
+
+DI..100
+
+> | BADAN PERTANAHAN NASIONAL | NO.TITIK |
+> | --- | --- |
+> | | |
+>
+> **DESKRIPSI TITIK DASAR TEKNIK**
+>
+> ORDE : 2
+>
+> | 01. DESA/KEL : | 03 KAB/KOD : |
+> | --- | --- |
+> | 02. KECAMATAN : | 04 PROPINSI : |
+>
+> 05. URAIAN LOKASI TITIK
+>
+> 06. KENAMPAKAN YANG MENONJOL
+>
+> 07. JALAN MASUK KE LOKASI
+>
+> 08. TRANSPORMASI DAN AKOMODASI
+>
+> | 09. DIBUAT OLEH : | 10. DIPERIKSA OLEH : |
+> | --- | --- |
+> | 10. TGL.PEMASANGAN : | 11. TGL.PEMERIKSAAAN : |
+
+**Lampiran 27**
+
+DI..100A
+
+> | BADAN PERTANAHAN NASIONAL | NO.TITIK |
+> | --- | --- |
+> | | |
+>
+> **SKETSA LOKASI TITIK DASAR TEKNIK**
+>
+> ORDE : 2
+>
+> | 01. PETA ASAL : | 03 NOMOR LEMBAR : |
+> | --- | --- |
+> | 02. SKALA : | 04 TAHUN : |
+>
+> 05. SKETSA UMUM LOKASI TITIK
+>
+> 06. SKETSA DETAIL LOKASI TITIK
+>
+> 07. DIBUAT OLEH :
+>
+> 08. DIPERIKSA OLEH :
+>
+> 09. TGL.PEMERIKSAAAN :
+
+**Lampiran 28**
+
+DI..100 B
+
+> | DIREKTORAT PENGUKURAN DAN PEMETAAN<br>BADAN PERTANAHAN NASIONAL | NO.TITIK |
+> | --- | --- |
+> | | |
+>
+> **DAFTAR KOORDINAT TITIK DASAR TEKNIK**
+>
+> ORDE : 2
+>
+> | 01. ALAT YANG DIGUNAKAN : | 03 METODE PENGAMATAN : |
+> | --- | --- |
+> | 02. NOMOR SERI ALAT : | 04 TGL.PENGHITUNGAN : |
+>
+> DATUM :WCS 1924
+>
+> a : 6378837 m, f =1/298, 25722357
+>
+> | KOORDINAT NASIONAL (TM.3°) | KOORDINAT GEODETIK |
+> | --- | --- |
+> | 05. TIMUR (X) :<br>06. UTARA (Y) :<br>07. ZONE :<br>80. KONV.GRID :<br>09. FAKTOR SKALA : | 13. LINTANG :<br>14. BUJUR :<br>15. TINGGI ELLIPSOID : |
+> | **NO. LEMBAR PETA** | **KOORDINAT UTM** |
+> | 10. SKALA 1:10.000 :<br>11. SKALA 1: 2.500 :<br>12. SKALA 1:1000 : | 16. TIMUR :<br>17. UTARA :<br>18. ZONE :<br>19. KONV.GRID : |
+>
+> 09. DIBUAT OLEH :
+>
+> 10. DIPERIKSA OLEH :
+>
+> 11. TGL.PEMERIKSAAAN :
+
+**Lampiran 29**
+
+DI.100.c
+
+> | DIREKTORAT PENGUKURAN DAN PEMETAAN<br>BADAN PERTANAHAN NASIONAL | NO.TITIK |
+> | --- | --- |
+> | | |
+>
+> **FOTO TITIK DASAR TEKNIK**
+>
+> ORDE : 2
+>
+> | ARAH PANDANGAN KE UTARA | ARAH PANDANGAN KE TIMUR |
+> | --- | --- |
+> | ARAH PANDANGAN KE SELATAN | ARAH PANDANGAN KE BARAT |
+>
+> 07. DIBUAT OLEH :
+>
+> 08. DIPERIKSA OLEH :
+>
+> 09. TGL.PEMERIKSAAAN :
+
+Lampiran 30
+
+DI..101
+
+> BADAN PERTANAHAN NASIONAL
+>
+> NO.TITIK
+>
+> **DESKRIPSI TITIK DASAR TEKNIK**
+>
+> ORDE : 3
+>
+> 01. DESA/KEL :
+>
+> 02. KECAMATAN :
+>
+> 03 KAB/KOD :
+>
+> 04 PROPINSI :
+>
+> 05. URAIAN LOKASI TITIK
+>
+> 06. KENAMPAKAN YANG MENONJOL
+>
+> 07. JALAN MASUK KE LOKASI
+>
+> 08. TRANSPORTASI DAN AKOMODASI
+>
+> 09. DIBUAT OLEH :
+>
+> 10. TGL.PEMASANGAN :
+>
+> 10. DIPERIKSA OLEH :
+>
+> 11. TGL.PEMERIKSAAAN :
+
+Lampiran 31
+
+DI..101.A
+
+> BADAN PERTANAHAN NASIONAL
+>
+> NO.TITIK
+>
+> **SKETSA LOKASI TITIK DASAR TEKNIK**
+>
+> ORDE : 3
+>
+> 01. PETA ASAL :
+>
+> 02. SKALA :
+>
+> 03 NOMOR LEMBAR :
+>
+> 04 TAHUN :
+>
+> 05. SKETSA UMUM LOKASI TITIK
+>
+> 06. SKETSA DETAIL LOKASI TITIK
+>
+> 07. DIBUAT OLEH :
+>
+> 08. DIPERIKSA OLEH :
+>
+> 09. TGL.PEMERIKSAAAN :
+
+Lampiran 32
+
+DI..101B
+
+> DIREKTORAT PENGUKURAN DAN PEMETAAN
+>
+> BADAN PERTANAHAN NASIONAL
+>
+> NO.TITIK
+>
+> **DAFTAR KOORDINAT TITIK DASAR TEKNIK**
+>
+> ORDE : 3
+>
+> 01. ALAT YANG DIGUNAKAN :
+>
+> 02. NOMOR SERI ALAT :
+>
+> 03 METODE PENGAMATAN :
+>
+> 04 TGL.PENGHITUNGAN :
+>
+> DATUM :WCS 1984
+>
+> a : 6378837 m, f =1/298, 25722357
+>
+> | KOORDINAT NASIONAL (TM.3°) | KOORDINAT GEODETIK |
+> | --- | --- |
+> | 05. TIMUR (X) :<br>06. UTARA (Y) :<br>07. ZONE :<br>80. KONV.GRID :<br>09. FAKTOR SKALA : | 13. LINTANG :<br>14. BUJUR :<br>15. TINGGI ELLIPSOID : |
+> | NO. LEMBAR PETA | KOORDINAT UTM |
+> | 10. SKALA 1:10.000 :<br>11. SKALA 1: 2.500 :<br>12. SKALA 1:1000 : | 16. TIMUR :<br>17. UTARA :<br>18. ZONE :<br>19. KONV.GRID : |
+>
+> 09. DIBUAT OLEH :
+>
+> 10. DIPERIKSA OLEH :
+>
+> 11. TGL.PEMERIKSAAAN :
+
+Lampiran 33
+
+DI..101c
+
+> DIREKTORAT PENGUKURAN DAN PEMETAAN
+>
+> BADAN PERTANAHAN NASIONAL
+>
+> NO.TITIK
+>
+> **FOTO TITIK DASAR TEKNIK**
+>
+> ORDE : 3
+>
+> | ARAH PANDANGAN KE UTARA | ARAH PANDANGAN KE TIMUR |
+> | --- | --- |
+> | ARAH PANDANGAN KE SELATAN | ARAH PANDANGAN KE BARAT |
+>
+> 07. DIBUAT OLEH :
+>
+> 08. DIPERIKSA OLEH :
+>
+> 09. TGL.PEMERIKSAAAN :
+
+Lampiran 34
+
+DI..102
+
+> BADAN PERTANAHAN NASIONAL
+>
+> NO.TITIK
+>
+> **SKETSA LOKASI TITIK DASAR TEKNIK**
+>
+> ORDE : 4
+>
+> 01. DESA/KEL :
+>
+> 02. KECAMATAN :
+>
+> 03 KAB/KOD :
+>
+> 04 PROPINSI :
+>
+> 05. SKETSA DETAIL LOKASI TITIK
+>
+> 06. FOTO TITIK DASAR TEKNIK
+>
+> 07. DIBUAT OLEH :
+>
+> 08. DIPERIKSA OLEH :
+>
+> 09. TGL.PEMERIKSAAAN :
+
+Lampiran 35
+
+DI..102 A
+
+> DIREKTORAT PENGUKURAN DAN PEMETAAN
+>
+> BADAN PERTANAHAN NASIONAL
+>
+> NO.TITIK
+>
+> **DAFTAR KOORDINAT TITIK DASAR TEKNIK**
+>
+> ORDE : 4
+>
+> 01. ALAT YANG DIGUNAKAN :
+>
+> 02. NOMOR SERI ALAT :
+>
+> 03 METODE PENGAMATAN :
+>
+> 04 TGL.PENGHITUNGAN :
+>
+> DATUM :WCS 1924
+>
+> a : 6378837 m, f =1/298, 25722357
+>
+> | KOORDINAT NASIONAL (TM.3°) | KOORDINAT GEODETIK |
+> | --- | --- |
+> | 05. TIMUR (X) :<br>06. UTARA (Y) :<br>07. ZONE :<br>80. KONV.GRID :<br>09. FAKTOR SKALA : | 13. LINTANG :<br>14. BUJUR :<br>15. TINGGI ELLIPSOID : |
+> | NO. LEMBAR PETA | KOORDINAT LOKAL |
+> | 10. SKALA 1:10.000 :<br>11. SKALA 1: 2.500 :<br>12. SKALA 1:1000 : | 16. TIMUR (x) :<br>17. UTARA (y) : |
+>
+> 09. DIBUAT OLEH :
+>
+> 10. DIPERIKSA OLEH :
+>
+> 11. TGL.PEMERIKSAAAN :
+
+Lampiran 36
+
+DI 103
+
+> BADAN PERTANAHAN NASIONAL
+>
+> **DATA UKURAN POLIGON / DETAIL**
+>
+> Halaman : ....
+>
+> Desa :
+>
+> Kecamatan :
+>
+> Kabupaten/ Kodya :
+>
+> Seksi/ Jalur :
+>
+> Diukur oleh :
+>
+> Tanggal :
+>
+> Alat Ukur Sudut, Type/ Jenis :
+>
+> Nomor Alat :
+>
+> Alat Ukur Jarak, Type/ Jenis :
+>
+> Nomor Alat :
+>
+> | Tempat alat | Target<br>Detail | Jurusan / Bacaan<br>Sudut Ukuran (β)<br>Biasa<br>° | Jurusan / Bacaan<br>Sudut Ukuran (β)<br>Biasa<br>′ | Jurusan / Bacaan<br>Sudut Ukuran (β)<br>Biasa<br>″ | Jurusan / Bacaan<br>Sudut Ukuran (β)<br>Luar Biasa<br>° | Jurusan / Bacaan<br>Sudut Ukuran (β)<br>Luar Biasa<br>′ | Jurusan / Bacaan<br>Sudut Ukuran (β)<br>Luar Biasa<br>″ | Rata-rata Sudut Mendatar<br>° | Rata-rata Sudut Mendatar<br>′ | Rata-rata Sudut Mendatar<br>″ | Sudut Zenith<br>Sudut Miring<br>Biasa<br>° | Sudut Zenith<br>Sudut Miring<br>Biasa<br>′ | Sudut Zenith<br>Sudut Miring<br>Biasa<br>″ | Sudut Zenith<br>Sudut Miring<br>Luar Biasa<br>° | Sudut Zenith<br>Sudut Miring<br>Luar Biasa<br>′ | Sudut Zenith<br>Sudut Miring<br>Luar Biasa<br>″ | Rata-Rata Sudut Miring<br>° | Rata-Rata Sudut Miring<br>′ | Rata-Rata Sudut Miring<br>″ | Jarak Optis/ Elektronis<br>BB (1) | Jarak Optis/ Elektronis<br>BT (2) | Jarak Optis/ Elektronis<br>BA (3) | Jarak Datar<br>Rata-rata Jarak Datar |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+Lampiran 37
+
+DI 104
+
+> BADAN PERTANAHAN NASIONAL
+>
+> **HITUNGAN KOORDINAT (POLIGON)**
+>
+> Halaman : ....
+>
+> Desa :
+>
+> Kecamatan :
+>
+> Kabupaten/Kodya :
+>
+> Type/ Jenis alat/ Nomor Alat :
+>
+> Seksi :
+>
+> Diukur oleh :
+>
+> Tanggal :
+>
+> Dihitung oleh :
+>
+> Tanggal :
+>
+> Diperiksa oleh :
+>
+> Tanggal :
+>
+> | No. Titik | Sudut Ukuran (β)<br>° | Sudut Ukuran (β)<br>′ | Sudut Ukuran (β)<br>″ | K<sub>β</sub><br>″ | Sudut Jurusan (α)<br>° | Sudut Jurusan (α)<br>′ | Sudut Jurusan (α)<br>″ | Jarak (D)<br>meter | D SIN (α)<br>meter | K<sub>x</sub><br>meter | D COS (α)<br>meter | K<sub>y</sub><br>meter | KOORDINAT<br>X (meter) | KOORDINAT<br>Y (meter) | Nomor Titik | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+Lampiran 39
+
+DI.108
+
+> KANTOR PERTANAHAN
+>
+> ....................................
+>
+> **DAFTAR KOORDINAT**
+>
+> | No. urut | No. Titik | Orde | Sistem Koordinat<br>Lokal | Sistem Koordinat<br>Nasional | Koordinat<br>X | Koordinat<br>Y | Koordinat Geografi<br>L | Koordinat Geografi<br>B | Lembar Peta | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+> |  |  |  |  |  |  |  |  |  |  |  |
+
+Lampiran 40
+
+DI..107
+
+> BADAN PERTANAHAN NASIONAL
+>
+> KANTOR PERTANAHAN
+>
+> ......................................
+>
+> **GAMBAR UKUR**
+>
+> Tahun ......
+>
+> Nomor : ...............     Nomor : ...............     Nomor : .............
+>
+> Nomor : ...............     Nomor : ...............     Nomor : .............
+>
+> Nomor : ...............     Nomor : ...............     Nomor : .............
+>
+> Nomor : ...............     Nomor : ...............     Nomor : .............
+>
+> **I. LOKASI**
+>
+> Nomor Peta Pendaftaran :
+>
+> Nomor Peta Udara :
+>
+> Desa/Kelurahan :
+>
+> Kecamatan :
+>
+> Kabupaten/Kotamadya :
+>
+> **II. KETERANGAN PENGUKUR**
+>
+> Pengukur/Badan Hukum :
+>
+> Tanggal :
+>
+> Tanda Tangan :
+>
+> **III. KETERANGAN**
+>
+> **IV. SKET LOKASI**
+
+Lampiran 41
+
+DI..107A
+
+> BADAN PERTANAHAN NASIONAL
+>
+> KANTOR PERTANAHAN
+>
+> ......................................
+>
+> **GAMBAR UKUR**
+>
+> Nomor :.............../Tahun ......
+>
+> **I. LOKASI**
+>
+> Nomor Peta Pendaftaran :
+>
+> Nomor Peta Udara :
+>
+> Desa/Kelurahan :
+>
+> Kecamatan :
+>
+> Kabupaten/Kotamadya :
+>
+> **II. KETERANGAN PEMOHON**
+>
+> Pemohon :
+>
+> Alamat :
+>
+> Tanggal :
+>
+> Tanda Tangan :
+>
+> **III. KETERANGAN PENGUKUR**
+>
+> Pengukur/Badan Hukum :
+>
+> Tanggal :
+>
+> Tanda Tangan :
+>
+> **IV. PERSETUJUAN BATAS BIDANG TANAH**
+>
+> | Nama Tetangga yang Berkepentingan | Tanda Tangan Persetujuan Tetangga |
+> | --- | --- |
+> | 1. | Utara : |
+> | 2. | Timur : |
+> | 3. | Selatan : |
+> | 4. | Barat : |
+> |  |  |
+>
+> **V. SKET LOKASI**
+
+Lampiran 42
+
+DI..200
+
+> BADAN PERTANAHAN NASIONAL
+>
+> KANTOR PERTANAHAN
+>
+> ......................................
+>
+> **RISALAH PENYELESAIAN SENGKETA BATAS**
+>
+> Desa/Keluruhan : .............
+>
+> NIB : .............
+>
+> **I. IDENTIFIKASI BIDANG TANAH DAN YANG BERKEPENTINGAN**
+>
+> **II. BIDANG TANAH**
+>
+> Nomor Identifikasi Bidang (NIB) : .........................
+>
+> LETAK TANAH
+>
+> Jalan/Blok : .................................... RT/RW : .....................
+>
+> Luas Bidang tanah sesuai dokumen :..........................
+>
+> **II. YANG BERKEPENTINGAN :**
+>
+> Nama :.............Perorangan/Badan hukum¹\*)
+>
+> KTP/NOPEN (perorangan) : .................... Tgl.Lahir : ...............
+>
+> Pekerjaan :
+>
+> Tempat tinggal :
+>
+> Badan Hukum : Badan Hukum/Pemda Tk.I, II/Desa/Kelurahan/ BUMN\*)
+>
+> Akte Pendirian : No.........Tanggal................
+>
+> Di Daftar di Pengadilan Negeri ...........Tanggal ............. No...........
+>
+> Perhatian : Bila yang berkepentingan terdiri dari 1 (satu) orang, sehingga ruang ini tidak muat dapat disertai lampiran. PERHATIAN LIHAT LAMPIRAN\*)
+>
+> **III. SKETSA BIDANG TANAH**
+>
+> **IV. PERSETUJUAN BATAS BIDANG TANAH**
+>
+> | NAMA TETANGGA YANG BERKEPENTINGAN | TANDA TANGAN PERSETUJUAN TETANGGA |
+> | --- | --- |
+> | 1. | Utara : |
+> | 2. | Timur : |
+> | 3. | Selatan : |
+> | 4. | Barat : |
+
+¹ \* : coret yang tidak perlu
+
+> 5. CATATAN
+>
+> 6. PENGESAHAN PENETAPAN BATAS
+>
+> | Yang mnentapkan A.n. Panitia Adjudikasi<br>Satgas Pengukuran dan Pemetaan | Mengetahui<br>Yang Berkepentingan atau Kuasanya |
+> | --- | --- |
+> | 1.<br>2. | ............................................<br><br>(....................................................) |
+>
+> Menyetujui  
+> Panitia Adjudikasi
+>
+> Ketua : ................................ (........................................................)
+>
+> Anggota : 1 ............................ (........................................................)
+>
+> 2 ............................ (........................................................)
+>
+> 3 ................................. (........................................................)
+>
+> 4 ................................. (........................................................)
+
+> Lampiran 43  
+> DI.201
+>
+> BADAN PERTANAHAN NASIONAL  
+> KANTOR PERTANAHAN  
+> ......................................
+>
+> **RISALAH PENELITIAN DATA YURIDIS DAN PENETAPAN BATAS**
+>
+> Desa/Keluruhan : ............  
+> NIB : .............
+>
+> **I. IDENTIFIKASI BIDANG TANAH DAN YANG BERKEPENTINGAN**
+>
+> 1. BIDANG TANAH
+>
+> LETAK TANAH  
+> Jalan/Blok : ............................................... Rt/Rw .....................
+>
+> 2. YANG BERKEPENTINGAN :
+>
+> Nama :.............Perorangan/Badan hukum\*²)  
+> KTP/NOPEN (perorangan) : .................... Tgl.Lahir : ...............  
+> Pekerjaan :  
+> Tempat tinggal :  
+> Badan Hukum : Badan Hukum/Pemda Tk.I, II/Desa/Kelurahan/ BUMN\*)  
+> Akte Pendirian : No..........Tanggal.................  
+> Di Daftar di Pengadilan Negeri ...........Tanggal ............. No...........
+>
+> Perhatian : Bila yang berkepentingan terdiri dari 1 (satu) orang, sehingga ruang ini tidak muat dapat disertai lampiran. PERHATIAN LIHAT LAMPIRAN\*)
+>
+> 3. SKETSA BIDANG TANAH
+>
+> 4. PERSETUJUAN BATAS BIDANG TANAH
+>
+> | NAMA TETANGGA YANG BERKEPENTINGAN | TANDA TANGAN PERSETUJUAN TETANGGA |
+> | --- | --- |
+> | 1. | Utara : |
+> | 2. | Timur : |
+> | 3. | Selatan : |
+> | 4. | Barat : |
+> | 5. | |
+>
+> ² \* : coret yang tidak perlu
+>
+> **II. DATA TENTANG PEMILIKAN DAN PENGUASAAN HAK ATAS TANAH :**
+>
+> **A. PEMILIKAN DAN PENGUASAAN TANAH :**
+>
+> 1. Bukti-bukti Pemilikan/Penguasaan
+>
+> a. Sertipikat : HM/HGU/HGB/HPL/HP \*)  
+> Atas Nama ...............No :........................ Tanggal ..........................  
+> Sertipikat : Ada/Tidak ada \*)
+>
+> b. Warisan :  
+> Nama Pewaris :..............................................  
+> Meninggal Thn : .................. Di : ..............................  
+> Surat Wasiat : ada \*\* □ Tidak ada \*\* □ Keterangan Waris \*\* □ (buatkan bila tidak ada)
+>
+> c. Hibah/Pemberian : Nama Pemberi Hibah :  
+> Dilakukan dengan : Surat dibawah tangan/akta PPAT/Lisan \*)\*\*)  
+> Tanggal : .............. No. akta PPAT : ..............  
+> (Bila dilakukan dengan lisan buatkan surat pernyataan )\*\*\*)
+>
+> d. Pembelian :  
+> Dilakukan dengan : Surat dibawah tangan/kwitansi/akta PPAT/Lisan \*)\*\*)  
+> Tanggal : .............. No. akta PPAT : ..............  
+> Nama PPAT :
+>
+> e. Pelelangan : Risalah lelang \*\* : □ Thn : Tgl :  
+> Tempat dan nama kantor lelang :
+>
+> f. Putusan Pemberian Hak  
+> Jabatan pejabat yang memeutuskan :  
+> Surat Keputusan \*\* No. : Tgl. :  
+> Persyaratan : Telah dipenuhi : □ Belum dipenuhi : □
+>
+> | g. Perwakafan | Akte (pengganti\*) Ikrar Wakaf \*\* : □ No : |
+> | --- | --- |
+> | | Tanggal :<br>Nadzir : |
+>
+> h. Lain-lain, sebutkan :
+>
+> | 2. Bukti Perpajakan : | Uraian |
+> | --- | --- |
+> | a. Petok D/Letter C, girik, ketitir :<br>□<br>Pajak hasil bumi \*\*³ | Kantor yang menerbitkan :<br>Tahun/Tanggal |
+> | b. Verponding/Verponding Indonesia<br>\*<br>\*\* :<br>□ | Kantor yang menerbitkan :<br>Tahun/Tanggal |
+> | c. IPEDA/PBB/SPPT \*+\*\* :<br>□ | Kantor yang menerbitkan :<br>Tahun/Tanggal |
+> | d. Lain-lain : Sebutkan, bukti dilampirkan | |
+>
+> ³ \*\*) : Bukti terlampir   \*\*\*) : surat pernyataan /keterangan terlampir
+>
+> 3. Kenyataan Penguasaan dan Penggunaan Tanah
+>
+> a. Pada tahun 1960 dikuasai/dimiliki oleh ......................
+>
+> b. Berikutnya pada tahun ................................. oleh ................. diperoleh dengan cara ...........................................................
+>
+> c. Penggunaan tanah : sawah □ ladang □ kebun □ kolam ikan □ perumahan □ industri □ perkebunan □ dikelola pengembang □ lapangan umum □ pengembalaan ternak □ dibiarkan □
+>
+> 4. Bangunan diatas tanah
+>
+> a. jenisnya : Rumah Hunian : Gudang □ Kantor □ Bengkel □ Toko □ Pagar □ Rumah Ibadah □
+>
+> b. Tidak ada bangunan : □
+>
+> | 5. Surat Tanahnya | Uraian |
+> | --- | --- |
+> | a. Tanah dengan hak adat perorangan | Hak Milik Adat □ Hak Gogol □ Hak Sanggan □ Hak Yayasan : □ Hak Anggaduh: □ Hak Pekulen: □ Hak Norowito: □ |
+> | b. Tanah Negara | HPL : Pemda Provinsi/Kabupaten/ Kotamadya<br>Dikuasai Departemen :<br>Dikuasai secara perorangan :<br>Lain-lain, sebutkan : |
+> | c. Tanah bagi kepentingan umum | Tanah Kuburan □ Tanah Panggonan : □ Tanah Pasar □ Tanah Lapang □ Tanah Kas Desa □ |
+> | d. lain-lain, sebutkan | |
+>
+> 6. Beban-beban atas tanah
+>
+> 7. Bangunan Kepentingan Umum dan Sosial (kalau ada uraikan)
+>
+> 8. Sengketa atas tanah
+>
+> a. sedang dalam sengketa (kalau ada uraikan)
+>
+> b. tidak ada sengketa □
+>
+> | B | YANG MENGUMPULKAN DATA | Mengetahui :<br>YANG BERKEPENTINGAN/WAKILNYA |
+> | --- | --- | --- |
+> | | | ...........................................,..................<br>(................................) |
+>
+> **III. KESIMPULAN SATGAS YURIDIS/KEPALA SEKSI PENGKURAN DAN PENDAFTARAN TANAH/PANITIA “A” \*)⁴**
+>
+> Berdasarkan pada penilaian atas fakta dan data yang telah dikumpulkan, maka dengan ini disimpulkan bahwa :
+>
+> 1. Pemilik yang menguasai tanah adalah :
+>
+> 2. Status tanahnya adalah :
+>
+> a. Tanah Hak : Milik : □ HGB : □ Hak Pakai : □
+>
+> b. Bekas tanah adat perorangan : HMA : □ Gogol Tetap : □ Pekulen : □ andarbeni : □
+>
+> c. Tanah Negara : Dikuasai langsung oleh Negara : □ BUMN : □ Instansi pemerintah : \*)  
+> Pemda Tk I, II : □ Otorita : □ Desa/Kelurahan : □
+>
+> d. Lain-lain, sebutkan :
+>
+> Kepada yang menempati, yaitu ...................... dapat/tidak dapat \*) diusulkan untuk diberikan Hak Milik/HGB/HP
+>
+> 3. Pembebanan atas tanah : sedang diagunkan : □ tidak diagunkan : □
+>
+> 4. Alat bukti yang diajukan : Lengkap : □ Tidak lengkap : □ Tidak ada : □
+>
+> Demikianlah kesimpulan risalah penelitian data yuridis dan penetapan batas atas bidang tanah dengan :  
+> NIB :  
+> Dibuat di :  
+> Tanggal :  
+> Oleh :
+>
+> Ketua : ................................ (.......................................................)
+>
+> Anggota : 1 ............................ (.......................................................)
+>
+> 2 ............................ (.......................................................)
+>
+> 3 ................................. (..............................................)
+>
+> 4 ................................. (..............................................)
+>
+> **IV. SANGGAHAN/KEBERATAN**
+>
+> 1. Uraian Singkat Sengketa/Sanggahan
+>
+> ⁴ \*) : Coret yang tidak perlu  
+> \*\*) : untuk sistematik oleh satgas yuridis  
+> Untuk sporadic oleh Kepala Seksi Pengukuran dan Tanah/Panitia “A”
+>
+> a. Terdapat sengketa/sanggahan \*⁵mengenai batas/pemilikan \*tanah antara Berkepentingan dengan (nama) .......................Gugatan ke Pengadilan telah diajukan/telah diajukan\*
+>
+> b. Selama pengumuman ada/tidak ada \*) yang menyanggah
+>
+> c. Nama Penyanggah : ....................................................................  
+> Alamat ..........................................................................................  
+> ......................................................................................................
+>
+> d. Alasan Penyanggah :....................................................................  
+> beserta surat buktinya ................................................................  
+> ................................................................  
+> .................................................................
+>
+> (c dan d diisi bila ada yang menyanggah)
+>
+> 2. Penyelesaian sengketa/sanggahan :
+>
+> **V. KESIMPULAN AKHIR KETUA PANITIA ADJUDIKASI/KEPALA KANTOR PERTANAHAN**
+>
+> 1. Nama Pemilik/yang berkepentingan :
+>
+> 2. Status Tanah : Tanah Milik/Tanah Negara
+>
+> 3. Pertimbangan dalam Hal Status :
+>
+> a. Berdasarkan data fisik dan data yuridis yang disahkan dengan Berita Acara Pengesahan Data Fisik dan Data Yuridis tanggal .................., hak atas tanah ini ditegaskan/diakui konversinya menjadi Hak Milik dengan pemegang haknya ..............
+>
+> b. Diproses melalui pengakuan/ pemberian hak
+>
+> .....................,tgl...................  
+> Kepala Kantor Pertanahan  
+> ..................................  
+> Ketua Panitia Adjudikasi
+>
+> (.............................)  
+> NIP.
+>
+> Catatan : coret seluruh kata-kata No.3 bila tidak diperlukan
+>
+> **VI KEPUTUSAN KEPALA KANTOR PERTANAHAN**
+>
+> Mengingat Peraturan Menteri Negara Agraria/Kepala Badan Pertanahan Nasional Nomor 3 Tahun 1997 jo SK Menteri Negara Agraria/Kepala Badan Pertanahan Nasional Menteri Negara Agraria/Kepala Badan Pertanahan Nasional tanggal .................... No.........tentang pelaksanaan pendaftaran tanah sistematik di ................. serta memperhatikan kesimpulan Panitia Adjudikasi yang tercantum dalam daftar isian 201, maka :
+>
+> Berdasarkan data fisik dan data yuridis yang disyahkan dengan berita acara pengesahan data fisik dan data yuridis tanggal ..............., hak atas tanah ini ditegaskan konversinya menjadi hak milik/diakui sebagai hak milik dengan pemegang hak .............................................
+>
+> Tanpa/dengan catatan ada keberatan (tidak ke Pengadilan/sedang diproses di pengadilan dengan/tanpa sita jaminan )\*⁶
+>
+> ⁵ \*) : coret yang tidak perlu
+>
+> 1. Berdasarkan data fisik dan data yuridis yang disyahkan dengan berita acara pengesahan data fisik dan data yuridis tanggal ..............., bidang tanah ini statusnya adalah TANAH NEGARA.
+>
+> Kepada yang menempati/menguasai nama ............................, dapat/tidak dapat diusulkan untuk diberikan hak milik/hak guna bangunan/hak pakai.
+>
+> 2. Berdasarkan Berita Acara Adjudikasi jo. Pasal ................. Menteri Negara Agraria/Kepala Badan Pertanahan Nasional Nomor 3 Tahun 1997 Tanggal ............... dan Keputusan Menteri Negara Agraria/Kepala Badan Pertanahan Nasional Nomor ............... Tahun ............. bidang tanah yang diuraikan pada d.i 201 ini ada dalam SENGKETA, sehubungan dengan itu proses persertipikatannya ditunda sampai diterbitkan Keputusan Lembaga Peradilan yang telah mempunyai kekuatan tetap.
+>
+> 3. Apabila dikemudian hari ternyata ada bukti yang lebih kuat dan syah, sehingga isi Keputusan ini harus diubah dan disesuaikan dengan bukti-bukti tersebut, maka hal itu akan dilakukan sesuai dengan peraturan perundang-undangan yang berlaku.
+>
+> Ditetapkan di ................. pada tanggal .........................
+>
+> Kepala Kantor Pertanahan  
+> ..................................
+>
+> (................................)  
+> NIP.
+>
+> Catatan : - Beri tanda lingkaran untuk nomor yang dipilih,  
+> - Coret semua kata-kata nomor yang tidak dipilih.
+>
+> ⁶ \*) : coret yang tidak perlu.
+
+> Lampiran 44  
+> DI.201 A
+>
+> BADAN PERTANAHAN NASIONAL  
+> KANTOR PERTANAHAN  
+> ......................................
+>
+> **BERITA ACARA PENATAAN BATAS**
+>
+> Desa/Keluruhan : ............  
+> NIB : .............
+>
+> **I. IDENTIFIKASI BIDANG TANAH DAN YANG BERKEPENTINGAN**
+>
+> 1. BIDANG TANAH
+>
+> LETAK TANAH  
+> Jalan/Blok \* : ............................................... RT/RW : .....................
+>
+> 2. YANG BERKEPENTINGAN :
+>
+> Nama :.............Perorangan/Badan hukum\*⁷)  
+> KTP/NOPEN (perorangan) : .................... Tgl.Lahir : ...............  
+> Pekerjaan :  
+> Tempat tinggal :  
+> Badan Hukum : Badan Hukum/Pemda Tk.I, II/Desa/Kelurahan/ BUMN\*)  
+> Akte Pendirian : No..........Tanggal.................  
+> Di Daftar di Pengadilan Negeri ...........Tanggal ............. No...........
+>
+> Perhatian : Bila yang berkepentingan terdiri dari 1 (satu) orang, sehingga ruang ini tidak muat dapat disertai lampiran. PERHATIAN LIHAT LAMPIRAN\*)
+>
+> 3. SKETSA BIDANG TANAH SEBELUM PENATAAN
+>
+> 4. SKETSA BIDANG TANAH SESUDAH PENATAAN
+>
+> ⁷ \*) coret yang tidak perlu
+>
+> 5. PERSETUJUAN PENATAAN BATAS
+>
+> | NAMA TETANGGA YANG BERKEPENTINGAN | TANDA TANGAN PERSETUJUAN TETANGGA |
+> | --- | --- |
+> | 1. | 1.. |
+> | 2. | 2. |
+> | 3. | 3. |
+> | 4. | 4. |
+> | 5. | 5. |
+> | 6. | 6. |
+> | 7. | 7. |
+> | 8. | 8 |
+>
+> A.n. Panitia Adjudikasi  
+> Satgas Pengumpul Data Yuridis
+>
+> | Nama | Tanda Tangan |
+> | --- | --- |
+> | 1. | |
+> | 2. | |
+> | 3. | |
+>
+> \*) Coret yang tidak perlu
+
+> Lampiran 46  
+> DI 201 B
+>
+> BADAN PERTANAHAN NASIONAL  
+> KANTOR PERTANAHAN................................................  
+> Jl. ...................................................................  
+> Telp.............................................
+>
+> **PENGUMUMAN DATA FISIK DAN DATA YURIDIS**
+>
+> Nomor : .............................  
+> Tanggal : .............................
+>
+> I. Untuk memenuhi ketentuan dalam Pasal 26 ayat (1) Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah, dengan ini diumumkan hasil pengumpulan data fisik dan data yuridis atas bidang tanah tersebut dibawah ini/bidang-bidang tanah yang letak, luas dan asal bidang tanah dimaksud seperti data terlampir (sistematik/sporadik)\*).
+>
+> Peta Bidang Tanah Nomor ............................................................................................................  
+> Terletak di :  
+> Jalan : ................................................................................................  
+> RT/RW : ................................................................................................  
+> Desa/Kelurahan : ................................................................................................  
+> Kecamatan : ................................................................................................  
+> Kabupaten/Kotamadya: ....................................................................................................
+>
+> Yang berasal dari :  
+> Tanah : ...............................................................................................  
+> Persil Nomor : ................................................................................................  
+> Luas : ................................................................................................
+>
+> II. Dalam waktu 30 (tiga puluh)/60 (enam puluh) hari sejak pengumuman ini, kepada pihak-pihak yang berkepentingan terhadap bidang/bidang-bidang tanah dimaksud dalam pengumuman ini diberi kesempatan untuk mengajukan keberatan-keberatan mengenai pengumuman ini kepada :  
+> Kepala Kantor Pertanahan/Panitia Adjudikasi ..................................  
+> Alamat ...........................................................................................
+>
+> III. Apabila keberatan-keberatan dimaksud disampaikan lewat jangka waktu tersebut diatas tidak dapat dilayani.
+>
+> Kepala Kantor Pertanahan/  
+> Ketua Panitia Adjudikasi  
+> ..................................
+>
+> (.................................)  
+> NIP.
+>
+> \*) coret yang tidak perlu
+
+> Lampiran 45  
+> DI 201 C
+>
+> Kantor Pertanahan  
+> .......................
+>
+> **DAFTAR DATA YURIDIS DAN DATA FISIK BIDANG TANAH**
+>
+> **LAMPIRAN PENGUMUMAN**
+>
+> NOMOR :.....................  
+> TANGGAL :.................
+>
+> | Nomor Urut | Bidang Tanah | | Letak Tanah | Akan dibukukan pada Daftar Hak | | Status | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- |
+> | | NIB | Luas (M2) | | Nama | Alamat | | |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+> | | | | | | | | |
+>
+> Keterangan : TN=Tanah Negara, TMA=Tanah Milik Adat, TD=Tanah Darat, TS=Tanah Sawah
+>
+> ................................,................................  
+> Kepala Kantor Pertanahan  
+> ..........................................
+>
+> ....................................  
+> NIP.
+
+> Lampiran 47  
+> DI 202
+>
+> BADAN PERTANAHAN NASIONAL  
+> KANTOR PERTANAHAN................................................  
+> JL. ...............................................................................  
+> Telp. .............................................................................
+>
+> **BERITA ACARA**
+>
+> Pengesahan Pengumuman Data Fisik dan Data Yuridis  
+> Nomor ........................
+>
+> Memenuhi ketentuan Pasal 26 (1) Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah, setelah diumumkan selama 30 (tiga puluh)/60 (enam puluh) hari, dengan ini Panitia Adjudikasi/Kantor Pertanahan Kabupaten/Kotamadya.................................. Di desa/Kelurahan........................ Kec..........................................
+>
+> **MENGESAHKAN**
+>
+> Hasil penelitian Data Fisik dan Data Yuridis yang telah diumumkan di .................... dengan nomor ....................... tanggal ............................, dengan penjelasan sebagai berikut :
+>
+> - Tidak ada keberatan ...................... Bidang
+> - Ada keberatan dan sudah dapat diselesaikan melalui.......................
+> - Ada keberatan yang belum ada penyelesaiannya .................bidang
+>
+> ............................, ........................  
+> Kepala Kantor Pertanahan  
+> ....................................  
+> Ketua Panitia Adjudikasi  
+> ................................
+
+NIP.
+
+Lampiran 48
+
+DI 203
+
+> Kantor Pertanahan
+>
+> ........................
+>
+> **DAFTAR TANAH**
+>
+> Desa/Kelurahan :
+>
+> Kecamatan :
+>
+> | NIB \*) | Luas (M2) | Peta Pendaftaran<br>No.Peta | Peta Pendaftaran<br>No.Kotak | NIB Lama | Tanah Hak<br>Jenis dan Nomor Hak | Tanah Hak<br>Status/ No.hak diatasnya | Tanah Negara | Tgl/No Penerbitan Surat Ukur | No. Gambar Ukur | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+> |  |  |  |  |  |  |  |  |  |  |  |
+>
+> \*) Dalam computer NIB ditulis wwxxyyzz00000
+>
+> Contoh NIB 543 ditulis dengan : wwxxyyzz00543
+
+Lampiran 49
+
+DI 203 A
+
+> Kantor Pertanahan
+>
+> ........................
+>
+> **DAFTAR TANAH NEGARA**
+>
+> | No | NIB | Luas (M2) | Peta Pendaftaran<br>No.Peta | Peta Pendaftaran<br>No.Kotak | Luas Tanah<br>Desa/Kelurahan | Luas Tanah<br>Kecamatan | Yang Menguasai | Jenis Tanah<br>P | Jenis Tanah<br>NP | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+> |  |  |  |  |  |  |  |  |  |  |  |
+>
+> Keterangan
+>
+> P= Pertanian
+>
+> Np = Non Pertanian
+
+Lampiran 50
+
+DI 204
+
+> Kantor Pertanahan
+>
+> ........................
+>
+> A B C D E F G H I J K L M N O P Q R S U V W X Y Z
+>
+> **DAFTAR NAMA**
+>
+> Nama Pemegang Hak :
+>
+> Tempat/Tgl Lahir/Umur :
+>
+> Alamat :
+>
+> No.Pendudk/No.KTP :
+>
+> Kewarganegaraan :
+>
+> | Nomor Urut | Hak<br>Jenis | Hak<br>Desa | Hak<br>Desa | NIB | Jenis Tanah<br>Pertanian | Jenis Tanah<br>Non Pertanian | Luas |
+> | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+> |  |  |  |  |  |  |  |  |
+
+Lampiran 51
+
+DI 205
+
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **BUKU TANAH**
+>
+> HAK : .................................... No. ....................
+>
+> PROPINSI : ....................................................
+>
+> KABUPATEN/KOTAMADYA : ....................................................
+>
+> KECAMATAN : ....................................................
+>
+> DESA/KELURAHAN : ....................................................
+>
+> KANTOR PERTANAHAN KABUPATEN/KOTAMADYA
+>
+> ....................................
+>
+> DAFTAR ISIAN 208
+>
+> No. ........................ /19....
+>
+> DAFTAR ISIAN 307
+>
+> No. ........................ /19....
+
+> **PENDAFTARAN - PERTAMA**
+>
+> Halaman :
+>
+> a) HAK
+>
+> No.
+>
+> Desa
+>
+> Tgl. Berakhirnya hak
+>
+> b) NIB
+>
+> Letak Tanah
+>
+> c) ASAL HAK
+>
+> 1. Konversi
+>
+> 2. Pemberian hak
+>
+> 3. Pemecahan/Pemisahan/Penggabungan bidang
+>
+> d) DASAR PENDAFTARAN
+>
+> 1. Daftar Isian 202
+>
+> Tgl.
+>
+> No.
+>
+> 2. Surat Keputusan
+>
+> Tgl.
+>
+> No.
+>
+> 3. Permohonan Pemecahan/Pemisahan/Penggabungan bidang
+>
+> Tgl.
+>
+> No.
+>
+> e) SURAT UKUR
+>
+> Tgl.
+>
+> No.
+>
+> Luas
+>
+> f) NAMA PEMEGANG HAK.
+>
+> Tanggal lahir/akte pendirian
+>
+> g) PEMBUKUAN
+>
+> .................................... Tgl. ................................
+>
+> Kepala Kantor Pertanahan Kabupaten/Kotamadya
+>
+> ....................................
+>
+> ....................................................
+>
+> NIP
+>
+> h) PENERBITAN SERTIPIKAT
+>
+> .................................... Tgl. ................................
+>
+> Kepala Kantor Pertanahan Kabupaten/Kotamadya
+>
+> ....................................
+>
+> ....................................................
+>
+> NIP
+>
+> i) PENUNJUK
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> Halaman :
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Nama yang berhak dan Pemegang hak lain-lainnya | Tanda tangan Kepala Kantor, dan Cap Kantor |
+> | --- | --- | --- | --- |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Nama yang berhak dan Pemegang hak lain-lainnya | Tanda tangan Kepala Kantor, dan Cap Kantor |
+> | --- | --- | --- | --- |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+
+Lampiran 52
+
+D.I. 205 A
+
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **BUKU TANAH**
+>
+> **TANAH WAKAF**
+>
+> No. ....................................
+>
+> PROPINSI : ....................................................
+>
+> KABUPATEN/KOTAMADYA : ....................................................
+>
+> KECAMATAN : ....................................................
+>
+> DESA/KELURAHAN : ....................................................
+>
+> KANTOR PERTANAHAN KABUPATEN/KOTAMADYA
+>
+> ....................................
+>
+> DAFTAR ISIAN 208
+>
+> No. ........................ /19....
+>
+> DAFTAR ISIAN 307
+>
+> No. ........................ /19....
+
+> **PENDAFTARAN - PERTAMA**
+>
+> Halaman :
+>
+> a) TANAH WAKAF
+>
+> No.
+>
+> Desa
+>
+> b) NIB
+>
+> Letak Tanah
+>
+> c) ASAL HAK
+>
+> 1. Hak Milik No.
+>
+> 2. Akta Ikrar Wakaf
+>
+> Tgl.
+>
+> No.
+>
+> 3. Nama Wakif
+>
+> d) SURAT UKUR
+>
+> Tgl.
+>
+> No.
+>
+> Luas
+>
+> e) NAMA NADZIR
+>
+> f) PEMBUKUAN
+>
+> .................................... Tgl. ................................
+>
+> Kepala Kantor Pertanahan Kabupaten/Kotamadya
+>
+> ....................................
+>
+> ....................................................
+>
+> NIP
+>
+> g) PENERBITAN SERTIPIKAT
+>
+> .................................... Tgl. ................................
+>
+> Kepala Kantor Pertanahan Kabupaten/Kotamadya
+>
+> ....................................
+>
+> ....................................................
+>
+> NIP
+>
+> h) PENUNJUK
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Nama Nadzir | Tanda tangan Kepala Kantor, dan Cap Kantor |
+> | --- | --- | --- | --- |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Nama Nadzir | Tanda tangan Kepala Kantor, dan Cap Kantor |
+> | --- | --- | --- | --- |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+
+Lampiran 53
+
+DI 205 B
+
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **BUKU TANAH**
+>
+> **HAK MILIK ATAS SATUAN RUMAH SUSUN**
+>
+> Nomor : ....................................
+>
+> PROPINSI : ....................................................
+>
+> KABUPATEN/KOTAMADYA : ....................................................
+>
+> KECAMATAN : ....................................................
+>
+> DESA/KELURAHAN : ....................................................
+>
+> KANTOR PERTANAHAN KABUPATEN/KOTAMADYA
+>
+> ....................................
+>
+> DAFTAR ISIAN 208
+>
+> No. ........................ /19....
+>
+> DAFTAR ISIAN 307
+>
+> No. ........................ /19....
+
+DI 205 A
+
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **BUKU TANAH**
+>
+> **HAK MILIK ATAS SATUAN RUMAH SUSUN**
+>
+> Nomor : ........................
+>
+> PROPINSI : ........................................
+>
+> KABUPATEN/KOTAMADYA : ........................................
+>
+> KECAMATAN : ........................................
+>
+> DESA/KELURAHAN : ........................................
+>
+> KANTOR PERTANAHAN KABUPATEN/KOTAMADYA
+>
+> ........................................
+>
+> DAFTAR ISIAN 208
+>
+> No. ........................ /19....
+>
+> DAFTAR ISIAN 307
+>
+> No. ........................ /19....
+
+> Halaman :
+>
+> **PENDAFTARAN PERTAMA**
+>
+> | a) HAK MILIK ATAS SATUAN RUMAH SUSUN<br>Nomor<br>Desa/Kel. | h) NAMA PEMEGANG HAK |
+> |---|---|
+> | b) NIB<br>Letak tanah | i) PENDAFTARAN<br>........................, tanggal ........................<br>Kepala Kantor Pertanahan<br>Kabupaten/Kotamadya<br>........................................<br>........................................<br>NIP |
+> | c) HAK ATAS TANAH BERSAMA<br>Hak<br>Nomor<br>Berakhir<br>Surat Ukur Tanggal<br>Nomor | |
+> | d) IJIN LAYAK HUNI<br>Tanggal<br>Nomor | j) PENERBITAN SERTIPIKAT<br>........................, tanggal ........................<br>Kepala Kantor Pertanahan<br>Kabupaten/Kotamadya<br>........................................<br>........................................<br>NIP |
+> | e) AKTA PEMISAHAN<br>Tanggal<br>Nomor<br>DISAHKAN<br>Oleh<br>Tanggal<br>Nomor | |
+> | f) NILAI PERBANDINGAN PROPORSIONAL | k) PENUNJUK : |
+> | g) GAMBAR DENAH<br>Tanggal<br>Nomor<br>[tidak terbaca] | l) CATATAN |
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Nama Nadzir | Tanda tangan Kepala Kantor<br>dan Cap Kantor |
+> |---|---|---|---|
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Nama Nadzir | Tanda tangan Kepala Kantor<br>dan Cap Kantor |
+> |---|---|---|---|
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+
+Lampiran 54
+
+D.I. 205 C
+
+> AB 000000
+>
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **BUKU - TANAH**
+>
+> **HAK TANGGUNGAN**
+>
+> Nomor :
+>
+> PROPINSI : ........................................
+>
+> KABUPATEN/KOTAMADYA : ........................................
+>
+> KANTOR PERTANAHAN KABUPATEN/KOTAMADYA
+>
+> ........................................
+>
+> DAFTAR ISIAN 208
+>
+> No. ........................ /19....
+>
+> DAFTAR ISIAN 307
+>
+> No. ........................ /19....
+
+> **PENDAFTARAN PERTAMA**
+>
+> | a) HAK TANGGUNGAN<br>No. ........................<br>Peringkat : | b). Nama Pemegang Hak Tanggungan ini : |
+> |---|---|
+> | | |
+>
+> c) Hak Tanggungan ini diberikan untuk menjamin pelunasan piutang hingga sejumlah :
+>
+> Rp ........................................ ( dengan huruf : ........................................ )
+>
+> d) **OBYEK HAK TANGGUNGAN INI**
+>
+> | Jenis / Nomor Hak dan NIB | Benda - benda lain |
+> |---|---|
+> | | Sesuai dengan yang tercantum dalam akte pemberi[tidak terbaca] Tanggungan, yang dibuat oleh dan dihadapan PPAT [tidak terbaca] yang tanggal dan nomor tersebut dalam e) |
+>
+> e) Dengan syarat - syarat seperti tertera dalam akta Pejabat Pembuat Akta Tanah ........................................
+>
+> ........................................
+>
+> Tanggal ........................................ Nomor ........................................
+>
+> yang salinannya merupakan bagian Sertipikat Hak Tanggungan ini.
+>
+> | f) TANGGAL DIBUKUKAN | g). TANGGAL PENERBITAN SERTIPIKAT |
+> |---|---|
+> | ........................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kotamadya<br>........................................<br>........................................<br>NIP | ........................................<br>Kepala Kantor Pertanahan<br>Kabupaten / Kotamadya<br>........................................<br>........................................<br>NIP |
+>
+> h)
+
+> **PENDAFTARAN PERUBAHAN**
+>
+> | SEBAB PERUBAHAN | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Keterangan Mengenai Perubahan,<br>Tanda tangan Kepala Kantor,<br>dan Cap Kantor |
+> |---|---|---|
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+
+> **PENDAFTARAN PERUBAHAN**
+>
+> | SEBAB PERUBAHAN | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Keterangan Mengenai Perubahan,<br>Tanda tangan Kepala Kantor,<br>dan Cap Kantor |
+> |---|---|---|
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+> |  |  |  |
+
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **SERTIPIKAT**
+>
+> HAK ........................ No. ........................
+>
+> PROPINSI : ........................................
+>
+> KABUPATEN/KOTAMADYA : ........................................
+>
+> KECAMATAN : ........................................
+>
+> DESA/KELURAHAN : ........................................
+>
+> KANTOR PERTANAHAN KABUPATEN/KOTAMADYA
+>
+> ........................................
+>
+> DAFTAR ISIAN 208
+>
+> No. ........................ /19....
+>
+> DAFTAR ISIAN 307
+>
+> No. ........................ /19....
+
+> Halaman :
+>
+> **PENDAFTARAN - PERTAMA**
+>
+> | a) HAK<br>No.<br>Desa<br>Tgl. Berakhirnya hak | f) NAMA PEMEGANG HAK.<br>Tanggal lahir/akte pendirian |
+> |---|---|
+> | b) NIB<br>Letak Tanah | |
+> | c) ASAL HAK<br>1. Konversi<br>2. Pemberian hak<br>3. Pemecahan/Pemisahan/Penggabungan bidang | g) PEMBUKUAN<br>........................ Tgl. ........................<br>Kepala Kantor Pertanahan<br>Kabupaten/Kotamadya<br>........................................<br>........................................<br>NIP |
+> | d) DASAR PENDAFTARAN<br>1. Daftar Isian 202<br>Tgl.<br>No.<br>2. Surat Keputusan<br>Tgl.<br>No.<br>3. Permohonan Pemecahan/Pemisahan/Penggabungan bidang<br>Tgl.<br>No. | h) PENERBITAN SERTIPIKAT<br>........................ Tgl. ........................<br>Kepala Kantor Pertanahan<br>Kabupaten/Kotamadya<br>........................................<br>........................................<br>NIP |
+> | e) SURAT UKUR<br>Tgl.<br>No.<br>Luas | |
+>
+> i) PENUNJUK
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 206<br>No. Daftar Isian 307 | Nama yang berhak<br>dan<br>Pemegang hak lain-lainnya | Tanda tangan Kepala Kantor,<br>dan Cap Kantor |
+> |---|---|---|---|
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Nama yang berhak<br>dan<br>Pemegang hak lain-lainnya | Tanda tangan Kepala Kantor,<br>dan Cap Kantor |
+> |---|---|---|---|
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+> |  |  |  |  |
+
+> DAFTAR ISIAN 207
+>
+> NIB : ..................
+>
+> **SURAT UKUR**
+>
+> Nomor : .................. /19......
+>
+> **SEBIDANG TANAH TERLETAK DALAM**
+>
+> Propinsi : ....................................................
+>
+> Kabupaten/Kotamadya : ....................................................
+>
+> Kecamatan : ....................................................
+>
+> Desa/Kelurahan : ....................................................
+>
+> Peta : .............................. Nomor Peta Pendaftaran : ....................
+>
+> Lembar : ................ Kotak : ........................................
+>
+> Keadaan Tanah : ....................................................
+>
+> Tanda-tanda batas : ....................................................
+>
+> Luas : ....................................................
+>
+> Penunjukan dan penetapan batas : ....................................................
+
+> SKALA 1 : ....................
+>
+> ↑
+>
+> PENJELASAN : .................................................... batas tanah ini
+
+> Hal lain-lain : ....................................................
+>
+> Daftar Isian 302 tgl. .................................... No. ....................................
+>
+> Daftar Isian 307 tgl. .................................... No. ....................................
+>
+> **UNTUK SERTIPIKAT**
+>
+> .................... Tgl. .................... 19....
+>
+> Kepala Kantor Pertanahan Kabupaten/Kotamadya
+>
+> ........................................
+>
+> ........................................
+>
+> NIP
+>
+> .................... Tgl. .................... 19....
+>
+> Kepala Seksi Pengukuran dan Pendaftaran Tanah
+>
+> Kantor Pertanahan Kabupaten/Kotamadya
+>
+> ........................................
+>
+> ttd
+>
+> ........................................
+>
+> NIP
+>
+> Lihat surat ukur Pemisahan/Penggabungan/Pengganti Nomor : ........................ /19...... Nomor hak : ................
+>
+> | Dikeluarkan surat ukur | | Luas | Nomor hak | Sisa luas |
+> | --- | --- | --- | --- | --- |
+> | Tanggal | Nomor | | | |
+> | | | | | |
+>
+> Sisanya diuraikan dalam surat ukur Nomor : ........................ /19.......... Nomor hak ................
+
+> Lampiran 56
+>
+> D.I. 206 A
+>
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **SERTIPIKAT**
+>
+> **(TANDA BUKTI TANAH WAKAF)**
+>
+> KANTOR PERTANAHAN
+>
+> KABUPATEN/KOTAMADYA
+>
+> ........................................
+>
+> AI 000000
+
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **SERTIPIKAT**
+>
+> **TANAH WAKAF**
+>
+> No. ........................................
+>
+> PROPINSI ........................................
+>
+> KABUPATEN/KOTAMADYA ........................................
+>
+> KECAMATAN ........................................
+>
+> DESA/KELURAHAN ........................................
+>
+> KANTOR PERTANAHAN
+>
+> KABUPATEN/KOTAMADYA
+>
+> ........................................
+>
+> DAFTAR ISIAN 208
+>
+> No. ........................ /19....
+>
+> DAFTAR ISIAN 307
+>
+> No. ........................ /19....
+
+> **PENDAFTARAN PERTAMA**
+>
+> [tidak terbaca] :
+>
+> | a) TANAH WAKAF<br>No.<br>Desa | e) NAMA NADZIR |
+> | --- | --- |
+> | b) NIB<br>Letak Tanah | |
+> | c) ASAL HAK<br><br>1. Hak Milik No.<br><br>2. Akta Ikrar Wakaf<br>Tgl.<br>No.<br><br>3. Nama Wakif | f) PEMBUKUAN<br>........................ Tgl. ........................<br>Kepala Kantor Pertanahan<br>Kabupaten/Kotamadya<br>........................................<br><br>........................................<br>NIP |
+> | d) SURAT UKUR<br>Tgl.<br>No.<br>Luas | g) PENERBITAN SERTIPIKAT<br>........................ Tgl. ........................<br>Kepala Kantor Pertanahan<br>Kabupaten/Kotamadya<br>........................................<br><br>........................................<br>NIP |
+>
+> h) PETUNJUK
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 204<br>No. Daftar Isian 307 | Nama Nadzir | Tanda tangan Kepala Kantor dan Cap Kantor |
+> | --- | --- | --- | --- |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+
+> DAFTAR ISIAN 207
+>
+> NIB : ..................
+>
+> **SURAT UKUR**
+>
+> Nomor : .................. /19......
+>
+> **SEBIDANG TANAH TERLETAK DALAM**
+>
+> Propinsi : ....................................................
+>
+> Kabupaten/Kotamadya : ....................................................
+>
+> Kecamatan : ....................................................
+>
+> Desa/Kelurahan : ....................................................
+>
+> Peta : .............................. Nomor Peta Pendaftaran : ....................
+>
+> Lembar : ................ Kotak : ........................................
+>
+> Keadaan Tanah : ....................................................
+>
+> Tanda-tanda batas : ....................................................
+>
+> Luas : ....................................................
+>
+> Penunjukan dan penetapan batas : ....................................................
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Nama Nadzir | Tanda tangan Kepala Kantor dan Cap Kantor |
+> | --- | --- | --- | --- |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+
+> SKALA 1 : ....................
+>
+> ↑
+>
+> PENJELASAN : .................................................... batas tanah ini
+
+> Hal lain-lain : ....................................................
+>
+> Daftar Isian 302 tgl. .................................... No. ....................................
+>
+> Daftar Isian 307 tgl. .................................... No. ....................................
+>
+> **UNTUK SERTIPIKAT**
+>
+> .................... Tgl. .................... 19....
+>
+> Kepala Kantor Pertanahan Kabupaten/Kotamadya
+>
+> ........................................
+>
+> ........................................
+>
+> NIP
+>
+> .................... Tgl. .................... 19....
+>
+> Kepala Seksi Pengukuran dan Pendaftaran Tanah
+>
+> Kantor Pertanahan Kabupaten/Kotamadya
+>
+> ........................................
+>
+> ttd
+>
+> ........................................
+>
+> NIP
+>
+> Lihat surat ukur Pemisahan/Penggabungan/Pengganti Nomor : ........................ /19...... Nomor hak : ................
+>
+> | Dikeluarkan surat ukur | | Luas | Nomor hak | Sisa luas |
+> | --- | --- | --- | --- | --- |
+> | Tanggal | Nomor | | | |
+> | | | | | |
+>
+> Sisanya diuraikan dalam surat ukur Nomor : ........................ /19.......... Nomor hak ................
+
+> Lampiran 57
+>
+> D.I. 206 B
+>
+> AC 000000
+>
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **SERTIPIKAT**
+>
+> **HAK MILIK ATAS SATUAN RUMAH SUSUN**
+>
+> KANTOR PERTANAHAN
+>
+> KABUPATEN/KOTAMADYA
+>
+> ........................................
+
+> **PENDAFTARAN PERTAMA**
+>
+> Halaman :
+>
+> a) HAK MILIK ATAS SATUAN RUMAH SUSUN
+>
+> Nomor
+>
+> Desa/Kel.
+>
+> b) NIB
+>
+> Letak tanah
+>
+> c) HAK ATAS TANAH BERSAMA
+>
+> Hak
+>
+> Nomor
+>
+> Berakhir
+>
+> Surat Ukur Tanggal
+>
+> Nomor
+>
+> d) IJIN LAYAK HUNI
+>
+> Tanggal
+>
+> Nomor
+>
+> e) AKTA PEMISAHAN
+>
+> Tanggal
+>
+> Nomor
+>
+> Dibuat
+>
+> DISAHKAN
+>
+> Oleh
+>
+> Tanggal
+>
+> Nomor
+>
+> f) NILAI PERBANDINGAN PROPORSIONAL
+>
+> g) GAMBAR DENAH
+>
+> Tanggal
+>
+> Nomor
+>
+> Luas/type
+>
+> h) NAMA PEMEGANG HAK
+>
+> Tanggal lahir / akte pendirian
+>
+> i) PENDAFTARAN
+>
+> .................... tanggal ....................
+>
+> Kepala Kantor Pertanahan
+>
+> Kabupaten/Kotamadya
+>
+> ........................................
+>
+> ttd.
+>
+> ........................................
+>
+> NIP.
+>
+> j) PENERBITAN SERTIPIKAT
+>
+> .................... tanggal ....................
+>
+> Kepala Kantor Pertanahan
+>
+> Kabupaten/Kotamadya
+>
+> ........................................
+>
+> ttd.
+>
+> ........................................
+>
+> NIP
+>
+> k) PETUNJUK :
+>
+> l) CATATAN
+>
+> Untuk keperluan penerbitan sertipikat salinan sesuai dengan aslinya
+>
+> ........................................
+>
+> Kepala Kantor Pertanahan
+>
+> Kabupaten/Kotamadya
+>
+> ........................................
+>
+> ........................................
+>
+> NIP
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Nama yang berhak<br>dan<br>Pemegang hak lain-lainnya | Tanda tangan Kepala Kantor,<br>dan Cap Kantor |
+> | --- | --- | --- | --- |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Nama yang berhak<br>dan<br>Pemegang hak lain-lainnya | Tanda tangan Kepala Kantor,<br>dan Cap Kantor |
+> | --- | --- | --- | --- |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+
+> DAFTAR ISIAN 207ᵃ
+>
+> **GAMBAR DENAH**
+>
+> NIB : ....................
+>
+> Nomor : ........................ /19.....
+>
+> Dari Satuan Rumah Susun, yang merupakan bagian dari Rumah Susun yang dibangun diatas sebidang tanah bersama :
+>
+> Hak : ........................................
+>
+> Nomor : ........................................
+>
+> Surat Ukur : tanggal .................... Nomor ....................
+>
+> Satuan Rumah Susun ini terletak pada lantai .................... Blok ....................
+>
+> dikenal setempat dengan sebutan/nama : ........................................
+>
+> Batas-batas dari Satuan Rumah Susun ini telah ditetapkan dalam pertelaan yang telah disahkan oleh ........................................ pada tanggal ........................ Nomor ........................................ berpedoman pada ketentuan pasal 41 Peraturan Pemerintah Nomor 4 Tahun 1988 tentang Rumah Susun.
+>
+> Luas/type : ........................................
+>
+> Hal-hal lain : ........................................
+>
+> ............................................................
+>
+> ............................................................
+>
+> Daftar Isian 303 tanggal : ........................ Nomor : ............................
+>
+> Daftar Isian 307 tanggal : ........................ Nomor : ............................
+>
+> ........................ tanggal ........................
+>
+> An. Kepala Kantor Pertanahan
+>
+> Kabupaten/Kotamadya
+>
+> ........................................
+>
+> Kepala Seksi Pengukuran dan Pendaftaran Tanah
+>
+> ........................................
+>
+> NIP
+
+> **DENAH SATUAN RUMAH SUSUN**
+>
+> SKALA 1 : ............................
+>
+> ↑
+>
+> Penjelasan :
+>
+> ━━━━ Batas Luar / keliling
+
+> **DENAH BANGUNAN LANTAI**
+>
+> SKALA 1 : ............................
+>
+> ↑
+>
+> Penjelasan :
+>
+> ▭ Satuan rumah susun dimaksud
+
+> Hal lain-lain : ........................................................
+>
+> ............................................................
+>
+> ............................................................
+>
+> ............................................................
+>
+> Daftar Isian 302 tgl. ................................ No. ....................................
+>
+> Daftar Isian 307 tgl. ................................ No. ....................................
+>
+> **UNTUK SERTIPIKAT**
+>
+> ................ Tgl. ................ 19...
+>
+> Kepala Kantor Pertanahan
+>
+> Kabupaten/Kotamadya
+>
+> ........................................
+>
+> ........................................
+>
+> NIP
+>
+> ................ Tgl. ................ 19...
+>
+> Kepala Seksi Pengukuran dan Pendaftaran Tanah
+>
+> Kantor Pertanahan
+>
+> Kabupaten/Kotamadya
+>
+> ........................................
+>
+> ttd
+>
+> ........................................
+>
+> NIP
+>
+> Lihat surat ukur Pemisahan / Penggabungan / Pengganti Nomor : ........................ /19...... Nomor hak : ................
+>
+> | Dikeluarkan surat ukur | | Luas | Nomor hak | Sisa luas |
+> | --- | --- | --- | --- | --- |
+> | Tanggal | Nomor | | | |
+> | | | | | |
+>
+> Sisanya diuraikan dalam surat ukur Nomor : ........................ /19.......... Nomor hak ..... ..............
+
+> Lampiran 58
+>
+> D.I. 206 C
+>
+> AB 000000
+>
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **DEMI KEADILAN**
+>
+> **BERDASARKAN KETUHANAN YANG MAHA ESA**
+>
+> **SERTIPIKAT**
+>
+> **HAK TANGGUNGAN**
+>
+> KANTOR PERTANAHAN
+>
+> KABUPATEN/KOTAMADYA
+>
+> ........................................
+
+> **PENDAFTARAN PERTAMA**
+>
+> a). HAK TANGGUNGAN
+>
+> No. ....................
+>
+> Peringkat : ....................
+>
+> b). Nama Pemegang Hak Tanggungan ini :
+>
+> c). Hak Tanggungan ini diberikan untuk menjamin pelunasan piutang hingga sejumlah :
+>
+> Rp. ........................................ ( dengan huruf : ............................................................ )
+>
+> d). OBYEK HAK TANGGUNGAN INI
+>
+> | Jenis / Nomor Hak dan NIB | Benda - benda lain |
+> | --- | --- |
+> | | Sesuai dengan yang tercantum dalam akte pemberian Hak Tanggungan, yang dibuat oleh dan dihadapan PPAT dengan tanggal dan nomor tersebut dalam e) |
+>
+> e). Dengan syarat - syarat seperti tertera dalam akta Pejabat Pembuat Akta Tanah ........................................
+>
+> ............................................................
+>
+> Tanggal ........................................ Nomor ........................................
+>
+> yang salinannya merupakan bagian Sertipikat Hak Tanggungan ini.
+>
+> f). TANGGAL DIBUKUKAN
+>
+> ........................................
+>
+> Kepala Kantor Pertanahan
+>
+> Kabupaten / Kotamadya
+>
+> ........................................
+>
+> ttd.
+>
+> ........................................
+>
+> NIP
+>
+> g). TANGGAL PENERBITAN SERTIPIKAT
+>
+> ........................................
+>
+> Kepala Kantor Pertanahan
+>
+> Kabupaten / Kotamadya
+>
+> ........................................
+>
+> ttd.
+>
+> ........................................
+>
+> NIP
+>
+> h).
+>
+> Untuk keperluan penerbitan sertipikat salinan sesuai dengan aslinya
+>
+> Kepala Kantor Pertanahan
+>
+> Kabupaten / Kotamadya
+>
+> ........................................
+>
+> ........................................
+>
+> NIP
+
+> **PENDAFTARAN PERUBAHAN**
+>
+> | SEBAB PERUBAHAN | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Keterangan Mengenai Perubahan,<br>Tanda tangan Kepala Kantor,<br>dan Cap Kantor |
+> | --- | --- | --- |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+
+> **PENDAFTARAN PERUBAHAN**
+>
+> | SEBAB PERUBAHAN | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Keterangan Mengenai Perubahan,<br>Tanda tangan Kepala Kantor,<br>dan Cap Kantor |
+> | --- | --- | --- |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+> | .................... | .................... | .................... |
+
+> DAFTAR ISIAN 205ᵇ
+>
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **BUKU TANAH**
+>
+> **HAK MILIK ATAS SATUAN RUMAH SUSUN**
+>
+> Nomor : ............................
+>
+> PROPINSI : ........................................
+>
+> KABUPATEN/KOTAMADYA : ........................................
+>
+> KECAMATAN : ........................................
+>
+> DESA/KELURAHAN : ........................................
+>
+> KANTOR PERTANAHAN
+>
+> KABUPATEN/KOTAMADYA
+>
+> ........................................
+>
+> DAFTAR ISIAN 208
+>
+> No. .................... /19....
+>
+> DAFTAR ISIAN 307
+>
+> No. .................... /19....
+
+> **PENDAFTARAN PERTAMA**
+>
+> Halaman :
+>
+> | a) HAK MILIK ATAS SATUAN RUMAH SUSUN | h) NAMA PEMEGANG HAK |
+> | --- | --- |
+> | Nomor<br>Desa/Kel. | Tanggal lahir / akte pendirian |
+> | b) NIB<br>Letak tanah | i) PENDAFTARAN<br>................ tanggal ................<br>Kepala Kantor Pertanahan<br>Kabupaten/Kotamadya<br>........................<br>ttd.<br>........................<br>NIP |
+> | c) HAK ATAS TANAH BERSAMA<br>Hak<br>Nomor<br>Berakhir<br>Surat Ukur Tanggal<br>Nomor | |
+> | d) IJIN LAYAK HUNI<br>Tanggal<br>Nomor | j) PENERBITAN SERTIPIKAT<br>................ tanggal ................<br>Kepala Kantor Pertanahan<br>Kabupaten/Kotamadya<br>........................<br>ttd.<br>........................<br>NIP |
+> | e) AKTA PEMISAHAN<br>Tanggal<br>Nomor<br>Dibuat<br>DISAHKAN<br>Oleh<br>Tanggal<br>Nomor | k) PENUNJUK : |
+> | f) NILAI PERBANDINGAN PROPORSIONAL | l) CATATAN<br>Untuk keperluan penerbitan sertipikat<br>salinan sesuai dengan aslinya<br>Kepala Kantor Pertanahan<br>Kabupaten/Kotamadya<br>........................<br>........................<br>NIP |
+> | g) GAMBAR DENAH<br>Tanggal<br>Nomor<br>Luas/type | |
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Nama yang berhak<br>dan<br>Pemegang hak lain-lainnya | Tanda tangan Kepala Kantor,<br>dan Cap Kantor |
+> | --- | --- | --- | --- |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+
+> **PENDAFTARAN PERALIHAN HAK, PEMBEBANAN DAN PENCATATAN LAINNYA**
+>
+> | Sebab perubahan | Tanggal Pendaftaran<br>No. Daftar Isian 208<br>No. Daftar Isian 307 | Nama yang berhak<br>dan<br>Pemegang hak lain-lainnya | Tanda tangan Kepala Kantor,<br>dan Cap Kantor |
+> | --- | --- | --- | --- |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+> | | | | |
+
+> Lampiran 59
+>
+> D.I. 207
+>
+> NIB : ................
+>
+> **SURAT UKUR**
+>
+> Nomor : ................ /19......
+>
+> **SEBIDANG TANAH TERLETAK DALAM**
+>
+> Propinsi : ............................................................
+>
+> Kabupaten/Kotamadya : ............................................................
+>
+> Kecamatan : ............................................................
+>
+> Desa/Kelurahan : ............................................................
+>
+> Peta : .................................... Nomor Peta Pendaftaran : ................
+>
+> Lembar : ................ Kotak : ............................................................
+>
+> ........................................................................
+>
+> Keadaan Tanah : ............................................................
+>
+> ........................................................................
+>
+> ........................................................................
+>
+> Tanda-tanda batas : ............................................................
+>
+> ........................................................................
+>
+> ........................................................................
+>
+> ........................................................................
+>
+> ........................................................................
+>
+> Luas : ............................................................
+>
+> ........................................................................
+>
+> ........................................................................
+>
+> Penunjukan dan penetapan batas : ....................................................
+>
+> ........................................................................
+>
+> ........................................................................
+
+> SKALA 1 : ........................
+>
+> ↑
+>
+> PENJELASAN : ............................................................ batas tanah ini
+
+> Hal lain-lain : ............................................................
+>
+> ........................................................................
+>
+> ........................................................................
+>
+> ........................................................................
+>
+> Daftar Isian 302 tgl. ................................ No. ....................................
+>
+> Daftar Isian 307 tgl. ................................ No. ....................................
+>
+> **UNTUK SERTIPIKAT**
+>
+> ................ Tgl. ................ 19....
+>
+> Kepala Kantor Pertanahan
+>
+> Kabupaten/Kotamadya
+>
+> ....................................
+>
+> ....................................
+>
+> NIP
+>
+> ................ Tgl. ................ 19....
+>
+> Kepala Seksi Pengukuran dan Pendaftaran Tanah
+>
+> Kantor Pertanahan
+>
+> Kabupaten/Kotamadya
+>
+> ....................................
+>
+> ttd
+>
+> ....................................
+>
+> NIP
+>
+> Lihat surat ukur Pemisahan / Penggabungan / Pengganti Nomor : .................... /19...... Nomor hak : ................
+>
+> | Dikeluarkan surat ukur | | Luas | Nomor hak | Sisa luas |
+> | --- | --- | --- | --- | --- |
+> | Tanggal | Nomor | | | |
+> | | | | | |
+>
+> Sisanya diuraikan dalam surat ukur Nomor : ........................ /19.......... Nomor hak ................
+
+> DAFTAR ISIAN 207ᵃ
+>
+> **GAMBAR DENAH**
+>
+> NIB : ................
+>
+> Nomor : ...................... /19....
+>
+> Dari Satuan Rumah Susun, yang merupakan bagian dari Rumah Susun yang dibangun diatas sebidang tanah bersama :
+>
+> Hak : ....................................................
+>
+> Nomor : ....................................................
+>
+> Surat Ukur : tanggal .................... Nomor ........................
+>
+> Satuan Rumah Susun ini terletak pada lantai ........................ Blok ....................
+>
+> dikenal setempat dengan sebutan/nama : ............................................
+>
+> Batas-batas dari Satuan Rumah Susun ini telah ditetapkan dalam pertelaan yang telah disahkan oleh ................................................................ pada tanggal ............................ Nomor ........................................ berpedoman pada ketentuan pasal 41 Peraturan Pemerintah Nomor 4 Tahun 1988 tentang Rumah Susun.
+>
+> Luas/type : ............................................................
+>
+> Hal-hal lain : ............................................................
+>
+> ........................................................................
+>
+> ........................................................................
+>
+> Daftar Isian 303 tanggal : ........................ Nomor : ................................
+>
+> Daftar Isian 307 tanggal : ........................ Nomor : ................................
+>
+> ........................ tanggal ........................
+>
+> An. Kepala Kantor Pertanahan
+>
+> Kabupaten/Kotamadya
+>
+> ....................................
+>
+> Kepala Seksi Pengukuran dan Pendaftaran Tanah
+>
+> ....................................
+>
+> NIP
+
+> **DENAH SATUAN RUMAH SUSUN**
+>
+> SKALA 1 : ........................
+>
+> ↑
+>
+> Penjelasan :
+>
+> ━━━━ Batas Luar / keliling
+
+> **DENAH BANGUNAN LANTAI**
+>
+> SKALA 1 : ........................
+>
+> ↑
+>
+> Penjelasan :
+>
+> ▭ Satuan rumah susun dimaksud
+
+> Hal lain lain : ............................................................
+>
+> ........................................................................
+>
+> ........................................................................
+>
+> ........................................................................
+>
+> Daftar Isian 302 tgl. ................................ No. ....................................
+>
+> Daftar Isian 307 tgl. ................................ No. ....................................
+>
+> ................ Tgl. ................ 19....
+>
+> Kepala Seksi Pengukuran dan Pendaftaran Tanah
+>
+> Kantor Pertanahan
+>
+> Kabupaten/Kotamadya
+>
+> ....................................
+>
+> ....................................
+>
+> NIP
+>
+> Lihat surat ukur Pemisahan / Penggabungan / Pengganti Nomor : .................... /19...... Nomor hak : ................
+>
+> | Dikeluarkan surat ukur | | Luas | Nomor hak | Sisa luas |
+> | --- | --- | --- | --- | --- |
+> | Tanggal | Nomor | | | |
+> | | | | | |
+>
+> Sisanya diuraikan dalam surat ukur Nomor : ........................ /19.......... Nomor hak ................
+
+> Lampiran 61
+>
+> D.I. 208
+>
+> KANTOR PERTANAHAN
+>
+> KABUPATEN / KOTAMADYA : ....................
+>
+> M = Hak Milik B = Hak Guna Bangunan U = Hak Guna Usaha P = Hak Pakai L = Hak Pengelolaan HT = Hak Tanggungan Masusun = Hak Milik Satuan Rumah Susun
+>
+> [tidak terbaca]
+>
+> | Nomor Urut | Nomor dan Jenis hak | LETAKNYA | | Nama yang melepaskan hak | YANG MENERIMA HAK | | | Sifat peralihan hak | NIB | Surat ukur | | Nomor seri Blanko sertipikat | d.301<br>Nomor .... / Th ...... |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | | | Desa | Kecamatan | | Tanggal penerimaan | | Nama | | | No. | Tahun | | |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+> | | | | | | | | | | | | | | |
+
+> Lampiran 62
+>
+> DI 209
+>
+> **BADAN PERTANAHAN NASIONAL**
+>
+> KANTOR PERTANAHAN ....................................................
+>
+> Jl. ....................................................
+>
+> Telp. ..........................................................
+>
+> **SURAT KETERANGAN PENDAFTARAN TANAH**
+>
+> Nomor :........................................................
+>
+> Kepala Kantor Pertanahan Kabupaten/Kotamadya ..........menerangkan bahwa :
+>
+> 1. Sebidang tanah terletak di
+>
+> Jalan : ..................................................................
+>
+> RT/RW : ..................................................................
+>
+> Desa/Kelurahan : ..................................................................
+>
+> Kecamatan : ..................................................................
+>
+> Kabupaten/Kotamadya: ..................................................................
+>
+> Luas : ..................................................................
+>
+> NIB : ..................................................................
+>
+> Berdasrkan Dokumen Pendaftaran tanah yang ada pada Kantor kami, bidang tanah tersebut sudah/belum diterbitkan Sertipikat dengan
+>
+> Atas Nama : ..................................................................
+>
+> Jenis dan Nomor Hak : ..................................................................
+>
+> Luas : ..................................................................
+>
+> 2. Catatan : ..................................................................
+>
+> 3. Surat Keterangan Pendaftran Tanah ini diterbitkan atas permohonan :
+>
+> Nama : ..................................................................
+>
+> Umur : ..................................................................
+>
+> Nomor KTP : ..................................................................
+>
+> Pekerjaan : ..................................................................
+>
+> Alamat : ..................................................................
+>
+> 4. Surat Keterangan Pendaftaran Tanah ini bukan merupakan Tanda Bukti Hak Atas Tanah ..................
+>
+> Diterbitkan : di .........................
+>
+> Tanggal : ..............................
+>
+> A.n.Kepala Kantor Pertanahan
+>
+> ....................................................
+>
+> Kepala Seksi
+>
+> Pengukuran dan Pendaftaran
+>
+> ...............................................
+>
+> NIP.
+
+**Lampiran 63**
+
+DI 300
+
+> KANTOR PERTANAHAN ....................
+>
+> **DAFTAR BIDANG TANAH YANG DIAJUDIKASI**
+>
+> **(SISTEMATIK)**
+>
+> | No. Urut | Tanggal | Nama yang diajudikasi | Uraian Tanah<br>Status/Jenis No. Hak | Uraian Tanah<br>Letak Desa/Kel. Kec. | Uraian Tanah<br>Luas (M2) | NIB | Surat-surat bukti penguasaan/pemilikan yang diserahkan | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+> |  |  |  |  |  |  |  |  |  |
+
+**Lampiran 64**
+
+DI 300 A
+
+> KANTOR PERTANAHAN
+>
+> KABUPATEN / KOTAMADYA ....................
+>
+> DESA / KELURAHAN ........................
+>
+> **DAFTAR PENYERAHAN HASIL PEKERJAAN**
+>
+> **(UNTUK PENDAFTARAN TANAH SISTEMATIK)**
+>
+> | NO. URUT | N I B | TANGGAL | NOMOR DAN JENIS HAK | NAMA PEMILIK | NOMOR TANDA BUKTI PEMBAYARAN | D.I. 300 | KETERANGAN |
+> | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 8 | 9 | 10 | 11 | 12 |
+> |  |  |  |  |  |  |  |  |
+
+**Lampiran 65**
+
+DI 301
+
+> KANTOR PERTANAHAN ....................
+>
+> **DAFTAR PERMOHONAN PEKERJAAN PENDAFTARAN TANAH**
+>
+> **(SPORADIK)**
+>
+> | No. Urut | Tanggal | Nama dan Alamat Pemohon | Jenis Permohonan | Dasar Permohonan | DI 305<br>No. Tgl. | Uraian Tanah<br>Status/Jenis No. Hak | Uraian Tanah<br>Letak Desa/Kel. Kec. | Uraian Tanah<br>Luas | Nama Pemegang Hak Asal | Penyelesaian Pekerjaan<br>DI 208 No. Tgl. | Penyelesaian Pekerjaan<br>NIB | Penyelesaian Pekerjaan<br>Jenis / No. Hak Baru | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+**Lampiran 66**
+
+DI 301 A
+
+> Kantor Pertanahan ....................
+>
+> **DAFTAR PENYERAHAN HASIL PEKERJAAN**
+>
+> **(SPORADIK)**
+>
+> | No. | Tanggal | Nomor Pendaftaran Permohonan | Nama, Identitas Alamat Penerima | Hasil Pekerjaan Yang diterima | Tanda Tangan Penerima | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+> |  |  |  |  |  |  |  |
+
+**Lampiran 67**
+
+D.I. 302
+
+> KANTOR PERTANAHAN
+>
+> KABUPATEN / KOTAMADYA ....................
+>
+> | No. Urut | Tanggal | Nama dan Alamat Pemohon / Penunjuk batas | Jenis permohonan | Uraian Tanah<br>Status<br>a. Jenis<br>b. Nomor | Uraian Tanah<br>a. Desa / Kelurahan<br>b. Kecamatan | Luas | Nomor d.i. 305 | Nama Petugas Ukur | Penyelesaian<br>Surat Ukur<br>Tgl | Penyelesaian<br>Surat Ukur<br>Nomor | Penyelesaian<br>Surat Ukur<br>Luas | Penyelesaian<br>NIB | Nomor d.i. 307 | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+**Lampiran 68**
+
+D.I. 303
+
+> KANTOR PERTANAHAN
+>
+> KABUPATEN / KOTAMADYA ....................
+>
+> | No. Urut | Tanggal [tidak terbaca] | Nama dan Alamat Pemohon | Jenis Permohonan<br>SKPT | Jenis Permohonan<br>SKPT Lelang | Jenis Permohonan<br>Pengecekan sertipikat | Jenis Permohonan<br>Informasi Lisan | Jenis Permohonan<br>Melihat Peta | Jenis Permohonan<br>Salinan SU | Letak Tanah<br>Desa | Letak Tanah<br>Kecamatan | Status Hak / Tanah<br>a. Jenis<br>b. Nomor | Status Hak / Tanah<br>Tanah Negara | Pembukuan<br>a. Tanggal<br>b. d.i. 305 | Pembukuan<br>a. Tanggal<br>b. d.i. 307 | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+**Lampiran 69**
+
+DI 304
+
+> BADAN PERTANAHAN NASIONAL
+>
+> KANTOR PERTANAHAN........................................
+>
+> Jl. ..................................................................
+>
+> Telp............................................
+>
+> **PENGUMUMAN**
+>
+> (Tentang Sertipikat Hilang)
+>
+> Nomor :.........................
+>
+> Untuk mendapatkan Sertipikat baru sebagai pengganti sertipikat yang hilang, berdasarkan ketentuan Pasal 59 Ayat (2) Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah, dengan ini diumumkan bahwa :
+>
+> | No. | Nama/Alamat Pemohon | Hak Atas Tanah Jenis dan Nomor Hak | NIB | Terdaftar Atas Nama | Tanggal Pembukuan | Letak Tanah :<br>a. Jalan<br>b. Desa/ Kel.<br>c. Kec. | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+> |  |  |  |  |  |  |  |  |
+>
+> Dalam waktu 30 (tiga puluh) hari sejak tanggal pengumuman ini, bagi mereka yang merasa keberatan dapat mengajukan keberatan-keberatan kepada kami dengan disertai alasan dan bukti yang kuat.
+>
+> Jika setelah 30 (tiga puluh) hari tidak ada keberatan terhadap permohonan penggantian sertipikat tersebut diatas, maka sertipikat pengganti akan diterbitkan dan berlaku sah menurut hukum dan sertipikat yang akan dinyatakan hilang tidak berlaku lagi.
+>
+> ..............................., ...............
+>
+> Kepala Kantor Pertanahan
+>
+> ...................................
+>
+> ................................
+>
+> NIP.
+
+**Lampiran 70**
+
+DI 304A
+
+> BADAN PERTANAHAN NASIONAL
+>
+> KANTOR PERTANAHAN........................................
+>
+> Jl. ..................................................................
+>
+> Telp............................................
+>
+> **BERITA ACARA**
+>
+> **PENGUMUMAN DAN PENERBITANAN/PENOLAKAN PENERBITAN SERTIPIKAT PENGGANTI**
+>
+> Nomor : ......................
+>
+> Tanggal : ....................
+>
+> Memenuhi ketentuan Pasal 59 Ayat (2) Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah, dengan disaksikan :
+>
+> 1. Kepala Sub Bagian Tata Usaha;
+>
+> 2. Kepala Seksi Pengukuran dan Pendaftaran Tanah,
+>
+> Dengan ini dinyatakan bahwa terhadap pemohon penerbitan sertipikat pengganti yang dimohon oleh :
+>
+> Nama : ........................................................................................
+>
+> Umur : ........................................................................................
+>
+> Pekerjaan : ........................................................................................
+>
+> Nomor KTP : ..........................................................................................
+>
+> Alamat : ..........................................................................................
+>
+> Atas Bidang Tanah Hak : ......................................................................
+>
+> 1. Telah dilaksanakan pengumuman melalui ................. dengan nomor ............. Tanggal ..................
+>
+> 2. Selama masa pengumuman ada/tidak ada keberatan-keberatan dari pihak lain.
+>
+> 3. Terhadap permohonan tersebut :
+>
+> Ditolak/diterbitkan sertipikat pengganti nomor ....................
+>
+> 4. Dengan diterbitkannya sertipikat pengganti tersebut, maka sertipikat hak ............. Yang telah diterbitkan sebelumnya dinyatakan tidak berlaku lagi.
+>
+> Demikian Berita Acara ini dibuat untuk dapat dipergunakan sebagaimana mestinya.
+>
+> Saksi-saksi :
+>
+> 1. Kepala Sub Bagian Tata Usaha
+>
+> .................................................
+>
+> NIP.
+>
+> 2. Kepala Seksi Pengukuran dan Pendaftaran Tanah
+>
+> ..............................................
+>
+> NIP.
+>
+> ..........................., ......................
+>
+> Kepala Kantor Pertanahan
+>
+> ...........................
+>
+> ..................
+>
+> ............
+>
+> NIP.
+
+**Lampiran 71**
+
+DI 304B
+
+> BADAN PERTANAHAN NASIONAL
+>
+> KANTOR PERTANAHAN........................................
+>
+> Jl. ..................................................................
+>
+> Telp............................................
+>
+> **PENGUMUMAN**
+>
+> Nomor :.........................
+>
+> Untuk memenuhi ketentuan Pasal 60 (2) Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Penggantian sertipikat hak atas tanah/hak milik atas satuan rumah susun yang tidak diserahkan dalam rangka lelang eksekusi, dengan ini diumumkan bahwa sertipikat seperti tersebut dalam daftar dibawah ini telah diterbitkan sertipikat pengganti:
+>
+> | No. | SERTIPIKAT<br>a. JENIS<br>b. NO.HAK | NIB | PEMEGANG HAK<br>a. NAMA<br>b. ALAMAT | LETAK TANAH<br>a. DESA/ KEL<br>b. KEC.<br>c. KAB/KODYA | PEMBELI LELANG<br>A. NAMA<br>B. ALAMAT | PEMBELI LELANG<br>A.KANTOR LELANG<br>B. NOMOR<br>C. TANGGAL | TANGGAL PENERBITAN SERTIPIKAT PENGGANTI | KET |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+> |  |  |  |  |  |  |  |  |  |
+>
+> Dengan telah diterbitkannya sertipikat pengganti tersebut diatas maka sertipikat yang lama dinyatakan tidak berlaku lagi sebagai tanda bukti hak atas tanah yang sah.
+>
+> ..............................., ...............
+>
+> Kepala Kantor Pertanahan
+>
+> ...................................
+>
+> ................................
+>
+> NIP.
+
+**Lampiran 72**
+
+D.I. 305
+
+> KANTOR PERTANAHAN
+>
+> KABUPATEN / KOTAMADYA ....................
+>
+> | Nomor Urut | Pembukuan Penerimaan biaya<br>Tanggal | Pembukuan Penerimaan biaya<br>Besarnya | Nama dan Alamat Pemohon | Jenis Permohonan | Status Hak / Tanah<br>a. Jenis<br>b. Nomor | Status Hak / Tanah<br>Tanah Negara | Letak Tanah<br>a. Desa<br>b. Kecamatan | Penyelesaian Daftar [tidak terbaca]<br>a. Tanggal<br>b. Nomor | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |
+
+**Lampiran 73**
+
+DI 306
+
+> Badan Pertanahan Nasional
+>
+> Kantor Pertanahan ........................
+>
+> DI 306
+>
+> Kantor Pertanahan : .................................
+>
+> Desa / Kelurahan : .................................
+>
+> NIB : ..................................................
+>
+> Daftar Isian 305/307/ Th. ..........No. .............
+>
+> Nama : ..................................................
+>
+> Tanggal : ..................................................
+>
+> Jumlah : Rp. ...........................................
+>
+> Paraf Pembuat :
+>
+> ( ........................................ )
+>
+> Badan Pertanahan Nasional
+>
+> Kantor Pertanahan ........................
+>
+> Kantor Pertanahan : ............................................................................................................
+>
+> Desa / Kelurahan : ............................................................................................................
+>
+> Kantor Pertanahan : ............................................................................................................
+>
+> Terima dari : ............................................................................................................
+>
+> JUMLAH :
+>
+> untuk pembayaran : ............................................................................................................
+>
+> NIB : ................................................................................................
+>
+> TERBILANG Rp.
+>
+> ............................. 19 .....
+>
+> Daftar Isian 305/307/ Th. .......... No. ....................
+>
+> ( .................................... )
+
+**Lampiran 74**
+
+D.I. 307
+
+> Kantor Pertanahan Kab. / Kod. ....................
+>
+> Tahun 19 ................. Bulan ....................
+>
+> | Nomor Urut | Tanggal | Jenis Permohonan | Nomor<br>Sertipikat | Nomor<br>Surat Keterangan<br>Pendaftaran | Nomor<br>Surat Keterangan<br>Lelang | NIB | Nama Pemohon | DI. 305<br>Nomor ... /Th ... | Besarnya biaya yang diterima | CATATAN |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+> |  |  |  |  |  |  |  |  |  |  |  |
+
+**Lampiran 75**
+
+DI 308A
+
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **KANTOR PERTANAHAN**
+>
+> ......................................................
+>
+> Jl. ...................................................................
+>
+> Telp............................................
+>
+> **BERITA ACARA**
+>
+> **PEMUSNAHAN DOKUMEN PENDAFTARAN TANAH DAN SERTIPIKAT**
+>
+> Nomor :.............................
+>
+> Pada hari ini ........... tanggal ................ Tahun ..................................., Kepala Kantor Pertanahan Kabupaten/Kotamadya ................... Dengan disaksikan oleh :
+>
+> 1. Kepala Sub Bagian Tata Usaha;
+>
+> 2. Kepala Seksi Pengukuran dan Pendaftaran Tanah,
+>
+> Untuk memenuhi ketentuan Pasal 35 ayat 7 dan Pasal 52 Peraturan Pemerintah Nomor 24 Tahun 1997 tentang Pendaftaran Tanah, dengan ini kami melaksanakan penghapusan dokumen-dokumen Pendaftaran Tanah dan Pemusnahan Sertipikat Hak atas Tanah/Hak Tanggungan yang sudah dipergunakan lagi seperti tersebut dalam terlampir.
+>
+> Demikian, untuk dapat dipergunakan seperlunya.
+>
+> ..........................., ......................
+>
+> Kepala Kantor Pertanahan
+>
+> ...........................
+>
+> ..............................
+>
+> NIP.
+>
+> Saksi-saksi :
+>
+> 1. Kepala Sub Bagian Tata Usaha
+>
+> ...............................................
+>
+> NIP.
+>
+> 2. Kepala Seksi Pengukuran dan Pendaftaran Tanah
+>
+> ..............................................
+>
+> NIP.
+>
+> Catatan :
+>
+> a. Asli disimpan di Kantor yang bersangkutan;
+>
+> b. Salinan I dikirim ke kantor wilayah Badan Pertanahan Nasional Propinsi.
+>
+> c. Salinan II dikirim ke Badan Pertanahan Nasional.
+
+**Lampiran 76**
+
+DI 308 B
+
+> **BADAN PERTANAHAN NASIONAL**
+>
+> **KANTOR PERTANAHAN**
+>
+> ......................................................
+>
+> Jl. ...................................................................
+>
+> Telp............................................
+>
+> **LAMPIRAN BERITA ACARA**
+>
+> **PEMUSNAHAN DOKUMEN PENDAFTARAN TANAH DAN SERTIPIKAT**
+>
+> Nomor : ................
+>
+> Tanggal : ................
+>
+> | No. | Jenis Dokumen/Sertipikat | Nomor Dokumen/Sertipikat | Jenis dan Nomor Hak | NIB | Keterangan |
+> | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 |
+> |  |  |  |  |  |  |
+>
+> ..........................., ......................
+>
+> Kepala Kantor Pertanahan
+>
+> ...........................
+>
+> ..............................
+>
+> NIP.
+
+**Lampiran 77**
+
+DI 309
+
+> **KANTOR PERTANAHAN**
+>
+> ....................................
+>
+> **DAFTAR KEBERATAN/SANGGAHAN TERHADAP PENGUMUMAN HASIL PENELITIAN DATA FISIK DAN DATA YURIDIS**
+>
+> *(Pasal 27 ayat (1), (2) DAN (3) PP No. 24 Tahun 1997)*
+>
+> | No. Urut | Surat Keberatan<br>Diterima dari<br>a. Nama<br>b. Alamat | Surat Keberatan<br>Nomor dan Tgl Surat | Obyek yang dipermasalahkan<br>Nomor dan Tgl Pengumuman | Obyek yang dipermasalahkan<br>Bidang Tanah<br>NIB | Obyek yang dipermasalahkan<br>Bidang Tanah<br>Luas (M2) | Materi Keberatan | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+> |  |  |  |  |  |  |  |  |
+
+**Lampiran 78**
+
+DI 310
+
+> **KANTOR PERTANAHAN**
+>
+> ....................................
+>
+> **DAFTAR USULAN PEMBERIAN HAK MILIK / GUNA BANGUNAN / PAKAI (SISTEMATIK)**
+>
+> Halaman :
+>
+> | No | Pemohon Hak<br>a. Nama<br>b. Tanggal Lahir | Pemohon Hak<br>Alamat<br>a. Desa<br>b. Kecamatan<br>c. Kabupaten | Letak dan Luas Tanah<br>NIB | Letak dan Luas Tanah<br>Nomor Peta | Letak dan Luas Tanah<br>Luas Tanah | Risalah penelitian data yuridis dan data fisik | Pengumuman Tanggal dan Nomor | Berita Acara Pengumuman Tanggal dan Nomor | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+> |  |  |  |  |  |  |  |  |  |  |
+>
+> Tanggal ..........................
+>
+> An. Kepala kantor Pertanahan
+>
+> .........................................
+>
+> Ketua Panitia Ajudikasi
+>
+> Desa ............... Kecamatan ...............
+>
+> Kabupaten ...................
+>
+> ..............................
+>
+> NIP.
+
+**Lampiran 79**
+
+DI 311
+
+> **KANTOR PERTANAHAN**
+>
+> ....................................
+>
+> **DAFTAR PETA DASAR PENDAFTARAN**
+>
+> | No. Lembar | PETA<br>Jenis | PETA<br>Skala | Cakupan Desa / Kelurahan | Asal Peta | Tahun Pengukuran | Menjadi Peta Pendaftaran<br>Memenuhi | Menjadi Peta Pendaftaran<br>Tidak | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+> |  |  |  |  |  |  |  |  |  |
+
+**Lampiran 80**
+
+DI 311 A
+
+> **KANTOR PERTANAHAN**
+>
+> ....................................
+>
+> **DAFTAR PETA PENDAFTARAN**
+>
+> | Nomor Urut | PETA TM 3°<br>No. Lembar | PETA TM 3°<br>Skala | PETA PENDAFTARAN LAINNYA<br>No. Lembar | PETA PENDAFTARAN LAINNYA<br>Skala | Cakupan Desa / Kelurahan | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+> |  |  |  |  |  |  |  |
+
+**Lampiran 81**
+
+DI 311 B
+
+> **KANTOR PERTANAHAN**
+>
+> ....................................
+>
+> **DAFTAR SURAT UKUR**
+>
+> Kecamatan :
+>
+> Desa/Kelurahan :
+>
+> Tahun :
+>
+> | Surat Ukur<br>No. SU | Surat Ukur<br>Tanggal | Surat Ukur<br>Luas M² | NIB | No. DI.302 | Peta Pendaftaran<br>Lembar | Peta Pendaftaran<br>No. Kotak | No. GU. | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+> |  |  |  |  |  |  |  |  |  |
+
+**Lampiran 82**
+
+DI 312
+
+> **KANTOR PERTANAHAN**
+>
+> ....................................
+>
+> **DAFTAR HAK MILIK, HAK GUNA BANGUNAN, HAK PAKAI DAN TANAH WAKAF**
+>
+> Desa / Kelurahan :
+>
+> Kecamatan :
+>
+> | Jenis / Nomor Hak<br>M | Jenis / Nomor Hak<br>B | Jenis / Nomor Hak<br>P | Jenis / Nomor Hak<br>W | NIB | Surat Ukur<br>a. Tanggal<br>b. Nomor<br>c. Luas | Dasar Penerbitan Hak | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+> |  |  |  |  |  |  |  |  |
+
+**Lampiran 83**
+
+DI 312 A
+
+> **KANTOR PERTANAHAN**
+>
+> ....................................
+>
+> **DAFTAR HAK GUNA USAHA DAN HAK PENGELOLAAN**
+>
+> | Jenis / Nomor Hak<br>U | Jenis / Nomor Hak<br>PL | NIB | Letak Tanah<br>a. Kecamatan<br>b. Desa | Luas | Surat Ukur<br>a. Tanggal<br>b. Nomor<br>c. Luas | Surat Keputusan<br>a. Tanggal<br>b. Nomor | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+> |  |  |  |  |  |  |  |  |
+
+**Lampiran 84**
+
+DI 312 B
+
+> **KANTOR PERTANAHAN**
+>
+> ....................................
+>
+> **DAFTAR HAK MILIK ATAS SATUAN RUMAH SUSUN**
+>
+> | Nomor Hak | NIB | Hak dibawahnya<br>Jenis/ Nomor Hak | Hak dibawahnya<br>Nama Pengembang | Gambar Denah<br>Nomor | Gambar Denah<br>Tanggal | No. Seri Blanko | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+> |  |  |  |  |  |  |  |  |
+
+**Lampiran 85**
+
+DI 312 C
+
+> **KANTOR PERTANAHAN**
+>
+> ....................................
+>
+> **DAFTAR HAK TANGGUNGAN**
+>
+> | No. Hak Tanggungan | Peringkat | Obyek Hak Tanggungan<br>Jenis / Nomor Hak | Obyek Hak Tanggungan<br>Letak Tanah<br>a. Kec<br>b. Desa/Kel. | Obyek Hak Tanggungan<br>Nomor Surat Ukur | Akta PPAT<br>a. Nama PPAT<br>b. No. Akta<br>c. Tgl. Akta | Pemegang Hak Tanggungan | Nilai Jaminan | Tanggal Roya/ Penghapusan | Keterangan |
+> | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+> |  |  |  |  |  |  |  |  |  |  |
