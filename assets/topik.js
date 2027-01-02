@@ -514,9 +514,8 @@ window.SN_MENCAKUP = {'satu-kep-173-bc-2024': ['kep-173-bc-2024', 'kep-37-bc-202
       <span class="th-chip ok">✓ <b>${h.petakan}</b> terpetakan (${pct}%)</span>
       ${h.belum.length ? `<button class="th-chip belum" onclick="this.parentNode.nextElementSibling.hidden=!this.parentNode.nextElementSibling.hidden">⚠ <b>${h.belum.length}</b> belum terpetakan ▾</button>` : '<span class="th-chip ok">Semua naskah sudah terpetakan</span>'}
     </div>
-    <div class="topik-belum" hidden>${h.belum.map(r => `<button class="topik-naskah" onclick="bukaDariTopik('${r.id}')">
-      <span class="topik-naskah-ikon">${r.level === 'satu-naskah' ? '📚' : '📘'}</span>
-      <span><span class="topik-naskah-no">${esc(r.num)}</span><span class="topik-naskah-judul">${esc(r.title.replace(SN, ''))}</span></span></button>`).join('')}</div>`;
+    <div class="topik-belum" hidden><div class="kl-tabel-wadah"><table class="kl-tabel"><thead><tr><th>No.</th><th>Nomor</th><th>Judul</th><th>Jenis</th></tr></thead><tbody>${h.belum.map((r, i) => `<tr class="${r.level === 'satu-naskah' ? 'sn' : ''}" onclick="bukaDariTopik('${r.id}')">
+      <td>${i + 1}</td><td style="white-space:nowrap"><b>${esc(r.num)}</b></td><td>${esc(r.title.replace(SN, ''))}</td><td>${esc(r.jenisRinci || '')}</td></tr>`).join('')}</tbody></table></div></div>`;
   }
 
   // Luar: enam lingkaran kelompok. Dalam: satu tabel naskah per kelompok, dengan tag rak dan subtopik sebagai penyaring.
